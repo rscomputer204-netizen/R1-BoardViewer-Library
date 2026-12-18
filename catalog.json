@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T20:24:56Z",
+  "updated": "2026-12-18T20:39:50Z",
   "models": [
     {
       "id": "ms-16r81-r2-0-35eba4",
       "title": "MS-16R81 r2.0.",
       "description": "",
       "added": "2026-12-18T20:24:53Z",
-      "updated": "2026-12-18T20:24:53Z",
+      "updated": "2026-12-18T20:39:50Z",
       "release_id": 488433885,
       "tag": "m-ms-16r81-r2-0-35eba4",
       "board": {
@@ -19,12 +19,12 @@
         "asset_id": 902865750
       },
       "pdf": {
-        "name": "Schematic_SMART-DUGBUGCARD_2026-09-19.pdf",
-        "original_name": "Schematic_SMART-DUGBUGCARD_2026-09-19.pdf",
-        "size": 284028,
-        "sha256": "ac91479b5038b745c58a6813aed9325032719ddfe7a57fce44da0342e3f6b8f0",
-        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-16r81-r2-0-35eba4/Schematic_SMART-DUGBUGCARD_2026-09-19.pdf",
-        "asset_id": 902865793
+        "name": "Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
+        "original_name": "Dell Latitude E7240 Compal LA-9431P Schematics.pdf",
+        "size": 1212694,
+        "sha256": "33df008aaeaca0a1de702e279ccc1cc7757dd34307dd7630240b8ad256b2d18c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-16r81-r2-0-35eba4/Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
+        "asset_id": 902918160
       }
     }
   ]
