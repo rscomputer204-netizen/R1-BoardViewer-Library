@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "updated": "2026-12-18T20:08:20Z",
+  "models": [
+    {
+      "id": "zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
+      "title": "ZZ SMOKE TEST 2026-12-18T20:08:15Z",
+      "description": "Automatic test — deleted at the end.",
+      "added": "2026-12-18T20:08:16Z",
+      "updated": "2026-12-18T20:08:16Z",
+      "release_id": 488417837,
+      "tag": "m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
+      "board": {
+        "name": "B75M-DGS_R2.0_R2.01_70-MXGPY0-A01.fz",
+        "original_name": "B75M-DGS_R2.0_R2.01_70-MXGPY0-A01_.fz",
+        "size": 309081,
+        "sha256": "d94791795bcc4719526946e994bdef6a444d5e6eeeb546ae54e4e3a1425fcb7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc/B75M-DGS_R2.0_R2.01_70-MXGPY0-A01.fz",
+        "asset_id": 902807681
+      },
+      "pdf": {
+        "name": "ASRock_B75M-DGS_r2.0.pdf",
+        "original_name": "ASRock B75M-DGS r2.0.pdf",
+        "size": 1182168,
+        "sha256": "8fe952830d20744b7a839a9c574e4186d0443a175d3e6dad143a426e1ced189f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc/ASRock_B75M-DGS_r2.0.pdf",
+        "asset_id": 902807728
+      }
+    }
+  ]
+}
