@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T20:18:12Z",
+  "updated": "2026-12-18T20:18:17Z",
   "models": [
+    {
+      "id": "zz-ui-test-z97-extreme3-board-only-9937b4",
+      "title": "ZZ UI TEST Z97 Extreme3 (board only)",
+      "description": "",
+      "added": "2026-12-18T20:18:14Z",
+      "updated": "2026-12-18T20:18:14Z",
+      "release_id": 488427164,
+      "tag": "m-zz-ui-test-z97-extreme3-board-only-9937b4",
+      "board": {
+        "name": "ASRock_Z97_Extreme3_Rev_1.01_70-MXGU90-A01_BoardView.fz",
+        "original_name": "ASRock  Z97 Extreme3 Rev 1.01 70-MXGU90-A01 BoardView.fz",
+        "size": 367713,
+        "sha256": "66432b4c301ecad4022ac5069b75ad6fa82318cdb24297cee48280bc16067dc6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zz-ui-test-z97-extreme3-board-only-9937b4/ASRock_Z97_Extreme3_Rev_1.01_70-MXGU90-A01_BoardView.fz",
+        "asset_id": 902841784
+      },
+      "pdf": null
+    },
     {
       "id": "zz-ui-test-asrock-b75m-dgs-r2-0-74b949",
       "title": "ZZ UI TEST ASRock B75M-DGS R2.0",
