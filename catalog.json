@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T20:39:50Z",
+  "updated": "2026-12-18T20:41:06Z",
   "models": [
     {
       "id": "ms-16r81-r2-0-35eba4",
       "title": "MS-16R81 r2.0.",
       "description": "",
       "added": "2026-12-18T20:24:53Z",
-      "updated": "2026-12-18T20:39:50Z",
+      "updated": "2026-12-18T20:41:06Z",
       "release_id": 488433885,
       "tag": "m-ms-16r81-r2-0-35eba4",
       "board": {
@@ -18,14 +18,7 @@
         "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-16r81-r2-0-35eba4/MS-16R81_r2.0.cad",
         "asset_id": 902865750
       },
-      "pdf": {
-        "name": "Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
-        "original_name": "Dell Latitude E7240 Compal LA-9431P Schematics.pdf",
-        "size": 1212694,
-        "sha256": "33df008aaeaca0a1de702e279ccc1cc7757dd34307dd7630240b8ad256b2d18c",
-        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-16r81-r2-0-35eba4/Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
-        "asset_id": 902918160
-      }
+      "pdf": null
     }
   ]
 }
