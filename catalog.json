@@ -1,24 +1,5 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T20:08:33Z",
-  "models": [
-    {
-      "id": "zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
-      "title": "ZZ SMOKE TEST 2026-12-18T20:08:15Z (edited)",
-      "description": "",
-      "added": "2026-12-18T20:08:16Z",
-      "updated": "2026-12-18T20:08:33Z",
-      "release_id": 488417837,
-      "tag": "m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
-      "board": {
-        "name": "B75M-DGS_R2.0_R2.01_70-MXGPY0-A01.fz",
-        "original_name": "B75M-DGS_R2.0_R2.01_70-MXGPY0-A01_.fz",
-        "size": 309081,
-        "sha256": "d94791795bcc4719526946e994bdef6a444d5e6eeeb546ae54e4e3a1425fcb7f",
-        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc/B75M-DGS_R2.0_R2.01_70-MXGPY0-A01.fz",
-        "asset_id": 902807681
-      },
-      "pdf": null
-    }
-  ]
+  "updated": "2026-12-18T20:08:37Z",
+  "models": []
 }
