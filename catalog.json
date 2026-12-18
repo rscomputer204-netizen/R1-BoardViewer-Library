@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T20:08:20Z",
+  "updated": "2026-12-18T20:08:25Z",
   "models": [
     {
       "id": "zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
-      "title": "ZZ SMOKE TEST 2026-12-18T20:08:15Z",
-      "description": "Automatic test — deleted at the end.",
+      "title": "ZZ SMOKE TEST 2026-12-18T20:08:15Z (edited)",
+      "description": "",
       "added": "2026-12-18T20:08:16Z",
-      "updated": "2026-12-18T20:08:16Z",
+      "updated": "2026-12-18T20:08:25Z",
       "release_id": 488417837,
       "tag": "m-zz-smoke-test-2026-12-18t20-08-15z-87b1cc",
       "board": {
