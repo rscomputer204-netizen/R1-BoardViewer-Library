@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:40Z",
+  "updated": "2026-12-21T17:17:45Z",
   "models": [
+    {
+      "id": "acer-aspire-3690-5630-5650-5680-compal-l-26a43c",
+      "title": "Acer Aspire 3690 5630 5650 5680 - COMPAL LA-2922P HBL50 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:17:42Z",
+      "updated": "2026-12-21T17:17:42Z",
+      "release_id": 491568882,
+      "tag": "m-acer-aspire-3690-5630-5650-5680-compal-l-26a43c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3690_5630_5650_5680_-_COMPAL_LA-2922P_HBL50_-_REV_1.0.pdf",
+        "original_name": "Acer Aspire 3690 5630 5650 5680 - COMPAL LA-2922P HBL50 - REV 1.0.pdf",
+        "size": 1296824,
+        "sha256": "325945782a2316b1d40252fd0fc3bc86482a7495b29005cf4ddd6d26efebfee9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3690-5630-5650-5680-compal-l-26a43c/Acer_Aspire_3690_5630_5650_5680_-_COMPAL_LA-2922P_HBL50_-_REV_1.0.pdf",
+        "asset_id": 916991406
+      }
+    },
     {
       "id": "acer-aspire-3500-compal-la-2362-71c971",
       "title": "Acer Aspire 3500 (Compal LA-2362)",
