@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:46Z",
+  "updated": "2026-12-21T19:00:53Z",
   "models": [
+    {
+      "id": "asrock-h110tm-itx-rev-1-02-70-mxb230-a01-0a8bd5",
+      "title": "ASRock H110TM-ITX Rev 1.02 (70-MXB230-A01) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:00:49Z",
+      "updated": "2026-12-21T19:00:49Z",
+      "release_id": 491694570,
+      "tag": "m-asrock-h110tm-itx-rev-1-02-70-mxb230-a01-0a8bd5",
+      "board": {
+        "name": "ASRock_H110TM-ITX_Rev_1.02_70-MXB230-A01_BoardView.fz",
+        "original_name": "ASRock H110TM-ITX Rev 1.02 (70-MXB230-A01) BoardView.fz",
+        "size": 396504,
+        "sha256": "0e2ae8c6049711a346ff7fd991fd2484e977cc8148c7d0e210bd027c06ae8547",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h110tm-itx-rev-1-02-70-mxb230-a01-0a8bd5/ASRock_H110TM-ITX_Rev_1.02_70-MXB230-A01_BoardView.fz",
+        "asset_id": 917409619
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h110m-hdvp-rev1-01-fbb630",
       "title": "ASRock H110M-HDVP Rev1.01",
