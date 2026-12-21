@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T15:51:51Z",
+  "updated": "2026-12-21T15:52:54Z",
   "models": [
     {
       "id": "hp-15-quanta-0p5h-da0p5hmb8e0-schematic-a05c50",
@@ -25,7 +25,7 @@
       "title": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev1.0",
       "description": "",
       "added": "2026-12-21T09:47:00Z",
-      "updated": "2026-12-21T09:47:00Z",
+      "updated": "2026-12-21T15:52:54Z",
       "release_id": 490986501,
       "tag": "m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f",
       "board": {
@@ -36,49 +36,7 @@
         "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f/GPM30_LA-J443P_r1.0.cad",
         "asset_id": 915104411
       },
-      "pdf": {
-        "name": "HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev1.0.pdf",
-        "original_name": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev1.0.pdf",
-        "size": 4513334,
-        "sha256": "7b24f69de4a2fb0107b63db8ad5c873f2d306d5d21ba6d36285862d46a9dcefd",
-        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f/HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev1.0.pdf",
-        "asset_id": 915104524
-      },
-      "match_info": {
-        "score": 90,
-        "parts": [
-          2439,
-          2672
-        ],
-        "nets": [
-          1681,
-          1717
-        ],
-        "links": [
-          4566,
-          5570
-        ],
-        "board_id": "LA-J443P",
-        "board_id_found": true,
-        "checked": "2026-12-21T10:03:31Z",
-        "method": 1,
-        "pages": 101,
-        "text_pages": 101,
-        "missing_examples": [
-          "C5380",
-          "C5381",
-          "CA116",
-          "CA117",
-          "CA118",
-          "CA119",
-          "CA120",
-          "CA121",
-          "CA122",
-          "CA123",
-          "CA132",
-          "CA133"
-        ]
-      }
+      "pdf": null
     }
   ]
 }
