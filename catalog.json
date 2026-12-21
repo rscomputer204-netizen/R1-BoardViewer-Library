@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:30Z",
+  "updated": "2026-12-21T17:49:35Z",
   "models": [
+    {
+      "id": "wistron-jv50-pu-finger-print-board-2bd0b1",
+      "title": "WISTRON JV50-PU - Finger Print BOARD",
+      "description": "",
+      "added": "2026-12-21T17:49:33Z",
+      "updated": "2026-12-21T17:49:33Z",
+      "release_id": 491609827,
+      "tag": "m-wistron-jv50-pu-finger-print-board-2bd0b1",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_JV50-PU_-_Finger_Print_BOARD.pdf",
+        "original_name": "WISTRON JV50-PU - Finger Print BOARD.pdf",
+        "size": 20329,
+        "sha256": "6020de032364d81c8c0d72bb4346052c8f954daa4209bf5fa677578d80afa258",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-jv50-pu-finger-print-board-2bd0b1/WISTRON_JV50-PU_-_Finger_Print_BOARD.pdf",
+        "asset_id": 917125548
+      }
+    },
     {
       "id": "wistron-je43-cp-e0d94d",
       "title": "WISTRON JE43-CP",
