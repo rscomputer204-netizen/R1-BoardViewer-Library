@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:25:53Z",
+  "updated": "2026-12-21T20:25:59Z",
   "models": [
+    {
+      "id": "ms-7137-13a-82fc5a",
+      "title": "MS-7137-13A",
+      "description": "",
+      "added": "2026-12-21T20:25:56Z",
+      "updated": "2026-12-21T20:25:56Z",
+      "release_id": 491811196,
+      "tag": "m-ms-7137-13a-82fc5a",
+      "board": null,
+      "pdf": {
+        "name": "MS-7137-13A.pdf",
+        "original_name": "MS-7137-13A.pdf",
+        "size": 1144153,
+        "sha256": "1293dad553f4aa5d9420d5186e1d97df465c0d42b21db467b063c6f97040d1b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7137-13a-82fc5a/MS-7137-13A.pdf",
+        "asset_id": 917730692
+      }
+    },
     {
       "id": "ms-7137-13-comex-cd7481",
       "title": "MS-7137-13(COMEX)",
