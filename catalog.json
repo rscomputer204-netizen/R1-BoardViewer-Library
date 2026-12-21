@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:02Z",
+  "updated": "2026-12-21T17:44:07Z",
   "models": [
+    {
+      "id": "quanta-z8a-rev-1a-acer-aspire-es1-b355d9",
+      "title": "QUANTA Z8A REV 1A (ACER ASPIRE ES1)",
+      "description": "",
+      "added": "2026-12-21T17:44:04Z",
+      "updated": "2026-12-21T17:44:04Z",
+      "release_id": 491603308,
+      "tag": "m-quanta-z8a-rev-1a-acer-aspire-es1-b355d9",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Z8A_REV_1A_ACER_ASPIRE_ES1.pdf",
+        "original_name": "QUANTA Z8A REV 1A (ACER ASPIRE  ES1).pdf",
+        "size": 1228281,
+        "sha256": "c44af5ea08837e8178941e781979bb843d5e4260b0feff1efb08990ad89d5c2d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8a-rev-1a-acer-aspire-es1-b355d9/QUANTA_Z8A_REV_1A_ACER_ASPIRE_ES1.pdf",
+        "asset_id": 917102690
+      }
+    },
     {
       "id": "quanta-ui2h-rev-1b-acer-aspire-z1-621g-a-08dc06",
       "title": "QUANTA UI2H REV 1B (ACER ASPIRE Z1-621G AIO)",
