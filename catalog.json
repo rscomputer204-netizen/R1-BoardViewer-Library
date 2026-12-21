@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:11:17Z",
+  "updated": "2026-12-21T20:11:24Z",
   "models": [
+    {
+      "id": "ms6724-v0a-1004-c45c52",
+      "title": "MS6724-V0A_1004",
+      "description": "",
+      "added": "2026-12-21T20:11:21Z",
+      "updated": "2026-12-21T20:11:21Z",
+      "release_id": 491786800,
+      "tag": "m-ms6724-v0a-1004-c45c52",
+      "board": null,
+      "pdf": {
+        "name": "MS6724-V0A_1004.pdf",
+        "original_name": "MS6724-V0A_1004.pdf",
+        "size": 583512,
+        "sha256": "3f72ea5403c4ec240fed3a78a643c67c8d8766cb6452764bcc7c643775f6bb80",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6724-v0a-1004-c45c52/MS6724-V0A_1004.pdf",
+        "asset_id": 917676970
+      }
+    },
     {
       "id": "ms6723-100-c8041b",
       "title": "MS6723-100",
