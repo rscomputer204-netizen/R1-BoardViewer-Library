@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:29Z",
+  "updated": "2026-12-21T17:42:37Z",
   "models": [
+    {
+      "id": "pegatron-iaxbt-bl-rev-rev-1-01-acer-aspi-1a489d",
+      "title": "PEGATRON IAXBT-BL REV REV. 1.01 ACER ASPIRE ZC-606",
+      "description": "",
+      "added": "2026-12-21T17:42:33Z",
+      "updated": "2026-12-21T17:42:33Z",
+      "release_id": 491601512,
+      "tag": "m-pegatron-iaxbt-bl-rev-rev-1-01-acer-aspi-1a489d",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_IAXBT-BL_REV_REV._1.01_ACER_ASPIRE_ZC-606.pdf",
+        "original_name": "PEGATRON IAXBT-BL REV REV. 1.01 ACER ASPIRE ZC-606.pdf",
+        "size": 1994395,
+        "sha256": "4dc9ffb5d6e71f2db0da6c5a977c031a5fcc5f3af8d2af0a5f4e5bf66f8b607d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-iaxbt-bl-rev-rev-1-01-acer-aspi-1a489d/PEGATRON_IAXBT-BL_REV_REV._1.01_ACER_ASPIRE_ZC-606.pdf",
+        "asset_id": 917096403
+      }
+    },
     {
       "id": "pegatron-er5ea-rev-2-1-acer-swift-3-sf31-af4d06",
       "title": "PEGATRON ER5EA REV. 2.1 (ACER SWIFT 3 SF315-52 SF315-52G)",
