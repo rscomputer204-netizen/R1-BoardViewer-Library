@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:06Z",
+  "updated": "2026-12-21T17:20:11Z",
   "models": [
+    {
+      "id": "acer-aspire-5940g-compal-la-5511p-ncqdo-d06398",
+      "title": "Acer Aspire 5940G - COMPAL LA-5511P NCQDO",
+      "description": "",
+      "added": "2026-12-21T17:20:08Z",
+      "updated": "2026-12-21T17:20:08Z",
+      "release_id": 491571872,
+      "tag": "m-acer-aspire-5940g-compal-la-5511p-ncqdo-d06398",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5940G_-_COMPAL_LA-5511P_NCQDO.pdf",
+        "original_name": "Acer Aspire 5940G - COMPAL LA-5511P NCQDO.pdf",
+        "size": 1751507,
+        "sha256": "3decea623e60eafae3849ab1e5b5dfa5ca6b54a3aed6632f11063c1b687e4672",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5940g-compal-la-5511p-ncqdo-d06398/Acer_Aspire_5940G_-_COMPAL_LA-5511P_NCQDO.pdf",
+        "asset_id": 917001587
+      }
+    },
     {
       "id": "acer-aspire-5930g-81f4b5",
       "title": "Acer Aspire 5930G",
