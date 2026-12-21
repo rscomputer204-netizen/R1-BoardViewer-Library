@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:52Z",
+  "updated": "2026-12-21T17:50:00Z",
   "models": [
+    {
+      "id": "wistron-rayleigh-sls-rev-sa-acer-aspire-6d2730",
+      "title": "WISTRON RAYLEIGH_SLS REV. SA (ACER ASPIRE VN7-592G)",
+      "description": "",
+      "added": "2026-12-21T17:49:55Z",
+      "updated": "2026-12-21T17:49:55Z",
+      "release_id": 491610219,
+      "tag": "m-wistron-rayleigh-sls-rev-sa-acer-aspire-6d2730",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_RAYLEIGH_SLS_REV._SA_ACER_ASPIRE_VN7-592G.pdf",
+        "original_name": "WISTRON RAYLEIGH_SLS REV. SA (ACER ASPIRE VN7-592G).pdf",
+        "size": 2620206,
+        "sha256": "3e91f6e8996281c248e8f0c49513d5bcce9846c0dfb5c5cfb88d04a24a953806",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-rayleigh-sls-rev-sa-acer-aspire-6d2730/WISTRON_RAYLEIGH_SLS_REV._SA_ACER_ASPIRE_VN7-592G.pdf",
+        "asset_id": 917126874
+      }
+    },
     {
       "id": "wistron-jv50-pu-usb-bd-277070",
       "title": "WISTRON JV50-PU - USB BD",
