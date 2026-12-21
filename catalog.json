@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:51Z",
+  "updated": "2026-12-21T19:48:58Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c300-compal-la-3342p-09694b",
+      "title": "HP COMPAQ PRESARIO C300 - COMPAL LA-3342P IBL30 - REV 1.0Sec",
+      "description": "",
+      "added": "2026-12-21T19:48:54Z",
+      "updated": "2026-12-21T19:48:54Z",
+      "release_id": 491751598,
+      "tag": "m-hp-compaq-presario-c300-compal-la-3342p-09694b",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_C300_-_COMPAL_LA-3342P_IBL30_-_REV_1.0Sec.pdf",
+        "original_name": "HP COMPAQ PRESARIO C300 - COMPAL LA-3342P IBL30 - REV 1.0Sec.pdf",
+        "size": 914793,
+        "sha256": "cc3a87ba9eec5b251617e2e2a3eb5202672ab1669fbcad481477fb88e5b43996",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c300-compal-la-3342p-09694b/HP_COMPAQ_PRESARIO_C300_-_COMPAL_LA-3342P_IBL30_-_REV_1.0Sec.pdf",
+        "asset_id": 917592680
+      }
+    },
     {
       "id": "hp-compaq-6910p-compal-la-3261p-fbff57",
       "title": "HP compaq 6910p (Compal LA-3261p)",
