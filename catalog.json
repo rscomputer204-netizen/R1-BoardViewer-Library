@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:20Z",
+  "updated": "2026-12-21T17:27:26Z",
   "models": [
+    {
+      "id": "acer-iconia-one-b1-750-quanta-nkw-da0nkw-577942",
+      "title": "Acer Iconia One B1-750 Quanta NKW DA0NKWM8C0 NKW r1A",
+      "description": "",
+      "added": "2026-12-21T17:27:23Z",
+      "updated": "2026-12-21T17:27:23Z",
+      "release_id": 491581239,
+      "tag": "m-acer-iconia-one-b1-750-quanta-nkw-da0nkw-577942",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Iconia_One_B1-750_Quanta_NKW_DA0NKWM8C0_NKW_r1A.pdf",
+        "original_name": "Acer Iconia One B1-750 Quanta NKW DA0NKWM8C0 NKW r1A.pdf",
+        "size": 627974,
+        "sha256": "e67d9fb1211f129c86fec59633fa435a5070f0120ce843eec53aada0d4667ecd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-iconia-one-b1-750-quanta-nkw-da0nkw-577942/Acer_Iconia_One_B1-750_Quanta_NKW_DA0NKWM8C0_NKW_r1A.pdf",
+        "asset_id": 917032784
+      }
+    },
     {
       "id": "acer-iconia-a500-c9dab7",
       "title": "Acer Iconia A500",
