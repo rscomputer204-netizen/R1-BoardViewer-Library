@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:08:58Z",
+  "updated": "2026-12-21T19:09:04Z",
   "models": [
+    {
+      "id": "asrock-990fx-killer-rev-1-01-60-mxgst0-a-127195",
+      "title": "ASROCK_990FX_KILLER_Rev_1.01_60-MXGST0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:01Z",
+      "updated": "2026-12-21T19:09:01Z",
+      "release_id": 491704317,
+      "tag": "m-asrock-990fx-killer-rev-1-01-60-mxgst0-a-127195",
+      "board": {
+        "name": "ASROCK_990FX_KILLER_Rev_1.01_60-MXGST0-A01_BoardView.fz",
+        "original_name": "ASROCK_990FX_KILLER_Rev_1.01_60-MXGST0-A01_BoardView.fz",
+        "size": 397258,
+        "sha256": "f8748ab10bbd6749f54b4a554850195ef2978ad1ea9b93a454097ef4ce174b89",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-990fx-killer-rev-1-01-60-mxgst0-a-127195/ASROCK_990FX_KILLER_Rev_1.01_60-MXGST0-A01_BoardView.fz",
+        "asset_id": 917442643
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-880gm-le-r1-02-72d228",
       "title": "ASRock_880GM-LE_r1.02",
