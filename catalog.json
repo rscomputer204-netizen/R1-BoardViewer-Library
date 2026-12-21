@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:25:59Z",
+  "updated": "2026-12-21T20:26:06Z",
   "models": [
+    {
+      "id": "ms7137v0a-72faca",
+      "title": "MS7137V0A",
+      "description": "",
+      "added": "2026-12-21T20:26:03Z",
+      "updated": "2026-12-21T20:26:03Z",
+      "release_id": 491811340,
+      "tag": "m-ms7137v0a-72faca",
+      "board": null,
+      "pdf": {
+        "name": "MS7137V0A.pdf",
+        "original_name": "MS7137V0A.pdf",
+        "size": 68080,
+        "sha256": "817d10e7c74e1f934c3a172b4c7614e9f4c9deb1a55d2fcdbdfc1ddd211c1851",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7137v0a-72faca/MS7137V0A.pdf",
+        "asset_id": 917731062
+      }
+    },
     {
       "id": "ms-7137-13a-82fc5a",
       "title": "MS-7137-13A",
