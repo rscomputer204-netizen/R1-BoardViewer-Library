@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:16Z",
+  "updated": "2026-12-21T18:56:22Z",
   "models": [
+    {
+      "id": "asrock-d1800b-itx-rev1-05-70-mxgrf0-b01-3d4502",
+      "title": "ASROCK D1800B-ITX Rev1.05 (70-MXGRF0-B01) Boardview(FZ)",
+      "description": "",
+      "added": "2026-12-21T18:56:19Z",
+      "updated": "2026-12-21T18:56:19Z",
+      "release_id": 491689349,
+      "tag": "m-asrock-d1800b-itx-rev1-05-70-mxgrf0-b01-3d4502",
+      "board": {
+        "name": "ASROCK_D1800B-ITX_Rev1.05_70-MXGRF0-B01_Boardview_FZ.fz",
+        "original_name": "ASROCK D1800B-ITX Rev1.05 (70-MXGRF0-B01) Boardview(FZ).fz",
+        "size": 306828,
+        "sha256": "48157a20ee363e148eba7b389d9177eb37c74a0a256d635ac00c73eb276ebce8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-d1800b-itx-rev1-05-70-mxgrf0-b01-3d4502/ASROCK_D1800B-ITX_Rev1.05_70-MXGRF0-B01_Boardview_FZ.fz",
+        "asset_id": 917392022
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-c70m1-r2-0-r2-00-70-mxgwl0-a01-bo-e7c6f7",
       "title": "ASRock C70M1 R2.0 r2.00 70-MXGWL0-A01 boardview",
