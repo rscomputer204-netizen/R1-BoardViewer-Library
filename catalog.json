@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:04:08Z",
+  "updated": "2026-12-21T19:04:15Z",
   "models": [
+    {
+      "id": "asrock-z87-extreme4-rev-1-07-70-mxgpc0-b-8e9fc4",
+      "title": "ASROCK Z87 EXTREME4 REV 1.07 70-MXGPC0-B01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:04:12Z",
+      "updated": "2026-12-21T19:04:12Z",
+      "release_id": 491698820,
+      "tag": "m-asrock-z87-extreme4-rev-1-07-70-mxgpc0-b-8e9fc4",
+      "board": {
+        "name": "ASROCK_Z87_EXTREME4_REV_1.07_70-MXGPC0-B01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z87 EXTREME4 REV 1.07 70-MXGPC0-B01 (BOARDVIEW).fz",
+        "size": 495809,
+        "sha256": "f5ad5cddc80e629ab4425fc8c5052fb29625effc096376319a0b567d0824f38d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-extreme4-rev-1-07-70-mxgpc0-b-8e9fc4/ASROCK_Z87_EXTREME4_REV_1.07_70-MXGPC0-B01_BOARDVIEW.fz",
+        "asset_id": 917422629
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-extreme4-rev-1-06-70-mxgpc0-a-d2d18d",
       "title": "ASROCK Z87 EXTREME4 REV 1.06 70-MXGPC0-A02 (BOARDVIEW)",
