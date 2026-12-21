@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:14:52Z",
+  "updated": "2026-12-21T19:14:58Z",
   "models": [
+    {
+      "id": "asrock-h61m-dgs-rev-1-02-70-mxgle0-a04-b-120e2f",
+      "title": "ASRock_H61M-DGS_Rev_1.02_70-MXGLE0-A04_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:14:55Z",
+      "updated": "2026-12-21T19:14:55Z",
+      "release_id": 491711187,
+      "tag": "m-asrock-h61m-dgs-rev-1-02-70-mxgle0-a04-b-120e2f",
+      "board": {
+        "name": "ASRock_H61M-DGS_Rev_1.02_70-MXGLE0-A04_BoardView.fz",
+        "original_name": "ASRock_H61M-DGS_Rev_1.02_70-MXGLE0-A04_BoardView.fz",
+        "size": 324316,
+        "sha256": "069592d0bbf145e94993b7274f3613419f5ded2d4c252e0cea3f0448e0dd57df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-dgs-rev-1-02-70-mxgle0-a04-b-120e2f/ASRock_H61M-DGS_Rev_1.02_70-MXGLE0-A04_BoardView.fz",
+        "asset_id": 917465407
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-dgs-rev-1-02-70-mxgle0-a03-b-82b6fe",
       "title": "ASRock_H61M-DGS_Rev_1.02_70-MXGLE0-A03_BoardView",
