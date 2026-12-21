@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:23:49Z",
+  "updated": "2026-12-21T19:23:55Z",
   "models": [
+    {
+      "id": "asrock-n3150m-rev-1-02-70-mxgzd3-a02-boa-c5c374",
+      "title": "ASRock_N3150M_Rev_1.02_70-MXGZD3-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:23:52Z",
+      "updated": "2026-12-21T19:23:52Z",
+      "release_id": 491720928,
+      "tag": "m-asrock-n3150m-rev-1-02-70-mxgzd3-a02-boa-c5c374",
+      "board": {
+        "name": "ASRock_N3150M_Rev_1.02_70-MXGZD3-A02_BoardView.fz",
+        "original_name": "ASRock_N3150M_Rev_1.02_70-MXGZD3-A02_BoardView.fz",
+        "size": 278238,
+        "sha256": "2670972f5c2da9be30718effd7999a717e41c786736b0bb11ebfee6c73d9dd43",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n3150m-rev-1-02-70-mxgzd3-a02-boa-c5c374/ASRock_N3150M_Rev_1.02_70-MXGZD3-A02_BoardView.fz",
+        "asset_id": 917497089
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n3000-nuc-rev-1-02-70-bxg2f0-b03-afbb37",
       "title": "ASRock_N3000-NUC_Rev_1.02_70-BXG2F0-B03_BoardView",
