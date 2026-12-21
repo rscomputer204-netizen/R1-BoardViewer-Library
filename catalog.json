@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:33Z",
+  "updated": "2026-12-21T19:10:40Z",
   "models": [
+    {
+      "id": "asrock-byt-t1-odm-rev-1-02-boardview-7e00ba",
+      "title": "ASRock_BYT-T1_ODM_Rev_1.02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:10:36Z",
+      "updated": "2026-12-21T19:10:36Z",
+      "release_id": 491706157,
+      "tag": "m-asrock-byt-t1-odm-rev-1-02-boardview-7e00ba",
+      "board": {
+        "name": "ASRock_BYT-T1_ODM_Rev_1.02_BoardView.fz",
+        "original_name": "ASRock_BYT-T1_ODM_Rev_1.02_BoardView.fz",
+        "size": 343249,
+        "sha256": "55759d71bad0c7ea69d9c4c4985729b5c2a87c612aa5a666e93381b429323440",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-byt-t1-odm-rev-1-02-boardview-7e00ba/ASRock_BYT-T1_ODM_Rev_1.02_BoardView.fz",
+        "asset_id": 917448278
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b150a-x1-hyper-rev-1-01-70-mxb210-0c425c",
       "title": "Asrock_B150A-X1_HYPER_Rev_1.01_70-MXB210-A11_BoardView",
