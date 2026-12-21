@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:37Z",
+  "updated": "2026-12-21T17:42:42Z",
   "models": [
+    {
+      "id": "pegatron-ipisb-ag-rev-1-04-acer-aspire-z-f2e9ed",
+      "title": "PEGATRON IPISB-AG REV 1.04 (ACER ASPIRE Z3770 AIO)",
+      "description": "",
+      "added": "2026-12-21T17:42:39Z",
+      "updated": "2026-12-21T17:42:39Z",
+      "release_id": 491601621,
+      "tag": "m-pegatron-ipisb-ag-rev-1-04-acer-aspire-z-f2e9ed",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_IPISB-AG_REV_1.04_ACER_ASPIRE_Z3770_AIO.pdf",
+        "original_name": "PEGATRON IPISB-AG REV 1.04 (ACER ASPIRE Z3770 AIO).pdf",
+        "size": 1193319,
+        "sha256": "06746db8b7bfdca611f756643bbb1c4a471684d35ae26c73df7ace7251eabe68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-ipisb-ag-rev-1-04-acer-aspire-z-f2e9ed/PEGATRON_IPISB-AG_REV_1.04_ACER_ASPIRE_Z3770_AIO.pdf",
+        "asset_id": 917096865
+      }
+    },
     {
       "id": "pegatron-iaxbt-bl-rev-rev-1-01-acer-aspi-1a489d",
       "title": "PEGATRON IAXBT-BL REV REV. 1.01 ACER ASPIRE ZC-606",
