@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:24Z",
+  "updated": "2026-12-21T17:23:29Z",
   "models": [
+    {
+      "id": "acer-aspire-one-d150-compal-la-4781p-kav-f33176",
+      "title": "Acer Aspire One D150 - COMPAL LA-4781P KAV10 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:23:26Z",
+      "updated": "2026-12-21T17:23:26Z",
+      "release_id": 491575925,
+      "tag": "m-acer-aspire-one-d150-compal-la-4781p-kav-f33176",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_D150_-_COMPAL_LA-4781P_KAV10_-_REV_1.0.pdf",
+        "original_name": "Acer Aspire One D150 - COMPAL LA-4781P KAV10 - REV 1.0.pdf",
+        "size": 1179690,
+        "sha256": "1cb4d352010bd1c334df1c8aeb81f125523865511c5474d219f383146409bfa7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-d150-compal-la-4781p-kav-f33176/Acer_Aspire_One_D150_-_COMPAL_LA-4781P_KAV10_-_REV_1.0.pdf",
+        "asset_id": 917016709
+      }
+    },
     {
       "id": "acer-aspire-one-cloudbook-11-ao1-131-14-81d935",
       "title": "ACER ASPIRE ONE CLOUDBOOK 11 AO1-131 14 AO1-431 CALTECH OXFORD MB-AX1",
