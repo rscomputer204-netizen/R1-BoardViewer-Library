@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:41Z",
+  "updated": "2026-12-21T20:07:48Z",
   "models": [
+    {
+      "id": "ms6596-30b-6c3ba4",
+      "title": "MS6596-30B",
+      "description": "",
+      "added": "2026-12-21T20:07:45Z",
+      "updated": "2026-12-21T20:07:45Z",
+      "release_id": 491780390,
+      "tag": "m-ms6596-30b-6c3ba4",
+      "board": null,
+      "pdf": {
+        "name": "MS6596-30B.pdf",
+        "original_name": "MS6596-30B.pdf",
+        "size": 707561,
+        "sha256": "70e49f21b43f6b5dc21dcc131e1150fe59d204eda49127b859dfde0283ba1cf0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6596-30b-6c3ba4/MS6596-30B.pdf",
+        "asset_id": 917663635
+      }
+    },
     {
       "id": "ms6596-3-b00aea",
       "title": "ms6596-3",
