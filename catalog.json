@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:13:07Z",
+  "updated": "2026-12-21T20:13:17Z",
   "models": [
+    {
+      "id": "ms-6765-10a-7e0db3",
+      "title": "ms-6765_10a",
+      "description": "",
+      "added": "2026-12-21T20:13:12Z",
+      "updated": "2026-12-21T20:13:12Z",
+      "release_id": 491789983,
+      "tag": "m-ms-6765-10a-7e0db3",
+      "board": null,
+      "pdf": {
+        "name": "ms-6765_10a.pdf",
+        "original_name": "ms-6765_10a.pdf",
+        "size": 717705,
+        "sha256": "d6b33afaaf86a0c8ea5ed5c9b81acd70ad3a0502fc624444efe84548c96dc62c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6765-10a-7e0db3/ms-6765_10a.pdf",
+        "asset_id": 917683492
+      }
+    },
     {
       "id": "ms6752-00a-971b48",
       "title": "ms6752-00a",
