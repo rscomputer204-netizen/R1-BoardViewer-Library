@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:35Z",
+  "updated": "2026-12-21T17:37:41Z",
   "models": [
+    {
+      "id": "btn-board-405n92-ao533-55-sc102-001-29c0a8",
+      "title": "BTN BOARD-(405N92)-AO533-55.SC102.001",
+      "description": "",
+      "added": "2026-12-21T17:37:38Z",
+      "updated": "2026-12-21T17:37:38Z",
+      "release_id": 491595231,
+      "tag": "m-btn-board-405n92-ao533-55-sc102-001-29c0a8",
+      "board": null,
+      "pdf": {
+        "name": "BTN_BOARD-_405N92_-AO533-55.SC102.001.pdf",
+        "original_name": "BTN BOARD-(405N92)-AO533-55.SC102.001.pdf",
+        "size": 59042,
+        "sha256": "730411832507e44ca37844b9b03a668662acdaf6af9e155aebfdb95598851d02",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-btn-board-405n92-ao533-55-sc102-001-29c0a8/BTN_BOARD-_405N92_-AO533-55.SC102.001.pdf",
+        "asset_id": 917076409
+      }
+    },
     {
       "id": "acer-tm4220-as5600-schematic-0e90f2",
       "title": "ACER-TM4220_AS5600_Schematic",
