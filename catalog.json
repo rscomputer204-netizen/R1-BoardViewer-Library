@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:16:49Z",
+  "updated": "2026-12-21T20:16:56Z",
   "models": [
+    {
+      "id": "ms7033v0b-0407-73365d",
+      "title": "MS7033V0B-0407",
+      "description": "",
+      "added": "2026-12-21T20:16:52Z",
+      "updated": "2026-12-21T20:16:52Z",
+      "release_id": 491798141,
+      "tag": "m-ms7033v0b-0407-73365d",
+      "board": null,
+      "pdf": {
+        "name": "MS7033V0B-0407.pdf",
+        "original_name": "MS7033V0B-0407.pdf",
+        "size": 788361,
+        "sha256": "2f93ce8c725822726f289ac1064a3d4e8aac8ae77e7a94b0e965b1ca01cd1684",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7033v0b-0407-73365d/MS7033V0B-0407.pdf",
+        "asset_id": 917697482
+      }
+    },
     {
       "id": "ms7033v0b-0323a-759047",
       "title": "MS7033V0B-0323A",
