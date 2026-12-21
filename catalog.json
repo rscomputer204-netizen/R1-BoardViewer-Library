@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:50Z",
+  "updated": "2026-12-21T19:53:57Z",
   "models": [
+    {
+      "id": "hp-cq36-la-4743p-73e438",
+      "title": "HP_CQ36 LA-4743P",
+      "description": "",
+      "added": "2026-12-21T19:53:54Z",
+      "updated": "2026-12-21T19:53:54Z",
+      "release_id": 491760711,
+      "tag": "m-hp-cq36-la-4743p-73e438",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ36_LA-4743P.pdf",
+        "original_name": "HP_CQ36 LA-4743P.pdf",
+        "size": 1137714,
+        "sha256": "a62767c6d44ef51312beda5fd8f0d4fea71ff23ef7b484adb6cc108085e755d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq36-la-4743p-73e438/HP_CQ36_LA-4743P.pdf",
+        "asset_id": 917611368
+      }
+    },
     {
       "id": "hp-compaq-v5000-compal-la-2771-rev-0-8se-50f9fb",
       "title": "HP_Compaq_V5000_COMPAL_LA-2771_-_REV_0.8Sec",
