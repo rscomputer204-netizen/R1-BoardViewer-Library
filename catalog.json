@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:57Z",
+  "updated": "2026-12-21T19:54:06Z",
   "models": [
+    {
+      "id": "hp-cq40-vitas-4a1148",
+      "title": "HP_CQ40_VITAS",
+      "description": "",
+      "added": "2026-12-21T19:54:02Z",
+      "updated": "2026-12-21T19:54:02Z",
+      "release_id": 491761046,
+      "tag": "m-hp-cq40-vitas-4a1148",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ40_VITAS.pdf",
+        "original_name": "HP_CQ40_VITAS.pdf",
+        "size": 1405840,
+        "sha256": "916463fe94f6ef195b425e1a33bd6fced38017369939b79ca9bbfdaccfeff56d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq40-vitas-4a1148/HP_CQ40_VITAS.pdf",
+        "asset_id": 917611858
+      }
+    },
     {
       "id": "hp-cq36-la-4743p-73e438",
       "title": "HP_CQ36 LA-4743P",
