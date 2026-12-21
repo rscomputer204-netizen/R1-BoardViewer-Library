@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:01:42Z",
+  "updated": "2026-12-21T20:01:48Z",
   "models": [
+    {
+      "id": "6533-100-ea23e5",
+      "title": "6533-100",
+      "description": "",
+      "added": "2026-12-21T20:01:45Z",
+      "updated": "2026-12-21T20:01:45Z",
+      "release_id": 491771997,
+      "tag": "m-6533-100-ea23e5",
+      "board": null,
+      "pdf": {
+        "name": "6533-100.pdf",
+        "original_name": "6533-100.PDF",
+        "size": 690610,
+        "sha256": "41cf34d07b792e6f03a21305cb38b93bf6779792a8da015fb84493d133b3b293",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6533-100-ea23e5/6533-100.pdf",
+        "asset_id": 917640332
+      }
+    },
     {
       "id": "6533-10b-56caee",
       "title": "6533-10B",
