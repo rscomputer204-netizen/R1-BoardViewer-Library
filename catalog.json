@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:10:01Z",
+  "updated": "2026-12-21T20:10:08Z",
   "models": [
+    {
+      "id": "ms6711-100-e457dd",
+      "title": "ms6711-100",
+      "description": "",
+      "added": "2026-12-21T20:10:05Z",
+      "updated": "2026-12-21T20:10:05Z",
+      "release_id": 491785183,
+      "tag": "m-ms6711-100-e457dd",
+      "board": null,
+      "pdf": {
+        "name": "ms6711-100.pdf",
+        "original_name": "ms6711-100.PDF",
+        "size": 775293,
+        "sha256": "13aa552ee2133b77bb6d28f3da60c621f9a7e108be619aaae4f146b8db31f5d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6711-100-e457dd/ms6711-100.pdf",
+        "asset_id": 917672316
+      }
+    },
     {
       "id": "ms6711-10a-65e9cd",
       "title": "ms6711-10a",
