@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:18Z",
+  "updated": "2026-12-21T17:49:25Z",
   "models": [
+    {
+      "id": "wistron-egret-vga-agp-rev-sb-ef030d",
+      "title": "WISTRON EGRET - VGA AGP - REV SB",
+      "description": "",
+      "added": "2026-12-21T17:49:22Z",
+      "updated": "2026-12-21T17:49:22Z",
+      "release_id": 491609634,
+      "tag": "m-wistron-egret-vga-agp-rev-sb-ef030d",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_VGA_AGP_-_REV_SB.pdf",
+        "original_name": "WISTRON EGRET - VGA AGP - REV SB.pdf",
+        "size": 211902,
+        "sha256": "8f751c76439cb4c2ab3ab2403663855c2532232629f0246bec402faa0555cc47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-vga-agp-rev-sb-ef030d/WISTRON_EGRET_-_VGA_AGP_-_REV_SB.pdf",
+        "asset_id": 917124694
+      }
+    },
     {
       "id": "wistron-egret-vga-agp-rev-sa-257cfa",
       "title": "WISTRON EGRET - VGA AGP - REV SA",
