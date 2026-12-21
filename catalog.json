@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:37Z",
+  "updated": "2026-12-21T17:21:43Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-511-compal-la-b981p-compa-b2dab4",
+      "title": "Acer Aspire E5-511 (Compal LA-B981P)_Compal_LA-B981P-DIS__Acer_Aspire_E5-511",
+      "description": "",
+      "added": "2026-12-21T17:21:39Z",
+      "updated": "2026-12-21T17:21:39Z",
+      "release_id": 491573742,
+      "tag": "m-acer-aspire-e5-511-compal-la-b981p-compa-b2dab4",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-511_Compal_LA-B981P_Compal_LA-B981P-DIS_Acer_Aspire_E5-511.pdf",
+        "original_name": "Acer Aspire E5-511 (Compal LA-B981P)_Compal_LA-B981P-DIS__Acer_Aspire_E5-511.pdf",
+        "size": 1305876,
+        "sha256": "7770d460830f9d0605158869e38f16b7f0a39feb4f528ec0d220f8c5a91f81b0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-511-compal-la-b981p-compa-b2dab4/Acer_Aspire_E5-511_Compal_LA-B981P_Compal_LA-B981P-DIS_Acer_Aspire_E5-511.pdf",
+        "asset_id": 917008354
+      }
+    },
     {
       "id": "acer-aspire-e5-491g-a4wad-la-c871p-rev-1-4dc89c",
       "title": "ACER ASPIRE E5-491G A4WAD LA-C871P REV. 1.0",
