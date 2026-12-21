@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:14Z",
+  "updated": "2026-12-21T20:03:22Z",
   "models": [
+    {
+      "id": "ms6526v2a4-b8b8aa",
+      "title": "MS6526V2A4",
+      "description": "",
+      "added": "2026-12-21T20:03:18Z",
+      "updated": "2026-12-21T20:03:18Z",
+      "release_id": 491774064,
+      "tag": "m-ms6526v2a4-b8b8aa",
+      "board": null,
+      "pdf": {
+        "name": "MS6526V2A4.pdf",
+        "original_name": "MS6526V2A4.pdf",
+        "size": 606970,
+        "sha256": "5c2fe3ed9d9c81ff17eb086535c3d42addbfdcb3d7e43f322cdb10e702feff73",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6526v2a4-b8b8aa/MS6526V2A4.pdf",
+        "asset_id": 917646442
+      }
+    },
     {
       "id": "ms6515v0a-0508-15cee0",
       "title": "MS6515V0A-0508",
