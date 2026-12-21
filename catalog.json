@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:04Z",
+  "updated": "2026-12-21T17:35:11Z",
   "models": [
+    {
+      "id": "acer-extensa-5220-5620-5620z-3d1d4c",
+      "title": "Acer_Extensa_5220_5620_5620Z",
+      "description": "",
+      "added": "2026-12-21T17:35:06Z",
+      "updated": "2026-12-21T17:35:06Z",
+      "release_id": 491591789,
+      "tag": "m-acer-extensa-5220-5620-5620z-3d1d4c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Extensa_5220_5620_5620Z.pdf",
+        "original_name": "Acer_Extensa_5220_5620_5620Z.pdf",
+        "size": 1355992,
+        "sha256": "83c6b9f068e5079f4d223db2a88d619f51e063274d01b8348fd3c9d84ef2b8d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-5220-5620-5620z-3d1d4c/Acer_Extensa_5220_5620_5620Z.pdf",
+        "asset_id": 917066151
+      }
+    },
     {
       "id": "acer-emachines-e430-e630-compal-la-5991-1cba36",
       "title": "Acer_eMachines_E430_E630_-_COMPAL_LA-5991_NDWG0_-_REV_0.1",
