@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:17Z",
+  "updated": "2026-12-21T19:49:24Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq20-e49ae8",
+      "title": "HP Compaq Presario CQ20",
+      "description": "",
+      "added": "2026-12-21T19:49:20Z",
+      "updated": "2026-12-21T19:49:20Z",
+      "release_id": 491752131,
+      "tag": "m-hp-compaq-presario-cq20-e49ae8",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ20.pdf",
+        "original_name": "HP Compaq Presario CQ20.pdf",
+        "size": 613913,
+        "sha256": "e40a8967fd0498a83d0d0436067d9ee21b1098339e15c35c4f835acfcced7f50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq20-e49ae8/HP_Compaq_Presario_CQ20.pdf",
+        "asset_id": 917594296
+      }
+    },
     {
       "id": "hp-compaq-presario-c700-hp-g7000-compal-3317d3",
       "title": "HP Compaq Presario C700 HP G7000 - COMPAL LA-3732P IBL80 - REV 1.0Sec",
