@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:27:45Z",
+  "updated": "2026-12-21T20:27:51Z",
   "models": [
+    {
+      "id": "ms7145v0a-0623c3",
+      "title": "ms7145v0a",
+      "description": "",
+      "added": "2026-12-21T20:27:48Z",
+      "updated": "2026-12-21T20:27:48Z",
+      "release_id": 491813499,
+      "tag": "m-ms7145v0a-0623c3",
+      "board": null,
+      "pdf": {
+        "name": "ms7145v0a.pdf",
+        "original_name": "ms7145v0a.pdf",
+        "size": 931251,
+        "sha256": "cb2427abc37833209a5d6db9777c0e365534af45429d3b48c5eca1fed76f3e1b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7145v0a-0623c3/ms7145v0a.pdf",
+        "asset_id": 917738201
+      }
+    },
     {
       "id": "ms7143-10-b1b963",
       "title": "ms7143-10",
