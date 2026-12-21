@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:07:48Z",
+  "updated": "2026-12-21T19:07:54Z",
   "models": [
+    {
+      "id": "asrock-z170-oc-formula-rev-1-03-70-mxgr8-383981",
+      "title": "ASROCK Z170 OC FORMULA REV 1.03 70-MXGR80-B12 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:07:51Z",
+      "updated": "2026-12-21T19:07:51Z",
+      "release_id": 491703002,
+      "tag": "m-asrock-z170-oc-formula-rev-1-03-70-mxgr8-383981",
+      "board": {
+        "name": "ASROCK_Z170_OC_FORMULA_REV_1.03_70-MXGR80-B12_BOARDVIEW.fz",
+        "original_name": "ASROCK Z170 OC FORMULA REV 1.03 70-MXGR80-B12 (BOARDVIEW).fz",
+        "size": 591722,
+        "sha256": "b8cb688d39d6c93a8f8280980f78f1e46c0fc3593b55171128adf33e02f3745a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-oc-formula-rev-1-03-70-mxgr8-383981/ASROCK_Z170_OC_FORMULA_REV_1.03_70-MXGR80-B12_BOARDVIEW.fz",
+        "asset_id": 917437122
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-oc-formula-rev-1-03-70-mxgr8-e7096c",
       "title": "ASROCK Z170 OC FORMULA REV 1.03 70-MXGR80-B11 (BOARDVIEW)",
