@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:26:48Z",
+  "updated": "2026-12-21T17:26:54Z",
   "models": [
+    {
+      "id": "acer-extensa-4620-wistron-biwa-sc-6a8dd9",
+      "title": "Acer Extensa 4620 - WISTRON Biwa - SC",
+      "description": "",
+      "added": "2026-12-21T17:26:51Z",
+      "updated": "2026-12-21T17:26:51Z",
+      "release_id": 491580629,
+      "tag": "m-acer-extensa-4620-wistron-biwa-sc-6a8dd9",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Extensa_4620_-_WISTRON_Biwa_-_SC.pdf",
+        "original_name": "Acer Extensa 4620 - WISTRON Biwa - SC.pdf",
+        "size": 1749784,
+        "sha256": "3a2555e45fce12d9676549f2863d92a1a8c00718466b4724f8cb09a729f728bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-4620-wistron-biwa-sc-6a8dd9/Acer_Extensa_4620_-_WISTRON_Biwa_-_SC.pdf",
+        "asset_id": 917030418
+      }
+    },
     {
       "id": "acer-extensa-4220-wistron-biwa-sc-f0a16a",
       "title": "Acer Extensa 4220 - WISTRON Biwa - SC",
