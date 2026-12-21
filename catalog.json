@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:27:57Z",
+  "updated": "2026-12-21T20:28:04Z",
   "models": [
+    {
+      "id": "ms7145v21-0411-5f1e45",
+      "title": "ms7145v21-0411",
+      "description": "",
+      "added": "2026-12-21T20:28:01Z",
+      "updated": "2026-12-21T20:28:01Z",
+      "release_id": 491813730,
+      "tag": "m-ms7145v21-0411-5f1e45",
+      "board": null,
+      "pdf": {
+        "name": "ms7145v21-0411.pdf",
+        "original_name": "ms7145v21-0411.pdf",
+        "size": 952051,
+        "sha256": "716ea23349efcd26535e03d293f87e4f18fa27adfe64af295939ac869e93b830",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7145v21-0411-5f1e45/ms7145v21-0411.pdf",
+        "asset_id": 917739020
+      }
+    },
     {
       "id": "ms7145v20-0303-1af028",
       "title": "ms7145v20-0303",
