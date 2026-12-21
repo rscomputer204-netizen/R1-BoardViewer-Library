@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:16Z",
+  "updated": "2026-12-21T17:20:21Z",
   "models": [
+    {
+      "id": "acer-aspire-7540-7540g-835f59",
+      "title": "Acer Aspire 7540-7540G",
+      "description": "",
+      "added": "2026-12-21T17:20:18Z",
+      "updated": "2026-12-21T17:20:18Z",
+      "release_id": 491572110,
+      "tag": "m-acer-aspire-7540-7540g-835f59",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_7540-7540G.pdf",
+        "original_name": "Acer Aspire 7540-7540G.pdf",
+        "size": 1048391,
+        "sha256": "32bd21ee1963180c62c8ac534163b091a82372f2eb33397495ac7e3cccc8c685",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7540-7540g-835f59/Acer_Aspire_7540-7540G.pdf",
+        "asset_id": 917002315
+      }
+    },
     {
       "id": "acer-aspire-7535-7535zg-7735-7738-7738g-3b3652",
       "title": "Acer Aspire 7535-7535ZG-7735-7738-7738G (Intel)",
