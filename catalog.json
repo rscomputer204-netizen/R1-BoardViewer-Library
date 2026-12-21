@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:09Z",
+  "updated": "2026-12-21T19:52:16Z",
   "models": [
+    {
+      "id": "hp-probook-4410s-4411s-ebf436",
+      "title": "HP ProBook 4410s-4411s",
+      "description": "",
+      "added": "2026-12-21T19:52:13Z",
+      "updated": "2026-12-21T19:52:13Z",
+      "release_id": 491757737,
+      "tag": "m-hp-probook-4410s-4411s-ebf436",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4410s-4411s.pdf",
+        "original_name": "HP ProBook 4410s-4411s.pdf",
+        "size": 625466,
+        "sha256": "f860b113bc5122e4dbd3b7325bf7a73a9438d65c114020f17c4415d8abe1db77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4410s-4411s-ebf436/HP_ProBook_4410s-4411s.pdf",
+        "asset_id": 917605401
+      }
+    },
     {
       "id": "hp-probook-4321-a020cc",
       "title": "HP ProBook 4321",
