@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:55Z",
+  "updated": "2026-12-21T19:47:03Z",
   "models": [
+    {
+      "id": "hp-15-ay-series-bdl50-la-d704p-f8cc0b",
+      "title": "HP 15-AY SERIES BDL50 LA-D704P",
+      "description": "",
+      "added": "2026-12-21T19:46:59Z",
+      "updated": "2026-12-21T19:46:59Z",
+      "release_id": 491748505,
+      "tag": "m-hp-15-ay-series-bdl50-la-d704p-f8cc0b",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-AY_SERIES_BDL50_LA-D704P.pdf",
+        "original_name": "HP 15-AY SERIES BDL50 LA-D704P.pdf",
+        "size": 2479055,
+        "sha256": "d5bccf9aea4c1be8f3adc602a80abf6d24056f60d9b6cb4df94a61653b3bf886",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ay-series-bdl50-la-d704p-f8cc0b/HP_15-AY_SERIES_BDL50_LA-D704P.pdf",
+        "asset_id": 917585510
+      }
+    },
     {
       "id": "hp-15-ay-series-bdl50-la-d702p-ffcf10",
       "title": "HP 15-AY SERIES BDL50 LA-D702P",
