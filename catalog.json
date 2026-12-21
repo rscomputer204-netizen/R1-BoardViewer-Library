@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:11Z",
+  "updated": "2026-12-21T19:46:19Z",
   "models": [
+    {
+      "id": "compaq-presario-2500-b5c57a",
+      "title": "COMPAQ PRESARIO 2500",
+      "description": "",
+      "added": "2026-12-21T19:46:15Z",
+      "updated": "2026-12-21T19:46:15Z",
+      "release_id": 491747674,
+      "tag": "m-compaq-presario-2500-b5c57a",
+      "board": null,
+      "pdf": {
+        "name": "COMPAQ_PRESARIO_2500.pdf",
+        "original_name": "COMPAQ PRESARIO 2500.PDF",
+        "size": 845573,
+        "sha256": "641bff0e312a846e8ca9f62c230e48ba0822c04d75bda525fc3d9d92cc344875",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-presario-2500-b5c57a/COMPAQ_PRESARIO_2500.pdf",
+        "asset_id": 917582620
+      }
+    },
     {
       "id": "compaq-510-511-610-uma-cafed9",
       "title": "COMPAQ 510-511- 610 (UMA)-",
