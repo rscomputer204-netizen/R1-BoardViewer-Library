@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:20:52Z",
+  "updated": "2026-12-21T20:20:58Z",
   "models": [
+    {
+      "id": "ms7091-0a-0706-b11743",
+      "title": "MS7091-0A-0706",
+      "description": "",
+      "added": "2026-12-21T20:20:55Z",
+      "updated": "2026-12-21T20:20:55Z",
+      "release_id": 491804239,
+      "tag": "m-ms7091-0a-0706-b11743",
+      "board": null,
+      "pdf": {
+        "name": "MS7091-0A-0706.pdf",
+        "original_name": "MS7091-0A-0706.pdf",
+        "size": 832043,
+        "sha256": "b64f06ba8df947240eb464bee448227d1416fe61bbed4a703c154d721c698adf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7091-0a-0706-b11743/MS7091-0A-0706.pdf",
+        "asset_id": 917712922
+      }
+    },
     {
       "id": "ms-7085-v11-0811-788abe",
       "title": "ms-7085_v11_0811",
