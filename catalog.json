@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:49Z",
+  "updated": "2026-12-21T17:17:54Z",
   "models": [
+    {
+      "id": "acer-aspire-4250-c26b3b",
+      "title": "ACER Aspire 4250",
+      "description": "",
+      "added": "2026-12-21T17:17:52Z",
+      "updated": "2026-12-21T17:17:52Z",
+      "release_id": 491569068,
+      "tag": "m-acer-aspire-4250-c26b3b",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_4250.pdf",
+        "original_name": "ACER Aspire 4250.pdf",
+        "size": 694046,
+        "sha256": "183fb9ae6b4181346d9701135816a8d128d610c21ed37ae0b6179768346bb9d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4250-c26b3b/ACER_Aspire_4250.pdf",
+        "asset_id": 916992045
+      }
+    },
     {
       "id": "acer-aspire-3690-la-3081p-hbl51-bc414e",
       "title": "Acer Aspire 3690 LA-3081P_HBL51",
