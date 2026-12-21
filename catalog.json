@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:02Z",
+  "updated": "2026-12-21T17:37:09Z",
   "models": [
+    {
+      "id": "acer-aspire-5733z-4851-5742-gateway-nv55-d9c474",
+      "title": "Acer-Aspire-5733Z-4851-5742-Gateway NV55C Series COMPAL-LA-6582P-PEW71-81-91-REV-0-2-pdf",
+      "description": "",
+      "added": "2026-12-21T17:37:06Z",
+      "updated": "2026-12-21T17:37:06Z",
+      "release_id": 491594478,
+      "tag": "m-acer-aspire-5733z-4851-5742-gateway-nv55-d9c474",
+      "board": null,
+      "pdf": {
+        "name": "Acer-Aspire-5733Z-4851-5742-Gateway_NV55C_Series_COMPAL-LA-6582P-PEW71-81-91-REV-0-2-pdf.pdf",
+        "original_name": "Acer-Aspire-5733Z-4851-5742-Gateway NV55C Series COMPAL-LA-6582P-PEW71-81-91-REV-0-2-pdf.pdf",
+        "size": 1028612,
+        "sha256": "d18894b993d6a4e71a21f6a41d01c55d8ede77207b4d6b0bd26c15cf19635ece",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5733z-4851-5742-gateway-nv55-d9c474/Acer-Aspire-5733Z-4851-5742-Gateway_NV55C_Series_COMPAL-LA-6582P-PEW71-81-91-REV-0-2-pdf.pdf",
+        "asset_id": 917074475
+      }
+    },
     {
       "id": "acer-aspire-4830tg-unlocked-f882ba",
       "title": "Acer-Aspire-4830tg-unlocked",
