@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:58:53Z",
+  "updated": "2026-12-21T19:59:01Z",
   "models": [
+    {
+      "id": "6511-100-9ab2e5",
+      "title": "6511-100",
+      "description": "",
+      "added": "2026-12-21T19:58:58Z",
+      "updated": "2026-12-21T19:58:58Z",
+      "release_id": 491768044,
+      "tag": "m-6511-100-9ab2e5",
+      "board": null,
+      "pdf": {
+        "name": "6511-100.pdf",
+        "original_name": "6511-100.PDF",
+        "size": 475104,
+        "sha256": "73430e0ed5b022be5ba8517bdf59e6c5f050e0d862ee5fb0152743f20afa442c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6511-100-9ab2e5/6511-100.pdf",
+        "asset_id": 917630212
+      }
+    },
     {
       "id": "6511-20b-4fbd48",
       "title": "6511-20B",
