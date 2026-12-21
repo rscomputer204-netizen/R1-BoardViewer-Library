@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:53Z",
+  "updated": "2026-12-21T19:25:59Z",
   "models": [
+    {
+      "id": "g41m-vs3-r2-r2-00-70-mxgi40-a01-7d5fa5",
+      "title": "G41M-VS3_R2_R2_00_70-MXGI40-A01",
+      "description": "",
+      "added": "2026-12-21T19:25:56Z",
+      "updated": "2026-12-21T19:25:56Z",
+      "release_id": 491723327,
+      "tag": "m-g41m-vs3-r2-r2-00-70-mxgi40-a01-7d5fa5",
+      "board": {
+        "name": "G41M-VS3_R2_R2_00_70-MXGI40-A01.fz",
+        "original_name": "G41M-VS3_R2_R2_00_70-MXGI40-A01.fz",
+        "size": 266622,
+        "sha256": "ae04c4f8830a054959687e8b95ca346dbd30285878fb0034d41677bc96d7f52f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g41m-vs3-r2-r2-00-70-mxgi40-a01-7d5fa5/G41M-VS3_R2_R2_00_70-MXGI40-A01.fz",
+        "asset_id": 917505087
+      },
+      "pdf": null
+    },
     {
       "id": "b75m-dgs-r2-0-r2-01-70-mxgpy0-a01-d093cd",
       "title": "B75M-DGS_R2.0_R2.01_70-MXGPY0-A01_",
