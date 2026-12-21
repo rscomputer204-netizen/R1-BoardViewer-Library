@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:14Z",
+  "updated": "2026-12-21T19:54:20Z",
   "models": [
+    {
+      "id": "hp-dv5-amd-f79b8f",
+      "title": "HP_DV5_AMD",
+      "description": "",
+      "added": "2026-12-21T19:54:16Z",
+      "updated": "2026-12-21T19:54:16Z",
+      "release_id": 491761586,
+      "tag": "m-hp-dv5-amd-f79b8f",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV5_AMD.pdf",
+        "original_name": "HP_DV5_AMD.pdf",
+        "size": 813599,
+        "sha256": "23728fe2faa576aaec98305ccd238d196730836e2634103f972ffe3748c3697d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv5-amd-f79b8f/HP_DV5_AMD.pdf",
+        "asset_id": 917612771
+      }
+    },
     {
       "id": "hp-cq50-fc3c06",
       "title": "HP_CQ50",
