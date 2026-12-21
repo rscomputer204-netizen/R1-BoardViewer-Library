@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:25Z",
+  "updated": "2026-12-21T19:20:33Z",
   "models": [
+    {
+      "id": "asrock-h270-pro4-rev-1-02-70-mxb3r0-a01-cb891f",
+      "title": "ASRock_H270_PRO4_Rev_1.02_70-MXB3R0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:20:29Z",
+      "updated": "2026-12-21T19:20:29Z",
+      "release_id": 491717296,
+      "tag": "m-asrock-h270-pro4-rev-1-02-70-mxb3r0-a01-cb891f",
+      "board": {
+        "name": "ASRock_H270_PRO4_Rev_1.02_70-MXB3R0-A01_BoardView.fz",
+        "original_name": "ASRock_H270_PRO4_Rev_1.02_70-MXB3R0-A01_BoardView.fz",
+        "size": 399802,
+        "sha256": "2464ea5d3389a441eab5f3299ecb3a28f5e8dd960b6f3cce4c4ad85695d21422",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h270-pro4-rev-1-02-70-mxb3r0-a01-cb891f/ASRock_H270_PRO4_Rev_1.02_70-MXB3R0-A01_BoardView.fz",
+        "asset_id": 917486107
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h270-performance-rev-1-02-70-mxb4-568547",
       "title": "ASRock_H270_PERFORMANCE_Rev_1.02_70-MXB400-A01_BoardView",
