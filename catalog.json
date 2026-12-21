@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:10:52Z",
+  "updated": "2026-12-21T20:11:00Z",
   "models": [
+    {
+      "id": "ms6723-0b-713079",
+      "title": "MS6723-0B",
+      "description": "",
+      "added": "2026-12-21T20:10:56Z",
+      "updated": "2026-12-21T20:10:56Z",
+      "release_id": 491786394,
+      "tag": "m-ms6723-0b-713079",
+      "board": null,
+      "pdf": {
+        "name": "MS6723-0B.pdf",
+        "original_name": "MS6723-0B.pdf",
+        "size": 551752,
+        "sha256": "36c54560bfb13fe1c53c1f7418c8c31d4432c73aa4cc3c3666f2fa0c544bea2d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6723-0b-713079/MS6723-0B.pdf",
+        "asset_id": 917675520
+      }
+    },
     {
       "id": "ms6721-100-1015-51edf0",
       "title": "ms6721-100-1015",
