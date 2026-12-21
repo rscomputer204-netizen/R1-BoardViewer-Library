@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:17:54Z",
+  "updated": "2026-12-21T20:18:02Z",
   "models": [
+    {
+      "id": "ms7050-100-1028-503527",
+      "title": "MS7050_100_1028",
+      "description": "",
+      "added": "2026-12-21T20:17:58Z",
+      "updated": "2026-12-21T20:17:58Z",
+      "release_id": 491800941,
+      "tag": "m-ms7050-100-1028-503527",
+      "board": null,
+      "pdf": {
+        "name": "MS7050_100_1028.pdf",
+        "original_name": "MS7050_100_1028.pdf",
+        "size": 966813,
+        "sha256": "2880642a7b3d2ae8c929c7b4e898bc0f36fbdffe18df73197207f2602f48ce6b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7050-100-1028-503527/MS7050_100_1028.pdf",
+        "asset_id": 917701454
+      }
+    },
     {
       "id": "ms7050-0f-1004-367d7e",
       "title": "MS7050_0F_1004",
