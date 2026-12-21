@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:36Z",
+  "updated": "2026-12-21T17:19:40Z",
   "models": [
+    {
+      "id": "acer-aspire-5737z-compal-la-4681p-kala0-c91f2d",
+      "title": "Acer Aspire 5737Z - COMPAL LA-4681P KALA0 - REV 0.4",
+      "description": "",
+      "added": "2026-12-21T17:19:38Z",
+      "updated": "2026-12-21T17:19:38Z",
+      "release_id": 491571297,
+      "tag": "m-acer-aspire-5737z-compal-la-4681p-kala0-c91f2d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5737Z_-_COMPAL_LA-4681P_KALA0_-_REV_0.4.pdf",
+        "original_name": "Acer Aspire 5737Z - COMPAL LA-4681P KALA0 - REV 0.4.pdf",
+        "size": 1180888,
+        "sha256": "f19978bc974d2db6937478a08b3afbce27b70d15b791f8623d3bfae769555fc4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5737z-compal-la-4681p-kala0-c91f2d/Acer_Aspire_5737Z_-_COMPAL_LA-4681P_KALA0_-_REV_0.4.pdf",
+        "asset_id": 916999726
+      }
+    },
     {
       "id": "acer-aspire-5670-rev-1a-881f66",
       "title": "Acer Aspire 5670 rev. 1a",
