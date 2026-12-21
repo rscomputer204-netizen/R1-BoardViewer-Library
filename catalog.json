@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:01:23Z",
+  "updated": "2026-12-21T20:01:30Z",
   "models": [
+    {
+      "id": "6530-100-18c6f3",
+      "title": "6530-100",
+      "description": "",
+      "added": "2026-12-21T20:01:27Z",
+      "updated": "2026-12-21T20:01:27Z",
+      "release_id": 491771433,
+      "tag": "m-6530-100-18c6f3",
+      "board": null,
+      "pdf": {
+        "name": "6530-100.pdf",
+        "original_name": "6530-100.PDF",
+        "size": 562293,
+        "sha256": "9c7f29ebe301fc90eea7ab720864871e367c6a400e41453666a8aa9389fb68cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6530-100-18c6f3/6530-100.pdf",
+        "asset_id": 917639306
+      }
+    },
     {
       "id": "6530-10a-ee089d",
       "title": "6530-10A",
