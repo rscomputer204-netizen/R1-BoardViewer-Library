@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:08Z",
+  "updated": "2026-12-21T17:46:14Z",
   "models": [
+    {
+      "id": "quanta-zq0-da0zq0mb6e0-rev-3a-acer-aspir-3a4fa2",
+      "title": "QUANTA ZQ0 DA0ZQ0MB6E0 REV 3A (ACER ASPIRE E5-471G V3-472P)",
+      "description": "",
+      "added": "2026-12-21T17:46:11Z",
+      "updated": "2026-12-21T17:46:11Z",
+      "release_id": 491605705,
+      "tag": "m-quanta-zq0-da0zq0mb6e0-rev-3a-acer-aspir-3a4fa2",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQ0_DA0ZQ0MB6E0_REV_3A_ACER_ASPIRE_E5-471G_V3-472P.pdf",
+        "original_name": "QUANTA ZQ0 DA0ZQ0MB6E0 REV 3A (ACER ASPIRE E5-471G V3-472P).pdf",
+        "size": 1348443,
+        "sha256": "519e1a17ceb6a8400a3a1a1201e3957c5f3f09f8bb836997c726af0873693eb3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zq0-da0zq0mb6e0-rev-3a-acer-aspir-3a4fa2/QUANTA_ZQ0_DA0ZQ0MB6E0_REV_3A_ACER_ASPIRE_E5-471G_V3-472P.pdf",
+        "asset_id": 917110855
+      }
+    },
     {
       "id": "quanta-zp1-tv-out-lvds-rev-3b-139cb1",
       "title": "QUANTA ZP1 - TV OUT - LVDS - REV 3B",
