@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:59Z",
+  "updated": "2026-12-21T17:17:04Z",
   "models": [
+    {
+      "id": "acer-aspire-1640z-quanta-zl9-rev-3a-e2e1a8",
+      "title": "Acer Aspire 1640Z - QUANTA ZL9 - REV 3A",
+      "description": "",
+      "added": "2026-12-21T17:17:01Z",
+      "updated": "2026-12-21T17:17:01Z",
+      "release_id": 491568069,
+      "tag": "m-acer-aspire-1640z-quanta-zl9-rev-3a-e2e1a8",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1640Z_-_QUANTA_ZL9_-_REV_3A.pdf",
+        "original_name": "Acer Aspire 1640Z - QUANTA ZL9 - REV 3A.pdf",
+        "size": 1347314,
+        "sha256": "401178ea2c8a76a0a940f89d15c391a8c9a5b371b60580ab087aca8a25abeede",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1640z-quanta-zl9-rev-3a-e2e1a8/Acer_Aspire_1640Z_-_QUANTA_ZL9_-_REV_3A.pdf",
+        "asset_id": 916988577
+      }
+    },
     {
       "id": "acer-aspire-1620-1622lm-travelmate-2000-95a4d1",
       "title": "Acer Aspire 1620-1622LM-TravelMate 2000-2100-2500-2600 (YUHINA2&3)",
