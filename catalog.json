@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:17Z",
+  "updated": "2026-12-21T19:05:24Z",
   "models": [
+    {
+      "id": "asrock-z97-anniversary-r1-01-60-mxgvh3-a-77fc69",
+      "title": "ASROCK Z97 ANNIVERSARY R1.01(60-MXGVH3-A01)",
+      "description": "",
+      "added": "2026-12-21T19:05:21Z",
+      "updated": "2026-12-21T19:05:21Z",
+      "release_id": 491700148,
+      "tag": "m-asrock-z97-anniversary-r1-01-60-mxgvh3-a-77fc69",
+      "board": {
+        "name": "ASROCK_Z97_ANNIVERSARY_R1.01_60-MXGVH3-A01.fz",
+        "original_name": "ASROCK Z97 ANNIVERSARY R1.01(60-MXGVH3-A01).fz",
+        "size": 335671,
+        "sha256": "f1f806ff9723d6581d22b67c7da7790ea6afb2b923cf02cf11451779e4f22fb7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-anniversary-r1-01-60-mxgvh3-a-77fc69/ASROCK_Z97_ANNIVERSARY_R1.01_60-MXGVH3-A01.fz",
+        "asset_id": 917427019
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-pro4-70-mxgpp0-a16-rev-1-05-b-5957a2",
       "title": "ASROCK Z87 PRO4 (70-MXGPP0-A16 REV 1.05 (BOARDVIEW)",
