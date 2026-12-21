@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:21Z",
+  "updated": "2026-12-21T17:42:29Z",
   "models": [
+    {
+      "id": "pegatron-er5ea-rev-2-1-acer-swift-3-sf31-af4d06",
+      "title": "PEGATRON ER5EA REV. 2.1 (ACER SWIFT 3 SF315-52 SF315-52G)",
+      "description": "",
+      "added": "2026-12-21T17:42:24Z",
+      "updated": "2026-12-21T17:42:24Z",
+      "release_id": 491601346,
+      "tag": "m-pegatron-er5ea-rev-2-1-acer-swift-3-sf31-af4d06",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_ER5EA_REV._2.1_ACER_SWIFT_3_SF315-52_SF315-52G.pdf",
+        "original_name": "PEGATRON ER5EA REV. 2.1 (ACER SWIFT 3 SF315-52 SF315-52G).pdf",
+        "size": 2321458,
+        "sha256": "cb18954530502002938ad000a66f0c9ed1e601e4923a077075994ac47b318ce5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-er5ea-rev-2-1-acer-swift-3-sf31-af4d06/PEGATRON_ER5EA_REV._2.1_ACER_SWIFT_3_SF315-52_SF315-52G.pdf",
+        "asset_id": 917095747
+      }
+    },
     {
       "id": "pegatron-aq5eb-rev-1-0-acer-travelmate-p-a1e68f",
       "title": "PEGATRON AQ5EB REV. 1.0 (ACER TRAVELMATE P2510-MG)",
