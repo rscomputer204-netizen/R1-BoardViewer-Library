@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:30Z",
+  "updated": "2026-12-21T17:22:36Z",
   "models": [
+    {
+      "id": "acer-aspire-one-522-ao522-compal-la-7072-bbe74d",
+      "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - TOUCHPAD REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:22:33Z",
+      "updated": "2026-12-21T17:22:33Z",
+      "release_id": 491574794,
+      "tag": "m-acer-aspire-one-522-ao522-compal-la-7072-bbe74d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_TOUCHPAD_REV_1.0.pdf",
+        "original_name": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - TOUCHPAD REV 1.0.pdf",
+        "size": 29786,
+        "sha256": "c95dab042f2b251a83e7a70878e10fe5f3f8dbab5763eb1094123e6b0ee621ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-522-ao522-compal-la-7072-bbe74d/Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_TOUCHPAD_REV_1.0.pdf",
+        "asset_id": 917012331
+      }
+    },
     {
       "id": "acer-aspire-one-522-ao522-compal-la-7072-3ea771",
       "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - REV 1.0Sec",
