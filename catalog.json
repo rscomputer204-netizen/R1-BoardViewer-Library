@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:07Z",
+  "updated": "2026-12-21T20:03:14Z",
   "models": [
+    {
+      "id": "ms6515v0a-0508-15cee0",
+      "title": "MS6515V0A-0508",
+      "description": "",
+      "added": "2026-12-21T20:03:11Z",
+      "updated": "2026-12-21T20:03:11Z",
+      "release_id": 491773927,
+      "tag": "m-ms6515v0a-0508-15cee0",
+      "board": null,
+      "pdf": {
+        "name": "MS6515V0A-0508.pdf",
+        "original_name": "MS6515V0A-0508.pdf",
+        "size": 112648,
+        "sha256": "d56e598d26e22d30a8fcf160509605c8560878d24a009c7a8ef8d4ed1a0e11fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6515v0a-0508-15cee0/MS6515V0A-0508.pdf",
+        "asset_id": 917645997
+      }
+    },
     {
       "id": "ms-6501-1-0-658b14",
       "title": "MS-6501 1.0",
