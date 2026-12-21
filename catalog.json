@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:22Z",
+  "updated": "2026-12-21T17:19:27Z",
   "models": [
+    {
+      "id": "acer-aspire-5630-compal-la-2921p-rev-4-0-c84e75",
+      "title": "acer aspire 5630 - compal la-2921p - rev 4.0",
+      "description": "",
+      "added": "2026-12-21T17:19:24Z",
+      "updated": "2026-12-21T17:19:24Z",
+      "release_id": 491570990,
+      "tag": "m-acer-aspire-5630-compal-la-2921p-rev-4-0-c84e75",
+      "board": null,
+      "pdf": {
+        "name": "acer_aspire_5630_-_compal_la-2921p_-_rev_4.0.pdf",
+        "original_name": "acer aspire 5630 - compal la-2921p - rev 4.0.pdf",
+        "size": 1408826,
+        "sha256": "cfc2520152ae82909e6df6f1ccd7a93189318703a948cb6244c6028b1c55b84c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5630-compal-la-2921p-rev-4-0-c84e75/acer_aspire_5630_-_compal_la-2921p_-_rev_4.0.pdf",
+        "asset_id": 916998618
+      }
+    },
     {
       "id": "acer-aspire-5552-compal-la-6552p-pew76-8-8cd786",
       "title": "Acer Aspire 5552 - COMPAL LA-6552P PEW76-86-96 - REV 1.0 - 20JUL2010",
