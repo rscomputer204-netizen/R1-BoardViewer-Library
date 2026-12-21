@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:03Z",
+  "updated": "2026-12-21T17:45:09Z",
   "models": [
+    {
+      "id": "quanta-ze6-rev-1b-acer-aspire-one-d257-e4c5d2",
+      "title": "QUANTA ZE6 REV 1B (ACER ASPIRE ONE D257)",
+      "description": "",
+      "added": "2026-12-21T17:45:06Z",
+      "updated": "2026-12-21T17:45:06Z",
+      "release_id": 491604468,
+      "tag": "m-quanta-ze6-rev-1b-acer-aspire-one-d257-e4c5d2",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZE6_REV_1B_ACER_ASPIRE_ONE_D257.pdf",
+        "original_name": "QUANTA ZE6 REV 1B  (ACER ASPIRE ONE D257).pdf",
+        "size": 526079,
+        "sha256": "ce400d9b402650daaa4437460a849350d9e4ae757db56d9026d1a64d73bf57e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ze6-rev-1b-acer-aspire-one-d257-e4c5d2/QUANTA_ZE6_REV_1B_ACER_ASPIRE_ONE_D257.pdf",
+        "asset_id": 917106589
+      }
+    },
     {
       "id": "quanta-zdj-rev-2a-acer-swift-7-sf714-51t-0b32ad",
       "title": "QUANTA ZDJ REV 2A (ACER SWIFT 7 SF714-51T )",
