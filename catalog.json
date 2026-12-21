@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:23:55Z",
+  "updated": "2026-12-21T19:24:03Z",
   "models": [
+    {
+      "id": "asrock-n3700m-rev-1-02-70-mxgxx0-a02-boa-7a467c",
+      "title": "ASRock_N3700M_Rev_1.02_70-MXGXX0-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:23:59Z",
+      "updated": "2026-12-21T19:23:59Z",
+      "release_id": 491721050,
+      "tag": "m-asrock-n3700m-rev-1-02-70-mxgxx0-a02-boa-7a467c",
+      "board": {
+        "name": "ASRock_N3700M_Rev_1.02_70-MXGXX0-A02_BoardView.fz",
+        "original_name": "ASRock_N3700M_Rev_1.02_70-MXGXX0-A02_BoardView.fz",
+        "size": 278199,
+        "sha256": "aafe533378a0778b4084e8660a27f69809997adf725b0c8dc0290bea80b888e9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n3700m-rev-1-02-70-mxgxx0-a02-boa-7a467c/ASRock_N3700M_Rev_1.02_70-MXGXX0-A02_BoardView.fz",
+        "asset_id": 917497472
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n3150m-rev-1-02-70-mxgzd3-a02-boa-c5c374",
       "title": "ASRock_N3150M_Rev_1.02_70-MXGZD3-A02_BoardView",
