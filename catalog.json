@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:25:03Z",
+  "updated": "2026-12-21T17:25:09Z",
   "models": [
+    {
+      "id": "acer-extensa-61x-sc-sg-ii-4c1238",
+      "title": "Acer Extensa 61X - SC SG II",
+      "description": "",
+      "added": "2026-12-21T17:25:06Z",
+      "updated": "2026-12-21T17:25:06Z",
+      "release_id": 491577943,
+      "tag": "m-acer-extensa-61x-sc-sg-ii-4c1238",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Extensa_61X_-_SC_SG_II.pdf",
+        "original_name": "Acer Extensa 61X - SC SG II.pdf",
+        "size": 3203171,
+        "sha256": "81ea8bbdfb96398a15fcf7c02c60fa45b2eb23df3bdf59391cca54e3537a3245",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-61x-sc-sg-ii-4c1238/Acer_Extensa_61X_-_SC_SG_II.pdf",
+        "asset_id": 917023426
+      }
+    },
     {
       "id": "acer-es1-431-da0z8adb4e0-daz8admb6d0-qua-80540b",
       "title": "ACER ES1-431 DA0Z8ADB4E0 DAZ8ADMB6D0 QUANTA Z8AD RC-2",
