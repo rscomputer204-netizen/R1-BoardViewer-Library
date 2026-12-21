@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:21Z",
+  "updated": "2026-12-21T17:47:27Z",
   "models": [
+    {
+      "id": "quanta-zrt-da0zrtmb6d0-rev-3a-acer-aspir-2eea19",
+      "title": "QUANTA ZRT DA0ZRTMB6D0 REV 3A (ACER ASPIRE E5-573G V3-574G)",
+      "description": "",
+      "added": "2026-12-21T17:47:24Z",
+      "updated": "2026-12-21T17:47:24Z",
+      "release_id": 491607107,
+      "tag": "m-quanta-zrt-da0zrtmb6d0-rev-3a-acer-aspir-2eea19",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZRT_DA0ZRTMB6D0_REV_3A_ACER_ASPIRE_E5-573G_V3-574G.pdf",
+        "original_name": "QUANTA ZRT DA0ZRTMB6D0 REV 3A (ACER ASPIRE E5-573G V3-574G).pdf",
+        "size": 1301781,
+        "sha256": "e3de9938d4bf73ae7dcc74a1d6b3a1df544cca61d8f3878e63baa27d1d8c11dc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zrt-da0zrtmb6d0-rev-3a-acer-aspir-2eea19/QUANTA_ZRT_DA0ZRTMB6D0_REV_3A_ACER_ASPIRE_E5-573G_V3-574G.pdf",
+        "asset_id": 917115474
+      }
+    },
     {
       "id": "quanta-zrl-b1abf7",
       "title": "QUANTA ZRL",
