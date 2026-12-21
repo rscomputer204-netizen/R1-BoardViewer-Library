@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:47Z",
+  "updated": "2026-12-21T17:32:56Z",
   "models": [
+    {
+      "id": "acer-aspire-4741zg-emachines-d730-wistro-da2fcc",
+      "title": "Acer_Aspire_4741ZG_eMachines_D730_-_WISTRON_HM42-CP_JE40-CP_-_REV_SC",
+      "description": "",
+      "added": "2026-12-21T17:32:50Z",
+      "updated": "2026-12-21T17:32:50Z",
+      "release_id": 491588854,
+      "tag": "m-acer-aspire-4741zg-emachines-d730-wistro-da2fcc",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4741ZG_eMachines_D730_-_WISTRON_HM42-CP_JE40-CP_-_REV_SC.pdf",
+        "original_name": "Acer_Aspire_4741ZG_eMachines_D730_-_WISTRON_HM42-CP_JE40-CP_-_REV_SC.pdf",
+        "size": 3418815,
+        "sha256": "d6db6d1e2826fa124f529c6b5caf3d83b0160d622e644c32d3ea7e502dd61561",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4741zg-emachines-d730-wistro-da2fcc/Acer_Aspire_4741ZG_eMachines_D730_-_WISTRON_HM42-CP_JE40-CP_-_REV_SC.pdf",
+        "asset_id": 917057077
+      }
+    },
     {
       "id": "acer-aspire-4741z-4741zg-5741-5741g-5741-5b927d",
       "title": "Acer_Aspire_4741Z_4741ZG_5741_5741G_5741Z_5741ZG_-_COMPAL_LA-5891P_-_REV_1.0",
