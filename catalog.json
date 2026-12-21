@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:41Z",
+  "updated": "2026-12-21T19:12:47Z",
   "models": [
+    {
+      "id": "asrock-fm2a88m-hd-rev-3-boardview-df4fc8",
+      "title": "ASRock_FM2A88M-HD+_Rev_3_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:12:44Z",
+      "updated": "2026-12-21T19:12:44Z",
+      "release_id": 491708617,
+      "tag": "m-asrock-fm2a88m-hd-rev-3-boardview-df4fc8",
+      "board": {
+        "name": "ASRock_FM2A88M-HD_Rev_3_BoardView.fz",
+        "original_name": "ASRock_FM2A88M-HD+_Rev_3_BoardView.fz",
+        "size": 292580,
+        "sha256": "ca26befe30722023286e45706214b0a88d72c4c7245778695c6fb945e2d7949e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88m-hd-rev-3-boardview-df4fc8/ASRock_FM2A88M-HD_Rev_3_BoardView.fz",
+        "asset_id": 917456897
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a85x-pro-rev-1-01-boardview-05edcc",
       "title": "ASRock_FM2A85X_PRO_Rev_1.01_BoardView",
