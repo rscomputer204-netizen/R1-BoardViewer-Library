@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:32Z",
+  "updated": "2026-12-21T19:25:39Z",
   "models": [
+    {
+      "id": "asrock-z270-extreme4-rev-1-03-70-mxb3n0-e67633",
+      "title": "ASRock_Z270_EXTREME4_Rev_1.03_70-MXB3N0-B03_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:25:36Z",
+      "updated": "2026-12-21T19:25:36Z",
+      "release_id": 491722962,
+      "tag": "m-asrock-z270-extreme4-rev-1-03-70-mxb3n0-e67633",
+      "board": {
+        "name": "ASRock_Z270_EXTREME4_Rev_1.03_70-MXB3N0-B03_BoardView.fz",
+        "original_name": "ASRock_Z270_EXTREME4_Rev_1.03_70-MXB3N0-B03_BoardView.FZ",
+        "size": 509586,
+        "sha256": "436a5968366c821c84f6348b18b52cbc5be2a9ee1d0e53f1c3d6fa1426c1fcad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z270-extreme4-rev-1-03-70-mxb3n0-e67633/ASRock_Z270_EXTREME4_Rev_1.03_70-MXB3N0-B03_BoardView.fz",
+        "asset_id": 917503546
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-extreme4-rev1-05-70-mxgyj0-c-cd23d7",
       "title": "Asrock_Z170_EXTREME4_Rev1.05_70-MXGYJ0-C01_BoardView",
