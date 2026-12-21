@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:47Z",
+  "updated": "2026-12-21T19:51:54Z",
   "models": [
+    {
+      "id": "hp-g42-93f9fb",
+      "title": "HP G42",
+      "description": "",
+      "added": "2026-12-21T19:51:51Z",
+      "updated": "2026-12-21T19:51:51Z",
+      "release_id": 491757270,
+      "tag": "m-hp-g42-93f9fb",
+      "board": null,
+      "pdf": {
+        "name": "HP_G42.pdf",
+        "original_name": "HP G42.pdf",
+        "size": 1446106,
+        "sha256": "8ff108b52c2a52571789b79b18c050907360faf0f3bcf592a423a2d17a75b4cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g42-93f9fb/HP_G42.pdf",
+        "asset_id": 917604092
+      }
+    },
     {
       "id": "hp-elitebook-6930p-d948b9",
       "title": "HP Elitebook 6930p",
