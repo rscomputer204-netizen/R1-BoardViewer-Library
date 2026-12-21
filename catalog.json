@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:52:08Z",
+  "updated": "2026-12-21T18:52:15Z",
   "models": [
+    {
+      "id": "asrock-x99x-killer-rev-1-07-70-mxgw50-a0-f41675",
+      "title": "ASRock X99X KILLER Rev 1.07 70-MXGW50-A02 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:52:12Z",
+      "updated": "2026-12-21T18:52:12Z",
+      "release_id": 491684312,
+      "tag": "m-asrock-x99x-killer-rev-1-07-70-mxgw50-a0-f41675",
+      "board": {
+        "name": "ASRock_X99X_KILLER_Rev_1.07_70-MXGW50-A02_BoardView.fz",
+        "original_name": "ASRock  X99X KILLER Rev 1.07 70-MXGW50-A02 BoardView.fz",
+        "size": 587220,
+        "sha256": "e31d8b866b68844f864dae22b3f6874f2ac7cfe49e7c891f4534283bec173c24",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x99x-killer-rev-1-07-70-mxgw50-a0-f41675/ASRock_X99X_KILLER_Rev_1.07_70-MXGW50-A02_BoardView.fz",
+        "asset_id": 917376386
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x79-extreme9-rev-1-04-70-mxgjl0-a-bbb5f8",
       "title": "ASRock X79 Extreme9 Rev 1.04 70-MXGJL0-A35 BoardView",
