@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:09Z",
+  "updated": "2026-12-21T17:16:15Z",
   "models": [
+    {
+      "id": "acer-7736-gm45-jv71-mv-ddr3-2c1688",
+      "title": "ACER 7736 GM45 JV71-MV_DDR3",
+      "description": "",
+      "added": "2026-12-21T17:16:11Z",
+      "updated": "2026-12-21T17:16:11Z",
+      "release_id": 491567062,
+      "tag": "m-acer-7736-gm45-jv71-mv-ddr3-2c1688",
+      "board": null,
+      "pdf": {
+        "name": "ACER_7736_GM45_JV71-MV_DDR3.pdf",
+        "original_name": "ACER 7736 GM45 JV71-MV_DDR3.pdf",
+        "size": 1817624,
+        "sha256": "6f94a7e012d261a48b6b55290a6b1354d2b1aa732682fd63164109d3a1554c33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-7736-gm45-jv71-mv-ddr3-2c1688/ACER_7736_GM45_JV71-MV_DDR3.pdf",
+        "asset_id": 916984643
+      }
+    },
     {
       "id": "acer-7510-a43c67",
       "title": "ACER 7510",
