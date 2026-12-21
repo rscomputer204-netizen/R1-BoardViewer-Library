@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:57Z",
+  "updated": "2026-12-21T17:19:02Z",
   "models": [
+    {
+      "id": "acer-aspire-5020-wistron-bolsena-0bffb0",
+      "title": "Acer Aspire 5020 - WISTRON BOLSENA",
+      "description": "",
+      "added": "2026-12-21T17:19:00Z",
+      "updated": "2026-12-21T17:19:00Z",
+      "release_id": 491570536,
+      "tag": "m-acer-aspire-5020-wistron-bolsena-0bffb0",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5020_-_WISTRON_BOLSENA.pdf",
+        "original_name": "Acer Aspire 5020 - WISTRON BOLSENA.pdf",
+        "size": 1595893,
+        "sha256": "186111358fa2b22c8beab8c0b4863e567e4d199800a6a4cb48ee49546790298b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5020-wistron-bolsena-0bffb0/Acer_Aspire_5020_-_WISTRON_BOLSENA.pdf",
+        "asset_id": 916997082
+      }
+    },
     {
       "id": "acer-aspire-4930-4930g-73fbf9",
       "title": "ACER Aspire 4930,4930G",
