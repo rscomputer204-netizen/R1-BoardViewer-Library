@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:21Z",
+  "updated": "2026-12-21T17:20:26Z",
   "models": [
+    {
+      "id": "acer-aspire-7551-4c10ea",
+      "title": "ACER Aspire 7551",
+      "description": "",
+      "added": "2026-12-21T17:20:23Z",
+      "updated": "2026-12-21T17:20:23Z",
+      "release_id": 491572210,
+      "tag": "m-acer-aspire-7551-4c10ea",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_7551.pdf",
+        "original_name": "ACER Aspire 7551.pdf",
+        "size": 1069999,
+        "sha256": "5a32f9ae00191a7947de4ebf21f7b6cfed88b09c0a27f62aa89a69c9fa13737f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7551-4c10ea/ACER_Aspire_7551.pdf",
+        "asset_id": 917002720
+      }
+    },
     {
       "id": "acer-aspire-7540-7540g-835f59",
       "title": "Acer Aspire 7540-7540G",
