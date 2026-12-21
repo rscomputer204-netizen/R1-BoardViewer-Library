@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:10:30Z",
+  "updated": "2026-12-21T20:10:37Z",
   "models": [
+    {
+      "id": "ms6720-00a-240fa3",
+      "title": "MS6720-00A",
+      "description": "",
+      "added": "2026-12-21T20:10:33Z",
+      "updated": "2026-12-21T20:10:33Z",
+      "release_id": 491786038,
+      "tag": "m-ms6720-00a-240fa3",
+      "board": null,
+      "pdf": {
+        "name": "MS6720-00A.pdf",
+        "original_name": "MS6720-00A.pdf",
+        "size": 497151,
+        "sha256": "a1d8f7a3863867afefeafc039acfe34b2e7a89a8e7a37a030331043927d3e18f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6720-00a-240fa3/MS6720-00A.pdf",
+        "asset_id": 917674221
+      }
+    },
     {
       "id": "ms-6715-0c-1021-382cab",
       "title": "ms-6715_0C-1021",
