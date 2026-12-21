@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:19Z",
+  "updated": "2026-12-21T18:55:25Z",
   "models": [
+    {
+      "id": "asrock-b85-pro4-rev-1-02-70-mxgqb0-a01-b-ac20b2",
+      "title": "ASROCK B85 PRO4 REV 1.02 70-MXGQB0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:55:22Z",
+      "updated": "2026-12-21T18:55:22Z",
+      "release_id": 491688052,
+      "tag": "m-asrock-b85-pro4-rev-1-02-70-mxgqb0-a01-b-ac20b2",
+      "board": {
+        "name": "ASROCK_B85_PRO4_REV_1.02_70-MXGQB0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK B85 PRO4 REV 1.02 70-MXGQB0-A01 (BOARDVIEW).fz",
+        "size": 358500,
+        "sha256": "0e90211343b4fef3ea21db5987214b899699a9e08d7ab1ed0b4076d35b83184c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b85-pro4-rev-1-02-70-mxgqb0-a01-b-ac20b2/ASROCK_B85_PRO4_REV_1.02_70-MXGQB0-A01_BOARDVIEW.fz",
+        "asset_id": 917388294
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b75m-dgs-rev-2-1-70-mxgpy0-a01-bo-9aa9b9",
       "title": "ASROCK B75M-DGS REV 2.1 70-MXGPY0-A01 (BOARDVIEW)",
