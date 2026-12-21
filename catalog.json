@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:18:08Z",
+  "updated": "2026-12-21T19:18:17Z",
   "models": [
+    {
+      "id": "asrock-h97m-pro4-r1-01-70-mxgta0-a01-680ffb",
+      "title": "ASROCK_H97M PRO4_R1.01(70-MXGTA0-A01)",
+      "description": "",
+      "added": "2026-12-21T19:18:13Z",
+      "updated": "2026-12-21T19:18:13Z",
+      "release_id": 491714810,
+      "tag": "m-asrock-h97m-pro4-r1-01-70-mxgta0-a01-680ffb",
+      "board": {
+        "name": "ASROCK_H97M_PRO4_R1.01_70-MXGTA0-A01.fz",
+        "original_name": "ASROCK_H97M PRO4_R1.01(70-MXGTA0-A01).fz",
+        "size": 368730,
+        "sha256": "ee4cfe51d352bb5239ce976d689291acacbc9469d080f3b9359aaa4cb4d6acf7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h97m-pro4-r1-01-70-mxgta0-a01-680ffb/ASROCK_H97M_PRO4_R1.01_70-MXGTA0-A01.fz",
+        "asset_id": 917478108
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h97-performance-rev-1-01-70-mxgtu-388bcf",
       "title": "ASRock_H97_PERFORMANCE_Rev_1.01_70-MXGTU0-A01_BoardView",
