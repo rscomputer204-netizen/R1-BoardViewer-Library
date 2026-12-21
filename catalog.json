@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:34Z",
+  "updated": "2026-12-21T17:47:41Z",
   "models": [
+    {
+      "id": "quanta-zru-rev-1a-acer-chromebook-15-cb3-b97c01",
+      "title": "QUANTA ZRU REV 1A (ACER CHROMEBOOK 15 CB3-531)",
+      "description": "",
+      "added": "2026-12-21T17:47:37Z",
+      "updated": "2026-12-21T17:47:37Z",
+      "release_id": 491607497,
+      "tag": "m-quanta-zru-rev-1a-acer-chromebook-15-cb3-b97c01",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZRU_REV_1A_ACER_CHROMEBOOK_15_CB3-531.pdf",
+        "original_name": "QUANTA ZRU REV 1A (ACER CHROMEBOOK 15 CB3-531).pdf",
+        "size": 1123692,
+        "sha256": "74a5f567fce498d588e1c8ce074ef9e3e6c2a59fc998b27afb6f211f6eaca7b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zru-rev-1a-acer-chromebook-15-cb3-b97c01/QUANTA_ZRU_REV_1A_ACER_CHROMEBOOK_15_CB3-531.pdf",
+        "asset_id": 917116392
+      }
+    },
     {
       "id": "quanta-zrt-zrta-da0zrtmb6d0-acer-aspire-1a9281",
       "title": "QUANTA ZRT ZRTA DA0ZRTMB6D0 ACER ASPIRE E5-573G V3-574G (PDF BOARDVIEW)",
