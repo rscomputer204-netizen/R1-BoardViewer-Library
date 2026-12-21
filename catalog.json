@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:45Z",
+  "updated": "2026-12-21T17:17:49Z",
   "models": [
+    {
+      "id": "acer-aspire-3690-la-3081p-hbl51-bc414e",
+      "title": "Acer Aspire 3690 LA-3081P_HBL51",
+      "description": "",
+      "added": "2026-12-21T17:17:47Z",
+      "updated": "2026-12-21T17:17:47Z",
+      "release_id": 491568974,
+      "tag": "m-acer-aspire-3690-la-3081p-hbl51-bc414e",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3690_LA-3081P_HBL51.pdf",
+        "original_name": "Acer Aspire 3690 LA-3081P_HBL51.pdf",
+        "size": 1155236,
+        "sha256": "db77f80b1ee624557833db1e688d71608f25029c0d0a76d79f688bf97f5aa5b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3690-la-3081p-hbl51-bc414e/Acer_Aspire_3690_LA-3081P_HBL51.pdf",
+        "asset_id": 916991740
+      }
+    },
     {
       "id": "acer-aspire-3690-5630-5650-5680-compal-l-26a43c",
       "title": "Acer Aspire 3690 5630 5650 5680 - COMPAL LA-2922P HBL50 - REV 1.0",
