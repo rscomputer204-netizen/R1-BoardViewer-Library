@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:18Z",
+  "updated": "2026-12-21T17:17:24Z",
   "models": [
+    {
+      "id": "acer-aspire-3010-5010-wistron-snipe-revs-1ff38b",
+      "title": "Acer Aspire 3010_5010_Wistron_SNIPE_RevSA",
+      "description": "",
+      "added": "2026-12-21T17:17:20Z",
+      "updated": "2026-12-21T17:17:20Z",
+      "release_id": 491568444,
+      "tag": "m-acer-aspire-3010-5010-wistron-snipe-revs-1ff38b",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3010_5010_Wistron_SNIPE_RevSA.pdf",
+        "original_name": "Acer Aspire 3010_5010_Wistron_SNIPE_RevSA.pdf",
+        "size": 3124338,
+        "sha256": "fa73245854c0696b3af6818fc8cf5f796b899af56e8649fb440b6785955d4813",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3010-5010-wistron-snipe-revs-1ff38b/Acer_Aspire_3010_5010_Wistron_SNIPE_RevSA.pdf",
+        "asset_id": 916989958
+      }
+    },
     {
       "id": "acer-aspire-3000-quanta-zl5-d6e239",
       "title": "Acer Aspire 3000 - QUANTA ZL5",
