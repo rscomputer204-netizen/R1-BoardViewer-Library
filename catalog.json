@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:50Z",
+  "updated": "2026-12-21T17:15:55Z",
   "models": [
+    {
+      "id": "acer-5315-5320-5320g-5720-5720g-5720z-73-750882",
+      "title": "ACER 5315,5320,5320G,5720,5720G,5720Z, 7320,7720,7720G",
+      "description": "",
+      "added": "2026-12-21T17:15:53Z",
+      "updated": "2026-12-21T17:15:53Z",
+      "release_id": 491566636,
+      "tag": "m-acer-5315-5320-5320g-5720-5720g-5720z-73-750882",
+      "board": null,
+      "pdf": {
+        "name": "ACER_5315_5320_5320G_5720_5720G_5720Z_7320_7720_7720G.pdf",
+        "original_name": "ACER 5315,5320,5320G,5720,5720G,5720Z, 7320,7720,7720G.pdf",
+        "size": 763912,
+        "sha256": "0f7c80057dc6cd0f4e7c50cb2bcc37f150aabcf4e84fbc12c0be4c5e4e0a1369",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-5315-5320-5320g-5720-5720g-5720z-73-750882/ACER_5315_5320_5320G_5720_5720G_5720Z_7320_7720_7720G.pdf",
+        "asset_id": 916983345
+      }
+    },
     {
       "id": "acer-4736z-ddr-3-compal-la-4494p-2e4c63",
       "title": "ACER 4736Z DDR 3 - Compal LA-4494P",
