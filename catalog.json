@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:19Z",
+  "updated": "2026-12-21T19:25:26Z",
   "models": [
+    {
+      "id": "asrock-z77-pro3-rev-1-04-70-mxgm00-a03-b-104514",
+      "title": "ASROCK_Z77 PRO3 REV 1.04 70-MXGM00-A03 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:25:22Z",
+      "updated": "2026-12-21T19:25:22Z",
+      "release_id": 491722729,
+      "tag": "m-asrock-z77-pro3-rev-1-04-70-mxgm00-a03-b-104514",
+      "board": {
+        "name": "ASROCK_Z77_PRO3_REV_1.04_70-MXGM00-A03_BOARDVIEW.fz",
+        "original_name": "ASROCK_Z77 PRO3 REV 1.04 70-MXGM00-A03 (BOARDVIEW).fz",
+        "size": 395387,
+        "sha256": "a17087a2dc896f02a8e1fdf91d06b2c44ebe92bf7393df594cf774b88353d3de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z77-pro3-rev-1-04-70-mxgm00-a03-b-104514/ASROCK_Z77_PRO3_REV_1.04_70-MXGM00-A03_BOARDVIEW.fz",
+        "asset_id": 917502720
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x399-professional-gaming-rev-1-02-38ee32",
       "title": "ASRock_X399_Professional_Gaming_Rev_1.02_70-MXB5Q0-A01_",
