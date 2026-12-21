@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:03:30Z",
+  "updated": "2026-12-21T19:03:37Z",
   "models": [
+    {
+      "id": "asrock-z77-extreme6-rev-1-02-boardview-c84ae9",
+      "title": "ASROCK Z77 EXTREME6 REV 1.02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:03:34Z",
+      "updated": "2026-12-21T19:03:34Z",
+      "release_id": 491698053,
+      "tag": "m-asrock-z77-extreme6-rev-1-02-boardview-c84ae9",
+      "board": {
+        "name": "ASROCK_Z77_EXTREME6_REV_1.02_BOARDVIEW.fz",
+        "original_name": "ASROCK Z77 EXTREME6 REV 1.02 (BOARDVIEW).fz",
+        "size": 532430,
+        "sha256": "8efb17d8b587b69cfca8ad797e6457befdff703c1702b3b82e879118bb4046aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z77-extreme6-rev-1-02-boardview-c84ae9/ASROCK_Z77_EXTREME6_REV_1.02_BOARDVIEW.fz",
+        "asset_id": 917420149
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z77-extreme4-r1-05-70-mxgkx0-c04-09d2f0",
       "title": "ASROCK Z77 EXTREME4 R1.05(70-MXGKX0-C04)",
