@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:25:47Z",
+  "updated": "2026-12-21T17:26:10Z",
   "models": [
+    {
+      "id": "acer-extensa-650-sc-sg-874eee",
+      "title": "Acer Extensa 650 - SC SG",
+      "description": "",
+      "added": "2026-12-21T17:25:50Z",
+      "updated": "2026-12-21T17:25:50Z",
+      "release_id": 491579411,
+      "tag": "m-acer-extensa-650-sc-sg-874eee",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Extensa_650_-_SC_SG.pdf",
+        "original_name": "Acer Extensa 650 - SC SG.pdf",
+        "size": 23042174,
+        "sha256": "1f90b04c21faa87fde315f2c2f7590210db4d1e584f94021211f30f01822d1b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-650-sc-sg-874eee/Acer_Extensa_650_-_SC_SG.pdf",
+        "asset_id": 917026128
+      }
+    },
     {
       "id": "acer-extensa-600-sc-sg-fca35d",
       "title": "Acer Extensa 600 - SC SG",
