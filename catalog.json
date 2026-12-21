@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:16Z",
+  "updated": "2026-12-21T19:52:23Z",
   "models": [
+    {
+      "id": "hp-probook-5310m-compal-la-5221-a87077",
+      "title": "HP ProBook 5310M Compal LA-5221",
+      "description": "",
+      "added": "2026-12-21T19:52:20Z",
+      "updated": "2026-12-21T19:52:20Z",
+      "release_id": 491757846,
+      "tag": "m-hp-probook-5310m-compal-la-5221-a87077",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_5310M_Compal_LA-5221.pdf",
+        "original_name": "HP ProBook 5310M Compal LA-5221.pdf",
+        "size": 1073463,
+        "sha256": "92e4487b29be53150236bb92f86c63ac560bcf236e374107391786ee19e64c6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-5310m-compal-la-5221-a87077/HP_ProBook_5310M_Compal_LA-5221.pdf",
+        "asset_id": 917605793
+      }
+    },
     {
       "id": "hp-probook-4410s-4411s-ebf436",
       "title": "HP ProBook 4410s-4411s",
