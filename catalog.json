@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:36Z",
+  "updated": "2026-12-21T18:54:43Z",
   "models": [
+    {
+      "id": "asrock-970m-pro3-rev1-02-70-mxgxe0-a02-b-691d71",
+      "title": "Asrock 970M PRO3 Rev1.02 (70-MXGXE0-A02) Boardview (FZ)",
+      "description": "",
+      "added": "2026-12-21T18:54:40Z",
+      "updated": "2026-12-21T18:54:40Z",
+      "release_id": 491687200,
+      "tag": "m-asrock-970m-pro3-rev1-02-70-mxgxe0-a02-b-691d71",
+      "board": {
+        "name": "Asrock_970M_PRO3_Rev1.02_70-MXGXE0-A02_Boardview_FZ.fz",
+        "original_name": "Asrock 970M PRO3 Rev1.02 (70-MXGXE0-A02) Boardview (FZ).fz",
+        "size": 362647,
+        "sha256": "338a3271a9fb6cda2b1e39e76a7c09f892d0a679b3d83f89bc92e96868e88086",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-970m-pro3-rev1-02-70-mxgxe0-a02-b-691d71/Asrock_970M_PRO3_Rev1.02_70-MXGXE0-A02_Boardview_FZ.fz",
+        "asset_id": 917385311
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-970m-pro3-rev1-02-70-mxgxe0-a01-b-74eeb8",
       "title": "ASRock 970M PRO3 Rev1.02 (70-MXGXE0-A01) Boardview (FZ)",
