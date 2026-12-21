@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:55Z",
+  "updated": "2026-12-21T17:30:02Z",
   "models": [
+    {
+      "id": "acer-travelmate-x349-m-pegatron-x3-rev-1-e48f46",
+      "title": "ACER TRAVELMATE X349-M (PEGATRON X3 REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:29:58Z",
+      "updated": "2026-12-21T17:29:58Z",
+      "release_id": 491584920,
+      "tag": "m-acer-travelmate-x349-m-pegatron-x3-rev-1-e48f46",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TRAVELMATE_X349-M_PEGATRON_X3_REV_1.0.pdf",
+        "original_name": "ACER TRAVELMATE X349-M  (PEGATRON  X3 REV 1.0.pdf",
+        "size": 2031788,
+        "sha256": "a2021b1a84b4fe1fe0200f5e011adf8bfc01b1f9401537abbea894dad9430607",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-x349-m-pegatron-x3-rev-1-e48f46/ACER_TRAVELMATE_X349-M_PEGATRON_X3_REV_1.0.pdf",
+        "asset_id": 917043976
+      }
+    },
     {
       "id": "acer-travelmate-30303040-zh5-8bdd2b",
       "title": "ACER TravelMate 30303040 ZH5",
