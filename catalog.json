@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:17Z",
+  "updated": "2026-12-21T17:19:22Z",
   "models": [
+    {
+      "id": "acer-aspire-5552-compal-la-6552p-pew76-8-8cd786",
+      "title": "Acer Aspire 5552 - COMPAL LA-6552P PEW76-86-96 - REV 1.0 - 20JUL2010",
+      "description": "",
+      "added": "2026-12-21T17:19:19Z",
+      "updated": "2026-12-21T17:19:19Z",
+      "release_id": 491570917,
+      "tag": "m-acer-aspire-5552-compal-la-6552p-pew76-8-8cd786",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5552_-_COMPAL_LA-6552P_PEW76-86-96_-_REV_1.0_-_20JUL2010.pdf",
+        "original_name": "Acer Aspire 5552 - COMPAL LA-6552P PEW76-86-96 - REV 1.0 - 20JUL2010.pdf",
+        "size": 951126,
+        "sha256": "d06ed673a3a2f515908b2f407624aed2513c4c55ef9d6b55c6a5de850ffd9562",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5552-compal-la-6552p-pew76-8-8cd786/Acer_Aspire_5552_-_COMPAL_LA-6552P_PEW76-86-96_-_REV_1.0_-_20JUL2010.pdf",
+        "asset_id": 916998296
+      }
+    },
     {
       "id": "acer-aspire-5516-5517-5063-5561-emachine-e54130",
       "title": "Acer Aspire 5516 5517 5063 5561 eMachines E625 G625 – COMPAL LA-4861P KAWG0 - REV 1.0",
