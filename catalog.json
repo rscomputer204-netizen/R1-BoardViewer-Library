@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:55Z",
+  "updated": "2026-12-21T20:23:02Z",
   "models": [
+    {
+      "id": "ms7103-100-ce3366",
+      "title": "MS7103-100",
+      "description": "",
+      "added": "2026-12-21T20:22:59Z",
+      "updated": "2026-12-21T20:22:59Z",
+      "release_id": 491807822,
+      "tag": "m-ms7103-100-ce3366",
+      "board": null,
+      "pdf": {
+        "name": "MS7103-100.pdf",
+        "original_name": "MS7103-100.pdf",
+        "size": 742649,
+        "sha256": "171869d8bac15b0555d7055d49abaa2b2d78d8661ac6480f270e2f35a92db97f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7103-100-ce3366/MS7103-100.pdf",
+        "asset_id": 917720357
+      }
+    },
     {
       "id": "ms7103-10a-e3a1af",
       "title": "MS7103-10A",
