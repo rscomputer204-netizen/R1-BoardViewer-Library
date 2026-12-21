@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:34Z",
+  "updated": "2026-12-21T17:29:40Z",
   "models": [
+    {
+      "id": "acer-travelmate-8100-quanta-zf1-sc-0dd670",
+      "title": "Acer TravelMate 8100 - QUANTA ZF1 - SC",
+      "description": "",
+      "added": "2026-12-21T17:29:36Z",
+      "updated": "2026-12-21T17:29:36Z",
+      "release_id": 491584375,
+      "tag": "m-acer-travelmate-8100-quanta-zf1-sc-0dd670",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_8100_-_QUANTA_ZF1_-_SC.pdf",
+        "original_name": "Acer TravelMate 8100 - QUANTA ZF1 - SC.pdf",
+        "size": 2527478,
+        "sha256": "7c7f9899fca0277cc14a92461ba94f9c96d1c65d4c124e8e3358dfde2f66a0a0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-8100-quanta-zf1-sc-0dd670/Acer_TravelMate_8100_-_QUANTA_ZF1_-_SC.pdf",
+        "asset_id": 917042380
+      }
+    },
     {
       "id": "acer-travelmate-7740-7740z-13e360",
       "title": "Acer TravelMate 7740-7740Z",
