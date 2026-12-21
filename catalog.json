@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:55Z",
+  "updated": "2026-12-21T17:48:01Z",
   "models": [
+    {
+      "id": "quanta-zs8-db-led-rev-3a-a0e229",
+      "title": "Quanta ZS8 DB LED Rev 3A",
+      "description": "",
+      "added": "2026-12-21T17:47:58Z",
+      "updated": "2026-12-21T17:47:58Z",
+      "release_id": 491607947,
+      "tag": "m-quanta-zs8-db-led-rev-3a-a0e229",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZS8_DB_LED_Rev_3A.pdf",
+        "original_name": "Quanta ZS8 DB LED Rev 3A.pdf",
+        "size": 95550,
+        "sha256": "bf57423670fc3166cee5170f8add2be8a83cd9566d38ffe0f3a1af0856f98373",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zs8-db-led-rev-3a-a0e229/Quanta_ZS8_DB_LED_Rev_3A.pdf",
+        "asset_id": 917117903
+      }
+    },
     {
       "id": "quanta-zs8-db-el-rev-3a-f6f10a",
       "title": "Quanta ZS8 DB EL Rev 3A",
