@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:12Z",
+  "updated": "2026-12-21T17:28:19Z",
   "models": [
+    {
+      "id": "acer-swift-sf314-51-ca4db-x3-r20-2016071-e97053",
+      "title": "ACER SWIFT SF314-51 CA4DB(X3) R20 20160711 1200 (Skylake U)",
+      "description": "",
+      "added": "2026-12-21T17:28:15Z",
+      "updated": "2026-12-21T17:28:15Z",
+      "release_id": 491582376,
+      "tag": "m-acer-swift-sf314-51-ca4db-x3-r20-2016071-e97053",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SWIFT_SF314-51_CA4DB_X3_R20_20160711_1200_Skylake_U.pdf",
+        "original_name": "ACER SWIFT SF314-51 CA4DB(X3) R20 20160711 1200 (Skylake U).pdf",
+        "size": 1198912,
+        "sha256": "73d06bec8ea977e9995be0e64ddbe39b1751a617e74ce177799e4062ce89d56f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-sf314-51-ca4db-x3-r20-2016071-e97053/ACER_SWIFT_SF314-51_CA4DB_X3_R20_20160711_1200_Skylake_U.pdf",
+        "asset_id": 917036589
+      }
+    },
     {
       "id": "acer-swift-5-sf514-52t-n17w3-17809-1m-d9c772",
       "title": "ACER SWIFT 5 SF514-52T N17W3 17809-1M",
