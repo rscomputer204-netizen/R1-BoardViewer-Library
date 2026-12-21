@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:09:38Z",
+  "updated": "2026-12-21T20:09:45Z",
   "models": [
+    {
+      "id": "ms6710-10a-b6eacd",
+      "title": "MS6710-10A",
+      "description": "",
+      "added": "2026-12-21T20:09:42Z",
+      "updated": "2026-12-21T20:09:42Z",
+      "release_id": 491784457,
+      "tag": "m-ms6710-10a-b6eacd",
+      "board": null,
+      "pdf": {
+        "name": "MS6710-10A.pdf",
+        "original_name": "MS6710-10A.pdf",
+        "size": 575950,
+        "sha256": "137fd75d113e5b069d60443b334a9898cea14e8de45c11428207a7fecbbf573a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6710-10a-b6eacd/MS6710-10A.pdf",
+        "asset_id": 917670878
+      }
+    },
     {
       "id": "ms6710-10b-0710-1a9c96",
       "title": "ms6710 10b 0710",
