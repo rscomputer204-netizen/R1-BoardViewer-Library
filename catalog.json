@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:09Z",
+  "updated": "2026-12-21T17:33:14Z",
   "models": [
+    {
+      "id": "acer-aspire-5310-5710-compal-la-3771p-jd-5f7188",
+      "title": "Acer_Aspire_5310_5710_-_COMPAL_LA-3771P_JDW50_JDY70_-_REV_0.1",
+      "description": "",
+      "added": "2026-12-21T17:33:11Z",
+      "updated": "2026-12-21T17:33:11Z",
+      "release_id": 491589289,
+      "tag": "m-acer-aspire-5310-5710-compal-la-3771p-jd-5f7188",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5310_5710_-_COMPAL_LA-3771P_JDW50_JDY70_-_REV_0.1.pdf",
+        "original_name": "Acer_Aspire_5310_5710_-_COMPAL_LA-3771P_JDW50_JDY70_-_REV_0.1.pdf",
+        "size": 1345334,
+        "sha256": "4e427065b8eb94312c5b0dbb31ed9daa8638a2cd1f23ac09cbabde314d553a8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5310-5710-compal-la-3771p-jd-5f7188/Acer_Aspire_5310_5710_-_COMPAL_LA-3771P_JDW50_JDY70_-_REV_0.1.pdf",
+        "asset_id": 917058438
+      }
+    },
     {
       "id": "acer-aspire-5102-compal-la-3121p-7d26b9",
       "title": "Acer_Aspire_5102_COMPAL_LA-3121P",
