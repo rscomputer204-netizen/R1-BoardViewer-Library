@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:41Z",
+  "updated": "2026-12-21T17:31:48Z",
   "models": [
+    {
+      "id": "acer-aspire-4251-4551-emachines-d440-d64-17e612",
+      "title": "Acer_Aspire_4251_4551_eMachines_D440_D640_D640G_-_WISTRON_HM42-DN_JE40-DN_-_REV_-3",
+      "description": "",
+      "added": "2026-12-21T17:31:44Z",
+      "updated": "2026-12-21T17:31:44Z",
+      "release_id": 491587457,
+      "tag": "m-acer-aspire-4251-4551-emachines-d440-d64-17e612",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4251_4551_eMachines_D440_D640_D640G_-_WISTRON_HM42-DN_JE40-DN_-_REV_-3.pdf",
+        "original_name": "Acer_Aspire_4251_4551_eMachines_D440_D640_D640G_-_WISTRON_HM42-DN_JE40-DN_-_REV_-3.pdf",
+        "size": 1943228,
+        "sha256": "6c7590ef514193c1c9e52e1304f785740d1c0700ed5b6b645c135af2ba9e7aea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4251-4551-emachines-d440-d64-17e612/Acer_Aspire_4251_4551_eMachines_D440_D640_D640G_-_WISTRON_HM42-DN_JE40-DN_-_REV_-3.pdf",
+        "asset_id": 917051997
+      }
+    },
     {
       "id": "acer-aspire-4230-4530-quanta-z05-926191",
       "title": "Acer_Aspire_4230_4530_Quanta_Z05",
