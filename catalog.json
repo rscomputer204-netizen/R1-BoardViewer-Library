@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:54Z",
+  "updated": "2026-12-21T19:52:02Z",
   "models": [
+    {
+      "id": "hp-hdx16-50b676",
+      "title": "HP HDX16",
+      "description": "",
+      "added": "2026-12-21T19:51:58Z",
+      "updated": "2026-12-21T19:51:58Z",
+      "release_id": 491757403,
+      "tag": "m-hp-hdx16-50b676",
+      "board": null,
+      "pdf": {
+        "name": "HP_HDX16.pdf",
+        "original_name": "HP HDX16.pdf",
+        "size": 1047532,
+        "sha256": "eb64ef13b02431f46b5412ad45cfbbcdddd947ac06bcf26e6cbda872f2d4ae78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-hdx16-50b676/HP_HDX16.pdf",
+        "asset_id": 917604451
+      }
+    },
     {
       "id": "hp-g42-93f9fb",
       "title": "HP G42",
