@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:55Z",
+  "updated": "2026-12-21T20:20:02Z",
   "models": [
+    {
+      "id": "ms7082-100-0727-41ae52",
+      "title": "ms7082-100_0727",
+      "description": "",
+      "added": "2026-12-21T20:19:59Z",
+      "updated": "2026-12-21T20:19:59Z",
+      "release_id": 491803218,
+      "tag": "m-ms7082-100-0727-41ae52",
+      "board": null,
+      "pdf": {
+        "name": "ms7082-100_0727.pdf",
+        "original_name": "ms7082-100_0727.pdf",
+        "size": 785464,
+        "sha256": "41a2b0a929a2903025e9e07071c6b998cc99f2777086bc8e29eaa1f65c8bafc2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7082-100-0727-41ae52/ms7082-100_0727.pdf",
+        "asset_id": 917709491
+      }
+    },
     {
       "id": "ms7082-20a-0118-ad5be7",
       "title": "MS7082-20A-0118",
