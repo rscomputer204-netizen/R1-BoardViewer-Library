@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:59Z",
+  "updated": "2026-12-21T17:20:06Z",
   "models": [
+    {
+      "id": "acer-aspire-5930g-81f4b5",
+      "title": "Acer Aspire 5930G",
+      "description": "",
+      "added": "2026-12-21T17:20:01Z",
+      "updated": "2026-12-21T17:20:01Z",
+      "release_id": 491571744,
+      "tag": "m-acer-aspire-5930g-81f4b5",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5930G.pdf",
+        "original_name": "Acer Aspire 5930G.pdf",
+        "size": 2162569,
+        "sha256": "b4c0679415758988650c65f7648aea1c49dc9409b38f8cb69f20eddd657d17ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5930g-81f4b5/Acer_Aspire_5930G.pdf",
+        "asset_id": 917001118
+      }
+    },
     {
       "id": "acer-aspire-5750-5750g-gateway-nv57h-com-06a334",
       "title": "Acer Aspire 5750 5750G Gateway NV57H - Compal_LA-6901P",
