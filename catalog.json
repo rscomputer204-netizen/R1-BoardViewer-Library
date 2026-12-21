@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:47Z",
+  "updated": "2026-12-21T19:09:53Z",
   "models": [
+    {
+      "id": "asrock-a320m-hdv-rev-1-04-boardview-972a69",
+      "title": "ASRock_A320M-HDV_Rev_1.04_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:50Z",
+      "updated": "2026-12-21T19:09:50Z",
+      "release_id": 491705205,
+      "tag": "m-asrock-a320m-hdv-rev-1-04-boardview-972a69",
+      "board": {
+        "name": "ASRock_A320M-HDV_Rev_1.04_BoardView.fz",
+        "original_name": "ASRock_A320M-HDV_Rev_1.04_BoardView.fz",
+        "size": 369281,
+        "sha256": "6b208ffa07f81527911e8033e329a6ae371b50499cb43889bafc0e18dc97cb9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a320m-hdv-rev-1-04-boardview-972a69/ASRock_A320M-HDV_Rev_1.04_BoardView.fz",
+        "asset_id": 917445382
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a88m-itx-ac-r2-rev-2-00-70-mxb2p0-bf9328",
       "title": "ASRock_A88M-ITX-_AC_R2_Rev_2.00_70-MXB2P0-A01_BoardView",
