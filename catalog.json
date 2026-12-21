@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:59:35Z",
+  "updated": "2026-12-21T19:59:42Z",
   "models": [
+    {
+      "id": "6517-10a-16ae5c",
+      "title": "6517-10A",
+      "description": "",
+      "added": "2026-12-21T19:59:39Z",
+      "updated": "2026-12-21T19:59:39Z",
+      "release_id": 491768836,
+      "tag": "m-6517-10a-16ae5c",
+      "board": null,
+      "pdf": {
+        "name": "6517-10A.pdf",
+        "original_name": "6517-10A.PDF",
+        "size": 593118,
+        "sha256": "400d2d19876a9213d9ae7cfc38cd5a6798046f3624be37bdcb783fc6df88cfdd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6517-10a-16ae5c/6517-10A.pdf",
+        "asset_id": 917632793
+      }
+    },
     {
       "id": "6517-0b-57a8ef",
       "title": "6517-0b",
