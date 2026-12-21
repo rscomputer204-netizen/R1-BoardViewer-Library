@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:12:37Z",
+  "updated": "2026-12-21T20:12:45Z",
   "models": [
+    {
+      "id": "ms-6749-100-5c4624",
+      "title": "MS-6749 100",
+      "description": "",
+      "added": "2026-12-21T20:12:41Z",
+      "updated": "2026-12-21T20:12:41Z",
+      "release_id": 491789042,
+      "tag": "m-ms-6749-100-5c4624",
+      "board": null,
+      "pdf": {
+        "name": "MS-6749_100.pdf",
+        "original_name": "MS-6749 100.pdf",
+        "size": 1009208,
+        "sha256": "5e21d92886673a85f850f3e89d9b5c8da47ad4252b4ebb98fe2b08c3606e89d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6749-100-5c4624/MS-6749_100.pdf",
+        "asset_id": 917681606
+      }
+    },
     {
       "id": "ms6739-100-1216-9f7251",
       "title": "MS6739-100-1216",
