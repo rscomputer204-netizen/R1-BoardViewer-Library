@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:19Z",
+  "updated": "2026-12-21T17:16:25Z",
   "models": [
+    {
+      "id": "acer-9520-6500-e9cc35",
+      "title": "ACER 9520-6500",
+      "description": "",
+      "added": "2026-12-21T17:16:21Z",
+      "updated": "2026-12-21T17:16:21Z",
+      "release_id": 491567257,
+      "tag": "m-acer-9520-6500-e9cc35",
+      "board": null,
+      "pdf": {
+        "name": "ACER_9520-6500.pdf",
+        "original_name": "ACER 9520-6500.pdf",
+        "size": 948842,
+        "sha256": "f59549fe2485de8c1de3208f850b223dadfebd0327697bce3c7c45e80c91df57",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-9520-6500-e9cc35/ACER_9520-6500.pdf",
+        "asset_id": 916985349
+      }
+    },
     {
       "id": "acer-7750-7750g-compal-la-6911p-r0-3-458f4f",
       "title": "Acer 7750_7750G Compal LA-6911P r0.3",
