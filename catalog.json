@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:28Z",
+  "updated": "2026-12-21T17:30:39Z",
   "models": [
+    {
+      "id": "acer-as-7100-myall-a3b5e9",
+      "title": "ACER_AS_7100_MYALL",
+      "description": "",
+      "added": "2026-12-21T17:30:31Z",
+      "updated": "2026-12-21T17:30:31Z",
+      "release_id": 491585652,
+      "tag": "m-acer-as-7100-myall-a3b5e9",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS_7100_MYALL.pdf",
+        "original_name": "ACER_AS_7100_MYALL.pdf",
+        "size": 2063935,
+        "sha256": "216ae31b61a9339571ba7753eaf6f57d4dc80bdb9557b3647e04af38a0a301fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as-7100-myall-a3b5e9/ACER_AS_7100_MYALL.pdf",
+        "asset_id": 917046590
+      }
+    },
     {
       "id": "acer-as-7520-7220-5520-5220-la-3581-ebbe75",
       "title": "ACER_AS 7520_7220_5520_5220_LA-3581",
