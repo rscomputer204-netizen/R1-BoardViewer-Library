@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:31Z",
+  "updated": "2026-12-21T17:19:36Z",
   "models": [
+    {
+      "id": "acer-aspire-5670-rev-1a-881f66",
+      "title": "Acer Aspire 5670 rev. 1a",
+      "description": "",
+      "added": "2026-12-21T17:19:33Z",
+      "updated": "2026-12-21T17:19:33Z",
+      "release_id": 491571217,
+      "tag": "m-acer-aspire-5670-rev-1a-881f66",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5670_rev._1a.pdf",
+        "original_name": "Acer Aspire 5670 rev. 1a.pdf",
+        "size": 1081351,
+        "sha256": "a8ed70035789b0f0a44a00a63941e8613276a5a52d6fa33e6b2065977f317dd2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5670-rev-1a-881f66/Acer_Aspire_5670_rev._1a.pdf",
+        "asset_id": 916999460
+      }
+    },
     {
       "id": "acer-aspire-5670-quanta-zb1-sc-eb07b9",
       "title": "Acer Aspire 5670 - QUANTA ZB1 - SC",
