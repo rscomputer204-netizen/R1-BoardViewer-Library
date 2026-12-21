@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:47Z",
+  "updated": "2026-12-21T17:49:52Z",
   "models": [
+    {
+      "id": "wistron-jv50-pu-usb-bd-277070",
+      "title": "WISTRON JV50-PU - USB BD",
+      "description": "",
+      "added": "2026-12-21T17:49:50Z",
+      "updated": "2026-12-21T17:49:50Z",
+      "release_id": 491610128,
+      "tag": "m-wistron-jv50-pu-usb-bd-277070",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_JV50-PU_-_USB_BD.pdf",
+        "original_name": "WISTRON JV50-PU - USB BD.pdf",
+        "size": 17242,
+        "sha256": "a693049e5a498ba72547508b54fd8ef8a5d25c57063be1587d27f96fa14f8fe8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-jv50-pu-usb-bd-277070/WISTRON_JV50-PU_-_USB_BD.pdf",
+        "asset_id": 917126584
+      }
+    },
     {
       "id": "wistron-jv50-pu-rev-sb-4b051f",
       "title": "WISTRON JV50-PU - REV SB",
