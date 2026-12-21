@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:56Z",
+  "updated": "2026-12-21T19:14:02Z",
   "models": [
+    {
+      "id": "asrock-g31m-s-r2-boardview-8a1def",
+      "title": "ASRock_G31M-S_R2_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:13:59Z",
+      "updated": "2026-12-21T19:13:59Z",
+      "release_id": 491710170,
+      "tag": "m-asrock-g31m-s-r2-boardview-8a1def",
+      "board": {
+        "name": "ASRock_G31M-S_R2_BoardView.fz",
+        "original_name": "ASRock_G31M-S_R2_BoardView.fz",
+        "size": 259393,
+        "sha256": "41ca45764d3b7231d07946b4b7d32ad02670b6e445124af2025c5bd7d164b8f9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-g31m-s-r2-boardview-8a1def/ASRock_G31M-S_R2_BoardView.fz",
+        "asset_id": 917461930
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-g31m-gs-r2-boardview-f09598",
       "title": "ASRock_G31M-GS_R2_BoardView",
