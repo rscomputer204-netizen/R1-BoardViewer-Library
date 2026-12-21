@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:41Z",
+  "updated": "2026-12-21T20:19:48Z",
   "models": [
+    {
+      "id": "ms7082-3-0rohs-b40828",
+      "title": "MS7082-3.0Rohs",
+      "description": "",
+      "added": "2026-12-21T20:19:45Z",
+      "updated": "2026-12-21T20:19:45Z",
+      "release_id": 491802968,
+      "tag": "m-ms7082-3-0rohs-b40828",
+      "board": null,
+      "pdf": {
+        "name": "MS7082-3.0Rohs.pdf",
+        "original_name": "MS7082-3.0Rohs.pdf",
+        "size": 935104,
+        "sha256": "ce5bb6ebc35240f022792cc3cfd570a8f2345a433f497e52bb4928ad61cf3544",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7082-3-0rohs-b40828/MS7082-3.0Rohs.pdf",
+        "asset_id": 917708556
+      }
+    },
     {
       "id": "ms7082-2a1-0608-4bb297",
       "title": "ms7082-2a1-0608",
