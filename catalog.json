@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:27Z",
+  "updated": "2026-12-21T17:19:31Z",
   "models": [
+    {
+      "id": "acer-aspire-5670-quanta-zb1-sc-eb07b9",
+      "title": "Acer Aspire 5670 - QUANTA ZB1 - SC",
+      "description": "",
+      "added": "2026-12-21T17:19:28Z",
+      "updated": "2026-12-21T17:19:28Z",
+      "release_id": 491571079,
+      "tag": "m-acer-aspire-5670-quanta-zb1-sc-eb07b9",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5670_-_QUANTA_ZB1_-_SC.pdf",
+        "original_name": "Acer Aspire 5670 - QUANTA ZB1 - SC.pdf",
+        "size": 1930984,
+        "sha256": "2fd322cd47a36641ae1a0c615c13681c833ebd1a33c2b481cff94f599b6ad355",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5670-quanta-zb1-sc-eb07b9/Acer_Aspire_5670_-_QUANTA_ZB1_-_SC.pdf",
+        "asset_id": 916998947
+      }
+    },
     {
       "id": "acer-aspire-5630-compal-la-2921p-rev-4-0-c84e75",
       "title": "acer aspire 5630 - compal la-2921p - rev 4.0",
