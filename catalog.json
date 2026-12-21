@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:03Z",
+  "updated": "2026-12-21T17:33:09Z",
   "models": [
+    {
+      "id": "acer-aspire-5102-compal-la-3121p-7d26b9",
+      "title": "Acer_Aspire_5102_COMPAL_LA-3121P",
+      "description": "",
+      "added": "2026-12-21T17:33:05Z",
+      "updated": "2026-12-21T17:33:05Z",
+      "release_id": 491589172,
+      "tag": "m-acer-aspire-5102-compal-la-3121p-7d26b9",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5102_COMPAL_LA-3121P.pdf",
+        "original_name": "Acer_Aspire_5102_COMPAL_LA-3121P.pdf",
+        "size": 1030814,
+        "sha256": "1db8318958f2ad82defc84ed63a6e7b8b03962630fbdfd063a98cbc4d33c71ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5102-compal-la-3121p-7d26b9/Acer_Aspire_5102_COMPAL_LA-3121P.pdf",
+        "asset_id": 917058059
+      }
+    },
     {
       "id": "acer-aspire-4935-compal-la-4492p-kal90-k-fbea20",
       "title": "Acer_Aspire_4935_COMPAL_LA-4492P_-_KAL90_KALH0",
