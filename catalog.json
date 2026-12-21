@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:11Z",
+  "updated": "2026-12-21T17:35:18Z",
   "models": [
+    {
+      "id": "acer-ferrari5000-19d647",
+      "title": "acer_ferrari5000",
+      "description": "",
+      "added": "2026-12-21T17:35:14Z",
+      "updated": "2026-12-21T17:35:14Z",
+      "release_id": 491591942,
+      "tag": "m-acer-ferrari5000-19d647",
+      "board": null,
+      "pdf": {
+        "name": "acer_ferrari5000.pdf",
+        "original_name": "acer_ferrari5000.pdf",
+        "size": 1662379,
+        "sha256": "8c52a03cff4bafe5d042c31abcb1b5be25df5aaa7e3b6c121b05b8069b9794c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-ferrari5000-19d647/acer_ferrari5000.pdf",
+        "asset_id": 917066741
+      }
+    },
     {
       "id": "acer-extensa-5220-5620-5620z-3d1d4c",
       "title": "Acer_Extensa_5220_5620_5620Z",
