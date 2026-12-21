@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T15:52:54Z",
+  "updated": "2026-12-21T17:13:38Z",
   "models": [
+    {
+      "id": "hp-15-quanta-0p5h-da0p5hmb8e0-reve-f2c22e",
+      "title": "HP 15 Quanta 0P5H DA0P5HMB8E0 RevE",
+      "description": "",
+      "added": "2026-12-21T17:13:36Z",
+      "updated": "2026-12-21T17:13:36Z",
+      "release_id": 491563779,
+      "tag": "m-hp-15-quanta-0p5h-da0p5hmb8e0-reve-f2c22e",
+      "board": {
+        "name": "HP_15_Quanta_0P5H_DA0P5HMB8E0_RevE.cad",
+        "original_name": "HP 15 Quanta 0P5H DA0P5HMB8E0 RevE.CAD",
+        "size": 1941134,
+        "sha256": "df424718e99b7100dd9dd6aac827d4ffd04340f005ce27b2ba1129bf607a472d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-quanta-0p5h-da0p5hmb8e0-reve-f2c22e/HP_15_Quanta_0P5H_DA0P5HMB8E0_RevE.cad",
+        "asset_id": 916973423
+      },
+      "pdf": null
+    },
     {
       "id": "hp-15-quanta-0p5h-da0p5hmb8e0-schematic-a05c50",
       "title": "HP 15 Quanta 0P5H DA0P5HMB8E0 Schematic",
