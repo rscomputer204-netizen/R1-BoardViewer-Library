@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:56Z",
+  "updated": "2026-12-21T17:44:02Z",
   "models": [
+    {
+      "id": "quanta-ui2h-rev-1b-acer-aspire-z1-621g-a-08dc06",
+      "title": "QUANTA UI2H REV 1B (ACER ASPIRE Z1-621G AIO)",
+      "description": "",
+      "added": "2026-12-21T17:43:59Z",
+      "updated": "2026-12-21T17:43:59Z",
+      "release_id": 491603208,
+      "tag": "m-quanta-ui2h-rev-1b-acer-aspire-z1-621g-a-08dc06",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_UI2H_REV_1B_ACER_ASPIRE_Z1-621G_AIO.pdf",
+        "original_name": "QUANTA UI2H REV 1B (ACER ASPIRE Z1-621G AIO).pdf",
+        "size": 822087,
+        "sha256": "8c242ad5da53725bfd908c18f43710fc2d6af59c7c0bd60d818c28471dd881c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ui2h-rev-1b-acer-aspire-z1-621g-a-08dc06/QUANTA_UI2H_REV_1B_ACER_ASPIRE_Z1-621G_AIO.pdf",
+        "asset_id": 917102241
+      }
+    },
     {
       "id": "quanta-gm6c-760392",
       "title": "QUANTA GM6C",
