@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:02Z",
+  "updated": "2026-12-21T19:52:09Z",
   "models": [
+    {
+      "id": "hp-probook-4321-a020cc",
+      "title": "HP ProBook 4321",
+      "description": "",
+      "added": "2026-12-21T19:52:05Z",
+      "updated": "2026-12-21T19:52:05Z",
+      "release_id": 491757603,
+      "tag": "m-hp-probook-4321-a020cc",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4321.pdf",
+        "original_name": "HP ProBook 4321.pdf",
+        "size": 902711,
+        "sha256": "68c0dae14b9cb06eba22321a0b88133b37326a00bdab8e2560b04f2e181f4023",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4321-a020cc/HP_ProBook_4321.pdf",
+        "asset_id": 917604899
+      }
+    },
     {
       "id": "hp-hdx16-50b676",
       "title": "HP HDX16",
