@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:27Z",
+  "updated": "2026-12-21T17:15:32Z",
   "models": [
+    {
+      "id": "acer-370-sc-534c6c",
+      "title": "Acer 370 - SC",
+      "description": "",
+      "added": "2026-12-21T17:15:29Z",
+      "updated": "2026-12-21T17:15:29Z",
+      "release_id": 491566164,
+      "tag": "m-acer-370-sc-534c6c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_370_-_SC.pdf",
+        "original_name": "Acer 370 - SC.pdf",
+        "size": 478366,
+        "sha256": "92d4e1dfa2ffc94980e4923b82742d25c51cd30f6996123d14d01469aa96eb67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-370-sc-534c6c/Acer_370_-_SC.pdf",
+        "asset_id": 916981710
+      }
+    },
     {
       "id": "acer-wistron-columbia-sc-sa-fcb8fd",
       "title": "Acer - WISTRON Columbia - SC - SA",
