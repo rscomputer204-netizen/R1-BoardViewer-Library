@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:43Z",
+  "updated": "2026-12-21T17:38:49Z",
   "models": [
+    {
+      "id": "compal-la-c371p-acer-aspire-e5-432-c796c5",
+      "title": "COMPAL LA-C371P (ACER ASPIRE E5-432)",
+      "description": "",
+      "added": "2026-12-21T17:38:45Z",
+      "updated": "2026-12-21T17:38:45Z",
+      "release_id": 491596761,
+      "tag": "m-compal-la-c371p-acer-aspire-e5-432-c796c5",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-C371P_ACER_ASPIRE_E5-432.pdf",
+        "original_name": "COMPAL LA-C371P (ACER ASPIRE E5-432).pdf",
+        "size": 2479825,
+        "sha256": "13fa799c93aea197b6d9b686eb23f04f17260372c4bea498f2b73eef01f049ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c371p-acer-aspire-e5-432-c796c5/COMPAL_LA-C371P_ACER_ASPIRE_E5-432.pdf",
+        "asset_id": 917080957
+      }
+    },
     {
       "id": "compal-la-c341p-a4wab-r10-acer-e5-473-981757",
       "title": "COMPAL LA-C341P A4WAB R10 (ACER E5-473)",
