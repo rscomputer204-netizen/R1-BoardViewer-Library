@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:26Z",
+  "updated": "2026-12-21T17:20:32Z",
   "models": [
+    {
+      "id": "acer-aspire-7730-quanta-zy2-zy6-6b69e2",
+      "title": "Acer Aspire 7730 - QUANTA ZY2 & ZY6",
+      "description": "",
+      "added": "2026-12-21T17:20:28Z",
+      "updated": "2026-12-21T17:20:28Z",
+      "release_id": 491572335,
+      "tag": "m-acer-aspire-7730-quanta-zy2-zy6-6b69e2",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_7730_-_QUANTA_ZY2_ZY6.pdf",
+        "original_name": "Acer Aspire 7730 - QUANTA ZY2 & ZY6.pdf",
+        "size": 1598592,
+        "sha256": "b5e4241b4387d86a6fc71222a6eb5f530f79308e494ea8378d7c03f2fc7e0ec1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7730-quanta-zy2-zy6-6b69e2/Acer_Aspire_7730_-_QUANTA_ZY2_ZY6.pdf",
+        "asset_id": 917003026
+      }
+    },
     {
       "id": "acer-aspire-7551-4c10ea",
       "title": "ACER Aspire 7551",
