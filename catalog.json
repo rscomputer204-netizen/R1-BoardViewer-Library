@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:15Z",
+  "updated": "2026-12-21T17:37:21Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-521-compal-la-b232p-66b02e",
+      "title": "Acer-Aspire-E5-521-Compal-LA-B232P",
+      "description": "",
+      "added": "2026-12-21T17:37:18Z",
+      "updated": "2026-12-21T17:37:18Z",
+      "release_id": 491594702,
+      "tag": "m-acer-aspire-e5-521-compal-la-b232p-66b02e",
+      "board": null,
+      "pdf": {
+        "name": "Acer-Aspire-E5-521-Compal-LA-B232P.pdf",
+        "original_name": "Acer-Aspire-E5-521-Compal-LA-B232P.pdf",
+        "size": 1035049,
+        "sha256": "1def599e05d3b36df69ed2f6d6f53263910dd09164862124ac6b83aaf6470a06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-521-compal-la-b232p-66b02e/Acer-Aspire-E5-521-Compal-LA-B232P.pdf",
+        "asset_id": 917075186
+      }
+    },
     {
       "id": "acer-aspire-9800-9810-9920-cheela-rev-00-1b8823",
       "title": "Acer-Aspire-9800-9810-9920 Cheela Rev.000",
