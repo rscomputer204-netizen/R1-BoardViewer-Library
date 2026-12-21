@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:15Z",
+  "updated": "2026-12-21T19:48:21Z",
   "models": [
+    {
+      "id": "hp-compaq-2710p-1642ad",
+      "title": "HP Compaq 2710P",
+      "description": "",
+      "added": "2026-12-21T19:48:18Z",
+      "updated": "2026-12-21T19:48:18Z",
+      "release_id": 491750557,
+      "tag": "m-hp-compaq-2710p-1642ad",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_2710P.pdf",
+        "original_name": "HP Compaq 2710P.pdf",
+        "size": 1861997,
+        "sha256": "2c9888178a1bbecca1e066906b397ce41aff55357e0f9b20c3647f1ba2c43ae1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2710p-1642ad/HP_Compaq_2710P.pdf",
+        "asset_id": 917590496
+      }
+    },
     {
       "id": "hp-6910p-la3261p-rev1a-uma-0328-2fc6b7",
       "title": "HP 6910P - LA3261P_REV1A_UMA_0328",
