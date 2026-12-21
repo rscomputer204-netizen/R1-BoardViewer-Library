@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:41Z",
+  "updated": "2026-12-21T19:57:00Z",
   "models": [
+    {
+      "id": "6508-00c-fb97a8",
+      "title": "6508-00c",
+      "description": "",
+      "added": "2026-12-21T19:56:57Z",
+      "updated": "2026-12-21T19:56:57Z",
+      "release_id": 491765319,
+      "tag": "m-6508-00c-fb97a8",
+      "board": null,
+      "pdf": {
+        "name": "6508-00c.pdf",
+        "original_name": "6508-00c.pdf",
+        "size": 848778,
+        "sha256": "78186a7cb9cc7145fca22c74fd400409f254280b64fe20744b84a168f1b0a02b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6508-00c-fb97a8/6508-00c.pdf",
+        "asset_id": 917622886
+      }
+    },
     {
       "id": "hp-tx1000-5ece28",
       "title": "HP_TX1000",
