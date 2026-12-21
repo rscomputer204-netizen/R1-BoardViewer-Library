@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:11:39Z",
+  "updated": "2026-12-21T20:11:46Z",
   "models": [
+    {
+      "id": "ms-6725d2-0a-opt-l-79d3a0",
+      "title": "ms-6725d2_0a_opt_l",
+      "description": "",
+      "added": "2026-12-21T20:11:43Z",
+      "updated": "2026-12-21T20:11:43Z",
+      "release_id": 491787294,
+      "tag": "m-ms-6725d2-0a-opt-l-79d3a0",
+      "board": null,
+      "pdf": {
+        "name": "ms-6725d2_0a_opt_l.pdf",
+        "original_name": "ms-6725d2_0a_opt_l.pdf",
+        "size": 647281,
+        "sha256": "1484faf630c05c77d8998e5e91147bfc1ebcbdb105a29d5f22e87ee7f5fc96c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6725d2-0a-opt-l-79d3a0/ms-6725d2_0a_opt_l.pdf",
+        "asset_id": 917678189
+      }
+    },
     {
       "id": "ms-6725d2-0a-28oct02-b5dcd9",
       "title": "ms-6725d2_0a_28oct02",
