@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:20Z",
+  "updated": "2026-12-21T17:34:26Z",
   "models": [
+    {
+      "id": "acer-aspire-7740g-wistron-jv70-cp-rev-1-154151",
+      "title": "Acer_Aspire_7740G_-_WISTRON_JV70-CP_-_REV_-1",
+      "description": "",
+      "added": "2026-12-21T17:34:23Z",
+      "updated": "2026-12-21T17:34:23Z",
+      "release_id": 491590837,
+      "tag": "m-acer-aspire-7740g-wistron-jv70-cp-rev-1-154151",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_7740G_-_WISTRON_JV70-CP_-_REV_-1.pdf",
+        "original_name": "Acer_Aspire_7740G_-_WISTRON_JV70-CP_-_REV_-1.pdf",
+        "size": 1857956,
+        "sha256": "6d2fbdc2426426b2ac1dacf1ff697f2e8bc1268f5f0d4f6d44fa21e66449a4cb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7740g-wistron-jv70-cp-rev-1-154151/Acer_Aspire_7740G_-_WISTRON_JV70-CP_-_REV_-1.pdf",
+        "asset_id": 917063523
+      }
+    },
     {
       "id": "acer-aspire-6930-6930g-6930z-6930zg-quan-7a2467",
       "title": "Acer_Aspire_6930_6930G_6930Z_6930ZG_-_QUANTA_ZK2_-_REV_3B_-_27JUN2008",
