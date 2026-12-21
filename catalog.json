@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:08Z",
+  "updated": "2026-12-21T17:32:15Z",
   "models": [
+    {
+      "id": "acer-aspire-4720z-quanta-zo1-6efd9c",
+      "title": "Acer_Aspire_4720Z_QUANTA_ZO1",
+      "description": "",
+      "added": "2026-12-21T17:32:12Z",
+      "updated": "2026-12-21T17:32:12Z",
+      "release_id": 491587990,
+      "tag": "m-acer-aspire-4720z-quanta-zo1-6efd9c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4720Z_QUANTA_ZO1.pdf",
+        "original_name": "Acer_Aspire_4720Z_QUANTA_ZO1.pdf",
+        "size": 892889,
+        "sha256": "0bf0665bf4eab31b7c17face5a757c5b41a596e71d2e378eb41c493488fffb12",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4720z-quanta-zo1-6efd9c/Acer_Aspire_4720Z_QUANTA_ZO1.pdf",
+        "asset_id": 917054134
+      }
+    },
     {
       "id": "acer-aspire-4535-la-4921p-kblg0-nblg0-re-c46ca6",
       "title": "Acer_Aspire_4535_-_LA-4921P_KBLG0_NBLG0_-_REV_1.0",
