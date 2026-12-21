@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:59Z",
+  "updated": "2026-12-21T17:18:04Z",
   "models": [
+    {
+      "id": "acer-aspire-4252-4552-4552g-44b9b7",
+      "title": "Acer Aspire 4252-4552-4552G",
+      "description": "",
+      "added": "2026-12-21T17:18:01Z",
+      "updated": "2026-12-21T17:18:01Z",
+      "release_id": 491569277,
+      "tag": "m-acer-aspire-4252-4552-4552g-44b9b7",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4252-4552-4552G.pdf",
+        "original_name": "Acer Aspire 4252-4552-4552G.pdf",
+        "size": 915946,
+        "sha256": "af0dcd74d775198c1b83f2644a7b2f14d612f1c3916d6204a46a873f59354622",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4252-4552-4552g-44b9b7/Acer_Aspire_4252-4552-4552G.pdf",
+        "asset_id": 916992771
+      }
+    },
     {
       "id": "acer-aspire-4251-4551-emachines-d440-d64-6610fc",
       "title": "Acer Aspire 4251_4551-eMachines D440_D640",
