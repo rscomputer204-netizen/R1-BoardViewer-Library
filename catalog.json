@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:35Z",
+  "updated": "2026-12-21T17:40:41Z",
   "models": [
+    {
+      "id": "kav60-la-5141p-48da8a",
+      "title": "kav60 la-5141p",
+      "description": "",
+      "added": "2026-12-21T17:40:38Z",
+      "updated": "2026-12-21T17:40:38Z",
+      "release_id": 491599182,
+      "tag": "m-kav60-la-5141p-48da8a",
+      "board": null,
+      "pdf": {
+        "name": "kav60_la-5141p.pdf",
+        "original_name": "kav60 la-5141p.pdf",
+        "size": 873932,
+        "sha256": "21f14779fd209b786fba3e7ed7649dcefb1077a87db401c47198e90eac6f2da5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-kav60-la-5141p-48da8a/kav60_la-5141p.pdf",
+        "asset_id": 917088536
+      }
+    },
     {
       "id": "jv50-pu-sb-1219-020295",
       "title": "JV50-PU_SB_1219",
