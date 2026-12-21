@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:46Z",
+  "updated": "2026-12-21T17:34:52Z",
   "models": [
+    {
+      "id": "acer-e5-574-quanta-zrw-f1ed64",
+      "title": "Acer_E5-574_Quanta_ZRW",
+      "description": "",
+      "added": "2026-12-21T17:34:49Z",
+      "updated": "2026-12-21T17:34:49Z",
+      "release_id": 491591444,
+      "tag": "m-acer-e5-574-quanta-zrw-f1ed64",
+      "board": null,
+      "pdf": {
+        "name": "Acer_E5-574_Quanta_ZRW.pdf",
+        "original_name": "Acer_E5-574_Quanta_ZRW.pdf",
+        "size": 2909476,
+        "sha256": "29d5b0b9b8e7c4cb877655ea23c70c8c125d409674522f2db995455454dd238c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-574-quanta-zrw-f1ed64/Acer_E5-574_Quanta_ZRW.pdf",
+        "asset_id": 917065191
+      }
+    },
     {
       "id": "acer-cnote-2-r31-48d62b",
       "title": "ACER_Cnote-2 R31",
