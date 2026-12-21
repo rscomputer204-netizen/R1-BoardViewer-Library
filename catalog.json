@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:03Z",
+  "updated": "2026-12-21T19:47:10Z",
   "models": [
+    {
+      "id": "hp-15-j-15cru-6050a2548201-mb-a01-a70fe5",
+      "title": "HP 15-J 15CRU 6050A2548201-MB-A01",
+      "description": "",
+      "added": "2026-12-21T19:47:07Z",
+      "updated": "2026-12-21T19:47:07Z",
+      "release_id": 491748707,
+      "tag": "m-hp-15-j-15cru-6050a2548201-mb-a01-a70fe5",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-J_15CRU_6050A2548201-MB-A01.pdf",
+        "original_name": "HP 15-J 15CRU 6050A2548201-MB-A01.pdf",
+        "size": 1188347,
+        "sha256": "1d846e845c343e0c4d31be04489493111ed636d7ea648f0901a822c6c191abf0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-j-15cru-6050a2548201-mb-a01-a70fe5/HP_15-J_15CRU_6050A2548201-MB-A01.pdf",
+        "asset_id": 917586125
+      }
+    },
     {
       "id": "hp-15-ay-series-bdl50-la-d704p-f8cc0b",
       "title": "HP 15-AY SERIES BDL50 LA-D704P",
