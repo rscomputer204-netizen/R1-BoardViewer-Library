@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:22Z",
+  "updated": "2026-12-21T17:36:30Z",
   "models": [
+    {
+      "id": "acer1670-bfe414",
+      "title": "acer1670",
+      "description": "",
+      "added": "2026-12-21T17:36:26Z",
+      "updated": "2026-12-21T17:36:26Z",
+      "release_id": 491593516,
+      "tag": "m-acer1670-bfe414",
+      "board": null,
+      "pdf": {
+        "name": "acer1670.pdf",
+        "original_name": "acer1670.pdf",
+        "size": 1285124,
+        "sha256": "900bbcd538d314ddd5a3fd7fe2f60cf5b863199331a7aa1c6759c9d0598f685d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer1670-bfe414/acer1670.pdf",
+        "asset_id": 917072018
+      }
+    },
     {
       "id": "acer-zl2-2cbcab",
       "title": "ACER_ZL2",
