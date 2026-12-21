@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:57Z",
+  "updated": "2026-12-21T19:46:04Z",
   "models": [
+    {
+      "id": "compal-zpl40-zpl50-zpl70-la-b181p-hp-pro-d02bf8",
+      "title": "COMPAL ZPL40-ZPL50-ZPL70 LA-B181P (HP ProBook 450 G2)",
+      "description": "",
+      "added": "2026-12-21T19:46:00Z",
+      "updated": "2026-12-21T19:46:00Z",
+      "release_id": 491747427,
+      "tag": "m-compal-zpl40-zpl50-zpl70-la-b181p-hp-pro-d02bf8",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_ZPL40-ZPL50-ZPL70_LA-B181P_HP_ProBook_450_G2.pdf",
+        "original_name": "COMPAL ZPL40-ZPL50-ZPL70 LA-B181P (HP ProBook 450 G2).pdf",
+        "size": 950298,
+        "sha256": "25f280f913523fcd5c28c8f850aff2739e87f345c0b685f4bb6e438c206830c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-zpl40-zpl50-zpl70-la-b181p-hp-pro-d02bf8/COMPAL_ZPL40-ZPL50-ZPL70_LA-B181P_HP_ProBook_450_G2.pdf",
+        "asset_id": 917581781
+      }
+    },
     {
       "id": "ax2-7-r1a-1224-pv-park-lp-hp-g62-79692f",
       "title": "AX2 7 R1A 1224_PV_PARK_LP HP G62",
