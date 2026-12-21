@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:41Z",
+  "updated": "2026-12-21T17:15:45Z",
   "models": [
+    {
+      "id": "acer-4736-kalg0-la-4493p-08baf0",
+      "title": "ACER 4736 KALG0 LA-4493P",
+      "description": "",
+      "added": "2026-12-21T17:15:43Z",
+      "updated": "2026-12-21T17:15:43Z",
+      "release_id": 491566442,
+      "tag": "m-acer-4736-kalg0-la-4493p-08baf0",
+      "board": null,
+      "pdf": {
+        "name": "ACER_4736_KALG0_LA-4493P.pdf",
+        "original_name": "ACER 4736 KALG0 LA-4493P.pdf",
+        "size": 2942895,
+        "sha256": "a123e917ecf8d48f5da8b1eaece1e8dae06e20444f57950d73668e8c8cd8af90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4736-kalg0-la-4493p-08baf0/ACER_4736_KALG0_LA-4493P.pdf",
+        "asset_id": 916982652
+      }
+    },
     {
       "id": "acer-4330-compal-la-4421p-0808-3b81b3",
       "title": "Acer 4330 Compal LA-4421P_0808",
