@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:07Z",
+  "updated": "2026-12-21T19:48:15Z",
   "models": [
+    {
+      "id": "hp-6910p-la3261p-rev1a-uma-0328-2fc6b7",
+      "title": "HP 6910P - LA3261P_REV1A_UMA_0328",
+      "description": "",
+      "added": "2026-12-21T19:48:12Z",
+      "updated": "2026-12-21T19:48:12Z",
+      "release_id": 491750328,
+      "tag": "m-hp-6910p-la3261p-rev1a-uma-0328-2fc6b7",
+      "board": null,
+      "pdf": {
+        "name": "HP_6910P_-_LA3261P_REV1A_UMA_0328.pdf",
+        "original_name": "HP 6910P - LA3261P_REV1A_UMA_0328.pdf",
+        "size": 1484813,
+        "sha256": "2623022c6641cc4aa3577c46bc376b7b9fe3756ac5c26794b011e914dd99eefc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-6910p-la3261p-rev1a-uma-0328-2fc6b7/HP_6910P_-_LA3261P_REV1A_UMA_0328.pdf",
+        "asset_id": 917590038
+      }
+    },
     {
       "id": "hp-5220m-qd-sx1a-e3c-0323-35bff3",
       "title": "HP 5220M qd-SX1A_E3C_0323",
