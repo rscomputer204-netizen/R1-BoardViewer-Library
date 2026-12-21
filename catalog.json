@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:55Z",
+  "updated": "2026-12-21T17:47:03Z",
   "models": [
+    {
+      "id": "quanta-zqx-rev-1b-acer-aspire-r3-471t-7f5131",
+      "title": "QUANTA ZQX REV 1B (ACER ASPIRE R3-471T )",
+      "description": "",
+      "added": "2026-12-21T17:46:58Z",
+      "updated": "2026-12-21T17:46:58Z",
+      "release_id": 491606601,
+      "tag": "m-quanta-zqx-rev-1b-acer-aspire-r3-471t-7f5131",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQX_REV_1B_ACER_ASPIRE_R3-471T.pdf",
+        "original_name": "QUANTA ZQX REV 1B (ACER ASPIRE R3-471T ).pdf",
+        "size": 1508402,
+        "sha256": "cdafbc6d636b6e254ac2eda9ea5ebe9f14d680b4546eb23b5a4d7d0d85f29c9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqx-rev-1b-acer-aspire-r3-471t-7f5131/QUANTA_ZQX_REV_1B_ACER_ASPIRE_R3-471T.pdf",
+        "asset_id": 917113699
+      }
+    },
     {
       "id": "quanta-zqs-rev-c-daozqsmb8e0-acer-v3-471-12152d",
       "title": "QUANTA ZQS REV C DAOZQSMB8E0 (ACER V3-471G)",
