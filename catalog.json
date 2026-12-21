@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:57:17Z",
+  "updated": "2026-12-21T19:57:25Z",
   "models": [
+    {
+      "id": "6508-00b-f6385f",
+      "title": "6508-00b",
+      "description": "",
+      "added": "2026-12-21T19:57:21Z",
+      "updated": "2026-12-21T19:57:21Z",
+      "release_id": 491765916,
+      "tag": "m-6508-00b-f6385f",
+      "board": null,
+      "pdf": {
+        "name": "6508-00b.pdf",
+        "original_name": "6508-00b.pdf",
+        "size": 848399,
+        "sha256": "e50f2f1125ea846ef58f1df1cc91dc11ba771014cee98ae881c92c812b3106c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6508-00b-f6385f/6508-00b.pdf",
+        "asset_id": 917624199
+      }
+    },
     {
       "id": "6508-00a-35d08e",
       "title": "6508-00a",
