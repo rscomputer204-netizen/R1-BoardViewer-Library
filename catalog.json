@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:19Z",
+  "updated": "2026-12-21T17:44:24Z",
   "models": [
+    {
+      "id": "quanta-z8g-da0z8gmb8d0-rev-1a-acer-a315-e9d414",
+      "title": "QUANTA Z8G DA0Z8GMB8D0 REV 1A (ACER A315)",
+      "description": "",
+      "added": "2026-12-21T17:44:21Z",
+      "updated": "2026-12-21T17:44:21Z",
+      "release_id": 491603622,
+      "tag": "m-quanta-z8g-da0z8gmb8d0-rev-1a-acer-a315-e9d414",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Z8G_DA0Z8GMB8D0_REV_1A_ACER_A315.pdf",
+        "original_name": "QUANTA Z8G DA0Z8GMB8D0 REV 1A (ACER A315).pdf",
+        "size": 871349,
+        "sha256": "95ab24169f3368ccce61743644609a1880cd31682936ad7e0898c783da34ff00",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8g-da0z8gmb8d0-rev-1a-acer-a315-e9d414/QUANTA_Z8G_DA0Z8GMB8D0_REV_1A_ACER_A315.pdf",
+        "asset_id": 917103785
+      }
+    },
     {
       "id": "quanta-z8b-usb-board-rev-1a-0a9ca8",
       "title": "Quanta Z8B USB board Rev 1A",
