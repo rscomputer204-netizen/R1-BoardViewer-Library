@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:19Z",
+  "updated": "2026-12-21T17:28:24Z",
   "models": [
+    {
+      "id": "acer-swift-sf314-51-cardb-x3-r22-2016083-5df6d4",
+      "title": "ACER SWIFT SF314-51 CARDB(X3) R22 20160831 1110 (Kabylake U)",
+      "description": "",
+      "added": "2026-12-21T17:28:22Z",
+      "updated": "2026-12-21T17:28:22Z",
+      "release_id": 491582504,
+      "tag": "m-acer-swift-sf314-51-cardb-x3-r22-2016083-5df6d4",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SWIFT_SF314-51_CARDB_X3_R22_20160831_1110_Kabylake_U.pdf",
+        "original_name": "ACER SWIFT SF314-51 CARDB(X3) R22 20160831 1110 (Kabylake U).pdf",
+        "size": 1253149,
+        "sha256": "712e8732624d64a35155a4f4b1dfe3f7c67dc6305c683f25acd9789c0e20446c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-sf314-51-cardb-x3-r22-2016083-5df6d4/ACER_SWIFT_SF314-51_CARDB_X3_R22_20160831_1110_Kabylake_U.pdf",
+        "asset_id": 917037038
+      }
+    },
     {
       "id": "acer-swift-sf314-51-ca4db-x3-r20-2016071-e97053",
       "title": "ACER SWIFT SF314-51 CA4DB(X3) R20 20160711 1200 (Skylake U)",
