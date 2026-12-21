@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:37Z",
+  "updated": "2026-12-21T19:49:44Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq41-compal-la-4107p-55a407",
+      "title": "HP COMPAQ PRESARIO CQ41 - COMPAL LA-4107P - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T19:49:41Z",
+      "updated": "2026-12-21T19:49:41Z",
+      "release_id": 491753035,
+      "tag": "m-hp-compaq-presario-cq41-compal-la-4107p-55a407",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_CQ41_-_COMPAL_LA-4107P_-_REV_1.0.pdf",
+        "original_name": "HP COMPAQ PRESARIO CQ41 - COMPAL LA-4107P - REV 1.0.pdf",
+        "size": 2185835,
+        "sha256": "5de65493b82daeb443d3c9d6af10ee6f65e6dbdd140a711c344d1ad3824b7d70",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq41-compal-la-4107p-55a407/HP_COMPAQ_PRESARIO_CQ41_-_COMPAL_LA-4107P_-_REV_1.0.pdf",
+        "asset_id": 917595596
+      }
+    },
     {
       "id": "hp-compaq-presario-cq40-amd-uma-compal-l-9e9587",
       "title": "HP COMPAQ PRESARIO CQ40 AMD UMA - COMPAL LA-4111P JBL20 - REV 0.2 03DEZ2007",
