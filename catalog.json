@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:59:56Z",
+  "updated": "2026-12-21T19:00:02Z",
   "models": [
+    {
+      "id": "asrock-h87m-pro4-rev-1-04-70-mxgpe0-a01-52cbdc",
+      "title": "ASRock H87M PRO4 Rev 1.04 70-MXGPE0-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:59:59Z",
+      "updated": "2026-12-21T18:59:59Z",
+      "release_id": 491693507,
+      "tag": "m-asrock-h87m-pro4-rev-1-04-70-mxgpe0-a01-52cbdc",
+      "board": {
+        "name": "ASRock_H87M_PRO4_Rev_1.04_70-MXGPE0-A01_BoardView.fz",
+        "original_name": "ASRock H87M PRO4 Rev 1.04 70-MXGPE0-A01 BoardView.fz",
+        "size": 383316,
+        "sha256": "40dc8738ea9ae6ff6c9cf1d7803f2d54a653e4dabaa6d2f59aff5c63e3223463",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h87m-pro4-rev-1-04-70-mxgpe0-a01-52cbdc/ASRock_H87M_PRO4_Rev_1.04_70-MXGPE0-A01_BoardView.fz",
+        "asset_id": 917406165
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h81m-dgs-r2-70-mxgsr4-b03-rev-2-0-b99093",
       "title": "ASRock H81M-DGS R2 (70-MXGSR4-B03) REV 2.01 - BoardView (.FZ)",
