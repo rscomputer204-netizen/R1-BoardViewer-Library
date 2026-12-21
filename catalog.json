@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:55Z",
+  "updated": "2026-12-21T17:16:00Z",
   "models": [
+    {
+      "id": "acer-5335-compal-la-6634p-c9b20e",
+      "title": "ACER 5335 COMPAL LA-6634P",
+      "description": "",
+      "added": "2026-12-21T17:15:57Z",
+      "updated": "2026-12-21T17:15:57Z",
+      "release_id": 491566732,
+      "tag": "m-acer-5335-compal-la-6634p-c9b20e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_5335_COMPAL_LA-6634P.pdf",
+        "original_name": "ACER 5335 COMPAL LA-6634P.pdf",
+        "size": 793467,
+        "sha256": "feb728cdc1bed377517d25c8520768ffb5a0365320ee1620210a63d06b25b1c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-5335-compal-la-6634p-c9b20e/ACER_5335_COMPAL_LA-6634P.pdf",
+        "asset_id": 916983661
+      }
+    },
     {
       "id": "acer-5315-5320-5320g-5720-5720g-5720z-73-750882",
       "title": "ACER 5315,5320,5320G,5720,5720G,5720Z, 7320,7720,7720G",
