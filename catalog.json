@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:56Z",
+  "updated": "2026-12-21T19:48:01Z",
   "models": [
+    {
+      "id": "hp-625-326-325-6050a2346901-d18b7e",
+      "title": "hp 625 326 325 6050a2346901",
+      "description": "",
+      "added": "2026-12-21T19:47:59Z",
+      "updated": "2026-12-21T19:47:59Z",
+      "release_id": 491749991,
+      "tag": "m-hp-625-326-325-6050a2346901-d18b7e",
+      "board": null,
+      "pdf": {
+        "name": "hp_625_326_325_6050a2346901.pdf",
+        "original_name": "hp 625 326 325 6050a2346901.pdf",
+        "size": 594629,
+        "sha256": "54b4211d76e02c299ee89abd8e6637c16e4ae70ccd7b3f02744c97088d2770b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-625-326-325-6050a2346901-d18b7e/hp_625_326_325_6050a2346901.pdf",
+        "asset_id": 917589186
+      }
+    },
     {
       "id": "hp-540-hp6720s-1a16e3",
       "title": "HP 540 HP6720S",
