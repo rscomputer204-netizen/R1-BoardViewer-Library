@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:05:55Z",
+  "updated": "2026-12-21T20:06:02Z",
   "models": [
+    {
+      "id": "ms6575-0a-ff2b9a",
+      "title": "ms6575-0a",
+      "description": "",
+      "added": "2026-12-21T20:05:59Z",
+      "updated": "2026-12-21T20:05:59Z",
+      "release_id": 491778087,
+      "tag": "m-ms6575-0a-ff2b9a",
+      "board": null,
+      "pdf": {
+        "name": "ms6575-0a.pdf",
+        "original_name": "ms6575-0a.PDF",
+        "size": 554024,
+        "sha256": "b9f50961bb0c526a53ad546178349c1b84ee57f29ad8bd130d1a3574583c562c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6575-0a-ff2b9a/ms6575-0a.pdf",
+        "asset_id": 917656749
+      }
+    },
     {
       "id": "ms-6574-0a-0917-e5488d",
       "title": "ms-6574_0a_0917",
