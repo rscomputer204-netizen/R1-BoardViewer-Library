@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:58:06Z",
+  "updated": "2026-12-21T18:58:12Z",
   "models": [
+    {
+      "id": "asrock-h61m-vs3-r1-02-70-mxgnx0-b01-f6e069",
+      "title": "ASROCK H61M-VS3 R1.02 (70-MXGNX0-B01)",
+      "description": "",
+      "added": "2026-12-21T18:58:09Z",
+      "updated": "2026-12-21T18:58:09Z",
+      "release_id": 491691479,
+      "tag": "m-asrock-h61m-vs3-r1-02-70-mxgnx0-b01-f6e069",
+      "board": {
+        "name": "ASROCK_H61M-VS3_R1.02_70-MXGNX0-B01.fz",
+        "original_name": "ASROCK H61M-VS3 R1.02 (70-MXGNX0-B01).fz",
+        "size": 235339,
+        "sha256": "882f33e4beb8f051ecf55b5c62dd909b9f15c0aa47d2d5b6ecd40d44002c0caf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-vs3-r1-02-70-mxgnx0-b01-f6e069/ASROCK_H61M-VS3_R1.02_70-MXGNX0-B01.fz",
+        "asset_id": 917399354
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-s1-plus-r1-01-70-mxgu40-a01-78ae5b",
       "title": "ASROCK H61M-S1 PLUS R1.01 70-MXGU40-A01 (BOARDVIEW)",
