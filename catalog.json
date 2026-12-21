@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:25Z",
+  "updated": "2026-12-21T17:22:30Z",
   "models": [
+    {
+      "id": "acer-aspire-one-522-ao522-compal-la-7072-3ea771",
+      "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - REV 1.0Sec",
+      "description": "",
+      "added": "2026-12-21T17:22:27Z",
+      "updated": "2026-12-21T17:22:27Z",
+      "release_id": 491574681,
+      "tag": "m-acer-aspire-one-522-ao522-compal-la-7072-3ea771",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_REV_1.0Sec.pdf",
+        "original_name": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - REV 1.0Sec.pdf",
+        "size": 1053787,
+        "sha256": "6bae7551567873b71c2c9427ed258911ad0777672e40359cac4a4677d0e0499b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-522-ao522-compal-la-7072-3ea771/Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_REV_1.0Sec.pdf",
+        "asset_id": 917011907
+      }
+    },
     {
       "id": "acer-aspire-one-522-ao522-compal-la-7072-217462",
       "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - LED REV 1.0",
