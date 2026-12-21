@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:12Z",
+  "updated": "2026-12-21T19:10:19Z",
   "models": [
+    {
+      "id": "asrock-b85m-itx-rev-1-03-boardview-e6aa0b",
+      "title": "ASRock_B85M-ITX_Rev_1.03_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:10:16Z",
+      "updated": "2026-12-21T19:10:16Z",
+      "release_id": 491705737,
+      "tag": "m-asrock-b85m-itx-rev-1-03-boardview-e6aa0b",
+      "board": {
+        "name": "ASRock_B85M-ITX_Rev_1.03_BoardView.fz",
+        "original_name": "ASRock_B85M-ITX_Rev_1.03_BoardView.fz",
+        "size": 301044,
+        "sha256": "af4a8fd498dc6d57bde8bbde80b1607376eb78553b7aa10a6ede6cbec5da5dc0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b85m-itx-rev-1-03-boardview-e6aa0b/ASRock_B85M-ITX_Rev_1.03_BoardView.fz",
+        "asset_id": 917446839
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b85m-hds-rev-1-05-60-mxgqg3-d03-b-fc1427",
       "title": "ASRock_B85M-HDS_Rev_1.05_60-MXGQG3-D03__BoardView",
