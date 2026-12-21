@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:48Z",
+  "updated": "2026-12-21T17:31:55Z",
   "models": [
+    {
+      "id": "acer-aspire-4315-wistron-volvi2-32bc1a",
+      "title": "Acer_Aspire_4315_-_WISTRON_VOLVI2",
+      "description": "",
+      "added": "2026-12-21T17:31:52Z",
+      "updated": "2026-12-21T17:31:52Z",
+      "release_id": 491587607,
+      "tag": "m-acer-aspire-4315-wistron-volvi2-32bc1a",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4315_-_WISTRON_VOLVI2.pdf",
+        "original_name": "Acer_Aspire_4315_-_WISTRON_VOLVI2.pdf",
+        "size": 1187904,
+        "sha256": "258ff93831b28e58294e1036155c286c5f57ad55c0324863c3b039ef3d860314",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4315-wistron-volvi2-32bc1a/Acer_Aspire_4315_-_WISTRON_VOLVI2.pdf",
+        "asset_id": 917052601
+      }
+    },
     {
       "id": "acer-aspire-4251-4551-emachines-d440-d64-17e612",
       "title": "Acer_Aspire_4251_4551_eMachines_D440_D640_D640G_-_WISTRON_HM42-DN_JE40-DN_-_REV_-3",
