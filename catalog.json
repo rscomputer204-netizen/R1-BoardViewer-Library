@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:32Z",
+  "updated": "2026-12-21T17:15:36Z",
   "models": [
+    {
+      "id": "acer-3935-d7d3a9",
+      "title": "ACER 3935",
+      "description": "",
+      "added": "2026-12-21T17:15:34Z",
+      "updated": "2026-12-21T17:15:34Z",
+      "release_id": 491566257,
+      "tag": "m-acer-3935-d7d3a9",
+      "board": null,
+      "pdf": {
+        "name": "ACER_3935.pdf",
+        "original_name": "ACER 3935.pdf",
+        "size": 682742,
+        "sha256": "b36bece89e73d033175867477e03b2602ce763ad86d335f1832dcedd5d59c8ad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-3935-d7d3a9/ACER_3935.pdf",
+        "asset_id": 916982041
+      }
+    },
     {
       "id": "acer-370-sc-534c6c",
       "title": "Acer 370 - SC",
