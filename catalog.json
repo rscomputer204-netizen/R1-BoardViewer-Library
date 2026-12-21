@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:28Z",
+  "updated": "2026-12-21T17:45:33Z",
   "models": [
+    {
+      "id": "quanta-zhv-rev-3a-acer-travelmate-spin-b-158830",
+      "title": "QUANTA ZHV REV 3A (ACER TRAVELMATE SPIN B118-RN)",
+      "description": "",
+      "added": "2026-12-21T17:45:30Z",
+      "updated": "2026-12-21T17:45:30Z",
+      "release_id": 491604920,
+      "tag": "m-quanta-zhv-rev-3a-acer-travelmate-spin-b-158830",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHV_REV_3A_ACER_TRAVELMATE_SPIN_B118-RN.pdf",
+        "original_name": "QUANTA ZHV REV 3A (ACER TRAVELMATE SPIN B118-RN).pdf",
+        "size": 1902117,
+        "sha256": "39dbf677fabe32c873b5d042cbbba4ef5f5b2a1eccd577204ba3c6823f80bcdc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhv-rev-3a-acer-travelmate-spin-b-158830/QUANTA_ZHV_REV_3A_ACER_TRAVELMATE_SPIN_B118-RN.pdf",
+        "asset_id": 917108120
+      }
+    },
     {
       "id": "quanta-zht-rev-1a-da0zhtmb6f0-acer-elect-07921d",
       "title": "QUANTA ZHT REV 1A DA0ZHTMB6F0 (ACER ELECTRO PARMA)",
