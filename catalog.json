@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:05Z",
+  "updated": "2026-12-21T17:21:11Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-510-compal-la-a621p-z5we3-c77d62",
+      "title": "Acer Aspire E1-510 - COMPAL LA-A621P (Z5WE3, Z5WT3)",
+      "description": "",
+      "added": "2026-12-21T17:21:07Z",
+      "updated": "2026-12-21T17:21:07Z",
+      "release_id": 491573086,
+      "tag": "m-acer-aspire-e1-510-compal-la-a621p-z5we3-c77d62",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E1-510_-_COMPAL_LA-A621P_Z5WE3_Z5WT3.pdf",
+        "original_name": "Acer Aspire E1-510 - COMPAL LA-A621P (Z5WE3, Z5WT3).pdf",
+        "size": 865937,
+        "sha256": "c92fbc607d8045b8756323179056065dc15f29f41d3b50e82f593620becd58d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-510-compal-la-a621p-z5we3-c77d62/Acer_Aspire_E1-510_-_COMPAL_LA-A621P_Z5WE3_Z5WT3.pdf",
+        "asset_id": 917005931
+      }
+    },
     {
       "id": "acer-aspire-e1-421-ver-1a-quanta-zqz-821bd1",
       "title": "Acer Aspire E1-421 - ver. 1a Quanta ZQZ",
