@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:18:37Z",
+  "updated": "2026-12-21T20:18:43Z",
   "models": [
+    {
+      "id": "ms7066-0b-faa1d2",
+      "title": "MS7066_0B",
+      "description": "",
+      "added": "2026-12-21T20:18:40Z",
+      "updated": "2026-12-21T20:18:40Z",
+      "release_id": 491801773,
+      "tag": "m-ms7066-0b-faa1d2",
+      "board": null,
+      "pdf": {
+        "name": "MS7066_0B.pdf",
+        "original_name": "MS7066_0B.pdf",
+        "size": 829931,
+        "sha256": "08ec79cdbc99f086e0c1f420c3b0242402605e7b010eb0a106cefdb812ee4e47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7066-0b-faa1d2/MS7066_0B.pdf",
+        "asset_id": 917704022
+      }
+    },
     {
       "id": "ms-7065-std-100-0eba7c",
       "title": "ms-7065-std-100",
