@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:20:58Z",
+  "updated": "2026-12-21T20:21:05Z",
   "models": [
+    {
+      "id": "ms7091-10a-0820-720f12",
+      "title": "MS7091-10A-0820",
+      "description": "",
+      "added": "2026-12-21T20:21:01Z",
+      "updated": "2026-12-21T20:21:01Z",
+      "release_id": 491804454,
+      "tag": "m-ms7091-10a-0820-720f12",
+      "board": null,
+      "pdf": {
+        "name": "MS7091-10A-0820.pdf",
+        "original_name": "MS7091-10A-0820.pdf",
+        "size": 880585,
+        "sha256": "2fd684777dce300d596f6fd85355a98e5252317c6d0b4c24eb0a70f635d9487e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7091-10a-0820-720f12/MS7091-10A-0820.pdf",
+        "asset_id": 917713372
+      }
+    },
     {
       "id": "ms7091-0a-0706-b11743",
       "title": "MS7091-0A-0706",
