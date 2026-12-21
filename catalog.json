@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:13Z",
+  "updated": "2026-12-21T19:55:22Z",
   "models": [
+    {
+      "id": "hp-evo620-d1f2c8",
+      "title": "hp_evo620",
+      "description": "",
+      "added": "2026-12-21T19:55:17Z",
+      "updated": "2026-12-21T19:55:17Z",
+      "release_id": 491762850,
+      "tag": "m-hp-evo620-d1f2c8",
+      "board": null,
+      "pdf": {
+        "name": "hp_evo620.pdf",
+        "original_name": "hp_evo620.pdf",
+        "size": 1388811,
+        "sha256": "1974c9b1ac1eb8d05c8da065ffcab0b49d3b9a7b154dacc6f223a43a4162ceba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-evo620-d1f2c8/hp_evo620.pdf",
+        "asset_id": 917616683
+      }
+    },
     {
       "id": "hp-elitebook-8840-8840w-compal-la-4902p-c76b75",
       "title": "HP_ELITEBOOK_8840_8840W_-_COMPAL_LA-4902P_-_REV_1.0Sec",
