@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:10:37Z",
+  "updated": "2026-12-21T20:10:45Z",
   "models": [
+    {
+      "id": "ms6721-0a-1004-b24e46",
+      "title": "ms6721-0a-1004",
+      "description": "",
+      "added": "2026-12-21T20:10:41Z",
+      "updated": "2026-12-21T20:10:41Z",
+      "release_id": 491786163,
+      "tag": "m-ms6721-0a-1004-b24e46",
+      "board": null,
+      "pdf": {
+        "name": "ms6721-0a-1004.pdf",
+        "original_name": "ms6721-0a-1004.PDF",
+        "size": 477207,
+        "sha256": "5a8725ad543c3bc35d21c62c6042becf8d41b5e922e944c26bdaa9b8d147619a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6721-0a-1004-b24e46/ms6721-0a-1004.pdf",
+        "asset_id": 917674603
+      }
+    },
     {
       "id": "ms6720-00a-240fa3",
       "title": "MS6720-00A",
