@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:59Z",
+  "updated": "2026-12-21T19:55:06Z",
   "models": [
+    {
+      "id": "hp-elitebook-8530w-8530p-459d10",
+      "title": "HP_EliteBook_8530W-8530P",
+      "description": "",
+      "added": "2026-12-21T19:55:03Z",
+      "updated": "2026-12-21T19:55:03Z",
+      "release_id": 491762515,
+      "tag": "m-hp-elitebook-8530w-8530p-459d10",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_8530W-8530P.pdf",
+        "original_name": "HP_EliteBook_8530W-8530P.pdf",
+        "size": 1021494,
+        "sha256": "c09e1414236cecfa16b6dc2f8383a9e1fb2ec35438632e0b45fecb3ae05b0076",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8530w-8530p-459d10/HP_EliteBook_8530W-8530P.pdf",
+        "asset_id": 917615893
+      }
+    },
     {
       "id": "hp-dv6700-2853ff",
       "title": "HP_DV6700",
