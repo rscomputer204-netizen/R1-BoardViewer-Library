@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:35Z",
+  "updated": "2026-12-21T19:47:42Z",
   "models": [
+    {
+      "id": "hp-500-397c1d",
+      "title": "HP 500",
+      "description": "",
+      "added": "2026-12-21T19:47:39Z",
+      "updated": "2026-12-21T19:47:39Z",
+      "release_id": 491749455,
+      "tag": "m-hp-500-397c1d",
+      "board": null,
+      "pdf": {
+        "name": "HP_500.pdf",
+        "original_name": "HP 500.pdf",
+        "size": 954078,
+        "sha256": "fb11496df06fd1b37a946844ee3906fcc5fe0caf1692ed86330350b55f212628",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-500-397c1d/HP_500.pdf",
+        "asset_id": 917588008
+      }
+    },
     {
       "id": "hp-430-daoql-6mb8f-ab89f7",
       "title": "HP 430 - DAOQL 6MB8F",
