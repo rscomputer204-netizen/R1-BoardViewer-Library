@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:13Z",
+  "updated": "2026-12-21T18:55:19Z",
   "models": [
+    {
+      "id": "asrock-b75m-dgs-rev-2-1-70-mxgpy0-a01-bo-9aa9b9",
+      "title": "ASROCK B75M-DGS REV 2.1 70-MXGPY0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:55:16Z",
+      "updated": "2026-12-21T18:55:16Z",
+      "release_id": 491687913,
+      "tag": "m-asrock-b75m-dgs-rev-2-1-70-mxgpy0-a01-bo-9aa9b9",
+      "board": {
+        "name": "ASROCK_B75M-DGS_REV_2.1_70-MXGPY0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK B75M-DGS REV 2.1 70-MXGPY0-A01 (BOARDVIEW).fz",
+        "size": 309081,
+        "sha256": "d94791795bcc4719526946e994bdef6a444d5e6eeeb546ae54e4e3a1425fcb7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b75m-dgs-rev-2-1-70-mxgpy0-a01-bo-9aa9b9/ASROCK_B75M-DGS_REV_2.1_70-MXGPY0-A01_BOARDVIEW.fz",
+        "asset_id": 917387871
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b75m-dgs-r2-0-b9158b",
       "title": "ASRock B75M-DGS r2.0",
