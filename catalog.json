@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:21:54Z",
+  "updated": "2026-12-21T20:22:00Z",
   "models": [
+    {
+      "id": "ms7093-100-6fe9ee",
+      "title": "MS7093-100",
+      "description": "",
+      "added": "2026-12-21T20:21:58Z",
+      "updated": "2026-12-21T20:21:58Z",
+      "release_id": 491806134,
+      "tag": "m-ms7093-100-6fe9ee",
+      "board": null,
+      "pdf": {
+        "name": "MS7093-100.pdf",
+        "original_name": "MS7093-100.pdf",
+        "size": 861144,
+        "sha256": "ca234cf8eb1de903324e9414cfb18a81a5ad1ab982d9a60a335ab718abb670e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7093-100-6fe9ee/MS7093-100.pdf",
+        "asset_id": 917716786
+      }
+    },
     {
       "id": "ms-7093-20a1-2a8dcc",
       "title": "MS-7093-20A1",
