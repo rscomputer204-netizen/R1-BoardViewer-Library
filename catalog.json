@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:25:15Z",
+  "updated": "2026-12-21T17:25:25Z",
   "models": [
+    {
+      "id": "acer-extensa-365-sc-sg-c0c45d",
+      "title": "Acer Extensa 365 - SC SG",
+      "description": "",
+      "added": "2026-12-21T17:25:17Z",
+      "updated": "2026-12-21T17:25:17Z",
+      "release_id": 491578372,
+      "tag": "m-acer-extensa-365-sc-sg-c0c45d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Extensa_365_-_SC_SG.pdf",
+        "original_name": "Acer Extensa 365 - SC SG.pdf",
+        "size": 5950806,
+        "sha256": "c0fb9fd96e8527b9c75a6a74b20c145d697f30c16a59bb35123d8713bc071a45",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-365-sc-sg-c0c45d/Acer_Extensa_365_-_SC_SG.pdf",
+        "asset_id": 917024117
+      }
+    },
     {
       "id": "acer-extensa-61x-sc-sg-95850a",
       "title": "Acer Extensa 61X - SC SG",
