@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:15Z",
+  "updated": "2026-12-21T17:45:22Z",
   "models": [
+    {
+      "id": "quanta-zhl-rev-1a-acer-aspire-v5-123-f666f1",
+      "title": "QUANTA ZHL REV 1A (ACER ASPIRE V5-123)",
+      "description": "",
+      "added": "2026-12-21T17:45:18Z",
+      "updated": "2026-12-21T17:45:18Z",
+      "release_id": 491604698,
+      "tag": "m-quanta-zhl-rev-1a-acer-aspire-v5-123-f666f1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHL_REV_1A_ACER_ASPIRE_V5-123.pdf",
+        "original_name": "QUANTA ZHL REV 1A (ACER ASPIRE V5-123).pdf",
+        "size": 1542706,
+        "sha256": "8b49b143c3e8c01515e586670656c8a835117ee5e4f57bb8c7206531ed6f8a7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhl-rev-1a-acer-aspire-v5-123-f666f1/QUANTA_ZHL_REV_1A_ACER_ASPIRE_V5-123.pdf",
+        "asset_id": 917107271
+      }
+    },
     {
       "id": "quanta-zhkd-rev-1a-acer-aspire-es1-131-26d2e6",
       "title": "QUANTA ZHKD REV 1A (ACER ASPIRE ES1-131)",
