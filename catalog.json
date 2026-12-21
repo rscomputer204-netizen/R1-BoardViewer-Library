@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:36Z",
+  "updated": "2026-12-21T17:44:43Z",
   "models": [
+    {
+      "id": "quanta-zas-rev-1a-acer-aspire-a315-01291c",
+      "title": "QUANTA ZAS REV 1A (ACER ASPIRE A315)",
+      "description": "",
+      "added": "2026-12-21T17:44:40Z",
+      "updated": "2026-12-21T17:44:40Z",
+      "release_id": 491603975,
+      "tag": "m-quanta-zas-rev-1a-acer-aspire-a315-01291c",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZAS_REV_1A_ACER_ASPIRE_A315.pdf",
+        "original_name": "QUANTA ZAS REV 1A (ACER ASPIRE A315).pdf",
+        "size": 1331132,
+        "sha256": "b55375921917440d6b339b10986c655a91243c7b4eee7ee10a675041d61b9476",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zas-rev-1a-acer-aspire-a315-01291c/QUANTA_ZAS_REV_1A_ACER_ASPIRE_A315.pdf",
+        "asset_id": 917104861
+      }
+    },
     {
       "id": "quanta-z8vr-daz8vrmb8e0-r1a-acer-aspire-455a07",
       "title": "Quanta Z8VR DAZ8VRMB8E0 r1A Acer Aspire E5-476 series",
