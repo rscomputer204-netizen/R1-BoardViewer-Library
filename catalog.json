@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:05Z",
+  "updated": "2026-12-21T18:56:11Z",
   "models": [
+    {
+      "id": "asrock-b250m-hdv-rev-1-03-70-mxb3j0-b01-2db448",
+      "title": "ASROCK B250M-HDV REV 1.03 70-MXB3J0-B01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:56:08Z",
+      "updated": "2026-12-21T18:56:08Z",
+      "release_id": 491689155,
+      "tag": "m-asrock-b250m-hdv-rev-1-03-70-mxb3j0-b01-2db448",
+      "board": {
+        "name": "ASROCK_B250M-HDV_REV_1.03_70-MXB3J0-B01_BOARDVIEW.fz",
+        "original_name": "ASROCK B250M-HDV REV 1.03 70-MXB3J0-B01 (BOARDVIEW).fz",
+        "size": 313657,
+        "sha256": "a51280b09b51632c4c453d248be88bcc190ed1c9442a6bb3ee3f2200684b275c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b250m-hdv-rev-1-03-70-mxb3j0-b01-2db448/ASROCK_B250M-HDV_REV_1.03_70-MXB3J0-B01_BOARDVIEW.fz",
+        "asset_id": 917391307
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b250m-pro-4-70-mxb3c0-c01-rev-1-0-476fac",
       "title": "ASROCK B250M PRO 4 70-MXB3C0-C01 REV 1.04 (BOARDVIEW)",
