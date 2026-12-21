@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:12Z",
+  "updated": "2026-12-21T17:48:20Z",
   "models": [
+    {
+      "id": "quanta-zhg-a-12011017-acer-ao725-1f2eca",
+      "title": "Quanta_ZHG_A_12011017_ACER_AO725",
+      "description": "",
+      "added": "2026-12-21T17:48:15Z",
+      "updated": "2026-12-21T17:48:15Z",
+      "release_id": 491608319,
+      "tag": "m-quanta-zhg-a-12011017-acer-ao725-1f2eca",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZHG_A_12011017_ACER_AO725.pdf",
+        "original_name": "Quanta_ZHG_A_12011017_ACER_AO725.pdf",
+        "size": 1692668,
+        "sha256": "681ce901dc2799d45623b4a892414952c2fdeccc07ef4913da10f97bce7fd5e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhg-a-12011017-acer-ao725-1f2eca/Quanta_ZHG_A_12011017_ACER_AO725.pdf",
+        "asset_id": 917119315
+      }
+    },
     {
       "id": "quanta-zs8-db-usb-rev-3b-1d724d",
       "title": "Quanta ZS8 DB USB Rev 3B",
