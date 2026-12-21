@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:14:22Z",
+  "updated": "2026-12-21T20:14:29Z",
   "models": [
+    {
+      "id": "ms6791-30a-a80cda",
+      "title": "MS6791-30A",
+      "description": "",
+      "added": "2026-12-21T20:14:26Z",
+      "updated": "2026-12-21T20:14:26Z",
+      "release_id": 491793399,
+      "tag": "m-ms6791-30a-a80cda",
+      "board": null,
+      "pdf": {
+        "name": "MS6791-30A.pdf",
+        "original_name": "MS6791-30A.PDF",
+        "size": 777160,
+        "sha256": "7b13221777e842ed2f66dede0898f978f79d652b9ed8f0f8baaab953d2f4554c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6791-30a-a80cda/MS6791-30A.pdf",
+        "asset_id": 917688105
+      }
+    },
     {
       "id": "ms6791-10a-373464",
       "title": "MS6791-10A",
