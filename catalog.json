@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:44Z",
+  "updated": "2026-12-21T19:52:52Z",
   "models": [
+    {
+      "id": "hp-r13-uma-dis-659ee5",
+      "title": "HP R13_UMA-DIS",
+      "description": "",
+      "added": "2026-12-21T19:52:48Z",
+      "updated": "2026-12-21T19:52:48Z",
+      "release_id": 491758334,
+      "tag": "m-hp-r13-uma-dis-659ee5",
+      "board": null,
+      "pdf": {
+        "name": "HP_R13_UMA-DIS.pdf",
+        "original_name": "HP R13_UMA-DIS.pdf",
+        "size": 1346159,
+        "sha256": "7509be32d3d5cc18ba19563e0869380cf2fccd95252d22fe9a51e85888abda7c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-r13-uma-dis-659ee5/HP_R13_UMA-DIS.pdf",
+        "asset_id": 917607363
+      }
+    },
     {
       "id": "hp-r12-7c3ccb",
       "title": "HP R12",
