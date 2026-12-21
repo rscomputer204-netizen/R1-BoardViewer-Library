@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:28Z",
+  "updated": "2026-12-21T17:31:35Z",
   "models": [
+    {
+      "id": "acer-aspire-3935-wistron-sm30-rev-sa-40308a",
+      "title": "Acer_Aspire_3935_-_WISTRON_SM30_-_REV_SA",
+      "description": "",
+      "added": "2026-12-21T17:31:31Z",
+      "updated": "2026-12-21T17:31:31Z",
+      "release_id": 491586950,
+      "tag": "m-acer-aspire-3935-wistron-sm30-rev-sa-40308a",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3935_-_WISTRON_SM30_-_REV_SA.pdf",
+        "original_name": "Acer_Aspire_3935_-_WISTRON_SM30_-_REV_SA.pdf",
+        "size": 1378637,
+        "sha256": "b9115d1a47a4454bc7cce9b4b6fb9fd001312858ab41e6a7fb98c3157dcb3780",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3935-wistron-sm30-rev-sa-40308a/Acer_Aspire_3935_-_WISTRON_SM30_-_REV_SA.pdf",
+        "asset_id": 917050798
+      }
+    },
     {
       "id": "acer-aspire-3810t-inventec-bap31-1310a22-126ef4",
       "title": "Acer_Aspire_3810t_-_INVENTEC_BAP31_-_1310A2264501_-_REV_AX1Sec",
