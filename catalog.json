@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:57Z",
+  "updated": "2026-12-21T19:51:05Z",
   "models": [
+    {
+      "id": "hp-dv1000-dv1700-8319a2",
+      "title": "HP DV1000,DV1700",
+      "description": "",
+      "added": "2026-12-21T19:51:01Z",
+      "updated": "2026-12-21T19:51:01Z",
+      "release_id": 491755840,
+      "tag": "m-hp-dv1000-dv1700-8319a2",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV1000_DV1700.pdf",
+        "original_name": "HP DV1000,DV1700.pdf",
+        "size": 1009511,
+        "sha256": "92f5c5eef0ee1e8019a78a98c3dbe3e8f99d8ac3772c392506fab141fb6c3d9f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv1000-dv1700-8319a2/HP_DV1000_DV1700.pdf",
+        "asset_id": 917601020
+      }
+    },
     {
       "id": "hp-dv7t-ef2fe9",
       "title": "HP DV7t",
