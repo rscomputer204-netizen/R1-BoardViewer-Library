@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:13:32Z",
+  "updated": "2026-12-21T20:13:39Z",
   "models": [
+    {
+      "id": "ms6768-0a-0312-9d7d5d",
+      "title": "ms6768-0a_0312",
+      "description": "",
+      "added": "2026-12-21T20:13:36Z",
+      "updated": "2026-12-21T20:13:36Z",
+      "release_id": 491790914,
+      "tag": "m-ms6768-0a-0312-9d7d5d",
+      "board": null,
+      "pdf": {
+        "name": "ms6768-0a_0312.pdf",
+        "original_name": "ms6768-0a_0312.pdf",
+        "size": 714860,
+        "sha256": "bbb5f49b47925b7fbd955f49d442a43b0b42450ed88b71c9a2645516c4dd16c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6768-0a-0312-9d7d5d/ms6768-0a_0312.pdf",
+        "asset_id": 917684926
+      }
+    },
     {
       "id": "ms-6765-20a-std-bbb956",
       "title": "ms-6765_20a-std",
