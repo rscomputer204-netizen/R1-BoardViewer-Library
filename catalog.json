@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:55Z",
+  "updated": "2026-12-21T18:58:01Z",
   "models": [
+    {
+      "id": "asrock-fm2a88m-btc-rev-1-02-boardview-2ac543",
+      "title": "ASROCK FM2A88M+ BTC REV 1.02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:57:58Z",
+      "updated": "2026-12-21T18:57:58Z",
+      "release_id": 491691230,
+      "tag": "m-asrock-fm2a88m-btc-rev-1-02-boardview-2ac543",
+      "board": {
+        "name": "ASROCK_FM2A88M_BTC_REV_1.02_BOARDVIEW.fz",
+        "original_name": "ASROCK FM2A88M+ BTC REV 1.02 (BOARDVIEW).fz",
+        "size": 350350,
+        "sha256": "525d3fcd3f68d8e150b04cafe0b34878eafc98a6fdc6d45c147d5c6dde506545",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88m-btc-rev-1-02-boardview-2ac543/ASROCK_FM2A88M_BTC_REV_1.02_BOARDVIEW.fz",
+        "asset_id": 917398608
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88m-extreme4-r2-r2-01-70-mxgu-7d5e0b",
       "title": "ASROCK FM2A88M EXTREME4+ R2 R2.01(70-MXGUV0-A01)",
