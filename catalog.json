@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:35Z",
+  "updated": "2026-12-21T19:01:41Z",
   "models": [
+    {
+      "id": "asrock-n3050m-rev-1-02-70-mxgz20-a02-boa-2295a6",
+      "title": "ASRock N3050M Rev 1.02 (70-MXGZ20-A02) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:01:38Z",
+      "updated": "2026-12-21T19:01:38Z",
+      "release_id": 491695684,
+      "tag": "m-asrock-n3050m-rev-1-02-70-mxgz20-a02-boa-2295a6",
+      "board": {
+        "name": "ASRock_N3050M_Rev_1.02_70-MXGZ20-A02_BoardView.fz",
+        "original_name": "ASRock N3050M Rev 1.02 (70-MXGZ20-A02) BoardView.fz",
+        "size": 278234,
+        "sha256": "0acb7dbcf096a1eccab38c84dcedf005e9ce5a2437fba93ef2d1197ba85c79cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n3050m-rev-1-02-70-mxgz20-a02-boa-2295a6/ASRock_N3050M_Rev_1.02_70-MXGZ20-A02_BoardView.fz",
+        "asset_id": 917412887
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n68-gs4-fx-r2-r2-01-70-mxb0w0-a01-800ca8",
       "title": "ASRock N68-GS4 FX R2 R2.01(70-MXB0W0-A01) BoardView",
