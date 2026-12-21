@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:00Z",
+  "updated": "2026-12-21T17:49:07Z",
   "models": [
+    {
+      "id": "wistron-egret-vga-agp-ii-26efa6",
+      "title": "WISTRON EGRET - VGA AGP - II",
+      "description": "",
+      "added": "2026-12-21T17:49:04Z",
+      "updated": "2026-12-21T17:49:04Z",
+      "release_id": 491609266,
+      "tag": "m-wistron-egret-vga-agp-ii-26efa6",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_VGA_AGP_-_II.pdf",
+        "original_name": "WISTRON EGRET - VGA AGP -  II.pdf",
+        "size": 212061,
+        "sha256": "d322d7331970428ca190a780558ed23a17d25f2bcbeade7a6b528dd4681d4c3e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-vga-agp-ii-26efa6/WISTRON_EGRET_-_VGA_AGP_-_II.pdf",
+        "asset_id": 917123211
+      }
+    },
     {
       "id": "wistron-egret-vga-agp-i-64b4a4",
       "title": "WISTRON EGRET - VGA AGP - I",
