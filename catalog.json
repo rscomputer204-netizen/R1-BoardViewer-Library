@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:40Z",
+  "updated": "2026-12-21T19:20:47Z",
   "models": [
+    {
+      "id": "asrock-imb-148-d2550-rev-1-01-70-pxg1y0-54ddfa",
+      "title": "ASRock_IMB-148_D2550_Rev_1.01_70-PXG1Y0-A03_BroadView",
+      "description": "",
+      "added": "2026-12-21T19:20:44Z",
+      "updated": "2026-12-21T19:20:44Z",
+      "release_id": 491717565,
+      "tag": "m-asrock-imb-148-d2550-rev-1-01-70-pxg1y0-54ddfa",
+      "board": {
+        "name": "ASRock_IMB-148_D2550_Rev_1.01_70-PXG1Y0-A03_BroadView.fz",
+        "original_name": "ASRock_IMB-148_D2550_Rev_1.01_70-PXG1Y0-A03_BroadView.fz",
+        "size": 277088,
+        "sha256": "af8da45e9c64c8a160ce2a19fcc48cf3994770fbc893de13143c76a36161b39b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-148-d2550-rev-1-01-70-pxg1y0-54ddfa/ASRock_IMB-148_D2550_Rev_1.01_70-PXG1Y0-A03_BroadView.fz",
+        "asset_id": 917486937
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-130d-d2550-rev-1-04-70-pxg0a0-571ed7",
       "title": "ASRock_IMB-130D_D2550_Rev_1.04_70-PXG0A0-A02_BroadView",
