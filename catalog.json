@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:05Z",
+  "updated": "2026-12-21T20:19:11Z",
   "models": [
+    {
+      "id": "ms7072-10-286b0c",
+      "title": "ms7072_10",
+      "description": "",
+      "added": "2026-12-21T20:19:08Z",
+      "updated": "2026-12-21T20:19:08Z",
+      "release_id": 491802272,
+      "tag": "m-ms7072-10-286b0c",
+      "board": null,
+      "pdf": {
+        "name": "ms7072_10.pdf",
+        "original_name": "ms7072_10.pdf",
+        "size": 925886,
+        "sha256": "dae2c21444cba1ce3b6605c8c76d0a59febbc29fe601465c696277573d8c279f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7072-10-286b0c/ms7072_10.pdf",
+        "asset_id": 917705715
+      }
+    },
     {
       "id": "ms7072-0b-8af7b5",
       "title": "ms7072_0b",
