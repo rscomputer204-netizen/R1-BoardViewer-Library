@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:32Z",
+  "updated": "2026-12-21T17:48:38Z",
   "models": [
+    {
+      "id": "wistron-egret-discrete-90w-rev-sc-ac1130",
+      "title": "WISTRON EGRET - DISCRETE 90W - REV SC",
+      "description": "",
+      "added": "2026-12-21T17:48:35Z",
+      "updated": "2026-12-21T17:48:35Z",
+      "release_id": 491608691,
+      "tag": "m-wistron-egret-discrete-90w-rev-sc-ac1130",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_DISCRETE_90W_-_REV_SC.pdf",
+        "original_name": "WISTRON EGRET - DISCRETE 90W - REV SC.pdf",
+        "size": 1119616,
+        "sha256": "d47d150fcdeab4b710cad0b37fc8daf053d914208b96c5f8c37415ed15b2fc0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-discrete-90w-rev-sc-ac1130/WISTRON_EGRET_-_DISCRETE_90W_-_REV_SC.pdf",
+        "asset_id": 917120935
+      }
+    },
     {
       "id": "wistron-ea-53-bm-rev-1-0-acer-aspire-es1-928e9b",
       "title": "WISTRON EA-53-BM REV. 1.0 (ACER ASPIRE ES1-512)",
