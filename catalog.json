@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:30Z",
+  "updated": "2026-12-21T17:43:36Z",
   "models": [
+    {
+      "id": "q77h2-ad-rev-a-schematic-0dc3e2",
+      "title": "Q77H2-AD Rev A Schematic",
+      "description": "",
+      "added": "2026-12-21T17:43:33Z",
+      "updated": "2026-12-21T17:43:33Z",
+      "release_id": 491602728,
+      "tag": "m-q77h2-ad-rev-a-schematic-0dc3e2",
+      "board": null,
+      "pdf": {
+        "name": "Q77H2-AD_Rev_A_Schematic.pdf",
+        "original_name": "Q77H2-AD Rev A Schematic.pdf",
+        "size": 1201776,
+        "sha256": "8070c9d7f2daa82313554ac0626898087a444f488970d08f33e2a6df6c6071a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-q77h2-ad-rev-a-schematic-0dc3e2/Q77H2-AD_Rev_A_Schematic.pdf",
+        "asset_id": 917100588
+      }
+    },
     {
       "id": "pegatron-va70-vg70-cr-rev2-1-c23b54",
       "title": "Pegatron VA70_VG70 CR Rev2.1",
