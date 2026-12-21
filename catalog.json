@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:47Z",
+  "updated": "2026-12-21T18:56:55Z",
   "models": [
+    {
+      "id": "asrock-ep2c612d16nm-2t8r-rev-1-03-70-sxg-53aedb",
+      "title": "ASROCK EP2C612D16NM-2T8R REV 1.03 70-SXG2R0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:56:50Z",
+      "updated": "2026-12-21T18:56:50Z",
+      "release_id": 491689950,
+      "tag": "m-asrock-ep2c612d16nm-2t8r-rev-1-03-70-sxg-53aedb",
+      "board": {
+        "name": "ASROCK_EP2C612D16NM-2T8R_REV_1.03_70-SXG2R0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK EP2C612D16NM-2T8R REV 1.03 70-SXG2R0-A01 (BOARDVIEW).fz",
+        "size": 964611,
+        "sha256": "d4e600514c4ed80e575649f690152b6f9a4b3c8ee7db51b41711ef99e963088c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-ep2c612d16nm-2t8r-rev-1-03-70-sxg-53aedb/ASROCK_EP2C612D16NM-2T8R_REV_1.03_70-SXG2R0-A01_BOARDVIEW.fz",
+        "asset_id": 917394206
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-dl-e35lm1-r2-0-r2-00-boardiew-3ad750",
       "title": "ASRock DL-E35LM1 R2.0 r2.00 boardiew",
