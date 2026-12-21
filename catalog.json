@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:51Z",
+  "updated": "2026-12-21T19:50:57Z",
   "models": [
+    {
+      "id": "hp-dv7t-ef2fe9",
+      "title": "HP DV7t",
+      "description": "",
+      "added": "2026-12-21T19:50:54Z",
+      "updated": "2026-12-21T19:50:54Z",
+      "release_id": 491755597,
+      "tag": "m-hp-dv7t-ef2fe9",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV7t.pdf",
+        "original_name": "HP DV7t.pdf",
+        "size": 965087,
+        "sha256": "2ea9fb126861152ac80326ddf5ff26c94c66ce510221ea36172fd05703ac47c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv7t-ef2fe9/HP_DV7t.pdf",
+        "asset_id": 917600561
+      }
+    },
     {
       "id": "hp-dv6-7-discrete-bc2775",
       "title": "HP DV6-7 Discrete",
