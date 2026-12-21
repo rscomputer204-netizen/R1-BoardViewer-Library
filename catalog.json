@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:51Z",
+  "updated": "2026-12-21T17:45:58Z",
   "models": [
+    {
+      "id": "quanta-zp1-rev-3h-c26eaa",
+      "title": "QUANTA ZP1 - REV 3H",
+      "description": "",
+      "added": "2026-12-21T17:45:54Z",
+      "updated": "2026-12-21T17:45:54Z",
+      "release_id": 491605355,
+      "tag": "m-quanta-zp1-rev-3h-c26eaa",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZP1_-_REV_3H.pdf",
+        "original_name": "QUANTA ZP1 - REV 3H.pdf",
+        "size": 990429,
+        "sha256": "6bb5b07d7be4c9d3d8eb0d7f758a93cea019476e42c9562bb6d0c27eafdee46e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zp1-rev-3h-c26eaa/QUANTA_ZP1_-_REV_3H.pdf",
+        "asset_id": 917109852
+      }
+    },
     {
       "id": "quanta-zp1-led-board-rev-3d-5374cc",
       "title": "QUANTA ZP1 - LED BOARD - REV 3D",
