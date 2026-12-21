@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:33Z",
+  "updated": "2026-12-21T17:41:40Z",
   "models": [
+    {
+      "id": "la-6911p-f17cab",
+      "title": "LA-6911P",
+      "description": "",
+      "added": "2026-12-21T17:41:37Z",
+      "updated": "2026-12-21T17:41:37Z",
+      "release_id": 491600361,
+      "tag": "m-la-6911p-f17cab",
+      "board": null,
+      "pdf": {
+        "name": "LA-6911P.pdf",
+        "original_name": "LA-6911P.pdf",
+        "size": 997243,
+        "sha256": "1e5149fc5189e7da76b140f009eedaaa31db3b429ec5d18d5f95b21f6191dc72",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-6911p-f17cab/LA-6911P.pdf",
+        "asset_id": 917092358
+      }
+    },
     {
       "id": "la-6631-acer-5336-5736z-ecfa1e",
       "title": "LA-6631 ACER 5336-5736Z",
