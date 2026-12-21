@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:58:25Z",
+  "updated": "2026-12-21T18:58:31Z",
   "models": [
+    {
+      "id": "asrock-h61m-vs3-r1-02-70-mxgnx0-b04-b0c1dd",
+      "title": "ASROCK H61M-VS3 R1.02 (70-MXGNX0-B04)",
+      "description": "",
+      "added": "2026-12-21T18:58:28Z",
+      "updated": "2026-12-21T18:58:28Z",
+      "release_id": 491691820,
+      "tag": "m-asrock-h61m-vs3-r1-02-70-mxgnx0-b04-b0c1dd",
+      "board": {
+        "name": "ASROCK_H61M-VS3_R1.02_70-MXGNX0-B04.fz",
+        "original_name": "ASROCK H61M-VS3 R1.02 (70-MXGNX0-B04).fz",
+        "size": 234065,
+        "sha256": "85982541b7f2a6bf95c4db9c5f77ec27e7acdc7b7271da3b1f687f348ae97d2b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-vs3-r1-02-70-mxgnx0-b04-b0c1dd/ASROCK_H61M-VS3_R1.02_70-MXGNX0-B04.fz",
+        "asset_id": 917400517
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-vs3-r1-02-70-mxgnx0-b03-00c08b",
       "title": "ASROCK H61M-VS3 R1.02 (70-MXGNX0-B03)",
