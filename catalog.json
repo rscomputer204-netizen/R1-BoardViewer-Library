@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:25Z",
+  "updated": "2026-12-21T17:38:31Z",
   "models": [
+    {
+      "id": "compal-la-b221p-rev-0-3-acer-aspire-e5-5-87539b",
+      "title": "COMPAL LA-B221P REV 0.3 ACER ASPIRE E5-551G",
+      "description": "",
+      "added": "2026-12-21T17:38:29Z",
+      "updated": "2026-12-21T17:38:29Z",
+      "release_id": 491596413,
+      "tag": "m-compal-la-b221p-rev-0-3-acer-aspire-e5-5-87539b",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B221P_REV_0.3_ACER_ASPIRE_E5-551G.pdf",
+        "original_name": "COMPAL LA-B221P REV 0.3 ACER ASPIRE E5-551G.pdf",
+        "size": 1625845,
+        "sha256": "d40cbdd3040cc2197a7ea1323f968e986421978821b2cd033a43c95a0b0859d5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b221p-rev-0-3-acer-aspire-e5-5-87539b/COMPAL_LA-B221P_REV_0.3_ACER_ASPIRE_E5-551G.pdf",
+        "asset_id": 917079640
+      }
+    },
     {
       "id": "compal-la-6552-c60a4d",
       "title": "COMPAL LA-6552",
