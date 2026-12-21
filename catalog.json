@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:11Z",
+  "updated": "2026-12-21T17:38:19Z",
   "models": [
+    {
+      "id": "compal-la-4491p-0830-acer-as4935-4935g-9d3105",
+      "title": "Compal LA-4491P_0830(acer AS4935 4935G)",
+      "description": "",
+      "added": "2026-12-21T17:38:15Z",
+      "updated": "2026-12-21T17:38:15Z",
+      "release_id": 491596127,
+      "tag": "m-compal-la-4491p-0830-acer-as4935-4935g-9d3105",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-4491P_0830_acer_AS4935_4935G.pdf",
+        "original_name": "Compal LA-4491P_0830(acer AS4935 4935G).pdf",
+        "size": 1371125,
+        "sha256": "7fa335f38e3a906e772b99c044c36f5c2644101c1bbbe83882cc0ca8af9fb3a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-4491p-0830-acer-as4935-4935g-9d3105/Compal_LA-4491P_0830_acer_AS4935_4935G.pdf",
+        "asset_id": 917078715
+      }
+    },
     {
       "id": "compal-la-3151p-79efb4",
       "title": "COMPAL LA-3151P",
