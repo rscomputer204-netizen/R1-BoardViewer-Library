@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:07Z",
+  "updated": "2026-12-21T18:54:14Z",
   "models": [
+    {
+      "id": "asrock-890fx-deluxe4-rev-1-03-70-mxgg90-db2717",
+      "title": "ASRock 890FX Deluxe4 Rev 1.03 (70-MXGG90-C13)",
+      "description": "",
+      "added": "2026-12-21T18:54:11Z",
+      "updated": "2026-12-21T18:54:11Z",
+      "release_id": 491686664,
+      "tag": "m-asrock-890fx-deluxe4-rev-1-03-70-mxgg90-db2717",
+      "board": {
+        "name": "ASRock_890FX_Deluxe4_Rev_1.03_70-MXGG90-C13.fz",
+        "original_name": "ASRock 890FX Deluxe4 Rev 1.03 (70-MXGG90-C13).fz",
+        "size": 592915,
+        "sha256": "b92cd487b088a28e710f55cbb58465b733c45129d5ee44201a518284783cc233",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-890fx-deluxe4-rev-1-03-70-mxgg90-db2717/ASRock_890FX_Deluxe4_Rev_1.03_70-MXGG90-C13.fz",
+        "asset_id": 917383642
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-880gm-le-fx-rev-1-03-70-mxgl10-b0-cc3f49",
       "title": "ASRock 880GM-LE FX Rev 1.03 (70-MXGL10-B01) BoardView",
