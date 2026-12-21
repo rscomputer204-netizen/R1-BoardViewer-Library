@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:11:55Z",
+  "updated": "2026-12-21T19:12:02Z",
   "models": [
+    {
+      "id": "asrock-fm2a75m-hd-r1-03-bfe0d0",
+      "title": "ASROCK_FM2A75M-HD+_R1.03",
+      "description": "",
+      "added": "2026-12-21T19:11:59Z",
+      "updated": "2026-12-21T19:11:59Z",
+      "release_id": 491707747,
+      "tag": "m-asrock-fm2a75m-hd-r1-03-bfe0d0",
+      "board": {
+        "name": "ASROCK_FM2A75M-HD_R1.03.fz",
+        "original_name": "ASROCK_FM2A75M-HD+_R1.03.fz",
+        "size": 371585,
+        "sha256": "c96635b4954d70f0d79b86cbb3e939e49ea948dee612d26de769c1e179480bf9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a75m-hd-r1-03-bfe0d0/ASROCK_FM2A75M-HD_R1.03.fz",
+        "asset_id": 917454014
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a75m-pro4-r1-03-152dc6",
       "title": "ASROCK_FM2A75M_PRO4+_R1.03",
