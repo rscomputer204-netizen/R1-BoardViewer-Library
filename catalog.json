@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:41Z",
+  "updated": "2026-12-21T17:28:47Z",
   "models": [
+    {
+      "id": "acer-tm-p645-a4dbh-la-b731p-r0-4-0925-8cc79f",
+      "title": "ACER TM P645 A4DBH LA-B731P R0.4 0925",
+      "description": "",
+      "added": "2026-12-21T17:28:44Z",
+      "updated": "2026-12-21T17:28:44Z",
+      "release_id": 491582989,
+      "tag": "m-acer-tm-p645-a4dbh-la-b731p-r0-4-0925-8cc79f",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TM_P645_A4DBH_LA-B731P_R0.4_0925.pdf",
+        "original_name": "ACER TM P645 A4DBH LA-B731P R0.4 0925.pdf",
+        "size": 1823006,
+        "sha256": "55c07006e18b1acbd742d183be5717b79112af653338eb67b349bb0d7baf6e6d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-tm-p645-a4dbh-la-b731p-r0-4-0925-8cc79f/ACER_TM_P645_A4DBH_LA-B731P_R0.4_0925.pdf",
+        "asset_id": 917038582
+      }
+    },
     {
       "id": "acer-timelinex-5820tg-4b3595",
       "title": "ACER TimelineX 5820TG",
