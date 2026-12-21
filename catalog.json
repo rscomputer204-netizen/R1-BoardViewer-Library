@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:29:21Z",
+  "updated": "2026-12-21T20:29:29Z",
   "models": [
+    {
+      "id": "ms-7150-10-0608-0f020f",
+      "title": "MS-7150-10_0608",
+      "description": "",
+      "added": "2026-12-21T20:29:25Z",
+      "updated": "2026-12-21T20:29:25Z",
+      "release_id": 491815513,
+      "tag": "m-ms-7150-10-0608-0f020f",
+      "board": null,
+      "pdf": {
+        "name": "MS-7150-10_0608.pdf",
+        "original_name": "MS-7150-10_0608.pdf",
+        "size": 1228979,
+        "sha256": "23381e9aa3bf649f2855c732a78a1ea86815f5c5452b3d6358656a349bdf1287",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7150-10-0608-0f020f/MS-7150-10_0608.pdf",
+        "asset_id": 917744554
+      }
+    },
     {
       "id": "ms-7150-0b-bom-0125-7d12a5",
       "title": "ms-7150-0b_bom-0125",
