@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:07:31Z",
+  "updated": "2026-12-21T19:07:37Z",
   "models": [
+    {
+      "id": "asrock-z170-oc-formula-rev-1-02-70-mxgr8-4136f0",
+      "title": "ASROCK Z170 OC FORMULA REV 1.02 70-MXGR80-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:07:34Z",
+      "updated": "2026-12-21T19:07:34Z",
+      "release_id": 491702637,
+      "tag": "m-asrock-z170-oc-formula-rev-1-02-70-mxgr8-4136f0",
+      "board": {
+        "name": "ASROCK_Z170_OC_FORMULA_REV_1.02_70-MXGR80-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z170 OC FORMULA REV 1.02 70-MXGR80-A01 (BOARDVIEW).fz",
+        "size": 598358,
+        "sha256": "518a1b3801d8036b64bcba5b6fdb7f9bd57d4118dd88e014018e8a311fa271da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-oc-formula-rev-1-02-70-mxgr8-4136f0/ASROCK_Z170_OC_FORMULA_REV_1.02_70-MXGR80-A01_BOARDVIEW.fz",
+        "asset_id": 917435778
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-gaming-k6-rev1-04-70-mxb040-c97dc3",
       "title": "ASROCK Z170 GAMING K6+ Rev1.04(70-MXB040-A13)",
