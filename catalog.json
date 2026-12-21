@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:51Z",
+  "updated": "2026-12-21T19:24:59Z",
   "models": [
+    {
+      "id": "asrock-sbc-310m-i5-4300u-rev-1-04-70-pxg-ab1927",
+      "title": "Asrock_SBC-310M_I5-4300U_Rev_1.04_70-PXG2N1-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:24:55Z",
+      "updated": "2026-12-21T19:24:55Z",
+      "release_id": 491722128,
+      "tag": "m-asrock-sbc-310m-i5-4300u-rev-1-04-70-pxg-ab1927",
+      "board": {
+        "name": "Asrock_SBC-310M_I5-4300U_Rev_1.04_70-PXG2N1-A01_BoardView.fz",
+        "original_name": "Asrock_SBC-310M_I5-4300U_Rev_1.04_70-PXG2N1-A01_BoardView.fz",
+        "size": 274880,
+        "sha256": "2702341b2a97f88f33e09b60b1670e5b92dd1246da39602e6d4e515ff15a5219",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-sbc-310m-i5-4300u-rev-1-04-70-pxg-ab1927/Asrock_SBC-310M_I5-4300U_Rev_1.04_70-PXG2N1-A01_BoardView.fz",
+        "asset_id": 917501110
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-sbc-210n-n2930-rev-1-08-70-pxg1u2-4d823a",
       "title": "Asrock_SBC-210N_N2930_Rev_1.08_70-PXG1U2-D03_BoardView",
