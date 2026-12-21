@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:44Z",
+  "updated": "2026-12-21T19:49:50Z",
   "models": [
+    {
+      "id": "hp-compaq-v3706tx-ea8a90",
+      "title": "HP Compaq V3706TX",
+      "description": "",
+      "added": "2026-12-21T19:49:47Z",
+      "updated": "2026-12-21T19:49:47Z",
+      "release_id": 491753207,
+      "tag": "m-hp-compaq-v3706tx-ea8a90",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_V3706TX.pdf",
+        "original_name": "HP Compaq V3706TX.pdf",
+        "size": 889198,
+        "sha256": "859c73262398b8c0b3030aff2ed70553b17dc65f2a644d79084c72416c76496a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-v3706tx-ea8a90/HP_Compaq_V3706TX.pdf",
+        "asset_id": 917595955
+      }
+    },
     {
       "id": "hp-compaq-presario-cq41-compal-la-4107p-55a407",
       "title": "HP COMPAQ PRESARIO CQ41 - COMPAL LA-4107P - REV 1.0",
