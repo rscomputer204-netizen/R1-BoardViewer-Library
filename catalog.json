@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:16:31Z",
+  "updated": "2026-12-21T19:16:38Z",
   "models": [
+    {
+      "id": "asrock-h61mv-itx-rev-1-01-70-mxgp80-a01-fde27c",
+      "title": "ASRock_H61MV-ITX_Rev_1.01_70-MXGP80-A01__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:16:35Z",
+      "updated": "2026-12-21T19:16:35Z",
+      "release_id": 491712990,
+      "tag": "m-asrock-h61mv-itx-rev-1-01-70-mxgp80-a01-fde27c",
+      "board": {
+        "name": "ASRock_H61MV-ITX_Rev_1.01_70-MXGP80-A01_BoardView.fz",
+        "original_name": "ASRock_H61MV-ITX_Rev_1.01_70-MXGP80-A01__BoardView.fz",
+        "size": 233111,
+        "sha256": "886b529899ab29dd50f40e122923eb4febb64ac050169e786d562838a194d350",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61mv-itx-rev-1-01-70-mxgp80-a01-fde27c/ASRock_H61MV-ITX_Rev_1.01_70-MXGP80-A01_BoardView.fz",
+        "asset_id": 917472123
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-vg4-rev-1-01-70-mxgqn0-a02-b-581515",
       "title": "ASRock_H61M-VG4_Rev_1.01_70-MXGQN0-A02__BoardView",
