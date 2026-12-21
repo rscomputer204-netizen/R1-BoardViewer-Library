@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:24Z",
+  "updated": "2026-12-21T17:35:31Z",
   "models": [
+    {
+      "id": "acer-tm3200-1359a5",
+      "title": "ACER_TM3200",
+      "description": "",
+      "added": "2026-12-21T17:35:27Z",
+      "updated": "2026-12-21T17:35:27Z",
+      "release_id": 491592200,
+      "tag": "m-acer-tm3200-1359a5",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TM3200.pdf",
+        "original_name": "ACER_TM3200.pdf",
+        "size": 1055175,
+        "sha256": "f35f2841865929f0ee2b07912bd5db0b54865cc69b0a0a0aff3a03dfc2a27694",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-tm3200-1359a5/ACER_TM3200.pdf",
+        "asset_id": 917067649
+      }
+    },
     {
       "id": "acer-timelinex-4820t-3d7dac",
       "title": "ACER_TimelineX_4820T",
