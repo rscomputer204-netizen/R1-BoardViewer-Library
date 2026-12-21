@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:22Z",
+  "updated": "2026-12-21T17:31:28Z",
   "models": [
+    {
+      "id": "acer-aspire-3810t-inventec-bap31-1310a22-126ef4",
+      "title": "Acer_Aspire_3810t_-_INVENTEC_BAP31_-_1310A2264501_-_REV_AX1Sec",
+      "description": "",
+      "added": "2026-12-21T17:31:24Z",
+      "updated": "2026-12-21T17:31:24Z",
+      "release_id": 491586738,
+      "tag": "m-acer-aspire-3810t-inventec-bap31-1310a22-126ef4",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3810t_-_INVENTEC_BAP31_-_1310A2264501_-_REV_AX1Sec.pdf",
+        "original_name": "Acer_Aspire_3810t_-_INVENTEC_BAP31_-_1310A2264501_-_REV_AX1Sec.pdf",
+        "size": 1109489,
+        "sha256": "2756bd759da01f334e3deb522822f4b4031af98235e89c9364d98a1c25a51828",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3810t-inventec-bap31-1310a22-126ef4/Acer_Aspire_3810t_-_INVENTEC_BAP31_-_1310A2264501_-_REV_AX1Sec.pdf",
+        "asset_id": 917050197
+      }
+    },
     {
       "id": "acer-aspire-3680-5b26b7",
       "title": "ACER_ASPIRE_3680",
