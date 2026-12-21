@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:36Z",
+  "updated": "2026-12-21T17:15:41Z",
   "models": [
+    {
+      "id": "acer-4330-compal-la-4421p-0808-3b81b3",
+      "title": "Acer 4330 Compal LA-4421P_0808",
+      "description": "",
+      "added": "2026-12-21T17:15:38Z",
+      "updated": "2026-12-21T17:15:38Z",
+      "release_id": 491566358,
+      "tag": "m-acer-4330-compal-la-4421p-0808-3b81b3",
+      "board": null,
+      "pdf": {
+        "name": "Acer_4330_Compal_LA-4421P_0808.pdf",
+        "original_name": "Acer 4330 Compal LA-4421P_0808.pdf",
+        "size": 1627990,
+        "sha256": "6a0002e0b631dbcadee2f49c972ab2c78decf99642bb53bcba5536421e9db197",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4330-compal-la-4421p-0808-3b81b3/Acer_4330_Compal_LA-4421P_0808.pdf",
+        "asset_id": 916982359
+      }
+    },
     {
       "id": "acer-3935-d7d3a9",
       "title": "ACER 3935",
