@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:31Z",
+  "updated": "2026-12-21T17:35:37Z",
   "models": [
+    {
+      "id": "acer-travelmate-290-compal-la-1881-9f43e9",
+      "title": "Acer_Travelmate_290_COMPAL_LA-1881",
+      "description": "",
+      "added": "2026-12-21T17:35:34Z",
+      "updated": "2026-12-21T17:35:34Z",
+      "release_id": 491592361,
+      "tag": "m-acer-travelmate-290-compal-la-1881-9f43e9",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Travelmate_290_COMPAL_LA-1881.pdf",
+        "original_name": "Acer_Travelmate_290_COMPAL_LA-1881.pdf",
+        "size": 881649,
+        "sha256": "7df18759259fed675ee28a4f33f37e204faa423a28e1107c8d38bf9cfd65b7d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-290-compal-la-1881-9f43e9/Acer_Travelmate_290_COMPAL_LA-1881.pdf",
+        "asset_id": 917068161
+      }
+    },
     {
       "id": "acer-tm3200-1359a5",
       "title": "ACER_TM3200",
