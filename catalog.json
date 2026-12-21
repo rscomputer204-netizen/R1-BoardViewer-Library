@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:09Z",
+  "updated": "2026-12-21T19:50:16Z",
   "models": [
+    {
+      "id": "hp-dv4-compal-la-4101p-ich9-rev-03-e5019e",
+      "title": "HP DV4 - COMPAL LA-4101P ICH9 - REV 03",
+      "description": "",
+      "added": "2026-12-21T19:50:13Z",
+      "updated": "2026-12-21T19:50:13Z",
+      "release_id": 491753723,
+      "tag": "m-hp-dv4-compal-la-4101p-ich9-rev-03-e5019e",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4_-_COMPAL_LA-4101P_ICH9_-_REV_03.pdf",
+        "original_name": "HP DV4 - COMPAL LA-4101P ICH9 - REV 03.pdf",
+        "size": 1718889,
+        "sha256": "a69c84491a127fa997665c12efeed1004472c88ae1624e928d2080bd44cc6cab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4-compal-la-4101p-ich9-rev-03-e5019e/HP_DV4_-_COMPAL_LA-4101P_ICH9_-_REV_03.pdf",
+        "asset_id": 917597680
+      }
+    },
     {
       "id": "hp-dv3-la-4732p-uma-c744d3",
       "title": "HP DV3 LA-4732P_UMA",
