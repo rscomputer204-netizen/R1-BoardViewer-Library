@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:18Z",
+  "updated": "2026-12-21T19:09:25Z",
   "models": [
+    {
+      "id": "asrock-a78-m1-rev-1-01a-69m225x00a08-0c3eac",
+      "title": "ASROCK_A78-M1_Rev_1.01A_69M225X00A08_",
+      "description": "",
+      "added": "2026-12-21T19:09:21Z",
+      "updated": "2026-12-21T19:09:21Z",
+      "release_id": 491704675,
+      "tag": "m-asrock-a78-m1-rev-1-01a-69m225x00a08-0c3eac",
+      "board": {
+        "name": "ASROCK_A78-M1_Rev_1.01A_69M225X00A08.fz",
+        "original_name": "ASROCK_A78-M1_Rev_1.01A_69M225X00A08_.fz",
+        "size": 305846,
+        "sha256": "4994f65d2e2a933f57e505334f249c9d72edb4afe2b73413cd8857df2cbf3a61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a78-m1-rev-1-01a-69m225x00a08-0c3eac/ASROCK_A78-M1_Rev_1.01A_69M225X00A08.fz",
+        "asset_id": 917443728
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a78-m1-rev-1-01a-69m225x00a06-926a90",
       "title": "ASROCK_A78-M1_Rev_1.01A_69M225X00A06_",
