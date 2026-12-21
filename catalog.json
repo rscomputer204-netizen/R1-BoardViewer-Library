@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:09Z",
+  "updated": "2026-12-21T17:45:15Z",
   "models": [
+    {
+      "id": "quanta-zhkd-rev-1a-acer-aspire-es1-131-26d2e6",
+      "title": "QUANTA ZHKD REV 1A (ACER ASPIRE ES1-131)",
+      "description": "",
+      "added": "2026-12-21T17:45:12Z",
+      "updated": "2026-12-21T17:45:12Z",
+      "release_id": 491604581,
+      "tag": "m-quanta-zhkd-rev-1a-acer-aspire-es1-131-26d2e6",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHKD_REV_1A_ACER_ASPIRE_ES1-131.pdf",
+        "original_name": "QUANTA ZHKD REV 1A (ACER ASPIRE ES1-131).pdf",
+        "size": 980457,
+        "sha256": "814f42e162b2b6c2b95ed79ffbf9265129b99fdd87873880913ba3254b99140d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhkd-rev-1a-acer-aspire-es1-131-26d2e6/QUANTA_ZHKD_REV_1A_ACER_ASPIRE_ES1-131.pdf",
+        "asset_id": 917106959
+      }
+    },
     {
       "id": "quanta-ze6-rev-1b-acer-aspire-one-d257-e4c5d2",
       "title": "QUANTA ZE6 REV 1B (ACER ASPIRE ONE D257)",
