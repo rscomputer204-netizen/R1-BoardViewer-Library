@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:59Z",
+  "updated": "2026-12-21T17:40:05Z",
   "models": [
+    {
+      "id": "ecs-h11h4-ad-skylake-s-v1-0-rev-1-0-acer-27a30c",
+      "title": "ECS_H11H4-AD_SKYLAKE-S_V1_0_REV_1_0_-_Acer_Aspire_T3-710",
+      "description": "",
+      "added": "2026-12-21T17:40:02Z",
+      "updated": "2026-12-21T17:40:02Z",
+      "release_id": 491598452,
+      "tag": "m-ecs-h11h4-ad-skylake-s-v1-0-rev-1-0-acer-27a30c",
+      "board": null,
+      "pdf": {
+        "name": "ECS_H11H4-AD_SKYLAKE-S_V1_0_REV_1_0_-_Acer_Aspire_T3-710.pdf",
+        "original_name": "ECS_H11H4-AD_SKYLAKE-S_V1_0_REV_1_0_-_Acer_Aspire_T3-710.pdf",
+        "size": 1791719,
+        "sha256": "22242f9c42e9de76b7914e0c2ff276ec4f60a915a2c60817da5e902b57be1016",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ecs-h11h4-ad-skylake-s-v1-0-rev-1-0-acer-27a30c/ECS_H11H4-AD_SKYLAKE-S_V1_0_REV_1_0_-_Acer_Aspire_T3-710.pdf",
+        "asset_id": 917086200
+      }
+    },
     {
       "id": "ecs-q77h2-ad-rev-1-0-schematic-9fc9b3",
       "title": "ECS Q77H2-AD Rev 1.0 Schematic",
