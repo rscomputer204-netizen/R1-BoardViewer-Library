@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:46Z",
+  "updated": "2026-12-21T17:23:51Z",
   "models": [
+    {
+      "id": "acer-aspire-r7-371t-quanta-zs8-rev-1a-da-3a699b",
+      "title": "Acer Aspire R7-371T Quanta ZS8 Rev 1A DA0ZS8MB8E0",
+      "description": "",
+      "added": "2026-12-21T17:23:48Z",
+      "updated": "2026-12-21T17:23:48Z",
+      "release_id": 491576392,
+      "tag": "m-acer-aspire-r7-371t-quanta-zs8-rev-1a-da-3a699b",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_R7-371T_Quanta_ZS8_Rev_1A_DA0ZS8MB8E0.pdf",
+        "original_name": "Acer Aspire R7-371T Quanta ZS8 Rev 1A DA0ZS8MB8E0.pdf",
+        "size": 1026403,
+        "sha256": "a0efab498a708ef9cb4eb23ac1726f22199a804e83e75bba41d407493c35ec62",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-r7-371t-quanta-zs8-rev-1a-da-3a699b/Acer_Aspire_R7-371T_Quanta_ZS8_Rev_1A_DA0ZS8MB8E0.pdf",
+        "asset_id": 917018345
+      }
+    },
     {
       "id": "acer-aspire-one-d270-quanta-ze7-a71e93",
       "title": "Acer Aspire One D270 Quanta ZE7",
