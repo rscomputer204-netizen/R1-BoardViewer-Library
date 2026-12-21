@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:55Z",
+  "updated": "2026-12-21T18:57:01Z",
   "models": [
+    {
+      "id": "asrock-fatal1ty-b150-gaming-k4-d3-rev-1-76958c",
+      "title": "ASRock Fatal1ty B150 Gaming K4_D3 Rev 1.02 Boardview(FZ)",
+      "description": "",
+      "added": "2026-12-21T18:56:57Z",
+      "updated": "2026-12-21T18:56:57Z",
+      "release_id": 491690070,
+      "tag": "m-asrock-fatal1ty-b150-gaming-k4-d3-rev-1-76958c",
+      "board": {
+        "name": "ASRock_Fatal1ty_B150_Gaming_K4_D3_Rev_1.02_Boardview_FZ.fz",
+        "original_name": "ASRock Fatal1ty B150 Gaming K4_D3 Rev 1.02 Boardview(FZ).fz",
+        "size": 506512,
+        "sha256": "9a161721eb7e2194be907d034426f582c511db8c0663cfb55d778d9cd32f4df3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fatal1ty-b150-gaming-k4-d3-rev-1-76958c/ASRock_Fatal1ty_B150_Gaming_K4_D3_Rev_1.02_Boardview_FZ.fz",
+        "asset_id": 917394627
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-ep2c612d16nm-2t8r-rev-1-03-70-sxg-53aedb",
       "title": "ASROCK EP2C612D16NM-2T8R REV 1.03 70-SXG2R0-A01 (BOARDVIEW)",
