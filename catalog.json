@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:03:37Z",
+  "updated": "2026-12-21T19:03:43Z",
   "models": [
+    {
+      "id": "asrock-z77-pro4-m-rev-1-05-80-mxgm30-a1a-3fd599",
+      "title": "ASRock Z77 PRO4-M Rev 1.05 (80-MXGM30-A1A11) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:03:40Z",
+      "updated": "2026-12-21T19:03:40Z",
+      "release_id": 491698187,
+      "tag": "m-asrock-z77-pro4-m-rev-1-05-80-mxgm30-a1a-3fd599",
+      "board": {
+        "name": "ASRock_Z77_PRO4-M_Rev_1.05_80-MXGM30-A1A11_BoardView.fz",
+        "original_name": "ASRock Z77 PRO4-M Rev 1.05 (80-MXGM30-A1A11) BoardView.fz",
+        "size": 437653,
+        "sha256": "40b02837de94843c805432e5cf01ad05f043d3d6552de3f7232c6b090200ce7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z77-pro4-m-rev-1-05-80-mxgm30-a1a-3fd599/ASRock_Z77_PRO4-M_Rev_1.05_80-MXGM30-A1A11_BoardView.fz",
+        "asset_id": 917420528
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z77-extreme6-rev-1-02-boardview-c84ae9",
       "title": "ASROCK Z77 EXTREME6 REV 1.02 (BOARDVIEW)",
