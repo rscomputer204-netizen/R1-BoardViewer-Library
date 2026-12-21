@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:23Z",
+  "updated": "2026-12-21T19:50:29Z",
   "models": [
+    {
+      "id": "hp-dv4-cq40-amd-discrete-compal-la-4112p-1a358f",
+      "title": "HP DV4 CQ40 - AMD DISCRETE - COMPAL LA-4112P - REV 0.1",
+      "description": "",
+      "added": "2026-12-21T19:50:26Z",
+      "updated": "2026-12-21T19:50:26Z",
+      "release_id": 491754071,
+      "tag": "m-hp-dv4-cq40-amd-discrete-compal-la-4112p-1a358f",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4_CQ40_-_AMD_DISCRETE_-_COMPAL_LA-4112P_-_REV_0.1.pdf",
+        "original_name": "HP DV4 CQ40 - AMD DISCRETE - COMPAL LA-4112P - REV 0.1.pdf",
+        "size": 1159009,
+        "sha256": "5d424cf8f305e73f18691046bced6a697c60d62e8279fed537d52838f642ecb6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4-cq40-amd-discrete-compal-la-4112p-1a358f/HP_DV4_CQ40_-_AMD_DISCRETE_-_COMPAL_LA-4112P_-_REV_0.1.pdf",
+        "asset_id": 917598590
+      }
+    },
     {
       "id": "hp-dv4-compal-la-4102p-ich9-vga-rev-04-75b69f",
       "title": "HP DV4 - COMPAL LA-4102P ICH9 VGA - REV 04",
