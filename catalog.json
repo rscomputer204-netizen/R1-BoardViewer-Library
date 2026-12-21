@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:10Z",
+  "updated": "2026-12-21T19:05:17Z",
   "models": [
+    {
+      "id": "asrock-z87-pro4-70-mxgpp0-a16-rev-1-05-b-5957a2",
+      "title": "ASROCK Z87 PRO4 (70-MXGPP0-A16 REV 1.05 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:05:14Z",
+      "updated": "2026-12-21T19:05:14Z",
+      "release_id": 491700000,
+      "tag": "m-asrock-z87-pro4-70-mxgpp0-a16-rev-1-05-b-5957a2",
+      "board": {
+        "name": "ASROCK_Z87_PRO4_70-MXGPP0-A16_REV_1.05_BOARDVIEW.fz",
+        "original_name": "ASROCK Z87 PRO4 (70-MXGPP0-A16 REV 1.05 (BOARDVIEW).fz",
+        "size": 397433,
+        "sha256": "a1e02060550c7241071e9d89980e9167703353a0a06945309cfe82931a8036e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-pro4-70-mxgpp0-a16-rev-1-05-b-5957a2/ASROCK_Z87_PRO4_70-MXGPP0-A16_REV_1.05_BOARDVIEW.fz",
+        "asset_id": 917426553
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-pro4-70-mxgpp0-a15-rev-1-05-b-7359f8",
       "title": "ASROCK Z87 PRO4 (70-MXGPP0-A15 REV 1.05 (BOARDVIEW)",
