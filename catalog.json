@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:54Z",
+  "updated": "2026-12-21T19:02:00Z",
   "models": [
+    {
+      "id": "asrock-p75-pro3-rev-1-02-70-mxgnm0-a03-b-983e3f",
+      "title": "ASROCK P75 PRO3 REV 1.02 70-MXGNM0-A03 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:01:57Z",
+      "updated": "2026-12-21T19:01:57Z",
+      "release_id": 491696017,
+      "tag": "m-asrock-p75-pro3-rev-1-02-70-mxgnm0-a03-b-983e3f",
+      "board": {
+        "name": "ASROCK_P75_PRO3_REV_1.02_70-MXGNM0-A03_BOARDVIEW.fz",
+        "original_name": "ASROCK P75 PRO3 REV 1.02 70-MXGNM0-A03 (BOARDVIEW).fz",
+        "size": 340422,
+        "sha256": "98caafa88615731357c38a01323222b5bfab3546879b0332c5917be149168d28",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-p75-pro3-rev-1-02-70-mxgnm0-a03-b-983e3f/ASROCK_P75_PRO3_REV_1.02_70-MXGNM0-A03_BOARDVIEW.fz",
+        "asset_id": 917414011
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-p67-professional-70-mxgh20-a02-re-c21e3d",
       "title": "ASROCK P67 PROFESSIONAL 70-MXGH20-A02 REV 1.02 (BOARDVIEW)",
