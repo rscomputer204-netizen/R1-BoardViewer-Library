@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:31Z",
+  "updated": "2026-12-21T19:53:37Z",
   "models": [
+    {
+      "id": "hp-compaq-2230s-40fe5e",
+      "title": "HP_Compaq_2230s",
+      "description": "",
+      "added": "2026-12-21T19:53:34Z",
+      "updated": "2026-12-21T19:53:34Z",
+      "release_id": 491759739,
+      "tag": "m-hp-compaq-2230s-40fe5e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_2230s.pdf",
+        "original_name": "HP_Compaq_2230s.pdf",
+        "size": 618618,
+        "sha256": "7089e7f56c3c21f44ee4987dd3284c6184eb01aed68c12ecf8e00cf40e53fc8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2230s-40fe5e/HP_Compaq_2230s.pdf",
+        "asset_id": 917610200
+      }
+    },
     {
       "id": "hp-6525s-540-541-ddd-dis-gddr1-a01-20070-4d2729",
       "title": "HP_6525S_540_541_DDD-DIS-GDDR1-A01-20070621",
