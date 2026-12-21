@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:22Z",
+  "updated": "2026-12-21T19:51:30Z",
   "models": [
+    {
+      "id": "hp-dv3000-diablo-si-build-ax1-249354",
+      "title": "HP DV3000 DIABLO SI Build AX1",
+      "description": "",
+      "added": "2026-12-21T19:51:26Z",
+      "updated": "2026-12-21T19:51:26Z",
+      "release_id": 491756710,
+      "tag": "m-hp-dv3000-diablo-si-build-ax1-249354",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3000_DIABLO_SI_Build_AX1.pdf",
+        "original_name": "HP DV3000 DIABLO SI Build AX1.pdf",
+        "size": 1172471,
+        "sha256": "c11a39abbe549147e7552f124d231531c6912eea17e27bae634fa459f71988f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3000-diablo-si-build-ax1-249354/HP_DV3000_DIABLO_SI_Build_AX1.pdf",
+        "asset_id": 917602480
+      }
+    },
     {
       "id": "hp-dv3000-diablo20-60502215501-45d517",
       "title": "HP DV3000 - DIABLO20 60502215501",
