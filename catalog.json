@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:06Z",
+  "updated": "2026-12-21T19:02:13Z",
   "models": [
+    {
+      "id": "asrock-q77m-vpro-r1-01-70-mxgld0-a01-67c20a",
+      "title": "ASROCK Q77M VPRO R1.01 (70-MXGLD0-A01)",
+      "description": "",
+      "added": "2026-12-21T19:02:10Z",
+      "updated": "2026-12-21T19:02:10Z",
+      "release_id": 491696293,
+      "tag": "m-asrock-q77m-vpro-r1-01-70-mxgld0-a01-67c20a",
+      "board": {
+        "name": "ASROCK_Q77M_VPRO_R1.01_70-MXGLD0-A01.fz",
+        "original_name": "ASROCK Q77M VPRO R1.01 (70-MXGLD0-A01).fz",
+        "size": 401329,
+        "sha256": "d4e4d92838f05c88b4a1f37b66d0b88a732ca8f124848d499b414332fdd30dc0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-q77m-vpro-r1-01-70-mxgld0-a01-67c20a/ASROCK_Q77M_VPRO_R1.01_70-MXGLD0-A01.fz",
+        "asset_id": 917414733
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-p85-pro3-rev-1-01-70-mxgqr0-a11-b-01af44",
       "title": "ASROCK P85 PRO3 REV 1.01 70-MXGQR0-A11 (BOARDVIEW)",
