@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:59:44Z",
+  "updated": "2026-12-21T18:59:50Z",
   "models": [
+    {
+      "id": "asrock-h81m-dgs-r2-70-mxgsr3-b01-rev-2-0-20ce2e",
+      "title": "ASRock H81M-DGS R2 (70-MXGSR3-B01) REV 2.01 - BoardView (.FZ)",
+      "description": "",
+      "added": "2026-12-21T18:59:47Z",
+      "updated": "2026-12-21T18:59:47Z",
+      "release_id": 491693277,
+      "tag": "m-asrock-h81m-dgs-r2-70-mxgsr3-b01-rev-2-0-20ce2e",
+      "board": {
+        "name": "ASRock_H81M-DGS_R2_70-MXGSR3-B01_REV_2.01_-_BoardView_.FZ.fz",
+        "original_name": "ASRock H81M-DGS R2 (70-MXGSR3-B01) REV 2.01 - BoardView (.FZ).fz",
+        "size": 302379,
+        "sha256": "54b4b43c6af0ee443aad4f5f7e43ed2a7daff4759d06a2ecf154b2084ed36239",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81m-dgs-r2-70-mxgsr3-b01-rev-2-0-20ce2e/ASRock_H81M-DGS_R2_70-MXGSR3-B01_REV_2.01_-_BoardView_.FZ.fz",
+        "asset_id": 917405438
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h81m-dgs-r2-70-mxgsr2-b03-rev-2-0-82988b",
       "title": "ASRock H81M-DGS R2 (70-MXGSR2-B03) REV 2.01 - BoardView (.FZ)",
