@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:42Z",
+  "updated": "2026-12-21T18:57:48Z",
   "models": [
+    {
+      "id": "asrock-fm2a58m-boardview-a4b5cc",
+      "title": "ASROCK FM2A58M (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:57:45Z",
+      "updated": "2026-12-21T18:57:45Z",
+      "release_id": 491690983,
+      "tag": "m-asrock-fm2a58m-boardview-a4b5cc",
+      "board": {
+        "name": "ASROCK_FM2A58M_BOARDVIEW.fz",
+        "original_name": "ASROCK FM2A58M (BOARDVIEW).fz",
+        "size": 364929,
+        "sha256": "0afd4222364878803112389392ec58f897bb30d93f50b7b2ffb5587f972e437c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a58m-boardview-a4b5cc/ASROCK_FM2A58M_BOARDVIEW.fz",
+        "asset_id": 917397831
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a55m-vg3-rev-1-00-70-mxgsm0-a3-74986e",
       "title": "ASROCK FM2A55M-VG3+ REV 1.00 70-MXGSM0-A33 (BOARDVIEW)",
