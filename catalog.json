@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:08Z",
+  "updated": "2026-12-21T18:57:14Z",
   "models": [
+    {
+      "id": "asrock-fatal1ty-z97x-killer-rev-1-03-70-231d60",
+      "title": "ASRock Fatal1ty Z97X Killer Rev 1.03 70-MXGU30-A02 Boardview(FZ)",
+      "description": "",
+      "added": "2026-12-21T18:57:11Z",
+      "updated": "2026-12-21T18:57:11Z",
+      "release_id": 491690330,
+      "tag": "m-asrock-fatal1ty-z97x-killer-rev-1-03-70-231d60",
+      "board": {
+        "name": "ASRock_Fatal1ty_Z97X_Killer_Rev_1.03_70-MXGU30-A02_Boardview_FZ.fz",
+        "original_name": "ASRock Fatal1ty Z97X Killer Rev 1.03 70-MXGU30-A02  Boardview(FZ).fz",
+        "size": 413716,
+        "sha256": "ee6051958fd20664d5ff2d669e1f6db55d82857361a87f622a09ebeb1b7a115e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fatal1ty-z97x-killer-rev-1-03-70-231d60/ASRock_Fatal1ty_Z97X_Killer_Rev_1.03_70-MXGU30-A02_Boardview_FZ.fz",
+        "asset_id": 917395617
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fatal1ty-x99-professional-rev-1-0-e1d4ef",
       "title": "ASRock Fatal1ty X99 Professional Rev 1.02 70-MXGW80-A01 BoardView",
