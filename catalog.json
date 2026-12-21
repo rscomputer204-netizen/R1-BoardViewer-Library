@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:48Z",
+  "updated": "2026-12-21T17:43:56Z",
   "models": [
+    {
+      "id": "quanta-gm6c-760392",
+      "title": "QUANTA GM6C",
+      "description": "",
+      "added": "2026-12-21T17:43:52Z",
+      "updated": "2026-12-21T17:43:52Z",
+      "release_id": 491603068,
+      "tag": "m-quanta-gm6c-760392",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_GM6C.pdf",
+        "original_name": "QUANTA GM6C.pdf",
+        "size": 1149538,
+        "sha256": "31cd4167d6d9b8414962522b14d4fe0125d88c2e9358acbb73a8a63ac5784b50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-gm6c-760392/QUANTA_GM6C.pdf",
+        "asset_id": 917101675
+      }
+    },
     {
       "id": "quanta-et2s-rev-3d-acer-aspire-1300-f5f137",
       "title": "QUANTA ET2S REV 3D (ACER ASPIRE 1300)",
