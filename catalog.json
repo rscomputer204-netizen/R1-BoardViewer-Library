@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:18:31Z",
+  "updated": "2026-12-21T19:18:39Z",
   "models": [
+    {
+      "id": "asrock-h110-m1-ar-rev-1-02-69m226750a02-610fcf",
+      "title": "ASRock_H110-M1_AR_Rev_1.02_69M226750A02__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:18:36Z",
+      "updated": "2026-12-21T19:18:36Z",
+      "release_id": 491715220,
+      "tag": "m-asrock-h110-m1-ar-rev-1-02-69m226750a02-610fcf",
+      "board": {
+        "name": "ASRock_H110-M1_AR_Rev_1.02_69M226750A02_BoardView.fz",
+        "original_name": "ASRock_H110-M1_AR_Rev_1.02_69M226750A02__BoardView.fz",
+        "size": 398129,
+        "sha256": "4c0bdaeee8247660b85d795427c2619742f4deed8deff52be476ca71292dee9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h110-m1-ar-rev-1-02-69m226750a02-610fcf/ASRock_H110-M1_AR_Rev_1.02_69M226750A02_BoardView.fz",
+        "asset_id": 917479414
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h97m-pro4-r1-01-70-mxgta0-a04-3c4e67",
       "title": "ASROCK_H97M PRO4_R1.01(70-MXGTA0-A04)",
