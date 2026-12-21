@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:02Z",
+  "updated": "2026-12-21T19:12:09Z",
   "models": [
+    {
+      "id": "asrock-fm2a78m-pro4-rev-1-03-70-mxgt10-a-bfad2c",
+      "title": "ASRock_FM2A78M_PRO4+_Rev_1.03_70-MXGT10-A23_BroadView",
+      "description": "",
+      "added": "2026-12-21T19:12:06Z",
+      "updated": "2026-12-21T19:12:06Z",
+      "release_id": 491707866,
+      "tag": "m-asrock-fm2a78m-pro4-rev-1-03-70-mxgt10-a-bfad2c",
+      "board": {
+        "name": "ASRock_FM2A78M_PRO4_Rev_1.03_70-MXGT10-A23_BroadView.fz",
+        "original_name": "ASRock_FM2A78M_PRO4+_Rev_1.03_70-MXGT10-A23_BroadView.fz",
+        "size": 421823,
+        "sha256": "8603cf730b399268e124ca400fe18c04a234aad786af04c22c46706a0d861c17",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a78m-pro4-rev-1-03-70-mxgt10-a-bfad2c/ASRock_FM2A78M_PRO4_Rev_1.03_70-MXGT10-A23_BroadView.fz",
+        "asset_id": 917454447
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a75m-hd-r1-03-bfe0d0",
       "title": "ASROCK_FM2A75M-HD+_R1.03",
