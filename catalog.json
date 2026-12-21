@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:14Z",
+  "updated": "2026-12-21T19:51:22Z",
   "models": [
+    {
+      "id": "hp-dv3000-diablo20-60502215501-45d517",
+      "title": "HP DV3000 - DIABLO20 60502215501",
+      "description": "",
+      "added": "2026-12-21T19:51:17Z",
+      "updated": "2026-12-21T19:51:17Z",
+      "release_id": 491756500,
+      "tag": "m-hp-dv3000-diablo20-60502215501-45d517",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3000_-_DIABLO20_60502215501.pdf",
+        "original_name": "HP DV3000 - DIABLO20 60502215501.pdf",
+        "size": 856860,
+        "sha256": "3a16fb4f26f7b39101a92d36c36b4a0f1be0c41104bc3978d805dbcfce499670",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3000-diablo20-60502215501-45d517/HP_DV3000_-_DIABLO20_60502215501.pdf",
+        "asset_id": 917602017
+      }
+    },
     {
       "id": "hp-dv3000-compal-la-4494p-a4eeb7",
       "title": "HP DV3000 - Compal LA-4494P",
