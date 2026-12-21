@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:48Z",
+  "updated": "2026-12-21T17:18:53Z",
   "models": [
+    {
+      "id": "acer-aspire-4930-compal-la-4201p-sc-588b15",
+      "title": "Acer Aspire 4930 - COMPAL LA-4201P - SC",
+      "description": "",
+      "added": "2026-12-21T17:18:50Z",
+      "updated": "2026-12-21T17:18:50Z",
+      "release_id": 491570335,
+      "tag": "m-acer-aspire-4930-compal-la-4201p-sc-588b15",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4930_-_COMPAL_LA-4201P_-_SC.pdf",
+        "original_name": "Acer Aspire 4930 - COMPAL LA-4201P - SC.pdf",
+        "size": 1280253,
+        "sha256": "1d4f66298bdd1a72c3d5cca3f3629cc56c72a2e4c2e83bc8b25fa68f43c4be09",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4930-compal-la-4201p-sc-588b15/Acer_Aspire_4930_-_COMPAL_LA-4201P_-_SC.pdf",
+        "asset_id": 916996334
+      }
+    },
     {
       "id": "acer-aspire-4830tg-830309",
       "title": "ACER Aspire 4830TG",
