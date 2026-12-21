@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:13Z",
+  "updated": "2026-12-21T17:18:18Z",
   "models": [
+    {
+      "id": "acer-aspire-4320-4720-4720g-4720z-quanta-28e8c7",
+      "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 1ASec",
+      "description": "",
+      "added": "2026-12-21T17:18:15Z",
+      "updated": "2026-12-21T17:18:15Z",
+      "release_id": 491569570,
+      "tag": "m-acer-aspire-4320-4720-4720g-4720z-quanta-28e8c7",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_REV_1ASec.pdf",
+        "original_name": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 1ASec.pdf",
+        "size": 1147957,
+        "sha256": "9ba0745b98e5e3cc72d10f8436559dfa4145f2a73c4be11f7ce845ff94a6f0a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4320-4720-4720g-4720z-quanta-28e8c7/Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_REV_1ASec.pdf",
+        "asset_id": 916993823
+      }
+    },
     {
       "id": "acer-aspire-4320-4720-4720g-4720z-quanta-fbef8c",
       "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - AUDIO BOARD",
