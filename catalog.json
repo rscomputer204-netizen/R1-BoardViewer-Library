@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:23Z",
+  "updated": "2026-12-21T17:39:29Z",
   "models": [
+    {
+      "id": "compal-pav70-acer-aspire-one-76f187",
+      "title": "Compal PAV70 (Acer Aspire One)",
+      "description": "",
+      "added": "2026-12-21T17:39:26Z",
+      "updated": "2026-12-21T17:39:26Z",
+      "release_id": 491597584,
+      "tag": "m-compal-pav70-acer-aspire-one-76f187",
+      "board": null,
+      "pdf": {
+        "name": "Compal_PAV70_Acer_Aspire_One.pdf",
+        "original_name": "Compal PAV70 (Acer Aspire One).pdf",
+        "size": 719973,
+        "sha256": "6b8c0d13adca8e0d6302298d7b968234bb5dc01afd5438ab50eee625f16ea8f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-pav70-acer-aspire-one-76f187/Compal_PAV70_Acer_Aspire_One.pdf",
+        "asset_id": 917083517
+      }
+    },
     {
       "id": "compal-la-e921p-acer-g3-571-8dae94",
       "title": "COMPAL LA-E921P ACER G3-571",
