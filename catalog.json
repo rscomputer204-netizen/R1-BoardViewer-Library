@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:23:35Z",
+  "updated": "2026-12-21T19:23:42Z",
   "models": [
+    {
+      "id": "asrock-n68-vgs3-fx-rev-1-02-70-mxgk80-b0-1ffd99",
+      "title": "ASRock_N68-VGS3_FX_Rev_1.02_70-MXGK80-B02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:23:39Z",
+      "updated": "2026-12-21T19:23:39Z",
+      "release_id": 491720706,
+      "tag": "m-asrock-n68-vgs3-fx-rev-1-02-70-mxgk80-b0-1ffd99",
+      "board": {
+        "name": "ASRock_N68-VGS3_FX_Rev_1.02_70-MXGK80-B02_BoardView.fz",
+        "original_name": "ASRock_N68-VGS3_FX_Rev_1.02_70-MXGK80-B02_BoardView.fz",
+        "size": 249518,
+        "sha256": "7fa466c581a8f82758b982d7b3b6f0a103d099e7dc17b4b9cc3b2748dd22cb8d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n68-vgs3-fx-rev-1-02-70-mxgk80-b0-1ffd99/ASRock_N68-VGS3_FX_Rev_1.02_70-MXGK80-B02_BoardView.fz",
+        "asset_id": 917496381
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n68-s-rev-1-10-70-mxgau0-e01-boar-d51b9e",
       "title": "ASRock_N68-S_Rev_1.10_70-MXGAU0-E01_BoardView",
