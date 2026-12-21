@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:15:29Z",
+  "updated": "2026-12-21T19:15:35Z",
   "models": [
+    {
+      "id": "asrock-h61m-hvgs-rev-1-00-70-mxgiz0-a13-3f60fa",
+      "title": "ASRock_H61M-HVGS_Rev_1.00_70-MXGIZ0-A13_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:15:32Z",
+      "updated": "2026-12-21T19:15:32Z",
+      "release_id": 491711831,
+      "tag": "m-asrock-h61m-hvgs-rev-1-00-70-mxgiz0-a13-3f60fa",
+      "board": {
+        "name": "ASRock_H61M-HVGS_Rev_1.00_70-MXGIZ0-A13_BoardView.fz",
+        "original_name": "ASRock_H61M-HVGS_Rev_1.00_70-MXGIZ0-A13_BoardView.fz",
+        "size": 318365,
+        "sha256": "43baafec86389dd4e09feb250f35e426195e9093bc4f133131398e0a3a7dd42f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-hvgs-rev-1-00-70-mxgiz0-a13-3f60fa/ASRock_H61M-HVGS_Rev_1.00_70-MXGIZ0-A13_BoardView.fz",
+        "asset_id": 917468004
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-hgs-rev-1-00-70-mxgkm0-a13-b-8747db",
       "title": "ASRock_H61M-HGS_Rev_1.00_70-MXGKM0-A13_BoardView",
