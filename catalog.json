@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:58Z",
+  "updated": "2026-12-21T17:38:04Z",
   "models": [
+    {
+      "id": "compal-b5w11-la-e061p-la-e061p-1-0-la-d6-2ecb09",
+      "title": "COMPAL B5W11 LA-E061P LA-E061P 1.0-LA-D671P (Acer Extensa 2540)",
+      "description": "",
+      "added": "2026-12-21T17:38:01Z",
+      "updated": "2026-12-21T17:38:01Z",
+      "release_id": 491595864,
+      "tag": "m-compal-b5w11-la-e061p-la-e061p-1-0-la-d6-2ecb09",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_B5W11_LA-E061P_LA-E061P_1.0-LA-D671P_Acer_Extensa_2540.pdf",
+        "original_name": "COMPAL B5W11 LA-E061P LA-E061P 1.0-LA-D671P (Acer Extensa 2540).pdf",
+        "size": 1493643,
+        "sha256": "f11409eb44ff8d2635f77ba317f0066fed76afb3963f083011ff75b6ac3a949b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-b5w11-la-e061p-la-e061p-1-0-la-d6-2ecb09/COMPAL_B5W11_LA-E061P_LA-E061P_1.0-LA-D671P_Acer_Extensa_2540.pdf",
+        "asset_id": 917077893
+      }
+    },
     {
       "id": "cheela-2-0-acer-9920-9920g-rev-a01-d62c8c",
       "title": "CHEELA 2.0 ACER 9920-9920G_REV.A01",
