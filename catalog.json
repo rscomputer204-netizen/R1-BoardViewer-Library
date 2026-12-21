@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:00Z",
+  "updated": "2026-12-21T17:23:06Z",
   "models": [
+    {
+      "id": "acer-aspire-one-ao751h-quanta-za3-rev-1a-e48694",
+      "title": "Acer Aspire One AO751H - QUANTA ZA3 - REV 1A",
+      "description": "",
+      "added": "2026-12-21T17:23:02Z",
+      "updated": "2026-12-21T17:23:02Z",
+      "release_id": 491575435,
+      "tag": "m-acer-aspire-one-ao751h-quanta-za3-rev-1a-e48694",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_AO751H_-_QUANTA_ZA3_-_REV_1A.pdf",
+        "original_name": "Acer Aspire One AO751H - QUANTA ZA3 - REV 1A.pdf",
+        "size": 965964,
+        "sha256": "37bfd30a466b933d162222ac51d1002dbf30b5336e593eccd54c05e395d410b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-ao751h-quanta-za3-rev-1a-e48694/Acer_Aspire_One_AO751H_-_QUANTA_ZA3_-_REV_1A.pdf",
+        "asset_id": 917014746
+      }
+    },
     {
       "id": "acer-aspire-one-ao532h-compal-la-5651p-n-90d7b1",
       "title": "Acer Aspire One AO532H - COMPAL LA-5651P NAV70 - REV 2.0",
