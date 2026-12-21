@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:53Z",
+  "updated": "2026-12-21T18:55:59Z",
   "models": [
+    {
+      "id": "asrock-b150m-pro4v-rev-1-02-70-mxb2w0-a0-e8addb",
+      "title": "ASRock B150M Pro4V Rev 1.02 70-MXB2W0-A02",
+      "description": "",
+      "added": "2026-12-21T18:55:56Z",
+      "updated": "2026-12-21T18:55:56Z",
+      "release_id": 491688905,
+      "tag": "m-asrock-b150m-pro4v-rev-1-02-70-mxb2w0-a0-e8addb",
+      "board": {
+        "name": "ASRock_B150M_Pro4V_Rev_1.02_70-MXB2W0-A02.fz",
+        "original_name": "ASRock B150M Pro4V Rev 1.02 70-MXB2W0-A02.fz",
+        "size": 410208,
+        "sha256": "194550e5d239e8ba5e2616d384b72c0bc9e5b651c7d3fb323eeb5906945acef9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b150m-pro4v-rev-1-02-70-mxb2w0-a0-e8addb/ASRock_B150M_Pro4V_Rev_1.02_70-MXB2W0-A02.fz",
+        "asset_id": 917390551
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b85m-pro4-rev-1-04-70-mxgq20-a11-d79e20",
       "title": "ASROCK B85M PRO4 REV 1.04 70-MXGQ20-A11 (BOARDVIEW)",
