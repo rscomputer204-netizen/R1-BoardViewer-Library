@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:04:40Z",
+  "updated": "2026-12-21T19:04:46Z",
   "models": [
+    {
+      "id": "asrock-z87-extreme6-r1-06-70-mxgmk0-a11-0c683d",
+      "title": "ASROCK Z87 EXTREME6_R1.06(70-MXGMK0-A11)",
+      "description": "",
+      "added": "2026-12-21T19:04:43Z",
+      "updated": "2026-12-21T19:04:43Z",
+      "release_id": 491699397,
+      "tag": "m-asrock-z87-extreme6-r1-06-70-mxgmk0-a11-0c683d",
+      "board": {
+        "name": "ASROCK_Z87_EXTREME6_R1.06_70-MXGMK0-A11.fz",
+        "original_name": "ASROCK Z87 EXTREME6_R1.06(70-MXGMK0-A11).fz",
+        "size": 528209,
+        "sha256": "2c26fddd0e4537a2c0acdf09fb56ffcc51f107bd605665ec434340ea7e5ce513",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-extreme6-r1-06-70-mxgmk0-a11-0c683d/ASROCK_Z87_EXTREME6_R1.06_70-MXGMK0-A11.fz",
+        "asset_id": 917424581
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-extreme6-r1-06-70-mxgmk0-a01-02d2d5",
       "title": "ASROCK Z87 EXTREME6 R1.06(70-MXGMK0-A01)",
