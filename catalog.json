@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:50Z",
+  "updated": "2026-12-21T19:02:56Z",
   "models": [
+    {
+      "id": "asrock-z68-pro3-gen3-rev-1-01-70-mxgjz0-423190",
+      "title": "ASROCK Z68 PRO3 GEN3 REV 1.01 70-MXGJZ0-A02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:02:53Z",
+      "updated": "2026-12-21T19:02:53Z",
+      "release_id": 491697260,
+      "tag": "m-asrock-z68-pro3-gen3-rev-1-01-70-mxgjz0-423190",
+      "board": {
+        "name": "ASROCK_Z68_PRO3_GEN3_REV_1.01_70-MXGJZ0-A02_BOARDVIEW.fz",
+        "original_name": "ASROCK Z68 PRO3 GEN3 REV 1.01 70-MXGJZ0-A02 (BOARDVIEW).fz",
+        "size": 427237,
+        "sha256": "73d211e2ca2a9294641bce6731daaf7effb7674c42d9659658c6e3c4e552db0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z68-pro3-gen3-rev-1-01-70-mxgjz0-423190/ASROCK_Z68_PRO3_GEN3_REV_1.01_70-MXGJZ0-A02_BOARDVIEW.fz",
+        "asset_id": 917417570
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x370-taichi-70-mxb500-a02-rev-1-0-7cab26",
       "title": "ASROCK X370 TAICHI 70-MXB500-A02 REV 1.05 (BOARDVIEW)",
