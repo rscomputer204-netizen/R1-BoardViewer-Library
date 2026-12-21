@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:29Z",
+  "updated": "2026-12-21T17:28:35Z",
   "models": [
+    {
+      "id": "acer-timeline-3810t-635603",
+      "title": "ACER Timeline 3810T",
+      "description": "",
+      "added": "2026-12-21T17:28:32Z",
+      "updated": "2026-12-21T17:28:32Z",
+      "release_id": 491582734,
+      "tag": "m-acer-timeline-3810t-635603",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Timeline_3810T.pdf",
+        "original_name": "ACER Timeline 3810T.pdf",
+        "size": 629658,
+        "sha256": "b3bbc966cfac4cab3958d7bcabe811d152c6196a79de1eb9df6d8ffe48d2473f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-timeline-3810t-635603/ACER_Timeline_3810T.pdf",
+        "asset_id": 917037731
+      }
+    },
     {
       "id": "acer-swift-sf713-51-boxsterdino-da0zdsmb-f76fed",
       "title": "ACER SWIFT SF713-51 BOXSTERDINO DA0ZDSMBAF0 ZDS ZDV MB RAMP 1",
