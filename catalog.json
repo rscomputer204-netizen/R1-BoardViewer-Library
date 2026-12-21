@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:28Z",
+  "updated": "2026-12-21T19:55:35Z",
   "models": [
+    {
+      "id": "hp-probook-4311s-3a4eb4",
+      "title": "HP_ProBook_4311s",
+      "description": "",
+      "added": "2026-12-21T19:55:33Z",
+      "updated": "2026-12-21T19:55:33Z",
+      "release_id": 491763159,
+      "tag": "m-hp-probook-4311s-3a4eb4",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4311s.pdf",
+        "original_name": "HP_ProBook_4311s.pdf",
+        "size": 795884,
+        "sha256": "20d1c500be1c734e600015bf8d1858480d95fcd032d63f6e9a5f92a881b8d322",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4311s-3a4eb4/HP_ProBook_4311s.pdf",
+        "asset_id": 917617589
+      }
+    },
     {
       "id": "hp-probook-4310s-428a42",
       "title": "HP_ProBook_4310S",
