@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:44Z",
+  "updated": "2026-12-21T17:48:49Z",
   "models": [
+    {
+      "id": "wistron-egret-uma-90w-rev-sc-b76998",
+      "title": "WISTRON EGRET - UMA 90W - REV SC",
+      "description": "",
+      "added": "2026-12-21T17:48:46Z",
+      "updated": "2026-12-21T17:48:46Z",
+      "release_id": 491608883,
+      "tag": "m-wistron-egret-uma-90w-rev-sc-b76998",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_UMA_90W_-_REV_SC.pdf",
+        "original_name": "WISTRON EGRET - UMA 90W - REV SC.pdf",
+        "size": 1119522,
+        "sha256": "351bfaefd5ccf68ffdee3ed4e9bd27c3c3ab6c29c4f68903acaece732f2389e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-uma-90w-rev-sc-b76998/WISTRON_EGRET_-_UMA_90W_-_REV_SC.pdf",
+        "asset_id": 917121704
+      }
+    },
     {
       "id": "wistron-egret-discrete-135w-rev-sc-affe70",
       "title": "WISTRON EGRET - DISCRETE 135W - REV SC",
