@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:23Z",
+  "updated": "2026-12-21T19:52:30Z",
   "models": [
+    {
+      "id": "hp-probook-5320-compal-la-6161p-laptop-s-a772ee",
+      "title": "HP Probook 5320 (Compal LA-6161P) Laptop Schematics",
+      "description": "",
+      "added": "2026-12-21T19:52:26Z",
+      "updated": "2026-12-21T19:52:26Z",
+      "release_id": 491757964,
+      "tag": "m-hp-probook-5320-compal-la-6161p-laptop-s-a772ee",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_5320_Compal_LA-6161P_Laptop_Schematics.pdf",
+        "original_name": "HP Probook 5320 (Compal LA-6161P) Laptop Schematics.pdf",
+        "size": 685971,
+        "sha256": "3c35cd0fa832b3611479e005b87efc548f5fe828cd95fb2eb80b86fc0add4d1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-5320-compal-la-6161p-laptop-s-a772ee/HP_Probook_5320_Compal_LA-6161P_Laptop_Schematics.pdf",
+        "asset_id": 917606192
+      }
+    },
     {
       "id": "hp-probook-5310m-compal-la-5221-a87077",
       "title": "HP ProBook 5310M Compal LA-5221",
