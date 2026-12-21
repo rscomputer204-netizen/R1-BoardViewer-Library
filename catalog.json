@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:11Z",
+  "updated": "2026-12-21T19:53:18Z",
   "models": [
+    {
+      "id": "hp-za5-61e1f8",
+      "title": "HP ZA5",
+      "description": "",
+      "added": "2026-12-21T19:53:15Z",
+      "updated": "2026-12-21T19:53:15Z",
+      "release_id": 491758987,
+      "tag": "m-hp-za5-61e1f8",
+      "board": null,
+      "pdf": {
+        "name": "HP_ZA5.pdf",
+        "original_name": "HP ZA5.pdf",
+        "size": 1152641,
+        "sha256": "d75c0b508701fd63fe16d336b4332eb08273585f40a639c94e6a1806fe6bfebe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-za5-61e1f8/HP_ZA5.pdf",
+        "asset_id": 917608952
+      }
+    },
     {
       "id": "hp-tx2500-880d7a",
       "title": "HP TX2500",
