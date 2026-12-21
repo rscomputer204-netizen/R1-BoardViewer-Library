@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:28Z",
+  "updated": "2026-12-21T17:41:33Z",
   "models": [
+    {
+      "id": "la-6631-acer-5336-5736z-ecfa1e",
+      "title": "LA-6631 ACER 5336-5736Z",
+      "description": "",
+      "added": "2026-12-21T17:41:30Z",
+      "updated": "2026-12-21T17:41:30Z",
+      "release_id": 491600218,
+      "tag": "m-la-6631-acer-5336-5736z-ecfa1e",
+      "board": null,
+      "pdf": {
+        "name": "LA-6631_ACER_5336-5736Z.pdf",
+        "original_name": "LA-6631 ACER 5336-5736Z.pdf",
+        "size": 742210,
+        "sha256": "3b5c59602a5b1a0b3afc902ee9c252c820ba32f963e7c401d018397e22ea2f01",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-6631-acer-5336-5736z-ecfa1e/LA-6631_ACER_5336-5736Z.pdf",
+        "asset_id": 917091963
+      }
+    },
     {
       "id": "la-6222p-nav70-mb-assy-401888-ao533-mb-s-a97b5a",
       "title": "LA-6222P NAV70 MB ASSY-(401888)-AO533-MB.SC102.001-MB.SC102.002-MB.SC102.003-MB.SC102.004",
