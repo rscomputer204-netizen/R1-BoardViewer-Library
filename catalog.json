@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:21Z",
+  "updated": "2026-12-21T17:37:28Z",
   "models": [
+    {
+      "id": "acer-tm2440-as3640-schematics-garda5-1-0-ddb3e6",
+      "title": "ACER-TM2440_AS3640_Schematics_GARDA5 -1-0426",
+      "description": "",
+      "added": "2026-12-21T17:37:24Z",
+      "updated": "2026-12-21T17:37:24Z",
+      "release_id": 491594838,
+      "tag": "m-acer-tm2440-as3640-schematics-garda5-1-0-ddb3e6",
+      "board": null,
+      "pdf": {
+        "name": "ACER-TM2440_AS3640_Schematics_GARDA5_-1-0426.pdf",
+        "original_name": "ACER-TM2440_AS3640_Schematics_GARDA5 -1-0426.pdf",
+        "size": 1848596,
+        "sha256": "772bead73f9bcff0a7203431827c5927715ebf0d05426fb667a78497d52c6193",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-tm2440-as3640-schematics-garda5-1-0-ddb3e6/ACER-TM2440_AS3640_Schematics_GARDA5_-1-0426.pdf",
+        "asset_id": 917075612
+      }
+    },
     {
       "id": "acer-aspire-e5-521-compal-la-b232p-66b02e",
       "title": "Acer-Aspire-E5-521-Compal-LA-B232P",
