@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:54Z",
+  "updated": "2026-12-21T17:49:00Z",
   "models": [
+    {
+      "id": "wistron-egret-vga-agp-i-64b4a4",
+      "title": "WISTRON EGRET - VGA AGP - I",
+      "description": "",
+      "added": "2026-12-21T17:48:57Z",
+      "updated": "2026-12-21T17:48:57Z",
+      "release_id": 491609119,
+      "tag": "m-wistron-egret-vga-agp-i-64b4a4",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_VGA_AGP_-_I.pdf",
+        "original_name": "WISTRON EGRET - VGA AGP -   I.pdf",
+        "size": 212234,
+        "sha256": "12a1b1df58711ea5bfc4283ad127cd836c55ca3e371dcf22978eb330d1f6b6b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-vga-agp-i-64b4a4/WISTRON_EGRET_-_VGA_AGP_-_I.pdf",
+        "asset_id": 917122686
+      }
+    },
     {
       "id": "wistron-egret-uma-135w-rev-sc-04da64",
       "title": "WISTRON EGRET - UMA 135W - REV SC",
