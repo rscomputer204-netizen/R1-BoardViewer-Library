@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:20Z",
+  "updated": "2026-12-21T17:48:25Z",
   "models": [
+    {
+      "id": "wistron-domino-bh-15300-1-rev-1m-acer-as-4c1cf4",
+      "title": "WISTRON DOMINO BH 15300-1 REV. 1M (ACER ASPIRE ES1-57 EX2530)",
+      "description": "",
+      "added": "2026-12-21T17:48:22Z",
+      "updated": "2026-12-21T17:48:22Z",
+      "release_id": 491608446,
+      "tag": "m-wistron-domino-bh-15300-1-rev-1m-acer-as-4c1cf4",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_DOMINO_BH_15300-1_REV._1M_ACER_ASPIRE_ES1-57_EX2530.pdf",
+        "original_name": "WISTRON DOMINO BH 15300-1 REV. 1M (ACER ASPIRE ES1-57 EX2530).pdf",
+        "size": 1602966,
+        "sha256": "0cd0e8a41f7a49ff54c49d2bc6f7f1e3a5838112f00741dc4a6ceaa46cb9dffb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-domino-bh-15300-1-rev-1m-acer-as-4c1cf4/WISTRON_DOMINO_BH_15300-1_REV._1M_ACER_ASPIRE_ES1-57_EX2530.pdf",
+        "asset_id": 917119936
+      }
+    },
     {
       "id": "quanta-zhg-a-12011017-acer-ao725-1f2eca",
       "title": "Quanta_ZHG_A_12011017_ACER_AO725",
