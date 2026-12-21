@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:08:52Z",
+  "updated": "2026-12-21T19:08:58Z",
   "models": [
+    {
+      "id": "asrock-880gm-le-r1-02-72d228",
+      "title": "ASRock_880GM-LE_r1.02",
+      "description": "",
+      "added": "2026-12-21T19:08:56Z",
+      "updated": "2026-12-21T19:08:56Z",
+      "release_id": 491704206,
+      "tag": "m-asrock-880gm-le-r1-02-72d228",
+      "board": {
+        "name": "ASRock_880GM-LE_r1.02.fz",
+        "original_name": "ASRock_880GM-LE_r1.02.fz",
+        "size": 340283,
+        "sha256": "6f793ae0e8fa1c0084338e8556f08dfdc91385d7456fb426dced48c921a2f314",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-880gm-le-r1-02-72d228/ASRock_880GM-LE_r1.02.fz",
+        "asset_id": 917442306
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a78m-pro4-rev-1-0270-mxgt20-a0-534187",
       "title": "ASRock__FM2A78M_PRO4_Rev_1.0270-MXGT20-A01_BroadView",
