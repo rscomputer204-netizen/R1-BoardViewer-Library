@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:13Z",
+  "updated": "2026-12-21T17:27:20Z",
   "models": [
+    {
+      "id": "acer-iconia-a500-c9dab7",
+      "title": "Acer Iconia A500",
+      "description": "",
+      "added": "2026-12-21T17:27:17Z",
+      "updated": "2026-12-21T17:27:17Z",
+      "release_id": 491581130,
+      "tag": "m-acer-iconia-a500-c9dab7",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Iconia_A500.pdf",
+        "original_name": "Acer Iconia A500.pdf",
+        "size": 628691,
+        "sha256": "3f6d35e3f8f1d922fe6333b5e4e0ac949bec0ba96976a5bbca41c9169f818062",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-iconia-a500-c9dab7/Acer_Iconia_A500.pdf",
+        "asset_id": 917032310
+      }
+    },
     {
       "id": "acer-i5-4750-5740g-5340-9bba9e",
       "title": "ACER I5 4750 5740G 5340",
