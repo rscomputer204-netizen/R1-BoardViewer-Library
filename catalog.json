@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:15Z",
+  "updated": "2026-12-21T17:41:22Z",
   "models": [
+    {
+      "id": "la-5893p-new71-6f4ff7",
+      "title": "LA-5893P NEW71",
+      "description": "",
+      "added": "2026-12-21T17:41:18Z",
+      "updated": "2026-12-21T17:41:18Z",
+      "release_id": 491600004,
+      "tag": "m-la-5893p-new71-6f4ff7",
+      "board": null,
+      "pdf": {
+        "name": "LA-5893P_NEW71.pdf",
+        "original_name": "LA-5893P NEW71.pdf",
+        "size": 1732337,
+        "sha256": "fc046180650960d106bf5e2fac06e0872d5d72db4b515f569f0ab41eca98c9d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-5893p-new71-6f4ff7/LA-5893P_NEW71.pdf",
+        "asset_id": 917091094
+      }
+    },
     {
       "id": "la-5521p-ffd230",
       "title": "LA-5521P",
