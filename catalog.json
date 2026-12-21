@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:28Z",
+  "updated": "2026-12-21T19:46:35Z",
   "models": [
+    {
+      "id": "compaq-presario2200-a10310",
+      "title": "compaq_presario2200",
+      "description": "",
+      "added": "2026-12-21T19:46:31Z",
+      "updated": "2026-12-21T19:46:31Z",
+      "release_id": 491747959,
+      "tag": "m-compaq-presario2200-a10310",
+      "board": null,
+      "pdf": {
+        "name": "compaq_presario2200.pdf",
+        "original_name": "compaq_presario2200.pdf",
+        "size": 992863,
+        "sha256": "e067e3ed8bd4b1bfb7b5681819d02c7d693d1f9c4e575e115fa64fb548fb98cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-presario2200-a10310/compaq_presario2200.pdf",
+        "asset_id": 917583504
+      }
+    },
     {
       "id": "compaq-f700-upload-1c1f2b",
       "title": "Compaq_F700_upload",
