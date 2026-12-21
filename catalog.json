@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:16Z",
+  "updated": "2026-12-21T20:07:22Z",
   "models": [
+    {
+      "id": "ms-6584-0a-644745",
+      "title": "MS-6584_0A",
+      "description": "",
+      "added": "2026-12-21T20:07:19Z",
+      "updated": "2026-12-21T20:07:19Z",
+      "release_id": 491779762,
+      "tag": "m-ms-6584-0a-644745",
+      "board": null,
+      "pdf": {
+        "name": "MS-6584_0A.pdf",
+        "original_name": "MS-6584_0A.pdf",
+        "size": 616030,
+        "sha256": "c1f0f7de82b3d82911176be0baacfe827bc6baf0f7be1d484ddf1421bbaec1a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6584-0a-644745/MS-6584_0A.pdf",
+        "asset_id": 917661989
+      }
+    },
     {
       "id": "ms6583-0a-0d1826",
       "title": "ms6583-0a",
