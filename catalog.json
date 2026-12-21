@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:19Z",
+  "updated": "2026-12-21T19:46:28Z",
   "models": [
+    {
+      "id": "compaq-f700-upload-1c1f2b",
+      "title": "Compaq_F700_upload",
+      "description": "",
+      "added": "2026-12-21T19:46:23Z",
+      "updated": "2026-12-21T19:46:23Z",
+      "release_id": 491747800,
+      "tag": "m-compaq-f700-upload-1c1f2b",
+      "board": null,
+      "pdf": {
+        "name": "Compaq_F700_upload.pdf",
+        "original_name": "Compaq_F700_upload.pdf",
+        "size": 1843434,
+        "sha256": "4fb68f4b4ded5e9c90734b2550a37a8ecad521565944dd3cca96410923604d29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-f700-upload-1c1f2b/Compaq_F700_upload.pdf",
+        "asset_id": 917583070
+      }
+    },
     {
       "id": "compaq-presario-2500-b5c57a",
       "title": "COMPAQ PRESARIO 2500",
