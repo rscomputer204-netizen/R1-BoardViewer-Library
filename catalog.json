@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:19Z",
+  "updated": "2026-12-21T19:13:25Z",
   "models": [
+    {
+      "id": "asrock-fm2a88x-pro-r2-rev-2-01-70-mxgux0-19723e",
+      "title": "ASROCK_FM2A88X_PRO+_R2_Rev_2.01_70-MXGUX0-A01_",
+      "description": "",
+      "added": "2026-12-21T19:13:22Z",
+      "updated": "2026-12-21T19:13:22Z",
+      "release_id": 491709314,
+      "tag": "m-asrock-fm2a88x-pro-r2-rev-2-01-70-mxgux0-19723e",
+      "board": {
+        "name": "ASROCK_FM2A88X_PRO_R2_Rev_2.01_70-MXGUX0-A01.fz",
+        "original_name": "ASROCK_FM2A88X_PRO+_R2_Rev_2.01_70-MXGUX0-A01_.fz",
+        "size": 369836,
+        "sha256": "8d432e991ce9875918b4498153349905f925b15cb553a7361c2164263d30048e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88x-pro-r2-rev-2-01-70-mxgux0-19723e/ASROCK_FM2A88X_PRO_R2_Rev_2.01_70-MXGUX0-A01.fz",
+        "asset_id": 917459570
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88x-extreme6-rev-1-02-70-mxgr-502cdb",
       "title": "ASROCK_FM2A88X_EXTREME6+_Rev_1.02_70-MXGRU0-A03_",
