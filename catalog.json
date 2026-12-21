@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:14:59Z",
+  "updated": "2026-12-21T20:15:08Z",
   "models": [
+    {
+      "id": "ms7005-20a-0506-c1-1a8200",
+      "title": "ms7005-20a_0506_c1",
+      "description": "",
+      "added": "2026-12-21T20:15:04Z",
+      "updated": "2026-12-21T20:15:04Z",
+      "release_id": 491794845,
+      "tag": "m-ms7005-20a-0506-c1-1a8200",
+      "board": null,
+      "pdf": {
+        "name": "ms7005-20a_0506_c1.pdf",
+        "original_name": "ms7005-20a_0506_c1.pdf",
+        "size": 637822,
+        "sha256": "6d18e29ce6c3cd48ee2447dc521a655a2f52a20b22be3e3fb0e671de08530d89",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7005-20a-0506-c1-1a8200/ms7005-20a_0506_c1.pdf",
+        "asset_id": 917690662
+      }
+    },
     {
       "id": "ms6797-10a-58fd09",
       "title": "MS6797-10A",
