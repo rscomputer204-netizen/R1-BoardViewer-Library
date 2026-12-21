@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:30Z",
+  "updated": "2026-12-21T19:13:37Z",
   "models": [
+    {
+      "id": "asrock-fm2a88x-killer-rev-1-00-70-mxgt60-d54b22",
+      "title": "ASRock_FM2A88X+_KILLER_Rev_1.00_70-MXGT60-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:13:34Z",
+      "updated": "2026-12-21T19:13:34Z",
+      "release_id": 491709610,
+      "tag": "m-asrock-fm2a88x-killer-rev-1-00-70-mxgt60-d54b22",
+      "board": {
+        "name": "ASRock_FM2A88X_KILLER_Rev_1.00_70-MXGT60-A01_BoardView.fz",
+        "original_name": "ASRock_FM2A88X+_KILLER_Rev_1.00_70-MXGT60-A01_BoardView.fz",
+        "size": 409508,
+        "sha256": "b2702ad16ef953e60b919af2bcac6e5e556844243a28b9195b5652c47f03f9e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88x-killer-rev-1-00-70-mxgt60-d54b22/ASRock_FM2A88X_KILLER_Rev_1.00_70-MXGT60-A01_BoardView.fz",
+        "asset_id": 917460437
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88x-pro-rev1-02-70-mxgrp3-a04-f337b1",
       "title": "ASROCK_FM2A88X_PRO+_Rev1.02_70-MXGRP3-A04_",
