@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:11Z",
+  "updated": "2026-12-21T19:45:30Z",
   "models": [
+    {
+      "id": "6050a0066801-mb-a02-hp6220-bf2a70",
+      "title": "6050a0066801-mb-a02 - hp6220",
+      "description": "",
+      "added": "2026-12-21T19:45:27Z",
+      "updated": "2026-12-21T19:45:27Z",
+      "release_id": 491746839,
+      "tag": "m-6050a0066801-mb-a02-hp6220-bf2a70",
+      "board": null,
+      "pdf": {
+        "name": "6050a0066801-mb-a02_-_hp6220.pdf",
+        "original_name": "6050a0066801-mb-a02 - hp6220.pdf",
+        "size": 1090178,
+        "sha256": "f67b4955b24f5867b9a1bbb3a8f27311ef8547607903bfc602a9c693622933d5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6050a0066801-mb-a02-hp6220-bf2a70/6050a0066801-mb-a02_-_hp6220.pdf",
+        "asset_id": 917579719
+      }
+    },
     {
       "id": "hp-elitebook-6440b-6540b-compal-la-4891p-b8e7d1",
       "title": "HP_ELITEBOOK_6440b_6540b_-_COMPAL_LA-4891P_KELL00_-_DIOR_DISCRETE_-_REV_0.1",
