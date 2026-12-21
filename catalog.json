@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:37Z",
+  "updated": "2026-12-21T19:53:45Z",
   "models": [
+    {
+      "id": "hp-compaq-cq40-amd-compal-la-4111p-5059ec",
+      "title": "HP_compaq_CQ40_AMD_Compal_LA-4111P",
+      "description": "",
+      "added": "2026-12-21T19:53:41Z",
+      "updated": "2026-12-21T19:53:41Z",
+      "release_id": 491760163,
+      "tag": "m-hp-compaq-cq40-amd-compal-la-4111p-5059ec",
+      "board": null,
+      "pdf": {
+        "name": "HP_compaq_CQ40_AMD_Compal_LA-4111P.pdf",
+        "original_name": "HP_compaq_CQ40_AMD_Compal_LA-4111P.pdf",
+        "size": 1024409,
+        "sha256": "8079a93fccc317446a7565f85521ed30f120e38978b04ff4cbd1fdd3387cd7aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq40-amd-compal-la-4111p-5059ec/HP_compaq_CQ40_AMD_Compal_LA-4111P.pdf",
+        "asset_id": 917610606
+      }
+    },
     {
       "id": "hp-compaq-2230s-40fe5e",
       "title": "HP_Compaq_2230s",
