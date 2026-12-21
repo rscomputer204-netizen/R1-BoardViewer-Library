@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:06Z",
+  "updated": "2026-12-21T19:54:14Z",
   "models": [
+    {
+      "id": "hp-cq50-fc3c06",
+      "title": "HP_CQ50",
+      "description": "",
+      "added": "2026-12-21T19:54:10Z",
+      "updated": "2026-12-21T19:54:10Z",
+      "release_id": 491761307,
+      "tag": "m-hp-cq50-fc3c06",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ50.pdf",
+        "original_name": "HP_CQ50.pdf",
+        "size": 1116950,
+        "sha256": "09d9ca30e3cc365208674e0c6e14b1fe023ba96f3f349e71faac4f5be5ae6203",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq50-fc3c06/HP_CQ50.pdf",
+        "asset_id": 917612315
+      }
+    },
     {
       "id": "hp-cq40-vitas-4a1148",
       "title": "HP_CQ40_VITAS",
