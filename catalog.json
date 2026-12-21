@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:29Z",
+  "updated": "2026-12-21T19:48:36Z",
   "models": [
+    {
+      "id": "hp-compaq-6515b-schematics-da0d12",
+      "title": "HP Compaq 6515B schematics",
+      "description": "",
+      "added": "2026-12-21T19:48:33Z",
+      "updated": "2026-12-21T19:48:33Z",
+      "release_id": 491751085,
+      "tag": "m-hp-compaq-6515b-schematics-da0d12",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6515B_schematics.pdf",
+        "original_name": "HP Compaq 6515B schematics.pdf",
+        "size": 1078882,
+        "sha256": "f338884ce679ad14fcb92f30a5b9cdf81b3871f817c7ed55d345e179c507e21c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6515b-schematics-da0d12/HP_Compaq_6515B_schematics.pdf",
+        "asset_id": 917591401
+      }
+    },
     {
       "id": "hp-compaq-6510b-schematics-d6c2d5",
       "title": "HP Compaq 6510B schematics",
