@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:14:22Z",
+  "updated": "2026-12-21T19:14:27Z",
   "models": [
+    {
+      "id": "asrock-h61m-dg3-usb3-rev-1-01-70-mxgnu0-29a18a",
+      "title": "ASRock_H61M-DG3_USB3_Rev_1.01_70-MXGNU0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:14:25Z",
+      "updated": "2026-12-21T19:14:25Z",
+      "release_id": 491710669,
+      "tag": "m-asrock-h61m-dg3-usb3-rev-1-01-70-mxgnu0-29a18a",
+      "board": {
+        "name": "ASRock_H61M-DG3_USB3_Rev_1.01_70-MXGNU0-A01_BoardView.fz",
+        "original_name": "ASRock_H61M-DG3_USB3_Rev_1.01_70-MXGNU0-A01_BoardView.fz",
+        "size": 327754,
+        "sha256": "04e2c85de36eae0b367a591d6e0bc1884d3bf3fb2fd3cb2be0b5cc3334443b4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-dg3-usb3-rev-1-01-70-mxgnu0-29a18a/ASRock_H61M-DG3_USB3_Rev_1.01_70-MXGNU0-A01_BoardView.fz",
+        "asset_id": 917463511
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h55m-le-rev-1-03-70-mxge30-c01-bo-61c16e",
       "title": "ASROCK_H55M-LE_Rev_1.03_70-MXGE30-C01_BoardView",
