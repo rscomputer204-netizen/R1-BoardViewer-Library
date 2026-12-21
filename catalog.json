@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:19Z",
+  "updated": "2026-12-21T18:57:25Z",
   "models": [
+    {
+      "id": "asrock-fm2a55m-hd-70-mxgrz0-a02-rev-1-03-5266b5",
+      "title": "ASROCK FM2A55M-HD+ 70-MXGRZ0-A02 REV 1.03 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:57:22Z",
+      "updated": "2026-12-21T18:57:22Z",
+      "release_id": 491690553,
+      "tag": "m-asrock-fm2a55m-hd-70-mxgrz0-a02-rev-1-03-5266b5",
+      "board": {
+        "name": "ASROCK_FM2A55M-HD_70-MXGRZ0-A02_REV_1.03_BOARDVIEW.fz",
+        "original_name": "ASROCK FM2A55M-HD+ 70-MXGRZ0-A02 REV 1.03 (BOARDVIEW).fz",
+        "size": 371507,
+        "sha256": "6a2f026bfc3a9c06905309bbb7209404acb60ec87a0f08c6f8486ad56596081f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a55m-hd-70-mxgrz0-a02-rev-1-03-5266b5/ASROCK_FM2A55M-HD_70-MXGRZ0-A02_REV_1.03_BOARDVIEW.fz",
+        "asset_id": 917396361
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a55m-dgs-r2-70-mxgps0-a02-rev-247eaa",
       "title": "ASROCK FM2A55M-DGS R2 70-MXGPS0-A02 REV 2.01 (BOARDVIEW)",
