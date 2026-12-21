@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:05Z",
+  "updated": "2026-12-21T19:51:14Z",
   "models": [
+    {
+      "id": "hp-dv3000-compal-la-4494p-a4eeb7",
+      "title": "HP DV3000 - Compal LA-4494P",
+      "description": "",
+      "added": "2026-12-21T19:51:09Z",
+      "updated": "2026-12-21T19:51:09Z",
+      "release_id": 491756279,
+      "tag": "m-hp-dv3000-compal-la-4494p-a4eeb7",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3000_-_Compal_LA-4494P.pdf",
+        "original_name": "HP DV3000 - Compal LA-4494P.pdf",
+        "size": 1322450,
+        "sha256": "e46d53097eec186152d03812377b4243444440faf8432f389d34970c7ce1693b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3000-compal-la-4494p-a4eeb7/HP_DV3000_-_Compal_LA-4494P.pdf",
+        "asset_id": 917601529
+      }
+    },
     {
       "id": "hp-dv1000-dv1700-8319a2",
       "title": "HP DV1000,DV1700",
