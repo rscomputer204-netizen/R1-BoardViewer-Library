@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:22Z",
+  "updated": "2026-12-21T17:46:28Z",
   "models": [
+    {
+      "id": "quanta-zqg-rev-1a-acer-aspire-4253-7c04a1",
+      "title": "QUANTA ZQG REV 1A (ACER ASPIRE 4253)",
+      "description": "",
+      "added": "2026-12-21T17:46:25Z",
+      "updated": "2026-12-21T17:46:25Z",
+      "release_id": 491605961,
+      "tag": "m-quanta-zqg-rev-1a-acer-aspire-4253-7c04a1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQG_REV_1A_ACER_ASPIRE_4253.pdf",
+        "original_name": "QUANTA ZQG REV 1A (ACER ASPIRE 4253).pdf",
+        "size": 1258169,
+        "sha256": "0ac1919d713336685aa0dcfb81dbf895f4f80a175488c2e968d109739dfc11c1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqg-rev-1a-acer-aspire-4253-7c04a1/QUANTA_ZQG_REV_1A_ACER_ASPIRE_4253.pdf",
+        "asset_id": 917111617
+      }
+    },
     {
       "id": "quanta-zqf-da0zqfmb6f0-rev-3a-acer-aspir-a98492",
       "title": "QUANTA ZQF DA0ZQFMB6F0 REV 3A (ACER ASPIRE ES1-432)",
