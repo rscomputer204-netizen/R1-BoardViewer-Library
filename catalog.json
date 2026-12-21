@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:52:47Z",
+  "updated": "2026-12-21T18:52:52Z",
   "models": [
+    {
+      "id": "asrock-z77-extreme4-rev-1-05-70-mxgkx0-c-31ef5b",
+      "title": "ASRock Z77 Extreme4 Rev 1.05 70-MXGKX0-C05 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:52:49Z",
+      "updated": "2026-12-21T18:52:49Z",
+      "release_id": 491685033,
+      "tag": "m-asrock-z77-extreme4-rev-1-05-70-mxgkx0-c-31ef5b",
+      "board": {
+        "name": "ASRock_Z77_Extreme4_Rev_1.05_70-MXGKX0-C05_BoardView.fz",
+        "original_name": "ASRock  Z77 Extreme4 Rev 1.05 70-MXGKX0-C05 BoardView.fz",
+        "size": 453869,
+        "sha256": "bb2ee7eb770a0d44a2c84ff9e8b510fd8bdf0b3b375f0c1bd3dccaa32f7973ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z77-extreme4-rev-1-05-70-mxgkx0-c-31ef5b/ASRock_Z77_Extreme4_Rev_1.05_70-MXGKX0-C05_BoardView.fz",
+        "asset_id": 917378653
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z77-extreme4-rev-1-05-70-mxgkx0-c-c1a0a2",
       "title": "ASRock Z77 Extreme4 Rev 1.05 70-MXGKX0-C04 BoardView",
