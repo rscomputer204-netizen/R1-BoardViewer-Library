@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:28Z",
+  "updated": "2026-12-21T17:37:35Z",
   "models": [
+    {
+      "id": "acer-tm4220-as5600-schematic-0e90f2",
+      "title": "ACER-TM4220_AS5600_Schematic",
+      "description": "",
+      "added": "2026-12-21T17:37:30Z",
+      "updated": "2026-12-21T17:37:30Z",
+      "release_id": 491594969,
+      "tag": "m-acer-tm4220-as5600-schematic-0e90f2",
+      "board": null,
+      "pdf": {
+        "name": "ACER-TM4220_AS5600_Schematic.pdf",
+        "original_name": "ACER-TM4220_AS5600_Schematic.pdf",
+        "size": 2128515,
+        "sha256": "be23a2d52319534d8be6f353166e8443de912ef8005b60cc740ed8cc4ef88446",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-tm4220-as5600-schematic-0e90f2/ACER-TM4220_AS5600_Schematic.pdf",
+        "asset_id": 917075956
+      }
+    },
     {
       "id": "acer-tm2440-as3640-schematics-garda5-1-0-ddb3e6",
       "title": "ACER-TM2440_AS3640_Schematics_GARDA5 -1-0426",
