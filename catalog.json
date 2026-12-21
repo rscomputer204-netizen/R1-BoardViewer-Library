@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:34Z",
+  "updated": "2026-12-21T19:54:40Z",
   "models": [
+    {
+      "id": "hp-dv2000-v3000-amd-shiba-2551af",
+      "title": "HP_DV2000_V3000 AMD SHIBA",
+      "description": "",
+      "added": "2026-12-21T19:54:38Z",
+      "updated": "2026-12-21T19:54:38Z",
+      "release_id": 491761954,
+      "tag": "m-hp-dv2000-v3000-amd-shiba-2551af",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV2000_V3000_AMD_SHIBA.pdf",
+        "original_name": "HP_DV2000_V3000 AMD SHIBA.pdf",
+        "size": 1254661,
+        "sha256": "2f4ceb1e89afef620bbbe7d20fd485564eab865c528a027ce6f30abdb241a75e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv2000-v3000-amd-shiba-2551af/HP_DV2000_V3000_AMD_SHIBA.pdf",
+        "asset_id": 917614154
+      }
+    },
     {
       "id": "hp-dv1000-1e8a82",
       "title": "hp_dv1000",
