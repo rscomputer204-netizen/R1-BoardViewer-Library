@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:40Z",
+  "updated": "2026-12-21T17:32:47Z",
   "models": [
+    {
+      "id": "acer-aspire-4741z-4741zg-5741-5741g-5741-5b927d",
+      "title": "Acer_Aspire_4741Z_4741ZG_5741_5741G_5741Z_5741ZG_-_COMPAL_LA-5891P_-_REV_1.0",
+      "description": "",
+      "added": "2026-12-21T17:32:43Z",
+      "updated": "2026-12-21T17:32:43Z",
+      "release_id": 491588697,
+      "tag": "m-acer-aspire-4741z-4741zg-5741-5741g-5741-5b927d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4741Z_4741ZG_5741_5741G_5741Z_5741ZG_-_COMPAL_LA-5891P_-_REV_1.0.pdf",
+        "original_name": "Acer_Aspire_4741Z_4741ZG_5741_5741G_5741Z_5741ZG_-_COMPAL_LA-5891P_-_REV_1.0.pdf",
+        "size": 1791467,
+        "sha256": "019334ee9177a4c3ffbe57028a549e8bac5f02d6663a1fa4d717c12d31585e5f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4741z-4741zg-5741-5741g-5741-5b927d/Acer_Aspire_4741Z_4741ZG_5741_5741G_5741Z_5741ZG_-_COMPAL_LA-5891P_-_REV_1.0.pdf",
+        "asset_id": 917056651
+      }
+    },
     {
       "id": "acer-aspire-4740-4745-5740-5745-compal-l-ce19e6",
       "title": "acer_aspire_4740_4745_5740_5745_-_compal_la-5681p_-_rev_1.0",
