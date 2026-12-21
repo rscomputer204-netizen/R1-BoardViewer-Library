@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:25Z",
+  "updated": "2026-12-21T17:48:32Z",
   "models": [
+    {
+      "id": "wistron-ea-53-bm-rev-1-0-acer-aspire-es1-928e9b",
+      "title": "WISTRON EA-53-BM REV. 1.0 (ACER ASPIRE ES1-512)",
+      "description": "",
+      "added": "2026-12-21T17:48:28Z",
+      "updated": "2026-12-21T17:48:28Z",
+      "release_id": 491608558,
+      "tag": "m-wistron-ea-53-bm-rev-1-0-acer-aspire-es1-928e9b",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EA-53-BM_REV._1.0_ACER_ASPIRE_ES1-512.pdf",
+        "original_name": "WISTRON EA-53-BM REV. 1.0 (ACER ASPIRE ES1-512).pdf",
+        "size": 2467235,
+        "sha256": "da515d7495787b7d2330703877c624b93d7a606914b8ae73d34365ca1f6df87a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-ea-53-bm-rev-1-0-acer-aspire-es1-928e9b/WISTRON_EA-53-BM_REV._1.0_ACER_ASPIRE_ES1-512.pdf",
+        "asset_id": 917120434
+      }
+    },
     {
       "id": "wistron-domino-bh-15300-1-rev-1m-acer-as-4c1cf4",
       "title": "WISTRON DOMINO BH 15300-1 REV. 1M (ACER ASPIRE ES1-57 EX2530)",
