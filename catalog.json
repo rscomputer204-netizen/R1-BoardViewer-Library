@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:18:30Z",
+  "updated": "2026-12-21T20:18:37Z",
   "models": [
+    {
+      "id": "ms-7065-std-100-0eba7c",
+      "title": "ms-7065-std-100",
+      "description": "",
+      "added": "2026-12-21T20:18:34Z",
+      "updated": "2026-12-21T20:18:34Z",
+      "release_id": 491801680,
+      "tag": "m-ms-7065-std-100-0eba7c",
+      "board": null,
+      "pdf": {
+        "name": "ms-7065-std-100.pdf",
+        "original_name": "ms-7065-std-100.pdf",
+        "size": 742840,
+        "sha256": "7ed168464d9ae66ab5e54a9c8fbd560048e06ce1bc7eaced6b789aced5284cc7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7065-std-100-0eba7c/ms-7065-std-100.pdf",
+        "asset_id": 917703681
+      }
+    },
     {
       "id": "ms-7065-std-0b-04f015",
       "title": "ms-7065-std-0b",
