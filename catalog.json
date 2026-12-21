@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:35Z",
+  "updated": "2026-12-21T17:23:40Z",
   "models": [
+    {
+      "id": "acer-aspire-one-d255-compal-la-6221p-pav-6e7b92",
+      "title": "Acer Aspire ONE D255 - COMPAL LA-6221P PAV70 DDR2 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:23:37Z",
+      "updated": "2026-12-21T17:23:37Z",
+      "release_id": 491576159,
+      "tag": "m-acer-aspire-one-d255-compal-la-6221p-pav-6e7b92",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_ONE_D255_-_COMPAL_LA-6221P_PAV70_DDR2_-_REV_1.0.pdf",
+        "original_name": "Acer Aspire ONE D255 - COMPAL LA-6221P PAV70 DDR2 - REV 1.0.pdf",
+        "size": 967122,
+        "sha256": "20288728c2529872e37174707ef6d7c74fc0256bd8457fa2819d1deb159fb54a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-d255-compal-la-6221p-pav-6e7b92/Acer_Aspire_ONE_D255_-_COMPAL_LA-6221P_PAV70_DDR2_-_REV_1.0.pdf",
+        "asset_id": 917017429
+      }
+    },
     {
       "id": "acer-aspire-one-d250-compal-la-5141p-kav-fa12e3",
       "title": "Acer Aspire One D250 - COMPAL LA-5141P KAV60 - REV 1.0",
