@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:21Z",
+  "updated": "2026-12-21T19:48:29Z",
   "models": [
+    {
+      "id": "hp-compaq-6510b-schematics-d6c2d5",
+      "title": "HP Compaq 6510B schematics",
+      "description": "",
+      "added": "2026-12-21T19:48:26Z",
+      "updated": "2026-12-21T19:48:26Z",
+      "release_id": 491750808,
+      "tag": "m-hp-compaq-6510b-schematics-d6c2d5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6510B_schematics.pdf",
+        "original_name": "HP Compaq 6510B schematics.pdf",
+        "size": 1261587,
+        "sha256": "5e8cc56e2ae9b67b905d5649a5144ca486d3cc567ecc259144be5323332d9674",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6510b-schematics-d6c2d5/HP_Compaq_6510B_schematics.pdf",
+        "asset_id": 917590970
+      }
+    },
     {
       "id": "hp-compaq-2710p-1642ad",
       "title": "HP Compaq 2710P",
