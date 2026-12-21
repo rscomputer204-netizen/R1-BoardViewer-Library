@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:09Z",
+  "updated": "2026-12-21T17:17:13Z",
   "models": [
+    {
+      "id": "acer-aspire-2430-2930-2930z-jat10-compal-76d438",
+      "title": "Acer Aspire 2430 2930 2930Z JAT10 Compal LA-4271P",
+      "description": "",
+      "added": "2026-12-21T17:17:11Z",
+      "updated": "2026-12-21T17:17:11Z",
+      "release_id": 491568277,
+      "tag": "m-acer-aspire-2430-2930-2930z-jat10-compal-76d438",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_2430_2930_2930Z_JAT10_Compal_LA-4271P.pdf",
+        "original_name": "Acer Aspire 2430 2930 2930Z JAT10 Compal LA-4271P.pdf",
+        "size": 1135128,
+        "sha256": "3c9b6c977934dc928e1621cac08f2ffa553eccf872b70460b5005a76e6ea0efd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-2430-2930-2930z-jat10-compal-76d438/Acer_Aspire_2430_2930_2930Z_JAT10_Compal_LA-4271P.pdf",
+        "asset_id": 916989384
+      }
+    },
     {
       "id": "acer-aspire-1690-quanta-zl3-b65b04",
       "title": "Acer Aspire 1690 - QUANTA ZL3",
