@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:53:54Z",
+  "updated": "2026-12-21T18:54:01Z",
   "models": [
+    {
+      "id": "asrock-880gmh-u3s3-70-mxgib0-a02-rev1-01-658f32",
+      "title": "ASRock 880GMH-U3S3 70-MXGIB0-A02 Rev1.01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:53:58Z",
+      "updated": "2026-12-21T18:53:58Z",
+      "release_id": 491686448,
+      "tag": "m-asrock-880gmh-u3s3-70-mxgib0-a02-rev1-01-658f32",
+      "board": {
+        "name": "ASRock_880GMH-U3S3_70-MXGIB0-A02_Rev1.01_BoardView.fz",
+        "original_name": "ASRock 880GMH-U3S3 70-MXGIB0-A02 Rev1.01 BoardView.fz",
+        "size": 420467,
+        "sha256": "4d94eb32c8246eb98431023a63041741fe45700c1f8bc46b9cde623d757bc48d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-880gmh-u3s3-70-mxgib0-a02-rev1-01-658f32/ASRock_880GMH-U3S3_70-MXGIB0-A02_Rev1.01_BoardView.fz",
+        "asset_id": 917382856
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-extreme6-rev-1-02-70-mxgte3-a-948aa0",
       "title": "ASRock Z97 Extreme6 Rev 1.02 70-MXGTE3-A01 BoardView",
