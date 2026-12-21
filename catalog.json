@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:17:33Z",
+  "updated": "2026-12-21T19:17:40Z",
   "models": [
+    {
+      "id": "asrock-h81-x1-rev-1-03-69m224z50a07-boar-089bf5",
+      "title": "ASRock_H81-X1_Rev_1.03_69M224Z50A07_BoardView_",
+      "description": "",
+      "added": "2026-12-21T19:17:36Z",
+      "updated": "2026-12-21T19:17:36Z",
+      "release_id": 491714145,
+      "tag": "m-asrock-h81-x1-rev-1-03-69m224z50a07-boar-089bf5",
+      "board": {
+        "name": "ASRock_H81-X1_Rev_1.03_69M224Z50A07_BoardView.fz",
+        "original_name": "ASRock_H81-X1_Rev_1.03_69M224Z50A07_BoardView_.fz",
+        "size": 251970,
+        "sha256": "50fac3603eaa2492570ba757ea3101196d88cdb4c65c38ed0414516f8e66e63c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81-x1-rev-1-03-69m224z50a07-boar-089bf5/ASRock_H81-X1_Rev_1.03_69M224Z50A07_BoardView.fz",
+        "asset_id": 917475763
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h81tm-itx-r2-rev-2-00-70-mxgvm0-a-09d8cf",
       "title": "ASRock_H81TM-ITX_R2_Rev_2.00_70-MXGVM0-A01_BoardView_",
