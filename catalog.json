@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:18:01Z",
+  "updated": "2026-12-21T19:18:08Z",
   "models": [
+    {
+      "id": "asrock-h97-performance-rev-1-01-70-mxgtu-388bcf",
+      "title": "ASRock_H97_PERFORMANCE_Rev_1.01_70-MXGTU0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:18:05Z",
+      "updated": "2026-12-21T19:18:05Z",
+      "release_id": 491714671,
+      "tag": "m-asrock-h97-performance-rev-1-01-70-mxgtu-388bcf",
+      "board": {
+        "name": "ASRock_H97_PERFORMANCE_Rev_1.01_70-MXGTU0-A01_BoardView.fz",
+        "original_name": "ASRock_H97_PERFORMANCE_Rev_1.01_70-MXGTU0-A01_BoardView.fz",
+        "size": 379364,
+        "sha256": "8aaea48cc1214313801d6a872f50f9abb49923c4ef3ceb0e16a3c4aaca0b3ca0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h97-performance-rev-1-01-70-mxgtu-388bcf/ASRock_H97_PERFORMANCE_Rev_1.01_70-MXGTU0-A01_BoardView.fz",
+        "asset_id": 917477731
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h97-anniversary-rev-1-01-70-mxgwc-d67a60",
       "title": "ASRock_H97_ANNIVERSARY_Rev_1.01_70-MXGWC3-A01_BoardView",
