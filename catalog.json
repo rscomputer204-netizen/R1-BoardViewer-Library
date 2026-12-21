@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:04Z",
+  "updated": "2026-12-21T17:31:10Z",
   "models": [
+    {
+      "id": "acer-as47101-694a2a",
+      "title": "acer_as47101",
+      "description": "",
+      "added": "2026-12-21T17:31:07Z",
+      "updated": "2026-12-21T17:31:07Z",
+      "release_id": 491586388,
+      "tag": "m-acer-as47101-694a2a",
+      "board": null,
+      "pdf": {
+        "name": "acer_as47101.pdf",
+        "original_name": "acer_as47101.pdf",
+        "size": 1350059,
+        "sha256": "1a6cdf0c58357ee80ca7920d03c9b8dcff50cca17eb28043572f3c912df1919f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as47101-694a2a/acer_as47101.pdf",
+        "asset_id": 917048892
+      }
+    },
     {
       "id": "acer-as6935-ddr3-7c1db0",
       "title": "ACER_AS6935_DDR3",
