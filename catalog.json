@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:19:22Z",
+  "updated": "2026-12-21T19:19:28Z",
   "models": [
+    {
+      "id": "asrock-h170-performance-rev-1-03-70-mxgy-35b5d4",
+      "title": "ASRock_H170_PERFORMANCE_Rev_1.03__70-MXGYY0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:19:26Z",
+      "updated": "2026-12-21T19:19:26Z",
+      "release_id": 491716068,
+      "tag": "m-asrock-h170-performance-rev-1-03-70-mxgy-35b5d4",
+      "board": {
+        "name": "ASRock_H170_PERFORMANCE_Rev_1.03_70-MXGYY0-A01_BoardView.fz",
+        "original_name": "ASRock_H170_PERFORMANCE_Rev_1.03__70-MXGYY0-A01_BoardView.fz",
+        "size": 517721,
+        "sha256": "d4f421ff71630f9e28fee9dff9b259519e7a311f76c3ea8b4b65b57a2a3d2c1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h170-performance-rev-1-03-70-mxgy-35b5d4/ASRock_H170_PERFORMANCE_Rev_1.03_70-MXGYY0-A01_BoardView.fz",
+        "asset_id": 917482461
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h170-combo-rev-1-02-70-mxgz30-a02-df2969",
       "title": "ASRock_H170_COMBO_Rev_1.02_70-MXGZ30-A02__BoardView",
