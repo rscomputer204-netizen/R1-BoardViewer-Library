@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:11:24Z",
+  "updated": "2026-12-21T20:11:30Z",
   "models": [
+    {
+      "id": "ms6724-v100-1029-fcd623",
+      "title": "MS6724-V100_1029",
+      "description": "",
+      "added": "2026-12-21T20:11:27Z",
+      "updated": "2026-12-21T20:11:27Z",
+      "release_id": 491786907,
+      "tag": "m-ms6724-v100-1029-fcd623",
+      "board": null,
+      "pdf": {
+        "name": "MS6724-V100_1029.pdf",
+        "original_name": "MS6724-V100_1029.pdf",
+        "size": 497213,
+        "sha256": "06d86fcffd903e0ff3b2c878a58861473667e23d8e0f37c131295b7971306c3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6724-v100-1029-fcd623/MS6724-V100_1029.pdf",
+        "asset_id": 917677289
+      }
+    },
     {
       "id": "ms6724-v0a-1004-c45c52",
       "title": "MS6724-V0A_1004",
