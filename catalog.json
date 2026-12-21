@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:41Z",
+  "updated": "2026-12-21T20:22:48Z",
   "models": [
+    {
+      "id": "ms7103-0a-4f879c",
+      "title": "MS7103-0A",
+      "description": "",
+      "added": "2026-12-21T20:22:45Z",
+      "updated": "2026-12-21T20:22:45Z",
+      "release_id": 491807585,
+      "tag": "m-ms7103-0a-4f879c",
+      "board": null,
+      "pdf": {
+        "name": "MS7103-0A.pdf",
+        "original_name": "MS7103-0A.pdf",
+        "size": 711692,
+        "sha256": "0c50bc4fe408ead0d52fe58632acb046b903011c472ed8dd9387a1444aa261ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7103-0a-4f879c/MS7103-0A.pdf",
+        "asset_id": 917719595
+      }
+    },
     {
       "id": "ms7095v10-0942d5",
       "title": "MS7095V10",
