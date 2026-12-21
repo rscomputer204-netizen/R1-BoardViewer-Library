@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:16Z",
+  "updated": "2026-12-21T17:43:22Z",
   "models": [
+    {
+      "id": "pegatron-p5ncn-p7ncn-gaming-skylake-h-re-703a8b",
+      "title": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.4",
+      "description": "",
+      "added": "2026-12-21T17:43:19Z",
+      "updated": "2026-12-21T17:43:19Z",
+      "release_id": 491602438,
+      "tag": "m-pegatron-p5ncn-p7ncn-gaming-skylake-h-re-703a8b",
+      "board": null,
+      "pdf": {
+        "name": "Pegatron_P5NCN_P7NCN_Gaming_Skylake-H_Rev_1.4.pdf",
+        "original_name": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.4.pdf",
+        "size": 3133202,
+        "sha256": "7153aa03f6a0968759c1efbdc620dd3a7d0b8aef41e3f485a13e77bd2c680790",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-p5ncn-p7ncn-gaming-skylake-h-re-703a8b/Pegatron_P5NCN_P7NCN_Gaming_Skylake-H_Rev_1.4.pdf",
+        "asset_id": 917099564
+      }
+    },
     {
       "id": "pegatron-p5ncn-p7ncn-gaming-skylake-h-re-dedb14",
       "title": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.0",
