@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:11Z",
+  "updated": "2026-12-21T17:20:16Z",
   "models": [
+    {
+      "id": "acer-aspire-7535-7535zg-7735-7738-7738g-3b3652",
+      "title": "Acer Aspire 7535-7535ZG-7735-7738-7738G (Intel)",
+      "description": "",
+      "added": "2026-12-21T17:20:13Z",
+      "updated": "2026-12-21T17:20:13Z",
+      "release_id": 491571999,
+      "tag": "m-acer-aspire-7535-7535zg-7735-7738-7738g-3b3652",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_7535-7535ZG-7735-7738-7738G_Intel.pdf",
+        "original_name": "Acer Aspire 7535-7535ZG-7735-7738-7738G (Intel).pdf",
+        "size": 852750,
+        "sha256": "29c3122d5df1684533e28a73c86d4db80d6558ecd057a66c04ac208951cc692f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7535-7535zg-7735-7738-7738g-3b3652/Acer_Aspire_7535-7535ZG-7735-7738-7738G_Intel.pdf",
+        "asset_id": 917001928
+      }
+    },
     {
       "id": "acer-aspire-5940g-compal-la-5511p-ncqdo-d06398",
       "title": "Acer Aspire 5940G - COMPAL LA-5511P NCQDO",
