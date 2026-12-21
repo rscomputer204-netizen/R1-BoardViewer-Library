@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:07Z",
+  "updated": "2026-12-21T17:19:12Z",
   "models": [
+    {
+      "id": "acer-aspire-5515-emachines-e620-compal-l-b1f575",
+      "title": "Acer Aspire 5515 eMachines E620 - COMPAL LA-4661P KAW60 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:19:09Z",
+      "updated": "2026-12-21T17:19:09Z",
+      "release_id": 491570718,
+      "tag": "m-acer-aspire-5515-emachines-e620-compal-l-b1f575",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5515_eMachines_E620_-_COMPAL_LA-4661P_KAW60_-_REV_1.0.pdf",
+        "original_name": "Acer Aspire 5515 eMachines E620 - COMPAL LA-4661P KAW60 - REV 1.0.pdf",
+        "size": 975430,
+        "sha256": "1bd82bdff1425b8194adc05b2793934b1137124fc92962f72c34e2acfa0847a3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5515-emachines-e620-compal-l-b1f575/Acer_Aspire_5515_eMachines_E620_-_COMPAL_LA-4661P_KAW60_-_REV_1.0.pdf",
+        "asset_id": 916997720
+      }
+    },
     {
       "id": "acer-aspire-5510-quanta-crane3-zl7-sc-649901",
       "title": "Acer Aspire 5510 - QUANTA Crane3 ZL7 - SC",
