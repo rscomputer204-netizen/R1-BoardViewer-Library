@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:50Z",
+  "updated": "2026-12-21T17:44:57Z",
   "models": [
+    {
+      "id": "quanta-zda-skl-ult-rev-8a-acer-chromeboo-7e866d",
+      "title": "QUANTA ZDA SKL ULT REV 8A (ACER CHROMEBOOK 14 CP5-471)",
+      "description": "",
+      "added": "2026-12-21T17:44:53Z",
+      "updated": "2026-12-21T17:44:53Z",
+      "release_id": 491604227,
+      "tag": "m-quanta-zda-skl-ult-rev-8a-acer-chromeboo-7e866d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZDA_SKL_ULT_REV_8A_ACER_CHROMEBOOK_14_CP5-471.pdf",
+        "original_name": "QUANTA ZDA SKL ULT REV 8A (ACER CHROMEBOOK 14 CP5-471).pdf",
+        "size": 1895749,
+        "sha256": "7a51608d048560478fb70a6523af64d0a98d2d3a6338dbdb3f036ba0db093867",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zda-skl-ult-rev-8a-acer-chromeboo-7e866d/QUANTA_ZDA_SKL_ULT_REV_8A_ACER_CHROMEBOOK_14_CP5-471.pdf",
+        "asset_id": 917105783
+      }
+    },
     {
       "id": "quanta-zav-rev-1a-acer-a513-52-df8321",
       "title": "QUANTA ZAV REV 1A (ACER A513-52)",
