@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:13:39Z",
+  "updated": "2026-12-21T20:13:47Z",
   "models": [
+    {
+      "id": "ms6787-10b1-d2c5e4",
+      "title": "MS6787-10b1",
+      "description": "",
+      "added": "2026-12-21T20:13:44Z",
+      "updated": "2026-12-21T20:13:44Z",
+      "release_id": 491791164,
+      "tag": "m-ms6787-10b1-d2c5e4",
+      "board": null,
+      "pdf": {
+        "name": "MS6787-10b1.pdf",
+        "original_name": "MS6787-10b1.pdf",
+        "size": 537355,
+        "sha256": "1e8aba5888c00254cde213959b86ea6334623c70bed8f7be15f23d971242a6b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6787-10b1-d2c5e4/MS6787-10b1.pdf",
+        "asset_id": 917685448
+      }
+    },
     {
       "id": "ms6768-0a-0312-9d7d5d",
       "title": "ms6768-0a_0312",
