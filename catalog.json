@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:04:02Z",
+  "updated": "2026-12-21T20:04:10Z",
   "models": [
+    {
+      "id": "ms6531-100-958bd6",
+      "title": "ms6531-100",
+      "description": "",
+      "added": "2026-12-21T20:04:06Z",
+      "updated": "2026-12-21T20:04:06Z",
+      "release_id": 491775536,
+      "tag": "m-ms6531-100-958bd6",
+      "board": null,
+      "pdf": {
+        "name": "ms6531-100.pdf",
+        "original_name": "ms6531-100.PDF",
+        "size": 608678,
+        "sha256": "173b01b572895ef555643decdb028ef242eb916e18045014f9177effa1bbb232",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6531-100-958bd6/ms6531-100.pdf",
+        "asset_id": 917649285
+      }
+    },
     {
       "id": "ms6531-10a-a088fc",
       "title": "ms6531-10a",
