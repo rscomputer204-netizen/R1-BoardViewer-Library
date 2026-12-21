@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:08:12Z",
+  "updated": "2026-12-21T19:08:19Z",
   "models": [
+    {
+      "id": "asrock-z170a-x1-3-1-70-mxb0f0-b01-rev-1-1ec3c8",
+      "title": "ASROCK Z170A-X1 3.1 70-MXB0F0-B01 REV 1.02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:08:16Z",
+      "updated": "2026-12-21T19:08:16Z",
+      "release_id": 491703487,
+      "tag": "m-asrock-z170a-x1-3-1-70-mxb0f0-b01-rev-1-1ec3c8",
+      "board": {
+        "name": "ASROCK_Z170A-X1_3.1_70-MXB0F0-B01_REV_1.02_BOARDVIEW.fz",
+        "original_name": "ASROCK Z170A-X1 3.1 70-MXB0F0-B01 REV 1.02 (BOARDVIEW).fz",
+        "size": 346839,
+        "sha256": "b7dd892af125783faca5e37f38726656e876abbc62a9ab0f1e421d43d4bd347d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170a-x1-3-1-70-mxb0f0-b01-rev-1-1ec3c8/ASROCK_Z170A-X1_3.1_70-MXB0F0-B01_REV_1.02_BOARDVIEW.fz",
+        "asset_id": 917439545
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-pro4s-rev-1-01-70-mxgzy0-a01-3eb383",
       "title": "ASROCK Z170 PRO4S REV 1.01 70-MXGZY0-A01 (BOARDVIEW)",
