@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:59Z",
+  "updated": "2026-12-21T19:10:06Z",
   "models": [
+    {
+      "id": "asrock-a790gxh-128m-rev-1-01-70-mxgah0-a-673ca7",
+      "title": "ASRock_A790GXH-128M_Rev_1.01_70-MXGAH0-A03_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:10:03Z",
+      "updated": "2026-12-21T19:10:03Z",
+      "release_id": 491705468,
+      "tag": "m-asrock-a790gxh-128m-rev-1-01-70-mxgah0-a-673ca7",
+      "board": {
+        "name": "ASRock_A790GXH-128M_Rev_1.01_70-MXGAH0-A03_BoardView.fz",
+        "original_name": "ASRock_A790GXH-128M_Rev_1.01_70-MXGAH0-A03_BoardView.fz",
+        "size": 633138,
+        "sha256": "1ff1e4a4f9265c684def15d22eda4c5e5f1118849085d986ed1172742d3536fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a790gxh-128m-rev-1-01-70-mxgah0-a-673ca7/ASRock_A790GXH-128M_Rev_1.01_70-MXGAH0-A03_BoardView.fz",
+        "asset_id": 917446041
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a785-gm-le-rev-1-02-70-mxgfk0-b05-fc5042",
       "title": "ASRock_A785-GM-LE_Rev_1.02_70-MXGFK0-B05_BoardView",
