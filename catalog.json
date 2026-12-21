@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:14:02Z",
+  "updated": "2026-12-21T19:14:09Z",
   "models": [
+    {
+      "id": "asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a01-ea949f",
+      "title": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:14:07Z",
+      "updated": "2026-12-21T19:14:07Z",
+      "release_id": 491710347,
+      "tag": "m-asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a01-ea949f",
+      "board": {
+        "name": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A01_BoardView.fz",
+        "original_name": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A01_BoardView.fz",
+        "size": 298685,
+        "sha256": "9f7163785a81958a3491fde4f5c6c3da52177a3dd9c502def61e4ce72a55d82f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a01-ea949f/ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A01_BoardView.fz",
+        "asset_id": 917462403
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-g31m-s-r2-boardview-8a1def",
       "title": "ASRock_G31M-S_R2_BoardView",
