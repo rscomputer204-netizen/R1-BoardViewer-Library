@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:55Z",
+  "updated": "2026-12-21T17:39:01Z",
   "models": [
+    {
+      "id": "compal-la-d921p-rev-1-0-acer-aspire-es1-10897a",
+      "title": "COMPAL LA-D921P REV. 1.0 (ACER ASPIRE ES1-532G)",
+      "description": "",
+      "added": "2026-12-21T17:38:57Z",
+      "updated": "2026-12-21T17:38:57Z",
+      "release_id": 491596979,
+      "tag": "m-compal-la-d921p-rev-1-0-acer-aspire-es1-10897a",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-D921P_REV._1.0_ACER_ASPIRE_ES1-532G.pdf",
+        "original_name": "COMPAL LA-D921P REV. 1.0 (ACER ASPIRE ES1-532G).pdf",
+        "size": 1758741,
+        "sha256": "bee2fc4179a1ebf9a290f9cdf36ed7dc7233f7daf045b30f1dd62690a170f894",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d921p-rev-1-0-acer-aspire-es1-10897a/COMPAL_LA-D921P_REV._1.0_ACER_ASPIRE_ES1-532G.pdf",
+        "asset_id": 917081701
+      }
+    },
     {
       "id": "compal-la-d661p-rev-0-3-acer-es1-523-dbc40f",
       "title": "COMPAL LA-D661P REV. 0.3 (ACER ES1-523)",
