@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:50Z",
+  "updated": "2026-12-21T19:45:57Z",
   "models": [
+    {
+      "id": "ax2-7-r1a-1224-pv-park-lp-hp-g62-79692f",
+      "title": "AX2 7 R1A 1224_PV_PARK_LP HP G62",
+      "description": "",
+      "added": "2026-12-21T19:45:54Z",
+      "updated": "2026-12-21T19:45:54Z",
+      "release_id": 491747303,
+      "tag": "m-ax2-7-r1a-1224-pv-park-lp-hp-g62-79692f",
+      "board": null,
+      "pdf": {
+        "name": "AX2_7_R1A_1224_PV_PARK_LP_HP_G62.pdf",
+        "original_name": "AX2 7 R1A 1224_PV_PARK_LP HP G62.pdf",
+        "size": 1442905,
+        "sha256": "25fedc806abe05ce16ed1b039595dc31e0e56955637c5ffc0f5648ffea169b95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ax2-7-r1a-1224-pv-park-lp-hp-g62-79692f/AX2_7_R1A_1224_PV_PARK_LP_HP_G62.pdf",
+        "asset_id": 917581396
+      }
+    },
     {
       "id": "2008129131956425-5b6558",
       "title": "2008129131956425",
