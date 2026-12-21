@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:23:09Z",
+  "updated": "2026-12-21T20:23:16Z",
   "models": [
+    {
+      "id": "ms7114-0b-ce8e78",
+      "title": "ms7114_0b",
+      "description": "",
+      "added": "2026-12-21T20:23:13Z",
+      "updated": "2026-12-21T20:23:13Z",
+      "release_id": 491808117,
+      "tag": "m-ms7114-0b-ce8e78",
+      "board": null,
+      "pdf": {
+        "name": "ms7114_0b.pdf",
+        "original_name": "ms7114_0b.pdf",
+        "size": 814425,
+        "sha256": "0d5c93991cb06a078365f2cdd549f2819a893c824e101561eb42bf1df7063660",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7114-0b-ce8e78/ms7114_0b.pdf",
+        "asset_id": 917721216
+      }
+    },
     {
       "id": "ms7114-0a-ea60d3",
       "title": "MS7114_0A",
