@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:21Z",
+  "updated": "2026-12-21T19:12:27Z",
   "models": [
+    {
+      "id": "asrock-fm2a78m-hd-rev-2-00-2-01-70-mxgv2-61ba7f",
+      "title": "ASRock_FM2A78M-HD+_Rev_2.00_2.01_70-MXGV20-A01_",
+      "description": "",
+      "added": "2026-12-21T19:12:24Z",
+      "updated": "2026-12-21T19:12:24Z",
+      "release_id": 491708232,
+      "tag": "m-asrock-fm2a78m-hd-rev-2-00-2-01-70-mxgv2-61ba7f",
+      "board": {
+        "name": "ASRock_FM2A78M-HD_Rev_2.00_2.01_70-MXGV20-A01.fz",
+        "original_name": "ASRock_FM2A78M-HD+_Rev_2.00_2.01_70-MXGV20-A01_.fz",
+        "size": 364876,
+        "sha256": "7528587f37d13f139ef586fcaf52d3d7ee775e4add54da60b7cc3bbfa79709cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a78m-hd-rev-2-00-2-01-70-mxgv2-61ba7f/ASRock_FM2A78M-HD_Rev_2.00_2.01_70-MXGV20-A01.fz",
+        "asset_id": 917455655
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a78m-hd-rev-1-03-70-mxgt30-a01-5acaab",
       "title": "ASRock_FM2A78M-HD+_Rev_1.03_70-MXGT30-A01_",
