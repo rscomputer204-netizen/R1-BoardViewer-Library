@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:15Z",
+  "updated": "2026-12-21T19:24:23Z",
   "models": [
+    {
+      "id": "asrock-q2900m-rev-r1-02-70-mxgw74-a12-bo-1b6d32",
+      "title": "Asrock_Q2900M_Rev_R1.02_70-MXGW74-A12_Boardview",
+      "description": "",
+      "added": "2026-12-21T19:24:20Z",
+      "updated": "2026-12-21T19:24:20Z",
+      "release_id": 491721448,
+      "tag": "m-asrock-q2900m-rev-r1-02-70-mxgw74-a12-bo-1b6d32",
+      "board": {
+        "name": "Asrock_Q2900M_Rev_R1.02_70-MXGW74-A12_Boardview.fz",
+        "original_name": "Asrock_Q2900M_Rev_R1.02_70-MXGW74-A12_Boardview.fz",
+        "size": 276661,
+        "sha256": "d7e7fc0d634758e100e82499ea3d052cde8580cb8a2677ce9698e313afa51496",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-q2900m-rev-r1-02-70-mxgw74-a12-bo-1b6d32/Asrock_Q2900M_Rev_R1.02_70-MXGW74-A12_Boardview.fz",
+        "asset_id": 917498865
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-p55-pro-rev-1-03-70-mxgbt0-a13-bo-31f3ac",
       "title": "ASRock_P55_PRO_Rev_1.03_70-MXGBT0-A13_BoardView",
