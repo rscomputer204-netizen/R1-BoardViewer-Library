@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:16:03Z",
+  "updated": "2026-12-21T19:16:10Z",
   "models": [
+    {
+      "id": "asrock-h61m-vg4-rev-1-01-60-mxgqn0-a01-b-d827f6",
+      "title": "ASRock_H61M-VG4_Rev_1.01_60-MXGQN0-A01__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:16:07Z",
+      "updated": "2026-12-21T19:16:07Z",
+      "release_id": 491712470,
+      "tag": "m-asrock-h61m-vg4-rev-1-01-60-mxgqn0-a01-b-d827f6",
+      "board": {
+        "name": "ASRock_H61M-VG4_Rev_1.01_60-MXGQN0-A01_BoardView.fz",
+        "original_name": "ASRock_H61M-VG4_Rev_1.01_60-MXGQN0-A01__BoardView.fz",
+        "size": 245629,
+        "sha256": "5ec6283c5f5e94d2f909b5f5af7409b63e48cc24365b64d261b9ae58ef135bcb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-vg4-rev-1-01-60-mxgqn0-a01-b-d827f6/ASRock_H61M-VG4_Rev_1.01_60-MXGQN0-A01_BoardView.fz",
+        "asset_id": 917470274
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-vg3-r1-02-70-mxgnz0-b04-4cd8f0",
       "title": "ASROCK_H61M-VG3_R1_02_70-MXGNZ0-B04",
