@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:45Z",
+  "updated": "2026-12-21T17:41:52Z",
   "models": [
+    {
+      "id": "msi-ms-7399-ver-1-0-rev-0a-acer-aspire-1-b750d5",
+      "title": "MSI MS-7399 VER 1.0 REV. 0A (ACER ASPIRE 1394 M5640 M3640)",
+      "description": "",
+      "added": "2026-12-21T17:41:48Z",
+      "updated": "2026-12-21T17:41:48Z",
+      "release_id": 491600574,
+      "tag": "m-msi-ms-7399-ver-1-0-rev-0a-acer-aspire-1-b750d5",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7399_VER_1.0_REV._0A_ACER_ASPIRE_1394_M5640_M3640.pdf",
+        "original_name": "MSI MS-7399 VER 1.0 REV. 0A (ACER ASPIRE 1394 M5640 M3640).pdf",
+        "size": 1152138,
+        "sha256": "0eeb111fcb9804514badf051a8b0237e505c6475bf1acd60a2f64ee664a1e22f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7399-ver-1-0-rev-0a-acer-aspire-1-b750d5/MSI_MS-7399_VER_1.0_REV._0A_ACER_ASPIRE_1394_M5640_M3640.pdf",
+        "asset_id": 917092993
+      }
+    },
     {
       "id": "led-board-405ndy-ao533-55-sca02-001-55-s-1f4df6",
       "title": "LED BOARD -(405NDY)-AO533-55.SCA02.001-55.SC102.002",
