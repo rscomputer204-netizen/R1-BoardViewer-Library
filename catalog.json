@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:37Z",
+  "updated": "2026-12-21T17:35:45Z",
   "models": [
+    {
+      "id": "acer-travelmate-2300-4000-4010-quanta-zl-ae14a0",
+      "title": "Acer_TravelMate_2300_4000_4010_Quanta_ZL1",
+      "description": "",
+      "added": "2026-12-21T17:35:40Z",
+      "updated": "2026-12-21T17:35:40Z",
+      "release_id": 491592499,
+      "tag": "m-acer-travelmate-2300-4000-4010-quanta-zl-ae14a0",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_2300_4000_4010_Quanta_ZL1.pdf",
+        "original_name": "Acer_TravelMate_2300_4000_4010_Quanta_ZL1.pdf",
+        "size": 1222769,
+        "sha256": "ef968a41b6dcf06424f6d3cb142a33f2a1cc14386bc7be3e061868e7bec5b1fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-2300-4000-4010-quanta-zl-ae14a0/Acer_TravelMate_2300_4000_4010_Quanta_ZL1.pdf",
+        "asset_id": 917068686
+      }
+    },
     {
       "id": "acer-travelmate-290-compal-la-1881-9f43e9",
       "title": "Acer_Travelmate_290_COMPAL_LA-1881",
