@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:17Z",
+  "updated": "2026-12-21T17:15:22Z",
   "models": [
+    {
+      "id": "acer-quanta-za1-sc-4cb15a",
+      "title": "Acer - QUANTA ZA1 - SC",
+      "description": "",
+      "added": "2026-12-21T17:15:19Z",
+      "updated": "2026-12-21T17:15:19Z",
+      "release_id": 491565979,
+      "tag": "m-acer-quanta-za1-sc-4cb15a",
+      "board": null,
+      "pdf": {
+        "name": "Acer_-_QUANTA_ZA1_-_SC.pdf",
+        "original_name": "Acer - QUANTA ZA1 - SC.pdf",
+        "size": 1055175,
+        "sha256": "f35f2841865929f0ee2b07912bd5db0b54865cc69b0a0a0aff3a03dfc2a27694",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-quanta-za1-sc-4cb15a/Acer_-_QUANTA_ZA1_-_SC.pdf",
+        "asset_id": 916980987
+      }
+    },
     {
       "id": "5745p-5745pg-903e50",
       "title": "5745P,5745PG-",
