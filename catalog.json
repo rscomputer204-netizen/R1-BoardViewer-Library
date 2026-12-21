@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:22Z",
+  "updated": "2026-12-21T17:45:28Z",
   "models": [
+    {
+      "id": "quanta-zht-rev-1a-da0zhtmb6f0-acer-elect-07921d",
+      "title": "QUANTA ZHT REV 1A DA0ZHTMB6F0 (ACER ELECTRO PARMA)",
+      "description": "",
+      "added": "2026-12-21T17:45:25Z",
+      "updated": "2026-12-21T17:45:25Z",
+      "release_id": 491604822,
+      "tag": "m-quanta-zht-rev-1a-da0zhtmb6f0-acer-elect-07921d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHT_REV_1A_DA0ZHTMB6F0_ACER_ELECTRO_PARMA.pdf",
+        "original_name": "QUANTA ZHT REV 1A DA0ZHTMB6F0 (ACER ELECTRO PARMA).pdf",
+        "size": 910215,
+        "sha256": "59e9b5bae8bfb3dffbe8c2843aecf04ceef8417ecac231b04c0d372c2eadcd76",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zht-rev-1a-da0zhtmb6f0-acer-elect-07921d/QUANTA_ZHT_REV_1A_DA0ZHTMB6F0_ACER_ELECTRO_PARMA.pdf",
+        "asset_id": 917107682
+      }
+    },
     {
       "id": "quanta-zhl-rev-1a-acer-aspire-v5-123-f666f1",
       "title": "QUANTA ZHL REV 1A (ACER ASPIRE V5-123)",
