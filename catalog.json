@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:14Z",
+  "updated": "2026-12-21T18:54:19Z",
   "models": [
+    {
+      "id": "asrock-960gc-gs-fx-rev-1-00-70-mxgra0-a0-4c2373",
+      "title": "ASROCK 960GC-GS FX REV 1.00 70-MXGRA0-A02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:54:16Z",
+      "updated": "2026-12-21T18:54:16Z",
+      "release_id": 491686774,
+      "tag": "m-asrock-960gc-gs-fx-rev-1-00-70-mxgra0-a0-4c2373",
+      "board": {
+        "name": "ASROCK_960GC-GS_FX_REV_1.00_70-MXGRA0-A02_BOARDVIEW.fz",
+        "original_name": "ASROCK 960GC-GS FX REV 1.00 70-MXGRA0-A02 (BOARDVIEW).fz",
+        "size": 363123,
+        "sha256": "69dd390d35afd95391ed84d84528c1e45c5a090205d4ef2fcfff76c4f620148b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-960gc-gs-fx-rev-1-00-70-mxgra0-a0-4c2373/ASROCK_960GC-GS_FX_REV_1.00_70-MXGRA0-A02_BOARDVIEW.fz",
+        "asset_id": 917383941
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-890fx-deluxe4-rev-1-03-70-mxgg90-db2717",
       "title": "ASRock 890FX Deluxe4 Rev 1.03 (70-MXGG90-C13)",
