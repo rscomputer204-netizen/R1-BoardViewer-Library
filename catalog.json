@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:37Z",
+  "updated": "2026-12-21T19:52:44Z",
   "models": [
+    {
+      "id": "hp-r12-7c3ccb",
+      "title": "HP R12",
+      "description": "",
+      "added": "2026-12-21T19:52:40Z",
+      "updated": "2026-12-21T19:52:40Z",
+      "release_id": 491758191,
+      "tag": "m-hp-r12-7c3ccb",
+      "board": null,
+      "pdf": {
+        "name": "HP_R12.pdf",
+        "original_name": "HP R12.pdf",
+        "size": 860810,
+        "sha256": "886d8000ba4002498f86e81e8c4f5cafe67b8e2451c16f6f27a1ddd6435f0d4c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-r12-7c3ccb/HP_R12.pdf",
+        "asset_id": 917606948
+      }
+    },
     {
       "id": "hp-probook-6550b-991988",
       "title": "HP ProBook 6550b",
