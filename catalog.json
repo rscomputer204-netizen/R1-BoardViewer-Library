@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:15Z",
+  "updated": "2026-12-21T17:32:23Z",
   "models": [
+    {
+      "id": "acer-aspire-4735z-4736z-4935z-4936z-comp-ba77ee",
+      "title": "Acer_Aspire_4735z_4736z_4935z_4936z_-_COMPAL_LA-5272P_KALG1_-_REV_0.1Sec",
+      "description": "",
+      "added": "2026-12-21T17:32:19Z",
+      "updated": "2026-12-21T17:32:19Z",
+      "release_id": 491588135,
+      "tag": "m-acer-aspire-4735z-4736z-4935z-4936z-comp-ba77ee",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4735z_4736z_4935z_4936z_-_COMPAL_LA-5272P_KALG1_-_REV_0.1Sec.pdf",
+        "original_name": "Acer_Aspire_4735z_4736z_4935z_4936z_-_COMPAL_LA-5272P_KALG1_-_REV_0.1Sec.pdf",
+        "size": 1441888,
+        "sha256": "ab0828ee66017e466a1a5ec7e74c48f71c1a5a0529f9ec29dd0c72e2f729337f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4735z-4736z-4935z-4936z-comp-ba77ee/Acer_Aspire_4735z_4736z_4935z_4936z_-_COMPAL_LA-5272P_KALG1_-_REV_0.1Sec.pdf",
+        "asset_id": 917054598
+      }
+    },
     {
       "id": "acer-aspire-4720z-quanta-zo1-6efd9c",
       "title": "Acer_Aspire_4720Z_QUANTA_ZO1",
