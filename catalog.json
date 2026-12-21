@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:38Z",
+  "updated": "2026-12-21T19:02:43Z",
   "models": [
+    {
+      "id": "asrock-x370-gaming-k4-70-mxb550-c02-rev-3ed37b",
+      "title": "ASRock X370 GAMING K4 （70-MXB550-C02) REV 1.03 - BoardView (.FZ)",
+      "description": "",
+      "added": "2026-12-21T19:02:41Z",
+      "updated": "2026-12-21T19:02:41Z",
+      "release_id": 491696980,
+      "tag": "m-asrock-x370-gaming-k4-70-mxb550-c02-rev-3ed37b",
+      "board": {
+        "name": "ASRock_X370_GAMING_K4_70-MXB550-C02_REV_1.03_-_BoardView_.FZ.fz",
+        "original_name": "ASRock X370 GAMING K4 （70-MXB550-C02) REV 1.03 - BoardView (.FZ).FZ",
+        "size": 511534,
+        "sha256": "2d19bf1f6096877423e9431510c7fb5012cedd64efe4d7ab84260ee3c347b880",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x370-gaming-k4-70-mxb550-c02-rev-3ed37b/ASRock_X370_GAMING_K4_70-MXB550-C02_REV_1.03_-_BoardView_.FZ.fz",
+        "asset_id": 917416777
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x99-taichi-rev-1-01-70-mxb380-a01-7d0713",
       "title": "ASROCK X99 TAICHI REV 1.01 70-MXB380-A01 (BOARDVIEW)",
