@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:09Z",
+  "updated": "2026-12-21T20:07:16Z",
   "models": [
+    {
+      "id": "ms6583-0a-0d1826",
+      "title": "ms6583-0a",
+      "description": "",
+      "added": "2026-12-21T20:07:13Z",
+      "updated": "2026-12-21T20:07:13Z",
+      "release_id": 491779656,
+      "tag": "m-ms6583-0a-0d1826",
+      "board": null,
+      "pdf": {
+        "name": "ms6583-0a.pdf",
+        "original_name": "ms6583-0a.PDF",
+        "size": 612078,
+        "sha256": "96bcc780c43ef41b03dca25456403eed402db702374c222f12d2cb107db1c762",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6583-0a-0d1826/ms6583-0a.pdf",
+        "asset_id": 917661665
+      }
+    },
     {
       "id": "ms6579-100-mp-925a67",
       "title": "ms6579_100_mp",
