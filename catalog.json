@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:15:57Z",
+  "updated": "2026-12-21T19:16:03Z",
   "models": [
+    {
+      "id": "asrock-h61m-vg3-r1-02-70-mxgnz0-b04-4cd8f0",
+      "title": "ASROCK_H61M-VG3_R1_02_70-MXGNZ0-B04",
+      "description": "",
+      "added": "2026-12-21T19:16:00Z",
+      "updated": "2026-12-21T19:16:00Z",
+      "release_id": 491712373,
+      "tag": "m-asrock-h61m-vg3-r1-02-70-mxgnz0-b04-4cd8f0",
+      "board": {
+        "name": "ASROCK_H61M-VG3_R1_02_70-MXGNZ0-B04.fz",
+        "original_name": "ASROCK_H61M-VG3_R1_02_70-MXGNZ0-B04.fz",
+        "size": 233954,
+        "sha256": "4c8e5edaa0b80ef4fe1f3925b29971648fbd9542d5b99aa24a110a50d1e7e369",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-vg3-r1-02-70-mxgnz0-b04-4cd8f0/ASROCK_H61M-VG3_R1_02_70-MXGNZ0-B04.fz",
+        "asset_id": 917469881
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-s-rev-1-01-70-mxgx30-a01-boa-769658",
       "title": "ASRock_H61M-S+_Rev_1.01_70-MXGX30-A01_BoardView",
