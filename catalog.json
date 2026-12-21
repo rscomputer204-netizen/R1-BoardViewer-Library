@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:37Z",
+  "updated": "2026-12-21T19:24:44Z",
   "models": [
+    {
+      "id": "asrock-sbc-210m-n2920-rev-1-04-70-pxg1u0-fa14cd",
+      "title": "Asrock_SBC-210M_N2920_Rev_1.04_70-PXG1U0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:24:41Z",
+      "updated": "2026-12-21T19:24:41Z",
+      "release_id": 491721863,
+      "tag": "m-asrock-sbc-210m-n2920-rev-1-04-70-pxg1u0-fa14cd",
+      "board": {
+        "name": "Asrock_SBC-210M_N2920_Rev_1.04_70-PXG1U0-A01_BoardView.fz",
+        "original_name": "Asrock_SBC-210M_N2920_Rev_1.04_70-PXG1U0-A01_BoardView.fz",
+        "size": 286088,
+        "sha256": "1e946a9d3d44a8aca3e43f7b5382b8bc184ebc3b50b2319897f81ada28c6d91a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-sbc-210m-n2920-rev-1-04-70-pxg1u0-fa14cd/Asrock_SBC-210M_N2920_Rev_1.04_70-PXG1U0-A01_BoardView.fz",
+        "asset_id": 917500263
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-sbc-210d-j1900-rev-1-08-70-pxg1u1-71a0f1",
       "title": "Asrock_SBC-210D_J1900_Rev_1.08_70-PXG1U1-D01_BoardView",
