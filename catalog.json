@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:39Z",
+  "updated": "2026-12-21T17:30:45Z",
   "models": [
+    {
+      "id": "acer-as5510-e8e130",
+      "title": "ACER_AS5510",
+      "description": "",
+      "added": "2026-12-21T17:30:42Z",
+      "updated": "2026-12-21T17:30:42Z",
+      "release_id": 491585882,
+      "tag": "m-acer-as5510-e8e130",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS5510.pdf",
+        "original_name": "ACER_AS5510.pdf",
+        "size": 2049859,
+        "sha256": "8b8d8873380fd2aabdef0d11f2b76136b7fed5f737814f6bd8124adb6e9b2167",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as5510-e8e130/ACER_AS5510.pdf",
+        "asset_id": 917047086
+      }
+    },
     {
       "id": "acer-as-7100-myall-a3b5e9",
       "title": "ACER_AS_7100_MYALL",
