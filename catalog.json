@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:13Z",
+  "updated": "2026-12-21T19:02:19Z",
   "models": [
+    {
+      "id": "asrock-x79-champion-rev-1-04-70-mxgls0-a-fc6911",
+      "title": "ASROCK X79 CHAMPION REV 1.04 70-MXGLS0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:02:16Z",
+      "updated": "2026-12-21T19:02:16Z",
+      "release_id": 491696405,
+      "tag": "m-asrock-x79-champion-rev-1-04-70-mxgls0-a-fc6911",
+      "board": {
+        "name": "ASROCK_X79_CHAMPION_REV_1.04_70-MXGLS0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK X79 CHAMPION REV 1.04 70-MXGLS0-A01 (BOARDVIEW).fz",
+        "size": 782735,
+        "sha256": "b8395297f6785d736e167bf07501b321538ad5ef901280bc22af08ecb81d7411",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x79-champion-rev-1-04-70-mxgls0-a-fc6911/ASROCK_X79_CHAMPION_REV_1.04_70-MXGLS0-A01_BOARDVIEW.fz",
+        "asset_id": 917415112
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-q77m-vpro-r1-01-70-mxgld0-a01-67c20a",
       "title": "ASROCK Q77M VPRO R1.01 (70-MXGLD0-A01)",
