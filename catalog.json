@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:51:48Z",
+  "updated": "2026-12-21T18:51:55Z",
   "models": [
+    {
+      "id": "asrock-x79-extreme6-rev-1-05-70-mxgl80-a-b588fc",
+      "title": "ASRock X79 Extreme6 Rev 1.05 70-MXGL80-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:51:52Z",
+      "updated": "2026-12-21T18:51:52Z",
+      "release_id": 491683922,
+      "tag": "m-asrock-x79-extreme6-rev-1-05-70-mxgl80-a-b588fc",
+      "board": {
+        "name": "ASRock_X79_Extreme6_Rev_1.05_70-MXGL80-A01_BoardView.fz",
+        "original_name": "ASRock  X79 Extreme6 Rev 1.05 70-MXGL80-A01 BoardView.fz",
+        "size": 661629,
+        "sha256": "8a271640195973e8f821cbc69810637e389416e5b79092aa37a3f4d22035f9a3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x79-extreme6-rev-1-05-70-mxgl80-a-b588fc/ASRock_X79_Extreme6_Rev_1.05_70-MXGL80-A01_BoardView.fz",
+        "asset_id": 917375390
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x79-extreme4-rev-1-03-70-mxgjh0-a-b40a4d",
       "title": "ASRock X79 Extreme4 Rev 1.03 70-MXGJH0-A33 BoardView",
