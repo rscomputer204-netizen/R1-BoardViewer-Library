@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:48Z",
+  "updated": "2026-12-21T18:57:55Z",
   "models": [
+    {
+      "id": "asrock-fm2a88m-extreme4-r2-r2-01-70-mxgu-7d5e0b",
+      "title": "ASROCK FM2A88M EXTREME4+ R2 R2.01(70-MXGUV0-A01)",
+      "description": "",
+      "added": "2026-12-21T18:57:51Z",
+      "updated": "2026-12-21T18:57:51Z",
+      "release_id": 491691092,
+      "tag": "m-asrock-fm2a88m-extreme4-r2-r2-01-70-mxgu-7d5e0b",
+      "board": {
+        "name": "ASROCK_FM2A88M_EXTREME4_R2_R2.01_70-MXGUV0-A01.fz",
+        "original_name": "ASROCK FM2A88M EXTREME4+ R2 R2.01(70-MXGUV0-A01).fz",
+        "size": 365717,
+        "sha256": "ace8f06f3c945e6d7109058e8611f035271ac769f2b31b82be089e839f853493",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88m-extreme4-r2-r2-01-70-mxgu-7d5e0b/ASROCK_FM2A88M_EXTREME4_R2_R2.01_70-MXGUV0-A01.fz",
+        "asset_id": 917398203
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a58m-boardview-a4b5cc",
       "title": "ASROCK FM2A58M (BOARDVIEW)",
