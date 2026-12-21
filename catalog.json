@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:17:06Z",
+  "updated": "2026-12-21T19:17:12Z",
   "models": [
+    {
+      "id": "asrock-h81m-vg4-r2-02-boardview-479991",
+      "title": "AsRock_H81M-VG4_r2.02_boardview",
+      "description": "",
+      "added": "2026-12-21T19:17:09Z",
+      "updated": "2026-12-21T19:17:09Z",
+      "release_id": 491713610,
+      "tag": "m-asrock-h81m-vg4-r2-02-boardview-479991",
+      "board": {
+        "name": "AsRock_H81M-VG4_r2.02_boardview.fz",
+        "original_name": "AsRock_H81M-VG4_r2.02_boardview.fz",
+        "size": 242948,
+        "sha256": "eb64dbb522d958fcd7a9e0fcf594690b5448226c0f34eb9fe70125d9f79bfbd7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81m-vg4-r2-02-boardview-479991/AsRock_H81M-VG4_r2.02_boardview.fz",
+        "asset_id": 917474117
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h81m-g-rev-1-01-70-mxgxh0-a02-boa-89380a",
       "title": "ASRock_H81M-G_Rev_1.01_70-MXGXH0-A02_BoardView",
