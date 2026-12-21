@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:08Z",
+  "updated": "2026-12-21T17:27:13Z",
   "models": [
+    {
+      "id": "acer-i5-4750-5740g-5340-9bba9e",
+      "title": "ACER I5 4750 5740G 5340",
+      "description": "",
+      "added": "2026-12-21T17:27:10Z",
+      "updated": "2026-12-21T17:27:10Z",
+      "release_id": 491581026,
+      "tag": "m-acer-i5-4750-5740g-5340-9bba9e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_I5_4750_5740G_5340.pdf",
+        "original_name": "ACER I5 4750 5740G 5340.pdf",
+        "size": 1806205,
+        "sha256": "abde9b6805f7115600047a8d334c2d8816f4b9f3323dcded6b642919de405c4c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-i5-4750-5740g-5340-9bba9e/ACER_I5_4750_5740G_5340.pdf",
+        "asset_id": 917031925
+      }
+    },
     {
       "id": "acer-ferrari-1200-232f61",
       "title": "Acer Ferrari 1200",
