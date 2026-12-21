@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:04Z",
+  "updated": "2026-12-21T19:46:11Z",
   "models": [
+    {
+      "id": "compaq-510-511-610-uma-cafed9",
+      "title": "COMPAQ 510-511- 610 (UMA)-",
+      "description": "",
+      "added": "2026-12-21T19:46:08Z",
+      "updated": "2026-12-21T19:46:08Z",
+      "release_id": 491747567,
+      "tag": "m-compaq-510-511-610-uma-cafed9",
+      "board": null,
+      "pdf": {
+        "name": "COMPAQ_510-511-_610_UMA_-.pdf",
+        "original_name": "COMPAQ 510-511- 610 (UMA)-.pdf",
+        "size": 551665,
+        "sha256": "a727d0a6aaa49f361e7671822228fbd47377a10756c05bb67baeafe6b0b9edc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-510-511-610-uma-cafed9/COMPAQ_510-511-_610_UMA_-.pdf",
+        "asset_id": 917582205
+      }
+    },
     {
       "id": "compal-zpl40-zpl50-zpl70-la-b181p-hp-pro-d02bf8",
       "title": "COMPAL ZPL40-ZPL50-ZPL70 LA-B181P (HP ProBook 450 G2)",
