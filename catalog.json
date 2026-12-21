@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:40Z",
+  "updated": "2026-12-21T19:00:46Z",
   "models": [
+    {
+      "id": "asrock-h110m-hdvp-rev1-01-fbb630",
+      "title": "ASRock H110M-HDVP Rev1.01",
+      "description": "",
+      "added": "2026-12-21T19:00:44Z",
+      "updated": "2026-12-21T19:00:44Z",
+      "release_id": 491694439,
+      "tag": "m-asrock-h110m-hdvp-rev1-01-fbb630",
+      "board": {
+        "name": "ASRock_H110M-HDVP_Rev1.01.fz",
+        "original_name": "ASRock H110M-HDVP Rev1.01.fz",
+        "size": 347490,
+        "sha256": "8bac3c4443c2d6275a17c6932ebd237a24e7c8d28a97dfffc376d22f1b419e79",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h110m-hdvp-rev1-01-fbb630/ASRock_H110M-HDVP_Rev1.01.fz",
+        "asset_id": 917409188
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h97m-anniversary-r1-01-70-mxgw40-4a25ad",
       "title": "ASROCK H97M ANNIVERSARY R1.01 (70-MXGW40-A01)",
