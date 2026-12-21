@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:53:21Z",
+  "updated": "2026-12-21T18:53:27Z",
   "models": [
+    {
+      "id": "asrock-z97-extreme4-rev-1-03-70-mxgtz0-c-1f404f",
+      "title": "ASRock Z97 Extreme4 Rev 1.03 70-MXGTZ0-C01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:53:25Z",
+      "updated": "2026-12-21T18:53:25Z",
+      "release_id": 491685721,
+      "tag": "m-asrock-z97-extreme4-rev-1-03-70-mxgtz0-c-1f404f",
+      "board": {
+        "name": "ASRock_Z97_Extreme4_Rev_1.03_70-MXGTZ0-C01_BoardView.fz",
+        "original_name": "ASRock  Z97 Extreme4 Rev 1.03 70-MXGTZ0-C01 BoardView.fz",
+        "size": 450577,
+        "sha256": "1fe52a5b6e7847279a4e17fe29a66d61c9c4db7dd93d3f49d06980adbce31f20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-extreme4-rev-1-03-70-mxgtz0-c-1f404f/ASRock_Z97_Extreme4_Rev_1.03_70-MXGTZ0-C01_BoardView.fz",
+        "asset_id": 917380734
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-extreme4-rev-1-03-70-mxgtz0-b-9bf237",
       "title": "ASRock Z97 Extreme4 Rev 1.03 70-MXGTZ0-B01 BoardView",
