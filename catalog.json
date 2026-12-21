@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:33Z",
+  "updated": "2026-12-21T19:20:40Z",
   "models": [
+    {
+      "id": "asrock-imb-130d-d2550-rev-1-04-70-pxg0a0-571ed7",
+      "title": "ASRock_IMB-130D_D2550_Rev_1.04_70-PXG0A0-A02_BroadView",
+      "description": "",
+      "added": "2026-12-21T19:20:37Z",
+      "updated": "2026-12-21T19:20:37Z",
+      "release_id": 491717420,
+      "tag": "m-asrock-imb-130d-d2550-rev-1-04-70-pxg0a0-571ed7",
+      "board": {
+        "name": "ASRock_IMB-130D_D2550_Rev_1.04_70-PXG0A0-A02_BroadView.fz",
+        "original_name": "ASRock_IMB-130D_D2550_Rev_1.04_70-PXG0A0-A02_BroadView.fz",
+        "size": 381490,
+        "sha256": "4f3e5fe3ad494ea0f08a163861161fd994402ea7c254b7ff6af0db1bb9d1bfa1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-130d-d2550-rev-1-04-70-pxg0a0-571ed7/ASRock_IMB-130D_D2550_Rev_1.04_70-PXG0A0-A02_BroadView.fz",
+        "asset_id": 917486537
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h270-pro4-rev-1-02-70-mxb3r0-a01-cb891f",
       "title": "ASRock_H270_PRO4_Rev_1.02_70-MXB3R0-A01_BoardView",
