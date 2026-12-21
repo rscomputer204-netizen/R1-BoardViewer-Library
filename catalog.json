@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:54Z",
+  "updated": "2026-12-21T19:11:00Z",
   "models": [
+    {
+      "id": "asrock-fm2a58m-dg3-r1-01-70-mxgus0-a02-852968",
+      "title": "ASROCK_FM2A58M-DG3+_R1.01(70-MXGUS0-A02",
+      "description": "",
+      "added": "2026-12-21T19:10:57Z",
+      "updated": "2026-12-21T19:10:57Z",
+      "release_id": 491706546,
+      "tag": "m-asrock-fm2a58m-dg3-r1-01-70-mxgus0-a02-852968",
+      "board": {
+        "name": "ASROCK_FM2A58M-DG3_R1.01_70-MXGUS0-A02.fz",
+        "original_name": "ASROCK_FM2A58M-DG3+_R1.01(70-MXGUS0-A02.fz",
+        "size": 278262,
+        "sha256": "4bdd9040682b7c5b5e0cd2b61c894f8085af50e1464d7549378a683ca75c5c7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a58m-dg3-r1-01-70-mxgus0-a02-852968/ASROCK_FM2A58M-DG3_R1.01_70-MXGUS0-A02.fz",
+        "asset_id": 917449725
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a58m-dg3-r1-01-70-mxgus0-a01-1d22a9",
       "title": "ASROCK_FM2A58M-DG3+_R1.01(70-MXGUS0-A01)",
