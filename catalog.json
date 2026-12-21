@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:01Z",
+  "updated": "2026-12-21T19:48:07Z",
   "models": [
+    {
+      "id": "hp-5220m-qd-sx1a-e3c-0323-35bff3",
+      "title": "HP 5220M qd-SX1A_E3C_0323",
+      "description": "",
+      "added": "2026-12-21T19:48:05Z",
+      "updated": "2026-12-21T19:48:05Z",
+      "release_id": 491750106,
+      "tag": "m-hp-5220m-qd-sx1a-e3c-0323-35bff3",
+      "board": null,
+      "pdf": {
+        "name": "HP_5220M_qd-SX1A_E3C_0323.pdf",
+        "original_name": "HP 5220M qd-SX1A_E3C_0323.pdf",
+        "size": 1881205,
+        "sha256": "4861b774fe3525feef220d5fc0406d38d68b91372fbc0c320ab3c8e90e51dba3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-5220m-qd-sx1a-e3c-0323-35bff3/HP_5220M_qd-SX1A_E3C_0323.pdf",
+        "asset_id": 917589587
+      }
+    },
     {
       "id": "hp-625-326-325-6050a2346901-d18b7e",
       "title": "hp 625 326 325 6050a2346901",
