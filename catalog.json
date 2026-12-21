@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:30Z",
+  "updated": "2026-12-21T17:16:36Z",
   "models": [
+    {
+      "id": "acer-acernote-970-sc-sg-b78acd",
+      "title": "Acer AcerNote 970 - SC SG",
+      "description": "",
+      "added": "2026-12-21T17:16:32Z",
+      "updated": "2026-12-21T17:16:32Z",
+      "release_id": 491567459,
+      "tag": "m-acer-acernote-970-sc-sg-b78acd",
+      "board": null,
+      "pdf": {
+        "name": "Acer_AcerNote_970_-_SC_SG.pdf",
+        "original_name": "Acer AcerNote 970 - SC SG.pdf",
+        "size": 3259501,
+        "sha256": "af66a8681513aae37f53abd5fe248587e206f9c94b7b1c908f0eeffd6cb613e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-acernote-970-sc-sg-b78acd/Acer_AcerNote_970_-_SC_SG.pdf",
+        "asset_id": 916986076
+      }
+    },
     {
       "id": "acer-acernote-370p-sc-sg-ii-fe558e",
       "title": "Acer AcerNote 370P - SC SG II",
