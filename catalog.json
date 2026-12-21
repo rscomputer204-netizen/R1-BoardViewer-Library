@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:08:11Z",
+  "updated": "2026-12-21T20:08:18Z",
   "models": [
+    {
+      "id": "ms6700-10a-99a12a",
+      "title": "MS6700~10a",
+      "description": "",
+      "added": "2026-12-21T20:08:15Z",
+      "updated": "2026-12-21T20:08:15Z",
+      "release_id": 491781455,
+      "tag": "m-ms6700-10a-99a12a",
+      "board": null,
+      "pdf": {
+        "name": "MS6700_10a.pdf",
+        "original_name": "MS6700~10a.pdf",
+        "size": 531290,
+        "sha256": "a8de49923276900737c00ad77cdb5fa79ca0ee01db6f8831d3505b1001b413ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6700-10a-99a12a/MS6700_10a.pdf",
+        "asset_id": 917665598
+      }
+    },
     {
       "id": "ms-6597-100-1021-fbdbc2",
       "title": "MS-6597-100_1021",
