@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:19Z",
+  "updated": "2026-12-21T18:54:25Z",
   "models": [
+    {
+      "id": "asrock-970a-g-3-1r-rev-1-02-70-mxb0z0-a0-c6f042",
+      "title": "ASRock 970A-G_3.1r Rev 1.02 70-MXB0Z0-A01",
+      "description": "",
+      "added": "2026-12-21T18:54:22Z",
+      "updated": "2026-12-21T18:54:22Z",
+      "release_id": 491686887,
+      "tag": "m-asrock-970a-g-3-1r-rev-1-02-70-mxb0z0-a0-c6f042",
+      "board": {
+        "name": "ASRock_970A-G_3.1r_Rev_1.02_70-MXB0Z0-A01.fz",
+        "original_name": "ASRock 970A-G_3.1r Rev 1.02 70-MXB0Z0-A01.fz",
+        "size": 412415,
+        "sha256": "715999c1324b569de374d293d785fad741ac5a0b6c5953c85242c828cdc51008",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-970a-g-3-1r-rev-1-02-70-mxb0z0-a0-c6f042/ASRock_970A-G_3.1r_Rev_1.02_70-MXB0Z0-A01.fz",
+        "asset_id": 917384297
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-960gc-gs-fx-rev-1-00-70-mxgra0-a0-4c2373",
       "title": "ASROCK 960GC-GS FX REV 1.00 70-MXGRA0-A02 (BOARDVIEW)",
