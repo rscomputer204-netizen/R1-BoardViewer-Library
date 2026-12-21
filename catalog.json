@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:30Z",
+  "updated": "2026-12-21T19:49:37Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq40-amd-uma-compal-l-9e9587",
+      "title": "HP COMPAQ PRESARIO CQ40 AMD UMA - COMPAL LA-4111P JBL20 - REV 0.2 03DEZ2007",
+      "description": "",
+      "added": "2026-12-21T19:49:34Z",
+      "updated": "2026-12-21T19:49:34Z",
+      "release_id": 491752796,
+      "tag": "m-hp-compaq-presario-cq40-amd-uma-compal-l-9e9587",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_CQ40_AMD_UMA_-_COMPAL_LA-4111P_JBL20_-_REV_0.2_03DEZ2007.pdf",
+        "original_name": "HP COMPAQ PRESARIO CQ40 AMD UMA - COMPAL LA-4111P JBL20 - REV 0.2 03DEZ2007.pdf",
+        "size": 1086675,
+        "sha256": "f4e63496d4e80140092fe7f933426c63f6f203b8385ad064ecfc4405477e745c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq40-amd-uma-compal-l-9e9587/HP_COMPAQ_PRESARIO_CQ40_AMD_UMA_-_COMPAL_LA-4111P_JBL20_-_REV_0.2_03DEZ2007.pdf",
+        "asset_id": 917595153
+      }
+    },
     {
       "id": "hp-compaq-presario-cq36-compal-la-4743p-c336eb",
       "title": "HP COMPAQ PRESARIO CQ36 - COMPAL LA-4743P - REV 0.1",
