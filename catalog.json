@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:14Z",
+  "updated": "2026-12-21T17:24:20Z",
   "models": [
+    {
+      "id": "acer-aspire-v3-331-v3-371-va30-hb-13334-15e83e",
+      "title": "ACER ASPIRE V3-331 V3-371 VA30 HB 13334-1",
+      "description": "",
+      "added": "2026-12-21T17:24:17Z",
+      "updated": "2026-12-21T17:24:17Z",
+      "release_id": 491576972,
+      "tag": "m-acer-aspire-v3-331-v3-371-va30-hb-13334-15e83e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_V3-331_V3-371_VA30_HB_13334-1.pdf",
+        "original_name": "ACER ASPIRE V3-331 V3-371 VA30 HB 13334-1.pdf",
+        "size": 1242098,
+        "sha256": "1c6ea9eab486f58c4823c15a271a49d936f411b9ae2c5f66cff6231f51ca048e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-v3-331-v3-371-va30-hb-13334-15e83e/ACER_ASPIRE_V3-331_V3-371_VA30_HB_13334-1.pdf",
+        "asset_id": 917020286
+      }
+    },
     {
       "id": "acer-aspire-timeline-4810-5810-wistron-j-d2186f",
       "title": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 JM51 DISCRETE - REV -2",
