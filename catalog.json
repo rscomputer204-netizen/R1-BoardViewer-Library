@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:14:10Z",
+  "updated": "2026-12-21T20:14:16Z",
   "models": [
+    {
+      "id": "ms6791-0a-f77240",
+      "title": "ms6791-0a",
+      "description": "",
+      "added": "2026-12-21T20:14:13Z",
+      "updated": "2026-12-21T20:14:13Z",
+      "release_id": 491792839,
+      "tag": "m-ms6791-0a-f77240",
+      "board": null,
+      "pdf": {
+        "name": "ms6791-0a.pdf",
+        "original_name": "ms6791-0a.pdf",
+        "size": 652436,
+        "sha256": "8360391b3f7ba7f8a99baef31d5d4d49b037f8464a12d1f8989802d150cb638a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6791-0a-f77240/ms6791-0a.pdf",
+        "asset_id": 917687232
+      }
+    },
     {
       "id": "ms6787v200-2bdae4",
       "title": "MS6787V200",
