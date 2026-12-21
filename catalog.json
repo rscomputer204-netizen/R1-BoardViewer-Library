@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:25Z",
+  "updated": "2026-12-21T19:13:30Z",
   "models": [
+    {
+      "id": "asrock-fm2a88x-pro-rev1-02-70-mxgrp3-a04-f337b1",
+      "title": "ASROCK_FM2A88X_PRO+_Rev1.02_70-MXGRP3-A04_",
+      "description": "",
+      "added": "2026-12-21T19:13:28Z",
+      "updated": "2026-12-21T19:13:28Z",
+      "release_id": 491709423,
+      "tag": "m-asrock-fm2a88x-pro-rev1-02-70-mxgrp3-a04-f337b1",
+      "board": {
+        "name": "ASROCK_FM2A88X_PRO_Rev1.02_70-MXGRP3-A04.fz",
+        "original_name": "ASROCK_FM2A88X_PRO+_Rev1.02_70-MXGRP3-A04_.fz",
+        "size": 373355,
+        "sha256": "cc8a259432fc4375085c38e9764ea92231ef11a62f2e2a80770cc602c35632d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88x-pro-rev1-02-70-mxgrp3-a04-f337b1/ASROCK_FM2A88X_PRO_Rev1.02_70-MXGRP3-A04.fz",
+        "asset_id": 917459962
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88x-pro-r2-rev-2-01-70-mxgux0-19723e",
       "title": "ASROCK_FM2A88X_PRO+_R2_Rev_2.01_70-MXGUX0-A01_",
