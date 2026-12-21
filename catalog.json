@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:25:17Z",
+  "updated": "2026-12-21T20:25:23Z",
   "models": [
+    {
+      "id": "ms7124-0820-007280",
+      "title": "ms7124_0820",
+      "description": "",
+      "added": "2026-12-21T20:25:21Z",
+      "updated": "2026-12-21T20:25:21Z",
+      "release_id": 491810466,
+      "tag": "m-ms7124-0820-007280",
+      "board": null,
+      "pdf": {
+        "name": "ms7124_0820.pdf",
+        "original_name": "ms7124_0820.pdf",
+        "size": 861105,
+        "sha256": "6de520de3fe78364f72dc0a234f7ea518b6c3c7f8bd1215c8e3bb3faa65e80a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7124-0820-007280/ms7124_0820.pdf",
+        "asset_id": 917728745
+      }
+    },
     {
       "id": "ms7124-200-1202-af0b19",
       "title": "ms7124_200_1202",
