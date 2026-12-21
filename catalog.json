@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:24Z",
+  "updated": "2026-12-21T17:44:31Z",
   "models": [
+    {
+      "id": "quanta-z8v-rev-1a-acer-travelmate-p249-m-c89c72",
+      "title": "QUANTA Z8V REV 1A (ACER TRAVELMATE P249-M)",
+      "description": "",
+      "added": "2026-12-21T17:44:27Z",
+      "updated": "2026-12-21T17:44:27Z",
+      "release_id": 491603726,
+      "tag": "m-quanta-z8v-rev-1a-acer-travelmate-p249-m-c89c72",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Z8V_REV_1A_ACER_TRAVELMATE_P249-M.pdf",
+        "original_name": "QUANTA Z8V REV 1A (ACER TRAVELMATE P249-M).pdf",
+        "size": 1625671,
+        "sha256": "37534b6c3cb6c2c1a4902e92427345f175f3004e0aeaf018d53d39d54ada65fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8v-rev-1a-acer-travelmate-p249-m-c89c72/QUANTA_Z8V_REV_1A_ACER_TRAVELMATE_P249-M.pdf",
+        "asset_id": 917104091
+      }
+    },
     {
       "id": "quanta-z8g-da0z8gmb8d0-rev-1a-acer-a315-e9d414",
       "title": "QUANTA Z8G DA0Z8GMB8D0 REV 1A (ACER A315)",
