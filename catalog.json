@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:45Z",
+  "updated": "2026-12-21T17:19:49Z",
   "models": [
+    {
+      "id": "acer-aspire-5737z-switch-board-a04e26",
+      "title": "Acer Aspire 5737Z - SWITCH BOARD",
+      "description": "",
+      "added": "2026-12-21T17:19:47Z",
+      "updated": "2026-12-21T17:19:47Z",
+      "release_id": 491571459,
+      "tag": "m-acer-aspire-5737z-switch-board-a04e26",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5737Z_-_SWITCH_BOARD.pdf",
+        "original_name": "Acer Aspire 5737Z - SWITCH BOARD.pdf",
+        "size": 52214,
+        "sha256": "d2a0cb532d453b3e66c57c877eb191d1ba614a4e44035466db4f10e0546dab97",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5737z-switch-board-a04e26/Acer_Aspire_5737Z_-_SWITCH_BOARD.pdf",
+        "asset_id": 917000225
+      }
+    },
     {
       "id": "acer-aspire-5737z-fingerprint-board-24f88b",
       "title": "Acer Aspire 5737Z - FINGERPRINT BOARD",
