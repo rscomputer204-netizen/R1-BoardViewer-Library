@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:16Z",
+  "updated": "2026-12-21T17:31:22Z",
   "models": [
+    {
+      "id": "acer-aspire-3680-5b26b7",
+      "title": "ACER_ASPIRE_3680",
+      "description": "",
+      "added": "2026-12-21T17:31:19Z",
+      "updated": "2026-12-21T17:31:19Z",
+      "release_id": 491586641,
+      "tag": "m-acer-aspire-3680-5b26b7",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_3680.pdf",
+        "original_name": "ACER_ASPIRE_3680.pdf",
+        "size": 1070021,
+        "sha256": "37ff256cccfe24d27aa28109e711be371f6bca38da85895050c5766323849e3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3680-5b26b7/ACER_ASPIRE_3680.pdf",
+        "asset_id": 917049731
+      }
+    },
     {
       "id": "acer-aspire-1200-compal-la-1281-50f159",
       "title": "Acer_ASpire_1200_Compal_LA-1281",
