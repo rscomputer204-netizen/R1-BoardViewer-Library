@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:19:28Z",
+  "updated": "2026-12-21T19:19:38Z",
   "models": [
+    {
+      "id": "asrock-h170-performance-rev-1-04-70-mxgy-86a759",
+      "title": "ASRock_H170_PERFORMANCE_Rev_1.04_70-MXGYY0-B01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:19:34Z",
+      "updated": "2026-12-21T19:19:34Z",
+      "release_id": 491716224,
+      "tag": "m-asrock-h170-performance-rev-1-04-70-mxgy-86a759",
+      "board": {
+        "name": "ASRock_H170_PERFORMANCE_Rev_1.04_70-MXGYY0-B01_BoardView.fz",
+        "original_name": "ASRock_H170_PERFORMANCE_Rev_1.04_70-MXGYY0-B01_BoardView.fz",
+        "size": 517696,
+        "sha256": "02e89c286b5affef74bf6c5410b2941125947319a69d8c5bfe4444df98c3a787",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h170-performance-rev-1-04-70-mxgy-86a759/ASRock_H170_PERFORMANCE_Rev_1.04_70-MXGYY0-B01_BoardView.fz",
+        "asset_id": 917482996
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h170-performance-rev-1-03-70-mxgy-35b5d4",
       "title": "ASRock_H170_PERFORMANCE_Rev_1.03__70-MXGYY0-A01_BoardView",
