@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:11:07Z",
+  "updated": "2026-12-21T19:11:13Z",
   "models": [
+    {
+      "id": "asrock-fm2a58m-hd-rev-r1-03-91c0f1",
+      "title": "ASRock_FM2A58M-HD+_REV.r1.03",
+      "description": "",
+      "added": "2026-12-21T19:11:10Z",
+      "updated": "2026-12-21T19:11:10Z",
+      "release_id": 491706812,
+      "tag": "m-asrock-fm2a58m-hd-rev-r1-03-91c0f1",
+      "board": {
+        "name": "ASRock_FM2A58M-HD_REV.r1.03.fz",
+        "original_name": "ASRock_FM2A58M-HD+_REV.r1.03.fz",
+        "size": 371770,
+        "sha256": "25e3e178d00e0d4ced6918746683eaa6ca3147c90d546a37e65ade8a6a683178",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a58m-hd-rev-r1-03-91c0f1/ASRock_FM2A58M-HD_REV.r1.03.fz",
+        "asset_id": 917450607
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a58m-dg3-r1-03-70-mxgus0-c01-498804",
       "title": "ASROCK_FM2A58M-DG3+_R1.03(70-MXGUS0-C01)",
