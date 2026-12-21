@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:06Z",
+  "updated": "2026-12-21T19:20:12Z",
   "models": [
+    {
+      "id": "asrock-h170m-pro4s-rev-1-02-70-mxgzw0-a0-f33e69",
+      "title": "ASRock_H170M_PRO4S_Rev_1.02_70-MXGZW0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:20:09Z",
+      "updated": "2026-12-21T19:20:09Z",
+      "release_id": 491716883,
+      "tag": "m-asrock-h170m-pro4s-rev-1-02-70-mxgzw0-a0-f33e69",
+      "board": {
+        "name": "ASRock_H170M_PRO4S_Rev_1.02_70-MXGZW0-A01_BoardView.fz",
+        "original_name": "ASRock_H170M_PRO4S_Rev_1.02_70-MXGZW0-A01_BoardView.fz",
+        "size": 410436,
+        "sha256": "c7b27a52a8c5ed56280a73ee9b84d16632177b7a6a3d59ca4f32ae1d139d9b24",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h170m-pro4s-rev-1-02-70-mxgzw0-a0-f33e69/ASRock_H170M_PRO4S_Rev_1.02_70-MXGZW0-A01_BoardView.fz",
+        "asset_id": 917484944
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h170m-pro4-rev-1-02-70-mxgzl0-a11-342f71",
       "title": "ASRock_H170M_PRO4_Rev_1.02_70-MXGZL0-A11_BoardView",
