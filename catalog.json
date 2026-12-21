@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:31Z",
+  "updated": "2026-12-21T17:21:37Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-491g-a4wad-la-c871p-rev-1-4dc89c",
+      "title": "ACER ASPIRE E5-491G A4WAD LA-C871P REV. 1.0",
+      "description": "",
+      "added": "2026-12-21T17:21:33Z",
+      "updated": "2026-12-21T17:21:33Z",
+      "release_id": 491573626,
+      "tag": "m-acer-aspire-e5-491g-a4wad-la-c871p-rev-1-4dc89c",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_E5-491G_A4WAD_LA-C871P_REV._1.0.pdf",
+        "original_name": "ACER ASPIRE E5-491G A4WAD LA-C871P REV. 1.0.pdf",
+        "size": 2210420,
+        "sha256": "1c6e3fc411eacf2734b51291bdc3284cfdee80aa0acd2f672dee0d87f53a70cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-491g-a4wad-la-c871p-rev-1-4dc89c/ACER_ASPIRE_E5-491G_A4WAD_LA-C871P_REV._1.0.pdf",
+        "asset_id": 917007934
+      }
+    },
     {
       "id": "acer-aspire-e5-472g-quanta-z8b-rev-3a-63cda0",
       "title": "Acer Aspire E5-472G Quanta Z8B Rev 3A",
