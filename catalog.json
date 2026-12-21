@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:09Z",
+  "updated": "2026-12-21T17:43:16Z",
   "models": [
+    {
+      "id": "pegatron-p5ncn-p7ncn-gaming-skylake-h-re-dedb14",
+      "title": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.0",
+      "description": "",
+      "added": "2026-12-21T17:43:11Z",
+      "updated": "2026-12-21T17:43:11Z",
+      "release_id": 491602301,
+      "tag": "m-pegatron-p5ncn-p7ncn-gaming-skylake-h-re-dedb14",
+      "board": null,
+      "pdf": {
+        "name": "Pegatron_P5NCN_P7NCN_Gaming_Skylake-H_Rev_1.0.pdf",
+        "original_name": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.0.pdf",
+        "size": 6265974,
+        "sha256": "3ff5a652f2ca374bd1e363a742fc8990eb950bb8920ea372f511c0815dec1269",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-p5ncn-p7ncn-gaming-skylake-h-re-dedb14/Pegatron_P5NCN_P7NCN_Gaming_Skylake-H_Rev_1.0.pdf",
+        "asset_id": 917099161
+      }
+    },
     {
       "id": "pegatron-p5ncn-p7ncn-gaming-kabylake-h-r-65a85f",
       "title": "Pegatron P5NCN_P7NCN Gaming (Kabylake-H) Rev 2.1",
