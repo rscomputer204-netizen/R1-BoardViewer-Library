@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:05:49Z",
+  "updated": "2026-12-21T20:05:55Z",
   "models": [
+    {
+      "id": "ms-6574-0a-0917-e5488d",
+      "title": "ms-6574_0a_0917",
+      "description": "",
+      "added": "2026-12-21T20:05:53Z",
+      "updated": "2026-12-21T20:05:53Z",
+      "release_id": 491777855,
+      "tag": "m-ms-6574-0a-0917-e5488d",
+      "board": null,
+      "pdf": {
+        "name": "ms-6574_0a_0917.pdf",
+        "original_name": "ms-6574_0a_0917.pdf",
+        "size": 683045,
+        "sha256": "dda17c1a16e405317a2ca4dafed369fec1f8e857e49e24e91c187f3522e00d9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6574-0a-0917-e5488d/ms-6574_0a_0917.pdf",
+        "asset_id": 917656230
+      }
+    },
     {
       "id": "ms6568-0a1123-7-97ac00",
       "title": "ms6568-0a1123-7",
