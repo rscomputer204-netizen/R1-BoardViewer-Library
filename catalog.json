@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:01:16Z",
+  "updated": "2026-12-21T20:01:23Z",
   "models": [
+    {
+      "id": "6530-10a-ee089d",
+      "title": "6530-10A",
+      "description": "",
+      "added": "2026-12-21T20:01:20Z",
+      "updated": "2026-12-21T20:01:20Z",
+      "release_id": 491771319,
+      "tag": "m-6530-10a-ee089d",
+      "board": null,
+      "pdf": {
+        "name": "6530-10A.pdf",
+        "original_name": "6530-10A.PDF",
+        "size": 659761,
+        "sha256": "5971bc86c4d1d8416be99ab3ecacc108e09f03c619d1fe0c18a2f813f8fc9bfa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6530-10a-ee089d/6530-10A.pdf",
+        "asset_id": 917638866
+      }
+    },
     {
       "id": "6530-00a-ea4e57",
       "title": "6530-00A",
