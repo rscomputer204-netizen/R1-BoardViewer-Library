@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:59:14Z",
+  "updated": "2026-12-21T18:59:20Z",
   "models": [
+    {
+      "id": "asrock-h81m-dg4-rev-2-02-70-mxgsa0-b01-b-ff089a",
+      "title": "ASROCK H81M-DG4 REV 2.02 70-MXGSA0-B01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:59:18Z",
+      "updated": "2026-12-21T18:59:18Z",
+      "release_id": 491692746,
+      "tag": "m-asrock-h81m-dg4-rev-2-02-70-mxgsa0-b01-b-ff089a",
+      "board": {
+        "name": "ASROCK_H81M-DG4_REV_2.02_70-MXGSA0-B01_BOARDVIEW.fz",
+        "original_name": "ASROCK H81M-DG4 REV 2.02 70-MXGSA0-B01 (BOARDVIEW).fz",
+        "size": 243087,
+        "sha256": "453aa5ae32e7985898df9e3157eea87d1a4755732b40dd472801ef1a971d271b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81m-dg4-rev-2-02-70-mxgsa0-b01-b-ff089a/ASROCK_H81M-DG4_REV_2.02_70-MXGSA0-B01_BOARDVIEW.fz",
+        "asset_id": 917403729
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h81-pro-btc-r2-rev-2-00-70-mxgup0-e5c837",
       "title": "ASROCK H81 PRO BTC R2 REV 2.00 70-MXGUP0-A02 (BOARDVIEW)",
