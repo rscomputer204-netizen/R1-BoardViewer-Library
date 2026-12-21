@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:52:58Z",
+  "updated": "2026-12-21T18:53:03Z",
   "models": [
+    {
+      "id": "asrock-z97-extreme3-rev-1-01-70-mxgu90-a-8fc515",
+      "title": "ASRock Z97 Extreme3 Rev 1.01 70-MXGU90-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:53:01Z",
+      "updated": "2026-12-21T18:53:01Z",
+      "release_id": 491685255,
+      "tag": "m-asrock-z97-extreme3-rev-1-01-70-mxgu90-a-8fc515",
+      "board": {
+        "name": "ASRock_Z97_Extreme3_Rev_1.01_70-MXGU90-A01_BoardView.fz",
+        "original_name": "ASRock  Z97 Extreme3 Rev 1.01 70-MXGU90-A01 BoardView.fz",
+        "size": 367713,
+        "sha256": "66432b4c301ecad4022ac5069b75ad6fa82318cdb24297cee48280bc16067dc6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-extreme3-rev-1-01-70-mxgu90-a-8fc515/ASRock_Z97_Extreme3_Rev_1.01_70-MXGU90-A01_BoardView.fz",
+        "asset_id": 917379290
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-extreme3-rev-1-01-60-mxgu93-a-889efa",
       "title": "ASRock Z97 Extreme3 Rev 1.01 60-MXGU93-A01 BoardView",
