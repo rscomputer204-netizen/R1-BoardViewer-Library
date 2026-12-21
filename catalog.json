@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:42Z",
+  "updated": "2026-12-21T18:55:47Z",
   "models": [
+    {
+      "id": "asrock-b85m-pro4-rev-1-04-70-mxgq20-a01-6e3d1f",
+      "title": "ASROCK B85M PRO4 REV 1.04 70-MXGQ20-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:55:44Z",
+      "updated": "2026-12-21T18:55:44Z",
+      "release_id": 491688670,
+      "tag": "m-asrock-b85m-pro4-rev-1-04-70-mxgq20-a01-6e3d1f",
+      "board": {
+        "name": "ASROCK_B85M_PRO4_REV_1.04_70-MXGQ20-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK B85M PRO4 REV 1.04 70-MXGQ20-A01 (BOARDVIEW).fz",
+        "size": 383314,
+        "sha256": "23e266c432f1ccecd635b1629022081b241c885e096f895fed6c716752f90cfa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b85m-pro4-rev-1-04-70-mxgq20-a01-6e3d1f/ASROCK_B85M_PRO4_REV_1.04_70-MXGQ20-A01_BOARDVIEW.fz",
+        "asset_id": 917389803
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b85m-pro4-rev-1-04-60-mxgq20-a02-c21607",
       "title": "ASROCK B85M PRO4 REV 1.04 60-MXGQ20-A02 (BOARDVIEW)",
