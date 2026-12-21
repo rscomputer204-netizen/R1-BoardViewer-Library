@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:19Z",
+  "updated": "2026-12-21T17:21:25Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-452g-compal-a4waz-a4war-l-ad1c09",
+      "title": "ACER ASPIRE E5-452G COMPAL A4WAZ A4WAR LA-C351P REV 1A",
+      "description": "",
+      "added": "2026-12-21T17:21:21Z",
+      "updated": "2026-12-21T17:21:21Z",
+      "release_id": 491573386,
+      "tag": "m-acer-aspire-e5-452g-compal-a4waz-a4war-l-ad1c09",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_E5-452G_COMPAL_A4WAZ_A4WAR_LA-C351P_REV_1A.pdf",
+        "original_name": "ACER ASPIRE E5-452G COMPAL A4WAZ A4WAR LA-C351P REV 1A.pdf",
+        "size": 1951630,
+        "sha256": "57b7e397e2a7fb21b969b4c38bef079d2c5d554b46db97f8fe7cd34b77097478",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-452g-compal-a4waz-a4war-l-ad1c09/ACER_ASPIRE_E5-452G_COMPAL_A4WAZ_A4WAR_LA-C351P_REV_1A.pdf",
+        "asset_id": 917007052
+      }
+    },
     {
       "id": "acer-aspire-e5-432-compal-la-c371p-robin-56a2e6",
       "title": "Acer Aspire E5-432 (Compal LA-C371P)_Robin_BA_MB_A4WAL_LA-C371P_R10-1_Acer_aspire_E14_E5-432G_2",
