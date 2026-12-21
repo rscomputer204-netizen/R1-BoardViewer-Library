@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:30Z",
+  "updated": "2026-12-21T19:45:37Z",
   "models": [
+    {
+      "id": "6531s-6050a2161401-rev-a03-2a62bb",
+      "title": "6531S_6050A2161401 - REV A03",
+      "description": "",
+      "added": "2026-12-21T19:45:34Z",
+      "updated": "2026-12-21T19:45:34Z",
+      "release_id": 491746946,
+      "tag": "m-6531s-6050a2161401-rev-a03-2a62bb",
+      "board": null,
+      "pdf": {
+        "name": "6531S_6050A2161401_-_REV_A03.pdf",
+        "original_name": "6531S_6050A2161401 - REV A03.pdf",
+        "size": 873992,
+        "sha256": "0f746508c727b64425ca272a9d9170c298eebb54d1c0473fe4d0a1a3dec4592e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6531s-6050a2161401-rev-a03-2a62bb/6531S_6050A2161401_-_REV_A03.pdf",
+        "asset_id": 917580057
+      }
+    },
     {
       "id": "6050a0066801-mb-a02-hp6220-bf2a70",
       "title": "6050a0066801-mb-a02 - hp6220",
