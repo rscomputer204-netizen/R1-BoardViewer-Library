@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:31Z",
+  "updated": "2026-12-21T18:57:36Z",
   "models": [
+    {
+      "id": "asrock-fm2a55m-vg3-rev-1-00-70-mxgsm0-a3-bd3134",
+      "title": "ASROCK FM2A55M-VG3+ REV 1.00 70-MXGSM0-A32 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:57:33Z",
+      "updated": "2026-12-21T18:57:33Z",
+      "release_id": 491690759,
+      "tag": "m-asrock-fm2a55m-vg3-rev-1-00-70-mxgsm0-a3-bd3134",
+      "board": {
+        "name": "ASROCK_FM2A55M-VG3_REV_1.00_70-MXGSM0-A32_BOARDVIEW.fz",
+        "original_name": "ASROCK FM2A55M-VG3+ REV 1.00 70-MXGSM0-A32 (BOARDVIEW).fz",
+        "size": 331664,
+        "sha256": "a41279ba1788a305d3dac77d8859652802b0c538ec382962bc3cd5e7c4cc21cb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a55m-vg3-rev-1-00-70-mxgsm0-a3-bd3134/ASROCK_FM2A55M-VG3_REV_1.00_70-MXGSM0-A32_BOARDVIEW.fz",
+        "asset_id": 917397020
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a55m-vg3-rev-1-00-70-mxgsm0-a3-e400de",
       "title": "ASROCK FM2A55M-VG3+ REV 1.00 70-MXGSM0-A31 (BOARDVIEW)",
