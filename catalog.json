@@ -1,5 +1,31 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T09:45:25Z",
-  "models": []
+  "updated": "2026-12-21T09:47:06Z",
+  "models": [
+    {
+      "id": "hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f",
+      "title": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev1.0",
+      "description": "",
+      "added": "2026-12-21T09:47:00Z",
+      "updated": "2026-12-21T09:47:00Z",
+      "release_id": 490986501,
+      "tag": "m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f",
+      "board": {
+        "name": "GPM30_LA-J443P_r1.0.cad",
+        "original_name": "GPM30 LA-J443P r1.0.cad",
+        "size": 2717870,
+        "sha256": "3744649740eef1b385f698a02870f242b8edcc54342c1518fb55f98b1b39d78d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f/GPM30_LA-J443P_r1.0.cad",
+        "asset_id": 915104411
+      },
+      "pdf": {
+        "name": "HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev1.0.pdf",
+        "original_name": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev1.0.pdf",
+        "size": 4513334,
+        "sha256": "7b24f69de4a2fb0107b63db8ad5c873f2d306d5d21ba6d36285862d46a9dcefd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-x360-1040-g8-compal-gpm30-g-b2b68f/HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev1.0.pdf",
+        "asset_id": 915104524
+      }
+    }
+  ]
 }
