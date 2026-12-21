@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:41Z",
+  "updated": "2026-12-21T17:37:46Z",
   "models": [
+    {
+      "id": "c5v01-la-e891p-r1a-20170612a-csd-097fdd",
+      "title": "C5V01 la-e891p r1a_20170612a_CSD",
+      "description": "",
+      "added": "2026-12-21T17:37:43Z",
+      "updated": "2026-12-21T17:37:43Z",
+      "release_id": 491595320,
+      "tag": "m-c5v01-la-e891p-r1a-20170612a-csd-097fdd",
+      "board": null,
+      "pdf": {
+        "name": "C5V01_la-e891p_r1a_20170612a_CSD.pdf",
+        "original_name": "C5V01 la-e891p r1a_20170612a_CSD.pdf",
+        "size": 1064035,
+        "sha256": "ded6bf857a053700a3e5b474905251a4dd9563cd9ff7adaacc1519e3deb7fdb1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5v01-la-e891p-r1a-20170612a-csd-097fdd/C5V01_la-e891p_r1a_20170612a_CSD.pdf",
+        "asset_id": 917076725
+      }
+    },
     {
       "id": "btn-board-405n92-ao533-55-sc102-001-29c0a8",
       "title": "BTN BOARD-(405N92)-AO533-55.SC102.001",
