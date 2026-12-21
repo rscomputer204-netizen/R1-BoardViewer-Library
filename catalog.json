@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:11:20Z",
+  "updated": "2026-12-21T19:11:27Z",
   "models": [
+    {
+      "id": "asrock-fm2a58m-vg3-rev-r1-00-ad03d6",
+      "title": "ASRock_FM2A58M-VG3+_Rev_R1.00",
+      "description": "",
+      "added": "2026-12-21T19:11:24Z",
+      "updated": "2026-12-21T19:11:24Z",
+      "release_id": 491707105,
+      "tag": "m-asrock-fm2a58m-vg3-rev-r1-00-ad03d6",
+      "board": {
+        "name": "ASRock_FM2A58M-VG3_Rev_R1.00.fz",
+        "original_name": "ASRock_FM2A58M-VG3+_Rev_R1.00.fz",
+        "size": 331745,
+        "sha256": "18d0479e4f348a4b14cba07585477dd7fcc9fa6c784b40b981943c3ad525ba23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a58m-vg3-rev-r1-00-ad03d6/ASRock_FM2A58M-VG3_Rev_R1.00.fz",
+        "asset_id": 917451554
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a58m-vg3-r2-rev-2-01-ec5206",
       "title": "ASRock_FM2A58M-VG3+_R2_Rev.2.01",
