@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:29Z",
+  "updated": "2026-12-21T19:50:34Z",
   "models": [
+    {
+      "id": "hp-dv6-dv-hpmh-41-ab6200-e00g-11a39-2-48-15be15",
+      "title": "HP DV6 DV HPMH-41-AB6200-E00G 11A39-2 48.4RH08.021",
+      "description": "",
+      "added": "2026-12-21T19:50:31Z",
+      "updated": "2026-12-21T19:50:31Z",
+      "release_id": 491754433,
+      "tag": "m-hp-dv6-dv-hpmh-41-ab6200-e00g-11a39-2-48-15be15",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6_DV_HPMH-41-AB6200-E00G_11A39-2_48.4RH08.021.pdf",
+        "original_name": "HP DV6 DV HPMH-41-AB6200-E00G 11A39-2 48.4RH08.021.pdf",
+        "size": 1267967,
+        "sha256": "0b0cdcb5aecc2080cc1ee044916901794f5f3cf423621e789c9351d93763702d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-dv-hpmh-41-ab6200-e00g-11a39-2-48-15be15/HP_DV6_DV_HPMH-41-AB6200-E00G_11A39-2_48.4RH08.021.pdf",
+        "asset_id": 917599050
+      }
+    },
     {
       "id": "hp-dv4-cq40-amd-discrete-compal-la-4112p-1a358f",
       "title": "HP DV4 CQ40 - AMD DISCRETE - COMPAL LA-4112P - REV 0.1",
