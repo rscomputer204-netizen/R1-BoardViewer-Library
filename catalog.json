@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:29Z",
+  "updated": "2026-12-21T19:47:35Z",
   "models": [
+    {
+      "id": "hp-430-daoql-6mb8f-ab89f7",
+      "title": "HP 430 - DAOQL 6MB8F",
+      "description": "",
+      "added": "2026-12-21T19:47:32Z",
+      "updated": "2026-12-21T19:47:32Z",
+      "release_id": 491749230,
+      "tag": "m-hp-430-daoql-6mb8f-ab89f7",
+      "board": null,
+      "pdf": {
+        "name": "HP_430_-_DAOQL_6MB8F.pdf",
+        "original_name": "HP 430 - DAOQL 6MB8F.pdf",
+        "size": 1111930,
+        "sha256": "a274ee95b73e61f0f205b8f47786bbd784fa5d8facd46320636e5d8abc0b2233",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-430-daoql-6mb8f-ab89f7/HP_430_-_DAOQL_6MB8F.pdf",
+        "asset_id": 917587637
+      }
+    },
     {
       "id": "hp-326-amd-b136e1",
       "title": "HP 326 AMD",
