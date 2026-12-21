@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:06:28Z",
+  "updated": "2026-12-21T19:06:34Z",
   "models": [
+    {
+      "id": "asrock-z170-gaming-k4-d3-rev1-02-70-mxb0-21e3cb",
+      "title": "ASROCK Z170 GAMING K4 D3 Rev1.02(70-MXB000-B01)",
+      "description": "",
+      "added": "2026-12-21T19:06:31Z",
+      "updated": "2026-12-21T19:06:31Z",
+      "release_id": 491701472,
+      "tag": "m-asrock-z170-gaming-k4-d3-rev1-02-70-mxb0-21e3cb",
+      "board": {
+        "name": "ASROCK_Z170_GAMING_K4_D3_Rev1.02_70-MXB000-B01.fz",
+        "original_name": "ASROCK Z170 GAMING K4 D3 Rev1.02(70-MXB000-B01).fz",
+        "size": 507243,
+        "sha256": "d4947a5617acf8b63b251ee266f74797a08e1a571fe3fdc6c7b9b6e34ba5fd9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-gaming-k4-d3-rev1-02-70-mxb0-21e3cb/ASROCK_Z170_GAMING_K4_D3_Rev1.02_70-MXB000-B01.fz",
+        "asset_id": 917431707
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-gaming-k4-d3-rev1-01-70-mxb0-fc5579",
       "title": "ASROCK Z170 GAMING K4 D3 Rev1.01(70-MXB000-A01)",
