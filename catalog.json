@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:16Z",
+  "updated": "2026-12-21T17:36:22Z",
   "models": [
+    {
+      "id": "acer-zl2-2cbcab",
+      "title": "ACER_ZL2",
+      "description": "",
+      "added": "2026-12-21T17:36:19Z",
+      "updated": "2026-12-21T17:36:19Z",
+      "release_id": 491593376,
+      "tag": "m-acer-zl2-2cbcab",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ZL2.pdf",
+        "original_name": "ACER_ZL2.pdf",
+        "size": 1312707,
+        "sha256": "3613b018638937d99c6bb269daa9d19979f3ad1d72ea3b28d507852b450a64aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-zl2-2cbcab/ACER_ZL2.pdf",
+        "asset_id": 917071625
+      }
+    },
     {
       "id": "acer-travelmate-8731-inventec-bap31g-dis-b49418",
       "title": "Acer_Travelmate_8731_INVENTEC_BAP31G_DISCRETE",
