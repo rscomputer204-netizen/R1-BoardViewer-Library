@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:50:06Z",
+  "updated": "2026-12-21T17:50:12Z",
   "models": [
+    {
+      "id": "zqta-zqsa-cb166d",
+      "title": "ZQTA-ZQSA",
+      "description": "",
+      "added": "2026-12-21T17:50:09Z",
+      "updated": "2026-12-21T17:50:09Z",
+      "release_id": 491610481,
+      "tag": "m-zqta-zqsa-cb166d",
+      "board": null,
+      "pdf": {
+        "name": "ZQTA-ZQSA.pdf",
+        "original_name": "ZQTA-ZQSA.pdf",
+        "size": 1063170,
+        "sha256": "48b1d8b954c13cf724202f300034e0d0ef4c4c982ef97e253af4db3d5b3b6391",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zqta-zqsa-cb166d/ZQTA-ZQSA.pdf",
+        "asset_id": 917128020
+      }
+    },
     {
       "id": "zd1-aspire5920-6da34c",
       "title": "ZD1_aspire5920",
