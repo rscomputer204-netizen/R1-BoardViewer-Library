@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:45Z",
+  "updated": "2026-12-21T17:15:50Z",
   "models": [
+    {
+      "id": "acer-4736z-ddr-3-compal-la-4494p-2e4c63",
+      "title": "ACER 4736Z DDR 3 - Compal LA-4494P",
+      "description": "",
+      "added": "2026-12-21T17:15:47Z",
+      "updated": "2026-12-21T17:15:47Z",
+      "release_id": 491566540,
+      "tag": "m-acer-4736z-ddr-3-compal-la-4494p-2e4c63",
+      "board": null,
+      "pdf": {
+        "name": "ACER_4736Z_DDR_3_-_Compal_LA-4494P.pdf",
+        "original_name": "ACER 4736Z DDR 3 - Compal LA-4494P.pdf",
+        "size": 1322450,
+        "sha256": "e46d53097eec186152d03812377b4243444440faf8432f389d34970c7ce1693b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4736z-ddr-3-compal-la-4494p-2e4c63/ACER_4736Z_DDR_3_-_Compal_LA-4494P.pdf",
+        "asset_id": 916982941
+      }
+    },
     {
       "id": "acer-4736-kalg0-la-4493p-08baf0",
       "title": "ACER 4736 KALG0 LA-4493P",
