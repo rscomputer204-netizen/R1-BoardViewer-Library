@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:50:00Z",
+  "updated": "2026-12-21T17:50:06Z",
   "models": [
+    {
+      "id": "zd1-aspire5920-6da34c",
+      "title": "ZD1_aspire5920",
+      "description": "",
+      "added": "2026-12-21T17:50:03Z",
+      "updated": "2026-12-21T17:50:03Z",
+      "release_id": 491610369,
+      "tag": "m-zd1-aspire5920-6da34c",
+      "board": null,
+      "pdf": {
+        "name": "ZD1_aspire5920.pdf",
+        "original_name": "ZD1_aspire5920.pdf",
+        "size": 1518821,
+        "sha256": "8e8db445293284ad70e1c6bbe099af7e180844f5bbb85f36d698b90988ed8edd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zd1-aspire5920-6da34c/ZD1_aspire5920.pdf",
+        "asset_id": 917127494
+      }
+    },
     {
       "id": "wistron-rayleigh-sls-rev-sa-acer-aspire-6d2730",
       "title": "WISTRON RAYLEIGH_SLS REV. SA (ACER ASPIRE VN7-592G)",
