@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:58:01Z",
+  "updated": "2026-12-21T18:58:06Z",
   "models": [
+    {
+      "id": "asrock-h61m-s1-plus-r1-01-70-mxgu40-a01-78ae5b",
+      "title": "ASROCK H61M-S1 PLUS R1.01 70-MXGU40-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:58:04Z",
+      "updated": "2026-12-21T18:58:04Z",
+      "release_id": 491691336,
+      "tag": "m-asrock-h61m-s1-plus-r1-01-70-mxgu40-a01-78ae5b",
+      "board": {
+        "name": "ASROCK_H61M-S1_PLUS_R1.01_70-MXGU40-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK H61M-S1 PLUS R1.01 70-MXGU40-A01 (BOARDVIEW).fz",
+        "size": 248717,
+        "sha256": "e4b597b542ac704757f1e565cc5e243f5df603f67c4470b098be54f4d75ea48a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-s1-plus-r1-01-70-mxgu40-a01-78ae5b/ASROCK_H61M-S1_PLUS_R1.01_70-MXGU40-A01_BOARDVIEW.fz",
+        "asset_id": 917398936
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88m-btc-rev-1-02-boardview-2ac543",
       "title": "ASROCK FM2A88M+ BTC REV 1.02 (BOARDVIEW)",
