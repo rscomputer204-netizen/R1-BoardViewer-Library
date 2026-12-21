@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:23Z",
+  "updated": "2026-12-21T17:32:28Z",
   "models": [
+    {
+      "id": "acer-aspire-4736zg-kalh0-kal90-kalg0-mb-b4eabc",
+      "title": "Acer_Aspire_4736zg_KALH0_KAL90_KALG0__MB_Schematics_Document",
+      "description": "",
+      "added": "2026-12-21T17:32:25Z",
+      "updated": "2026-12-21T17:32:25Z",
+      "release_id": 491588265,
+      "tag": "m-acer-aspire-4736zg-kalh0-kal90-kalg0-mb-b4eabc",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4736zg_KALH0_KAL90_KALG0_MB_Schematics_Document.pdf",
+        "original_name": "Acer_Aspire_4736zg_KALH0_KAL90_KALG0__MB_Schematics_Document.pdf",
+        "size": 1738933,
+        "sha256": "c42dacbe2a536c0b15e0b97d55f3670cb294eed64c23ff2759b9682a1f7ecc06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4736zg-kalh0-kal90-kalg0-mb-b4eabc/Acer_Aspire_4736zg_KALH0_KAL90_KALG0_MB_Schematics_Document.pdf",
+        "asset_id": 917055036
+      }
+    },
     {
       "id": "acer-aspire-4735z-4736z-4935z-4936z-comp-ba77ee",
       "title": "Acer_Aspire_4735z_4736z_4935z_4936z_-_COMPAL_LA-5272P_KALG1_-_REV_0.1Sec",
