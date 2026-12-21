@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:09Z",
+  "updated": "2026-12-21T17:47:15Z",
   "models": [
+    {
+      "id": "quanta-zr8-951008",
+      "title": "QUANTA ZR8",
+      "description": "",
+      "added": "2026-12-21T17:47:12Z",
+      "updated": "2026-12-21T17:47:12Z",
+      "release_id": 491606880,
+      "tag": "m-quanta-zr8-951008",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZR8.pdf",
+        "original_name": "QUANTA ZR8.pdf",
+        "size": 986308,
+        "sha256": "df646084062db1df919cece9495b6374dea927a9de2c2bba7d0ec2470ad95727",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zr8-951008/QUANTA_ZR8.pdf",
+        "asset_id": 917114676
+      }
+    },
     {
       "id": "quanta-zr7d-rev-3d-acer-aspire-5745dg-401194",
       "title": "QUANTA ZR7D REV 3D (ACER ASPIRE 5745DG)",
