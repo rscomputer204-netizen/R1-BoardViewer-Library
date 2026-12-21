@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:47Z",
+  "updated": "2026-12-21T17:46:55Z",
   "models": [
+    {
+      "id": "quanta-zqs-rev-c-daozqsmb8e0-acer-v3-471-12152d",
+      "title": "QUANTA ZQS REV C DAOZQSMB8E0 (ACER V3-471G)",
+      "description": "",
+      "added": "2026-12-21T17:46:50Z",
+      "updated": "2026-12-21T17:46:50Z",
+      "release_id": 491606441,
+      "tag": "m-quanta-zqs-rev-c-daozqsmb8e0-acer-v3-471-12152d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQS_REV_C_DAOZQSMB8E0_ACER_V3-471G.pdf",
+        "original_name": "QUANTA ZQS  REV C DAOZQSMB8E0 (ACER V3-471G).pdf",
+        "size": 1455790,
+        "sha256": "f35f16e7462c72a9c6b6a13593d539c9d15ac46a986107fb58c3fed2e5ccaecb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqs-rev-c-daozqsmb8e0-acer-v3-471-12152d/QUANTA_ZQS_REV_C_DAOZQSMB8E0_ACER_V3-471G.pdf",
+        "asset_id": 917113105
+      }
+    },
     {
       "id": "quanta-zqr-da0zqrmb6c0-rev-1a-acer-aspir-454f0a",
       "title": "QUANTA ZQR DA0ZQRMB6C0 REV. 1A (ACER ASPIRE 4349)",
