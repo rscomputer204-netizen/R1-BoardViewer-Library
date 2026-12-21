@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:55Z",
+  "updated": "2026-12-21T17:34:01Z",
   "models": [
+    {
+      "id": "acer-aspire-5734z-5735z-compal-la-4855p-2de1f7",
+      "title": "Acer_Aspire_5734Z_5735z_-_COMPAL_LA-4855P_PAWF5_6_-_REV_0.1Sec",
+      "description": "",
+      "added": "2026-12-21T17:33:58Z",
+      "updated": "2026-12-21T17:33:58Z",
+      "release_id": 491590253,
+      "tag": "m-acer-aspire-5734z-5735z-compal-la-4855p-2de1f7",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5734Z_5735z_-_COMPAL_LA-4855P_PAWF5_6_-_REV_0.1Sec.pdf",
+        "original_name": "Acer_Aspire_5734Z_5735z_-_COMPAL_LA-4855P_PAWF5_6_-_REV_0.1Sec.pdf",
+        "size": 1430418,
+        "sha256": "044a0d4bb1eecc55223c9127bd9c8181d69492dda42c886c86c30678b23d46d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5734z-5735z-compal-la-4855p-2de1f7/Acer_Aspire_5734Z_5735z_-_COMPAL_LA-4855P_PAWF5_6_-_REV_0.1Sec.pdf",
+        "asset_id": 917061556
+      }
+    },
     {
       "id": "acer-aspire-5610-compal-la-3081p-hbl51-r-17c15d",
       "title": "Acer_Aspire_5610_-_COMPAL_LA-3081P_HBL51_-_REV_0.2Sec",
