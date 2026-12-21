@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:59Z",
+  "updated": "2026-12-21T19:53:05Z",
   "models": [
+    {
+      "id": "hp-stream-11-d000-da0y0ambc60-4e9fbc",
+      "title": "HP STREAM 11-D000 DA0Y0AMBC60",
+      "description": "",
+      "added": "2026-12-21T19:53:03Z",
+      "updated": "2026-12-21T19:53:03Z",
+      "release_id": 491758681,
+      "tag": "m-hp-stream-11-d000-da0y0ambc60-4e9fbc",
+      "board": null,
+      "pdf": {
+        "name": "HP_STREAM_11-D000_DA0Y0AMBC60.pdf",
+        "original_name": "HP STREAM 11-D000 DA0Y0AMBC60.pdf",
+        "size": 621375,
+        "sha256": "ebdd1156242bf897f363a4b5d26d22f4d656716e3e570d727cdb3eb65ed0de4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-11-d000-da0y0ambc60-4e9fbc/HP_STREAM_11-D000_DA0Y0AMBC60.pdf",
+        "asset_id": 917608269
+      }
+    },
     {
       "id": "hp-spectre-x360-13-da0y0dmbaf0-10261-y0d-2ac4ec",
       "title": "HP SPECTRE X360 13 DA0Y0DMBAF0 10261 Y0D",
