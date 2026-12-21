@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:35Z",
+  "updated": "2026-12-21T17:49:41Z",
   "models": [
+    {
+      "id": "wistron-jv50-pu-led-board-8a670b",
+      "title": "WISTRON JV50-PU - LED BOARD",
+      "description": "",
+      "added": "2026-12-21T17:49:38Z",
+      "updated": "2026-12-21T17:49:38Z",
+      "release_id": 491609920,
+      "tag": "m-wistron-jv50-pu-led-board-8a670b",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_JV50-PU_-_LED_BOARD.pdf",
+        "original_name": "WISTRON JV50-PU - LED BOARD.pdf",
+        "size": 12563,
+        "sha256": "8b5bb01adf0864bf4fef0e31c6e89f4c710d7d41bbbd3ecbca9c631a754b9a7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-jv50-pu-led-board-8a670b/WISTRON_JV50-PU_-_LED_BOARD.pdf",
+        "asset_id": 917125855
+      }
+    },
     {
       "id": "wistron-jv50-pu-finger-print-board-2bd0b1",
       "title": "WISTRON JV50-PU - Finger Print BOARD",
