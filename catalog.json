@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:58:49Z",
+  "updated": "2026-12-21T18:58:55Z",
   "models": [
+    {
+      "id": "asrock-h61m-vs4-rev-1-01-70-mxgqt0-a04-b-153c88",
+      "title": "ASRock H61M-VS4 Rev 1.01 (70-MXGQT0-A04) BoardView",
+      "description": "",
+      "added": "2026-12-21T18:58:53Z",
+      "updated": "2026-12-21T18:58:53Z",
+      "release_id": 491692286,
+      "tag": "m-asrock-h61m-vs4-rev-1-01-70-mxgqt0-a04-b-153c88",
+      "board": {
+        "name": "ASRock_H61M-VS4_Rev_1.01_70-MXGQT0-A04_BoardView.fz",
+        "original_name": "ASRock H61M-VS4 Rev 1.01 (70-MXGQT0-A04) BoardView.fz",
+        "size": 248169,
+        "sha256": "ba85b6e52f4a46bab7f73b33fb5aafefd83e57cb2b49fe3a75935c044c9da6ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-vs4-rev-1-01-70-mxgqt0-a04-b-153c88/ASRock_H61M-VS4_Rev_1.01_70-MXGQT0-A04_BoardView.fz",
+        "asset_id": 917402134
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-vs4-rev-1-01-70-mxgqt0-a02-b-3c3028",
       "title": "ASRock H61M-VS4 Rev 1.01 (70-MXGQT0-A02) BoardView",
