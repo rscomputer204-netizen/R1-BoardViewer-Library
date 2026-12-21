@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:35Z",
+  "updated": "2026-12-21T19:46:42Z",
   "models": [
+    {
+      "id": "ct8-1213-b2a-1-52d950",
+      "title": "CT8-1213-B2A-1",
+      "description": "",
+      "added": "2026-12-21T19:46:39Z",
+      "updated": "2026-12-21T19:46:39Z",
+      "release_id": 491748111,
+      "tag": "m-ct8-1213-b2a-1-52d950",
+      "board": null,
+      "pdf": {
+        "name": "CT8-1213-B2A-1.pdf",
+        "original_name": "CT8-1213-B2A-1.pdf",
+        "size": 1065449,
+        "sha256": "a0b34e6e7f5a4f870ad9c43e6a7fe3e702bed5f71729bdd853382da13d4a6b2b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ct8-1213-b2a-1-52d950/CT8-1213-B2A-1.pdf",
+        "asset_id": 917583904
+      }
+    },
     {
       "id": "compaq-presario2200-a10310",
       "title": "compaq_presario2200",
