@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:48Z",
+  "updated": "2026-12-21T17:33:55Z",
   "models": [
+    {
+      "id": "acer-aspire-5610-compal-la-3081p-hbl51-r-17c15d",
+      "title": "Acer_Aspire_5610_-_COMPAL_LA-3081P_HBL51_-_REV_0.2Sec",
+      "description": "",
+      "added": "2026-12-21T17:33:52Z",
+      "updated": "2026-12-21T17:33:52Z",
+      "release_id": 491590123,
+      "tag": "m-acer-aspire-5610-compal-la-3081p-hbl51-r-17c15d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5610_-_COMPAL_LA-3081P_HBL51_-_REV_0.2Sec.pdf",
+        "original_name": "Acer_Aspire_5610_-_COMPAL_LA-3081P_HBL51_-_REV_0.2Sec.pdf",
+        "size": 1267418,
+        "sha256": "05a0bec21abca1a9c5d59cf6e28a297e1a5b08a4e9fd46ba327641cf9e9e0619",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5610-compal-la-3081p-hbl51-r-17c15d/Acer_Aspire_5610_-_COMPAL_LA-3081P_HBL51_-_REV_0.2Sec.pdf",
+        "asset_id": 917061159
+      }
+    },
     {
       "id": "acer-aspire-5570-quanta-zr1-5166f6",
       "title": "Acer_Aspire_5570_Quanta_ZR1",
