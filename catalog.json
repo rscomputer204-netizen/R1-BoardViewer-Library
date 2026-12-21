@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:12Z",
+  "updated": "2026-12-21T17:23:17Z",
   "models": [
+    {
+      "id": "acer-aspire-one-aop531h-d520-compal-la-5-e4c253",
+      "title": "Acer Aspire One AOP531H - D520 (Compal LA-5141P) schematics diagram",
+      "description": "",
+      "added": "2026-12-21T17:23:14Z",
+      "updated": "2026-12-21T17:23:14Z",
+      "release_id": 491575685,
+      "tag": "m-acer-aspire-one-aop531h-d520-compal-la-5-e4c253",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_AOP531H_-_D520_Compal_LA-5141P_schematics_diagram.pdf",
+        "original_name": "Acer Aspire One AOP531H - D520 (Compal LA-5141P) schematics diagram.pdf",
+        "size": 610620,
+        "sha256": "147803fa5859abf989bbe4a469c4629e2364435349f173082376b01d382489dc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-aop531h-d520-compal-la-5-e4c253/Acer_Aspire_One_AOP531H_-_D520_Compal_LA-5141P_schematics_diagram.pdf",
+        "asset_id": 917015820
+      }
+    },
     {
       "id": "acer-aspire-one-ao756-q1vzc-la-8941pr10-b03297",
       "title": "Acer Aspire One AO756 Q1VZC_LA-8941PR10",
