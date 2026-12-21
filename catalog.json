@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:52Z",
+  "updated": "2026-12-21T17:24:57Z",
   "models": [
+    {
+      "id": "acer-emachines-e732-3957ea",
+      "title": "ACER eMachines E732",
+      "description": "",
+      "added": "2026-12-21T17:24:54Z",
+      "updated": "2026-12-21T17:24:54Z",
+      "release_id": 491577726,
+      "tag": "m-acer-emachines-e732-3957ea",
+      "board": null,
+      "pdf": {
+        "name": "ACER_eMachines_E732.pdf",
+        "original_name": "ACER eMachines E732.pdf",
+        "size": 840422,
+        "sha256": "17c1074ada9bc2fd4735081ceb980ec4ac10a399755305ffb064c59a6fd92321",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-emachines-e732-3957ea/ACER_eMachines_E732.pdf",
+        "asset_id": 917022583
+      }
+    },
     {
       "id": "acer-e5-772-wistron-brook-bh-14276-1m-b2a18e",
       "title": "Acer E5-772 Wistron Brook BH 14276-1M",
