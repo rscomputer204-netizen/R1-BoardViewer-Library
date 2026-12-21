@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:58Z",
+  "updated": "2026-12-21T17:42:06Z",
   "models": [
+    {
+      "id": "new70-80-90-50-pew51-la-5892p-r10-201001-5a047d",
+      "title": "NEW70-80-90-50_PEW51 LA-5892P_ r10_20100121 ACER Aspire 5741 UMA",
+      "description": "",
+      "added": "2026-12-21T17:42:02Z",
+      "updated": "2026-12-21T17:42:02Z",
+      "release_id": 491600887,
+      "tag": "m-new70-80-90-50-pew51-la-5892p-r10-201001-5a047d",
+      "board": null,
+      "pdf": {
+        "name": "NEW70-80-90-50_PEW51_LA-5892P_r10_20100121_ACER_Aspire_5741_UMA.pdf",
+        "original_name": "NEW70-80-90-50_PEW51 LA-5892P_ r10_20100121 ACER Aspire 5741 UMA.pdf",
+        "size": 1332661,
+        "sha256": "6c4b31052e41d089b77ec3bad450c99216f7486338b0c2ec9b4cd852e0d60042",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-new70-80-90-50-pew51-la-5892p-r10-201001-5a047d/NEW70-80-90-50_PEW51_LA-5892P_r10_20100121_ACER_Aspire_5741_UMA.pdf",
+        "asset_id": 917093920
+      }
+    },
     {
       "id": "msi-ms-7399-ver-1-1-rev-0a-acer-aspire-1-aed544",
       "title": "MSI MS-7399 VER 1.1 REV. 0A (ACER ASPIRE 1394 M5640 M3640)",
