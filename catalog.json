@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:24Z",
+  "updated": "2026-12-21T19:49:30Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq36-compal-la-4743p-c336eb",
+      "title": "HP COMPAQ PRESARIO CQ36 - COMPAL LA-4743P - REV 0.1",
+      "description": "",
+      "added": "2026-12-21T19:49:27Z",
+      "updated": "2026-12-21T19:49:27Z",
+      "release_id": 491752532,
+      "tag": "m-hp-compaq-presario-cq36-compal-la-4743p-c336eb",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_CQ36_-_COMPAL_LA-4743P_-_REV_0.1.pdf",
+        "original_name": "HP COMPAQ PRESARIO CQ36 - COMPAL LA-4743P - REV 0.1.pdf",
+        "size": 1137714,
+        "sha256": "a62767c6d44ef51312beda5fd8f0d4fea71ff23ef7b484adb6cc108085e755d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq36-compal-la-4743p-c336eb/HP_COMPAQ_PRESARIO_CQ36_-_COMPAL_LA-4743P_-_REV_0.1.pdf",
+        "asset_id": 917594699
+      }
+    },
     {
       "id": "hp-compaq-presario-cq20-e49ae8",
       "title": "HP Compaq Presario CQ20",
