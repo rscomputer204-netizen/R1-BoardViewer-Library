@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:58Z",
+  "updated": "2026-12-21T19:49:05Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c500-compal-la-3341p-f96ace",
+      "title": "HP COMPAQ PRESARIO C500 - COMPAL LA-3341P IBL30 - REV 0.2Sec",
+      "description": "",
+      "added": "2026-12-21T19:49:02Z",
+      "updated": "2026-12-21T19:49:02Z",
+      "release_id": 491751762,
+      "tag": "m-hp-compaq-presario-c500-compal-la-3341p-f96ace",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_C500_-_COMPAL_LA-3341P_IBL30_-_REV_0.2Sec.pdf",
+        "original_name": "HP COMPAQ PRESARIO C500 - COMPAL LA-3341P IBL30 - REV 0.2Sec.pdf",
+        "size": 892656,
+        "sha256": "e1e7ba27013c44a544cdcba9055b8c56b6f1b8893c597bdba32d4c9239780fee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c500-compal-la-3341p-f96ace/HP_COMPAQ_PRESARIO_C500_-_COMPAL_LA-3341P_IBL30_-_REV_0.2Sec.pdf",
+        "asset_id": 917593137
+      }
+    },
     {
       "id": "hp-compaq-presario-c300-compal-la-3342p-09694b",
       "title": "HP COMPAQ PRESARIO C300 - COMPAL LA-3342P IBL30 - REV 1.0Sec",
