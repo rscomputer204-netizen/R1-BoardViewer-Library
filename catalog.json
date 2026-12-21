@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:14:44Z",
+  "updated": "2026-12-21T20:14:52Z",
   "models": [
+    {
+      "id": "ms-6797-100-88b90e",
+      "title": "ms-6797_100",
+      "description": "",
+      "added": "2026-12-21T20:14:48Z",
+      "updated": "2026-12-21T20:14:48Z",
+      "release_id": 491794163,
+      "tag": "m-ms-6797-100-88b90e",
+      "board": null,
+      "pdf": {
+        "name": "ms-6797_100.pdf",
+        "original_name": "ms-6797_100.pdf",
+        "size": 793582,
+        "sha256": "0d16fe05e8881278421f5c4f1a5dbc9267d0e3f52f6faa9691c473a3584e7e81",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6797-100-88b90e/ms-6797_100.pdf",
+        "asset_id": 917689580
+      }
+    },
     {
       "id": "ms6791-1001-794505",
       "title": "MS6791-1001",
