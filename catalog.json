@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:23:02Z",
+  "updated": "2026-12-21T20:23:09Z",
   "models": [
+    {
+      "id": "ms7114-0a-ea60d3",
+      "title": "MS7114_0A",
+      "description": "",
+      "added": "2026-12-21T20:23:05Z",
+      "updated": "2026-12-21T20:23:05Z",
+      "release_id": 491807959,
+      "tag": "m-ms7114-0a-ea60d3",
+      "board": null,
+      "pdf": {
+        "name": "MS7114_0A.pdf",
+        "original_name": "MS7114_0A.pdf",
+        "size": 817264,
+        "sha256": "b9dcfff3599ec564b4d458b13801925c3bb3bb4a32e9b8a7dd9a82a6a53687f5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7114-0a-ea60d3/MS7114_0A.pdf",
+        "asset_id": 917720774
+      }
+    },
     {
       "id": "ms7103-100-ce3366",
       "title": "MS7103-100",
