@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:22:15Z",
+  "updated": "2026-12-21T19:22:23Z",
   "models": [
+    {
+      "id": "asrock-imb-154d-n3150-rev-1-03-70-pxg2z0-1a53b6",
+      "title": "ASRock_IMB-154D_N3150_Rev_1.03_70-PXG2Z0-A03_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:22:19Z",
+      "updated": "2026-12-21T19:22:19Z",
+      "release_id": 491719309,
+      "tag": "m-asrock-imb-154d-n3150-rev-1-03-70-pxg2z0-1a53b6",
+      "board": {
+        "name": "ASRock_IMB-154D_N3150_Rev_1.03_70-PXG2Z0-A03_BoardView.fz",
+        "original_name": "ASRock_IMB-154D_N3150_Rev_1.03_70-PXG2Z0-A03_BoardView.fz",
+        "size": 424849,
+        "sha256": "4c0df68c83823675eb7d3cf1f31040adbfd2040e9afec2de27cb18e3e7f9b5ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-154d-n3150-rev-1-03-70-pxg2z0-1a53b6/ASRock_IMB-154D_N3150_Rev_1.03_70-PXG2Z0-A03_BoardView.fz",
+        "asset_id": 917492076
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-154d-n3150-rev-1-03-70-pxg2z0-4c66ce",
       "title": "ASRock_IMB-154D_N3150_Rev_1.03_70-PXG2Z0-A02_BoardView",
