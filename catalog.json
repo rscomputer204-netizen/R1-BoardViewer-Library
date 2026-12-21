@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:04Z",
+  "updated": "2026-12-21T19:09:11Z",
   "models": [
+    {
+      "id": "asrock-990fx-killer-rev-1-01-70-mxgst0-a-235afb",
+      "title": "ASROCK_990FX_KILLER_Rev_1.01_70-MXGST0-A01__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:08Z",
+      "updated": "2026-12-21T19:09:08Z",
+      "release_id": 491704438,
+      "tag": "m-asrock-990fx-killer-rev-1-01-70-mxgst0-a-235afb",
+      "board": {
+        "name": "ASROCK_990FX_KILLER_Rev_1.01_70-MXGST0-A01_BoardView.fz",
+        "original_name": "ASROCK_990FX_KILLER_Rev_1.01_70-MXGST0-A01__BoardView.fz",
+        "size": 401434,
+        "sha256": "58d5871667462fb13a4a4301cd05f33a8f1381cdbdc8244a8079ab3f1d4b1a85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-990fx-killer-rev-1-01-70-mxgst0-a-235afb/ASROCK_990FX_KILLER_Rev_1.01_70-MXGST0-A01_BoardView.fz",
+        "asset_id": 917442986
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-990fx-killer-rev-1-01-60-mxgst0-a-127195",
       "title": "ASROCK_990FX_KILLER_Rev_1.01_60-MXGST0-A01_BoardView",
