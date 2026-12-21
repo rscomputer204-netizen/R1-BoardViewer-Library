@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:33Z",
+  "updated": "2026-12-21T17:27:39Z",
   "models": [
+    {
+      "id": "acer-nitro-an515-52-compal-la-f951p-la-f-b32fb6",
+      "title": "ACER NITRO AN515-52 COMPAL LA-F951P LA-F591P REV. 1A",
+      "description": "",
+      "added": "2026-12-21T17:27:35Z",
+      "updated": "2026-12-21T17:27:35Z",
+      "release_id": 491581504,
+      "tag": "m-acer-nitro-an515-52-compal-la-f951p-la-f-b32fb6",
+      "board": null,
+      "pdf": {
+        "name": "ACER_NITRO_AN515-52_COMPAL_LA-F951P_LA-F591P_REV._1A.pdf",
+        "original_name": "ACER NITRO AN515-52 COMPAL LA-F951P LA-F591P REV. 1A.pdf",
+        "size": 9615358,
+        "sha256": "15107c95e20d2f24da33e987e5017276a730671e48fb5a59c320c8341db4d910",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-nitro-an515-52-compal-la-f951p-la-f-b32fb6/ACER_NITRO_AN515-52_COMPAL_LA-F951P_LA-F591P_REV._1A.pdf",
+        "asset_id": 917033754
+      }
+    },
     {
       "id": "acer-iconia-tab-w3-810-zejv4-la-a411p-r1-d8d9d8",
       "title": "Acer Iconia Tab W3-810 - ZEJV4 LA-A411P r1.0",
