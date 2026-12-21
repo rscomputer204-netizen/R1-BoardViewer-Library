@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:22Z",
+  "updated": "2026-12-21T20:22:28Z",
   "models": [
+    {
+      "id": "ms7093-303-rs482-0e4228",
+      "title": "MS7093-303-RS482",
+      "description": "",
+      "added": "2026-12-21T20:22:25Z",
+      "updated": "2026-12-21T20:22:25Z",
+      "release_id": 491806972,
+      "tag": "m-ms7093-303-rs482-0e4228",
+      "board": null,
+      "pdf": {
+        "name": "MS7093-303-RS482.pdf",
+        "original_name": "MS7093-303-RS482.pdf",
+        "size": 1270081,
+        "sha256": "dc25e3ed11a77b04bd713acd61031ced88ddb945004b0492555bf18e4de20bcb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7093-303-rs482-0e4228/MS7093-303-RS482.pdf",
+        "asset_id": 917718416
+      }
+    },
     {
       "id": "ms-7093-302-8577c2",
       "title": "MS-7093-302",
