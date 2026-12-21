@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:57Z",
+  "updated": "2026-12-21T17:45:03Z",
   "models": [
+    {
+      "id": "quanta-zdj-rev-2a-acer-swift-7-sf714-51t-0b32ad",
+      "title": "QUANTA ZDJ REV 2A (ACER SWIFT 7 SF714-51T )",
+      "description": "",
+      "added": "2026-12-21T17:45:00Z",
+      "updated": "2026-12-21T17:45:00Z",
+      "release_id": 491604364,
+      "tag": "m-quanta-zdj-rev-2a-acer-swift-7-sf714-51t-0b32ad",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZDJ_REV_2A_ACER_SWIFT_7_SF714-51T.pdf",
+        "original_name": "QUANTA ZDJ REV 2A (ACER SWIFT 7 SF714-51T ).pdf",
+        "size": 720586,
+        "sha256": "944c14d8b7a40135c8d6da8bc5fd253fe740b80fa2186cb46558035ed1179efe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zdj-rev-2a-acer-swift-7-sf714-51t-0b32ad/QUANTA_ZDJ_REV_2A_ACER_SWIFT_7_SF714-51T.pdf",
+        "asset_id": 917106218
+      }
+    },
     {
       "id": "quanta-zda-skl-ult-rev-8a-acer-chromeboo-7e866d",
       "title": "QUANTA ZDA SKL ULT REV 8A (ACER CHROMEBOOK 14 CP5-471)",
