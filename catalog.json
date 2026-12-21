@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:23:52Z",
+  "updated": "2026-12-21T20:23:59Z",
   "models": [
+    {
+      "id": "ms7120-100-931008b-eb2a42",
+      "title": "MS7120-100-931008b",
+      "description": "",
+      "added": "2026-12-21T20:23:56Z",
+      "updated": "2026-12-21T20:23:56Z",
+      "release_id": 491808882,
+      "tag": "m-ms7120-100-931008b-eb2a42",
+      "board": null,
+      "pdf": {
+        "name": "MS7120-100-931008b.pdf",
+        "original_name": "MS7120-100-931008b.pdf",
+        "size": 527123,
+        "sha256": "de090e43dc1eafe5c9a5c5ea159adfe4cbe6999f001637542e74559dfb0ef4b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7120-100-931008b-eb2a42/MS7120-100-931008b.pdf",
+        "asset_id": 917723775
+      }
+    },
     {
       "id": "ms7120-1b-940117-c813bd",
       "title": "MS7120-1B-940117",
