@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:04Z",
+  "updated": "2026-12-21T17:38:11Z",
   "models": [
+    {
+      "id": "compal-la-3151p-79efb4",
+      "title": "COMPAL LA-3151P",
+      "description": "",
+      "added": "2026-12-21T17:38:08Z",
+      "updated": "2026-12-21T17:38:08Z",
+      "release_id": 491595995,
+      "tag": "m-compal-la-3151p-79efb4",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-3151P.pdf",
+        "original_name": "COMPAL LA-3151P.pdf",
+        "size": 859618,
+        "sha256": "e8277b85c2e6f9b40e398745e90c5783115769cf06f3385c4d38fce9fb40b686",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-3151p-79efb4/COMPAL_LA-3151P.pdf",
+        "asset_id": 917078325
+      }
+    },
     {
       "id": "compal-b5w11-la-e061p-la-e061p-1-0-la-d6-2ecb09",
       "title": "COMPAL B5W11 LA-E061P LA-E061P 1.0-LA-D671P (Acer Extensa 2540)",
