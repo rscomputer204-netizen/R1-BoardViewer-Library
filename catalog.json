@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:45Z",
+  "updated": "2026-12-21T17:27:50Z",
   "models": [
+    {
+      "id": "acer-one-l1410-nsbw140x-rev-b1-3d090b",
+      "title": "ACER ONE L1410 (NSBW140X REV B1)",
+      "description": "",
+      "added": "2026-12-21T17:27:47Z",
+      "updated": "2026-12-21T17:27:47Z",
+      "release_id": 491581816,
+      "tag": "m-acer-one-l1410-nsbw140x-rev-b1-3d090b",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ONE_L1410_NSBW140X_REV_B1.pdf",
+        "original_name": "ACER ONE L1410 (NSBW140X REV B1).pdf",
+        "size": 846441,
+        "sha256": "7db945885197b9a9898ea1d2294ee4bd08fccbe2b392325a083049dbca9aff9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-one-l1410-nsbw140x-rev-b1-3d090b/ACER_ONE_L1410_NSBW140X_REV_B1.pdf",
+        "asset_id": 917034596
+      }
+    },
     {
       "id": "acer-one-14-z1402-7d86d3",
       "title": "ACER ONE 14 Z1402",
