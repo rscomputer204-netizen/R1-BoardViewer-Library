@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:52Z",
+  "updated": "2026-12-21T19:54:59Z",
   "models": [
+    {
+      "id": "hp-dv6700-2853ff",
+      "title": "HP_DV6700",
+      "description": "",
+      "added": "2026-12-21T19:54:55Z",
+      "updated": "2026-12-21T19:54:55Z",
+      "release_id": 491762259,
+      "tag": "m-hp-dv6700-2853ff",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6700.pdf",
+        "original_name": "HP_DV6700.pdf",
+        "size": 1310615,
+        "sha256": "96a794234b313ab4908c2897de47b08e23c24cc3ab69515336b7e81e09435fbe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6700-2853ff/HP_DV6700.pdf",
+        "asset_id": 917615334
+      }
+    },
     {
       "id": "hp-dv6000-at3-upload-fd2a0b",
       "title": "HP_DV6000_AT3_upload",
