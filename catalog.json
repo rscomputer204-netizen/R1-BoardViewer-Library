@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:47Z",
+  "updated": "2026-12-21T19:10:54Z",
   "models": [
+    {
+      "id": "asrock-fm2a58m-dg3-r1-01-70-mxgus0-a01-1d22a9",
+      "title": "ASROCK_FM2A58M-DG3+_R1.01(70-MXGUS0-A01)",
+      "description": "",
+      "added": "2026-12-21T19:10:51Z",
+      "updated": "2026-12-21T19:10:51Z",
+      "release_id": 491706422,
+      "tag": "m-asrock-fm2a58m-dg3-r1-01-70-mxgus0-a01-1d22a9",
+      "board": {
+        "name": "ASROCK_FM2A58M-DG3_R1.01_70-MXGUS0-A01.fz",
+        "original_name": "ASROCK_FM2A58M-DG3+_R1.01(70-MXGUS0-A01).fz",
+        "size": 278002,
+        "sha256": "b1ea81fef067e0b160ddda8b47cecd6e3e77d50db338a43326781e4136813a79",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a58m-dg3-r1-01-70-mxgus0-a01-1d22a9/ASROCK_FM2A58M-DG3_R1.01_70-MXGUS0-A01.fz",
+        "asset_id": 917449225
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-emx-btx-n-n2930-r1-07-5475f3",
       "title": "ASROCK_EMX-BTX-N_N2930_R1.07",
