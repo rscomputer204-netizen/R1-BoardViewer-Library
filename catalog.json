@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:28Z",
+  "updated": "2026-12-21T17:18:33Z",
   "models": [
+    {
+      "id": "acer-aspire-4733z-quanta-zq5-rev-1a-rev-b1e390",
+      "title": "Acer Aspire 4733Z Quanta ZQ5 Rev 1A Rev A",
+      "description": "",
+      "added": "2026-12-21T17:18:30Z",
+      "updated": "2026-12-21T17:18:30Z",
+      "release_id": 491569893,
+      "tag": "m-acer-aspire-4733z-quanta-zq5-rev-1a-rev-b1e390",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4733Z_Quanta_ZQ5_Rev_1A_Rev_A.pdf",
+        "original_name": "Acer Aspire 4733Z Quanta ZQ5 Rev 1A Rev A.pdf",
+        "size": 1452472,
+        "sha256": "bec7610dd68644b9d4c28992a43a29dd6d964442efadb817120c9f6062e5673a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4733z-quanta-zq5-rev-1a-rev-b1e390/Acer_Aspire_4733Z_Quanta_ZQ5_Rev_1A_Rev_A.pdf",
+        "asset_id": 916994946
+      }
+    },
     {
       "id": "acer-aspire-4520-quanta-zo3-sc-ce33c3",
       "title": "Acer Aspire 4520 - QUANTA ZO3 - SC",
