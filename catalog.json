@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:50:18Z",
+  "updated": "2026-12-21T18:51:48Z",
   "models": [
+    {
+      "id": "asrock-x79-extreme4-rev-1-03-70-mxgjh0-a-b40a4d",
+      "title": "ASRock X79 Extreme4 Rev 1.03 70-MXGJH0-A33 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:51:45Z",
+      "updated": "2026-12-21T18:51:45Z",
+      "release_id": 491683782,
+      "tag": "m-asrock-x79-extreme4-rev-1-03-70-mxgjh0-a-b40a4d",
+      "board": {
+        "name": "ASRock_X79_Extreme4_Rev_1.03_70-MXGJH0-A33_BoardView.fz",
+        "original_name": "ASRock  X79 Extreme4 Rev 1.03 70-MXGJH0-A33 BoardView.fz",
+        "size": 597983,
+        "sha256": "c29dd1d04378a5f8cd7a8bd617155a72ee18e3a4836cf3356b4e2b92ab8aa806",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x79-extreme4-rev-1-03-70-mxgjh0-a-b40a4d/ASRock_X79_Extreme4_Rev_1.03_70-MXGJH0-A33_BoardView.fz",
+        "asset_id": 917374943
+      },
+      "pdf": null
+    },
     {
       "id": "zr9-acer-8572-8572z-pdf-d5209e",
       "title": "ZR9 Acer 8572_8572Z.pdf",
