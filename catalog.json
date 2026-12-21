@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:59Z",
+  "updated": "2026-12-21T19:21:07Z",
   "models": [
+    {
+      "id": "asrock-imb-148-nf-d2550-rev-1-01-70-pxg2-1038c6",
+      "title": "ASRock_IMB-148-NF_D2550_Rev_1.01_70-PXG2L0-B02_BroadView",
+      "description": "",
+      "added": "2026-12-21T19:21:04Z",
+      "updated": "2026-12-21T19:21:04Z",
+      "release_id": 491717923,
+      "tag": "m-asrock-imb-148-nf-d2550-rev-1-01-70-pxg2-1038c6",
+      "board": {
+        "name": "ASRock_IMB-148-NF_D2550_Rev_1.01_70-PXG2L0-B02_BroadView.fz",
+        "original_name": "ASRock_IMB-148-NF_D2550_Rev_1.01_70-PXG2L0-B02_BroadView.fz",
+        "size": 277222,
+        "sha256": "2a8d5c5e949ce5eab87e355a7ee96ed774e96e8e64bcf83cf8a6d59c613f718d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-148-nf-d2550-rev-1-01-70-pxg2-1038c6/ASRock_IMB-148-NF_D2550_Rev_1.01_70-PXG2L0-B02_BroadView.fz",
+        "asset_id": 917488018
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-148-nf-d2550-rev-1-01-70-pxg2-e01940",
       "title": "ASRock_IMB-148-NF_D2550_Rev_1.01_70-PXG2L0-B01_BroadView",
