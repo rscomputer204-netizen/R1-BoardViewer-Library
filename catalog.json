@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:58:04Z",
+  "updated": "2026-12-21T19:58:11Z",
   "models": [
+    {
+      "id": "6508i1-10b-1212-1-7b38f7",
+      "title": "6508i1-10b-1212-1",
+      "description": "",
+      "added": "2026-12-21T19:58:08Z",
+      "updated": "2026-12-21T19:58:08Z",
+      "release_id": 491767058,
+      "tag": "m-6508i1-10b-1212-1-7b38f7",
+      "board": null,
+      "pdf": {
+        "name": "6508i1-10b-1212-1.pdf",
+        "original_name": "6508i1-10b-1212-1.PDF",
+        "size": 1046481,
+        "sha256": "ab74db9b68281ac98acf350ce6e147d0f0c0c253805031f8e6a6ce5798d13751",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6508i1-10b-1212-1-7b38f7/6508i1-10b-1212-1.pdf",
+        "asset_id": 917626796
+      }
+    },
     {
       "id": "6508-100-channel-02c921",
       "title": "6508-100-CHANNEL",
