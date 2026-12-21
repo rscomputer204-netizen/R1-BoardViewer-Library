@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:03:43Z",
+  "updated": "2026-12-21T19:03:50Z",
   "models": [
+    {
+      "id": "asrock-z87-extreme3-70-mxgp70-b11-rev-1-209bad",
+      "title": "ASROCK Z87 EXTREME3 70-MXGP70-B11 REV 1.05 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:03:47Z",
+      "updated": "2026-12-21T19:03:47Z",
+      "release_id": 491698314,
+      "tag": "m-asrock-z87-extreme3-70-mxgp70-b11-rev-1-209bad",
+      "board": {
+        "name": "ASROCK_Z87_EXTREME3_70-MXGP70-B11_REV_1.05_BOARDVIEW.fz",
+        "original_name": "ASROCK Z87 EXTREME3 70-MXGP70-B11 REV 1.05 (BOARDVIEW).fz",
+        "size": 388255,
+        "sha256": "688b04baa4713f58aa9f8f313108428ed7437a635a95c60fdc1baa6b48402550",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-extreme3-70-mxgp70-b11-rev-1-209bad/ASROCK_Z87_EXTREME3_70-MXGP70-B11_REV_1.05_BOARDVIEW.fz",
+        "asset_id": 917420972
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z77-pro4-m-rev-1-05-80-mxgm30-a1a-3fd599",
       "title": "ASRock Z77 PRO4-M Rev 1.05 (80-MXGM30-A1A11) BoardView",
