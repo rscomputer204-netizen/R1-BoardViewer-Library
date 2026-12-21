@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:31Z",
+  "updated": "2026-12-21T19:02:38Z",
   "models": [
+    {
+      "id": "asrock-x99-taichi-rev-1-01-70-mxb380-a01-7d0713",
+      "title": "ASROCK X99 TAICHI REV 1.01 70-MXB380-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:02:34Z",
+      "updated": "2026-12-21T19:02:34Z",
+      "release_id": 491696860,
+      "tag": "m-asrock-x99-taichi-rev-1-01-70-mxb380-a01-7d0713",
+      "board": {
+        "name": "ASROCK_X99_TAICHI_REV_1.01_70-MXB380-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK X99 TAICHI REV 1.01 70-MXB380-A01 (BOARDVIEW).fz",
+        "size": 500992,
+        "sha256": "fc559bc09d274e8f678c4532f6a592f0b07d42d4b7b650eb1f169dfec453500a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x99-taichi-rev-1-01-70-mxb380-a01-7d0713/ASROCK_X99_TAICHI_REV_1.01_70-MXB380-A01_BOARDVIEW.fz",
+        "asset_id": 917416405
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x99-extreme4-70-mxgvl0-a01-rev-1-9c8650",
       "title": "ASROCK X99 EXTREME4 70-MXGVL0-A01 REV 1.02 (BOARDVIEW)",
