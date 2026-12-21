@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:18Z",
+  "updated": "2026-12-21T19:01:23Z",
   "models": [
+    {
+      "id": "asrock-imb-152d-dl-j1900-rev-1-04-70-pxg-90ec68",
+      "title": "ASROCK IMB-152D-DL J1900 REV 1.04 70-PXG2Q0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:01:21Z",
+      "updated": "2026-12-21T19:01:21Z",
+      "release_id": 491695312,
+      "tag": "m-asrock-imb-152d-dl-j1900-rev-1-04-70-pxg-90ec68",
+      "board": {
+        "name": "ASROCK_IMB-152D-DL_J1900_REV_1.04_70-PXG2Q0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK IMB-152D-DL J1900 REV 1.04 70-PXG2Q0-A01 (BOARDVIEW).fz",
+        "size": 328872,
+        "sha256": "cce44d06432c0c2dcd98faa7c7a7dfcd8e2ec1e30df00c51e36865adf2936b4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-152d-dl-j1900-rev-1-04-70-pxg-90ec68/ASROCK_IMB-152D-DL_J1900_REV_1.04_70-PXG2Q0-A01_BOARDVIEW.fz",
+        "asset_id": 917411735
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-152d-j1900-rev-1-04-70-pxg220-7d4ac5",
       "title": "ASROCK IMB-152D J1900 REV 1.04 70-PXG220-A01 (BOARDVIEW)",
