@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:17:04Z",
+  "updated": "2026-12-21T20:17:10Z",
   "models": [
+    {
+      "id": "ms7036-100-06239d",
+      "title": "MS7036_100",
+      "description": "",
+      "added": "2026-12-21T20:17:07Z",
+      "updated": "2026-12-21T20:17:07Z",
+      "release_id": 491798779,
+      "tag": "m-ms7036-100-06239d",
+      "board": null,
+      "pdf": {
+        "name": "MS7036_100.pdf",
+        "original_name": "MS7036_100.pdf",
+        "size": 874224,
+        "sha256": "1f10f0eb8b97dfcffe75a2a4b12b668af2e5e35f6276bd69a968c7e97add5301",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7036-100-06239d/MS7036_100.pdf",
+        "asset_id": 917698198
+      }
+    },
     {
       "id": "ms7033v100-0526-44f41d",
       "title": "MS7033V100-0526",
