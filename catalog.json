@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:04:45Z",
+  "updated": "2026-12-21T20:04:51Z",
   "models": [
+    {
+      "id": "ms6539n1-30a-edff1a",
+      "title": "ms6539n1-30a",
+      "description": "",
+      "added": "2026-12-21T20:04:49Z",
+      "updated": "2026-12-21T20:04:49Z",
+      "release_id": 491776503,
+      "tag": "m-ms6539n1-30a-edff1a",
+      "board": null,
+      "pdf": {
+        "name": "ms6539n1-30a.pdf",
+        "original_name": "ms6539n1-30a.pdf",
+        "size": 703694,
+        "sha256": "5a4fb0002900d3959538890228dea549bab10ebda1e2d0233d74be2a52ed21ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6539n1-30a-edff1a/ms6539n1-30a.pdf",
+        "asset_id": 917651695
+      }
+    },
     {
       "id": "ms6539n1-20-0923-5626b7",
       "title": "ms6539n1-20-0923",
