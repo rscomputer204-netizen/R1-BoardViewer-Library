@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:55Z",
+  "updated": "2026-12-21T20:08:02Z",
   "models": [
+    {
+      "id": "ms-6597-0b-0624-a97e2d",
+      "title": "ms-6597-0b_0624",
+      "description": "",
+      "added": "2026-12-21T20:07:59Z",
+      "updated": "2026-12-21T20:07:59Z",
+      "release_id": 491780735,
+      "tag": "m-ms-6597-0b-0624-a97e2d",
+      "board": null,
+      "pdf": {
+        "name": "ms-6597-0b_0624.pdf",
+        "original_name": "ms-6597-0b_0624.pdf",
+        "size": 627844,
+        "sha256": "add2d0ac34448fe6aac1d0a677d5124266d91630729a628603c3cac1ae15d2ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6597-0b-0624-a97e2d/ms-6597-0b_0624.pdf",
+        "asset_id": 917664426
+      }
+    },
     {
       "id": "ms6596-400-559e77",
       "title": "ms6596-400",
