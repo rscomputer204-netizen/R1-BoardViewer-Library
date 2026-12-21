@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:03Z",
+  "updated": "2026-12-21T17:24:09Z",
   "models": [
+    {
+      "id": "acer-aspire-timeline-4810-5810-wistron-j-e12275",
+      "title": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 JM51 DISCRETE - REV -1",
+      "description": "",
+      "added": "2026-12-21T17:24:05Z",
+      "updated": "2026-12-21T17:24:05Z",
+      "release_id": 491576739,
+      "tag": "m-acer-aspire-timeline-4810-5810-wistron-j-e12275",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_Timeline_4810_5810_-_WISTRON_JM41_JM51_DISCRETE_-_REV_-1.pdf",
+        "original_name": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 JM51 DISCRETE - REV -1.pdf",
+        "size": 1386893,
+        "sha256": "958d8f238cf60d511310142b36c8c0178b7a61ddc78dad4b9a8f2d2973799f8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-timeline-4810-5810-wistron-j-e12275/Acer_Aspire_Timeline_4810_5810_-_WISTRON_JM41_JM51_DISCRETE_-_REV_-1.pdf",
+        "asset_id": 917019542
+      }
+    },
     {
       "id": "acer-aspire-timeline-4810-5810-wistron-j-ed60ae",
       "title": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 DISCRETE - REV SB",
