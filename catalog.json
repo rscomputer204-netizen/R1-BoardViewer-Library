@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:42Z",
+  "updated": "2026-12-21T19:05:49Z",
   "models": [
+    {
+      "id": "asrock-z97-pro4-rev-1-02-70-mxgts0-a01-b-9ad553",
+      "title": "ASROCK Z97 PRO4 REV 1.02 70-MXGTS0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:05:46Z",
+      "updated": "2026-12-21T19:05:46Z",
+      "release_id": 491700649,
+      "tag": "m-asrock-z97-pro4-rev-1-02-70-mxgts0-a01-b-9ad553",
+      "board": {
+        "name": "ASROCK_Z97_PRO4_REV_1.02_70-MXGTS0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z97 PRO4 REV 1.02 70-MXGTS0-A01 (BOARDVIEW).fz",
+        "size": 373315,
+        "sha256": "6bb46c56fa8ce66f16b2b74a1507f09088940e15afb33af8388d06caafe747e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-pro4-rev-1-02-70-mxgts0-a01-b-9ad553/ASROCK_Z97_PRO4_REV_1.02_70-MXGTS0-A01_BOARDVIEW.fz",
+        "asset_id": 917428877
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-pro3-70-mxgtb3-a01-rev-1-01-b-2dca32",
       "title": "ASROCK Z97 PRO3 70-MXGTB3-A01 REV 1.01 (BOARDVIEW)",
