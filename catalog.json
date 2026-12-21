@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:27Z",
+  "updated": "2026-12-21T19:12:33Z",
   "models": [
+    {
+      "id": "asrock-fm2a85m-dg3-rev-2-01-boardview-44c046",
+      "title": "ASRock_FM2A85M-DG3_Rev_2.01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:12:31Z",
+      "updated": "2026-12-21T19:12:31Z",
+      "release_id": 491708375,
+      "tag": "m-asrock-fm2a85m-dg3-rev-2-01-boardview-44c046",
+      "board": {
+        "name": "ASRock_FM2A85M-DG3_Rev_2.01_BoardView.fz",
+        "original_name": "ASRock_FM2A85M-DG3_Rev_2.01_BoardView.fz",
+        "size": 344787,
+        "sha256": "e1656362499c0479c20d09d8b2445eaf240a4c91e4fd6fc78c933a20823d1035",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a85m-dg3-rev-2-01-boardview-44c046/ASRock_FM2A85M-DG3_Rev_2.01_BoardView.fz",
+        "asset_id": 917456042
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a78m-hd-rev-2-00-2-01-70-mxgv2-61ba7f",
       "title": "ASRock_FM2A78M-HD+_Rev_2.00_2.01_70-MXGV20-A01_",
