@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:40Z",
+  "updated": "2026-12-21T17:29:49Z",
   "models": [
+    {
+      "id": "acer-travelmate-8200-8210-8202wlmi-quant-01a32a",
+      "title": "Acer TravelMate 8200 8210 8202wlmi - QUANTA ZC1 - REV 1A Sec",
+      "description": "",
+      "added": "2026-12-21T17:29:43Z",
+      "updated": "2026-12-21T17:29:43Z",
+      "release_id": 491584573,
+      "tag": "m-acer-travelmate-8200-8210-8202wlmi-quant-01a32a",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_8200_8210_8202wlmi_-_QUANTA_ZC1_-_REV_1A_Sec.pdf",
+        "original_name": "Acer TravelMate 8200 8210 8202wlmi - QUANTA ZC1 - REV 1A Sec.pdf",
+        "size": 3616480,
+        "sha256": "795111fe55af51997525bbdec69719b3022b5ea0862d37c00c590c91a6f08787",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-8200-8210-8202wlmi-quant-01a32a/Acer_TravelMate_8200_8210_8202wlmi_-_QUANTA_ZC1_-_REV_1A_Sec.pdf",
+        "asset_id": 917042816
+      }
+    },
     {
       "id": "acer-travelmate-8100-quanta-zf1-sc-0dd670",
       "title": "Acer TravelMate 8100 - QUANTA ZF1 - SC",
