@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:25Z",
+  "updated": "2026-12-21T17:49:30Z",
   "models": [
+    {
+      "id": "wistron-je43-cp-e0d94d",
+      "title": "WISTRON JE43-CP",
+      "description": "",
+      "added": "2026-12-21T17:49:28Z",
+      "updated": "2026-12-21T17:49:28Z",
+      "release_id": 491609735,
+      "tag": "m-wistron-je43-cp-e0d94d",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_JE43-CP.pdf",
+        "original_name": "WISTRON JE43-CP.pdf",
+        "size": 1158293,
+        "sha256": "5f87f92b2d851abb93073930c419185c917b449228252c9555d53ac44324f0eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-je43-cp-e0d94d/WISTRON_JE43-CP.pdf",
+        "asset_id": 917125164
+      }
+    },
     {
       "id": "wistron-egret-vga-agp-rev-sb-ef030d",
       "title": "WISTRON EGRET - VGA AGP - REV SB",
