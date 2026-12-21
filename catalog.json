@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:37Z",
+  "updated": "2026-12-21T19:45:43Z",
   "models": [
+    {
+      "id": "6910p-11fc9a",
+      "title": "6910p",
+      "description": "",
+      "added": "2026-12-21T19:45:40Z",
+      "updated": "2026-12-21T19:45:40Z",
+      "release_id": 491747067,
+      "tag": "m-6910p-11fc9a",
+      "board": null,
+      "pdf": {
+        "name": "6910p.pdf",
+        "original_name": "6910p.pdf",
+        "size": 985749,
+        "sha256": "79180fbb4e8ee2d9de2bd8eb1c1fb1243bb479cbc8f7cd4dc6ee87e090fae9fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6910p-11fc9a/6910p.pdf",
+        "asset_id": 917580507
+      }
+    },
     {
       "id": "6531s-6050a2161401-rev-a03-2a62bb",
       "title": "6531S_6050A2161401 - REV A03",
