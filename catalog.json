@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:06:22Z",
+  "updated": "2026-12-21T19:06:28Z",
   "models": [
+    {
+      "id": "asrock-z170-gaming-k4-d3-rev1-01-70-mxb0-fc5579",
+      "title": "ASROCK Z170 GAMING K4 D3 Rev1.01(70-MXB000-A01)",
+      "description": "",
+      "added": "2026-12-21T19:06:26Z",
+      "updated": "2026-12-21T19:06:26Z",
+      "release_id": 491701373,
+      "tag": "m-asrock-z170-gaming-k4-d3-rev1-01-70-mxb0-fc5579",
+      "board": {
+        "name": "ASROCK_Z170_GAMING_K4_D3_Rev1.01_70-MXB000-A01.fz",
+        "original_name": "ASROCK Z170 GAMING K4 D3 Rev1.01(70-MXB000-A01).fz",
+        "size": 507329,
+        "sha256": "cc08f0f475344579306c9a964afe4df72a32e3c95558f526c9c8415e23035ee5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-gaming-k4-d3-rev1-01-70-mxb0-fc5579/ASROCK_Z170_GAMING_K4_D3_Rev1.01_70-MXB000-A01.fz",
+        "asset_id": 917431412
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-extreme6-r1-04-70-mxb030-a12-54e35a",
       "title": "ASROCK Z170 EXTREME6+ R1.04 (70-MXB030-A12)",
