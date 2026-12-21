@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:08Z",
+  "updated": "2026-12-21T17:34:15Z",
   "models": [
+    {
+      "id": "acer-aspire-5750-cc0678",
+      "title": "Acer_Aspire_5750",
+      "description": "",
+      "added": "2026-12-21T17:34:11Z",
+      "updated": "2026-12-21T17:34:11Z",
+      "release_id": 491590516,
+      "tag": "m-acer-aspire-5750-cc0678",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5750.pdf",
+        "original_name": "Acer_Aspire_5750.pdf",
+        "size": 1554090,
+        "sha256": "6b06f000425949ccced41622244d52473a2f91dd3f42fc83ef313ffc46e1b2cb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5750-cc0678/Acer_Aspire_5750.pdf",
+        "asset_id": 917062583
+      }
+    },
     {
       "id": "acer-aspire-5742-5791-compal-la-5893p-ne-827655",
       "title": "Acer_Aspire_5742_5791_-_COMPAL_LA-5893P_NEW71_91_-_REV_0.1",
