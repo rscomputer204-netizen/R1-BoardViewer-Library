@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:22:37Z",
+  "updated": "2026-12-21T19:22:44Z",
   "models": [
+    {
+      "id": "asrock-kbs-q87m-vpro-rev-1-03-70-mxgz90-f369e2",
+      "title": "ASRock_KBS-Q87M-VPRO_Rev_1.03_70-MXGZ90-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:22:41Z",
+      "updated": "2026-12-21T19:22:41Z",
+      "release_id": 491719697,
+      "tag": "m-asrock-kbs-q87m-vpro-rev-1-03-70-mxgz90-f369e2",
+      "board": {
+        "name": "ASRock_KBS-Q87M-VPRO_Rev_1.03_70-MXGZ90-A01_BoardView.fz",
+        "original_name": "ASRock_KBS-Q87M-VPRO_Rev_1.03_70-MXGZ90-A01_BoardView.fz",
+        "size": 398660,
+        "sha256": "9e864a0108c24e8287c0dae896f513a8eb98b8a2d1ca983063a8e0553a12f66c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-kbs-q87m-vpro-rev-1-03-70-mxgz90-f369e2/ASRock_KBS-Q87M-VPRO_Rev_1.03_70-MXGZ90-A01_BoardView.fz",
+        "asset_id": 917493367
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-155d-n3150-rev-1-03-70-pxg310-3003de",
       "title": "ASRock_IMB-155D_N3150_Rev_1.03_70-PXG310-A05_BoardView",
