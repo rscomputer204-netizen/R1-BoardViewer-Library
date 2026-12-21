@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:10Z",
+  "updated": "2026-12-21T17:31:16Z",
   "models": [
+    {
+      "id": "acer-aspire-1200-compal-la-1281-50f159",
+      "title": "Acer_ASpire_1200_Compal_LA-1281",
+      "description": "",
+      "added": "2026-12-21T17:31:13Z",
+      "updated": "2026-12-21T17:31:13Z",
+      "release_id": 491586505,
+      "tag": "m-acer-aspire-1200-compal-la-1281-50f159",
+      "board": null,
+      "pdf": {
+        "name": "Acer_ASpire_1200_Compal_LA-1281.pdf",
+        "original_name": "Acer_ASpire_1200_Compal_LA-1281.pdf",
+        "size": 885158,
+        "sha256": "8e023dbb45716159d408b6785b15ffb071712ecd9d4a5c307cd4426dbc1d3e61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1200-compal-la-1281-50f159/Acer_ASpire_1200_Compal_LA-1281.pdf",
+        "asset_id": 917049279
+      }
+    },
     {
       "id": "acer-as47101-694a2a",
       "title": "acer_as47101",
