@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:06:30Z",
+  "updated": "2026-12-21T20:06:36Z",
   "models": [
+    {
+      "id": "ms6577-41c-9153bc",
+      "title": "MS6577 41C",
+      "description": "",
+      "added": "2026-12-21T20:06:33Z",
+      "updated": "2026-12-21T20:06:33Z",
+      "release_id": 491778774,
+      "tag": "m-ms6577-41c-9153bc",
+      "board": null,
+      "pdf": {
+        "name": "MS6577_41C.pdf",
+        "original_name": "MS6577 41C.pdf",
+        "size": 599908,
+        "sha256": "68b47c303c39c46ff0646b752c073d88e3c7890e3f996c7aaff74dffe6eb80a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6577-41c-9153bc/MS6577_41C.pdf",
+        "asset_id": 917659199
+      }
+    },
     {
       "id": "ms6575e-200-1115-02c7d9",
       "title": "ms6575e-200 1115",
