@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:31Z",
+  "updated": "2026-12-21T17:44:36Z",
   "models": [
+    {
+      "id": "quanta-z8vr-daz8vrmb8e0-r1a-acer-aspire-455a07",
+      "title": "Quanta Z8VR DAZ8VRMB8E0 r1A Acer Aspire E5-476 series",
+      "description": "",
+      "added": "2026-12-21T17:44:33Z",
+      "updated": "2026-12-21T17:44:33Z",
+      "release_id": 491603852,
+      "tag": "m-quanta-z8vr-daz8vrmb8e0-r1a-acer-aspire-455a07",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_Z8VR_DAZ8VRMB8E0_r1A_Acer_Aspire_E5-476_series.pdf",
+        "original_name": "Quanta Z8VR DAZ8VRMB8E0 r1A Acer Aspire E5-476 series.pdf",
+        "size": 1464828,
+        "sha256": "5322303c81970d8a0d38c163a0955b4ddbc205e3921bf8d5bdf61a00f8ca49e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8vr-daz8vrmb8e0-r1a-acer-aspire-455a07/Quanta_Z8VR_DAZ8VRMB8E0_r1A_Acer_Aspire_E5-476_series.pdf",
+        "asset_id": 917104456
+      }
+    },
     {
       "id": "quanta-z8v-rev-1a-acer-travelmate-p249-m-c89c72",
       "title": "QUANTA Z8V REV 1A (ACER TRAVELMATE P249-M)",
