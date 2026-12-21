@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:28Z",
+  "updated": "2026-12-21T17:46:34Z",
   "models": [
+    {
+      "id": "quanta-zqh-ac8ffb",
+      "title": "QUANTA ZQH",
+      "description": "",
+      "added": "2026-12-21T17:46:31Z",
+      "updated": "2026-12-21T17:46:31Z",
+      "release_id": 491606070,
+      "tag": "m-quanta-zqh-ac8ffb",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQH.pdf",
+        "original_name": "QUANTA ZQH.pdf",
+        "size": 682081,
+        "sha256": "5c7ba3151ebd858ac48051b8d9456050fd1a4c684954f10ea62bbd9fcbbb666e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqh-ac8ffb/QUANTA_ZQH.pdf",
+        "asset_id": 917112038
+      }
+    },
     {
       "id": "quanta-zqg-rev-1a-acer-aspire-4253-7c04a1",
       "title": "QUANTA ZQG REV 1A (ACER ASPIRE 4253)",
