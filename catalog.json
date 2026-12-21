@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:02Z",
+  "updated": "2026-12-21T17:27:08Z",
   "models": [
+    {
+      "id": "acer-ferrari-1200-232f61",
+      "title": "Acer Ferrari 1200",
+      "description": "",
+      "added": "2026-12-21T17:27:05Z",
+      "updated": "2026-12-21T17:27:05Z",
+      "release_id": 491580915,
+      "tag": "m-acer-ferrari-1200-232f61",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Ferrari_1200.pdf",
+        "original_name": "Acer Ferrari 1200.pdf",
+        "size": 1237065,
+        "sha256": "9be10fe85ce4c8295ff25e6873319ec47d4beedf5adbb5c66e37e712295b32a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-ferrari-1200-232f61/Acer_Ferrari_1200.pdf",
+        "asset_id": 917031514
+      }
+    },
     {
       "id": "acer-extensa-4620-4220-c2a799",
       "title": "Acer Extensa 4620-4220",
