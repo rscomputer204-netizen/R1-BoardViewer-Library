@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:21:27Z",
+  "updated": "2026-12-21T19:21:33Z",
   "models": [
+    {
+      "id": "asrock-imb-150n-n2930-rev-1-04-70-pxg1t2-dbce47",
+      "title": "ASRock_IMB-150N_N2930_Rev_1.04_70-PXG1T2-B02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:21:30Z",
+      "updated": "2026-12-21T19:21:30Z",
+      "release_id": 491718418,
+      "tag": "m-asrock-imb-150n-n2930-rev-1-04-70-pxg1t2-dbce47",
+      "board": {
+        "name": "ASRock_IMB-150N_N2930_Rev_1.04_70-PXG1T2-B02_BoardView.fz",
+        "original_name": "ASRock_IMB-150N_N2930_Rev_1.04_70-PXG1T2-B02_BoardView.fz",
+        "size": 378411,
+        "sha256": "fffa2bde455461705168a9b323b0b7acb5d86fe295ded4721065672dbecdf057",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-150n-n2930-rev-1-04-70-pxg1t2-dbce47/ASRock_IMB-150N_N2930_Rev_1.04_70-PXG1T2-B02_BoardView.fz",
+        "asset_id": 917489467
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-150n-n2930-rev-1-03-70-pxg1t2-f673c6",
       "title": "ASRock_IMB-150N_N2930_Rev_1.03_70-PXG1T2-A01_BoardView",
