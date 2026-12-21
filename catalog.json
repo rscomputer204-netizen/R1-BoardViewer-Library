@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:14Z",
+  "updated": "2026-12-21T18:57:19Z",
   "models": [
+    {
+      "id": "asrock-fm2a55m-dgs-r2-70-mxgps0-a02-rev-247eaa",
+      "title": "ASROCK FM2A55M-DGS R2 70-MXGPS0-A02 REV 2.01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:57:16Z",
+      "updated": "2026-12-21T18:57:16Z",
+      "release_id": 491690442,
+      "tag": "m-asrock-fm2a55m-dgs-r2-70-mxgps0-a02-rev-247eaa",
+      "board": {
+        "name": "ASROCK_FM2A55M-DGS_R2_70-MXGPS0-A02_REV_2.01_BOARDVIEW.fz",
+        "original_name": "ASROCK FM2A55M-DGS R2 70-MXGPS0-A02 REV 2.01 (BOARDVIEW).fz",
+        "size": 344950,
+        "sha256": "da8140e89d7a6cad74ab3f69494fbc91cdb20702f721968c3e5fb984bf8f31d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a55m-dgs-r2-70-mxgps0-a02-rev-247eaa/ASROCK_FM2A55M-DGS_R2_70-MXGPS0-A02_REV_2.01_BOARDVIEW.fz",
+        "asset_id": 917395993
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fatal1ty-z97x-killer-rev-1-03-70-231d60",
       "title": "ASRock Fatal1ty Z97X Killer Rev 1.03 70-MXGU30-A02 Boardview(FZ)",
