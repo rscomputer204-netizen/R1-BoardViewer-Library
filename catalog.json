@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:58Z",
+  "updated": "2026-12-21T17:46:03Z",
   "models": [
+    {
+      "id": "quanta-zp1-touch-pad-rev-3b-2ed659",
+      "title": "QUANTA ZP1 - TOUCH PAD - REV 3B",
+      "description": "",
+      "added": "2026-12-21T17:46:00Z",
+      "updated": "2026-12-21T17:46:00Z",
+      "release_id": 491605483,
+      "tag": "m-quanta-zp1-touch-pad-rev-3b-2ed659",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZP1_-_TOUCH_PAD_-_REV_3B.pdf",
+        "original_name": "QUANTA ZP1 - TOUCH PAD - REV 3B.pdf",
+        "size": 27245,
+        "sha256": "57dab29f945594f7ebab2b08c1411b99b3f44c99cf259c5c6a2ea9620faebdf6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zp1-touch-pad-rev-3b-2ed659/QUANTA_ZP1_-_TOUCH_PAD_-_REV_3B.pdf",
+        "asset_id": 917110238
+      }
+    },
     {
       "id": "quanta-zp1-rev-3h-c26eaa",
       "title": "QUANTA ZP1 - REV 3H",
