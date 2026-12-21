@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:09Z",
+  "updated": "2026-12-21T17:36:16Z",
   "models": [
+    {
+      "id": "acer-travelmate-8731-inventec-bap31g-dis-b49418",
+      "title": "Acer_Travelmate_8731_INVENTEC_BAP31G_DISCRETE",
+      "description": "",
+      "added": "2026-12-21T17:36:13Z",
+      "updated": "2026-12-21T17:36:13Z",
+      "release_id": 491593255,
+      "tag": "m-acer-travelmate-8731-inventec-bap31g-dis-b49418",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Travelmate_8731_INVENTEC_BAP31G_DISCRETE.pdf",
+        "original_name": "Acer_Travelmate_8731_INVENTEC_BAP31G_DISCRETE.pdf",
+        "size": 954899,
+        "sha256": "4bbf385ef54675ae7076ccc2dcf789614e2b2b22bd0226c4f942c58c15b36c15",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-8731-inventec-bap31g-dis-b49418/Acer_Travelmate_8731_INVENTEC_BAP31G_DISCRETE.pdf",
+        "asset_id": 917071099
+      }
+    },
     {
       "id": "acer-travelmate-4330-4630-4630z-4730-473-31eab7",
       "title": "Acer_TravelMate_4330_4630_4630Z_4730_4730G_schematic__JALA0_LA-4221P",
