@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:48:36Z",
+  "updated": "2026-12-21T19:48:43Z",
   "models": [
+    {
+      "id": "hp-compaq-6720-cq510-2adae2",
+      "title": "HP compaq 6720 - CQ510",
+      "description": "",
+      "added": "2026-12-21T19:48:40Z",
+      "updated": "2026-12-21T19:48:40Z",
+      "release_id": 491751202,
+      "tag": "m-hp-compaq-6720-cq510-2adae2",
+      "board": null,
+      "pdf": {
+        "name": "HP_compaq_6720_-_CQ510.pdf",
+        "original_name": "HP compaq 6720 - CQ510.pdf",
+        "size": 1083567,
+        "sha256": "fb814d8c398862b2b1d3c3a43e608fd587359724c7523636d767f97d19c9d482",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6720-cq510-2adae2/HP_compaq_6720_-_CQ510.pdf",
+        "asset_id": 917591780
+      }
+    },
     {
       "id": "hp-compaq-6515b-schematics-da0d12",
       "title": "HP Compaq 6515B schematics",
