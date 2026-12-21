@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:27:37Z",
+  "updated": "2026-12-21T20:27:45Z",
   "models": [
+    {
+      "id": "ms7143-10-b1b963",
+      "title": "ms7143-10",
+      "description": "",
+      "added": "2026-12-21T20:27:41Z",
+      "updated": "2026-12-21T20:27:41Z",
+      "release_id": 491813269,
+      "tag": "m-ms7143-10-b1b963",
+      "board": null,
+      "pdf": {
+        "name": "ms7143-10.pdf",
+        "original_name": "ms7143-10.pdf",
+        "size": 845491,
+        "sha256": "ee0ff57cc0f2c94259c90296293f9f6d37b3517b0ff56006d9050938caa2a6b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7143-10-b1b963/ms7143-10.pdf",
+        "asset_id": 917737703
+      }
+    },
     {
       "id": "ms7139-121-941012-72-285708",
       "title": "MS7139-121-941012-72",
