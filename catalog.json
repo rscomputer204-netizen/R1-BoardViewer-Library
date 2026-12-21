@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:29Z",
+  "updated": "2026-12-21T19:01:35Z",
   "models": [
+    {
+      "id": "asrock-n68-gs4-fx-r2-r2-01-70-mxb0w0-a01-800ca8",
+      "title": "ASRock N68-GS4 FX R2 R2.01(70-MXB0W0-A01) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:01:32Z",
+      "updated": "2026-12-21T19:01:32Z",
+      "release_id": 491695541,
+      "tag": "m-asrock-n68-gs4-fx-r2-r2-01-70-mxb0w0-a01-800ca8",
+      "board": {
+        "name": "ASRock_N68-GS4_FX_R2_R2.01_70-MXB0W0-A01_BoardView.fz",
+        "original_name": "ASRock N68-GS4 FX R2 R2.01(70-MXB0W0-A01)  BoardView.fz",
+        "size": 295423,
+        "sha256": "cb3d9652cc67709026851efa63f1bbfb055a1eb56af875f00c38b9d567e8373c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n68-gs4-fx-r2-r2-01-70-mxb0w0-a01-800ca8/ASRock_N68-GS4_FX_R2_R2.01_70-MXB0W0-A01_BoardView.fz",
+        "asset_id": 917412441
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-j3455m-rev-1-02-70-mxb450-a01-boa-e39ee7",
       "title": "ASRock J3455M Rev 1.02 (70-MXB450-A01) BoardView",
