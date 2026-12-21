@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:01:48Z",
+  "updated": "2026-12-21T20:01:54Z",
   "models": [
+    {
+      "id": "6533-200-2d3658",
+      "title": "6533-200",
+      "description": "",
+      "added": "2026-12-21T20:01:52Z",
+      "updated": "2026-12-21T20:01:52Z",
+      "release_id": 491772203,
+      "tag": "m-6533-200-2d3658",
+      "board": null,
+      "pdf": {
+        "name": "6533-200.pdf",
+        "original_name": "6533-200.PDF",
+        "size": 582184,
+        "sha256": "761db7cd40392a2da7140e0cf238752785b0f8bcc1a866069199da8b9fb486f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6533-200-2d3658/6533-200.pdf",
+        "asset_id": 917640723
+      }
+    },
     {
       "id": "6533-100-ea23e5",
       "title": "6533-100",
