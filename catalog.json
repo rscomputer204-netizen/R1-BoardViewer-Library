@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:51Z",
+  "updated": "2026-12-21T17:23:57Z",
   "models": [
+    {
+      "id": "acer-aspire-s5-371-s5-371t-compal-la-d59-bcf4db",
+      "title": "ACER ASPIRE S5-371 S5-371T COMPAL LA-D591P B3ZMS REV 2.0",
+      "description": "",
+      "added": "2026-12-21T17:23:54Z",
+      "updated": "2026-12-21T17:23:54Z",
+      "release_id": 491576502,
+      "tag": "m-acer-aspire-s5-371-s5-371t-compal-la-d59-bcf4db",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_S5-371_S5-371T_COMPAL_LA-D591P_B3ZMS_REV_2.0.pdf",
+        "original_name": "ACER ASPIRE S5-371 S5-371T COMPAL LA-D591P B3ZMS REV 2.0.pdf",
+        "size": 1312639,
+        "sha256": "7edc85bf437101fbb25ddf340a25ca9ae84b2aa3a2135d8e63843e977df0e7b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-s5-371-s5-371t-compal-la-d59-bcf4db/ACER_ASPIRE_S5-371_S5-371T_COMPAL_LA-D591P_B3ZMS_REV_2.0.pdf",
+        "asset_id": 917018741
+      }
+    },
     {
       "id": "acer-aspire-r7-371t-quanta-zs8-rev-1a-da-3a699b",
       "title": "Acer Aspire R7-371T Quanta ZS8 Rev 1A DA0ZS8MB8E0",
