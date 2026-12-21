@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:56Z",
+  "updated": "2026-12-21T17:29:03Z",
   "models": [
+    {
+      "id": "acer-travelmate-4260-compal-la-2921p-rev-64fd9d",
+      "title": "Acer TravelMate 4260 - COMPAL LA-2921P - REV 4.0",
+      "description": "",
+      "added": "2026-12-21T17:28:59Z",
+      "updated": "2026-12-21T17:28:59Z",
+      "release_id": 491583384,
+      "tag": "m-acer-travelmate-4260-compal-la-2921p-rev-64fd9d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_4260_-_COMPAL_LA-2921P_-_REV_4.0.pdf",
+        "original_name": "Acer TravelMate 4260 - COMPAL LA-2921P - REV 4.0.pdf",
+        "size": 1408826,
+        "sha256": "cfc2520152ae82909e6df6f1ccd7a93189318703a948cb6244c6028b1c55b84c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-4260-compal-la-2921p-rev-64fd9d/Acer_TravelMate_4260_-_COMPAL_LA-2921P_-_REV_4.0.pdf",
+        "asset_id": 917039678
+      }
+    },
     {
       "id": "acer-travelmate-4230-compal-la-2921p-dfd2be",
       "title": "Acer TravelMate 4230 (Compal LA-2921P)",
