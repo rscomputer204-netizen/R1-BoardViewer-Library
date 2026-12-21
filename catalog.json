@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:22Z",
+  "updated": "2026-12-21T17:41:28Z",
   "models": [
+    {
+      "id": "la-6222p-nav70-mb-assy-401888-ao533-mb-s-a97b5a",
+      "title": "LA-6222P NAV70 MB ASSY-(401888)-AO533-MB.SC102.001-MB.SC102.002-MB.SC102.003-MB.SC102.004",
+      "description": "",
+      "added": "2026-12-21T17:41:25Z",
+      "updated": "2026-12-21T17:41:25Z",
+      "release_id": 491600131,
+      "tag": "m-la-6222p-nav70-mb-assy-401888-ao533-mb-s-a97b5a",
+      "board": null,
+      "pdf": {
+        "name": "LA-6222P_NAV70_MB_ASSY-_401888_-AO533-MB.SC102.001-MB.SC102.002-MB.SC102.003-MB.SC102.004.pdf",
+        "original_name": "LA-6222P NAV70  MB ASSY-(401888)-AO533-MB.SC102.001-MB.SC102.002-MB.SC102.003-MB.SC102.004.pdf",
+        "size": 802758,
+        "sha256": "50724df04911e39639c79fe6970f89ff0e433f2e0350fa38ce4ce1b940583ee3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-6222p-nav70-mb-assy-401888-ao533-mb-s-a97b5a/LA-6222P_NAV70_MB_ASSY-_401888_-AO533-MB.SC102.001-MB.SC102.002-MB.SC102.003-MB.SC102.004.pdf",
+        "asset_id": 917091597
+      }
+    },
     {
       "id": "la-5893p-new71-6f4ff7",
       "title": "LA-5893P NEW71",
