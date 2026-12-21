@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:08:46Z",
+  "updated": "2026-12-21T19:08:52Z",
   "models": [
+    {
+      "id": "asrock-fm2a78m-pro4-rev-1-0270-mxgt20-a0-534187",
+      "title": "ASRock__FM2A78M_PRO4_Rev_1.0270-MXGT20-A01_BroadView",
+      "description": "",
+      "added": "2026-12-21T19:08:50Z",
+      "updated": "2026-12-21T19:08:50Z",
+      "release_id": 491704094,
+      "tag": "m-asrock-fm2a78m-pro4-rev-1-0270-mxgt20-a0-534187",
+      "board": {
+        "name": "ASRock_FM2A78M_PRO4_Rev_1.0270-MXGT20-A01_BroadView.fz",
+        "original_name": "ASRock__FM2A78M_PRO4_Rev_1.0270-MXGT20-A01_BroadView.fz",
+        "size": 469412,
+        "sha256": "d3fd0a23b9c33d4c380920085d8104d2a449cc86bb90ea5468713abb6610cb6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a78m-pro4-rev-1-0270-mxgt20-a0-534187/ASRock_FM2A78M_PRO4_Rev_1.0270-MXGT20-A01_BroadView.fz",
+        "asset_id": 917441856
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170m-itx-ac-70-mxgzn0-a01-rev-1-dbd396",
       "title": "ASROCK Z170M-ITX AC 70-MXGZN0-A01 REV 1.01 (BOARDVIEW)",
