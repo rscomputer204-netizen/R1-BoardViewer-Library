@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:50Z",
+  "updated": "2026-12-21T17:16:55Z",
   "models": [
+    {
+      "id": "acer-aspire-1510-quanta-zp2-449eda",
+      "title": "Acer Aspire 1510 - QUANTA ZP2",
+      "description": "",
+      "added": "2026-12-21T17:16:52Z",
+      "updated": "2026-12-21T17:16:52Z",
+      "release_id": 491567861,
+      "tag": "m-acer-aspire-1510-quanta-zp2-449eda",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1510_-_QUANTA_ZP2.pdf",
+        "original_name": "Acer Aspire 1510 - QUANTA ZP2.pdf",
+        "size": 934686,
+        "sha256": "413ff71c16fd63a028051a0ae8a99f0d549732ff5a1b7ccfb9e987d14d90ce78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1510-quanta-zp2-449eda/Acer_Aspire_1510_-_QUANTA_ZP2.pdf",
+        "asset_id": 916987743
+      }
+    },
     {
       "id": "acer-aspire-1510-quanta-zp2-vga-0e9fb6",
       "title": "Acer Aspire 1510 - QUANTA ZP2 - VGA",
