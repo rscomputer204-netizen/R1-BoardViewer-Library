@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:31:55Z",
+  "updated": "2026-12-21T17:32:01Z",
   "models": [
+    {
+      "id": "acer-aspire-4336z-4736z-4937z-compal-la-ac3e07",
+      "title": "Acer_Aspire_4336z_4736z_4937z_-_COMPAL_LA-5271P_KALG1_-_REV_0.2Sec_2",
+      "description": "",
+      "added": "2026-12-21T17:31:58Z",
+      "updated": "2026-12-21T17:31:58Z",
+      "release_id": 491587745,
+      "tag": "m-acer-aspire-4336z-4736z-4937z-compal-la-ac3e07",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4336z_4736z_4937z_-_COMPAL_LA-5271P_KALG1_-_REV_0.2Sec_2.pdf",
+        "original_name": "Acer_Aspire_4336z_4736z_4937z_-_COMPAL_LA-5271P_KALG1_-_REV_0.2Sec_2.pdf",
+        "size": 1422409,
+        "sha256": "2937539b2f1390c9a0747127a5ebf059a046281d4e09842af2ec23f01090f578",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4336z-4736z-4937z-compal-la-ac3e07/Acer_Aspire_4336z_4736z_4937z_-_COMPAL_LA-5271P_KALG1_-_REV_0.2Sec_2.pdf",
+        "asset_id": 917053192
+      }
+    },
     {
       "id": "acer-aspire-4315-wistron-volvi2-32bc1a",
       "title": "Acer_Aspire_4315_-_WISTRON_VOLVI2",
