@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:26:13Z",
+  "updated": "2026-12-21T20:26:22Z",
   "models": [
+    {
+      "id": "ms7137v100-0309-451fea",
+      "title": "ms7137v100_0309",
+      "description": "",
+      "added": "2026-12-21T20:26:19Z",
+      "updated": "2026-12-21T20:26:19Z",
+      "release_id": 491811646,
+      "tag": "m-ms7137v100-0309-451fea",
+      "board": null,
+      "pdf": {
+        "name": "ms7137v100_0309.pdf",
+        "original_name": "ms7137v100_0309.pdf",
+        "size": 1086330,
+        "sha256": "b638df88ceba96e3540ef16fafed10893d078bbfda4da74b0782d62639bc308b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7137v100-0309-451fea/ms7137v100_0309.pdf",
+        "asset_id": 917731997
+      }
+    },
     {
       "id": "ms7137v12-0812-0943be",
       "title": "ms7137v12_0812",
