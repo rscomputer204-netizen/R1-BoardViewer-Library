@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:16Z",
+  "updated": "2026-12-21T19:50:23Z",
   "models": [
+    {
+      "id": "hp-dv4-compal-la-4102p-ich9-vga-rev-04-75b69f",
+      "title": "HP DV4 - COMPAL LA-4102P ICH9 VGA - REV 04",
+      "description": "",
+      "added": "2026-12-21T19:50:20Z",
+      "updated": "2026-12-21T19:50:20Z",
+      "release_id": 491753917,
+      "tag": "m-hp-dv4-compal-la-4102p-ich9-vga-rev-04-75b69f",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4_-_COMPAL_LA-4102P_ICH9_VGA_-_REV_04.pdf",
+        "original_name": "HP DV4 - COMPAL LA-4102P ICH9 VGA - REV 04.pdf",
+        "size": 1780496,
+        "sha256": "018c28111643656a94a9a80ad7e5a1cf61599b018d9adde577d0e2a22bc6d226",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4-compal-la-4102p-ich9-vga-rev-04-75b69f/HP_DV4_-_COMPAL_LA-4102P_ICH9_VGA_-_REV_04.pdf",
+        "asset_id": 917598154
+      }
+    },
     {
       "id": "hp-dv4-compal-la-4101p-ich9-rev-03-e5019e",
       "title": "HP DV4 - COMPAL LA-4101P ICH9 - REV 03",
