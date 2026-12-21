@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:22:44Z",
+  "updated": "2026-12-21T19:22:51Z",
   "models": [
+    {
+      "id": "asrock-m3a78gm-le-128m-rev-1-02-70-mxgcg-a47ccd",
+      "title": "ASRock_M3A78GM-LE-128M_Rev_1.02_70-MXGCG0-B01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:22:48Z",
+      "updated": "2026-12-21T19:22:48Z",
+      "release_id": 491719823,
+      "tag": "m-asrock-m3a78gm-le-128m-rev-1-02-70-mxgcg-a47ccd",
+      "board": {
+        "name": "ASRock_M3A78GM-LE-128M_Rev_1.02_70-MXGCG0-B01_BoardView.fz",
+        "original_name": "ASRock_M3A78GM-LE-128M_Rev_1.02_70-MXGCG0-B01_BoardView.fz",
+        "size": 338403,
+        "sha256": "0b20c608caa2de6f4a9d0adfa24fdc6d6d0a4fc27abc3020b1a0fb059ac1ddd1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-m3a78gm-le-128m-rev-1-02-70-mxgcg-a47ccd/ASRock_M3A78GM-LE-128M_Rev_1.02_70-MXGCG0-B01_BoardView.fz",
+        "asset_id": 917493725
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-kbs-q87m-vpro-rev-1-03-70-mxgz90-f369e2",
       "title": "ASRock_KBS-Q87M-VPRO_Rev_1.03_70-MXGZ90-A01_BoardView",
