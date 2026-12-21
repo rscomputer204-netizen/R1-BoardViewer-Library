@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:27:05Z",
+  "updated": "2026-12-21T20:27:14Z",
   "models": [
+    {
+      "id": "ms7139-100-940205-72-3e9efb",
+      "title": "ms7139-100-940205-72",
+      "description": "",
+      "added": "2026-12-21T20:27:10Z",
+      "updated": "2026-12-21T20:27:10Z",
+      "release_id": 491812697,
+      "tag": "m-ms7139-100-940205-72-3e9efb",
+      "board": null,
+      "pdf": {
+        "name": "ms7139-100-940205-72.pdf",
+        "original_name": "ms7139-100-940205-72.pdf",
+        "size": 893977,
+        "sha256": "a3e89b4bc6537babd8ef6d7bc44e0242665f5a512fb7031dff3e3f6fa8d727c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7139-100-940205-72-3e9efb/ms7139-100-940205-72.pdf",
+        "asset_id": 917735522
+      }
+    },
     {
       "id": "ms7139-30-ac5317",
       "title": "ms7139-30",
