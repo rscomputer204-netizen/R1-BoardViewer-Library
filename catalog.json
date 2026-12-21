@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:54Z",
+  "updated": "2026-12-21T17:19:59Z",
   "models": [
+    {
+      "id": "acer-aspire-5750-5750g-gateway-nv57h-com-06a334",
+      "title": "Acer Aspire 5750 5750G Gateway NV57H - Compal_LA-6901P",
+      "description": "",
+      "added": "2026-12-21T17:19:56Z",
+      "updated": "2026-12-21T17:19:56Z",
+      "release_id": 491571639,
+      "tag": "m-acer-aspire-5750-5750g-gateway-nv57h-com-06a334",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5750_5750G_Gateway_NV57H_-_Compal_LA-6901P.pdf",
+        "original_name": "Acer Aspire 5750 5750G Gateway NV57H - Compal_LA-6901P.pdf",
+        "size": 1875070,
+        "sha256": "228e2628d07621818315a39657ce0e2f1f76ec1504ca7c6d65b95b852787edd2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5750-5750g-gateway-nv57h-com-06a334/Acer_Aspire_5750_5750G_Gateway_NV57H_-_Compal_LA-6901P.pdf",
+        "asset_id": 917000823
+      }
+    },
     {
       "id": "acer-aspire-5737z-usb-board-259180",
       "title": "Acer Aspire 5737Z - USB BOARD",
