@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:42Z",
+  "updated": "2026-12-21T17:20:48Z",
   "models": [
+    {
+      "id": "acer-aspire-9920-9920g-af45a2",
+      "title": "Acer Aspire 9920-9920G",
+      "description": "",
+      "added": "2026-12-21T17:20:44Z",
+      "updated": "2026-12-21T17:20:44Z",
+      "release_id": 491572651,
+      "tag": "m-acer-aspire-9920-9920g-af45a2",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_9920-9920G.pdf",
+        "original_name": "Acer Aspire 9920-9920G .pdf",
+        "size": 681528,
+        "sha256": "209d1062f32dfe6eb7ce9a66e6b267731c05a979a1d1faa138d786ce1b926c44",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-9920-9920g-af45a2/Acer_Aspire_9920-9920G.pdf",
+        "asset_id": 917004216
+      }
+    },
     {
       "id": "acer-aspire-8730-e954a7",
       "title": "Acer Aspire 8730",
