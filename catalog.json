@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:16Z",
+  "updated": "2026-12-21T19:00:22Z",
   "models": [
+    {
+      "id": "asrock-h87m-pro4-rev-1-05-70-mxgpe0-b04-b0084e",
+      "title": "ASRock H87M PRO4 Rev 1.05 70-MXGPE0-B04 BoardView",
+      "description": "",
+      "added": "2026-12-21T19:00:19Z",
+      "updated": "2026-12-21T19:00:19Z",
+      "release_id": 491693939,
+      "tag": "m-asrock-h87m-pro4-rev-1-05-70-mxgpe0-b04-b0084e",
+      "board": {
+        "name": "ASRock_H87M_PRO4_Rev_1.05_70-MXGPE0-B04_BoardView.fz",
+        "original_name": "ASRock H87M PRO4 Rev 1.05 70-MXGPE0-B04 BoardView.fz",
+        "size": 381786,
+        "sha256": "b99599ede65584748570fa103e3a97743297ea244c11155c96a913811be91f9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h87m-pro4-rev-1-05-70-mxgpe0-b04-b0084e/ASRock_H87M_PRO4_Rev_1.05_70-MXGPE0-B04_BoardView.fz",
+        "asset_id": 917407474
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h87m-pro4-rev-1-04-70-mxgpe2-a01-ee58c7",
       "title": "ASRock H87M PRO4 Rev 1.04 70-MXGPE2-A01 BoardView",
