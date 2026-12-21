@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:56Z",
+  "updated": "2026-12-21T19:50:02Z",
   "models": [
+    {
+      "id": "hp-dv3-cq35-la-4731p-r10-dis-0216-fe7adf",
+      "title": "HP DV3 CQ35 LA-4731P R10_DIS_0216",
+      "description": "",
+      "added": "2026-12-21T19:49:59Z",
+      "updated": "2026-12-21T19:49:59Z",
+      "release_id": 491753451,
+      "tag": "m-hp-dv3-cq35-la-4731p-r10-dis-0216-fe7adf",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3_CQ35_LA-4731P_R10_DIS_0216.pdf",
+        "original_name": "HP DV3 CQ35 LA-4731P R10_DIS_0216.PDF",
+        "size": 1710591,
+        "sha256": "1ed4c7a55910c25ca3c3d5ddcdbf335f465de7f490267fab579f70eb038bcf94",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3-cq35-la-4731p-r10-dis-0216-fe7adf/HP_DV3_CQ35_LA-4731P_R10_DIS_0216.pdf",
+        "asset_id": 917596757
+      }
+    },
     {
       "id": "hp-cq43-chicago-hr-hpc-3811d6",
       "title": "HP CQ43 CHICAGO_HR_HPC",
