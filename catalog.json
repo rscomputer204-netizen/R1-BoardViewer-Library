@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:01Z",
+  "updated": "2026-12-21T17:48:06Z",
   "models": [
+    {
+      "id": "quanta-zs8-db-sensor-rev-3b-f04ccd",
+      "title": "Quanta ZS8 DB SENSOR Rev 3B",
+      "description": "",
+      "added": "2026-12-21T17:48:04Z",
+      "updated": "2026-12-21T17:48:04Z",
+      "release_id": 491608079,
+      "tag": "m-quanta-zs8-db-sensor-rev-3b-f04ccd",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZS8_DB_SENSOR_Rev_3B.pdf",
+        "original_name": "Quanta ZS8 DB SENSOR Rev 3B.pdf",
+        "size": 84193,
+        "sha256": "ca7d6be97bfe36e353562dc142543add9c68da09ddf82ef1fe25ee4dbc14d5f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zs8-db-sensor-rev-3b-f04ccd/Quanta_ZS8_DB_SENSOR_Rev_3B.pdf",
+        "asset_id": 917118407
+      }
+    },
     {
       "id": "quanta-zs8-db-led-rev-3a-a0e229",
       "title": "Quanta ZS8 DB LED Rev 3A",
