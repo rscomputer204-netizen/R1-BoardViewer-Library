@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:34Z",
+  "updated": "2026-12-21T19:50:42Z",
   "models": [
+    {
+      "id": "hp-dv6-hpmh-40gab6300-d-amd-89466b",
+      "title": "HP DV6 HPMH-40GAB6300-D-(AMD)",
+      "description": "",
+      "added": "2026-12-21T19:50:38Z",
+      "updated": "2026-12-21T19:50:38Z",
+      "release_id": 491754713,
+      "tag": "m-hp-dv6-hpmh-40gab6300-d-amd-89466b",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6_HPMH-40GAB6300-D-_AMD.pdf",
+        "original_name": "HP DV6 HPMH-40GAB6300-D-(AMD).pdf",
+        "size": 1703163,
+        "sha256": "d180800924f4a4dc94f2a484e2770a3a00432e92f5171fd60adeece607fbad74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-hpmh-40gab6300-d-amd-89466b/HP_DV6_HPMH-40GAB6300-D-_AMD.pdf",
+        "asset_id": 917599526
+      }
+    },
     {
       "id": "hp-dv6-dv-hpmh-41-ab6200-e00g-11a39-2-48-15be15",
       "title": "HP DV6 DV HPMH-41-AB6200-E00G 11A39-2 48.4RH08.021",
