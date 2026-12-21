@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:18Z",
+  "updated": "2026-12-21T17:35:24Z",
   "models": [
+    {
+      "id": "acer-timelinex-4820t-3d7dac",
+      "title": "ACER_TimelineX_4820T",
+      "description": "",
+      "added": "2026-12-21T17:35:20Z",
+      "updated": "2026-12-21T17:35:20Z",
+      "release_id": 491592077,
+      "tag": "m-acer-timelinex-4820t-3d7dac",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TimelineX_4820T.pdf",
+        "original_name": "ACER_TimelineX_4820T.pdf",
+        "size": 826362,
+        "sha256": "5fa3ad4e22d4a7e09d065c6cdb56533a2881cff951c1a1331282a46a80aaa4f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-timelinex-4820t-3d7dac/ACER_TimelineX_4820T.pdf",
+        "asset_id": 917067150
+      }
+    },
     {
       "id": "acer-ferrari5000-19d647",
       "title": "acer_ferrari5000",
