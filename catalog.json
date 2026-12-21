@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:22Z",
+  "updated": "2026-12-21T19:55:28Z",
   "models": [
+    {
+      "id": "hp-probook-4310s-428a42",
+      "title": "HP_ProBook_4310S",
+      "description": "",
+      "added": "2026-12-21T19:55:26Z",
+      "updated": "2026-12-21T19:55:26Z",
+      "release_id": 491763016,
+      "tag": "m-hp-probook-4310s-428a42",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4310S.pdf",
+        "original_name": "HP_ProBook_4310S.pdf",
+        "size": 707527,
+        "sha256": "55447a958a17ebc6684737e951b1188de8742f970a969d0be6ea3ae0f9fb1856",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4310s-428a42/HP_ProBook_4310S.pdf",
+        "asset_id": 917617125
+      }
+    },
     {
       "id": "hp-evo620-d1f2c8",
       "title": "hp_evo620",
