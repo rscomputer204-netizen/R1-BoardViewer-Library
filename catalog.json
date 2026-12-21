@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:25:31Z",
+  "updated": "2026-12-21T20:25:38Z",
   "models": [
+    {
+      "id": "ms7131v10a1-937403",
+      "title": "ms7131v10a1",
+      "description": "",
+      "added": "2026-12-21T20:25:35Z",
+      "updated": "2026-12-21T20:25:35Z",
+      "release_id": 491810773,
+      "tag": "m-ms7131v10a1-937403",
+      "board": null,
+      "pdf": {
+        "name": "ms7131v10a1.pdf",
+        "original_name": "ms7131v10a1.pdf",
+        "size": 811220,
+        "sha256": "a686402c85564461c624627b7f3965500862d97ad7be96819dc1cb628002c0ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7131v10a1-937403/ms7131v10a1.pdf",
+        "asset_id": 917729560
+      }
+    },
     {
       "id": "ms7131v10a-8c30ed",
       "title": "ms7131v10a",
