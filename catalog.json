@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:50Z",
+  "updated": "2026-12-21T17:30:57Z",
   "models": [
+    {
+      "id": "acer-as6530-zk3-d81f1d",
+      "title": "ACER_AS6530 ZK3",
+      "description": "",
+      "added": "2026-12-21T17:30:53Z",
+      "updated": "2026-12-21T17:30:53Z",
+      "release_id": 491586089,
+      "tag": "m-acer-as6530-zk3-d81f1d",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS6530_ZK3.pdf",
+        "original_name": "ACER_AS6530  ZK3.pdf",
+        "size": 1858001,
+        "sha256": "0533b974fb0e880e0aaadf5bd651182ddbbc1546068cb4a33a3caeca73c3407a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as6530-zk3-d81f1d/ACER_AS6530_ZK3.pdf",
+        "asset_id": 917047905
+      }
+    },
     {
       "id": "acer-as5670-47f208",
       "title": "ACER_AS5670",
