@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:47Z",
+  "updated": "2026-12-21T17:47:55Z",
   "models": [
+    {
+      "id": "quanta-zs8-db-el-rev-3a-f6f10a",
+      "title": "Quanta ZS8 DB EL Rev 3A",
+      "description": "",
+      "added": "2026-12-21T17:47:51Z",
+      "updated": "2026-12-21T17:47:51Z",
+      "release_id": 491607843,
+      "tag": "m-quanta-zs8-db-el-rev-3a-f6f10a",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZS8_DB_EL_Rev_3A.pdf",
+        "original_name": "Quanta ZS8 DB EL Rev 3A.pdf",
+        "size": 97820,
+        "sha256": "674b796c72084427e6aece7ab5356402c3bbc70ade774180e3afd51137d80668",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zs8-db-el-rev-3a-f6f10a/Quanta_ZS8_DB_EL_Rev_3A.pdf",
+        "asset_id": 917117510
+      }
+    },
     {
       "id": "quanta-zrv-zrva-da0zrvmb6d0-rev-1a-acer-727869",
       "title": "QUANTA ZRV ZRVA DA0ZRVMB6D0 REV 1A (ACER ASPIRE E5-532G)",
