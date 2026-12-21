@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:19Z",
+  "updated": "2026-12-21T20:19:27Z",
   "models": [
+    {
+      "id": "ms-7080v0a-1ab409",
+      "title": "ms-7080v0a",
+      "description": "",
+      "added": "2026-12-21T20:19:23Z",
+      "updated": "2026-12-21T20:19:23Z",
+      "release_id": 491802572,
+      "tag": "m-ms-7080v0a-1ab409",
+      "board": null,
+      "pdf": {
+        "name": "ms-7080v0a.pdf",
+        "original_name": "ms-7080v0a.pdf",
+        "size": 764315,
+        "sha256": "971fae5d3c1cd9a7684d63307630876e966d1038c2072378807a5598d75f6e29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7080v0a-1ab409/ms-7080v0a.pdf",
+        "asset_id": 917706877
+      }
+    },
     {
       "id": "ms7078-10a-e7a9c1",
       "title": "MS7078-10A",
