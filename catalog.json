@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:55Z",
+  "updated": "2026-12-21T17:43:02Z",
   "models": [
+    {
+      "id": "pegatron-p3hcj-rev-2-0-acer-aspire-r7-37-fdc921",
+      "title": "PEGATRON P3HCJ REV. 2.0 ACER ASPIRE R7-372T",
+      "description": "",
+      "added": "2026-12-21T17:42:58Z",
+      "updated": "2026-12-21T17:42:58Z",
+      "release_id": 491602007,
+      "tag": "m-pegatron-p3hcj-rev-2-0-acer-aspire-r7-37-fdc921",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_P3HCJ_REV._2.0_ACER_ASPIRE_R7-372T.pdf",
+        "original_name": "PEGATRON P3HCJ REV. 2.0 ACER ASPIRE R7-372T.pdf",
+        "size": 2127461,
+        "sha256": "e570c04177ff79b67a0ef62b69f5c5f614ddeb80f8344a70becf5f4e9cfe5686",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-p3hcj-rev-2-0-acer-aspire-r7-37-fdc921/PEGATRON_P3HCJ_REV._2.0_ACER_ASPIRE_R7-372T.pdf",
+        "asset_id": 917098258
+      }
+    },
     {
       "id": "pegatron-le5eb-p2-extensa-rev-2-0-acer-t-65e5fd",
       "title": "PEGATRON LE5EB P2 EXTENSA REV. 2.0 ACER TRAVELMATE TMP214-51",
