@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:46Z",
+  "updated": "2026-12-21T17:37:52Z",
   "models": [
+    {
+      "id": "c5v01-ls-e892p-r1a-lid-170216-csd-f9bfe6",
+      "title": "C5V01 ls_e892p r1a_lid_170216_CSD",
+      "description": "",
+      "added": "2026-12-21T17:37:49Z",
+      "updated": "2026-12-21T17:37:49Z",
+      "release_id": 491595431,
+      "tag": "m-c5v01-ls-e892p-r1a-lid-170216-csd-f9bfe6",
+      "board": null,
+      "pdf": {
+        "name": "C5V01_ls_e892p_r1a_lid_170216_CSD.pdf",
+        "original_name": "C5V01 ls_e892p r1a_lid_170216_CSD.pdf",
+        "size": 36259,
+        "sha256": "91cae6f6e407e2f42541e1697dbee7456c76b15f01fce383258119e689701f77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5v01-ls-e892p-r1a-lid-170216-csd-f9bfe6/C5V01_ls_e892p_r1a_lid_170216_CSD.pdf",
+        "asset_id": 917077121
+      }
+    },
     {
       "id": "c5v01-la-e891p-r1a-20170612a-csd-097fdd",
       "title": "C5V01 la-e891p r1a_20170612a_CSD",
