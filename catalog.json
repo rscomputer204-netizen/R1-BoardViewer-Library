@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:25Z",
+  "updated": "2026-12-21T17:16:30Z",
   "models": [
+    {
+      "id": "acer-acernote-370p-sc-sg-ii-fe558e",
+      "title": "Acer AcerNote 370P - SC SG II",
+      "description": "",
+      "added": "2026-12-21T17:16:27Z",
+      "updated": "2026-12-21T17:16:27Z",
+      "release_id": 491567349,
+      "tag": "m-acer-acernote-370p-sc-sg-ii-fe558e",
+      "board": null,
+      "pdf": {
+        "name": "Acer_AcerNote_370P_-_SC_SG_II.pdf",
+        "original_name": "Acer AcerNote 370P - SC SG II.pdf",
+        "size": 3203171,
+        "sha256": "81ea8bbdfb96398a15fcf7c02c60fa45b2eb23df3bdf59391cca54e3537a3245",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-acernote-370p-sc-sg-ii-fe558e/Acer_AcerNote_370P_-_SC_SG_II.pdf",
+        "asset_id": 916985720
+      }
+    },
     {
       "id": "acer-9520-6500-e9cc35",
       "title": "ACER 9520-6500",
