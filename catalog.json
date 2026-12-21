@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:15Z",
+  "updated": "2026-12-21T17:29:21Z",
   "models": [
+    {
+      "id": "acer-travelmate-6230-6231-6290-6291-6292-1df696",
+      "title": "Acer TravelMate 6230-6231-6290-6291-6292",
+      "description": "",
+      "added": "2026-12-21T17:29:18Z",
+      "updated": "2026-12-21T17:29:18Z",
+      "release_id": 491583801,
+      "tag": "m-acer-travelmate-6230-6231-6290-6291-6292-1df696",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_6230-6231-6290-6291-6292.pdf",
+        "original_name": "Acer TravelMate 6230-6231-6290-6291-6292.pdf",
+        "size": 816092,
+        "sha256": "5987a756e9285f265323560e0f6b97e22b8ef71febd1f909ad344e99573660c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-6230-6231-6290-6291-6292-1df696/Acer_TravelMate_6230-6231-6290-6291-6292.pdf",
+        "asset_id": 917041202
+      }
+    },
     {
       "id": "acer-travelmate-5744-bic50-ba52-cp-0779fa",
       "title": "ACER TRAVELMATE 5744 BIC50 BA52 CP",
