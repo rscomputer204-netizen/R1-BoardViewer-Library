@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:10:15Z",
+  "updated": "2026-12-21T20:10:22Z",
   "models": [
+    {
+      "id": "ms-6715-0b-1002-d408d6",
+      "title": "ms-6715_0B-1002",
+      "description": "",
+      "added": "2026-12-21T20:10:19Z",
+      "updated": "2026-12-21T20:10:19Z",
+      "release_id": 491785673,
+      "tag": "m-ms-6715-0b-1002-d408d6",
+      "board": null,
+      "pdf": {
+        "name": "ms-6715_0B-1002.pdf",
+        "original_name": "ms-6715_0B-1002.pdf",
+        "size": 887131,
+        "sha256": "fee554ed9f466eb97c362582c00c7c5b7aa1284702f464eaf101c2a84da1c7b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6715-0b-1002-d408d6/ms-6715_0B-1002.pdf",
+        "asset_id": 917673265
+      }
+    },
     {
       "id": "ms-6715-0a-0925-d7fbbd",
       "title": "MS-6715_0A-0925",
