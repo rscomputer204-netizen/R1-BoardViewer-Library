@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:06Z",
+  "updated": "2026-12-21T18:55:13Z",
   "models": [
+    {
+      "id": "asrock-b75m-dgs-r2-0-b9158b",
+      "title": "ASRock B75M-DGS r2.0",
+      "description": "",
+      "added": "2026-12-21T18:55:09Z",
+      "updated": "2026-12-21T18:55:09Z",
+      "release_id": 491687792,
+      "tag": "m-asrock-b75m-dgs-r2-0-b9158b",
+      "board": null,
+      "pdf": {
+        "name": "ASRock_B75M-DGS_r2.0.pdf",
+        "original_name": "ASRock B75M-DGS r2.0.pdf",
+        "size": 1182168,
+        "sha256": "8fe952830d20744b7a839a9c574e4186d0443a175d3e6dad143a426e1ced189f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b75m-dgs-r2-0-b9158b/ASRock_B75M-DGS_r2.0.pdf",
+        "asset_id": 917387383
+      }
+    },
     {
       "id": "asrock-b75-pro3-r1-02-70-mxglv0-a14-boar-e8a057",
       "title": "ASROCK B75 PRO3 R1.02 70-MXGLV0-A14 (BOARDVIEW)",
