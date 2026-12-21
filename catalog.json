@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:11:35Z",
+  "updated": "2026-12-21T19:11:41Z",
   "models": [
+    {
+      "id": "asrock-fm2a68m-dg3-rev-1-03-70-mxgwq3-b1-77f742",
+      "title": "ASROCK_FM2A68M-DG3+_Rev_1.03_70-MXGWQ3-B11_",
+      "description": "",
+      "added": "2026-12-21T19:11:39Z",
+      "updated": "2026-12-21T19:11:39Z",
+      "release_id": 491707376,
+      "tag": "m-asrock-fm2a68m-dg3-rev-1-03-70-mxgwq3-b1-77f742",
+      "board": {
+        "name": "ASROCK_FM2A68M-DG3_Rev_1.03_70-MXGWQ3-B11.fz",
+        "original_name": "ASROCK_FM2A68M-DG3+_Rev_1.03_70-MXGWQ3-B11_.fz",
+        "size": 292783,
+        "sha256": "3711c05fad4ed7ba6d13cc858499238e4b639f1ec6089d4ed3f3a965627e2390",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a68m-dg3-rev-1-03-70-mxgwq3-b1-77f742/ASROCK_FM2A68M-DG3_Rev_1.03_70-MXGWQ3-B11.fz",
+        "asset_id": 917452538
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a58m-vg3-rev-r1-01-79be75",
       "title": "ASRock_FM2A58M-VG3+_REV_R1.01",
