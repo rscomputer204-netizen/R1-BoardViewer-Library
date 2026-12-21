@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:34Z",
+  "updated": "2026-12-21T17:46:42Z",
   "models": [
+    {
+      "id": "quanta-zqm-acer-e5-411-3a8d45",
+      "title": "QUANTA ZQM (ACER-E5-411)",
+      "description": "",
+      "added": "2026-12-21T17:46:37Z",
+      "updated": "2026-12-21T17:46:37Z",
+      "release_id": 491606182,
+      "tag": "m-quanta-zqm-acer-e5-411-3a8d45",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQM_ACER-E5-411.pdf",
+        "original_name": "QUANTA ZQM (ACER-E5-411).pdf",
+        "size": 2203471,
+        "sha256": "f25a7b2366ab4b49388dbc7a9117734a499e898d498d9551d607fd3898bf9f94",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqm-acer-e5-411-3a8d45/QUANTA_ZQM_ACER-E5-411.pdf",
+        "asset_id": 917112339
+      }
+    },
     {
       "id": "quanta-zqh-ac8ffb",
       "title": "QUANTA ZQH",
