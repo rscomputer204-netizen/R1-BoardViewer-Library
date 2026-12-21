@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:20Z",
+  "updated": "2026-12-21T17:22:25Z",
   "models": [
+    {
+      "id": "acer-aspire-one-522-ao522-compal-la-7072-217462",
+      "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - LED REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:22:22Z",
+      "updated": "2026-12-21T17:22:22Z",
+      "release_id": 491574567,
+      "tag": "m-acer-aspire-one-522-ao522-compal-la-7072-217462",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_LED_REV_1.0.pdf",
+        "original_name": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - LED REV 1.0.pdf",
+        "size": 26966,
+        "sha256": "94cfd69b084e1006c017c91a8fde0ff676db6622169fb75dd257dc34b076e98e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-522-ao522-compal-la-7072-217462/Acer_Aspire_One_522_AO522_-_COMPAL_LA-7072P_-_LED_REV_1.0.pdf",
+        "asset_id": 917011560
+      }
+    },
     {
       "id": "acer-aspire-es1-520es1-521es1-522-b5w1e-56364b",
       "title": "ACER ASPIRE ES1-520ES1-521ES1-522 B5W1E LA-D121P R10",
