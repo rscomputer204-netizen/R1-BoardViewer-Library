@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:07Z",
+  "updated": "2026-12-21T17:39:15Z",
   "models": [
+    {
+      "id": "compal-la-e911p-acer-a715-71-bc57fc",
+      "title": "COMPAL LA-E911P ACER A715-71",
+      "description": "",
+      "added": "2026-12-21T17:39:11Z",
+      "updated": "2026-12-21T17:39:11Z",
+      "release_id": 491597233,
+      "tag": "m-compal-la-e911p-acer-a715-71-bc57fc",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-E911P_ACER_A715-71.pdf",
+        "original_name": "COMPAL LA-E911P ACER A715-71.pdf",
+        "size": 4325355,
+        "sha256": "854e1d74e7b834f26c2b30a5c1c7c5b02db07f9216c5af3a0db19ed2119e62a0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-e911p-acer-a715-71-bc57fc/COMPAL_LA-E911P_ACER_A715-71.pdf",
+        "asset_id": 917082491
+      }
+    },
     {
       "id": "compal-la-e361p-rev1-0-acer-aspire-vx5-5-14218e",
       "title": "COMPAL LA-E361P REV1.0 ACER ASPIRE VX5-591G",
