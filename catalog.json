@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:59Z",
+  "updated": "2026-12-21T18:56:05Z",
   "models": [
+    {
+      "id": "asrock-b250m-pro-4-70-mxb3c0-c01-rev-1-0-476fac",
+      "title": "ASROCK B250M PRO 4 70-MXB3C0-C01 REV 1.04 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:56:02Z",
+      "updated": "2026-12-21T18:56:02Z",
+      "release_id": 491689023,
+      "tag": "m-asrock-b250m-pro-4-70-mxb3c0-c01-rev-1-0-476fac",
+      "board": {
+        "name": "ASROCK_B250M_PRO_4_70-MXB3C0-C01_REV_1.04_BOARDVIEW.fz",
+        "original_name": "ASROCK B250M PRO 4 70-MXB3C0-C01 REV 1.04 (BOARDVIEW).FZ",
+        "size": 460059,
+        "sha256": "00637544f1322c106e8db822a17fa7cf559d2bf807728a90cba454f39ad563e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b250m-pro-4-70-mxb3c0-c01-rev-1-0-476fac/ASROCK_B250M_PRO_4_70-MXB3C0-C01_REV_1.04_BOARDVIEW.fz",
+        "asset_id": 917390861
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b150m-pro4v-rev-1-02-70-mxb2w0-a0-e8addb",
       "title": "ASRock B150M Pro4V Rev 1.02 70-MXB2W0-A02",
