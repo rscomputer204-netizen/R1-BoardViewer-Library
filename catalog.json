@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:47Z",
+  "updated": "2026-12-21T19:01:54Z",
   "models": [
+    {
+      "id": "asrock-p67-professional-70-mxgh20-a02-re-c21e3d",
+      "title": "ASROCK P67 PROFESSIONAL 70-MXGH20-A02 REV 1.02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:01:51Z",
+      "updated": "2026-12-21T19:01:51Z",
+      "release_id": 491695902,
+      "tag": "m-asrock-p67-professional-70-mxgh20-a02-re-c21e3d",
+      "board": {
+        "name": "ASROCK_P67_PROFESSIONAL_70-MXGH20-A02_REV_1.02_BOARDVIEW.fz",
+        "original_name": "ASROCK P67 PROFESSIONAL 70-MXGH20-A02 REV 1.02 (BOARDVIEW).fz",
+        "size": 554836,
+        "sha256": "bba75d17159c40392bf70b4478c4b7629914342cac9e1268e32303a31226bc2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-p67-professional-70-mxgh20-a02-re-c21e3d/ASROCK_P67_PROFESSIONAL_70-MXGH20-A02_REV_1.02_BOARDVIEW.fz",
+        "asset_id": 917413680
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n3150-itx-rev-1-01-70-mxgz10-a01-9c0496",
       "title": "ASRock N3150-ITX Rev 1.01 (70-MXGZ10-A01) BoardView",
