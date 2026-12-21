@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:52:30Z",
+  "updated": "2026-12-21T19:52:37Z",
   "models": [
+    {
+      "id": "hp-probook-6550b-991988",
+      "title": "HP ProBook 6550b",
+      "description": "",
+      "added": "2026-12-21T19:52:33Z",
+      "updated": "2026-12-21T19:52:33Z",
+      "release_id": 491758090,
+      "tag": "m-hp-probook-6550b-991988",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_6550b.pdf",
+        "original_name": "HP ProBook 6550b.pdf",
+        "size": 920151,
+        "sha256": "8a6a09313ac79b5d20c078df3ac9acc9bfe4fb581197b586bc4a486cd97bfcba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-6550b-991988/HP_ProBook_6550b.pdf",
+        "asset_id": 917606612
+      }
+    },
     {
       "id": "hp-probook-5320-compal-la-6161p-laptop-s-a772ee",
       "title": "HP Probook 5320 (Compal LA-6161P) Laptop Schematics",
