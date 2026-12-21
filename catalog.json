@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:15:22Z",
+  "updated": "2026-12-21T20:15:31Z",
   "models": [
+    {
+      "id": "ms7010v100-cea753",
+      "title": "ms7010v100",
+      "description": "",
+      "added": "2026-12-21T20:15:26Z",
+      "updated": "2026-12-21T20:15:26Z",
+      "release_id": 491795741,
+      "tag": "m-ms7010v100-cea753",
+      "board": null,
+      "pdf": {
+        "name": "ms7010v100.pdf",
+        "original_name": "ms7010v100.pdf",
+        "size": 726433,
+        "sha256": "01adeb8816af9ebde2e895418cbb0e9455ae94475cdc8e0bcfc53f03d448b40e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7010v100-cea753/ms7010v100.pdf",
+        "asset_id": 917692274
+      }
+    },
     {
       "id": "ms7005-200-0216-d66b61",
       "title": "MS7005-200_0216",
