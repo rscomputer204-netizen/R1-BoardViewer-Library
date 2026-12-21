@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:53:48Z",
+  "updated": "2026-12-21T18:53:54Z",
   "models": [
+    {
+      "id": "asrock-z97-extreme6-rev-1-02-70-mxgte3-a-948aa0",
+      "title": "ASRock Z97 Extreme6 Rev 1.02 70-MXGTE3-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:53:51Z",
+      "updated": "2026-12-21T18:53:51Z",
+      "release_id": 491686242,
+      "tag": "m-asrock-z97-extreme6-rev-1-02-70-mxgte3-a-948aa0",
+      "board": {
+        "name": "ASRock_Z97_Extreme6_Rev_1.02_70-MXGTE3-A01_BoardView.fz",
+        "original_name": "ASRock  Z97 Extreme6 Rev 1.02 70-MXGTE3-A01 BoardView.fz",
+        "size": 537679,
+        "sha256": "237bf2a93be1c2ba0da667a08fee8024cffd3aa4598288b91570a10a323f1255",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-extreme6-rev-1-02-70-mxgte3-a-948aa0/ASRock_Z97_Extreme6_Rev_1.02_70-MXGTE3-A01_BoardView.fz",
+        "asset_id": 917382452
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-extreme6-rev-1-02-70-mxgte0-a-87a138",
       "title": "ASRock Z97 Extreme6 Rev 1.02 70-MXGTE0-A02 BoardView",
