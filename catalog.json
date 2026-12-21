@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:14Z",
+  "updated": "2026-12-21T17:46:22Z",
   "models": [
+    {
+      "id": "quanta-zqf-da0zqfmb6f0-rev-3a-acer-aspir-a98492",
+      "title": "QUANTA ZQF DA0ZQFMB6F0 REV 3A (ACER ASPIRE ES1-432)",
+      "description": "",
+      "added": "2026-12-21T17:46:18Z",
+      "updated": "2026-12-21T17:46:18Z",
+      "release_id": 491605862,
+      "tag": "m-quanta-zqf-da0zqfmb6f0-rev-3a-acer-aspir-a98492",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQF_DA0ZQFMB6F0_REV_3A_ACER_ASPIRE_ES1-432.pdf",
+        "original_name": "QUANTA ZQF DA0ZQFMB6F0 REV 3A (ACER ASPIRE ES1-432).pdf",
+        "size": 869835,
+        "sha256": "8051db59a9242bb17a574e1112ee57210d77c875860ea1701916a549d2c870d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqf-da0zqfmb6f0-rev-3a-acer-aspir-a98492/QUANTA_ZQF_DA0ZQFMB6F0_REV_3A_ACER_ASPIRE_ES1-432.pdf",
+        "asset_id": 917111293
+      }
+    },
     {
       "id": "quanta-zq0-da0zq0mb6e0-rev-3a-acer-aspir-3a4fa2",
       "title": "QUANTA ZQ0 DA0ZQ0MB6E0 REV 3A (ACER ASPIRE E5-471G V3-472P)",
