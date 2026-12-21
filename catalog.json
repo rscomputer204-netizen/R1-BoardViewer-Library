@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:19Z",
+  "updated": "2026-12-21T19:10:25Z",
   "models": [
+    {
+      "id": "asrock-b150-pro4-d3-rev-1-02-boardview-41b59c",
+      "title": "ASRock_B150_PRO4_D3_Rev_1.02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:10:22Z",
+      "updated": "2026-12-21T19:10:22Z",
+      "release_id": 491705871,
+      "tag": "m-asrock-b150-pro4-d3-rev-1-02-boardview-41b59c",
+      "board": {
+        "name": "ASRock_B150_PRO4_D3_Rev_1.02_BoardView.fz",
+        "original_name": "ASRock_B150_PRO4_D3_Rev_1.02_BoardView.fz",
+        "size": 371885,
+        "sha256": "fe86bdeca305ee54fca2c4c30a458b35d5991bae49c6d7745d6813df7ef2e06e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b150-pro4-d3-rev-1-02-boardview-41b59c/ASRock_B150_PRO4_D3_Rev_1.02_BoardView.fz",
+        "asset_id": 917447312
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b85m-itx-rev-1-03-boardview-e6aa0b",
       "title": "ASRock_B85M-ITX_Rev_1.03_BoardView",
