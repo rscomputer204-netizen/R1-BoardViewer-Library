@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:45Z",
+  "updated": "2026-12-21T17:30:50Z",
   "models": [
+    {
+      "id": "acer-as5670-47f208",
+      "title": "ACER_AS5670",
+      "description": "",
+      "added": "2026-12-21T17:30:47Z",
+      "updated": "2026-12-21T17:30:47Z",
+      "release_id": 491585976,
+      "tag": "m-acer-as5670-47f208",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS5670.pdf",
+        "original_name": "ACER_AS5670.pdf",
+        "size": 1930984,
+        "sha256": "2fd322cd47a36641ae1a0c615c13681c833ebd1a33c2b481cff94f599b6ad355",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as5670-47f208/ACER_AS5670.pdf",
+        "asset_id": 917047497
+      }
+    },
     {
       "id": "acer-as5510-e8e130",
       "title": "ACER_AS5510",
