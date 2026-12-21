@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:45Z",
+  "updated": "2026-12-21T17:45:51Z",
   "models": [
+    {
+      "id": "quanta-zp1-led-board-rev-3d-5374cc",
+      "title": "QUANTA ZP1 - LED BOARD - REV 3D",
+      "description": "",
+      "added": "2026-12-21T17:45:48Z",
+      "updated": "2026-12-21T17:45:48Z",
+      "release_id": 491605243,
+      "tag": "m-quanta-zp1-led-board-rev-3d-5374cc",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZP1_-_LED_BOARD_-_REV_3D.pdf",
+        "original_name": "QUANTA ZP1 - LED BOARD - REV 3D.pdf",
+        "size": 28393,
+        "sha256": "ef78aa17b42a156b6e88b42b0eab049077a47a8c0797fe3443f5e4e90a1c3da3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zp1-led-board-rev-3d-5374cc/QUANTA_ZP1_-_LED_BOARD_-_REV_3D.pdf",
+        "asset_id": 917109364
+      }
+    },
     {
       "id": "quanta-zp1-card-reader-rev-3a-8678a7",
       "title": "QUANTA ZP1 - CARD READER - REV 3A",
