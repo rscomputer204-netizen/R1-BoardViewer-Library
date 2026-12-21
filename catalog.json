@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:50Z",
+  "updated": "2026-12-21T17:42:55Z",
   "models": [
+    {
+      "id": "pegatron-le5eb-p2-extensa-rev-2-0-acer-t-65e5fd",
+      "title": "PEGATRON LE5EB P2 EXTENSA REV. 2.0 ACER TRAVELMATE TMP214-51",
+      "description": "",
+      "added": "2026-12-21T17:42:52Z",
+      "updated": "2026-12-21T17:42:52Z",
+      "release_id": 491601886,
+      "tag": "m-pegatron-le5eb-p2-extensa-rev-2-0-acer-t-65e5fd",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_LE5EB_P2_EXTENSA_REV._2.0_ACER_TRAVELMATE_TMP214-51.pdf",
+        "original_name": "PEGATRON LE5EB P2 EXTENSA REV. 2.0 ACER TRAVELMATE TMP214-51.pdf",
+        "size": 3314260,
+        "sha256": "7126ef81dc60400eaa07874097fcefae93b042c9b392cb2414fd83d0b5186834",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-le5eb-p2-extensa-rev-2-0-acer-t-65e5fd/PEGATRON_LE5EB_P2_EXTENSA_REV._2.0_ACER_TRAVELMATE_TMP214-51.pdf",
+        "asset_id": 917097822
+      }
+    },
     {
       "id": "pegatron-ipisb-vr-rev-1-01-acer-aspire-m-05d26a",
       "title": "PEGATRON IPISB-VR REV. 1.01 ACER ASPIRE M3970 AIO",
