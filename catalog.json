@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:06Z",
+  "updated": "2026-12-21T17:23:12Z",
   "models": [
+    {
+      "id": "acer-aspire-one-ao756-q1vzc-la-8941pr10-b03297",
+      "title": "Acer Aspire One AO756 Q1VZC_LA-8941PR10",
+      "description": "",
+      "added": "2026-12-21T17:23:08Z",
+      "updated": "2026-12-21T17:23:08Z",
+      "release_id": 491575564,
+      "tag": "m-acer-aspire-one-ao756-q1vzc-la-8941pr10-b03297",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_AO756_Q1VZC_LA-8941PR10.pdf",
+        "original_name": "Acer Aspire One AO756 Q1VZC_LA-8941PR10.pdf",
+        "size": 2058985,
+        "sha256": "b4216ce003dc3830cbaf6a20adc5c3730a816f4649d8ecae6c6e83c7a28eb55d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-ao756-q1vzc-la-8941pr10-b03297/Acer_Aspire_One_AO756_Q1VZC_LA-8941PR10.pdf",
+        "asset_id": 917015273
+      }
+    },
     {
       "id": "acer-aspire-one-ao751h-quanta-za3-rev-1a-e48694",
       "title": "Acer Aspire One AO751H - QUANTA ZA3 - REV 1A",
