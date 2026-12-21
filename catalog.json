@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:52Z",
+  "updated": "2026-12-21T17:41:58Z",
   "models": [
+    {
+      "id": "msi-ms-7399-ver-1-1-rev-0a-acer-aspire-1-aed544",
+      "title": "MSI MS-7399 VER 1.1 REV. 0A (ACER ASPIRE 1394 M5640 M3640)",
+      "description": "",
+      "added": "2026-12-21T17:41:55Z",
+      "updated": "2026-12-21T17:41:55Z",
+      "release_id": 491600751,
+      "tag": "m-msi-ms-7399-ver-1-1-rev-0a-acer-aspire-1-aed544",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7399_VER_1.1_REV._0A_ACER_ASPIRE_1394_M5640_M3640.pdf",
+        "original_name": "MSI MS-7399 VER 1.1 REV. 0A (ACER ASPIRE 1394 M5640 M3640).pdf",
+        "size": 1059205,
+        "sha256": "647d50c1ee5bbef6d46cd2a85169b9b3065de28f23e16bf909a374781ef8f855",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7399-ver-1-1-rev-0a-acer-aspire-1-aed544/MSI_MS-7399_VER_1.1_REV._0A_ACER_ASPIRE_1394_M5640_M3640.pdf",
+        "asset_id": 917093442
+      }
+    },
     {
       "id": "msi-ms-7399-ver-1-0-rev-0a-acer-aspire-1-b750d5",
       "title": "MSI MS-7399 VER 1.0 REV. 0A (ACER ASPIRE 1394 M5640 M3640)",
