@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:51Z",
+  "updated": "2026-12-21T17:35:56Z",
   "models": [
+    {
+      "id": "acer-travelmate-3300-wistron-myna-ii-rev-3b7881",
+      "title": "acer_travelmate_3300_wistron_myna_ii_rev_sb_sch",
+      "description": "",
+      "added": "2026-12-21T17:35:54Z",
+      "updated": "2026-12-21T17:35:54Z",
+      "release_id": 491592765,
+      "tag": "m-acer-travelmate-3300-wistron-myna-ii-rev-3b7881",
+      "board": null,
+      "pdf": {
+        "name": "acer_travelmate_3300_wistron_myna_ii_rev_sb_sch.pdf",
+        "original_name": "acer_travelmate_3300_wistron_myna_ii_rev_sb_sch.pdf",
+        "size": 742163,
+        "sha256": "ff8094969cddff48b303b3974454ee6df9d9f22d26cf9046f2089de15fd61d75",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-3300-wistron-myna-ii-rev-3b7881/acer_travelmate_3300_wistron_myna_ii_rev_sb_sch.pdf",
+        "asset_id": 917069661
+      }
+    },
     {
       "id": "acer-travelmate-3000-quanta-zh1-c16323",
       "title": "Acer_Travelmate_3000_QUANTA_ZH1",
