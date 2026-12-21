@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:49Z",
+  "updated": "2026-12-21T19:46:55Z",
   "models": [
+    {
+      "id": "hp-15-ay-series-bdl50-la-d702p-ffcf10",
+      "title": "HP 15-AY SERIES BDL50 LA-D702P",
+      "description": "",
+      "added": "2026-12-21T19:46:52Z",
+      "updated": "2026-12-21T19:46:52Z",
+      "release_id": 491748367,
+      "tag": "m-hp-15-ay-series-bdl50-la-d702p-ffcf10",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-AY_SERIES_BDL50_LA-D702P.pdf",
+        "original_name": "HP 15-AY SERIES BDL50 LA-D702P.pdf",
+        "size": 1503720,
+        "sha256": "772e7fd65643873fb40b3e582ef50f25744a08d9169a258f017951d31fe527ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ay-series-bdl50-la-d702p-ffcf10/HP_15-AY_SERIES_BDL50_LA-D702P.pdf",
+        "asset_id": 917584894
+      }
+    },
     {
       "id": "elitebook-8840p-8840w-03ec45",
       "title": "EliteBook 8840P_8840W",
