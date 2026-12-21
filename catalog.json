@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:23Z",
+  "updated": "2026-12-21T19:24:31Z",
   "models": [
+    {
+      "id": "asrock-sbc-210d-j1900-rev-1-06-70-pxg1u1-6a313a",
+      "title": "Asrock_SBC-210D_J1900_Rev_1.06_70-PXG1U1-B01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:24:27Z",
+      "updated": "2026-12-21T19:24:27Z",
+      "release_id": 491721592,
+      "tag": "m-asrock-sbc-210d-j1900-rev-1-06-70-pxg1u1-6a313a",
+      "board": {
+        "name": "Asrock_SBC-210D_J1900_Rev_1.06_70-PXG1U1-B01_BoardView.fz",
+        "original_name": "Asrock_SBC-210D_J1900_Rev_1.06_70-PXG1U1-B01_BoardView.fz",
+        "size": 291781,
+        "sha256": "b3335284fba053131bb596132629ab32bf0cad270783bc9dbb098420d2ba5ee8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-sbc-210d-j1900-rev-1-06-70-pxg1u1-6a313a/Asrock_SBC-210D_J1900_Rev_1.06_70-PXG1U1-B01_BoardView.fz",
+        "asset_id": 917499417
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-q2900m-rev-r1-02-70-mxgw74-a12-bo-1b6d32",
       "title": "Asrock_Q2900M_Rev_R1.02_70-MXGW74-A12_Boardview",
