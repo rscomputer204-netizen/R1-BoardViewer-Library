@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:55Z",
+  "updated": "2026-12-21T17:16:59Z",
   "models": [
+    {
+      "id": "acer-aspire-1620-1622lm-travelmate-2000-95a4d1",
+      "title": "Acer Aspire 1620-1622LM-TravelMate 2000-2100-2500-2600 (YUHINA2&3)",
+      "description": "",
+      "added": "2026-12-21T17:16:57Z",
+      "updated": "2026-12-21T17:16:57Z",
+      "release_id": 491567961,
+      "tag": "m-acer-aspire-1620-1622lm-travelmate-2000-95a4d1",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1620-1622LM-TravelMate_2000-2100-2500-2600_YUHINA2_3.pdf",
+        "original_name": "Acer Aspire 1620-1622LM-TravelMate 2000-2100-2500-2600 (YUHINA2&3).pdf",
+        "size": 1838100,
+        "sha256": "9c1d61a935462ce8430e167047314e057576f172225bb54133a68b5c0caf9830",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1620-1622lm-travelmate-2000-95a4d1/Acer_Aspire_1620-1622LM-TravelMate_2000-2100-2500-2600_YUHINA2_3.pdf",
+        "asset_id": 916988137
+      }
+    },
     {
       "id": "acer-aspire-1510-quanta-zp2-449eda",
       "title": "Acer Aspire 1510 - QUANTA ZP2",
