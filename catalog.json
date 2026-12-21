@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:02Z",
+  "updated": "2026-12-21T17:30:08Z",
   "models": [
+    {
+      "id": "acer-4262-66f11b",
+      "title": "acer_4262",
+      "description": "",
+      "added": "2026-12-21T17:30:05Z",
+      "updated": "2026-12-21T17:30:05Z",
+      "release_id": 491585063,
+      "tag": "m-acer-4262-66f11b",
+      "board": null,
+      "pdf": {
+        "name": "acer_4262.pdf",
+        "original_name": "acer_4262.pdf",
+        "size": 1406511,
+        "sha256": "67f03b0bf4bb9c53bfb132e016671f45635d8a6ae26198598e0d13d6b3b61041",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4262-66f11b/acer_4262.pdf",
+        "asset_id": 917044473
+      }
+    },
     {
       "id": "acer-travelmate-x349-m-pegatron-x3-rev-1-e48f46",
       "title": "ACER TRAVELMATE X349-M (PEGATRON X3 REV 1.0",
