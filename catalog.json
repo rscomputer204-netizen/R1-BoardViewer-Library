@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:42Z",
+  "updated": "2026-12-21T17:46:47Z",
   "models": [
+    {
+      "id": "quanta-zqr-da0zqrmb6c0-rev-1a-acer-aspir-454f0a",
+      "title": "QUANTA ZQR DA0ZQRMB6C0 REV. 1A (ACER ASPIRE 4349)",
+      "description": "",
+      "added": "2026-12-21T17:46:44Z",
+      "updated": "2026-12-21T17:46:44Z",
+      "release_id": 491606325,
+      "tag": "m-quanta-zqr-da0zqrmb6c0-rev-1a-acer-aspir-454f0a",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZQR_DA0ZQRMB6C0_REV._1A_ACER_ASPIRE_4349.pdf",
+        "original_name": "QUANTA ZQR DA0ZQRMB6C0 REV. 1A (ACER ASPIRE 4349).PDF",
+        "size": 805526,
+        "sha256": "c21b6430ef3640ba942eaf896e466353c0860b0764b0a8ffa6724587199a2359",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqr-da0zqrmb6c0-rev-1a-acer-aspir-454f0a/QUANTA_ZQR_DA0ZQRMB6C0_REV._1A_ACER_ASPIRE_4349.pdf",
+        "asset_id": 917112706
+      }
+    },
     {
       "id": "quanta-zqm-acer-e5-411-3a8d45",
       "title": "QUANTA ZQM (ACER-E5-411)",
