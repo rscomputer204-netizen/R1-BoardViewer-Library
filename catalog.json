@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:55Z",
+  "updated": "2026-12-21T17:37:02Z",
   "models": [
+    {
+      "id": "acer-aspire-4830tg-unlocked-f882ba",
+      "title": "Acer-Aspire-4830tg-unlocked",
+      "description": "",
+      "added": "2026-12-21T17:36:59Z",
+      "updated": "2026-12-21T17:36:59Z",
+      "release_id": 491594322,
+      "tag": "m-acer-aspire-4830tg-unlocked-f882ba",
+      "board": null,
+      "pdf": {
+        "name": "Acer-Aspire-4830tg-unlocked.pdf",
+        "original_name": "Acer-Aspire-4830tg-unlocked.pdf",
+        "size": 910949,
+        "sha256": "68fcf31ae35636a8d4f94cbb431a89f3136707a3fbe3aaec258d51028a8db484",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4830tg-unlocked-f882ba/Acer-Aspire-4830tg-unlocked.pdf",
+        "asset_id": 917073986
+      }
+    },
     {
       "id": "acer-aspire-3000-5000-67f5d1",
       "title": "ACER-ASPIRE_3000_5000",
