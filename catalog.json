@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:12:02Z",
+  "updated": "2026-12-21T20:12:11Z",
   "models": [
+    {
+      "id": "ms-6733-0c-ad38a9",
+      "title": "ms-6733_0c",
+      "description": "",
+      "added": "2026-12-21T20:12:06Z",
+      "updated": "2026-12-21T20:12:06Z",
+      "release_id": 491788113,
+      "tag": "m-ms-6733-0c-ad38a9",
+      "board": null,
+      "pdf": {
+        "name": "ms-6733_0c.pdf",
+        "original_name": "ms-6733_0c.pdf",
+        "size": 1161518,
+        "sha256": "d40379b47122b6de074bee5b5deec0bde2072038a981aa7e749d64209b2e6a9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6733-0c-ad38a9/ms-6733_0c.pdf",
+        "asset_id": 917679559
+      }
+    },
     {
       "id": "ms-6733-0a-d94209",
       "title": "ms-6733_0a",
