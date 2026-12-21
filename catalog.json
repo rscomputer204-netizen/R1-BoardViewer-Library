@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:22Z",
+  "updated": "2026-12-21T20:07:28Z",
   "models": [
+    {
+      "id": "ms-6589-20-22aug02-356f8e",
+      "title": "ms-6589_20_22aug02",
+      "description": "",
+      "added": "2026-12-21T20:07:25Z",
+      "updated": "2026-12-21T20:07:25Z",
+      "release_id": 491779868,
+      "tag": "m-ms-6589-20-22aug02-356f8e",
+      "board": null,
+      "pdf": {
+        "name": "ms-6589_20_22aug02.pdf",
+        "original_name": "ms-6589_20_22aug02.pdf",
+        "size": 824308,
+        "sha256": "a24d36791adce6044d534de63dbad383a7d09b5eae6cbe0f89aa90e36778311e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6589-20-22aug02-356f8e/ms-6589_20_22aug02.pdf",
+        "asset_id": 917662281
+      }
+    },
     {
       "id": "ms-6584-0a-644745",
       "title": "MS-6584_0A",
