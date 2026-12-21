@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:06:54Z",
+  "updated": "2026-12-21T19:07:00Z",
   "models": [
+    {
+      "id": "asrock-z170-gaming-k6-rev1-04-70-mxgyq0-204f3f",
+      "title": "ASROCK Z170 GAMING K6 Rev1.04(70-MXGYQ0-A13)",
+      "description": "",
+      "added": "2026-12-21T19:06:57Z",
+      "updated": "2026-12-21T19:06:57Z",
+      "release_id": 491701945,
+      "tag": "m-asrock-z170-gaming-k6-rev1-04-70-mxgyq0-204f3f",
+      "board": {
+        "name": "ASROCK_Z170_GAMING_K6_Rev1.04_70-MXGYQ0-A13.fz",
+        "original_name": "ASROCK Z170 GAMING K6 Rev1.04(70-MXGYQ0-A13).fz",
+        "size": 548237,
+        "sha256": "cce9981c6469212ff91bd02b6da1264b2f19430b555e7c62c25a3aa41629259f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-gaming-k6-rev1-04-70-mxgyq0-204f3f/ASROCK_Z170_GAMING_K6_Rev1.04_70-MXGYQ0-A13.fz",
+        "asset_id": 917433328
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-gaming-k6-rev1-04-70-mxgyq0-47aba6",
       "title": "ASROCK Z170 GAMING K6 Rev1.04(70-MXGYQ0-A02)",
