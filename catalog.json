@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:07:18Z",
+  "updated": "2026-12-21T19:07:25Z",
   "models": [
+    {
+      "id": "asrock-z170-gaming-k6-rev1-04-70-mxb040-4d342f",
+      "title": "ASROCK Z170 GAMING K6+ Rev1.04(70-MXB040-A12)",
+      "description": "",
+      "added": "2026-12-21T19:07:21Z",
+      "updated": "2026-12-21T19:07:21Z",
+      "release_id": 491702396,
+      "tag": "m-asrock-z170-gaming-k6-rev1-04-70-mxb040-4d342f",
+      "board": {
+        "name": "ASROCK_Z170_GAMING_K6_Rev1.04_70-MXB040-A12.fz",
+        "original_name": "ASROCK Z170 GAMING K6+ Rev1.04(70-MXB040-A12).fz",
+        "size": 548219,
+        "sha256": "25da282957a11a15ce4d0b9088c70cf9c5852ee972486e2a6642df4841ab922c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-gaming-k6-rev1-04-70-mxb040-4d342f/ASROCK_Z170_GAMING_K6_Rev1.04_70-MXB040-A12.fz",
+        "asset_id": 917434859
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-gaming-k6-rev1-04-70-mxb040-caa9be",
       "title": "ASROCK Z170 GAMING K6+ Rev1.04(70-MXB040-A02)",
