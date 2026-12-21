@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:01Z",
+  "updated": "2026-12-21T17:28:06Z",
   "models": [
+    {
+      "id": "acer-swift-1-sf114-31-oxford2-premp-buil-97315f",
+      "title": "ACER SWIFT 1 SF114-31 OXFORD2 PREMP BUILD 20160824-GERBER2",
+      "description": "",
+      "added": "2026-12-21T17:28:03Z",
+      "updated": "2026-12-21T17:28:03Z",
+      "release_id": 491582164,
+      "tag": "m-acer-swift-1-sf114-31-oxford2-premp-buil-97315f",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SWIFT_1_SF114-31_OXFORD2_PREMP_BUILD_20160824-GERBER2.pdf",
+        "original_name": "ACER SWIFT 1 SF114-31 OXFORD2 PREMP BUILD 20160824-GERBER2.pdf",
+        "size": 664702,
+        "sha256": "789ea2f546b586cebfe71ab489f95195b6b9a32f19429515c10810c744a91b94",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-1-sf114-31-oxford2-premp-buil-97315f/ACER_SWIFT_1_SF114-31_OXFORD2_PREMP_BUILD_20160824-GERBER2.pdf",
+        "asset_id": 917035870
+      }
+    },
     {
       "id": "acer-spin-5-woody-klb-16924-buzz-kbl-uma-853146",
       "title": "ACER SPIN 5 WOODY KLB 16924 BUZZ KBL UMA-2",
