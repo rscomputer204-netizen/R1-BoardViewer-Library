@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:36Z",
+  "updated": "2026-12-21T17:16:41Z",
   "models": [
+    {
+      "id": "acer-aspire-1310-quanta-et2t-rev-3c-a0e559",
+      "title": "Acer Aspire 1310 - QUANTA ET2T - REV 3C",
+      "description": "",
+      "added": "2026-12-21T17:16:38Z",
+      "updated": "2026-12-21T17:16:38Z",
+      "release_id": 491567581,
+      "tag": "m-acer-aspire-1310-quanta-et2t-rev-3c-a0e559",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1310_-_QUANTA_ET2T_-_REV_3C.pdf",
+        "original_name": "Acer Aspire 1310 - QUANTA ET2T - REV 3C.pdf",
+        "size": 729970,
+        "sha256": "31811db6a7512766b60082dc7746ccb694a6df6ab12cdd1c3ef680dcf05881b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1310-quanta-et2t-rev-3c-a0e559/Acer_Aspire_1310_-_QUANTA_ET2T_-_REV_3C.pdf",
+        "asset_id": 916986571
+      }
+    },
     {
       "id": "acer-acernote-970-sc-sg-b78acd",
       "title": "Acer AcerNote 970 - SC SG",
