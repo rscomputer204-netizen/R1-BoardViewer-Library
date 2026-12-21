@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:06:16Z",
+  "updated": "2026-12-21T19:06:22Z",
   "models": [
+    {
+      "id": "asrock-z170-extreme6-r1-04-70-mxb030-a12-54e35a",
+      "title": "ASROCK Z170 EXTREME6+ R1.04 (70-MXB030-A12)",
+      "description": "",
+      "added": "2026-12-21T19:06:19Z",
+      "updated": "2026-12-21T19:06:19Z",
+      "release_id": 491701250,
+      "tag": "m-asrock-z170-extreme6-r1-04-70-mxb030-a12-54e35a",
+      "board": {
+        "name": "ASROCK_Z170_EXTREME6_R1.04_70-MXB030-A12.fz",
+        "original_name": "ASROCK Z170 EXTREME6+ R1.04 (70-MXB030-A12).fz",
+        "size": 548038,
+        "sha256": "20321aad406d6bd80ab8e6698f7b21ffabb8425ec38c2601786e6716e3c46ecd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-extreme6-r1-04-70-mxb030-a12-54e35a/ASROCK_Z170_EXTREME6_R1.04_70-MXB030-A12.fz",
+        "asset_id": 917430988
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-extreme6-r1-04-70-mxgxq0-a12-2aaf18",
       "title": "ASROCK Z170 EXTREME6 R1.04(70-MXGXQ0-A12)",
