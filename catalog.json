@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:28Z",
+  "updated": "2026-12-21T17:33:35Z",
   "models": [
+    {
+      "id": "acer-aspire-5517-5532-compal-la-5481p-re-47c603",
+      "title": "Acer_Aspire_5517_5532_-_COMPAL_LA-5481P_-_REV_1.0Sec",
+      "description": "",
+      "added": "2026-12-21T17:33:32Z",
+      "updated": "2026-12-21T17:33:32Z",
+      "release_id": 491589697,
+      "tag": "m-acer-aspire-5517-5532-compal-la-5481p-re-47c603",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5517_5532_-_COMPAL_LA-5481P_-_REV_1.0Sec.pdf",
+        "original_name": "Acer_Aspire_5517_5532_-_COMPAL_LA-5481P_-_REV_1.0Sec.pdf",
+        "size": 698881,
+        "sha256": "d5b1e75452530e4d338530393582414863ca9caf4fa8315d2063091588a6069c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5517-5532-compal-la-5481p-re-47c603/Acer_Aspire_5517_5532_-_COMPAL_LA-5481P_-_REV_1.0Sec.pdf",
+        "asset_id": 917059786
+      }
+    },
     {
       "id": "acer-aspire-5500-compal-efl50-ls-2766p-0f46d9",
       "title": "ACER_aspire_5500_Compal_EFL50_LS-2766P",
