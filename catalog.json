@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:41Z",
+  "updated": "2026-12-21T17:16:46Z",
   "models": [
+    {
+      "id": "acer-aspire-1410-zh7-f6d1c1",
+      "title": "Acer Aspire 1410 (ZH7)",
+      "description": "",
+      "added": "2026-12-21T17:16:43Z",
+      "updated": "2026-12-21T17:16:43Z",
+      "release_id": 491567688,
+      "tag": "m-acer-aspire-1410-zh7-f6d1c1",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1410_ZH7.pdf",
+        "original_name": "Acer Aspire 1410 (ZH7).PDF",
+        "size": 1138279,
+        "sha256": "c8a27571f29f4d0a6db7daa43d525e4a6f2bb19c01d2b2df7b2d33a33a3f4a50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1410-zh7-f6d1c1/Acer_Aspire_1410_ZH7.pdf",
+        "asset_id": 916986970
+      }
+    },
     {
       "id": "acer-aspire-1310-quanta-et2t-rev-3c-a0e559",
       "title": "Acer Aspire 1310 - QUANTA ET2T - REV 3C",
