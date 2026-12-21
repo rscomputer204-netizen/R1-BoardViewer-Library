@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:14Z",
+  "updated": "2026-12-21T20:22:22Z",
   "models": [
+    {
+      "id": "ms-7093-302-8577c2",
+      "title": "MS-7093-302",
+      "description": "",
+      "added": "2026-12-21T20:22:18Z",
+      "updated": "2026-12-21T20:22:18Z",
+      "release_id": 491806745,
+      "tag": "m-ms-7093-302-8577c2",
+      "board": null,
+      "pdf": {
+        "name": "MS-7093-302.pdf",
+        "original_name": "MS-7093-302.pdf",
+        "size": 1262555,
+        "sha256": "fd69e38b82c6bcf4381e7ff84ffe7ea089a6cd0473183f3d7e2778e4367dd36e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7093-302-8577c2/MS-7093-302.pdf",
+        "asset_id": 917718008
+      }
+    },
     {
       "id": "ms-7093-200-ed27ed",
       "title": "MS-7093-200",
