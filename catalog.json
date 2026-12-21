@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:22Z",
+  "updated": "2026-12-21T17:30:28Z",
   "models": [
+    {
+      "id": "acer-as-7520-7220-5520-5220-la-3581-ebbe75",
+      "title": "ACER_AS 7520_7220_5520_5220_LA-3581",
+      "description": "",
+      "added": "2026-12-21T17:30:25Z",
+      "updated": "2026-12-21T17:30:25Z",
+      "release_id": 491585501,
+      "tag": "m-acer-as-7520-7220-5520-5220-la-3581-ebbe75",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS_7520_7220_5520_5220_LA-3581.pdf",
+        "original_name": "ACER_AS 7520_7220_5520_5220_LA-3581.pdf",
+        "size": 1707883,
+        "sha256": "954a1393e70721794a61d2f2803706adb34c30fe466c3c4584ea222c86080071",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as-7520-7220-5520-5220-la-3581-ebbe75/ACER_AS_7520_7220_5520_5220_LA-3581.pdf",
+        "asset_id": 917045876
+      }
+    },
     {
       "id": "acer-7520-la-3551p-444767",
       "title": "acer_7520_LA-3551P",
