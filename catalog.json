@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:49:41Z",
+  "updated": "2026-12-21T17:49:47Z",
   "models": [
+    {
+      "id": "wistron-jv50-pu-rev-sb-4b051f",
+      "title": "WISTRON JV50-PU - REV SB",
+      "description": "",
+      "added": "2026-12-21T17:49:44Z",
+      "updated": "2026-12-21T17:49:44Z",
+      "release_id": 491610011,
+      "tag": "m-wistron-jv50-pu-rev-sb-4b051f",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_JV50-PU_-_REV_SB.pdf",
+        "original_name": "WISTRON JV50-PU - REV SB.pdf",
+        "size": 1697815,
+        "sha256": "7c498739a186cbb73f8ceef6da07d16e0cb19a1c01cbf8a5a0f350468b384d95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-jv50-pu-rev-sb-4b051f/WISTRON_JV50-PU_-_REV_SB.pdf",
+        "asset_id": 917126183
+      }
+    },
     {
       "id": "wistron-jv50-pu-led-board-8a670b",
       "title": "WISTRON JV50-PU - LED BOARD",
