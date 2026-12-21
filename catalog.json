@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:41:08Z",
+  "updated": "2026-12-21T17:41:15Z",
   "models": [
+    {
+      "id": "la-5521p-ffd230",
+      "title": "LA-5521P",
+      "description": "",
+      "added": "2026-12-21T17:41:11Z",
+      "updated": "2026-12-21T17:41:11Z",
+      "release_id": 491599862,
+      "tag": "m-la-5521p-ffd230",
+      "board": null,
+      "pdf": {
+        "name": "LA-5521P.pdf",
+        "original_name": "LA-5521P.pdf",
+        "size": 1026704,
+        "sha256": "a5712cb5ea0116c9f47f9e75a8f7f242e28c0ca0999bb8639b2cfa96e2d4001a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-5521p-ffd230/LA-5521P.pdf",
+        "asset_id": 917090675
+      }
+    },
     {
       "id": "la-4495p-acer-4736g-kalh0-kal90-kalg0-10bf28",
       "title": "la-4495p+ACER+4736G+KALH0+KAL90++KALG0",
