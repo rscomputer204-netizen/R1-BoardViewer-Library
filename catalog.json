@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:40Z",
+  "updated": "2026-12-21T17:45:45Z",
   "models": [
+    {
+      "id": "quanta-zp1-card-reader-rev-3a-8678a7",
+      "title": "QUANTA ZP1 - CARD READER - REV 3A",
+      "description": "",
+      "added": "2026-12-21T17:45:43Z",
+      "updated": "2026-12-21T17:45:43Z",
+      "release_id": 491605157,
+      "tag": "m-quanta-zp1-card-reader-rev-3a-8678a7",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZP1_-_CARD_READER_-_REV_3A.pdf",
+        "original_name": "QUANTA ZP1 - CARD READER - REV 3A.pdf",
+        "size": 35129,
+        "sha256": "eb3aea091454e127c3ae2b9e53eedddc6a466d10db57b39ab2f6c4e462245662",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zp1-card-reader-rev-3a-8678a7/QUANTA_ZP1_-_CARD_READER_-_REV_3A.pdf",
+        "asset_id": 917108976
+      }
+    },
     {
       "id": "quanta-zhx-zhxs-da0zhxmb6c0-rev-1a-acer-80a58a",
       "title": "QUANTA ZHX ZHXS DA0ZHXMB6C0 REV 1A (ACER AO1-132)",
