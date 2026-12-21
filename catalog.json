@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:49Z",
+  "updated": "2026-12-21T18:54:55Z",
   "models": [
+    {
+      "id": "asrock-990fx-extreme9-r1-04-70-mxgpb0-a0-487050",
+      "title": "ASRock 990FX Extreme9 r1.04 70-MXGPB0-A01 boardview",
+      "description": "",
+      "added": "2026-12-21T18:54:53Z",
+      "updated": "2026-12-21T18:54:53Z",
+      "release_id": 491687441,
+      "tag": "m-asrock-990fx-extreme9-r1-04-70-mxgpb0-a0-487050",
+      "board": {
+        "name": "ASRock_990FX_Extreme9_r1.04_70-MXGPB0-A01_boardview.fz",
+        "original_name": "ASRock 990FX Extreme9 r1.04 70-MXGPB0-A01 boardview.fz",
+        "size": 504151,
+        "sha256": "246db27bae9fa038b9bd50e3f152c929341b9c38937bb7ccd376df07898aa857",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-990fx-extreme9-r1-04-70-mxgpb0-a0-487050/ASRock_990FX_Extreme9_r1.04_70-MXGPB0-A01_boardview.fz",
+        "asset_id": 917386236
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-990fx-extreme3-rev-1-01-boardview-2cfbe8",
       "title": "ASROCK 990FX EXTREME3 REV 1.01 (BOARDVIEW)",
