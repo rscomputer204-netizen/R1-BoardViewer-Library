@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:36Z",
+  "updated": "2026-12-21T17:43:43Z",
   "models": [
+    {
+      "id": "quanta-ee3-rev-3a-acer-aspire-p3-171-dd86ad",
+      "title": "QUANTA EE3 REV 3A (ACER ASPIRE P3-171)",
+      "description": "",
+      "added": "2026-12-21T17:43:40Z",
+      "updated": "2026-12-21T17:43:40Z",
+      "release_id": 491602859,
+      "tag": "m-quanta-ee3-rev-3a-acer-aspire-p3-171-dd86ad",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_EE3_REV_3A_ACER_ASPIRE_P3-171.pdf",
+        "original_name": "QUANTA EE3 REV 3A (ACER ASPIRE P3-171).pdf",
+        "size": 804983,
+        "sha256": "32d8e96078b800b82c8ac4435f39342283347ef3a2992e505759b6f50d111b9e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ee3-rev-3a-acer-aspire-p3-171-dd86ad/QUANTA_EE3_REV_3A_ACER_ASPIRE_P3-171.pdf",
+        "asset_id": 917101033
+      }
+    },
     {
       "id": "q77h2-ad-rev-a-schematic-0dc3e2",
       "title": "Q77H2-AD Rev A Schematic",
