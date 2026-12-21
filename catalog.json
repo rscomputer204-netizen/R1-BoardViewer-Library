@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:43Z",
+  "updated": "2026-12-21T19:02:50Z",
   "models": [
+    {
+      "id": "asrock-x370-taichi-70-mxb500-a02-rev-1-0-7cab26",
+      "title": "ASROCK X370 TAICHI 70-MXB500-A02 REV 1.05 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:02:47Z",
+      "updated": "2026-12-21T19:02:47Z",
+      "release_id": 491697118,
+      "tag": "m-asrock-x370-taichi-70-mxb500-a02-rev-1-0-7cab26",
+      "board": {
+        "name": "ASROCK_X370_TAICHI_70-MXB500-A02_REV_1.05_BOARDVIEW.fz",
+        "original_name": "ASROCK X370 TAICHI 70-MXB500-A02 REV 1.05 (BOARDVIEW).FZ",
+        "size": 548867,
+        "sha256": "e6d393c1b1a37aa4e8930ad48129271203d5a4cd79c78309604bf8d96a4acc14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x370-taichi-70-mxb500-a02-rev-1-0-7cab26/ASROCK_X370_TAICHI_70-MXB500-A02_REV_1.05_BOARDVIEW.fz",
+        "asset_id": 917417136
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x370-gaming-k4-70-mxb550-c02-rev-3ed37b",
       "title": "ASRock X370 GAMING K4 （70-MXB550-C02) REV 1.03 - BoardView (.FZ)",
