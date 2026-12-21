@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:46:03Z",
+  "updated": "2026-12-21T17:46:08Z",
   "models": [
+    {
+      "id": "quanta-zp1-tv-out-lvds-rev-3b-139cb1",
+      "title": "QUANTA ZP1 - TV OUT - LVDS - REV 3B",
+      "description": "",
+      "added": "2026-12-21T17:46:06Z",
+      "updated": "2026-12-21T17:46:06Z",
+      "release_id": 491605601,
+      "tag": "m-quanta-zp1-tv-out-lvds-rev-3b-139cb1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZP1_-_TV_OUT_-_LVDS_-_REV_3B.pdf",
+        "original_name": "QUANTA ZP1 - TV OUT - LVDS - REV 3B.pdf",
+        "size": 86663,
+        "sha256": "3a8d92e440733798cb9212a6cadddbc8cdfba4e6b5372ff644ab2f1f37c190a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zp1-tv-out-lvds-rev-3b-139cb1/QUANTA_ZP1_-_TV_OUT_-_LVDS_-_REV_3B.pdf",
+        "asset_id": 917110566
+      }
+    },
     {
       "id": "quanta-zp1-touch-pad-rev-3b-2ed659",
       "title": "QUANTA ZP1 - TOUCH PAD - REV 3B",
