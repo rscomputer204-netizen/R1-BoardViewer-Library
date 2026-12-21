@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:31Z",
+  "updated": "2026-12-21T17:38:37Z",
   "models": [
+    {
+      "id": "compal-la-b551p-z3enn-rev-1-0-acer-chrom-39e591",
+      "title": "COMPAL LA-B551P Z3ENN REV 1.0 (ACER CHROMEBOOK 13)",
+      "description": "",
+      "added": "2026-12-21T17:38:35Z",
+      "updated": "2026-12-21T17:38:35Z",
+      "release_id": 491596555,
+      "tag": "m-compal-la-b551p-z3enn-rev-1-0-acer-chrom-39e591",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B551P_Z3ENN_REV_1.0_ACER_CHROMEBOOK_13.pdf",
+        "original_name": "COMPAL LA-B551P Z3ENN REV 1.0 (ACER CHROMEBOOK 13).pdf",
+        "size": 1034127,
+        "sha256": "03bb06c3691614b7a71e8cd2f545d030cd2dd599addc78ff3a92ce6bc19ad946",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b551p-z3enn-rev-1-0-acer-chrom-39e591/COMPAL_LA-B551P_Z3ENN_REV_1.0_ACER_CHROMEBOOK_13.pdf",
+        "asset_id": 917080143
+      }
+    },
     {
       "id": "compal-la-b221p-rev-0-3-acer-aspire-e5-5-87539b",
       "title": "COMPAL LA-B221P REV 0.3 ACER ASPIRE E5-551G",
