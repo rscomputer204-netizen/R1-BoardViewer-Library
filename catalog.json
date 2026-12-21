@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:59Z",
+  "updated": "2026-12-21T17:21:05Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-421-ver-1a-quanta-zqz-821bd1",
+      "title": "Acer Aspire E1-421 - ver. 1a Quanta ZQZ",
+      "description": "",
+      "added": "2026-12-21T17:21:02Z",
+      "updated": "2026-12-21T17:21:02Z",
+      "release_id": 491572985,
+      "tag": "m-acer-aspire-e1-421-ver-1a-quanta-zqz-821bd1",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E1-421_-_ver._1a_Quanta_ZQZ.pdf",
+        "original_name": "Acer Aspire E1-421 - ver. 1a Quanta ZQZ.pdf",
+        "size": 1028302,
+        "sha256": "eebca0b6bb10fee937112e16d21f394779cde3d6747a336cec4c16d4dc0c0428",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-421-ver-1a-quanta-zqz-821bd1/Acer_Aspire_E1-421_-_ver._1a_Quanta_ZQZ.pdf",
+        "asset_id": 917005514
+      }
+    },
     {
       "id": "acer-aspire-a315-31-quanta-zaj-z8p-z8pa-6090ac",
       "title": "ACER ASPIRE A315-31 QUANTA ZAJ Z8P Z8PA",
