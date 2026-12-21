@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:20:54Z",
+  "updated": "2026-12-21T17:20:59Z",
   "models": [
+    {
+      "id": "acer-aspire-a315-31-quanta-zaj-z8p-z8pa-6090ac",
+      "title": "ACER ASPIRE A315-31 QUANTA ZAJ Z8P Z8PA",
+      "description": "",
+      "added": "2026-12-21T17:20:56Z",
+      "updated": "2026-12-21T17:20:56Z",
+      "release_id": 491572870,
+      "tag": "m-acer-aspire-a315-31-quanta-zaj-z8p-z8pa-6090ac",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_A315-31_QUANTA_ZAJ_Z8P_Z8PA.pdf",
+        "original_name": "ACER ASPIRE A315-31 QUANTA ZAJ Z8P Z8PA.pdf",
+        "size": 736102,
+        "sha256": "1049c9ed828f2f68b9c11661d5690b02b61e59a15186f7f88bf645232e2a6e53",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-a315-31-quanta-zaj-z8p-z8pa-6090ac/ACER_ASPIRE_A315-31_QUANTA_ZAJ_Z8P_Z8PA.pdf",
+        "asset_id": 917005125
+      }
+    },
     {
       "id": "acer-aspire-a315-31-quanta-z8p-boardview-79c9a2",
       "title": "ACER ASPIRE A315-31 QUANTA Z8P (BOARDVIEW)",
