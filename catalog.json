@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:03Z",
+  "updated": "2026-12-21T19:24:09Z",
   "models": [
+    {
+      "id": "asrock-p43de3l-rev-1-0-70-mxgfx0-a02-boa-af8808",
+      "title": "ASRock_P43DE3L_Rev_1.0_70-MXGFX0-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:24:06Z",
+      "updated": "2026-12-21T19:24:06Z",
+      "release_id": 491721175,
+      "tag": "m-asrock-p43de3l-rev-1-0-70-mxgfx0-a02-boa-af8808",
+      "board": {
+        "name": "ASRock_P43DE3L_Rev_1.0_70-MXGFX0-A02_BoardView.fz",
+        "original_name": "ASRock_P43DE3L_Rev_1.0_70-MXGFX0-A02_BoardView.fz",
+        "size": 345710,
+        "sha256": "0f50ee43827033203b52c0041bf1685d587a278eb1bee3db39bbbc30d745f321",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-p43de3l-rev-1-0-70-mxgfx0-a02-boa-af8808/ASRock_P43DE3L_Rev_1.0_70-MXGFX0-A02_BoardView.fz",
+        "asset_id": 917497889
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n3700m-rev-1-02-70-mxgxx0-a02-boa-7a467c",
       "title": "ASRock_N3700M_Rev_1.02_70-MXGXX0-A02_BoardView",
