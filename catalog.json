@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:15:38Z",
+  "updated": "2026-12-21T20:15:45Z",
   "models": [
+    {
+      "id": "ms-7029-0a-126c6c",
+      "title": "MS-7029-0A",
+      "description": "",
+      "added": "2026-12-21T20:15:42Z",
+      "updated": "2026-12-21T20:15:42Z",
+      "release_id": 491796207,
+      "tag": "m-ms-7029-0a-126c6c",
+      "board": null,
+      "pdf": {
+        "name": "MS-7029-0A.pdf",
+        "original_name": "MS-7029-0A.pdf",
+        "size": 801214,
+        "sha256": "0ef8cabe0d67abad40c4748753fa4911b3bb644e4822c1bdb32436ebbe6c6af4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7029-0a-126c6c/MS-7029-0A.pdf",
+        "asset_id": 917693316
+      }
+    },
     {
       "id": "ms7016-100-1007-6ba91e",
       "title": "ms7016-100-1007",
