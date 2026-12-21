@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:26:05Z",
+  "updated": "2026-12-21T19:40:23Z",
   "models": [
+    {
+      "id": "asus-gtx1080-8gd5x-60pd01w0-vg0b04-rev-2-79a6c8",
+      "title": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0",
+      "description": "",
+      "added": "2026-12-21T19:40:20Z",
+      "updated": "2026-12-21T19:40:20Z",
+      "release_id": 491741197,
+      "tag": "m-asus-gtx1080-8gd5x-60pd01w0-vg0b04-rev-2-79a6c8",
+      "board": {
+        "name": "ASUS_GTX1080_8GD5X_60PD01W0-VG0B04_REV_2.0.fz",
+        "original_name": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0.fz",
+        "size": 91477,
+        "sha256": "cb512f9624eb7f0430316107b3d3f356a07e1d8175d52cd46f15a1146e2bf08a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gtx1080-8gd5x-60pd01w0-vg0b04-rev-2-79a6c8/ASUS_GTX1080_8GD5X_60PD01W0-VG0B04_REV_2.0.fz",
+        "asset_id": 917561884
+      },
+      "pdf": null
+    },
     {
       "id": "srock-h110m-hds-rev-1-01-70-mxb150-a01-b-6b21a8",
       "title": "SROCK H110M-HDS REV 1.01 70-MXB150-A01 (BOARDVIEW)",
