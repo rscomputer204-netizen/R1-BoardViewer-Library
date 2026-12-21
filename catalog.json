@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:45:43Z",
+  "updated": "2026-12-21T19:45:50Z",
   "models": [
+    {
+      "id": "2008129131956425-5b6558",
+      "title": "2008129131956425",
+      "description": "",
+      "added": "2026-12-21T19:45:47Z",
+      "updated": "2026-12-21T19:45:47Z",
+      "release_id": 491747179,
+      "tag": "m-2008129131956425-5b6558",
+      "board": null,
+      "pdf": {
+        "name": "2008129131956425.pdf",
+        "original_name": "2008129131956425.pdf",
+        "size": 147135,
+        "sha256": "83db0364fb72dd9ace6e37cecd0d760333760e22b8b4142048c89a06807fb4c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-2008129131956425-5b6558/2008129131956425.pdf",
+        "asset_id": 917581000
+      }
+    },
     {
       "id": "6910p-11fc9a",
       "title": "6910p",
