@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:59Z",
+  "updated": "2026-12-21T19:26:05Z",
   "models": [
+    {
+      "id": "srock-h110m-hds-rev-1-01-70-mxb150-a01-b-6b21a8",
+      "title": "SROCK H110M-HDS REV 1.01 70-MXB150-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:26:02Z",
+      "updated": "2026-12-21T19:26:02Z",
+      "release_id": 491723444,
+      "tag": "m-srock-h110m-hds-rev-1-01-70-mxb150-a01-b-6b21a8",
+      "board": {
+        "name": "SROCK_H110M-HDS_REV_1.01_70-MXB150-A01_BOARDVIEW.fz",
+        "original_name": "SROCK H110M-HDS REV 1.01 70-MXB150-A01 (BOARDVIEW).fz",
+        "size": 262960,
+        "sha256": "50ff86935d0fd6eeb88c76e7af5aec242dfecc085e0a140cbf38629770693447",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-srock-h110m-hds-rev-1-01-70-mxb150-a01-b-6b21a8/SROCK_H110M-HDS_REV_1.01_70-MXB150-A01_BOARDVIEW.fz",
+        "asset_id": 917505619
+      },
+      "pdf": null
+    },
     {
       "id": "g41m-vs3-r2-r2-00-70-mxgi40-a01-7d5fa5",
       "title": "G41M-VS3_R2_R2_00_70-MXGI40-A01",
