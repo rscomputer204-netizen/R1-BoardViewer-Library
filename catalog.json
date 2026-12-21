@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:34Z",
+  "updated": "2026-12-21T17:32:40Z",
   "models": [
+    {
+      "id": "acer-aspire-4740-4745-5740-5745-compal-l-ce19e6",
+      "title": "acer_aspire_4740_4745_5740_5745_-_compal_la-5681p_-_rev_1.0",
+      "description": "",
+      "added": "2026-12-21T17:32:38Z",
+      "updated": "2026-12-21T17:32:38Z",
+      "release_id": 491588552,
+      "tag": "m-acer-aspire-4740-4745-5740-5745-compal-l-ce19e6",
+      "board": null,
+      "pdf": {
+        "name": "acer_aspire_4740_4745_5740_5745_-_compal_la-5681p_-_rev_1.0.pdf",
+        "original_name": "acer_aspire_4740_4745_5740_5745_-_compal_la-5681p_-_rev_1.0.pdf",
+        "size": 1756270,
+        "sha256": "6f19e537525d53e8af9d43f5f15b5609112ac60da997b4463ff98ad61813ecef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4740-4745-5740-5745-compal-l-ce19e6/acer_aspire_4740_4745_5740_5745_-_compal_la-5681p_-_rev_1.0.pdf",
+        "asset_id": 917056222
+      }
+    },
     {
       "id": "acer-aspire-4738g-schematics-lqv77-com-44a61d",
       "title": "Acer_Aspire_4738G_schematics_lqv77.com",
