@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:15:31Z",
+  "updated": "2026-12-21T20:15:38Z",
   "models": [
+    {
+      "id": "ms7016-100-1007-6ba91e",
+      "title": "ms7016-100-1007",
+      "description": "",
+      "added": "2026-12-21T20:15:35Z",
+      "updated": "2026-12-21T20:15:35Z",
+      "release_id": 491796071,
+      "tag": "m-ms7016-100-1007-6ba91e",
+      "board": null,
+      "pdf": {
+        "name": "ms7016-100-1007.pdf",
+        "original_name": "ms7016-100-1007.pdf",
+        "size": 615490,
+        "sha256": "1197bf49f5f7cd19c89c54bcbf2cb3660af3df41fee348286c07190089d88ca8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7016-100-1007-6ba91e/ms7016-100-1007.pdf",
+        "asset_id": 917692718
+      }
+    },
     {
       "id": "ms7010v100-cea753",
       "title": "ms7010v100",
