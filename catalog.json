@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:54Z",
+  "updated": "2026-12-21T17:39:59Z",
   "models": [
+    {
+      "id": "ecs-q77h2-ad-rev-1-0-schematic-9fc9b3",
+      "title": "ECS Q77H2-AD Rev 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-21T17:39:56Z",
+      "updated": "2026-12-21T17:39:56Z",
+      "release_id": 491598345,
+      "tag": "m-ecs-q77h2-ad-rev-1-0-schematic-9fc9b3",
+      "board": null,
+      "pdf": {
+        "name": "ECS_Q77H2-AD_Rev_1.0_Schematic.pdf",
+        "original_name": "ECS Q77H2-AD Rev 1.0 Schematic.pdf",
+        "size": 1849658,
+        "sha256": "c819d5e04a2a62eca2ee2c2042637ff07ef92c6a3a40126e26f1a119daa47630",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ecs-q77h2-ad-rev-1-0-schematic-9fc9b3/ECS_Q77H2-AD_Rev_1.0_Schematic.pdf",
+        "asset_id": 917085855
+      }
+    },
     {
       "id": "ecs-h11h4-ad2-rev-1-1-acer-aspire-xc-710-1488b8",
       "title": "ECS H11H4-AD2 REV 1.1 (ACER ASPIRE XC-710)",
