@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:08Z",
+  "updated": "2026-12-21T17:30:16Z",
   "models": [
+    {
+      "id": "acer-4736z-la-4491p-kal90-b52224",
+      "title": "acer_4736z_la-4491p_kal90",
+      "description": "",
+      "added": "2026-12-21T17:30:12Z",
+      "updated": "2026-12-21T17:30:12Z",
+      "release_id": 491585208,
+      "tag": "m-acer-4736z-la-4491p-kal90-b52224",
+      "board": null,
+      "pdf": {
+        "name": "acer_4736z_la-4491p_kal90.pdf",
+        "original_name": "acer_4736z_la-4491p_kal90.pdf",
+        "size": 1371125,
+        "sha256": "7fa335f38e3a906e772b99c044c36f5c2644101c1bbbe83882cc0ca8af9fb3a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4736z-la-4491p-kal90-b52224/acer_4736z_la-4491p_kal90.pdf",
+        "asset_id": 917044914
+      }
+    },
     {
       "id": "acer-4262-66f11b",
       "title": "acer_4262",
