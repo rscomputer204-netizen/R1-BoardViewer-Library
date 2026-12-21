@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:45Z",
+  "updated": "2026-12-21T17:35:51Z",
   "models": [
+    {
+      "id": "acer-travelmate-3000-quanta-zh1-c16323",
+      "title": "Acer_Travelmate_3000_QUANTA_ZH1",
+      "description": "",
+      "added": "2026-12-21T17:35:47Z",
+      "updated": "2026-12-21T17:35:47Z",
+      "release_id": 491592642,
+      "tag": "m-acer-travelmate-3000-quanta-zh1-c16323",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Travelmate_3000_QUANTA_ZH1.pdf",
+        "original_name": "Acer_Travelmate_3000_QUANTA_ZH1.pdf",
+        "size": 872663,
+        "sha256": "417c93cbc03c5b7b416969c5734fe3f00466a1d3cfe76dd49497456aea07941a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-3000-quanta-zh1-c16323/Acer_Travelmate_3000_QUANTA_ZH1.pdf",
+        "asset_id": 917069235
+      }
+    },
     {
       "id": "acer-travelmate-2300-4000-4010-quanta-zl-ae14a0",
       "title": "Acer_TravelMate_2300_4000_4010_Quanta_ZL1",
