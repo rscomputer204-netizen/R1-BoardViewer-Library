@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:34Z",
+  "updated": "2026-12-21T17:34:40Z",
   "models": [
+    {
+      "id": "acer-cnote-1-r30-4caa1e",
+      "title": "ACER_Cnote-1 R30",
+      "description": "",
+      "added": "2026-12-21T17:34:36Z",
+      "updated": "2026-12-21T17:34:36Z",
+      "release_id": 491591174,
+      "tag": "m-acer-cnote-1-r30-4caa1e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Cnote-1_R30.pdf",
+        "original_name": "ACER_Cnote-1 R30.pdf",
+        "size": 1465993,
+        "sha256": "e58a98b910853ba474da024e4c8dcb0f9d6c2f76d94a2d86695587d3087eb88c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-cnote-1-r30-4caa1e/ACER_Cnote-1_R30.pdf",
+        "asset_id": 917064423
+      }
+    },
     {
       "id": "acer-aspire1600-wistron-toucan2-5f1296",
       "title": "Acer_Aspire1600-Wistron_Toucan2",
