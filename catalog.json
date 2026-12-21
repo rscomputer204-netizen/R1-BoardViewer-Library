@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:00:12Z",
+  "updated": "2026-12-21T20:00:19Z",
   "models": [
+    {
+      "id": "6524-00a-58aeb7",
+      "title": "6524-00a",
+      "description": "",
+      "added": "2026-12-21T20:00:16Z",
+      "updated": "2026-12-21T20:00:16Z",
+      "release_id": 491769541,
+      "tag": "m-6524-00a-58aeb7",
+      "board": null,
+      "pdf": {
+        "name": "6524-00a.pdf",
+        "original_name": "6524-00a.PDF",
+        "size": 572105,
+        "sha256": "efdd4e0920f2cd698f7ac21f82ec3a9f4a49b21dc2565ed0c614bf5a3a9e78e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6524-00a-58aeb7/6524-00a.pdf",
+        "asset_id": 917634908
+      }
+    },
     {
       "id": "6523-0b-2e5a43",
       "title": "6523-0B",
