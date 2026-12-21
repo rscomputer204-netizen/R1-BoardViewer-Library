@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:47Z",
+  "updated": "2026-12-21T17:39:54Z",
   "models": [
+    {
+      "id": "ecs-h11h4-ad2-rev-1-1-acer-aspire-xc-710-1488b8",
+      "title": "ECS H11H4-AD2 REV 1.1 (ACER ASPIRE XC-710)",
+      "description": "",
+      "added": "2026-12-21T17:39:50Z",
+      "updated": "2026-12-21T17:39:50Z",
+      "release_id": 491598176,
+      "tag": "m-ecs-h11h4-ad2-rev-1-1-acer-aspire-xc-710-1488b8",
+      "board": null,
+      "pdf": {
+        "name": "ECS_H11H4-AD2_REV_1.1_ACER_ASPIRE_XC-710.pdf",
+        "original_name": "ECS H11H4-AD2 REV 1.1 (ACER ASPIRE XC-710).pdf",
+        "size": 2361692,
+        "sha256": "dc68e8b871d56e75d66024904c489aca0ef99d42d149b5cb9bd48a6baf49c7f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ecs-h11h4-ad2-rev-1-1-acer-aspire-xc-710-1488b8/ECS_H11H4-AD2_REV_1.1_ACER_ASPIRE_XC-710.pdf",
+        "asset_id": 917085380
+      }
+    },
     {
       "id": "d620-8d430c",
       "title": "D620",
