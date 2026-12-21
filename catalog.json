@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:40Z",
+  "updated": "2026-12-21T20:03:49Z",
   "models": [
+    {
+      "id": "ms6531-0a-5f6285",
+      "title": "ms6531-0a",
+      "description": "",
+      "added": "2026-12-21T20:03:45Z",
+      "updated": "2026-12-21T20:03:45Z",
+      "release_id": 491774838,
+      "tag": "m-ms6531-0a-5f6285",
+      "board": null,
+      "pdf": {
+        "name": "ms6531-0a.pdf",
+        "original_name": "ms6531-0a.PDF",
+        "size": 594272,
+        "sha256": "09850407fddd8f3383325431de6c12201f4e3009da2765d2f452f8d3df960741",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6531-0a-5f6285/ms6531-0a.pdf",
+        "asset_id": 917648082
+      }
+    },
     {
       "id": "ms6526v300ecn0513-0bfa43",
       "title": "MS6526V300ECN0513",
