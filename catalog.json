@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:15:15Z",
+  "updated": "2026-12-21T20:15:22Z",
   "models": [
+    {
+      "id": "ms7005-200-0216-d66b61",
+      "title": "MS7005-200_0216",
+      "description": "",
+      "added": "2026-12-21T20:15:18Z",
+      "updated": "2026-12-21T20:15:18Z",
+      "release_id": 491795456,
+      "tag": "m-ms7005-200-0216-d66b61",
+      "board": null,
+      "pdf": {
+        "name": "MS7005-200_0216.pdf",
+        "original_name": "MS7005-200_0216.pdf",
+        "size": 607025,
+        "sha256": "180a9d34a9b0450468c708b9b97c1a1b73cb0ad9abc745b344cb5b83cd0f0743",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7005-200-0216-d66b61/MS7005-200_0216.pdf",
+        "asset_id": 917691714
+      }
+    },
     {
       "id": "ms7005-100-0529e-a8ce5b",
       "title": "MS7005-100_0529E",
