@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:21:12Z",
+  "updated": "2026-12-21T20:21:19Z",
   "models": [
+    {
+      "id": "ms7091-120-1201-5b144d",
+      "title": "MS7091-120-1201",
+      "description": "",
+      "added": "2026-12-21T20:21:16Z",
+      "updated": "2026-12-21T20:21:16Z",
+      "release_id": 491804937,
+      "tag": "m-ms7091-120-1201-5b144d",
+      "board": null,
+      "pdf": {
+        "name": "MS7091-120-1201.pdf",
+        "original_name": "MS7091-120-1201.pdf",
+        "size": 830619,
+        "sha256": "b3f142cb72a4b2b011a42730c0b3986145c9d127ddbd67a9b7bec3aa348e70ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7091-120-1201-5b144d/MS7091-120-1201.pdf",
+        "asset_id": 917714207
+      }
+    },
     {
       "id": "ms7091-20a-full-version-12b3dc",
       "title": "ms7091-20a(full version)",
