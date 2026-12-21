@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:05Z",
+  "updated": "2026-12-21T19:49:11Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c700-compal-la-4031-j-eca807",
+      "title": "HP COMPAQ PRESARIO C700 - COMPAL LA-4031 JBL81 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T19:49:08Z",
+      "updated": "2026-12-21T19:49:08Z",
+      "release_id": 491751898,
+      "tag": "m-hp-compaq-presario-c700-compal-la-4031-j-eca807",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_C700_-_COMPAL_LA-4031_JBL81_-_REV_1.0.pdf",
+        "original_name": "HP COMPAQ PRESARIO C700 - COMPAL LA-4031 JBL81 - REV 1.0.pdf",
+        "size": 835230,
+        "sha256": "724274ea8c81f292d3cb3b62c5d5fb35c34f798cbeeefa978697543a9939e272",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c700-compal-la-4031-j-eca807/HP_COMPAQ_PRESARIO_C700_-_COMPAL_LA-4031_JBL81_-_REV_1.0.pdf",
+        "asset_id": 917593583
+      }
+    },
     {
       "id": "hp-compaq-presario-c500-compal-la-3341p-f96ace",
       "title": "HP COMPAQ PRESARIO C500 - COMPAL LA-3341P IBL30 - REV 0.2Sec",
