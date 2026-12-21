@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:13Z",
+  "updated": "2026-12-21T17:44:19Z",
   "models": [
+    {
+      "id": "quanta-z8b-usb-board-rev-1a-0a9ca8",
+      "title": "Quanta Z8B USB board Rev 1A",
+      "description": "",
+      "added": "2026-12-21T17:44:16Z",
+      "updated": "2026-12-21T17:44:16Z",
+      "release_id": 491603521,
+      "tag": "m-quanta-z8b-usb-board-rev-1a-0a9ca8",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_Z8B_USB_board_Rev_1A.pdf",
+        "original_name": "Quanta Z8B USB board Rev 1A.pdf",
+        "size": 35428,
+        "sha256": "8bbdcfc09e8e0e52d6b688a500ee9292ad72fb0f6da75252ef6b11418aeaf742",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8b-usb-board-rev-1a-0a9ca8/Quanta_Z8B_USB_board_Rev_1A.pdf",
+        "asset_id": 917103500
+      }
+    },
     {
       "id": "quanta-z8b-tp-board-rev-1a-908352",
       "title": "Quanta Z8B TP board Rev 1A",
