@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:40Z",
+  "updated": "2026-12-21T19:09:47Z",
   "models": [
+    {
+      "id": "asrock-a88m-itx-ac-r2-rev-2-00-70-mxb2p0-bf9328",
+      "title": "ASRock_A88M-ITX-_AC_R2_Rev_2.00_70-MXB2P0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:43Z",
+      "updated": "2026-12-21T19:09:43Z",
+      "release_id": 491705103,
+      "tag": "m-asrock-a88m-itx-ac-r2-rev-2-00-70-mxb2p0-bf9328",
+      "board": {
+        "name": "ASRock_A88M-ITX-_AC_R2_Rev_2.00_70-MXB2P0-A01_BoardView.fz",
+        "original_name": "ASRock_A88M-ITX-_AC_R2_Rev_2.00_70-MXB2P0-A01_BoardView.fz",
+        "size": 305697,
+        "sha256": "be093453dcca91acac7062bc077f9829c961c789911f7bd30d9a5175b4e27f2c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a88m-itx-ac-r2-rev-2-00-70-mxb2p0-bf9328/ASRock_A88M-ITX-_AC_R2_Rev_2.00_70-MXB2P0-A01_BoardView.fz",
+        "asset_id": 917444995
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a88m-g3-1-rev-1-02-70-mxb100-b01-33f2fe",
       "title": "ASRock_A88M-G3.1_Rev_1.02_70-MXB100-B01_BoardView",
