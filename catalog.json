@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:01Z",
+  "updated": "2026-12-21T17:34:08Z",
   "models": [
+    {
+      "id": "acer-aspire-5742-5791-compal-la-5893p-ne-827655",
+      "title": "Acer_Aspire_5742_5791_-_COMPAL_LA-5893P_NEW71_91_-_REV_0.1",
+      "description": "",
+      "added": "2026-12-21T17:34:05Z",
+      "updated": "2026-12-21T17:34:05Z",
+      "release_id": 491590385,
+      "tag": "m-acer-aspire-5742-5791-compal-la-5893p-ne-827655",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5742_5791_-_COMPAL_LA-5893P_NEW71_91_-_REV_0.1.pdf",
+        "original_name": "Acer_Aspire_5742_5791_-_COMPAL_LA-5893P_NEW71_91_-_REV_0.1.pdf",
+        "size": 1835518,
+        "sha256": "8f43f8b4ad84d1f255238d6fc38adc3038c62b95b6f162519364db9fe2a2a423",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5742-5791-compal-la-5893p-ne-827655/Acer_Aspire_5742_5791_-_COMPAL_LA-5893P_NEW71_91_-_REV_0.1.pdf",
+        "asset_id": 917062032
+      }
+    },
     {
       "id": "acer-aspire-5734z-5735z-compal-la-4855p-2de1f7",
       "title": "Acer_Aspire_5734Z_5735z_-_COMPAL_LA-4855P_PAWF5_6_-_REV_0.1Sec",
