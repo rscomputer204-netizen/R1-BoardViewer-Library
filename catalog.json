@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:49Z",
+  "updated": "2026-12-21T17:38:55Z",
   "models": [
+    {
+      "id": "compal-la-d661p-rev-0-3-acer-es1-523-dbc40f",
+      "title": "COMPAL LA-D661P REV. 0.3 (ACER ES1-523)",
+      "description": "",
+      "added": "2026-12-21T17:38:52Z",
+      "updated": "2026-12-21T17:38:52Z",
+      "release_id": 491596881,
+      "tag": "m-compal-la-d661p-rev-0-3-acer-es1-523-dbc40f",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-D661P_REV._0.3_ACER_ES1-523.pdf",
+        "original_name": "COMPAL LA-D661P REV. 0.3 (ACER ES1-523).pdf",
+        "size": 976806,
+        "sha256": "b89413c2524918b8ae171081b0e0f2399d6e352eab69422029a58b8fb1068521",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d661p-rev-0-3-acer-es1-523-dbc40f/COMPAL_LA-D661P_REV._0.3_ACER_ES1-523.pdf",
+        "asset_id": 917081408
+      }
+    },
     {
       "id": "compal-la-c371p-acer-aspire-e5-432-c796c5",
       "title": "COMPAL LA-C371P (ACER ASPIRE E5-432)",
