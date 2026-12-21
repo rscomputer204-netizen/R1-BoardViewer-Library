@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:50:42Z",
+  "updated": "2026-12-21T19:50:51Z",
   "models": [
+    {
+      "id": "hp-dv6-7-discrete-bc2775",
+      "title": "HP DV6-7 Discrete",
+      "description": "",
+      "added": "2026-12-21T19:50:46Z",
+      "updated": "2026-12-21T19:50:46Z",
+      "release_id": 491755126,
+      "tag": "m-hp-dv6-7-discrete-bc2775",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6-7_Discrete.pdf",
+        "original_name": "HP DV6-7 Discrete.pdf",
+        "size": 1218147,
+        "sha256": "c1c816a19451510ff60b7a439104e257c12848d260d8f0041907c73cbd8e6af5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-7-discrete-bc2775/HP_DV6-7_Discrete.pdf",
+        "asset_id": 917600031
+      }
+    },
     {
       "id": "hp-dv6-hpmh-40gab6300-d-amd-89466b",
       "title": "HP DV6 HPMH-40GAB6300-D-(AMD)",
