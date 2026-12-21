@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:55Z",
+  "updated": "2026-12-21T17:41:02Z",
   "models": [
+    {
+      "id": "la-4492p-ee8d29",
+      "title": "LA-4492P",
+      "description": "",
+      "added": "2026-12-21T17:40:58Z",
+      "updated": "2026-12-21T17:40:58Z",
+      "release_id": 491599561,
+      "tag": "m-la-4492p-ee8d29",
+      "board": null,
+      "pdf": {
+        "name": "LA-4492P.pdf",
+        "original_name": "LA-4492P .pdf",
+        "size": 1090445,
+        "sha256": "bec7ea103af2e97320ee57783342b5c2288fdcf85dc62739bd0bdb524dad9245",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-4492p-ee8d29/LA-4492P.pdf",
+        "asset_id": 917089707
+      }
+    },
     {
       "id": "la-4311p-1d45f5",
       "title": "LA-4311P",
