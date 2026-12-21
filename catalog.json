@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:14Z",
+  "updated": "2026-12-21T17:33:23Z",
   "models": [
+    {
+      "id": "acer-aspire-5315-5720-7720-compal-la-355-e8c4cd",
+      "title": "Acer_Aspire_5315_5720_7720_Compal_LA-3551P",
+      "description": "",
+      "added": "2026-12-21T17:33:17Z",
+      "updated": "2026-12-21T17:33:17Z",
+      "release_id": 491589405,
+      "tag": "m-acer-aspire-5315-5720-7720-compal-la-355-e8c4cd",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5315_5720_7720_Compal_LA-3551P.pdf",
+        "original_name": "Acer_Aspire_5315_5720_7720_Compal_LA-3551P.pdf",
+        "size": 1270082,
+        "sha256": "f326971e68c4c4dd2b7196476bd80e8ec2d11f80c8ce405f05bda8c17972edd3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5315-5720-7720-compal-la-355-e8c4cd/Acer_Aspire_5315_5720_7720_Compal_LA-3551P.pdf",
+        "asset_id": 917058885
+      }
+    },
     {
       "id": "acer-aspire-5310-5710-compal-la-3771p-jd-5f7188",
       "title": "Acer_Aspire_5310_5710_-_COMPAL_LA-3771P_JDW50_JDY70_-_REV_0.1",
