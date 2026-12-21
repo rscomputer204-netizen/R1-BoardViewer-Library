@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:21:40Z",
+  "updated": "2026-12-21T20:21:47Z",
   "models": [
+    {
+      "id": "ms7093-0c-rx480-85d15a",
+      "title": "ms7093-0c_rx480",
+      "description": "",
+      "added": "2026-12-21T20:21:45Z",
+      "updated": "2026-12-21T20:21:45Z",
+      "release_id": 491805780,
+      "tag": "m-ms7093-0c-rx480-85d15a",
+      "board": null,
+      "pdf": {
+        "name": "ms7093-0c_rx480.pdf",
+        "original_name": "ms7093-0c_rx480.pdf",
+        "size": 965907,
+        "sha256": "6696b7cd2a88bf0a4fc5035db12744ad36afbfa41a405727eca37f25dd441f47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7093-0c-rx480-85d15a/ms7093-0c_rx480.pdf",
+        "asset_id": 917715881
+      }
+    },
     {
       "id": "ms-7093-0b-561839",
       "title": "MS-7093-0B",
