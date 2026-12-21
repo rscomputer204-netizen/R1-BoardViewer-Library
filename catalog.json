@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:04Z",
+  "updated": "2026-12-21T17:17:09Z",
   "models": [
+    {
+      "id": "acer-aspire-1690-quanta-zl3-b65b04",
+      "title": "Acer Aspire 1690 - QUANTA ZL3",
+      "description": "",
+      "added": "2026-12-21T17:17:06Z",
+      "updated": "2026-12-21T17:17:06Z",
+      "release_id": 491568170,
+      "tag": "m-acer-aspire-1690-quanta-zl3-b65b04",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_1690_-_QUANTA_ZL3.pdf",
+        "original_name": "Acer Aspire 1690 - QUANTA ZL3.pdf",
+        "size": 1516383,
+        "sha256": "4151f45cdfd0105aa46a79d2883beb586f0e518bb6e756ffa00f4660c353df25",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1690-quanta-zl3-b65b04/Acer_Aspire_1690_-_QUANTA_ZL3.pdf",
+        "asset_id": 916988978
+      }
+    },
     {
       "id": "acer-aspire-1640z-quanta-zl9-rev-3a-e2e1a8",
       "title": "Acer Aspire 1640Z - QUANTA ZL9 - REV 3A",
