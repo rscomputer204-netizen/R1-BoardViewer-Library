@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:15:22Z",
+  "updated": "2026-12-21T17:15:27Z",
   "models": [
+    {
+      "id": "acer-wistron-columbia-sc-sa-fcb8fd",
+      "title": "Acer - WISTRON Columbia - SC - SA",
+      "description": "",
+      "added": "2026-12-21T17:15:24Z",
+      "updated": "2026-12-21T17:15:24Z",
+      "release_id": 491566061,
+      "tag": "m-acer-wistron-columbia-sc-sa-fcb8fd",
+      "board": null,
+      "pdf": {
+        "name": "Acer_-_WISTRON_Columbia_-_SC_-_SA.pdf",
+        "original_name": "Acer - WISTRON Columbia - SC - SA.pdf",
+        "size": 748883,
+        "sha256": "d735fd365785a8dc0848e008c2e83c4f5b8a98ae9b13a59f5be77ac533149a5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-wistron-columbia-sc-sa-fcb8fd/Acer_-_WISTRON_Columbia_-_SC_-_SA.pdf",
+        "asset_id": 916981271
+      }
+    },
     {
       "id": "acer-quanta-za1-sc-4cb15a",
       "title": "Acer - QUANTA ZA1 - SC",
