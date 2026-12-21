@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:48Z",
+  "updated": "2026-12-21T17:22:54Z",
   "models": [
+    {
+      "id": "acer-aspire-one-ao530-quanta-zg8-laptop-74529f",
+      "title": "Acer Aspire One AO530 (Quanta ZG8) Laptop Schematics",
+      "description": "",
+      "added": "2026-12-21T17:22:50Z",
+      "updated": "2026-12-21T17:22:50Z",
+      "release_id": 491575181,
+      "tag": "m-acer-aspire-one-ao530-quanta-zg8-laptop-74529f",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_AO530_Quanta_ZG8_Laptop_Schematics.pdf",
+        "original_name": "Acer Aspire One AO530 (Quanta ZG8) Laptop Schematics.pdf",
+        "size": 1472064,
+        "sha256": "f0908ba8402040b1e67daa676fac02bb59c38c49208dc8a830a60a1abe21a51e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-ao530-quanta-zg8-laptop-74529f/Acer_Aspire_One_AO530_Quanta_ZG8_Laptop_Schematics.pdf",
+        "asset_id": 917013687
+      }
+    },
     {
       "id": "acer-aspire-one-ao521-quanta-zh9-amd-lap-3feb50",
       "title": "Acer Aspire One AO521 (Quanta ZH9) AMD laptop schematics",
