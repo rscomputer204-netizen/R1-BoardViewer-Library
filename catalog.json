@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:15Z",
+  "updated": "2026-12-21T17:34:20Z",
   "models": [
+    {
+      "id": "acer-aspire-6930-6930g-6930z-6930zg-quan-7a2467",
+      "title": "Acer_Aspire_6930_6930G_6930Z_6930ZG_-_QUANTA_ZK2_-_REV_3B_-_27JUN2008",
+      "description": "",
+      "added": "2026-12-21T17:34:17Z",
+      "updated": "2026-12-21T17:34:17Z",
+      "release_id": 491590637,
+      "tag": "m-acer-aspire-6930-6930g-6930z-6930zg-quan-7a2467",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_6930_6930G_6930Z_6930ZG_-_QUANTA_ZK2_-_REV_3B_-_27JUN2008.pdf",
+        "original_name": "Acer_Aspire_6930_6930G_6930Z_6930ZG_-_QUANTA_ZK2_-_REV_3B_-_27JUN2008.pdf",
+        "size": 1357157,
+        "sha256": "91bfd7112ef7eccb2698759bb37de66a1502cb782eb21a5fea3ed9683a109e65",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-6930-6930g-6930z-6930zg-quan-7a2467/Acer_Aspire_6930_6930G_6930Z_6930ZG_-_QUANTA_ZK2_-_REV_3B_-_27JUN2008.pdf",
+        "asset_id": 917063000
+      }
+    },
     {
       "id": "acer-aspire-5750-cc0678",
       "title": "Acer_Aspire_5750",
