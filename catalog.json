@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:20Z",
+  "updated": "2026-12-21T17:24:27Z",
   "models": [
+    {
+      "id": "acer-aspire-9500-compal-la-2781-200881",
+      "title": "ACER Aspire_9500___COMPAL_LA_2781",
+      "description": "",
+      "added": "2026-12-21T17:24:22Z",
+      "updated": "2026-12-21T17:24:22Z",
+      "release_id": 491577084,
+      "tag": "m-acer-aspire-9500-compal-la-2781-200881",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_9500_COMPAL_LA_2781.pdf",
+        "original_name": "ACER Aspire_9500___COMPAL_LA_2781.pdf",
+        "size": 1238175,
+        "sha256": "c91d0058fab0adf84aacb41551e064329b604707caeba8eb28a826c60510bfb2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-9500-compal-la-2781-200881/ACER_Aspire_9500_COMPAL_LA_2781.pdf",
+        "asset_id": 917020660
+      }
+    },
     {
       "id": "acer-aspire-v3-331-v3-371-va30-hb-13334-15e83e",
       "title": "ACER ASPIRE V3-331 V3-371 VA30 HB 13334-1",
