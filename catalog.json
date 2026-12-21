@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:37Z",
+  "updated": "2026-12-21T17:38:43Z",
   "models": [
+    {
+      "id": "compal-la-c341p-a4wab-r10-acer-e5-473-981757",
+      "title": "COMPAL LA-C341P A4WAB R10 (ACER E5-473)",
+      "description": "",
+      "added": "2026-12-21T17:38:40Z",
+      "updated": "2026-12-21T17:38:40Z",
+      "release_id": 491596656,
+      "tag": "m-compal-la-c341p-a4wab-r10-acer-e5-473-981757",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-C341P_A4WAB_R10_ACER_E5-473.pdf",
+        "original_name": "COMPAL LA-C341P A4WAB R10 (ACER E5-473).pdf",
+        "size": 2123210,
+        "sha256": "cdd3090faf11bcd4fef23b519405432f154213c0853169fd135519c64f44c43d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c341p-a4wab-r10-acer-e5-473-981757/COMPAL_LA-C341P_A4WAB_R10_ACER_E5-473.pdf",
+        "asset_id": 917080538
+      }
+    },
     {
       "id": "compal-la-b551p-z3enn-rev-1-0-acer-chrom-39e591",
       "title": "COMPAL LA-B551P Z3ENN REV 1.0 (ACER CHROMEBOOK 13)",
