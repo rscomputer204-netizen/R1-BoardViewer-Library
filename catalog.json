@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:40Z",
+  "updated": "2026-12-21T17:23:46Z",
   "models": [
+    {
+      "id": "acer-aspire-one-d270-quanta-ze7-a71e93",
+      "title": "Acer Aspire One D270 Quanta ZE7",
+      "description": "",
+      "added": "2026-12-21T17:23:43Z",
+      "updated": "2026-12-21T17:23:43Z",
+      "release_id": 491576285,
+      "tag": "m-acer-aspire-one-d270-quanta-ze7-a71e93",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_D270_Quanta_ZE7.pdf",
+        "original_name": "Acer Aspire One D270 Quanta ZE7.pdf",
+        "size": 636902,
+        "sha256": "897e06146e6229a8106266f7a551da2215132a3f983b9c56e3f5a78727ad257c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-d270-quanta-ze7-a71e93/Acer_Aspire_One_D270_Quanta_ZE7.pdf",
+        "asset_id": 917017901
+      }
+    },
     {
       "id": "acer-aspire-one-d255-compal-la-6221p-pav-6e7b92",
       "title": "Acer Aspire ONE D255 - COMPAL LA-6221P PAV70 DDR2 - REV 1.0",
