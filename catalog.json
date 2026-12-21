@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:46:42Z",
+  "updated": "2026-12-21T19:46:49Z",
   "models": [
+    {
+      "id": "elitebook-8840p-8840w-03ec45",
+      "title": "EliteBook 8840P_8840W",
+      "description": "",
+      "added": "2026-12-21T19:46:45Z",
+      "updated": "2026-12-21T19:46:45Z",
+      "release_id": 491748210,
+      "tag": "m-elitebook-8840p-8840w-03ec45",
+      "board": null,
+      "pdf": {
+        "name": "EliteBook_8840P_8840W.pdf",
+        "original_name": "EliteBook 8840P_8840W.pdf",
+        "size": 861006,
+        "sha256": "db435597d81fe66cef0b7b27bf3cd477c97f42ee59889066fe8c25adc90b9b81",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-elitebook-8840p-8840w-03ec45/EliteBook_8840P_8840W.pdf",
+        "asset_id": 917584222
+      }
+    },
     {
       "id": "ct8-1213-b2a-1-52d950",
       "title": "CT8-1213-B2A-1",
