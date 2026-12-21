@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:49Z",
+  "updated": "2026-12-21T20:03:55Z",
   "models": [
+    {
+      "id": "ms6531-1-0-8eed0f",
+      "title": "ms6531-1.0",
+      "description": "",
+      "added": "2026-12-21T20:03:53Z",
+      "updated": "2026-12-21T20:03:53Z",
+      "release_id": 491775078,
+      "tag": "m-ms6531-1-0-8eed0f",
+      "board": null,
+      "pdf": {
+        "name": "ms6531-1.0.pdf",
+        "original_name": "ms6531-1.0.PDF",
+        "size": 608849,
+        "sha256": "dcc624dabd20ca63e0fa5cf0cd26dfd901a4c56dc6ac9384b1366d6b316fd62b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6531-1-0-8eed0f/ms6531-1.0.pdf",
+        "asset_id": 917648507
+      }
+    },
     {
       "id": "ms6531-0a-5f6285",
       "title": "ms6531-0a",
