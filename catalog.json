@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:42Z",
+  "updated": "2026-12-21T19:47:50Z",
   "models": [
+    {
+      "id": "hp-520-9a7d34",
+      "title": "HP 520",
+      "description": "",
+      "added": "2026-12-21T19:47:45Z",
+      "updated": "2026-12-21T19:47:45Z",
+      "release_id": 491749650,
+      "tag": "m-hp-520-9a7d34",
+      "board": null,
+      "pdf": {
+        "name": "HP_520.pdf",
+        "original_name": "HP 520.pdf",
+        "size": 941260,
+        "sha256": "ffc5d5c0953cbc771b8404230895f468af3e276124c8fd2eacaf7b839403e61d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-520-9a7d34/HP_520.pdf",
+        "asset_id": 917588389
+      }
+    },
     {
       "id": "hp-500-397c1d",
       "title": "HP 500",
