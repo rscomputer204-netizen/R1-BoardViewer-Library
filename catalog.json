@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:52Z",
+  "updated": "2026-12-21T17:37:58Z",
   "models": [
+    {
+      "id": "cheela-2-0-acer-9920-9920g-rev-a01-d62c8c",
+      "title": "CHEELA 2.0 ACER 9920-9920G_REV.A01",
+      "description": "",
+      "added": "2026-12-21T17:37:54Z",
+      "updated": "2026-12-21T17:37:54Z",
+      "release_id": 491595641,
+      "tag": "m-cheela-2-0-acer-9920-9920g-rev-a01-d62c8c",
+      "board": null,
+      "pdf": {
+        "name": "CHEELA_2.0_ACER_9920-9920G_REV.A01.pdf",
+        "original_name": "CHEELA 2.0 ACER 9920-9920G_REV.A01.pdf",
+        "size": 681528,
+        "sha256": "209d1062f32dfe6eb7ce9a66e6b267731c05a979a1d1faa138d786ce1b926c44",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cheela-2-0-acer-9920-9920g-rev-a01-d62c8c/CHEELA_2.0_ACER_9920-9920G_REV.A01.pdf",
+        "asset_id": 917077462
+      }
+    },
     {
       "id": "c5v01-ls-e892p-r1a-lid-170216-csd-f9bfe6",
       "title": "C5V01 ls_e892p r1a_lid_170216_CSD",
