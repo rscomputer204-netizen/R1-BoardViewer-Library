@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:07:54Z",
+  "updated": "2026-12-21T19:08:00Z",
   "models": [
+    {
+      "id": "asrock-z170-pro4-rev-1-01-70-mxgzg0-a01-75ee5e",
+      "title": "ASROCK Z170 PRO4 REV 1.01 70-MXGZG0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:07:57Z",
+      "updated": "2026-12-21T19:07:57Z",
+      "release_id": 491703110,
+      "tag": "m-asrock-z170-pro4-rev-1-01-70-mxgzg0-a01-75ee5e",
+      "board": {
+        "name": "ASROCK_Z170_PRO4_REV_1.01_70-MXGZG0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z170 PRO4 REV 1.01 70-MXGZG0-A01 (BOARDVIEW).fz",
+        "size": 409906,
+        "sha256": "ea5c332155daf32858749a11539dfd1b37db098219200239ecc4eff6ae92d51e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-pro4-rev-1-01-70-mxgzg0-a01-75ee5e/ASROCK_Z170_PRO4_REV_1.01_70-MXGZG0-A01_BOARDVIEW.fz",
+        "asset_id": 917437619
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170-oc-formula-rev-1-03-70-mxgr8-383981",
       "title": "ASROCK Z170 OC FORMULA REV 1.03 70-MXGR80-B12 (BOARDVIEW)",
