@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:43Z",
+  "updated": "2026-12-21T18:54:49Z",
   "models": [
+    {
+      "id": "asrock-990fx-extreme3-rev-1-01-boardview-2cfbe8",
+      "title": "ASROCK 990FX EXTREME3 REV 1.01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:54:46Z",
+      "updated": "2026-12-21T18:54:46Z",
+      "release_id": 491687313,
+      "tag": "m-asrock-990fx-extreme3-rev-1-01-boardview-2cfbe8",
+      "board": {
+        "name": "ASROCK_990FX_EXTREME3_REV_1.01_BOARDVIEW.fz",
+        "original_name": "ASROCK 990FX EXTREME3 REV 1.01 (BOARDVIEW).fz",
+        "size": 453053,
+        "sha256": "e6f5137e844a31294855c37f53a9ab6cebf173e63b0b0e50128e2548f983e6a1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-990fx-extreme3-rev-1-01-boardview-2cfbe8/ASROCK_990FX_EXTREME3_REV_1.01_BOARDVIEW.fz",
+        "asset_id": 917385772
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-970m-pro3-rev1-02-70-mxgxe0-a02-b-691d71",
       "title": "Asrock 970M PRO3 Rev1.02 (70-MXGXE0-A02) Boardview (FZ)",
