@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:11Z",
+  "updated": "2026-12-21T19:49:17Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c700-hp-g7000-compal-3317d3",
+      "title": "HP Compaq Presario C700 HP G7000 - COMPAL LA-3732P IBL80 - REV 1.0Sec",
+      "description": "",
+      "added": "2026-12-21T19:49:14Z",
+      "updated": "2026-12-21T19:49:14Z",
+      "release_id": 491752016,
+      "tag": "m-hp-compaq-presario-c700-hp-g7000-compal-3317d3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_C700_HP_G7000_-_COMPAL_LA-3732P_IBL80_-_REV_1.0Sec.pdf",
+        "original_name": "HP Compaq Presario C700 HP G7000 - COMPAL LA-3732P IBL80 - REV 1.0Sec.pdf",
+        "size": 1017474,
+        "sha256": "8f57d86f822a277f1b6679fbf213f72ecd14e3a5410d18ca8d4744443fb493d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c700-hp-g7000-compal-3317d3/HP_Compaq_Presario_C700_HP_G7000_-_COMPAL_LA-3732P_IBL80_-_REV_1.0Sec.pdf",
+        "asset_id": 917593904
+      }
+    },
     {
       "id": "hp-compaq-presario-c700-compal-la-4031-j-eca807",
       "title": "HP COMPAQ PRESARIO C700 - COMPAL LA-4031 JBL81 - REV 1.0",
