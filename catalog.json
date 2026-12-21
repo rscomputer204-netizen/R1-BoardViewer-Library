@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:43Z",
+  "updated": "2026-12-21T17:44:50Z",
   "models": [
+    {
+      "id": "quanta-zav-rev-1a-acer-a513-52-df8321",
+      "title": "QUANTA ZAV REV 1A (ACER A513-52)",
+      "description": "",
+      "added": "2026-12-21T17:44:46Z",
+      "updated": "2026-12-21T17:44:46Z",
+      "release_id": 491604098,
+      "tag": "m-quanta-zav-rev-1a-acer-a513-52-df8321",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZAV_REV_1A_ACER_A513-52.pdf",
+        "original_name": "QUANTA ZAV REV 1A (ACER A513-52).pdf",
+        "size": 1202803,
+        "sha256": "29c9b04ac81059436bf5723d40b89bad85d9ff63758287355314c0cdef92693b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zav-rev-1a-acer-a513-52-df8321/QUANTA_ZAV_REV_1A_ACER_A513-52.pdf",
+        "asset_id": 917105310
+      }
+    },
     {
       "id": "quanta-zas-rev-1a-acer-aspire-a315-01291c",
       "title": "QUANTA ZAS REV 1A (ACER ASPIRE A315)",
