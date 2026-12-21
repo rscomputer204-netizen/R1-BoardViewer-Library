@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:32Z",
+  "updated": "2026-12-21T17:24:38Z",
   "models": [
+    {
+      "id": "acer-cnote-sc-f07959",
+      "title": "Acer CNote - SC",
+      "description": "",
+      "added": "2026-12-21T17:24:34Z",
+      "updated": "2026-12-21T17:24:34Z",
+      "release_id": 491577340,
+      "tag": "m-acer-cnote-sc-f07959",
+      "board": null,
+      "pdf": {
+        "name": "Acer_CNote_-_SC.pdf",
+        "original_name": "Acer CNote - SC.pdf",
+        "size": 942930,
+        "sha256": "b3d3b1ae6114cf30c4359a46a5154ba7bd421daac208e201f0d54a61179d10a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-cnote-sc-f07959/Acer_CNote_-_SC.pdf",
+        "asset_id": 917021417
+      }
+    },
     {
       "id": "acer-chromebook-11-cb3-131-quanta-zhs-re-bc9214",
       "title": "ACER CHROMEBOOK 11 CB3-131 QUANTA ZHS REV 1A",
