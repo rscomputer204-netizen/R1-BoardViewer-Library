@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:27Z",
+  "updated": "2026-12-21T20:19:34Z",
   "models": [
+    {
+      "id": "ms7082-00a-0531-acd3f3",
+      "title": "MS7082-00a_0531",
+      "description": "",
+      "added": "2026-12-21T20:19:30Z",
+      "updated": "2026-12-21T20:19:30Z",
+      "release_id": 491802712,
+      "tag": "m-ms7082-00a-0531-acd3f3",
+      "board": null,
+      "pdf": {
+        "name": "MS7082-00a_0531.pdf",
+        "original_name": "MS7082-00a_0531.pdf",
+        "size": 967973,
+        "sha256": "65db23ebea9650a8aca85aa8773468b5f81d11d90a7bcb5612a14678e4baee87",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7082-00a-0531-acd3f3/MS7082-00a_0531.pdf",
+        "asset_id": 917707529
+      }
+    },
     {
       "id": "ms-7080v0a-1ab409",
       "title": "ms-7080v0a",
