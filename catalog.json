@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:05:42Z",
+  "updated": "2026-12-21T20:05:49Z",
   "models": [
+    {
+      "id": "ms6568-0a1123-7-97ac00",
+      "title": "ms6568-0a1123-7",
+      "description": "",
+      "added": "2026-12-21T20:05:46Z",
+      "updated": "2026-12-21T20:05:46Z",
+      "release_id": 491777626,
+      "tag": "m-ms6568-0a1123-7-97ac00",
+      "board": null,
+      "pdf": {
+        "name": "ms6568-0a1123-7.pdf",
+        "original_name": "ms6568-0a1123-7.pdf",
+        "size": 953082,
+        "sha256": "b647d4ce33baeec57ee753322b63e8fbb3a35f78d0472db89e0ffee8ba1ffc23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6568-0a1123-7-97ac00/ms6568-0a1123-7.pdf",
+        "asset_id": 917655708
+      }
+    },
     {
       "id": "ms6553-100-7dcc5e",
       "title": "MS6553_100",
