@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:27Z",
+  "updated": "2026-12-21T19:54:34Z",
   "models": [
+    {
+      "id": "hp-dv1000-1e8a82",
+      "title": "hp_dv1000",
+      "description": "",
+      "added": "2026-12-21T19:54:31Z",
+      "updated": "2026-12-21T19:54:31Z",
+      "release_id": 491761848,
+      "tag": "m-hp-dv1000-1e8a82",
+      "board": null,
+      "pdf": {
+        "name": "hp_dv1000.pdf",
+        "original_name": "hp_dv1000.pdf",
+        "size": 940587,
+        "sha256": "be2d5ad9f9a6c2f8c8af2be8d7d45ebf8ca09933da1c578d269db93259b4a28d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv1000-1e8a82/hp_dv1000.pdf",
+        "asset_id": 917613743
+      }
+    },
     {
       "id": "hp-dv7-amd-compal-la-4093p-jbk00-rev-1-0-127147",
       "title": "HP_DV7_AMD_-_COMPAL_LA-4093P_-_JBK00_-_REV_1.0",
