@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:32:56Z",
+  "updated": "2026-12-21T17:33:03Z",
   "models": [
+    {
+      "id": "acer-aspire-4935-compal-la-4492p-kal90-k-fbea20",
+      "title": "Acer_Aspire_4935_COMPAL_LA-4492P_-_KAL90_KALH0",
+      "description": "",
+      "added": "2026-12-21T17:33:00Z",
+      "updated": "2026-12-21T17:33:00Z",
+      "release_id": 491589054,
+      "tag": "m-acer-aspire-4935-compal-la-4492p-kal90-k-fbea20",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4935_COMPAL_LA-4492P_-_KAL90_KALH0.pdf",
+        "original_name": "Acer_Aspire_4935_COMPAL_LA-4492P_-_KAL90_KALH0.pdf",
+        "size": 1625226,
+        "sha256": "f972eb7dc806da21fa3e2769139b4b0518144af213f388d86c3ac6691fee30c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4935-compal-la-4492p-kal90-k-fbea20/Acer_Aspire_4935_COMPAL_LA-4492P_-_KAL90_KALH0.pdf",
+        "asset_id": 917057697
+      }
+    },
     {
       "id": "acer-aspire-4741zg-emachines-d730-wistro-da2fcc",
       "title": "Acer_Aspire_4741ZG_eMachines_D730_-_WISTRON_HM42-CP_JE40-CP_-_REV_SC",
