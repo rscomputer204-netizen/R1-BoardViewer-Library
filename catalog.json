@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:28Z",
+  "updated": "2026-12-21T19:00:34Z",
   "models": [
+    {
+      "id": "asrock-h97-pro4-rev-1-01-70-mxguh0-a01-b-cf49d2",
+      "title": "ASROCK H97 PRO4 REV 1.01 70-MXGUH0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:00:32Z",
+      "updated": "2026-12-21T19:00:32Z",
+      "release_id": 491694190,
+      "tag": "m-asrock-h97-pro4-rev-1-01-70-mxguh0-a01-b-cf49d2",
+      "board": {
+        "name": "ASROCK_H97_PRO4_REV_1.01_70-MXGUH0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK H97 PRO4 REV 1.01 70-MXGUH0-A01 (BOARDVIEW).fz",
+        "size": 339584,
+        "sha256": "104a5a5f8e5b19df7def2dcac2e06d19df5127b62bee0c2afb649104a9973c6b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h97-pro4-rev-1-01-70-mxguh0-a01-b-cf49d2/ASROCK_H97_PRO4_REV_1.01_70-MXGUH0-A01_BOARDVIEW.fz",
+        "asset_id": 917408306
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h91m-plus-rev-1-00-70-mxgwh0-a01-9b609b",
       "title": "ASRock H91M-Plus Rev 1.00 (70-MXGWH0-A01)",
