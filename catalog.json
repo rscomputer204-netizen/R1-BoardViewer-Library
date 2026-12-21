@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:23Z",
+  "updated": "2026-12-21T17:40:29Z",
   "models": [
+    {
+      "id": "jv50-mv-1-0109-480f78",
+      "title": "JV50_MV_-1_0109",
+      "description": "",
+      "added": "2026-12-21T17:40:25Z",
+      "updated": "2026-12-21T17:40:25Z",
+      "release_id": 491598927,
+      "tag": "m-jv50-mv-1-0109-480f78",
+      "board": null,
+      "pdf": {
+        "name": "JV50_MV_-1_0109.pdf",
+        "original_name": "JV50_MV_-1_0109.pdf",
+        "size": 1696189,
+        "sha256": "e13ac4b1ed782cb248699f799a763a5949b2899215322e9fbfe2c9daebefc254",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-jv50-mv-1-0109-480f78/JV50_MV_-1_0109.pdf",
+        "asset_id": 917087802
+      }
+    },
     {
       "id": "jm31-cp-81afdc",
       "title": "JM31_CP",
