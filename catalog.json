@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:08:47Z",
+  "updated": "2026-12-21T20:08:55Z",
   "models": [
+    {
+      "id": "ms6705v0b-b3598c",
+      "title": "ms6705v0b",
+      "description": "",
+      "added": "2026-12-21T20:08:51Z",
+      "updated": "2026-12-21T20:08:51Z",
+      "release_id": 491782539,
+      "tag": "m-ms6705v0b-b3598c",
+      "board": null,
+      "pdf": {
+        "name": "ms6705v0b.pdf",
+        "original_name": "ms6705v0b.pdf",
+        "size": 723602,
+        "sha256": "2701034f6966897a2e3ac3711e44fab7f38ecc077d0d5dee1d4c8f114e35eed3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6705v0b-b3598c/ms6705v0b.pdf",
+        "asset_id": 917667823
+      }
+    },
     {
       "id": "ms6705v0aecn0523-89f57f",
       "title": "MS6705V0AECN0523",
