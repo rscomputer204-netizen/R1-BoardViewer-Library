@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:08:26Z",
+  "updated": "2026-12-21T19:08:32Z",
   "models": [
+    {
+      "id": "asrock-z170m-oc-formula-70-mxb0q0-a02-re-acb42a",
+      "title": "ASROCK Z170M OC FORMULA 70-MXB0Q0-A02 REV 1.03 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:08:29Z",
+      "updated": "2026-12-21T19:08:29Z",
+      "release_id": 491703738,
+      "tag": "m-asrock-z170m-oc-formula-70-mxb0q0-a02-re-acb42a",
+      "board": {
+        "name": "ASROCK_Z170M_OC_FORMULA_70-MXB0Q0-A02_REV_1.03_BOARDVIEW.fz",
+        "original_name": "ASROCK Z170M OC FORMULA 70-MXB0Q0-A02 REV 1.03 (BOARDVIEW).fz",
+        "size": 502210,
+        "sha256": "eefcff1427c8379f4aeb431cf7004b007b80d3779861f4cfff3d06750481680a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170m-oc-formula-70-mxb0q0-a02-re-acb42a/ASROCK_Z170M_OC_FORMULA_70-MXB0Q0-A02_REV_1.03_BOARDVIEW.fz",
+        "asset_id": 917440468
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z170m-extreme4-70-mxb0x0-b02-rev-de46fb",
       "title": "ASROCK Z170M EXTREME4 70-MXB0X0-B02 REV 1.02 (BOARDVIEW)",
