@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:00Z",
+  "updated": "2026-12-21T20:03:07Z",
   "models": [
+    {
+      "id": "ms-6501-1-0-658b14",
+      "title": "MS-6501 1.0",
+      "description": "",
+      "added": "2026-12-21T20:03:03Z",
+      "updated": "2026-12-21T20:03:03Z",
+      "release_id": 491773787,
+      "tag": "m-ms-6501-1-0-658b14",
+      "board": null,
+      "pdf": {
+        "name": "MS-6501_1.0.pdf",
+        "original_name": "MS-6501 1.0.PDF",
+        "size": 804605,
+        "sha256": "9937b366b89e4e65e5755ecf0daebe4d0874416afd8403fa82e6536ac1da4bd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6501-1-0-658b14/MS-6501_1.0.pdf",
+        "asset_id": 917645543
+      }
+    },
     {
       "id": "ms-7a74-r1-0-b250-3dc9a3",
       "title": "MS-7A74-R1_0_B250",
