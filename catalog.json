@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:28:26Z",
+  "updated": "2026-12-21T20:28:34Z",
   "models": [
+    {
+      "id": "ms-7149-0d-303d58",
+      "title": "MS-7149-0D",
+      "description": "",
+      "added": "2026-12-21T20:28:30Z",
+      "updated": "2026-12-21T20:28:30Z",
+      "release_id": 491814399,
+      "tag": "m-ms-7149-0d-303d58",
+      "board": null,
+      "pdf": {
+        "name": "MS-7149-0D.pdf",
+        "original_name": "MS-7149-0D.pdf",
+        "size": 955876,
+        "sha256": "a4dfd2887d4525166b5f54bf666b7074f28fbd1ad79cdbabe0c45023e0ed9654",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7149-0d-303d58/MS-7149-0D.pdf",
+        "asset_id": 917740932
+      }
+    },
     {
       "id": "ms-7149-0c-7edd93",
       "title": "MS-7149-0C",
