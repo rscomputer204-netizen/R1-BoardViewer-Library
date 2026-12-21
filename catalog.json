@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:57Z",
+  "updated": "2026-12-21T17:24:03Z",
   "models": [
+    {
+      "id": "acer-aspire-timeline-4810-5810-wistron-j-ed60ae",
+      "title": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 DISCRETE - REV SB",
+      "description": "",
+      "added": "2026-12-21T17:23:59Z",
+      "updated": "2026-12-21T17:23:59Z",
+      "release_id": 491576591,
+      "tag": "m-acer-aspire-timeline-4810-5810-wistron-j-ed60ae",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_Timeline_4810_5810_-_WISTRON_JM41_DISCRETE_-_REV_SB.pdf",
+        "original_name": "Acer Aspire Timeline 4810 5810 - WISTRON JM41 DISCRETE - REV SB.pdf",
+        "size": 1379436,
+        "sha256": "c04d3b3398f76ea0ce6be2c5d8329c0505bb225282d13950163e24d95def8ad7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-timeline-4810-5810-wistron-j-ed60ae/Acer_Aspire_Timeline_4810_5810_-_WISTRON_JM41_DISCRETE_-_REV_SB.pdf",
+        "asset_id": 917019037
+      }
+    },
     {
       "id": "acer-aspire-s5-371-s5-371t-compal-la-d59-bcf4db",
       "title": "ACER ASPIRE S5-371 S5-371T COMPAL LA-D591P B3ZMS REV 2.0",
