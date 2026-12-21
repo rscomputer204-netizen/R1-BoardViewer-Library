@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:35Z",
+  "updated": "2026-12-21T19:55:41Z",
   "models": [
+    {
+      "id": "hp-tx1000-5ece28",
+      "title": "HP_TX1000",
+      "description": "",
+      "added": "2026-12-21T19:55:38Z",
+      "updated": "2026-12-21T19:55:38Z",
+      "release_id": 491763295,
+      "tag": "m-hp-tx1000-5ece28",
+      "board": null,
+      "pdf": {
+        "name": "HP_TX1000.pdf",
+        "original_name": "HP_TX1000.pdf",
+        "size": 1432613,
+        "sha256": "adcdab242c099402446c18fd525c5547e350b1627b9309d5c0e8473cb0b9759a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-tx1000-5ece28/HP_TX1000.pdf",
+        "asset_id": 917618001
+      }
+    },
     {
       "id": "hp-probook-4311s-3a4eb4",
       "title": "HP_ProBook_4311s",
