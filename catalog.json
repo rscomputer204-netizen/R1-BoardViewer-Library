@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:32Z",
+  "updated": "2026-12-21T19:09:40Z",
   "models": [
+    {
+      "id": "asrock-a88m-g3-1-rev-1-02-70-mxb100-b01-33f2fe",
+      "title": "ASRock_A88M-G3.1_Rev_1.02_70-MXB100-B01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:36Z",
+      "updated": "2026-12-21T19:09:36Z",
+      "release_id": 491704954,
+      "tag": "m-asrock-a88m-g3-1-rev-1-02-70-mxb100-b01-33f2fe",
+      "board": {
+        "name": "ASRock_A88M-G3.1_Rev_1.02_70-MXB100-B01_BoardView.fz",
+        "original_name": "ASRock_A88M-G3.1_Rev_1.02_70-MXB100-B01_BoardView.fz",
+        "size": 337481,
+        "sha256": "adad5038ed1915cc8b672f520737134bc2267089f92c38bdde83741e99ba920e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a88m-g3-1-rev-1-02-70-mxb100-b01-33f2fe/ASRock_A88M-G3.1_Rev_1.02_70-MXB100-B01_BoardView.fz",
+        "asset_id": 917444651
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a78-m1-rev-1-01a-69m225x10a05-5dbd0a",
       "title": "ASROCK_A78-M1_Rev_1.01A_69M225X10A05_",
