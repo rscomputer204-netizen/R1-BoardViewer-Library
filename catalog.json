@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:40Z",
+  "updated": "2026-12-21T19:10:47Z",
   "models": [
+    {
+      "id": "asrock-emx-btx-n-n2930-r1-07-5475f3",
+      "title": "ASROCK_EMX-BTX-N_N2930_R1.07",
+      "description": "",
+      "added": "2026-12-21T19:10:43Z",
+      "updated": "2026-12-21T19:10:43Z",
+      "release_id": 491706300,
+      "tag": "m-asrock-emx-btx-n-n2930-r1-07-5475f3",
+      "board": {
+        "name": "ASROCK_EMX-BTX-N_N2930_R1.07.fz",
+        "original_name": "ASROCK_EMX-BTX-N_N2930_R1.07.fz",
+        "size": 347174,
+        "sha256": "cf136497ebc63c55ec0cacb0ffb93fe414defa45f5e8cb342ea5c26a4570083c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-emx-btx-n-n2930-r1-07-5475f3/ASROCK_EMX-BTX-N_N2930_R1.07.fz",
+        "asset_id": 917448778
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-byt-t1-odm-rev-1-02-boardview-7e00ba",
       "title": "ASRock_BYT-T1_ODM_Rev_1.02_BoardView",
