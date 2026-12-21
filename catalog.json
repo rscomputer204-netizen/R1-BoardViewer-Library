@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:14:09Z",
+  "updated": "2026-12-21T19:14:15Z",
   "models": [
+    {
+      "id": "asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a02-43e560",
+      "title": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:14:13Z",
+      "updated": "2026-12-21T19:14:13Z",
+      "release_id": 491710464,
+      "tag": "m-asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a02-43e560",
+      "board": {
+        "name": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A02_BoardView.fz",
+        "original_name": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A02_BoardView.fz",
+        "size": 298833,
+        "sha256": "9134663d71c410648926e20c55116a22dcb53dc3b910ef0a22310a470b095c47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a02-43e560/ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A02_BoardView.fz",
+        "asset_id": 917462759
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-g41c-gs-r2-rev-2-01-70-mxgu10-a01-ea949f",
       "title": "ASROCK_G41C-GS_R2_Rev_2.01_70-MXGU10-A01_BoardView",
