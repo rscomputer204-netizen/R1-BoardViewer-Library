@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:41Z",
+  "updated": "2026-12-21T17:40:48Z",
   "models": [
+    {
+      "id": "la4201p-cantigag-kb926-mxm2-4c5502",
+      "title": "LA4201P_CantigaG_KB926_MXM2",
+      "description": "",
+      "added": "2026-12-21T17:40:44Z",
+      "updated": "2026-12-21T17:40:44Z",
+      "release_id": 491599298,
+      "tag": "m-la4201p-cantigag-kb926-mxm2-4c5502",
+      "board": null,
+      "pdf": {
+        "name": "LA4201P_CantigaG_KB926_MXM2.pdf",
+        "original_name": "LA4201P_CantigaG_KB926_MXM2.pdf",
+        "size": 1280253,
+        "sha256": "1d4f66298bdd1a72c3d5cca3f3629cc56c72a2e4c2e83bc8b25fa68f43c4be09",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la4201p-cantigag-kb926-mxm2-4c5502/LA4201P_CantigaG_KB926_MXM2.pdf",
+        "asset_id": 917088870
+      }
+    },
     {
       "id": "kav60-la-5141p-48da8a",
       "title": "kav60 la-5141p",
