@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:47Z",
+  "updated": "2026-12-21T19:12:53Z",
   "models": [
+    {
+      "id": "asrock-fm2a88m-hd-rev1-03-70-mxgrx0-a36-5d1193",
+      "title": "ASRock_FM2A88M-HD+_Rev1.03_70-MXGRX0-A36_",
+      "description": "",
+      "added": "2026-12-21T19:12:50Z",
+      "updated": "2026-12-21T19:12:50Z",
+      "release_id": 491708729,
+      "tag": "m-asrock-fm2a88m-hd-rev1-03-70-mxgrx0-a36-5d1193",
+      "board": {
+        "name": "ASRock_FM2A88M-HD_Rev1.03_70-MXGRX0-A36.fz",
+        "original_name": "ASRock_FM2A88M-HD+_Rev1.03_70-MXGRX0-A36_.fz",
+        "size": 371777,
+        "sha256": "59c56f7a836906726aadea0f1daa12fdffb146f76ea04e83a87d077906b079d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88m-hd-rev1-03-70-mxgrx0-a36-5d1193/ASRock_FM2A88M-HD_Rev1.03_70-MXGRX0-A36.fz",
+        "asset_id": 917457273
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88m-hd-rev-3-boardview-df4fc8",
       "title": "ASRock_FM2A88M-HD+_Rev_3_BoardView",
