@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:00Z",
+  "updated": "2026-12-21T19:13:06Z",
   "models": [
+    {
+      "id": "asrock-fm2a88x-extreme4-rev-1-02-70-mxgr-8dbc6a",
+      "title": "ASROCK_FM2A88X_EXTREME4+_Rev_1.02_70-MXGRT0-A22_",
+      "description": "",
+      "added": "2026-12-21T19:13:03Z",
+      "updated": "2026-12-21T19:13:03Z",
+      "release_id": 491708955,
+      "tag": "m-asrock-fm2a88x-extreme4-rev-1-02-70-mxgr-8dbc6a",
+      "board": {
+        "name": "ASROCK_FM2A88X_EXTREME4_Rev_1.02_70-MXGRT0-A22.fz",
+        "original_name": "ASROCK_FM2A88X_EXTREME4+_Rev_1.02_70-MXGRT0-A22_.fz",
+        "size": 470119,
+        "sha256": "bbc8329dc338033ba48460932b1ae456dc0c46a8430332e5159b1c25c527b92d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88x-extreme4-rev-1-02-70-mxgr-8dbc6a/ASROCK_FM2A88X_EXTREME4_Rev_1.02_70-MXGRT0-A22.fz",
+        "asset_id": 917458147
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88m-hd-rev2-2-01-60-mxgv13-a0-aeff8b",
       "title": "ASRock_FM2A88M-HD+_Rev2_2.01_60-MXGV13-A01_",
