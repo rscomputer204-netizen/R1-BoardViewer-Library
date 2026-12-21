@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:12:29Z",
+  "updated": "2026-12-21T20:12:37Z",
   "models": [
+    {
+      "id": "ms6739-100-1216-9f7251",
+      "title": "MS6739-100-1216",
+      "description": "",
+      "added": "2026-12-21T20:12:34Z",
+      "updated": "2026-12-21T20:12:34Z",
+      "release_id": 491788906,
+      "tag": "m-ms6739-100-1216-9f7251",
+      "board": null,
+      "pdf": {
+        "name": "MS6739-100-1216.pdf",
+        "original_name": "MS6739-100-1216.pdf",
+        "size": 519280,
+        "sha256": "01fb2496a986ed13826b47cf1f21c87b339be93a81152ce3b955a6f700bd8b9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6739-100-1216-9f7251/MS6739-100-1216.pdf",
+        "asset_id": 917681202
+      }
+    },
     {
       "id": "ms6739-0b-1205-141f86",
       "title": "ms6739-0b-1205",
