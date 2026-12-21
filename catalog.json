@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:22:51Z",
+  "updated": "2026-12-21T19:22:58Z",
   "models": [
+    {
+      "id": "asrock-mx3160n-n3160-rev-1-00-70-ppg0m0-3d6f2c",
+      "title": "ASRock_MX3160N_N3160_Rev_1.00_70-PPG0M0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:22:55Z",
+      "updated": "2026-12-21T19:22:55Z",
+      "release_id": 491719927,
+      "tag": "m-asrock-mx3160n-n3160-rev-1-00-70-ppg0m0-3d6f2c",
+      "board": {
+        "name": "ASRock_MX3160N_N3160_Rev_1.00_70-PPG0M0-A01_BoardView.fz",
+        "original_name": "ASRock_MX3160N_N3160_Rev_1.00_70-PPG0M0-A01_BoardView.fz",
+        "size": 360801,
+        "sha256": "e994355515f5a1b7fb0e30da8a5ce8bacb6152cd4b26c3381f894819fc5c1435",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-mx3160n-n3160-rev-1-00-70-ppg0m0-3d6f2c/ASRock_MX3160N_N3160_Rev_1.00_70-PPG0M0-A01_BoardView.fz",
+        "asset_id": 917494125
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-m3a78gm-le-128m-rev-1-02-70-mxgcg-a47ccd",
       "title": "ASRock_M3A78GM-LE-128M_Rev_1.02_70-MXGCG0-B01_BoardView",
