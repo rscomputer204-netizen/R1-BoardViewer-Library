@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:35Z",
+  "updated": "2026-12-21T17:28:41Z",
   "models": [
+    {
+      "id": "acer-timelinex-5820tg-4b3595",
+      "title": "ACER TimelineX 5820TG",
+      "description": "",
+      "added": "2026-12-21T17:28:38Z",
+      "updated": "2026-12-21T17:28:38Z",
+      "release_id": 491582859,
+      "tag": "m-acer-timelinex-5820tg-4b3595",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TimelineX_5820TG.pdf",
+        "original_name": "ACER TimelineX 5820TG.pdf",
+        "size": 976520,
+        "sha256": "1cfa1cb3112a1210b8abce9cc3ac9a57240cae099cfb0e32045e7d7b3fb507ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-timelinex-5820tg-4b3595/ACER_TimelineX_5820TG.pdf",
+        "asset_id": 917038137
+      }
+    },
     {
       "id": "acer-timeline-3810t-635603",
       "title": "ACER Timeline 3810T",
