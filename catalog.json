@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:15Z",
+  "updated": "2026-12-21T17:16:19Z",
   "models": [
+    {
+      "id": "acer-7750-7750g-compal-la-6911p-r0-3-458f4f",
+      "title": "Acer 7750_7750G Compal LA-6911P r0.3",
+      "description": "",
+      "added": "2026-12-21T17:16:17Z",
+      "updated": "2026-12-21T17:16:17Z",
+      "release_id": 491567174,
+      "tag": "m-acer-7750-7750g-compal-la-6911p-r0-3-458f4f",
+      "board": null,
+      "pdf": {
+        "name": "Acer_7750_7750G_Compal_LA-6911P_r0.3.pdf",
+        "original_name": "Acer 7750_7750G Compal LA-6911P r0.3.pdf",
+        "size": 1118720,
+        "sha256": "b5a29d6c1ae48e7c6a867c879a5178f51e77200c5b5bf43a0a17e4b168d98dd1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-7750-7750g-compal-la-6911p-r0-3-458f4f/Acer_7750_7750G_Compal_LA-6911P_r0.3.pdf",
+        "asset_id": 916985052
+      }
+    },
     {
       "id": "acer-7736-gm45-jv71-mv-ddr3-2c1688",
       "title": "ACER 7736 GM45 JV71-MV_DDR3",
