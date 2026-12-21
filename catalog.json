@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:33:42Z",
+  "updated": "2026-12-21T17:33:48Z",
   "models": [
+    {
+      "id": "acer-aspire-5570-quanta-zr1-5166f6",
+      "title": "Acer_Aspire_5570_Quanta_ZR1",
+      "description": "",
+      "added": "2026-12-21T17:33:45Z",
+      "updated": "2026-12-21T17:33:45Z",
+      "release_id": 491589993,
+      "tag": "m-acer-aspire-5570-quanta-zr1-5166f6",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5570_Quanta_ZR1.pdf",
+        "original_name": "Acer_Aspire_5570_Quanta_ZR1.PDF",
+        "size": 1625555,
+        "sha256": "47da5420a9c537bca2cd309ed7d2ef8b87f8308b990f564c3446c63d4e620730",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5570-quanta-zr1-5166f6/Acer_Aspire_5570_Quanta_ZR1.pdf",
+        "asset_id": 917060743
+      }
+    },
     {
       "id": "acer-aspire-5538-7538-compal-la-5401p-na-bf97f1",
       "title": "Acer_Aspire_5538_7538_-_COMPAL_LA-5401P_NAL00_-_REV_0.2Sec",
