@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:08Z",
+  "updated": "2026-12-21T17:18:13Z",
   "models": [
+    {
+      "id": "acer-aspire-4320-4720-4720g-4720z-quanta-fbef8c",
+      "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - AUDIO BOARD",
+      "description": "",
+      "added": "2026-12-21T17:18:10Z",
+      "updated": "2026-12-21T17:18:10Z",
+      "release_id": 491569461,
+      "tag": "m-acer-aspire-4320-4720-4720g-4720z-quanta-fbef8c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_AUDIO_BOARD.pdf",
+        "original_name": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - AUDIO BOARD.pdf",
+        "size": 32298,
+        "sha256": "929c6ca8f0b4ff14fe592ec295c14caf25ab171b1251d9e71e2d1fa22a175bc6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4320-4720-4720g-4720z-quanta-fbef8c/Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_AUDIO_BOARD.pdf",
+        "asset_id": 916993330
+      }
+    },
     {
       "id": "acer-aspire-4310-wistron-volvi-a60c3a",
       "title": "Acer Aspire 4310 - WISTRON VOLVI",
