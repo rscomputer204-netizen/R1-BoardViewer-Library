@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:17Z",
+  "updated": "2026-12-21T19:47:23Z",
   "models": [
+    {
+      "id": "hp-245-g3-compal-la-a997p-rev-1-0-dcace6",
+      "title": "HP 245 G3 COMPAL LA-A997P REV 1.0",
+      "description": "",
+      "added": "2026-12-21T19:47:20Z",
+      "updated": "2026-12-21T19:47:20Z",
+      "release_id": 491748932,
+      "tag": "m-hp-245-g3-compal-la-a997p-rev-1-0-dcace6",
+      "board": null,
+      "pdf": {
+        "name": "HP_245_G3_COMPAL_LA-A997P_REV_1.0.pdf",
+        "original_name": "HP 245 G3 COMPAL LA-A997P REV 1.0.pdf",
+        "size": 1806159,
+        "sha256": "888f9427a2cff4aff70bbafe16a1abf7801849c0bd6f5026a31a86ba51d91619",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-245-g3-compal-la-a997p-rev-1-0-dcace6/HP_245_G3_COMPAL_LA-A997P_REV_1.0.pdf",
+        "asset_id": 917586927
+      }
+    },
     {
       "id": "hp-15-j-15cru-6050a2548201-mb-x01-si-201-00de45",
       "title": "HP 15-J 15CRU 6050A2548201-MB-X01 SI 2012-10-03 Schematic Diagram",
