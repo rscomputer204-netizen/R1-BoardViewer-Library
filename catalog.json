@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:02Z",
+  "updated": "2026-12-21T17:19:07Z",
   "models": [
+    {
+      "id": "acer-aspire-5510-quanta-crane3-zl7-sc-649901",
+      "title": "Acer Aspire 5510 - QUANTA Crane3 ZL7 - SC",
+      "description": "",
+      "added": "2026-12-21T17:19:05Z",
+      "updated": "2026-12-21T17:19:05Z",
+      "release_id": 491570630,
+      "tag": "m-acer-aspire-5510-quanta-crane3-zl7-sc-649901",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5510_-_QUANTA_Crane3_ZL7_-_SC.pdf",
+        "original_name": "Acer Aspire 5510 - QUANTA Crane3 ZL7 - SC.pdf",
+        "size": 2049859,
+        "sha256": "8b8d8873380fd2aabdef0d11f2b76136b7fed5f737814f6bd8124adb6e9b2167",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5510-quanta-crane3-zl7-sc-649901/Acer_Aspire_5510_-_QUANTA_Crane3_ZL7_-_SC.pdf",
+        "asset_id": 916997381
+      }
+    },
     {
       "id": "acer-aspire-5020-wistron-bolsena-0bffb0",
       "title": "Acer Aspire 5020 - WISTRON BOLSENA",
