@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:04:59Z",
+  "updated": "2026-12-21T19:05:04Z",
   "models": [
+    {
+      "id": "asrock-z87-pro4-70-mxgpp0-a14-rev-1-05-b-dab69b",
+      "title": "ASROCK Z87 PRO4 (70-MXGPP0-A14 REV 1.05 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:05:01Z",
+      "updated": "2026-12-21T19:05:01Z",
+      "release_id": 491699758,
+      "tag": "m-asrock-z87-pro4-70-mxgpp0-a14-rev-1-05-b-dab69b",
+      "board": {
+        "name": "ASROCK_Z87_PRO4_70-MXGPP0-A14_REV_1.05_BOARDVIEW.fz",
+        "original_name": "ASROCK Z87 PRO4 (70-MXGPP0-A14 REV 1.05 (BOARDVIEW).fz",
+        "size": 397525,
+        "sha256": "83650d69c3f725abf8a8f1ae1c7157088ccdb49ae4666c42a97720a4aa8e36d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-pro4-70-mxgpp0-a14-rev-1-05-b-dab69b/ASROCK_Z87_PRO4_70-MXGPP0-A14_REV_1.05_BOARDVIEW.fz",
+        "asset_id": 917425693
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-killer-r1-01-70-mxgsd0-a02-6976e3",
       "title": "ASROCK Z87 KILLER R1.01(70-MXGSD0-A02)",
