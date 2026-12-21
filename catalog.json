@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:29Z",
+  "updated": "2026-12-21T17:23:35Z",
   "models": [
+    {
+      "id": "acer-aspire-one-d250-compal-la-5141p-kav-fa12e3",
+      "title": "Acer Aspire One D250 - COMPAL LA-5141P KAV60 - REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:23:32Z",
+      "updated": "2026-12-21T17:23:32Z",
+      "release_id": 491576034,
+      "tag": "m-acer-aspire-one-d250-compal-la-5141p-kav-fa12e3",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_D250_-_COMPAL_LA-5141P_KAV60_-_REV_1.0.pdf",
+        "original_name": "Acer Aspire One D250 - COMPAL LA-5141P KAV60 - REV 1.0.pdf",
+        "size": 1278733,
+        "sha256": "0f01a4cebc93a8d6e39a8884309a6318ebf44f5c5b68bc7cafc2e4552c1abcf7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-d250-compal-la-5141p-kav-fa12e3/Acer_Aspire_One_D250_-_COMPAL_LA-5141P_KAV60_-_REV_1.0.pdf",
+        "asset_id": 917017072
+      }
+    },
     {
       "id": "acer-aspire-one-d150-compal-la-4781p-kav-f33176",
       "title": "Acer Aspire One D150 - COMPAL LA-4781P KAV10 - REV 1.0",
