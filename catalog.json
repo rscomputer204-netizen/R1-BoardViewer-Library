@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:15:16Z",
+  "updated": "2026-12-21T19:15:22Z",
   "models": [
+    {
+      "id": "asrock-h61m-hg4-rev-1-01-70-mxgr70-a04-b-1ecd31",
+      "title": "ASRock_H61M-HG4_Rev_1.01_70-MXGR70-A04__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:15:20Z",
+      "updated": "2026-12-21T19:15:20Z",
+      "release_id": 491711612,
+      "tag": "m-asrock-h61m-hg4-rev-1-01-70-mxgr70-a04-b-1ecd31",
+      "board": {
+        "name": "ASRock_H61M-HG4_Rev_1.01_70-MXGR70-A04_BoardView.fz",
+        "original_name": "ASRock_H61M-HG4_Rev_1.01_70-MXGR70-A04__BoardView.fz",
+        "size": 248389,
+        "sha256": "5fd10cdac505fae1938b1f8ad39b28e003a927c7d38448aca53bc2572f5bab0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-hg4-rev-1-01-70-mxgr70-a04-b-1ecd31/ASRock_H61M-HG4_Rev_1.01_70-MXGR70-A04_BoardView.fz",
+        "asset_id": 917467193
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-hg4-rev-1-01-70-mxgr70-a01-b-7d4d1e",
       "title": "ASRock_H61M-HG4_Rev_1.01__70-MXGR70-A01__BoardView",
