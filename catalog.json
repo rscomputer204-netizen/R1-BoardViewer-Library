@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:49Z",
+  "updated": "2026-12-21T19:05:56Z",
   "models": [
+    {
+      "id": "asrock-z97m-anniversary-rev-1-01-70-mxgv-6b8d52",
+      "title": "ASROCK Z97M ANNIVERSARY REV 1.01 70-MXGVP0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:05:52Z",
+      "updated": "2026-12-21T19:05:52Z",
+      "release_id": 491700754,
+      "tag": "m-asrock-z97m-anniversary-rev-1-01-70-mxgv-6b8d52",
+      "board": {
+        "name": "ASROCK_Z97M_ANNIVERSARY_REV_1.01_70-MXGVP0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z97M ANNIVERSARY REV 1.01 70-MXGVP0-A01 (BOARDVIEW).fz",
+        "size": 285819,
+        "sha256": "2c29af8af3f96127ed1b07a87921af3a6fe27ed0322349055ce52d2b66975244",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97m-anniversary-rev-1-01-70-mxgv-6b8d52/ASROCK_Z97M_ANNIVERSARY_REV_1.01_70-MXGVP0-A01_BOARDVIEW.fz",
+        "asset_id": 917429270
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-pro4-rev-1-02-70-mxgts0-a01-b-9ad553",
       "title": "ASROCK Z97 PRO4 REV 1.02 70-MXGTS0-A01 (BOARDVIEW)",
