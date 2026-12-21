@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:38Z",
+  "updated": "2026-12-21T17:18:43Z",
   "models": [
+    {
+      "id": "acer-aspire-4743-4743z-je43-cp-rev-1-e0001a",
+      "title": "ACER ASPIRE 4743 4743Z JE43-CP REV -1",
+      "description": "",
+      "added": "2026-12-21T17:18:40Z",
+      "updated": "2026-12-21T17:18:40Z",
+      "release_id": 491570116,
+      "tag": "m-acer-aspire-4743-4743z-je43-cp-rev-1-e0001a",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_4743_4743Z_JE43-CP_REV_-1.pdf",
+        "original_name": "ACER ASPIRE 4743 4743Z JE43-CP REV -1.pdf",
+        "size": 1780541,
+        "sha256": "0c876e7b21117dcde4985506d57c983729f18eab0d440459f4932d79ac00e269",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4743-4743z-je43-cp-rev-1-e0001a/ACER_ASPIRE_4743_4743Z_JE43-CP_REV_-1.pdf",
+        "asset_id": 916995552
+      }
+    },
     {
       "id": "acer-aspire-4733z-quanta-zq5-rev-1a-rev-fcb6a0",
       "title": "Acer Aspire 4733Z Quanta ZQ5 Rev 1A Rev B",
