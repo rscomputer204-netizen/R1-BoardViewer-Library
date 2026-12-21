@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:03:32Z",
+  "updated": "2026-12-21T20:03:40Z",
   "models": [
+    {
+      "id": "ms6526v300ecn0513-0bfa43",
+      "title": "MS6526V300ECN0513",
+      "description": "",
+      "added": "2026-12-21T20:03:36Z",
+      "updated": "2026-12-21T20:03:36Z",
+      "release_id": 491774602,
+      "tag": "m-ms6526v300ecn0513-0bfa43",
+      "board": null,
+      "pdf": {
+        "name": "MS6526V300ECN0513.pdf",
+        "original_name": "MS6526V300ECN0513.pdf",
+        "size": 576367,
+        "sha256": "0f37c1758599b7bffb1f09808f5ad68058b1e868aac4efa19a995258d077ae16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6526v300ecn0513-0bfa43/MS6526V300ECN0513.pdf",
+        "asset_id": 917647558
+      }
+    },
     {
       "id": "ms6526v2a4ecn0510-15fece",
       "title": "MS6526V2A4ECN0510",
