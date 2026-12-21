@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:56Z",
+  "updated": "2026-12-21T19:06:03Z",
   "models": [
+    {
+      "id": "asrock-z170-extreme6-r1-04-70-mxgxq0-a13-d534ae",
+      "title": "ASROCK Z170 EXTREME6 R1.04 (70-MXGXQ0-A13)",
+      "description": "",
+      "added": "2026-12-21T19:05:59Z",
+      "updated": "2026-12-21T19:05:59Z",
+      "release_id": 491700895,
+      "tag": "m-asrock-z170-extreme6-r1-04-70-mxgxq0-a13-d534ae",
+      "board": {
+        "name": "ASROCK_Z170_EXTREME6_R1.04_70-MXGXQ0-A13.fz",
+        "original_name": "ASROCK Z170 EXTREME6 R1.04 (70-MXGXQ0-A13).fz",
+        "size": 548055,
+        "sha256": "d8a57fd4452c92050d7dae4cb5ba1eb67f9822fcd6c4aa6c4839b223b350a994",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z170-extreme6-r1-04-70-mxgxq0-a13-d534ae/ASROCK_Z170_EXTREME6_R1.04_70-MXGXQ0-A13.fz",
+        "asset_id": 917429765
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97m-anniversary-rev-1-01-70-mxgv-6b8d52",
       "title": "ASROCK Z97M ANNIVERSARY REV 1.01 70-MXGVP0-A01 (BOARDVIEW)",
