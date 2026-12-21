@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:10:25Z",
+  "updated": "2026-12-21T19:10:33Z",
   "models": [
+    {
+      "id": "asrock-b150a-x1-hyper-rev-1-01-70-mxb210-0c425c",
+      "title": "Asrock_B150A-X1_HYPER_Rev_1.01_70-MXB210-A11_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:10:29Z",
+      "updated": "2026-12-21T19:10:29Z",
+      "release_id": 491706016,
+      "tag": "m-asrock-b150a-x1-hyper-rev-1-01-70-mxb210-0c425c",
+      "board": {
+        "name": "Asrock_B150A-X1_HYPER_Rev_1.01_70-MXB210-A11_BoardView.fz",
+        "original_name": "Asrock_B150A-X1_HYPER_Rev_1.01_70-MXB210-A11_BoardView.fz",
+        "size": 379560,
+        "sha256": "9962cbdc3875ed495ffbd1e823cf341ef08671d97fd1539a1a6673a24c91107e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b150a-x1-hyper-rev-1-01-70-mxb210-0c425c/Asrock_B150A-X1_HYPER_Rev_1.01_70-MXB210-A11_BoardView.fz",
+        "asset_id": 917447777
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b150-pro4-d3-rev-1-02-boardview-41b59c",
       "title": "ASRock_B150_PRO4_D3_Rev_1.02_BoardView",
