@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:37:09Z",
+  "updated": "2026-12-21T17:37:15Z",
   "models": [
+    {
+      "id": "acer-aspire-9800-9810-9920-cheela-rev-00-1b8823",
+      "title": "Acer-Aspire-9800-9810-9920 Cheela Rev.000",
+      "description": "",
+      "added": "2026-12-21T17:37:12Z",
+      "updated": "2026-12-21T17:37:12Z",
+      "release_id": 491594595,
+      "tag": "m-acer-aspire-9800-9810-9920-cheela-rev-00-1b8823",
+      "board": null,
+      "pdf": {
+        "name": "Acer-Aspire-9800-9810-9920_Cheela_Rev.000.pdf",
+        "original_name": "Acer-Aspire-9800-9810-9920 Cheela Rev.000.pdf",
+        "size": 1148848,
+        "sha256": "47139c6af6417f4c8a08d97767d3cd8fab6b226e2be5902b39bc7a3de486aff6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-9800-9810-9920-cheela-rev-00-1b8823/Acer-Aspire-9800-9810-9920_Cheela_Rev.000.pdf",
+        "asset_id": 917074859
+      }
+    },
     {
       "id": "acer-aspire-5733z-4851-5742-gateway-nv55-d9c474",
       "title": "Acer-Aspire-5733Z-4851-5742-Gateway NV55C Series COMPAL-LA-6582P-PEW71-81-91-REV-0-2-pdf",
