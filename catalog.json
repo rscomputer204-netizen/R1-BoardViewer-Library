@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:47:03Z",
+  "updated": "2026-12-21T17:47:09Z",
   "models": [
+    {
+      "id": "quanta-zr7d-rev-3d-acer-aspire-5745dg-401194",
+      "title": "QUANTA ZR7D REV 3D (ACER ASPIRE 5745DG)",
+      "description": "",
+      "added": "2026-12-21T17:47:06Z",
+      "updated": "2026-12-21T17:47:06Z",
+      "release_id": 491606759,
+      "tag": "m-quanta-zr7d-rev-3d-acer-aspire-5745dg-401194",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZR7D_REV_3D_ACER_ASPIRE_5745DG.pdf",
+        "original_name": "QUANTA ZR7D REV 3D (ACER ASPIRE 5745DG).pdf",
+        "size": 1148124,
+        "sha256": "b68c56924a312074d28ae35d0cf4418137e79e44678a44c5f316c7b8d8f29454",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zr7d-rev-3d-acer-aspire-5745dg-401194/QUANTA_ZR7D_REV_3D_ACER_ASPIRE_5745DG.pdf",
+        "asset_id": 917114269
+      }
+    },
     {
       "id": "quanta-zqx-rev-1b-acer-aspire-r3-471t-7f5131",
       "title": "QUANTA ZQX REV 1B (ACER ASPIRE R3-471T )",
