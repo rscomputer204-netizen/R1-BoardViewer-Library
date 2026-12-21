@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:49Z",
+  "updated": "2026-12-21T17:29:55Z",
   "models": [
+    {
+      "id": "acer-travelmate-30303040-zh5-8bdd2b",
+      "title": "ACER TravelMate 30303040 ZH5",
+      "description": "",
+      "added": "2026-12-21T17:29:52Z",
+      "updated": "2026-12-21T17:29:52Z",
+      "release_id": 491584774,
+      "tag": "m-acer-travelmate-30303040-zh5-8bdd2b",
+      "board": null,
+      "pdf": {
+        "name": "ACER_TravelMate_30303040_ZH5.pdf",
+        "original_name": "ACER TravelMate 30303040  ZH5.pdf",
+        "size": 1294787,
+        "sha256": "7e651c0d97b358725e8e14f06c30f332941c99667e8c5cff54d95742b2b2d78a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-30303040-zh5-8bdd2b/ACER_TravelMate_30303040_ZH5.pdf",
+        "asset_id": 917043498
+      }
+    },
     {
       "id": "acer-travelmate-8200-8210-8202wlmi-quant-01a32a",
       "title": "Acer TravelMate 8200 8210 8202wlmi - QUANTA ZC1 - REV 1A Sec",
