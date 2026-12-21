@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:04:10Z",
+  "updated": "2026-12-21T20:04:16Z",
   "models": [
+    {
+      "id": "ms6537v0a-5764c2",
+      "title": "MS6537V0A",
+      "description": "",
+      "added": "2026-12-21T20:04:14Z",
+      "updated": "2026-12-21T20:04:14Z",
+      "release_id": 491775673,
+      "tag": "m-ms6537v0a-5764c2",
+      "board": null,
+      "pdf": {
+        "name": "MS6537V0A.pdf",
+        "original_name": "MS6537V0A.PDF",
+        "size": 527729,
+        "sha256": "e009d6efec5e4673bee8a50a337ea8d51ac22a31d6c61a7efce24159c022f7d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6537v0a-5764c2/MS6537V0A.pdf",
+        "asset_id": 917649692
+      }
+    },
     {
       "id": "ms6531-100-958bd6",
       "title": "ms6531-100",
