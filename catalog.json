@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:40Z",
+  "updated": "2026-12-21T17:34:46Z",
   "models": [
+    {
+      "id": "acer-cnote-2-r31-48d62b",
+      "title": "ACER_Cnote-2 R31",
+      "description": "",
+      "added": "2026-12-21T17:34:42Z",
+      "updated": "2026-12-21T17:34:42Z",
+      "release_id": 491591291,
+      "tag": "m-acer-cnote-2-r31-48d62b",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Cnote-2_R31.pdf",
+        "original_name": "ACER_Cnote-2 R31.pdf",
+        "size": 1565803,
+        "sha256": "f85cc670ba780407c03da0e7db91a053866fa00ea304365599abf91a5c1f0b1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-cnote-2-r31-48d62b/ACER_Cnote-2_R31.pdf",
+        "asset_id": 917064827
+      }
+    },
     {
       "id": "acer-cnote-1-r30-4caa1e",
       "title": "ACER_Cnote-1 R30",
