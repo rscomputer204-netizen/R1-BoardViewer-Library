@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:11Z",
+  "updated": "2026-12-21T18:56:16Z",
   "models": [
+    {
+      "id": "asrock-c70m1-r2-0-r2-00-70-mxgwl0-a01-bo-e7c6f7",
+      "title": "ASRock C70M1 R2.0 r2.00 70-MXGWL0-A01 boardview",
+      "description": "",
+      "added": "2026-12-21T18:56:13Z",
+      "updated": "2026-12-21T18:56:13Z",
+      "release_id": 491689251,
+      "tag": "m-asrock-c70m1-r2-0-r2-00-70-mxgwl0-a01-bo-e7c6f7",
+      "board": {
+        "name": "ASRock_C70M1_R2.0_r2.00_70-MXGWL0-A01_boardview.fz",
+        "original_name": "ASRock C70M1 R2.0 r2.00 70-MXGWL0-A01 boardview.fz",
+        "size": 279374,
+        "sha256": "11ce8eb541c3e9da31369d7d9b67ffc7f992e189c3261b0f0874cc2e88a2b66c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-c70m1-r2-0-r2-00-70-mxgwl0-a01-bo-e7c6f7/ASRock_C70M1_R2.0_r2.00_70-MXGWL0-A01_boardview.fz",
+        "asset_id": 917391635
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b250m-hdv-rev-1-03-70-mxb3j0-b01-2db448",
       "title": "ASROCK B250M-HDV REV 1.03 70-MXB3J0-B01 (BOARDVIEW)",
