@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:56:28Z",
+  "updated": "2026-12-21T18:56:34Z",
   "models": [
+    {
+      "id": "asrock-d1800b-itx-rev1-05-70-mxgrf0-b13-030c62",
+      "title": "ASROCK D1800B-ITX Rev1.05 (70-MXGRF0-B13) Boardview(FZ)",
+      "description": "",
+      "added": "2026-12-21T18:56:31Z",
+      "updated": "2026-12-21T18:56:31Z",
+      "release_id": 491689590,
+      "tag": "m-asrock-d1800b-itx-rev1-05-70-mxgrf0-b13-030c62",
+      "board": {
+        "name": "ASROCK_D1800B-ITX_Rev1.05_70-MXGRF0-B13_Boardview_FZ.fz",
+        "original_name": "ASROCK D1800B-ITX Rev1.05 (70-MXGRF0-B13) Boardview(FZ).fz",
+        "size": 307124,
+        "sha256": "f0459b25ee48b97bb6002200cd75e8eb9b48f326947e3a867fd39af7aab76edf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-d1800b-itx-rev1-05-70-mxgrf0-b13-030c62/ASROCK_D1800B-ITX_Rev1.05_70-MXGRF0-B13_Boardview_FZ.fz",
+        "asset_id": 917392849
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-d1800b-itx-rev1-05-70-mxgrf0-b12-0bfc5c",
       "title": "ASROCK D1800B-ITX Rev1.05 (70-MXGRF0-B12) Boardview(FZ)",
