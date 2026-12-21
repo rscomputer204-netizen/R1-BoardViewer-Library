@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:26Z",
+  "updated": "2026-12-21T17:34:34Z",
   "models": [
+    {
+      "id": "acer-aspire1600-wistron-toucan2-5f1296",
+      "title": "Acer_Aspire1600-Wistron_Toucan2",
+      "description": "",
+      "added": "2026-12-21T17:34:30Z",
+      "updated": "2026-12-21T17:34:30Z",
+      "release_id": 491591041,
+      "tag": "m-acer-aspire1600-wistron-toucan2-5f1296",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire1600-Wistron_Toucan2.pdf",
+        "original_name": "Acer_Aspire1600-Wistron_Toucan2.pdf",
+        "size": 1373196,
+        "sha256": "0de474a1c2a325df9fdab603a892925c5db26e9603bce1ee260772156d56f7c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire1600-wistron-toucan2-5f1296/Acer_Aspire1600-Wistron_Toucan2.pdf",
+        "asset_id": 917063920
+      }
+    },
     {
       "id": "acer-aspire-7740g-wistron-jv70-cp-rev-1-154151",
       "title": "Acer_Aspire_7740G_-_WISTRON_JV70-CP_-_REV_-1",
