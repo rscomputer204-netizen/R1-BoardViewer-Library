@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:53Z",
+  "updated": "2026-12-21T17:18:57Z",
   "models": [
+    {
+      "id": "acer-aspire-4930-4930g-73fbf9",
+      "title": "ACER Aspire 4930,4930G",
+      "description": "",
+      "added": "2026-12-21T17:18:55Z",
+      "updated": "2026-12-21T17:18:55Z",
+      "release_id": 491570437,
+      "tag": "m-acer-aspire-4930-4930g-73fbf9",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_4930_4930G.pdf",
+        "original_name": "ACER Aspire 4930,4930G.pdf",
+        "size": 771998,
+        "sha256": "10f9d957e44a8d253b5737dd63bffff2a217d42db57cad58ee9a150bf101bf4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4930-4930g-73fbf9/ACER_Aspire_4930_4930G.pdf",
+        "asset_id": 916996676
+      }
+    },
     {
       "id": "acer-aspire-4930-compal-la-4201p-sc-588b15",
       "title": "Acer Aspire 4930 - COMPAL LA-4201P - SC",
