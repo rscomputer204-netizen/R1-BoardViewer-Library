@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:18:43Z",
+  "updated": "2026-12-21T20:18:50Z",
   "models": [
+    {
+      "id": "ms7066-100-bom-94bffd",
+      "title": "MS7066_100-BOM",
+      "description": "",
+      "added": "2026-12-21T20:18:47Z",
+      "updated": "2026-12-21T20:18:47Z",
+      "release_id": 491801911,
+      "tag": "m-ms7066-100-bom-94bffd",
+      "board": null,
+      "pdf": {
+        "name": "MS7066_100-BOM.pdf",
+        "original_name": "MS7066_100-BOM.pdf",
+        "size": 829250,
+        "sha256": "457e1a2d16db8f7d88d0841295fb619d064c0a9e07ae949edc813f94241d3583",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7066-100-bom-94bffd/MS7066_100-BOM.pdf",
+        "asset_id": 917704531
+      }
+    },
     {
       "id": "ms7066-0b-faa1d2",
       "title": "MS7066_0B",
