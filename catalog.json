@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:36Z",
+  "updated": "2026-12-21T17:39:41Z",
   "models": [
+    {
+      "id": "d7w01-ls-f311p-r10-0421-csd-e68ebe",
+      "title": "D7W01_LS_F311P R10_0421_CSD",
+      "description": "",
+      "added": "2026-12-21T17:39:38Z",
+      "updated": "2026-12-21T17:39:38Z",
+      "release_id": 491597820,
+      "tag": "m-d7w01-ls-f311p-r10-0421-csd-e68ebe",
+      "board": null,
+      "pdf": {
+        "name": "D7W01_LS_F311P_R10_0421_CSD.pdf",
+        "original_name": "D7W01_LS_F311P R10_0421_CSD.pdf",
+        "size": 43447,
+        "sha256": "8a6955b55ab96646e04c62862753194e7c452d225b8f9d1691e5301f751e4fd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d7w01-ls-f311p-r10-0421-csd-e68ebe/D7W01_LS_F311P_R10_0421_CSD.pdf",
+        "asset_id": 917084431
+      }
+    },
     {
       "id": "compal-q5wv8-la-8332p-r-01-acer-aspire-v-fe99f3",
       "title": "COMPAL Q5WV8 LA-8332P R.01 (ACER ASPIRE V3-551)",
