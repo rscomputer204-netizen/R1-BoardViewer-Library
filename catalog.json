@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:13Z",
+  "updated": "2026-12-21T19:25:19Z",
   "models": [
+    {
+      "id": "asrock-x399-professional-gaming-rev-1-02-38ee32",
+      "title": "ASRock_X399_Professional_Gaming_Rev_1.02_70-MXB5Q0-A01_",
+      "description": "",
+      "added": "2026-12-21T19:25:16Z",
+      "updated": "2026-12-21T19:25:16Z",
+      "release_id": 491722605,
+      "tag": "m-asrock-x399-professional-gaming-rev-1-02-38ee32",
+      "board": {
+        "name": "ASRock_X399_Professional_Gaming_Rev_1.02_70-MXB5Q0-A01.fz",
+        "original_name": "ASRock_X399_Professional_Gaming_Rev_1.02_70-MXB5Q0-A01_.fz",
+        "size": 648439,
+        "sha256": "111b9e3d30018ce4b2bbad4eb8548ae28a27dac99121af51a94c40cc25267879",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x399-professional-gaming-rev-1-02-38ee32/ASRock_X399_Professional_Gaming_Rev_1.02_70-MXB5Q0-A01.fz",
+        "asset_id": 917502321
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-utx-110e-e3815-rev-1-02-70-pxg2p1-1c1800",
       "title": "Asrock_UTX-110E_E3815_Rev_1.02_70-PXG2P1-A01_BoardView",
