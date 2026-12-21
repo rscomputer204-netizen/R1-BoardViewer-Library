@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:13:44Z",
+  "updated": "2026-12-21T19:13:50Z",
   "models": [
+    {
+      "id": "asrock-fm2a88x-itx-boardview-5663c8",
+      "title": "ASRock_FM2A88X-ITX+_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:13:47Z",
+      "updated": "2026-12-21T19:13:47Z",
+      "release_id": 491709900,
+      "tag": "m-asrock-fm2a88x-itx-boardview-5663c8",
+      "board": {
+        "name": "ASRock_FM2A88X-ITX_BoardView.fz",
+        "original_name": "ASRock_FM2A88X-ITX+_BoardView.fz",
+        "size": 321429,
+        "sha256": "a948b1bd11bb8aaa45b3bedb8044327594f7a61bab0beb0f30d3c3e0941add8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a88x-itx-boardview-5663c8/ASRock_FM2A88X-ITX_BoardView.fz",
+        "asset_id": 917461272
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a88x-killer-rev-1-00-70-mxgt60-5ed2ad",
       "title": "ASRock_FM2A88X+_KILLER_Rev_1.00_70-MXGT60-A02_BoardView",
