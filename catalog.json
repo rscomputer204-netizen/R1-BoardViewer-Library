@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:00:26Z",
+  "updated": "2026-12-21T20:00:34Z",
   "models": [
+    {
+      "id": "6528-00a-814d00",
+      "title": "6528-00A",
+      "description": "",
+      "added": "2026-12-21T20:00:30Z",
+      "updated": "2026-12-21T20:00:30Z",
+      "release_id": 491769920,
+      "tag": "m-6528-00a-814d00",
+      "board": null,
+      "pdf": {
+        "name": "6528-00A.pdf",
+        "original_name": "6528-00A.PDF",
+        "size": 565361,
+        "sha256": "73468b034dfc2a7f3a0d6b2eeed96807f1f335d8303b6d5e1a79bd9e94e44dd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6528-00a-814d00/6528-00A.pdf",
+        "asset_id": 917635802
+      }
+    },
     {
       "id": "6524-100-41a93b",
       "title": "6524-100",
