@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:12:33Z",
+  "updated": "2026-12-21T19:12:41Z",
   "models": [
+    {
+      "id": "asrock-fm2a85x-pro-rev-1-01-boardview-05edcc",
+      "title": "ASRock_FM2A85X_PRO_Rev_1.01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:12:38Z",
+      "updated": "2026-12-21T19:12:38Z",
+      "release_id": 491708502,
+      "tag": "m-asrock-fm2a85x-pro-rev-1-01-boardview-05edcc",
+      "board": {
+        "name": "ASRock_FM2A85X_PRO_Rev_1.01_BoardView.fz",
+        "original_name": "ASRock_FM2A85X_PRO_Rev_1.01_BoardView.fz",
+        "size": 340337,
+        "sha256": "aeedbc26f649db30d2aa3d06fea53fdf01505eb30588e9ed3d7bca7abe55e057",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fm2a85x-pro-rev-1-01-boardview-05edcc/ASRock_FM2A85X_PRO_Rev_1.01_BoardView.fz",
+        "asset_id": 917456475
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fm2a85m-dg3-rev-2-01-boardview-44c046",
       "title": "ASRock_FM2A85M-DG3_Rev_2.01_BoardView",
