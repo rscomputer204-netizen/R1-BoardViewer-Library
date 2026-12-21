@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:51:38Z",
+  "updated": "2026-12-21T19:51:47Z",
   "models": [
+    {
+      "id": "hp-elitebook-6930p-d948b9",
+      "title": "HP Elitebook 6930p",
+      "description": "",
+      "added": "2026-12-21T19:51:42Z",
+      "updated": "2026-12-21T19:51:42Z",
+      "release_id": 491757131,
+      "tag": "m-hp-elitebook-6930p-d948b9",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_6930p.pdf",
+        "original_name": "HP Elitebook 6930p.pdf",
+        "size": 2498502,
+        "sha256": "75b45e863105582a60409d9807b6f60f78e6ac39f3aa05311221a0d064158586",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6930p-d948b9/HP_Elitebook_6930p.pdf",
+        "asset_id": 917603554
+      }
+    },
     {
       "id": "hp-elitebook-840-g2-6050a2637901-mb-a02-6c9963",
       "title": "HP ELITEBOOK 840 G2 6050A2637901-MB-A02",
