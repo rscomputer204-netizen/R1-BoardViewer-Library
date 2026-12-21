@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:06:49Z",
+  "updated": "2026-12-21T20:06:56Z",
   "models": [
+    {
+      "id": "ms6577-410-0129-9cff11",
+      "title": "MS6577_410_0129",
+      "description": "",
+      "added": "2026-12-21T20:06:52Z",
+      "updated": "2026-12-21T20:06:52Z",
+      "release_id": 491779130,
+      "tag": "m-ms6577-410-0129-9cff11",
+      "board": null,
+      "pdf": {
+        "name": "MS6577_410_0129.pdf",
+        "original_name": "MS6577_410_0129.pdf",
+        "size": 715647,
+        "sha256": "78107ede024ba1895338e04e8cf30baa6d8f7fce3a74c404815ec1a520921878",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6577-410-0129-9cff11/MS6577_410_0129.pdf",
+        "asset_id": 917660271
+      }
+    },
     {
       "id": "ms6577-100-0716-e9429e",
       "title": "ms6577_100_0716",
