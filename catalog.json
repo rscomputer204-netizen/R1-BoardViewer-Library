@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:03:50Z",
+  "updated": "2026-12-21T19:03:56Z",
   "models": [
+    {
+      "id": "asrock-z87-extreme3-r1-05-70-mxgp70-b14-0f73ed",
+      "title": "ASROCK Z87 EXTREME3 R1.05(70-MXGP70-B14)",
+      "description": "",
+      "added": "2026-12-21T19:03:53Z",
+      "updated": "2026-12-21T19:03:53Z",
+      "release_id": 491698451,
+      "tag": "m-asrock-z87-extreme3-r1-05-70-mxgp70-b14-0f73ed",
+      "board": {
+        "name": "ASROCK_Z87_EXTREME3_R1.05_70-MXGP70-B14.fz",
+        "original_name": "ASROCK Z87 EXTREME3 R1.05(70-MXGP70-B14).fz",
+        "size": 388431,
+        "sha256": "059e8a046778a27fbdd6c771310523f26036fb335d0f405f1e5b2cc893c9e998",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z87-extreme3-r1-05-70-mxgp70-b14-0f73ed/ASROCK_Z87_EXTREME3_R1.05_70-MXGP70-B14.fz",
+        "asset_id": 917421414
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z87-extreme3-70-mxgp70-b11-rev-1-209bad",
       "title": "ASROCK Z87 EXTREME3 70-MXGP70-B11 REV 1.05 (BOARDVIEW)",
