@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:33Z",
+  "updated": "2026-12-21T17:17:40Z",
   "models": [
+    {
+      "id": "acer-aspire-3500-compal-la-2362-71c971",
+      "title": "Acer Aspire 3500 (Compal LA-2362)",
+      "description": "",
+      "added": "2026-12-21T17:17:35Z",
+      "updated": "2026-12-21T17:17:35Z",
+      "release_id": 491568747,
+      "tag": "m-acer-aspire-3500-compal-la-2362-71c971",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3500_Compal_LA-2362.pdf",
+        "original_name": "Acer Aspire 3500 (Compal LA-2362) .pdf",
+        "size": 1298060,
+        "sha256": "c458f10faa3f9cfb4fef428bfbd42a668e2419f541a881ce88ec2705df0e0a11",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3500-compal-la-2362-71c971/Acer_Aspire_3500_Compal_LA-2362.pdf",
+        "asset_id": 916990976
+      }
+    },
     {
       "id": "acer-aspire-3410-inventec-sjm31-06958f",
       "title": "ACER ASPIRE 3410_INVENTEC_SJM31",
