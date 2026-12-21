@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:42:13Z",
+  "updated": "2026-12-21T17:42:21Z",
   "models": [
+    {
+      "id": "pegatron-aq5eb-rev-1-0-acer-travelmate-p-a1e68f",
+      "title": "PEGATRON AQ5EB REV. 1.0 (ACER TRAVELMATE P2510-MG)",
+      "description": "",
+      "added": "2026-12-21T17:42:16Z",
+      "updated": "2026-12-21T17:42:16Z",
+      "release_id": 491601175,
+      "tag": "m-pegatron-aq5eb-rev-1-0-acer-travelmate-p-a1e68f",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_AQ5EB_REV._1.0_ACER_TRAVELMATE_P2510-MG.pdf",
+        "original_name": "PEGATRON AQ5EB REV. 1.0 (ACER TRAVELMATE P2510-MG).pdf",
+        "size": 3057652,
+        "sha256": "e930f4dd63d1833abc2a6d95f92538a5eba589abc428edb0904acfaf47c6d5e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-aq5eb-rev-1-0-acer-travelmate-p-a1e68f/PEGATRON_AQ5EB_REV._1.0_ACER_TRAVELMATE_P2510-MG.pdf",
+        "asset_id": 917094919
+      }
+    },
     {
       "id": "new70-80-90-50-pew51-la-5892p-rc-0622-ac-4db5df",
       "title": "NEW70-80-90-50_PEW51 LA-5892P_ RC 0622 ACER Aspire 5741 UMA",
