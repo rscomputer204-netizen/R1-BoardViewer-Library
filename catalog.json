@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:57:00Z",
+  "updated": "2026-12-21T19:57:10Z",
   "models": [
+    {
+      "id": "601-6577-030mp-1211-7bae41",
+      "title": "601-6577-030MP_1211",
+      "description": "",
+      "added": "2026-12-21T19:57:04Z",
+      "updated": "2026-12-21T19:57:04Z",
+      "release_id": 491765570,
+      "tag": "m-601-6577-030mp-1211-7bae41",
+      "board": null,
+      "pdf": {
+        "name": "601-6577-030MP_1211.pdf",
+        "original_name": "601-6577-030MP_1211.pdf",
+        "size": 751516,
+        "sha256": "79cf8412771c5c6f8902ad63746f8a66817bb7a34dbb5264f42c26b5b57e481a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-601-6577-030mp-1211-7bae41/601-6577-030MP_1211.pdf",
+        "asset_id": 917623323
+      }
+    },
     {
       "id": "6508-00c-fb97a8",
       "title": "6508-00c",
