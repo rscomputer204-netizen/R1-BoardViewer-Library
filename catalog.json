@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:38:19Z",
+  "updated": "2026-12-21T17:38:25Z",
   "models": [
+    {
+      "id": "compal-la-6552-c60a4d",
+      "title": "COMPAL LA-6552",
+      "description": "",
+      "added": "2026-12-21T17:38:22Z",
+      "updated": "2026-12-21T17:38:22Z",
+      "release_id": 491596280,
+      "tag": "m-compal-la-6552-c60a4d",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-6552.pdf",
+        "original_name": "COMPAL LA-6552.pdf",
+        "size": 801983,
+        "sha256": "e13e007e2c3dacc61140d1b32d056d95fa2f338d8ff2017795afd29ceb47b664",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-6552-c60a4d/COMPAL_LA-6552.pdf",
+        "asset_id": 917079212
+      }
+    },
     {
       "id": "compal-la-4491p-0830-acer-as4935-4935g-9d3105",
       "title": "Compal LA-4491P_0830(acer AS4935 4935G)",
