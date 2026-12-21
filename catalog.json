@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:23:18Z",
+  "updated": "2026-12-21T19:23:28Z",
   "models": [
+    {
+      "id": "asrock-n68-gs4-usb3-fx-rev-1-02-70-mxgt4-e3bb94",
+      "title": "ASRock_N68-GS4_USB3_FX_Rev_1.02_70-MXGT40-A03__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:23:22Z",
+      "updated": "2026-12-21T19:23:22Z",
+      "release_id": 491720422,
+      "tag": "m-asrock-n68-gs4-usb3-fx-rev-1-02-70-mxgt4-e3bb94",
+      "board": {
+        "name": "ASRock_N68-GS4_USB3_FX_Rev_1.02_70-MXGT40-A03_BoardView.fz",
+        "original_name": "ASRock_N68-GS4_USB3_FX_Rev_1.02_70-MXGT40-A03__BoardView.fz",
+        "size": 302806,
+        "sha256": "6499bfdcf0d360c89aa9f971b64205a15437d0c9f1b44ad039d8868bf9166400",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n68-gs4-usb3-fx-rev-1-02-70-mxgt4-e3bb94/ASRock_N68-GS4_USB3_FX_Rev_1.02_70-MXGT40-A03_BoardView.fz",
+        "asset_id": 917495619
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n68-gs4-fx-rev-1-02-70-mxgsg0-a01-eb822a",
       "title": "ASRock_N68-GS4_FX_Rev_1.02_70-MXGSG0-A01__BoardView",
