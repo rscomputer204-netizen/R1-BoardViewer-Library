@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:19:11Z",
+  "updated": "2026-12-21T20:19:19Z",
   "models": [
+    {
+      "id": "ms7078-10a-e7a9c1",
+      "title": "MS7078-10A",
+      "description": "",
+      "added": "2026-12-21T20:19:16Z",
+      "updated": "2026-12-21T20:19:16Z",
+      "release_id": 491802419,
+      "tag": "m-ms7078-10a-e7a9c1",
+      "board": null,
+      "pdf": {
+        "name": "MS7078-10A.pdf",
+        "original_name": "MS7078-10A.pdf",
+        "size": 786077,
+        "sha256": "f4023f6ea58b998ab2f1f4739b38673f538b0a7ae9d0df35fd74473044628974",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7078-10a-e7a9c1/MS7078-10A.pdf",
+        "asset_id": 917706238
+      }
+    },
     {
       "id": "ms7072-10-286b0c",
       "title": "ms7072_10",
