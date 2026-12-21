@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:29Z",
+  "updated": "2026-12-21T17:39:36Z",
   "models": [
+    {
+      "id": "compal-q5wv8-la-8332p-r-01-acer-aspire-v-fe99f3",
+      "title": "COMPAL Q5WV8 LA-8332P R.01 (ACER ASPIRE V3-551)",
+      "description": "",
+      "added": "2026-12-21T17:39:32Z",
+      "updated": "2026-12-21T17:39:32Z",
+      "release_id": 491597703,
+      "tag": "m-compal-q5wv8-la-8332p-r-01-acer-aspire-v-fe99f3",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_Q5WV8_LA-8332P_R.01_ACER_ASPIRE_V3-551.pdf",
+        "original_name": "COMPAL Q5WV8 LA-8332P R.01 (ACER ASPIRE V3-551).pdf",
+        "size": 1841100,
+        "sha256": "14d368cd7f4023758659d2c33cf6b7bf7bb703d5e3e29f26ad37f2687f118e6f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-q5wv8-la-8332p-r-01-acer-aspire-v-fe99f3/COMPAL_Q5WV8_LA-8332P_R.01_ACER_ASPIRE_V3-551.pdf",
+        "asset_id": 917083970
+      }
+    },
     {
       "id": "compal-pav70-acer-aspire-one-76f187",
       "title": "Compal PAV70 (Acer Aspire One)",
