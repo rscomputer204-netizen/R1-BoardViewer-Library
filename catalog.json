@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:11:46Z",
+  "updated": "2026-12-21T20:11:53Z",
   "models": [
+    {
+      "id": "ms-6726-0a-b8dc9c",
+      "title": "ms-6726_0A",
+      "description": "",
+      "added": "2026-12-21T20:11:50Z",
+      "updated": "2026-12-21T20:11:50Z",
+      "release_id": 491787598,
+      "tag": "m-ms-6726-0a-b8dc9c",
+      "board": null,
+      "pdf": {
+        "name": "ms-6726_0A.pdf",
+        "original_name": "ms-6726_0A.pdf",
+        "size": 835847,
+        "sha256": "a4008e96ea8ba0a119da198072e7658a4bd7dc3001ab8cd0107520d21094a148",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-6726-0a-b8dc9c/ms-6726_0A.pdf",
+        "asset_id": 917678585
+      }
+    },
     {
       "id": "ms-6725d2-0a-opt-l-79d3a0",
       "title": "ms-6725d2_0a_opt_l",
