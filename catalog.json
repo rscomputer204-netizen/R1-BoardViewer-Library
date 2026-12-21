@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:28Z",
+  "updated": "2026-12-21T20:22:35Z",
   "models": [
+    {
+      "id": "ms7095v00a-a05834",
+      "title": "MS7095v00a",
+      "description": "",
+      "added": "2026-12-21T20:22:32Z",
+      "updated": "2026-12-21T20:22:32Z",
+      "release_id": 491807087,
+      "tag": "m-ms7095v00a-a05834",
+      "board": null,
+      "pdf": {
+        "name": "MS7095v00a.pdf",
+        "original_name": "MS7095v00a.pdf",
+        "size": 652013,
+        "sha256": "c0ce405cdd391ac38fad5a7f310b5b2372405b4f02d6a9726f65ed779c433549",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7095v00a-a05834/MS7095v00a.pdf",
+        "asset_id": 917718800
+      }
+    },
     {
       "id": "ms7093-303-rs482-0e4228",
       "title": "MS7093-303-RS482",
