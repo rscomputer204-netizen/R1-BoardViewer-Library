@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:47Z",
+  "updated": "2026-12-21T17:28:56Z",
   "models": [
+    {
+      "id": "acer-travelmate-4230-compal-la-2921p-dfd2be",
+      "title": "Acer TravelMate 4230 (Compal LA-2921P)",
+      "description": "",
+      "added": "2026-12-21T17:28:53Z",
+      "updated": "2026-12-21T17:28:53Z",
+      "release_id": 491583153,
+      "tag": "m-acer-travelmate-4230-compal-la-2921p-dfd2be",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_4230_Compal_LA-2921P.pdf",
+        "original_name": "Acer TravelMate 4230 (Compal LA-2921P).pdf",
+        "size": 1500353,
+        "sha256": "8be9f82c2ea871a816d01cf542f8f5166b7a52b4e51ac7a4f4f83551d1ba1c1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-4230-compal-la-2921p-dfd2be/Acer_TravelMate_4230_Compal_LA-2921P.pdf",
+        "asset_id": 917039180
+      }
+    },
     {
       "id": "acer-tm-p645-a4dbh-la-b731p-r0-4-0925-8cc79f",
       "title": "ACER TM P645 A4DBH LA-B731P R0.4 0925",
