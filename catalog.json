@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:01Z",
+  "updated": "2026-12-21T18:54:07Z",
   "models": [
+    {
+      "id": "asrock-880gm-le-fx-rev-1-03-70-mxgl10-b0-cc3f49",
+      "title": "ASRock 880GM-LE FX Rev 1.03 (70-MXGL10-B01) BoardView",
+      "description": "",
+      "added": "2026-12-21T18:54:04Z",
+      "updated": "2026-12-21T18:54:04Z",
+      "release_id": 491686571,
+      "tag": "m-asrock-880gm-le-fx-rev-1-03-70-mxgl10-b0-cc3f49",
+      "board": {
+        "name": "ASRock_880GM-LE_FX_Rev_1.03_70-MXGL10-B01_BoardView.fz",
+        "original_name": "ASRock 880GM-LE FX Rev 1.03 (70-MXGL10-B01) BoardView.fz",
+        "size": 340059,
+        "sha256": "3c74c50eaac3ea769da52fc4e46def603773d6c0900b54ca0e82ee6020780e7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-880gm-le-fx-rev-1-03-70-mxgl10-b0-cc3f49/ASRock_880GM-LE_FX_Rev_1.03_70-MXGL10-B01_BoardView.fz",
+        "asset_id": 917383228
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-880gmh-u3s3-70-mxgib0-a02-rev1-01-658f32",
       "title": "ASRock 880GMH-U3S3 70-MXGIB0-A02 Rev1.01 BoardView",
