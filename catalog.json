@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:45:33Z",
+  "updated": "2026-12-21T17:45:40Z",
   "models": [
+    {
+      "id": "quanta-zhx-zhxs-da0zhxmb6c0-rev-1a-acer-80a58a",
+      "title": "QUANTA ZHX ZHXS DA0ZHXMB6C0 REV 1A (ACER AO1-132)",
+      "description": "",
+      "added": "2026-12-21T17:45:36Z",
+      "updated": "2026-12-21T17:45:36Z",
+      "release_id": 491605025,
+      "tag": "m-quanta-zhx-zhxs-da0zhxmb6c0-rev-1a-acer-80a58a",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHX_ZHXS_DA0ZHXMB6C0_REV_1A_ACER_AO1-132.pdf",
+        "original_name": "QUANTA ZHX ZHXS  DA0ZHXMB6C0 REV 1A (ACER AO1-132).pdf",
+        "size": 959293,
+        "sha256": "c7aff539c88e4955345ff4ce9afaf2d498b6f3dea7aecd1c82db0dba08b629ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhx-zhxs-da0zhxmb6c0-rev-1a-acer-80a58a/QUANTA_ZHX_ZHXS_DA0ZHXMB6C0_REV_1A_ACER_AO1-132.pdf",
+        "asset_id": 917108463
+      }
+    },
     {
       "id": "quanta-zhv-rev-3a-acer-travelmate-spin-b-158830",
       "title": "QUANTA ZHV REV 3A (ACER TRAVELMATE SPIN B118-RN)",
