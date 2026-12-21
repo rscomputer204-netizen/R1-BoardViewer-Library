@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:55:06Z",
+  "updated": "2026-12-21T19:55:13Z",
   "models": [
+    {
+      "id": "hp-elitebook-8840-8840w-compal-la-4902p-c76b75",
+      "title": "HP_ELITEBOOK_8840_8840W_-_COMPAL_LA-4902P_-_REV_1.0Sec",
+      "description": "",
+      "added": "2026-12-21T19:55:10Z",
+      "updated": "2026-12-21T19:55:10Z",
+      "release_id": 491762642,
+      "tag": "m-hp-elitebook-8840-8840w-compal-la-4902p-c76b75",
+      "board": null,
+      "pdf": {
+        "name": "HP_ELITEBOOK_8840_8840W_-_COMPAL_LA-4902P_-_REV_1.0Sec.pdf",
+        "original_name": "HP_ELITEBOOK_8840_8840W_-_COMPAL_LA-4902P_-_REV_1.0Sec.pdf",
+        "size": 1444033,
+        "sha256": "184ff5982b9556376184d559b8f8c3fa50d2ba553685ae79ab8c6968314e39b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8840-8840w-compal-la-4902p-c76b75/HP_ELITEBOOK_8840_8840W_-_COMPAL_LA-4902P_-_REV_1.0Sec.pdf",
+        "asset_id": 917616309
+      }
+    },
     {
       "id": "hp-elitebook-8530w-8530p-459d10",
       "title": "HP_EliteBook_8530W-8530P",
