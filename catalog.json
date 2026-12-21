@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:44:07Z",
+  "updated": "2026-12-21T17:44:13Z",
   "models": [
+    {
+      "id": "quanta-z8b-tp-board-rev-1a-908352",
+      "title": "Quanta Z8B TP board Rev 1A",
+      "description": "",
+      "added": "2026-12-21T17:44:11Z",
+      "updated": "2026-12-21T17:44:11Z",
+      "release_id": 491603413,
+      "tag": "m-quanta-z8b-tp-board-rev-1a-908352",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_Z8B_TP_board_Rev_1A.pdf",
+        "original_name": "Quanta Z8B TP board Rev 1A.pdf",
+        "size": 67476,
+        "sha256": "dd56b1ab3fdbdb62bfdeadb38866eadfed27b3b538465194ed370df0de375c47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8b-tp-board-rev-1a-908352/Quanta_Z8B_TP_board_Rev_1A.pdf",
+        "asset_id": 917103083
+      }
+    },
     {
       "id": "quanta-z8a-rev-1a-acer-aspire-es1-b355d9",
       "title": "QUANTA Z8A REV 1A (ACER ASPIRE ES1)",
