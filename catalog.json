@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:48:38Z",
+  "updated": "2026-12-21T17:48:44Z",
   "models": [
+    {
+      "id": "wistron-egret-discrete-135w-rev-sc-affe70",
+      "title": "WISTRON EGRET - DISCRETE 135W - REV SC",
+      "description": "",
+      "added": "2026-12-21T17:48:41Z",
+      "updated": "2026-12-21T17:48:41Z",
+      "release_id": 491608798,
+      "tag": "m-wistron-egret-discrete-135w-rev-sc-affe70",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_EGRET_-_DISCRETE_135W_-_REV_SC.pdf",
+        "original_name": "WISTRON EGRET - DISCRETE 135W - REV SC.pdf",
+        "size": 1119630,
+        "sha256": "b279edeac0c95eb987a340ec738dd318c6313f99dee4a5b52c71b63a435d891e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-egret-discrete-135w-rev-sc-affe70/WISTRON_EGRET_-_DISCRETE_135W_-_REV_SC.pdf",
+        "asset_id": 917121375
+      }
+    },
     {
       "id": "wistron-egret-discrete-90w-rev-sc-ac1130",
       "title": "WISTRON EGRET - DISCRETE 90W - REV SC",
