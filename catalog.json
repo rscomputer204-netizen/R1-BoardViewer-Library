@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:24:42Z",
+  "updated": "2026-12-21T20:24:48Z",
   "models": [
+    {
+      "id": "ms7123-200-1208-ddbd35",
+      "title": "ms7123-200-1208",
+      "description": "",
+      "added": "2026-12-21T20:24:45Z",
+      "updated": "2026-12-21T20:24:45Z",
+      "release_id": 491809787,
+      "tag": "m-ms7123-200-1208-ddbd35",
+      "board": null,
+      "pdf": {
+        "name": "ms7123-200-1208.pdf",
+        "original_name": "ms7123-200-1208.pdf",
+        "size": 1063709,
+        "sha256": "bff10482dd20c715503696d250ff614a8e4db1ec0943d2a8a5c38ed163c01c7c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7123-200-1208-ddbd35/ms7123-200-1208.pdf",
+        "asset_id": 917726649
+      }
+    },
     {
       "id": "ms7123-10b-940421-be3415",
       "title": "MS7123-10B-940421",
