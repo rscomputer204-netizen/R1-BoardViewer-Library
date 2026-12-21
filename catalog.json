@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:59:02Z",
+  "updated": "2026-12-21T18:59:08Z",
   "models": [
+    {
+      "id": "asrock-h81-pro-btc-r2-70-mxgup0-a01-rev-401491",
+      "title": "ASROCK H81 PRO BTC R2 70-MXGUP0-A01 REV 2.00 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:59:05Z",
+      "updated": "2026-12-21T18:59:05Z",
+      "release_id": 491692510,
+      "tag": "m-asrock-h81-pro-btc-r2-70-mxgup0-a01-rev-401491",
+      "board": {
+        "name": "ASROCK_H81_PRO_BTC_R2_70-MXGUP0-A01_REV_2.00_BOARDVIEW.fz",
+        "original_name": "ASROCK H81 PRO BTC R2 70-MXGUP0-A01 REV 2.00 (BOARDVIEW).fz",
+        "size": 327460,
+        "sha256": "5cceed8a051879bf957c25ff4330189b6140e4e8e981e0ae91d6f27d57dfa2aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81-pro-btc-r2-70-mxgup0-a01-rev-401491/ASROCK_H81_PRO_BTC_R2_70-MXGUP0-A01_REV_2.00_BOARDVIEW.fz",
+        "asset_id": 917402870
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h77m-rev-1-05-70-mxgkn0-a05-board-451211",
       "title": "ASRock H77M Rev 1.05 70-MXGKN0-A05 BoardView",
