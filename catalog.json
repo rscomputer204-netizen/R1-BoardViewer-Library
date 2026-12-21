@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:24Z",
+  "updated": "2026-12-21T19:05:30Z",
   "models": [
+    {
+      "id": "asrock-z97-anniversary-r1-01-70-mxgvh0-a-c4c270",
+      "title": "ASROCK Z97 ANNIVERSARY R1.01(70-MXGVH0-A01)",
+      "description": "",
+      "added": "2026-12-21T19:05:27Z",
+      "updated": "2026-12-21T19:05:27Z",
+      "release_id": 491700279,
+      "tag": "m-asrock-z97-anniversary-r1-01-70-mxgvh0-a-c4c270",
+      "board": {
+        "name": "ASROCK_Z97_ANNIVERSARY_R1.01_70-MXGVH0-A01.fz",
+        "original_name": "ASROCK Z97 ANNIVERSARY R1.01(70-MXGVH0-A01).fz",
+        "size": 338788,
+        "sha256": "36c2426e27ce9ea5dcfb11a0ac84d505feac1ec6f65f47bb1ff073d857506011",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-anniversary-r1-01-70-mxgvh0-a-c4c270/ASROCK_Z97_ANNIVERSARY_R1.01_70-MXGVH0-A01.fz",
+        "asset_id": 917427536
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-anniversary-r1-01-60-mxgvh3-a-77fc69",
       "title": "ASROCK Z97 ANNIVERSARY R1.01(60-MXGVH3-A01)",
