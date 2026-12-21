@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:19:02Z",
+  "updated": "2026-12-21T19:19:10Z",
   "models": [
+    {
+      "id": "asrock-h110m-hdv-r1-02-70-mxgzu0-a03-516d5c",
+      "title": "ASROCK_H110M-HDV_R1.02(70-MXGZU0-A03)",
+      "description": "",
+      "added": "2026-12-21T19:19:06Z",
+      "updated": "2026-12-21T19:19:06Z",
+      "release_id": 491715720,
+      "tag": "m-asrock-h110m-hdv-r1-02-70-mxgzu0-a03-516d5c",
+      "board": {
+        "name": "ASROCK_H110M-HDV_R1.02_70-MXGZU0-A03.fz",
+        "original_name": "ASROCK_H110M-HDV_R1.02(70-MXGZU0-A03).fz",
+        "size": 353929,
+        "sha256": "76e6136ab499af4062e2c142bf6de4d4a50de6906466b4d60ff8c47e26bfe15f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h110m-hdv-r1-02-70-mxgzu0-a03-516d5c/ASROCK_H110M-HDV_R1.02_70-MXGZU0-A03.fz",
+        "asset_id": 917481351
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h110m-hdv-r1-02-70-mxgzu0-a02-ddca83",
       "title": "ASROCK_H110M-HDV_R1.02(70-MXGZU0-A02)",
