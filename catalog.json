@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:11Z",
+  "updated": "2026-12-21T19:09:18Z",
   "models": [
+    {
+      "id": "asrock-a78-m1-rev-1-01a-69m225x00a06-926a90",
+      "title": "ASROCK_A78-M1_Rev_1.01A_69M225X00A06_",
+      "description": "",
+      "added": "2026-12-21T19:09:15Z",
+      "updated": "2026-12-21T19:09:15Z",
+      "release_id": 491704564,
+      "tag": "m-asrock-a78-m1-rev-1-01a-69m225x00a06-926a90",
+      "board": {
+        "name": "ASROCK_A78-M1_Rev_1.01A_69M225X00A06.fz",
+        "original_name": "ASROCK_A78-M1_Rev_1.01A_69M225X00A06_.fz",
+        "size": 305861,
+        "sha256": "e0b83fbf0a938d7fe9d7ab436d03390146e3e72d73e18424d4da1506b6c9fb15",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a78-m1-rev-1-01a-69m225x00a06-926a90/ASROCK_A78-M1_Rev_1.01A_69M225X00A06.fz",
+        "asset_id": 917443414
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-990fx-killer-rev-1-01-70-mxgst0-a-235afb",
       "title": "ASROCK_990FX_KILLER_Rev_1.01_70-MXGST0-A01__BoardView",
