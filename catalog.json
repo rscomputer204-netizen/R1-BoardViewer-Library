@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:05Z",
+  "updated": "2026-12-21T19:53:11Z",
   "models": [
+    {
+      "id": "hp-tx2500-880d7a",
+      "title": "HP TX2500",
+      "description": "",
+      "added": "2026-12-21T19:53:09Z",
+      "updated": "2026-12-21T19:53:09Z",
+      "release_id": 491758884,
+      "tag": "m-hp-tx2500-880d7a",
+      "board": null,
+      "pdf": {
+        "name": "HP_TX2500.pdf",
+        "original_name": "HP TX2500.pdf",
+        "size": 1679790,
+        "sha256": "c7c959f296c00b60c12dcf55b4abc8ceda83a1372d4ddc16afa0ecb2f3c962a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-tx2500-880d7a/HP_TX2500.pdf",
+        "asset_id": 917608599
+      }
+    },
     {
       "id": "hp-stream-11-d000-da0y0ambc60-4e9fbc",
       "title": "HP STREAM 11-D000 DA0Y0AMBC60",
