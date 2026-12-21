@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:26:22Z",
+  "updated": "2026-12-21T20:26:29Z",
   "models": [
+    {
+      "id": "ms7138-0a-8c34a6",
+      "title": "MS7138-0A",
+      "description": "",
+      "added": "2026-12-21T20:26:26Z",
+      "updated": "2026-12-21T20:26:26Z",
+      "release_id": 491811800,
+      "tag": "m-ms7138-0a-8c34a6",
+      "board": null,
+      "pdf": {
+        "name": "MS7138-0A.pdf",
+        "original_name": "MS7138-0A.pdf",
+        "size": 816469,
+        "sha256": "e369923232f32e044f4d74e97dfa1c62ef14f34701701595195a935775565544",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7138-0a-8c34a6/MS7138-0A.pdf",
+        "asset_id": 917732410
+      }
+    },
     {
       "id": "ms7137v100-0309-451fea",
       "title": "ms7137v100_0309",
