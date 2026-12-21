@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:11Z",
+  "updated": "2026-12-21T17:40:17Z",
   "models": [
+    {
+      "id": "g520-g720-5606a6",
+      "title": "G520 G720",
+      "description": "",
+      "added": "2026-12-21T17:40:15Z",
+      "updated": "2026-12-21T17:40:15Z",
+      "release_id": 491598713,
+      "tag": "m-g520-g720-5606a6",
+      "board": null,
+      "pdf": {
+        "name": "G520_G720.pdf",
+        "original_name": "G520 G720 .pdf",
+        "size": 803414,
+        "sha256": "3250c91f96f802ff542aedf3a8e455409b73c273517e155c8d4673a5b71b61e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g520-g720-5606a6/G520_G720.pdf",
+        "asset_id": 917087144
+      }
+    },
     {
       "id": "g420-g620-8936e6",
       "title": "G420-G620",
