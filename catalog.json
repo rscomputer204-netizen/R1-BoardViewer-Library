@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:18:18Z",
+  "updated": "2026-12-21T20:18:24Z",
   "models": [
+    {
+      "id": "ms-7065-std0a-863c74",
+      "title": "ms-7065-std0A",
+      "description": "",
+      "added": "2026-12-21T20:18:21Z",
+      "updated": "2026-12-21T20:18:21Z",
+      "release_id": 491801458,
+      "tag": "m-ms-7065-std0a-863c74",
+      "board": null,
+      "pdf": {
+        "name": "ms-7065-std0A.pdf",
+        "original_name": "ms-7065-std0A.pdf",
+        "size": 736469,
+        "sha256": "9edad85b058db769d277ac261e849e972b6746fb2b9f81b4653c0436168c514a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7065-std0a-863c74/ms-7065-std0A.pdf",
+        "asset_id": 917702880
+      }
+    },
     {
       "id": "ms7057-100-930217b-dd6d2b",
       "title": "ms7057-100-930217b",
