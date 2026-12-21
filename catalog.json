@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:40:23Z",
+  "updated": "2026-12-21T19:45:11Z",
   "models": [
+    {
+      "id": "hp-elitebook-6440b-6540b-compal-la-4891p-b8e7d1",
+      "title": "HP_ELITEBOOK_6440b_6540b_-_COMPAL_LA-4891P_KELL00_-_DIOR_DISCRETE_-_REV_0.1",
+      "description": "",
+      "added": "2026-12-21T19:45:07Z",
+      "updated": "2026-12-21T19:45:07Z",
+      "release_id": 491746478,
+      "tag": "m-hp-elitebook-6440b-6540b-compal-la-4891p-b8e7d1",
+      "board": null,
+      "pdf": {
+        "name": "HP_ELITEBOOK_6440b_6540b_-_COMPAL_LA-4891P_KELL00_-_DIOR_DISCRETE_-_REV_0.1.pdf",
+        "original_name": "HP_ELITEBOOK_6440b_6540b_-_COMPAL_LA-4891P_KELL00_-_DIOR_DISCRETE_-_REV_0.1.pdf",
+        "size": 1590836,
+        "sha256": "95c3851bdbf53bd1f67d4163bc0ae172cb5292b32bb38f6db528db715bb5f533",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6440b-6540b-compal-la-4891p-b8e7d1/HP_ELITEBOOK_6440b_6540b_-_COMPAL_LA-4891P_KELL00_-_DIOR_DISCRETE_-_REV_0.1.pdf",
+        "asset_id": 917578465
+      }
+    },
     {
       "id": "asus-gtx1080-8gd5x-60pd01w0-vg0b04-rev-2-79a6c8",
       "title": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0",
