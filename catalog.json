@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:43Z",
+  "updated": "2026-12-21T17:43:48Z",
   "models": [
+    {
+      "id": "quanta-et2s-rev-3d-acer-aspire-1300-f5f137",
+      "title": "QUANTA ET2S REV 3D (ACER ASPIRE 1300)",
+      "description": "",
+      "added": "2026-12-21T17:43:46Z",
+      "updated": "2026-12-21T17:43:46Z",
+      "release_id": 491602960,
+      "tag": "m-quanta-et2s-rev-3d-acer-aspire-1300-f5f137",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ET2S_REV_3D_ACER_ASPIRE_1300.pdf",
+        "original_name": "QUANTA ET2S REV 3D (ACER ASPIRE 1300).pdf",
+        "size": 898862,
+        "sha256": "2361608a0d8ecdf3ebbca952486282226bc5afb0c4e1f189044212ca86fd67bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-et2s-rev-3d-acer-aspire-1300-f5f137/QUANTA_ET2S_REV_3D_ACER_ASPIRE_1300.pdf",
+        "asset_id": 917101367
+      }
+    },
     {
       "id": "quanta-ee3-rev-3a-acer-aspire-p3-171-dd86ad",
       "title": "QUANTA EE3 REV 3A (ACER ASPIRE P3-171)",
