@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:05:28Z",
+  "updated": "2026-12-21T20:05:34Z",
   "models": [
+    {
+      "id": "ms6553-10a-3a7508",
+      "title": "ms6553_10a",
+      "description": "",
+      "added": "2026-12-21T20:05:31Z",
+      "updated": "2026-12-21T20:05:31Z",
+      "release_id": 491777275,
+      "tag": "m-ms6553-10a-3a7508",
+      "board": null,
+      "pdf": {
+        "name": "ms6553_10a.pdf",
+        "original_name": "ms6553_10a.PDF",
+        "size": 638867,
+        "sha256": "ae5049e08050dfaf78d4760eacc457d2c72ac674e230288a74a7d82637f0a391",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6553-10a-3a7508/ms6553_10a.pdf",
+        "asset_id": 917654642
+      }
+    },
     {
       "id": "ms6553-0c-1119-e638df",
       "title": "MS6553_0c_1119",
