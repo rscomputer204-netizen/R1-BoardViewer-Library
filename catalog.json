@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:18Z",
+  "updated": "2026-12-21T17:18:23Z",
   "models": [
+    {
+      "id": "acer-aspire-4320-4720-4720g-4720z-quanta-02a3bf",
+      "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 3BSec",
+      "description": "",
+      "added": "2026-12-21T17:18:21Z",
+      "updated": "2026-12-21T17:18:21Z",
+      "release_id": 491569687,
+      "tag": "m-acer-aspire-4320-4720-4720g-4720z-quanta-02a3bf",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_REV_3BSec.pdf",
+        "original_name": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 3BSec.pdf",
+        "size": 1048955,
+        "sha256": "8a884576eac55ef1c8970a72dc2a4381d0dc159a201ce4d3200f4c1ed9a3dee6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4320-4720-4720g-4720z-quanta-02a3bf/Acer_Aspire_4320_4720_4720G_4720Z_-_QUANTA_ZO1_-_REV_3BSec.pdf",
+        "asset_id": 916994237
+      }
+    },
     {
       "id": "acer-aspire-4320-4720-4720g-4720z-quanta-28e8c7",
       "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 1ASec",
