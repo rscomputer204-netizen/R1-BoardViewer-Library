@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:58Z",
+  "updated": "2026-12-21T17:35:04Z",
   "models": [
+    {
+      "id": "acer-emachines-e430-e630-compal-la-5991-1cba36",
+      "title": "Acer_eMachines_E430_E630_-_COMPAL_LA-5991_NDWG0_-_REV_0.1",
+      "description": "",
+      "added": "2026-12-21T17:35:00Z",
+      "updated": "2026-12-21T17:35:00Z",
+      "release_id": 491591667,
+      "tag": "m-acer-emachines-e430-e630-compal-la-5991-1cba36",
+      "board": null,
+      "pdf": {
+        "name": "Acer_eMachines_E430_E630_-_COMPAL_LA-5991_NDWG0_-_REV_0.1.pdf",
+        "original_name": "Acer_eMachines_E430_E630_-_COMPAL_LA-5991_NDWG0_-_REV_0.1.pdf",
+        "size": 987103,
+        "sha256": "6b8ecc798aee2fb7a8c001274261bcac7d3da73ef4bbea51b0cc7287fd221d2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-emachines-e430-e630-compal-la-5991-1cba36/Acer_eMachines_E430_E630_-_COMPAL_LA-5991_NDWG0_-_REV_0.1.pdf",
+        "asset_id": 917065835
+      }
+    },
     {
       "id": "acer-emachines-d725-wistron-hm40-mv-dfc0be",
       "title": "Acer_eMachines_D725_-_WISTRON_HM40-MV",
