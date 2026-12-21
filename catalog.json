@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:59Z",
+  "updated": "2026-12-21T19:01:05Z",
   "models": [
+    {
+      "id": "asrock-imb-151d-wf-j1900-rev-1-08-70-pxg-fd812f",
+      "title": "ASRock IMB-151D-WF_J1900 Rev 1.08 (70-PXG2D0-C01) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:01:02Z",
+      "updated": "2026-12-21T19:01:02Z",
+      "release_id": 491694901,
+      "tag": "m-asrock-imb-151d-wf-j1900-rev-1-08-70-pxg-fd812f",
+      "board": {
+        "name": "ASRock_IMB-151D-WF_J1900_Rev_1.08_70-PXG2D0-C01_BoardView.fz",
+        "original_name": "ASRock IMB-151D-WF_J1900 Rev 1.08 (70-PXG2D0-C01) BoardView.fz",
+        "size": 348370,
+        "sha256": "9e6aa56d99e2e23c8c58931fe1040a3945acddbb8c0aecb5d88fcc54212a766f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-151d-wf-j1900-rev-1-08-70-pxg-fd812f/ASRock_IMB-151D-WF_J1900_Rev_1.08_70-PXG2D0-C01_BoardView.fz",
+        "asset_id": 917410584
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-151d-j1900-rev-1-05-70-pxg1f0-70a9ab",
       "title": "ASROCK IMB-151D J1900 REV 1.05 70-PXG1F0-A01 (BOARDVIEW)",
