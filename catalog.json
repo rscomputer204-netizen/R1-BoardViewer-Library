@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:05:36Z",
+  "updated": "2026-12-21T19:05:42Z",
   "models": [
+    {
+      "id": "asrock-z97-pro3-70-mxgtb3-a01-rev-1-01-b-2dca32",
+      "title": "ASROCK Z97 PRO3 70-MXGTB3-A01 REV 1.01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:05:40Z",
+      "updated": "2026-12-21T19:05:40Z",
+      "release_id": 491700540,
+      "tag": "m-asrock-z97-pro3-70-mxgtb3-a01-rev-1-01-b-2dca32",
+      "board": {
+        "name": "ASROCK_Z97_PRO3_70-MXGTB3-A01_REV_1.01_BOARDVIEW.fz",
+        "original_name": "ASROCK Z97 PRO3 70-MXGTB3-A01 REV 1.01 (BOARDVIEW).fz",
+        "size": 339532,
+        "sha256": "87e96e61bc00ff2a94207ad79da6bb101c54df3330625eb7950c885dcf5f44b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z97-pro3-70-mxgtb3-a01-rev-1-01-b-2dca32/ASROCK_Z97_PRO3_70-MXGTB3-A01_REV_1.01_BOARDVIEW.fz",
+        "asset_id": 917428413
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z97-oc-formula-70-mxgu20-a01-rev-311a19",
       "title": "ASROCK Z97 OC FORMULA 70-MXGU20-A01 REV 1.02 (BOARDVIEW)",
