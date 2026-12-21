@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:39:41Z",
+  "updated": "2026-12-21T17:39:47Z",
   "models": [
+    {
+      "id": "d620-8d430c",
+      "title": "D620",
+      "description": "",
+      "added": "2026-12-21T17:39:44Z",
+      "updated": "2026-12-21T17:39:44Z",
+      "release_id": 491598041,
+      "tag": "m-d620-8d430c",
+      "board": null,
+      "pdf": {
+        "name": "D620.pdf",
+        "original_name": "D620.pdf",
+        "size": 715379,
+        "sha256": "9e7a542e9802fcea7881ce7ee32bc605ec17bce4b8fa5b19187590a4ae924ed7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d620-8d430c/D620.pdf",
+        "asset_id": 917084963
+      }
+    },
     {
       "id": "d7w01-ls-f311p-r10-0421-csd-e68ebe",
       "title": "D7W01_LS_F311P R10_0421_CSD",
