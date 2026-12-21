@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:17:29Z",
+  "updated": "2026-12-21T17:17:33Z",
   "models": [
+    {
+      "id": "acer-aspire-3410-inventec-sjm31-06958f",
+      "title": "ACER ASPIRE 3410_INVENTEC_SJM31",
+      "description": "",
+      "added": "2026-12-21T17:17:31Z",
+      "updated": "2026-12-21T17:17:31Z",
+      "release_id": 491568660,
+      "tag": "m-acer-aspire-3410-inventec-sjm31-06958f",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_3410_INVENTEC_SJM31.pdf",
+        "original_name": "ACER ASPIRE 3410_INVENTEC_SJM31.pdf",
+        "size": 801268,
+        "sha256": "edc2edc5a80694e00cdae8b564bed42adc4cc0a33e7c1621d0457411eedd7188",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3410-inventec-sjm31-06958f/ACER_ASPIRE_3410_INVENTEC_SJM31.pdf",
+        "asset_id": 916990670
+      }
+    },
     {
       "id": "acer-aspire-3050-quanta-zr3-rev-1asec-16fd11",
       "title": "Acer Aspire 3050 - QUANTA ZR3 - REV 1ASec",
