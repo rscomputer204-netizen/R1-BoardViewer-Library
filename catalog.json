@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:17:54Z",
+  "updated": "2026-12-21T19:18:01Z",
   "models": [
+    {
+      "id": "asrock-h97-anniversary-rev-1-01-70-mxgwc-d67a60",
+      "title": "ASRock_H97_ANNIVERSARY_Rev_1.01_70-MXGWC3-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:17:58Z",
+      "updated": "2026-12-21T19:17:58Z",
+      "release_id": 491714536,
+      "tag": "m-asrock-h97-anniversary-rev-1-01-70-mxgwc-d67a60",
+      "board": {
+        "name": "ASRock_H97_ANNIVERSARY_Rev_1.01_70-MXGWC3-A01_BoardView.fz",
+        "original_name": "ASRock_H97_ANNIVERSARY_Rev_1.01_70-MXGWC3-A01_BoardView.fz",
+        "size": 294787,
+        "sha256": "45d7d0d74dba13550eac2beb76af4c56030ec01e468a5c6fb8a049306530dbfb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h97-anniversary-rev-1-01-70-mxgwc-d67a60/ASRock_H97_ANNIVERSARY_Rev_1.01_70-MXGWC3-A01_BoardView.fz",
+        "asset_id": 917477223
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h87e-itx-ac-rev-1-05-70-mxgrb0-a0-40fe8c",
       "title": "ASRock_H87E-ITX_AC_Rev_1.05_70-MXGRB0-A01__BoardView",
