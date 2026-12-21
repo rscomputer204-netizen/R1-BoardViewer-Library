@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:49Z",
+  "updated": "2026-12-21T17:21:55Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-551-series-compal-la-b222-77e204",
+      "title": "ACER ASPIRE E5-551 SERIES COMPAL LA-B222P REV 1.0",
+      "description": "",
+      "added": "2026-12-21T17:21:52Z",
+      "updated": "2026-12-21T17:21:52Z",
+      "release_id": 491573952,
+      "tag": "m-acer-aspire-e5-551-series-compal-la-b222-77e204",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_E5-551_SERIES_COMPAL_LA-B222P_REV_1.0.pdf",
+        "original_name": "ACER ASPIRE E5-551 SERIES COMPAL LA-B222P REV 1.0.pdf",
+        "size": 1369096,
+        "sha256": "c539832018d065b723cbcca52b82bd300eee3568b06b388b17acec414b9e1130",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-551-series-compal-la-b222-77e204/ACER_ASPIRE_E5-551_SERIES_COMPAL_LA-B222P_REV_1.0.pdf",
+        "asset_id": 917009118
+      }
+    },
     {
       "id": "acer-aspire-e5-523g-quanta-zab-da0zabmb6-2b4d4e",
       "title": "ACER ASPIRE E5-523G QUANTA ZAB DA0ZABMB6E0 REV E",
