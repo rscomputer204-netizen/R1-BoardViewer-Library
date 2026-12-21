@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:54:20Z",
+  "updated": "2026-12-21T19:54:27Z",
   "models": [
+    {
+      "id": "hp-dv7-amd-compal-la-4093p-jbk00-rev-1-0-127147",
+      "title": "HP_DV7_AMD_-_COMPAL_LA-4093P_-_JBK00_-_REV_1.0",
+      "description": "",
+      "added": "2026-12-21T19:54:23Z",
+      "updated": "2026-12-21T19:54:23Z",
+      "release_id": 491761706,
+      "tag": "m-hp-dv7-amd-compal-la-4093p-jbk00-rev-1-0-127147",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV7_AMD_-_COMPAL_LA-4093P_-_JBK00_-_REV_1.0.pdf",
+        "original_name": "HP_DV7_AMD_-_COMPAL_LA-4093P_-_JBK00_-_REV_1.0.pdf",
+        "size": 1333389,
+        "sha256": "daf68ae5faf48d89a4edc64163a58e5ad10e8b62cd13b89b1449790859e85586",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv7-amd-compal-la-4093p-jbk00-rev-1-0-127147/HP_DV7_AMD_-_COMPAL_LA-4093P_-_JBK00_-_REV_1.0.pdf",
+        "asset_id": 917613229
+      }
+    },
     {
       "id": "hp-dv5-amd-f79b8f",
       "title": "HP_DV5_AMD",
