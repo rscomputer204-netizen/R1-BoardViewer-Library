@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:49:50Z",
+  "updated": "2026-12-21T19:49:56Z",
   "models": [
+    {
+      "id": "hp-cq43-chicago-hr-hpc-3811d6",
+      "title": "HP CQ43 CHICAGO_HR_HPC",
+      "description": "",
+      "added": "2026-12-21T19:49:52Z",
+      "updated": "2026-12-21T19:49:52Z",
+      "release_id": 491753314,
+      "tag": "m-hp-cq43-chicago-hr-hpc-3811d6",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ43_CHICAGO_HR_HPC.pdf",
+        "original_name": "HP CQ43 CHICAGO_HR_HPC.pdf",
+        "size": 1004766,
+        "sha256": "95fb562c3534019e1420fb286d6d14bd257e4c590e4907f57956c93a223fe21e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq43-chicago-hr-hpc-3811d6/HP_CQ43_CHICAGO_HR_HPC.pdf",
+        "asset_id": 917596321
+      }
+    },
     {
       "id": "hp-compaq-v3706tx-ea8a90",
       "title": "HP Compaq V3706TX",
