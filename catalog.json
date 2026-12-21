@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:49Z",
+  "updated": "2026-12-21T17:36:55Z",
   "models": [
+    {
+      "id": "acer-aspire-3000-5000-67f5d1",
+      "title": "ACER-ASPIRE_3000_5000",
+      "description": "",
+      "added": "2026-12-21T17:36:52Z",
+      "updated": "2026-12-21T17:36:52Z",
+      "release_id": 491594182,
+      "tag": "m-acer-aspire-3000-5000-67f5d1",
+      "board": null,
+      "pdf": {
+        "name": "ACER-ASPIRE_3000_5000.pdf",
+        "original_name": "ACER-ASPIRE_3000_5000.pdf",
+        "size": 883386,
+        "sha256": "6c725bca457e79230f898cf2dac1dfc0157b403c37ddc74d082e038ac30d7fa0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3000-5000-67f5d1/ACER-ASPIRE_3000_5000.pdf",
+        "asset_id": 917073692
+      }
+    },
     {
       "id": "acer-5570-31zr1mb0001-a1a-0329-b-bfd8af",
       "title": "Acer-5570-31ZR1MB0001-A1A-0329-B",
