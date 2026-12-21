@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:56Z",
+  "updated": "2026-12-21T17:28:01Z",
   "models": [
+    {
+      "id": "acer-spin-5-woody-klb-16924-buzz-kbl-uma-853146",
+      "title": "ACER SPIN 5 WOODY KLB 16924 BUZZ KBL UMA-2",
+      "description": "",
+      "added": "2026-12-21T17:27:58Z",
+      "updated": "2026-12-21T17:27:58Z",
+      "release_id": 491582046,
+      "tag": "m-acer-spin-5-woody-klb-16924-buzz-kbl-uma-853146",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SPIN_5_WOODY_KLB_16924_BUZZ_KBL_UMA-2.pdf",
+        "original_name": "ACER SPIN 5 WOODY KLB 16924 BUZZ KBL UMA-2.pdf",
+        "size": 2529052,
+        "sha256": "badc7606efc2152b7daecb6868bef1349e26a9f96fcbc21f8c6536f355e970b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-spin-5-woody-klb-16924-buzz-kbl-uma-853146/ACER_SPIN_5_WOODY_KLB_16924_BUZZ_KBL_UMA-2.pdf",
+        "asset_id": 917035446
+      }
+    },
     {
       "id": "acer-predator-helios-300-n17c3-compal-la-e02e09",
       "title": "ACER PREDATOR HELIOS 300 N17C3 COMPAL LA-F991P DH53F REV 1.C",
