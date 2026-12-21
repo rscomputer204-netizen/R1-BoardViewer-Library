@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:24Z",
+  "updated": "2026-12-21T17:28:29Z",
   "models": [
+    {
+      "id": "acer-swift-sf713-51-boxsterdino-da0zdsmb-f76fed",
+      "title": "ACER SWIFT SF713-51 BOXSTERDINO DA0ZDSMBAF0 ZDS ZDV MB RAMP 1",
+      "description": "",
+      "added": "2026-12-21T17:28:26Z",
+      "updated": "2026-12-21T17:28:26Z",
+      "release_id": 491582612,
+      "tag": "m-acer-swift-sf713-51-boxsterdino-da0zdsmb-f76fed",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SWIFT_SF713-51_BOXSTERDINO_DA0ZDSMBAF0_ZDS_ZDV_MB_RAMP_1.pdf",
+        "original_name": "ACER SWIFT SF713-51 BOXSTERDINO DA0ZDSMBAF0 ZDS ZDV MB RAMP 1.pdf",
+        "size": 1017834,
+        "sha256": "713f96be0f7aa81458a8722dd1681af43dd83ea0d07e5ec74333b0bfa4485395",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-sf713-51-boxsterdino-da0zdsmb-f76fed/ACER_SWIFT_SF713-51_BOXSTERDINO_DA0ZDSMBAF0_ZDS_ZDV_MB_RAMP_1.pdf",
+        "asset_id": 917037371
+      }
+    },
     {
       "id": "acer-swift-sf314-51-cardb-x3-r22-2016083-5df6d4",
       "title": "ACER SWIFT SF314-51 CARDB(X3) R22 20160831 1110 (Kabylake U)",
