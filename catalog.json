@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:07:34Z",
+  "updated": "2026-12-21T20:07:41Z",
   "models": [
+    {
+      "id": "ms6596-3-b00aea",
+      "title": "ms6596-3",
+      "description": "",
+      "added": "2026-12-21T20:07:38Z",
+      "updated": "2026-12-21T20:07:38Z",
+      "release_id": 491780256,
+      "tag": "m-ms6596-3-b00aea",
+      "board": null,
+      "pdf": {
+        "name": "ms6596-3.pdf",
+        "original_name": "ms6596-3.pdf",
+        "size": 572135,
+        "sha256": "6dd012548454b0c25fda1a5f794a975b58ee39bd46971e306eb14e16ab11ba8e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6596-3-b00aea/ms6596-3.pdf",
+        "asset_id": 917663122
+      }
+    },
     {
       "id": "ms6596-3-0a-885c46",
       "title": "MS6596-3.0A",
