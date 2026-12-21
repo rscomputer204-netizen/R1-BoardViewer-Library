@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:16:44Z",
+  "updated": "2026-12-21T19:16:51Z",
   "models": [
+    {
+      "id": "asrock-h61m-xt-plus-r1-02-70-mxgzf0-a01-a502ae",
+      "title": "ASROCK_H61M-XT_PLUS_R1.02_70-MXGZF0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:16:48Z",
+      "updated": "2026-12-21T19:16:48Z",
+      "release_id": 491713209,
+      "tag": "m-asrock-h61m-xt-plus-r1-02-70-mxgzf0-a01-a502ae",
+      "board": {
+        "name": "ASROCK_H61M-XT_PLUS_R1.02_70-MXGZF0-A01_BoardView.fz",
+        "original_name": "ASROCK_H61M-XT_PLUS_R1.02_70-MXGZF0-A01_BoardView.fz",
+        "size": 233253,
+        "sha256": "a14983d886440e24ee2544554b1b832944a1109f058e71eedcd1727799e72b25",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-xt-plus-r1-02-70-mxgzf0-a01-a502ae/ASROCK_H61M-XT_PLUS_R1.02_70-MXGZF0-A01_BoardView.fz",
+        "asset_id": 917472938
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-vs-rev-2-00-70-mxgkh0-a02-bo-e6217c",
       "title": "ASRock_H61M-VS_Rev_2.00_70-MXGKH0-A02__BoardView",
