@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:02Z",
+  "updated": "2026-12-21T17:43:09Z",
   "models": [
+    {
+      "id": "pegatron-p5ncn-p7ncn-gaming-kabylake-h-r-65a85f",
+      "title": "Pegatron P5NCN_P7NCN Gaming (Kabylake-H) Rev 2.1",
+      "description": "",
+      "added": "2026-12-21T17:43:05Z",
+      "updated": "2026-12-21T17:43:05Z",
+      "release_id": 491602156,
+      "tag": "m-pegatron-p5ncn-p7ncn-gaming-kabylake-h-r-65a85f",
+      "board": null,
+      "pdf": {
+        "name": "Pegatron_P5NCN_P7NCN_Gaming_Kabylake-H_Rev_2.1.pdf",
+        "original_name": "Pegatron P5NCN_P7NCN Gaming (Kabylake-H) Rev 2.1.pdf",
+        "size": 3138697,
+        "sha256": "2817390019f730e7933f5de3d39e5d98b556fe5b406f5dc8a021551f12f3616d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-p5ncn-p7ncn-gaming-kabylake-h-r-65a85f/Pegatron_P5NCN_P7NCN_Gaming_Kabylake-H_Rev_2.1.pdf",
+        "asset_id": 917098698
+      }
+    },
     {
       "id": "pegatron-p3hcj-rev-2-0-acer-aspire-r7-37-fdc921",
       "title": "PEGATRON P3HCJ REV. 2.0 ACER ASPIRE R7-372T",
