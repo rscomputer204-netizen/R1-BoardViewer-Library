@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:53:24Z",
+  "updated": "2026-12-21T19:53:31Z",
   "models": [
+    {
+      "id": "hp-6525s-540-541-ddd-dis-gddr1-a01-20070-4d2729",
+      "title": "HP_6525S_540_541_DDD-DIS-GDDR1-A01-20070621",
+      "description": "",
+      "added": "2026-12-21T19:53:27Z",
+      "updated": "2026-12-21T19:53:27Z",
+      "release_id": 491759401,
+      "tag": "m-hp-6525s-540-541-ddd-dis-gddr1-a01-20070-4d2729",
+      "board": null,
+      "pdf": {
+        "name": "HP_6525S_540_541_DDD-DIS-GDDR1-A01-20070621.pdf",
+        "original_name": "HP_6525S_540_541_DDD-DIS-GDDR1-A01-20070621.pdf",
+        "size": 904570,
+        "sha256": "9d3dbb83fbc335e3fb0b11eed3eeaefcfba4e00b6799c8e78281217b51e870de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-6525s-540-541-ddd-dis-gddr1-a01-20070-4d2729/HP_6525S_540_541_DDD-DIS-GDDR1-A01-20070621.pdf",
+        "asset_id": 917609723
+      }
+    },
     {
       "id": "hp-541-c63d37",
       "title": "HP_541",
