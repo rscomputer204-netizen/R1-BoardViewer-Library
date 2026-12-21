@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:00Z",
+  "updated": "2026-12-21T17:16:04Z",
   "models": [
+    {
+      "id": "acer-7110-9410-9420-myall2-8885c4",
+      "title": "ACER 7110_9410_9420_MYALL2",
+      "description": "",
+      "added": "2026-12-21T17:16:02Z",
+      "updated": "2026-12-21T17:16:02Z",
+      "release_id": 491566852,
+      "tag": "m-acer-7110-9410-9420-myall2-8885c4",
+      "board": null,
+      "pdf": {
+        "name": "ACER_7110_9410_9420_MYALL2.pdf",
+        "original_name": "ACER 7110_9410_9420_MYALL2.pdf",
+        "size": 1300985,
+        "sha256": "bb95d65d0a46c7c58d3157059edbe5a394bac048dacfd77eec257a546f5b9de5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-7110-9410-9420-myall2-8885c4/ACER_7110_9410_9420_MYALL2.pdf",
+        "asset_id": 916983967
+      }
+    },
     {
       "id": "acer-5335-compal-la-6634p-c9b20e",
       "title": "ACER 5335 COMPAL LA-6634P",
