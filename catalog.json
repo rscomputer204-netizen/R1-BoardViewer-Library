@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:38Z",
+  "updated": "2026-12-21T17:24:52Z",
   "models": [
+    {
+      "id": "acer-e5-772-wistron-brook-bh-14276-1m-b2a18e",
+      "title": "Acer E5-772 Wistron Brook BH 14276-1M",
+      "description": "",
+      "added": "2026-12-21T17:24:41Z",
+      "updated": "2026-12-21T17:24:41Z",
+      "release_id": 491577486,
+      "tag": "m-acer-e5-772-wistron-brook-bh-14276-1m-b2a18e",
+      "board": null,
+      "pdf": {
+        "name": "Acer_E5-772_Wistron_Brook_BH_14276-1M.pdf",
+        "original_name": "Acer E5-772 Wistron Brook BH 14276-1M.pdf",
+        "size": 10168575,
+        "sha256": "68c83190aebab0572c8a2737890766c578b4b5ece6626d0b2adbf2bd91801ce0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-772-wistron-brook-bh-14276-1m-b2a18e/Acer_E5-772_Wistron_Brook_BH_14276-1M.pdf",
+        "asset_id": 917021834
+      }
+    },
     {
       "id": "acer-cnote-sc-f07959",
       "title": "Acer CNote - SC",
