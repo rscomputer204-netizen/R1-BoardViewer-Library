@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:01:23Z",
+  "updated": "2026-12-21T19:01:29Z",
   "models": [
+    {
+      "id": "asrock-j3455m-rev-1-02-70-mxb450-a01-boa-e39ee7",
+      "title": "ASRock J3455M Rev 1.02 (70-MXB450-A01) BoardView",
+      "description": "",
+      "added": "2026-12-21T19:01:26Z",
+      "updated": "2026-12-21T19:01:26Z",
+      "release_id": 491695428,
+      "tag": "m-asrock-j3455m-rev-1-02-70-mxb450-a01-boa-e39ee7",
+      "board": {
+        "name": "ASRock_J3455M_Rev_1.02_70-MXB450-A01_BoardView.fz",
+        "original_name": "ASRock J3455M Rev 1.02 (70-MXB450-A01) BoardView.fz",
+        "size": 275032,
+        "sha256": "bedbd31f16347893211ffa6277e02264d0c7c13170af083ea88c9c638c070eda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-j3455m-rev-1-02-70-mxb450-a01-boa-e39ee7/ASRock_J3455M_Rev_1.02_70-MXB450-A01_BoardView.fz",
+        "asset_id": 917412054
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-imb-152d-dl-j1900-rev-1-04-70-pxg-90ec68",
       "title": "ASROCK IMB-152D-DL J1900 REV 1.04 70-PXG2Q0-A01 (BOARDVIEW)",
