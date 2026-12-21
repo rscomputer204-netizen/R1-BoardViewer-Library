@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:36Z",
+  "updated": "2026-12-21T17:22:42Z",
   "models": [
+    {
+      "id": "acer-aspire-one-a110-a150-quanta-zg5-sch-ee10bb",
+      "title": "Acer Aspire One A110 - A150 (Quanta ZG5) schematics",
+      "description": "",
+      "added": "2026-12-21T17:22:39Z",
+      "updated": "2026-12-21T17:22:39Z",
+      "release_id": 491574964,
+      "tag": "m-acer-aspire-one-a110-a150-quanta-zg5-sch-ee10bb",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_One_A110_-_A150_Quanta_ZG5_schematics.pdf",
+        "original_name": "Acer Aspire One A110 - A150 (Quanta ZG5) schematics.PDF",
+        "size": 1082608,
+        "sha256": "831c9858bb7fcb3326c031d344ed4de63510f621da3b832466f90b786b5546de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-a110-a150-quanta-zg5-sch-ee10bb/Acer_Aspire_One_A110_-_A150_Quanta_ZG5_schematics.pdf",
+        "asset_id": 917012817
+      }
+    },
     {
       "id": "acer-aspire-one-522-ao522-compal-la-7072-bbe74d",
       "title": "Acer Aspire One 522 AO522 - COMPAL LA-7072P - TOUCHPAD REV 1.0",
