@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:19:51Z",
+  "updated": "2026-12-21T19:19:59Z",
   "models": [
+    {
+      "id": "asrock-h170a-x1-rev-1-01-boardview-5d8883",
+      "title": "ASROCK_H170A-X1_Rev_1.01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:19:56Z",
+      "updated": "2026-12-21T19:19:56Z",
+      "release_id": 491716625,
+      "tag": "m-asrock-h170a-x1-rev-1-01-boardview-5d8883",
+      "board": {
+        "name": "ASROCK_H170A-X1_Rev_1.01_BoardView.fz",
+        "original_name": "ASROCK_H170A-X1_Rev_1.01_BoardView.fz",
+        "size": 344929,
+        "sha256": "1dcc130491e5d4ccfc80102d41fea1c6134880bdfe3c1bdf5dff56a8bdc24490",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h170a-x1-rev-1-01-boardview-5d8883/ASROCK_H170A-X1_Rev_1.01_BoardView.fz",
+        "asset_id": 917484146
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h170-pro4s-rev-1-01-70-mxgzz0-a12-a04469",
       "title": "ASRock_H170_PRO4S_Rev_1.01__70-MXGZZ0-A12_BoardView",
