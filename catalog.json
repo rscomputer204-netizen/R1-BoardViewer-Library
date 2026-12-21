@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:47:23Z",
+  "updated": "2026-12-21T19:47:29Z",
   "models": [
+    {
+      "id": "hp-326-amd-b136e1",
+      "title": "HP 326 AMD",
+      "description": "",
+      "added": "2026-12-21T19:47:26Z",
+      "updated": "2026-12-21T19:47:26Z",
+      "release_id": 491749028,
+      "tag": "m-hp-326-amd-b136e1",
+      "board": null,
+      "pdf": {
+        "name": "HP_326_AMD.pdf",
+        "original_name": "HP 326 AMD .pdf",
+        "size": 924066,
+        "sha256": "13d560816da9fb8f1678c57bc8d4e40953f4e11ac87a65bf093a0bf024fd74d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-326-amd-b136e1/HP_326_AMD.pdf",
+        "asset_id": 917587293
+      }
+    },
     {
       "id": "hp-245-g3-compal-la-a997p-rev-1-0-dcace6",
       "title": "HP 245 G3 COMPAL LA-A997P REV 1.0",
