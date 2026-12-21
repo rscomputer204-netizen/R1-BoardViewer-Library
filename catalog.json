@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:21Z",
+  "updated": "2026-12-21T17:29:27Z",
   "models": [
+    {
+      "id": "acer-travelmate-6231-6252-6292-quanta-zu-6c1878",
+      "title": "Acer TravelMate 6231 6252 6292 - QUANTA ZU1 - REV 3B",
+      "description": "",
+      "added": "2026-12-21T17:29:24Z",
+      "updated": "2026-12-21T17:29:24Z",
+      "release_id": 491584016,
+      "tag": "m-acer-travelmate-6231-6252-6292-quanta-zu-6c1878",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_6231_6252_6292_-_QUANTA_ZU1_-_REV_3B.pdf",
+        "original_name": "Acer TravelMate 6231 6252 6292 - QUANTA ZU1 - REV 3B.pdf",
+        "size": 1529116,
+        "sha256": "a0a5ec0e824529e22eb37e9de13656470b5668ad96dd93e44690ee0ae3b056a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-6231-6252-6292-quanta-zu-6c1878/Acer_TravelMate_6231_6252_6292_-_QUANTA_ZU1_-_REV_3B.pdf",
+        "asset_id": 917041538
+      }
+    },
     {
       "id": "acer-travelmate-6230-6231-6290-6291-6292-1df696",
       "title": "Acer TravelMate 6230-6231-6290-6291-6292",
