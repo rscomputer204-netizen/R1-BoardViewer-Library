@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:36:30Z",
+  "updated": "2026-12-21T17:36:49Z",
   "models": [
+    {
+      "id": "acer-5570-31zr1mb0001-a1a-0329-b-bfd8af",
+      "title": "Acer-5570-31ZR1MB0001-A1A-0329-B",
+      "description": "",
+      "added": "2026-12-21T17:36:35Z",
+      "updated": "2026-12-21T17:36:35Z",
+      "release_id": 491593723,
+      "tag": "m-acer-5570-31zr1mb0001-a1a-0329-b-bfd8af",
+      "board": null,
+      "pdf": {
+        "name": "Acer-5570-31ZR1MB0001-A1A-0329-B.pdf",
+        "original_name": "Acer-5570-31ZR1MB0001-A1A-0329-B.PDF",
+        "size": 15991820,
+        "sha256": "766a215540039a4c26905b9edc8cd05820b1901797cf4089eb557b15329d62bd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-5570-31zr1mb0001-a1a-0329-b-bfd8af/Acer-5570-31ZR1MB0001-A1A-0329-B.pdf",
+        "asset_id": 917072550
+      }
+    },
     {
       "id": "acer1670-bfe414",
       "title": "acer1670",
