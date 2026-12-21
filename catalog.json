@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:02:25Z",
+  "updated": "2026-12-21T19:02:31Z",
   "models": [
+    {
+      "id": "asrock-x99-extreme4-70-mxgvl0-a01-rev-1-9c8650",
+      "title": "ASROCK X99 EXTREME4 70-MXGVL0-A01 REV 1.02 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:02:28Z",
+      "updated": "2026-12-21T19:02:28Z",
+      "release_id": 491696729,
+      "tag": "m-asrock-x99-extreme4-70-mxgvl0-a01-rev-1-9c8650",
+      "board": {
+        "name": "ASROCK_X99_EXTREME4_70-MXGVL0-A01_REV_1.02_BOARDVIEW.fz",
+        "original_name": "ASROCK X99 EXTREME4 70-MXGVL0-A01 REV 1.02 (BOARDVIEW).fz",
+        "size": 534716,
+        "sha256": "2b2e23bbff73f572da6016b1ad6db5e2c9e836426d844ae8c836bdf7702c237a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-x99-extreme4-70-mxgvl0-a01-rev-1-9c8650/ASROCK_X99_EXTREME4_70-MXGVL0-A01_REV_1.02_BOARDVIEW.fz",
+        "asset_id": 917416005
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-x79-champion-rev-1-04-70-mxgls0-a-90a240",
       "title": "ASROCK X79 CHAMPION_REV 1.04 70-MXGLS0-A01 (BOARDVIEW)",
