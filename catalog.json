@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:23:17Z",
+  "updated": "2026-12-21T17:23:24Z",
   "models": [
+    {
+      "id": "acer-aspire-one-cloudbook-11-ao1-131-14-81d935",
+      "title": "ACER ASPIRE ONE CLOUDBOOK 11 AO1-131 14 AO1-431 CALTECH OXFORD MB-AX1",
+      "description": "",
+      "added": "2026-12-21T17:23:20Z",
+      "updated": "2026-12-21T17:23:20Z",
+      "release_id": 491575792,
+      "tag": "m-acer-aspire-one-cloudbook-11-ao1-131-14-81d935",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_ONE_CLOUDBOOK_11_AO1-131_14_AO1-431_CALTECH_OXFORD_MB-AX1.pdf",
+        "original_name": "ACER ASPIRE ONE CLOUDBOOK 11 AO1-131 14 AO1-431 CALTECH OXFORD MB-AX1.pdf",
+        "size": 963697,
+        "sha256": "059f9ae2c7ab19a88b945f8e8bbb17215f687e946ac7f390bf247ca117b56dbd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-cloudbook-11-ao1-131-14-81d935/ACER_ASPIRE_ONE_CLOUDBOOK_11_AO1-131_14_AO1-431_CALTECH_OXFORD_MB-AX1.pdf",
+        "asset_id": 917016234
+      }
+    },
     {
       "id": "acer-aspire-one-aop531h-d520-compal-la-5-e4c253",
       "title": "Acer Aspire One AOP531H - D520 (Compal LA-5141P) schematics diagram",
