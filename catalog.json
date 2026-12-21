@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:28:06Z",
+  "updated": "2026-12-21T17:28:12Z",
   "models": [
+    {
+      "id": "acer-swift-5-sf514-52t-n17w3-17809-1m-d9c772",
+      "title": "ACER SWIFT 5 SF514-52T N17W3 17809-1M",
+      "description": "",
+      "added": "2026-12-21T17:28:09Z",
+      "updated": "2026-12-21T17:28:09Z",
+      "release_id": 491582250,
+      "tag": "m-acer-swift-5-sf514-52t-n17w3-17809-1m-d9c772",
+      "board": null,
+      "pdf": {
+        "name": "ACER_SWIFT_5_SF514-52T_N17W3_17809-1M.pdf",
+        "original_name": "ACER SWIFT 5 SF514-52T N17W3 17809-1M.pdf",
+        "size": 1939775,
+        "sha256": "0868ccf96fe8f0e42111239b3c59c8d2dcd0c8a6639adcfc83902e62c3b1642d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-5-sf514-52t-n17w3-17809-1m-d9c772/ACER_SWIFT_5_SF514-52T_N17W3_17809-1M.pdf",
+        "asset_id": 917036209
+      }
+    },
     {
       "id": "acer-swift-1-sf114-31-oxford2-premp-buil-97315f",
       "title": "ACER SWIFT 1 SF114-31 OXFORD2 PREMP BUILD 20160824-GERBER2",
