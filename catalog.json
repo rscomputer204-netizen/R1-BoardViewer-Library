@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:43Z",
+  "updated": "2026-12-21T17:21:49Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-523g-quanta-zab-da0zabmb6-2b4d4e",
+      "title": "ACER ASPIRE E5-523G QUANTA ZAB DA0ZABMB6E0 REV E",
+      "description": "",
+      "added": "2026-12-21T17:21:45Z",
+      "updated": "2026-12-21T17:21:45Z",
+      "release_id": 491573843,
+      "tag": "m-acer-aspire-e5-523g-quanta-zab-da0zabmb6-2b4d4e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ASPIRE_E5-523G_QUANTA_ZAB_DA0ZABMB6E0_REV_E.pdf",
+        "original_name": "ACER ASPIRE E5-523G QUANTA ZAB DA0ZABMB6E0 REV E.pdf",
+        "size": 1371517,
+        "sha256": "c37e754a4677b6cbb16b96d366e815fce5ed77eee491f236198a6d2f520f250f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-523g-quanta-zab-da0zabmb6-2b4d4e/ACER_ASPIRE_E5-523G_QUANTA_ZAB_DA0ZABMB6E0_REV_E.pdf",
+        "asset_id": 917008725
+      }
+    },
     {
       "id": "acer-aspire-e5-511-compal-la-b981p-compa-b2dab4",
       "title": "Acer Aspire E5-511 (Compal LA-B981P)_Compal_LA-B981P-DIS__Acer_Aspire_E5-511",
