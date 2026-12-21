@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:17:23Z",
+  "updated": "2026-12-21T20:17:29Z",
   "models": [
+    {
+      "id": "ms7050-0a-0415-6571c8",
+      "title": "MS7050_0A_0415",
+      "description": "",
+      "added": "2026-12-21T20:17:26Z",
+      "updated": "2026-12-21T20:17:26Z",
+      "release_id": 491799571,
+      "tag": "m-ms7050-0a-0415-6571c8",
+      "board": null,
+      "pdf": {
+        "name": "MS7050_0A_0415.pdf",
+        "original_name": "MS7050_0A_0415.pdf",
+        "size": 967106,
+        "sha256": "38e319e720358e41e91d4bddad21f79015224e670e97c5e02f680b413af4d4d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7050-0a-0415-6571c8/MS7050_0A_0415.pdf",
+        "asset_id": 917699373
+      }
+    },
     {
       "id": "ms7036l2-202-gv-0620-122cd5",
       "title": "MS7036L2_202-GV-0620",
