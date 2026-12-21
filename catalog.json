@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:43:22Z",
+  "updated": "2026-12-21T17:43:30Z",
   "models": [
+    {
+      "id": "pegatron-va70-vg70-cr-rev2-1-c23b54",
+      "title": "Pegatron VA70_VG70 CR Rev2.1",
+      "description": "",
+      "added": "2026-12-21T17:43:25Z",
+      "updated": "2026-12-21T17:43:25Z",
+      "release_id": 491602575,
+      "tag": "m-pegatron-va70-vg70-cr-rev2-1-c23b54",
+      "board": null,
+      "pdf": {
+        "name": "Pegatron_VA70_VG70_CR_Rev2.1.pdf",
+        "original_name": "Pegatron VA70_VG70 CR Rev2.1.pdf",
+        "size": 3200075,
+        "sha256": "770facb96ae98219b2e076f8f3f9d9e859526cf42fd21b5039ce178d707be81f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-va70-vg70-cr-rev2-1-c23b54/Pegatron_VA70_VG70_CR_Rev2.1.pdf",
+        "asset_id": 917100007
+      }
+    },
     {
       "id": "pegatron-p5ncn-p7ncn-gaming-skylake-h-re-703a8b",
       "title": "Pegatron P5NCN_P7NCN Gaming (Skylake-H) Rev 1.4",
