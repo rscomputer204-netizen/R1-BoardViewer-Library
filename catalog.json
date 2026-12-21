@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:23:12Z",
+  "updated": "2026-12-21T19:23:18Z",
   "models": [
+    {
+      "id": "asrock-n68-gs4-fx-rev-1-02-70-mxgsg0-a01-eb822a",
+      "title": "ASRock_N68-GS4_FX_Rev_1.02_70-MXGSG0-A01__BoardView",
+      "description": "",
+      "added": "2026-12-21T19:23:15Z",
+      "updated": "2026-12-21T19:23:15Z",
+      "release_id": 491720263,
+      "tag": "m-asrock-n68-gs4-fx-rev-1-02-70-mxgsg0-a01-eb822a",
+      "board": {
+        "name": "ASRock_N68-GS4_FX_Rev_1.02_70-MXGSG0-A01_BoardView.fz",
+        "original_name": "ASRock_N68-GS4_FX_Rev_1.02_70-MXGSG0-A01__BoardView.fz",
+        "size": 263161,
+        "sha256": "5747167e90cf976b32cbc4cacc7fb3bd4183deacb9f067aed1cd6af713d5a508",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-n68-gs4-fx-rev-1-02-70-mxgsg0-a01-eb822a/ASRock_N68-GS4_FX_Rev_1.02_70-MXGSG0-A01_BoardView.fz",
+        "asset_id": 917495134
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-n68c-gs-fx-rev-1-05-70-mxgln0-b02-c49172",
       "title": "ASRock_N68C-GS_FX_Rev_1.05_70-MXGLN0-B02__BoardView",
