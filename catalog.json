@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:22:02Z",
+  "updated": "2026-12-21T17:22:08Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-575-735t-dazaamb16e0-quan-d52788",
+      "title": "Acer Aspire E5-575 735T DAZAAMB16E0 Quanta ZAAA_x32_Ironman_SK(ZAA) & Captain_SK(ZAAA)_MB_6L_E",
+      "description": "",
+      "added": "2026-12-21T17:22:05Z",
+      "updated": "2026-12-21T17:22:05Z",
+      "release_id": 491574222,
+      "tag": "m-acer-aspire-e5-575-735t-dazaamb16e0-quan-d52788",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-575_735T_DAZAAMB16E0_Quanta_ZAAA_x32_Ironman_SK_ZAA_Captain_SK_ZAAA_MB_6L_E.pdf",
+        "original_name": "Acer Aspire E5-575 735T DAZAAMB16E0 Quanta ZAAA_x32_Ironman_SK(ZAA) & Captain_SK(ZAAA)_MB_6L_E.pdf",
+        "size": 1557918,
+        "sha256": "6aba329c941dec908d4a6fde071ac68011e4fe4c8bfeed8619b941531d1fae87",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-575-735t-dazaamb16e0-quan-d52788/Acer_Aspire_E5-575_735T_DAZAAMB16E0_Quanta_ZAAA_x32_Ironman_SK_ZAA_Captain_SK_ZAAA_MB_6L_E.pdf",
+        "asset_id": 917010086
+      }
+    },
     {
       "id": "acer-aspire-e5-572-z5waw-la-b702p-r10-510413",
       "title": "ACER ASPIRE E5-572 Z5WAW LA-B702P R10",
