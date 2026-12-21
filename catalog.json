@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:25:39Z",
+  "updated": "2026-12-21T19:25:47Z",
   "models": [
+    {
+      "id": "asrockh61m-vs-rev-2-00-70-mxgkh0-a13-boa-47adb5",
+      "title": "ASRockH61M-VS_Rev_2.00_70-MXGKH0-A13_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:25:44Z",
+      "updated": "2026-12-21T19:25:44Z",
+      "release_id": 491723109,
+      "tag": "m-asrockh61m-vs-rev-2-00-70-mxgkh0-a13-boa-47adb5",
+      "board": {
+        "name": "ASRockH61M-VS_Rev_2.00_70-MXGKH0-A13_BoardView.fz",
+        "original_name": "ASRockH61M-VS_Rev_2.00_70-MXGKH0-A13_BoardView.fz",
+        "size": 317854,
+        "sha256": "12b04a3f7c87ae7a78ca52bb97d2f38546f58e960e39878b849d3fcb1e3f0135",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrockh61m-vs-rev-2-00-70-mxgkh0-a13-boa-47adb5/ASRockH61M-VS_Rev_2.00_70-MXGKH0-A13_BoardView.fz",
+        "asset_id": 917504080
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z270-extreme4-rev-1-03-70-mxb3n0-e67633",
       "title": "ASRock_Z270_EXTREME4_Rev_1.03_70-MXB3N0-B03_BoardView",
