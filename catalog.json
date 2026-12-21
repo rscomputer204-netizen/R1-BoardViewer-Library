@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:03:09Z",
+  "updated": "2026-12-21T19:03:17Z",
   "models": [
+    {
+      "id": "asrock-z77-extreme4-r1-05-70-mxgkx0-c01-96f3b5",
+      "title": "ASROCK Z77 EXTREME4 R1.05(70-MXGKX0-C01)",
+      "description": "",
+      "added": "2026-12-21T19:03:13Z",
+      "updated": "2026-12-21T19:03:13Z",
+      "release_id": 491697647,
+      "tag": "m-asrock-z77-extreme4-r1-05-70-mxgkx0-c01-96f3b5",
+      "board": {
+        "name": "ASROCK_Z77_EXTREME4_R1.05_70-MXGKX0-C01.fz",
+        "original_name": "ASROCK Z77 EXTREME4 R1.05(70-MXGKX0-C01).fz",
+        "size": 453765,
+        "sha256": "7cc746d1bd5c1b0b7623021f87f19bed88e76d40cadbafa7039459c0603cb015",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-z77-extreme4-r1-05-70-mxgkx0-c01-96f3b5/ASROCK_Z77_EXTREME4_R1.05_70-MXGKX0-C01.fz",
+        "asset_id": 917418776
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-z77-extreme4-r1-03-70-mxgkx0-a01-668e63",
       "title": "ASROCK Z77 EXTREME4 R1.03 (70-MXGKX0-A01)",
