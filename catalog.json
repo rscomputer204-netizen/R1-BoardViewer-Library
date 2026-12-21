@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:14:27Z",
+  "updated": "2026-12-21T19:14:33Z",
   "models": [
+    {
+      "id": "asrock-h61m-dgs-r2-rev-2-00-70-mxgsq0-a0-c4e33c",
+      "title": "ASRock_H61M-DGS_R2_Rev_2.00_70-MXGSQ0-A01_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:14:31Z",
+      "updated": "2026-12-21T19:14:31Z",
+      "release_id": 491710777,
+      "tag": "m-asrock-h61m-dgs-r2-rev-2-00-70-mxgsq0-a0-c4e33c",
+      "board": {
+        "name": "ASRock_H61M-DGS_R2_Rev_2.00_70-MXGSQ0-A01_BoardView.fz",
+        "original_name": "ASRock_H61M-DGS_R2_Rev_2.00_70-MXGSQ0-A01_BoardView.fz",
+        "size": 255263,
+        "sha256": "e58123d2c3fc996c42afa1651847c1c9ffca1ad4605a7111d4ca1a8107b62259",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-dgs-r2-rev-2-00-70-mxgsq0-a0-c4e33c/ASRock_H61M-DGS_R2_Rev_2.00_70-MXGSQ0-A01_BoardView.fz",
+        "asset_id": 917463870
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-dg3-usb3-rev-1-01-70-mxgnu0-29a18a",
       "title": "ASRock_H61M-DG3_USB3_Rev_1.01_70-MXGNU0-A01_BoardView",
