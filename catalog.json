@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:30:57Z",
+  "updated": "2026-12-21T17:31:04Z",
   "models": [
+    {
+      "id": "acer-as6935-ddr3-7c1db0",
+      "title": "ACER_AS6935_DDR3",
+      "description": "",
+      "added": "2026-12-21T17:31:01Z",
+      "updated": "2026-12-21T17:31:01Z",
+      "release_id": 491586255,
+      "tag": "m-acer-as6935-ddr3-7c1db0",
+      "board": null,
+      "pdf": {
+        "name": "ACER_AS6935_DDR3.pdf",
+        "original_name": "ACER_AS6935_DDR3.pdf",
+        "size": 1516856,
+        "sha256": "59d1d83d99495a07506026ef5f581ac298eaac133fda435fd05bf71053e03430",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-as6935-ddr3-7c1db0/ACER_AS6935_DDR3.pdf",
+        "asset_id": 917048494
+      }
+    },
     {
       "id": "acer-as6530-zk3-d81f1d",
       "title": "ACER_AS6530 ZK3",
