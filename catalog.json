@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:55:01Z",
+  "updated": "2026-12-21T18:55:06Z",
   "models": [
+    {
+      "id": "asrock-b75-pro3-r1-02-70-mxglv0-a14-boar-e8a057",
+      "title": "ASROCK B75 PRO3 R1.02 70-MXGLV0-A14 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T18:55:04Z",
+      "updated": "2026-12-21T18:55:04Z",
+      "release_id": 491687672,
+      "tag": "m-asrock-b75-pro3-r1-02-70-mxglv0-a14-boar-e8a057",
+      "board": {
+        "name": "ASROCK_B75_PRO3_R1.02_70-MXGLV0-A14_BOARDVIEW.fz",
+        "original_name": "ASROCK B75 PRO3 R1.02 70-MXGLV0-A14 (BOARDVIEW).FZ",
+        "size": 428522,
+        "sha256": "fb4f08a7ec9f2f42d6cb618872a1354c98e14c4da8ca7100790f78007460f68a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b75-pro3-r1-02-70-mxglv0-a14-boar-e8a057/ASROCK_B75_PRO3_R1.02_70-MXGLV0-A14_BOARDVIEW.fz",
+        "asset_id": 917387010
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-am1b-m-rev-1-02-70-mxgsv0-a01-boa-97a9d9",
       "title": "ASRock AM1B-M Rev 1.02 70-MXGSV0-A01 BoardView",
