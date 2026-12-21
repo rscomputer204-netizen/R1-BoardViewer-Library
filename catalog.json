@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:40:48Z",
+  "updated": "2026-12-21T17:40:55Z",
   "models": [
+    {
+      "id": "la-4311p-1d45f5",
+      "title": "LA-4311P",
+      "description": "",
+      "added": "2026-12-21T17:40:51Z",
+      "updated": "2026-12-21T17:40:51Z",
+      "release_id": 491599436,
+      "tag": "m-la-4311p-1d45f5",
+      "board": null,
+      "pdf": {
+        "name": "LA-4311P.pdf",
+        "original_name": "LA-4311P.pdf",
+        "size": 1027262,
+        "sha256": "b9ee28a3f9f012db542aa80d1e4aa848e80a34467658497f1c6b910be60b7358",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-4311p-1d45f5/LA-4311P.pdf",
+        "asset_id": 917089287
+      }
+    },
     {
       "id": "la4201p-cantigag-kb926-mxm2-4c5502",
       "title": "LA4201P_CantigaG_KB926_MXM2",
