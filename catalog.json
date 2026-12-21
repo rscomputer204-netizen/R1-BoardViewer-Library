@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:16:04Z",
+  "updated": "2026-12-21T17:16:09Z",
   "models": [
+    {
+      "id": "acer-7510-a43c67",
+      "title": "ACER 7510",
+      "description": "",
+      "added": "2026-12-21T17:16:06Z",
+      "updated": "2026-12-21T17:16:06Z",
+      "release_id": 491566948,
+      "tag": "m-acer-7510-a43c67",
+      "board": null,
+      "pdf": {
+        "name": "ACER_7510.pdf",
+        "original_name": "ACER 7510.pdf",
+        "size": 884801,
+        "sha256": "a191649344242dbc52040672867d239bbf776b95300cf3ab03a4b74cb301dc98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-7510-a43c67/ACER_7510.pdf",
+        "asset_id": 916984320
+      }
+    },
     {
       "id": "acer-7110-9410-9420-myall2-8885c4",
       "title": "ACER 7110_9410_9420_MYALL2",
