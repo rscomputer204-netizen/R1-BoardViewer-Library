@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:20:22Z",
+  "updated": "2026-12-21T20:20:29Z",
   "models": [
+    {
+      "id": "ms-7085-0b-0903-07a61d",
+      "title": "MS-7085 0B 0903",
+      "description": "",
+      "added": "2026-12-21T20:20:26Z",
+      "updated": "2026-12-21T20:20:26Z",
+      "release_id": 491803721,
+      "tag": "m-ms-7085-0b-0903-07a61d",
+      "board": null,
+      "pdf": {
+        "name": "MS-7085_0B_0903.pdf",
+        "original_name": "MS-7085 0B 0903.pdf",
+        "size": 736348,
+        "sha256": "6fb93177aba7b96dabe25983408db6afe0e7c76b1192272f0e7790df2255d6cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7085-0b-0903-07a61d/MS-7085_0B_0903.pdf",
+        "asset_id": 917711101
+      }
+    },
     {
       "id": "ms-7085-0a-af05a6",
       "title": "ms-7085 0a",
