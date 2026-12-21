@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:01:54Z",
+  "updated": "2026-12-21T20:03:00Z",
   "models": [
+    {
+      "id": "ms-7a74-r1-0-b250-3dc9a3",
+      "title": "MS-7A74-R1_0_B250",
+      "description": "",
+      "added": "2026-12-21T20:02:56Z",
+      "updated": "2026-12-21T20:02:56Z",
+      "release_id": 491773652,
+      "tag": "m-ms-7a74-r1-0-b250-3dc9a3",
+      "board": null,
+      "pdf": {
+        "name": "MS-7A74-R1_0_B250.pdf",
+        "original_name": "MS-7A74-R1_0_B250.pdf",
+        "size": 1472022,
+        "sha256": "76183f9462811c0dce70f6dabc68274ec251b6d41422fe22211ad9eed75b2c60",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7a74-r1-0-b250-3dc9a3/MS-7A74-R1_0_B250.pdf",
+        "asset_id": 917644978
+      }
+    },
     {
       "id": "6533-200-2d3658",
       "title": "6533-200",
