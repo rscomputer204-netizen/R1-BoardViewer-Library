@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:53Z",
+  "updated": "2026-12-21T19:00:59Z",
   "models": [
+    {
+      "id": "asrock-imb-151d-j1900-rev-1-05-70-pxg1f0-70a9ab",
+      "title": "ASROCK IMB-151D J1900 REV 1.05 70-PXG1F0-A01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-21T19:00:56Z",
+      "updated": "2026-12-21T19:00:56Z",
+      "release_id": 491694730,
+      "tag": "m-asrock-imb-151d-j1900-rev-1-05-70-pxg1f0-70a9ab",
+      "board": {
+        "name": "ASROCK_IMB-151D_J1900_REV_1.05_70-PXG1F0-A01_BOARDVIEW.fz",
+        "original_name": "ASROCK IMB-151D J1900 REV 1.05 70-PXG1F0-A01 (BOARDVIEW).fz",
+        "size": 346055,
+        "sha256": "d8ad5526a280ce27fed7120ca90bcb07c13559fa496cbcef9eae9bc307afc359",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-imb-151d-j1900-rev-1-05-70-pxg1f0-70a9ab/ASROCK_IMB-151D_J1900_REV_1.05_70-PXG1F0-A01_BOARDVIEW.fz",
+        "asset_id": 917410099
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h110tm-itx-rev-1-02-70-mxb230-a01-0a8bd5",
       "title": "ASRock H110TM-ITX Rev 1.02 (70-MXB230-A01) BoardView",
