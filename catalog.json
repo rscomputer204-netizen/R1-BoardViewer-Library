@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:16:51Z",
+  "updated": "2026-12-21T19:16:58Z",
   "models": [
+    {
+      "id": "asrock-h61tm-itx-rev-1-04-70-mxgnc2-a04-fd4f42",
+      "title": "ASROCK_H61TM-ITX_Rev_1.04_70-MXGNC2-A04_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:16:54Z",
+      "updated": "2026-12-21T19:16:54Z",
+      "release_id": 491713337,
+      "tag": "m-asrock-h61tm-itx-rev-1-04-70-mxgnc2-a04-fd4f42",
+      "board": {
+        "name": "ASROCK_H61TM-ITX_Rev_1.04_70-MXGNC2-A04_BoardView.fz",
+        "original_name": "ASROCK_H61TM-ITX_Rev_1.04_70-MXGNC2-A04_BoardView.fz",
+        "size": 377727,
+        "sha256": "73959f7f8bfdabf57c94b40599039a11305fde3bf54987e82a7774542a9aa6d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61tm-itx-rev-1-04-70-mxgnc2-a04-fd4f42/ASROCK_H61TM-ITX_Rev_1.04_70-MXGNC2-A04_BoardView.fz",
+        "asset_id": 917473322
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-xt-plus-r1-02-70-mxgzf0-a01-a502ae",
       "title": "ASROCK_H61M-XT_PLUS_R1.02_70-MXGZF0-A01_BoardView",
