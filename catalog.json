@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:09:53Z",
+  "updated": "2026-12-21T19:09:59Z",
   "models": [
+    {
+      "id": "asrock-a785-gm-le-rev-1-02-70-mxgfk0-b05-fc5042",
+      "title": "ASRock_A785-GM-LE_Rev_1.02_70-MXGFK0-B05_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:09:56Z",
+      "updated": "2026-12-21T19:09:56Z",
+      "release_id": 491705317,
+      "tag": "m-asrock-a785-gm-le-rev-1-02-70-mxgfk0-b05-fc5042",
+      "board": {
+        "name": "ASRock_A785-GM-LE_Rev_1.02_70-MXGFK0-B05_BoardView.fz",
+        "original_name": "ASRock_A785-GM-LE_Rev_1.02_70-MXGFK0-B05_BoardView.fz",
+        "size": 340283,
+        "sha256": "6f793ae0e8fa1c0084338e8556f08dfdc91385d7456fb426dced48c921a2f314",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-a785-gm-le-rev-1-02-70-mxgfk0-b05-fc5042/ASRock_A785-GM-LE_Rev_1.02_70-MXGFK0-B05_BoardView.fz",
+        "asset_id": 917445747
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-a320m-hdv-rev-1-04-boardview-972a69",
       "title": "ASRock_A320M-HDV_Rev_1.04_BoardView",
