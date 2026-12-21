@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:21:25Z",
+  "updated": "2026-12-21T17:21:31Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-472g-quanta-z8b-rev-3a-63cda0",
+      "title": "Acer Aspire E5-472G Quanta Z8B Rev 3A",
+      "description": "",
+      "added": "2026-12-21T17:21:27Z",
+      "updated": "2026-12-21T17:21:27Z",
+      "release_id": 491573509,
+      "tag": "m-acer-aspire-e5-472g-quanta-z8b-rev-3a-63cda0",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-472G_Quanta_Z8B_Rev_3A.pdf",
+        "original_name": "Acer Aspire E5-472G Quanta Z8B Rev 3A.pdf",
+        "size": 1369917,
+        "sha256": "c21bcb837ef44036f7e372870c6682f74db14e27353c14e37c5cb0604891ebeb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-472g-quanta-z8b-rev-3a-63cda0/Acer_Aspire_E5-472G_Quanta_Z8B_Rev_3A.pdf",
+        "asset_id": 917007512
+      }
+    },
     {
       "id": "acer-aspire-e5-452g-compal-a4waz-a4war-l-ad1c09",
       "title": "ACER ASPIRE E5-452G COMPAL A4WAZ A4WAR LA-C351P REV 1A",
