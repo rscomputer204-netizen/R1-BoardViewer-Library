@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:15:42Z",
+  "updated": "2026-12-21T19:15:50Z",
   "models": [
+    {
+      "id": "asrock-h61m-ps4-rev1-01-70-mxgqu0-a02-bo-543c3b",
+      "title": "ASRock_H61M-PS4_Rev1.01_70-MXGQU0-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:15:47Z",
+      "updated": "2026-12-21T19:15:47Z",
+      "release_id": 491712087,
+      "tag": "m-asrock-h61m-ps4-rev1-01-70-mxgqu0-a02-bo-543c3b",
+      "board": {
+        "name": "ASRock_H61M-PS4_Rev1.01_70-MXGQU0-A02_BoardView.fz",
+        "original_name": "ASRock_H61M-PS4_Rev1.01_70-MXGQU0-A02_BoardView.fz",
+        "size": 248634,
+        "sha256": "5cef60b1d3957434c5119579c9d0cf680af5afa5ac4ee57cb4ca101f5a8c6b2d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h61m-ps4-rev1-01-70-mxgqu0-a02-bo-543c3b/ASRock_H61M-PS4_Rev1.01_70-MXGQU0-A02_BoardView.fz",
+        "asset_id": 917469000
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61m-ps-rev-1-01-70-mxgjx0-a03-bo-847b2f",
       "title": "ASRock_H61M-PS_Rev_1.01_70-MXGJX0-A03_BoardView",
