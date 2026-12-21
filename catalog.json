@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:35:56Z",
+  "updated": "2026-12-21T17:36:03Z",
   "models": [
+    {
+      "id": "acer-travelmate-4102nlci-toshiba-satelli-2ec27c",
+      "title": "acer_travelmate_4102nlci_toshiba_satellite_l20_quanta_ew5_kyoto_ii_rev_1a_sch",
+      "description": "",
+      "added": "2026-12-21T17:35:59Z",
+      "updated": "2026-12-21T17:35:59Z",
+      "release_id": 491592887,
+      "tag": "m-acer-travelmate-4102nlci-toshiba-satelli-2ec27c",
+      "board": null,
+      "pdf": {
+        "name": "acer_travelmate_4102nlci_toshiba_satellite_l20_quanta_ew5_kyoto_ii_rev_1a_sch.pdf",
+        "original_name": "acer_travelmate_4102nlci_toshiba_satellite_l20_quanta_ew5_kyoto_ii_rev_1a_sch.pdf",
+        "size": 837678,
+        "sha256": "4f457a58a1528b7169fafc8bfbfb010a2d8247b9e24bd320d27113c20cec63b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-4102nlci-toshiba-satelli-2ec27c/acer_travelmate_4102nlci_toshiba_satellite_l20_quanta_ew5_kyoto_ii_rev_1a_sch.pdf",
+        "asset_id": 917070069
+      }
+    },
     {
       "id": "acer-travelmate-3300-wistron-myna-ii-rev-3b7881",
       "title": "acer_travelmate_3300_wistron_myna_ii_rev_sb_sch",
