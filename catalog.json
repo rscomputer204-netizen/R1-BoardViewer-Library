@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:00:34Z",
+  "updated": "2026-12-21T19:00:40Z",
   "models": [
+    {
+      "id": "asrock-h97m-anniversary-r1-01-70-mxgw40-4a25ad",
+      "title": "ASROCK H97M ANNIVERSARY R1.01 (70-MXGW40-A01)",
+      "description": "",
+      "added": "2026-12-21T19:00:38Z",
+      "updated": "2026-12-21T19:00:38Z",
+      "release_id": 491694324,
+      "tag": "m-asrock-h97m-anniversary-r1-01-70-mxgw40-4a25ad",
+      "board": {
+        "name": "ASROCK_H97M_ANNIVERSARY_R1.01_70-MXGW40-A01.fz",
+        "original_name": "ASROCK H97M ANNIVERSARY R1.01 (70-MXGW40-A01).fz",
+        "size": 285824,
+        "sha256": "524123e8efd64afc6f9f1e7484233f0e2b6dcae21cdaaa2ba35968ce94414251",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h97m-anniversary-r1-01-70-mxgw40-4a25ad/ASROCK_H97M_ANNIVERSARY_R1.01_70-MXGW40-A01.fz",
+        "asset_id": 917408741
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h97-pro4-rev-1-01-70-mxguh0-a01-b-cf49d2",
       "title": "ASROCK H97 PRO4 REV 1.01 70-MXGUH0-A01 (BOARDVIEW)",
