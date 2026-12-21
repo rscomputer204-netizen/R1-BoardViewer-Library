@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:24:57Z",
+  "updated": "2026-12-21T17:25:03Z",
   "models": [
+    {
+      "id": "acer-es1-431-da0z8adb4e0-daz8admb6d0-qua-80540b",
+      "title": "ACER ES1-431 DA0Z8ADB4E0 DAZ8ADMB6D0 QUANTA Z8AD RC-2",
+      "description": "",
+      "added": "2026-12-21T17:25:00Z",
+      "updated": "2026-12-21T17:25:00Z",
+      "release_id": 491577848,
+      "tag": "m-acer-es1-431-da0z8adb4e0-daz8admb6d0-qua-80540b",
+      "board": null,
+      "pdf": {
+        "name": "ACER_ES1-431_DA0Z8ADB4E0_DAZ8ADMB6D0_QUANTA_Z8AD_RC-2.pdf",
+        "original_name": "ACER ES1-431 DA0Z8ADB4E0 DAZ8ADMB6D0 QUANTA Z8AD RC-2.pdf",
+        "size": 1034019,
+        "sha256": "41f4a48a86496eee6e35bc15272699b17499f68f1c6881ca7bd29b9a8a695ef0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-es1-431-da0z8adb4e0-daz8admb6d0-qua-80540b/ACER_ES1-431_DA0Z8ADB4E0_DAZ8ADMB6D0_QUANTA_Z8AD_RC-2.pdf",
+        "asset_id": 917022998
+      }
+    },
     {
       "id": "acer-emachines-e732-3957ea",
       "title": "ACER eMachines E732",
