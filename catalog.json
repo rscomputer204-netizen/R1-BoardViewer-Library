@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:19:40Z",
+  "updated": "2026-12-21T17:19:45Z",
   "models": [
+    {
+      "id": "acer-aspire-5737z-fingerprint-board-24f88b",
+      "title": "Acer Aspire 5737Z - FINGERPRINT BOARD",
+      "description": "",
+      "added": "2026-12-21T17:19:43Z",
+      "updated": "2026-12-21T17:19:43Z",
+      "release_id": 491571365,
+      "tag": "m-acer-aspire-5737z-fingerprint-board-24f88b",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_5737Z_-_FINGERPRINT_BOARD.pdf",
+        "original_name": "Acer Aspire 5737Z - FINGERPRINT BOARD.pdf",
+        "size": 59199,
+        "sha256": "10d8301fcf50c851f5f15cdce49894f3f30dc0ef2322f51eb27489f040191096",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5737z-fingerprint-board-24f88b/Acer_Aspire_5737Z_-_FINGERPRINT_BOARD.pdf",
+        "asset_id": 916999996
+      }
+    },
     {
       "id": "acer-aspire-5737z-compal-la-4681p-kala0-c91f2d",
       "title": "Acer Aspire 5737Z - COMPAL LA-4681P KALA0 - REV 0.4",
