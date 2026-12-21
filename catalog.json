@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:29:27Z",
+  "updated": "2026-12-21T17:29:34Z",
   "models": [
+    {
+      "id": "acer-travelmate-7740-7740z-13e360",
+      "title": "Acer TravelMate 7740-7740Z",
+      "description": "",
+      "added": "2026-12-21T17:29:30Z",
+      "updated": "2026-12-21T17:29:30Z",
+      "release_id": 491584244,
+      "tag": "m-acer-travelmate-7740-7740z-13e360",
+      "board": null,
+      "pdf": {
+        "name": "Acer_TravelMate_7740-7740Z.pdf",
+        "original_name": "Acer TravelMate 7740-7740Z.pdf",
+        "size": 949927,
+        "sha256": "0101a4d47c07f2260fca7477d4a5203d8bbb50d24b6f2dafc95a45276c563f97",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-7740-7740z-13e360/Acer_TravelMate_7740-7740Z.pdf",
+        "asset_id": 917041943
+      }
+    },
     {
       "id": "acer-travelmate-6231-6252-6292-quanta-zu-6c1878",
       "title": "Acer TravelMate 6231 6252 6292 - QUANTA ZU1 - REV 3B",
