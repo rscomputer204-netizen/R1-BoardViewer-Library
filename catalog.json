@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:57:01Z",
+  "updated": "2026-12-21T18:57:08Z",
   "models": [
+    {
+      "id": "asrock-fatal1ty-x99-professional-rev-1-0-e1d4ef",
+      "title": "ASRock Fatal1ty X99 Professional Rev 1.02 70-MXGW80-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:57:04Z",
+      "updated": "2026-12-21T18:57:04Z",
+      "release_id": 491690200,
+      "tag": "m-asrock-fatal1ty-x99-professional-rev-1-0-e1d4ef",
+      "board": {
+        "name": "ASRock_Fatal1ty_X99_Professional_Rev_1.02_70-MXGW80-A01_BoardView.fz",
+        "original_name": "ASRock Fatal1ty X99 Professional Rev 1.02 70-MXGW80-A01 BoardView.fz",
+        "size": 644407,
+        "sha256": "8f91081672fd322b97db6bd181bf2c519ef4b96c7857355640f5a8c3636407b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-fatal1ty-x99-professional-rev-1-0-e1d4ef/ASRock_Fatal1ty_X99_Professional_Rev_1.02_70-MXGW80-A01_BoardView.fz",
+        "asset_id": 917395130
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-fatal1ty-b150-gaming-k4-d3-rev-1-76958c",
       "title": "ASRock Fatal1ty B150 Gaming K4_D3 Rev 1.02 Boardview(FZ)",
