@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:13:38Z",
+  "updated": "2026-12-21T17:15:17Z",
   "models": [
+    {
+      "id": "5745p-5745pg-903e50",
+      "title": "5745P,5745PG-",
+      "description": "",
+      "added": "2026-12-21T17:15:13Z",
+      "updated": "2026-12-21T17:15:13Z",
+      "release_id": 491565850,
+      "tag": "m-5745p-5745pg-903e50",
+      "board": null,
+      "pdf": {
+        "name": "5745P_5745PG-.pdf",
+        "original_name": "5745P,5745PG-.pdf",
+        "size": 909001,
+        "sha256": "7dd1bdcd261d875dd50769a1fd555281c1eccf65e84d40692143de981aed0967",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5745p-5745pg-903e50/5745P_5745PG-.pdf",
+        "asset_id": 916980630
+      }
+    },
     {
       "id": "hp-15-quanta-0p5h-da0p5hmb8e0-reve-f2c22e",
       "title": "HP 15 Quanta 0P5H DA0P5HMB8E0 RevE",
