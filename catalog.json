@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:24:59Z",
+  "updated": "2026-12-21T19:25:06Z",
   "models": [
+    {
+      "id": "asrock-skl-u-nuc-6100u-rev-1-02-70-bxg2s-096ffc",
+      "title": "Asrock_SKL_U_-NUC_6100U_Rev_1.02_70-BXG2S0-A03_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:25:03Z",
+      "updated": "2026-12-21T19:25:03Z",
+      "release_id": 491722303,
+      "tag": "m-asrock-skl-u-nuc-6100u-rev-1-02-70-bxg2s-096ffc",
+      "board": {
+        "name": "Asrock_SKL_U_-NUC_6100U_Rev_1.02_70-BXG2S0-A03_BoardView.fz",
+        "original_name": "Asrock_SKL_U_-NUC_6100U_Rev_1.02_70-BXG2S0-A03_BoardView.fz",
+        "size": 280756,
+        "sha256": "6fa8ca2dc2456e3316b396f0f765a2577edbbd2ec6663e3036d7b42f6b655c5c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-skl-u-nuc-6100u-rev-1-02-70-bxg2s-096ffc/Asrock_SKL_U_-NUC_6100U_Rev_1.02_70-BXG2S0-A03_BoardView.fz",
+        "asset_id": 917501555
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-sbc-310m-i5-4300u-rev-1-04-70-pxg-ab1927",
       "title": "Asrock_SBC-310M_I5-4300U_Rev_1.04_70-PXG2N1-A01_BoardView",
