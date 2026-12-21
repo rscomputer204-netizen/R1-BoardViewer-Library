@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:34:52Z",
+  "updated": "2026-12-21T17:34:58Z",
   "models": [
+    {
+      "id": "acer-emachines-d725-wistron-hm40-mv-dfc0be",
+      "title": "Acer_eMachines_D725_-_WISTRON_HM40-MV",
+      "description": "",
+      "added": "2026-12-21T17:34:55Z",
+      "updated": "2026-12-21T17:34:55Z",
+      "release_id": 491591569,
+      "tag": "m-acer-emachines-d725-wistron-hm40-mv-dfc0be",
+      "board": null,
+      "pdf": {
+        "name": "Acer_eMachines_D725_-_WISTRON_HM40-MV.pdf",
+        "original_name": "Acer_eMachines_D725_-_WISTRON_HM40-MV.pdf",
+        "size": 1951052,
+        "sha256": "911f3d68306b51a4e8e2dd5d76149800ad3c8f33fa4d14bb2dec88680c036862",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-emachines-d725-wistron-hm40-mv-dfc0be/Acer_eMachines_D725_-_WISTRON_HM40-MV.pdf",
+        "asset_id": 917065531
+      }
+    },
     {
       "id": "acer-e5-574-quanta-zrw-f1ed64",
       "title": "Acer_E5-574_Quanta_ZRW",
