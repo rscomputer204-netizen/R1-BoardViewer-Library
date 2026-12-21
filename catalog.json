@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:18:23Z",
+  "updated": "2026-12-21T17:18:28Z",
   "models": [
+    {
+      "id": "acer-aspire-4520-quanta-zo3-sc-ce33c3",
+      "title": "Acer Aspire 4520 - QUANTA ZO3 - SC",
+      "description": "",
+      "added": "2026-12-21T17:18:25Z",
+      "updated": "2026-12-21T17:18:25Z",
+      "release_id": 491569778,
+      "tag": "m-acer-aspire-4520-quanta-zo3-sc-ce33c3",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_4520_-_QUANTA_ZO3_-_SC.pdf",
+        "original_name": "Acer Aspire 4520 - QUANTA ZO3 - SC.pdf",
+        "size": 1542126,
+        "sha256": "7d041272b4a66daa4074c301f6fd3f8c476ce7185c7ccbe42e6b5a8378d5bbd9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-4520-quanta-zo3-sc-ce33c3/Acer_Aspire_4520_-_QUANTA_ZO3_-_SC.pdf",
+        "asset_id": 916994570
+      }
+    },
     {
       "id": "acer-aspire-4320-4720-4720g-4720z-quanta-02a3bf",
       "title": "Acer Aspire 4320 4720 4720G 4720Z - QUANTA ZO1 - REV 3BSec",
