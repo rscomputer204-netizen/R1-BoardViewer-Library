@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T20:22:48Z",
+  "updated": "2026-12-21T20:22:55Z",
   "models": [
+    {
+      "id": "ms7103-10a-e3a1af",
+      "title": "MS7103-10A",
+      "description": "",
+      "added": "2026-12-21T20:22:52Z",
+      "updated": "2026-12-21T20:22:52Z",
+      "release_id": 491807705,
+      "tag": "m-ms7103-10a-e3a1af",
+      "board": null,
+      "pdf": {
+        "name": "MS7103-10A.pdf",
+        "original_name": "MS7103-10A.pdf",
+        "size": 714005,
+        "sha256": "f00e6c7fcb30e4b4b433af5fe9a2dd1bc750fe4426ddd2f8062c3522cb7bcae5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7103-10a-e3a1af/MS7103-10A.pdf",
+        "asset_id": 917720008
+      }
+    },
     {
       "id": "ms7103-0a-4f879c",
       "title": "MS7103-0A",
