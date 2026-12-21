@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T17:27:50Z",
+  "updated": "2026-12-21T17:27:56Z",
   "models": [
+    {
+      "id": "acer-predator-helios-300-n17c3-compal-la-e02e09",
+      "title": "ACER PREDATOR HELIOS 300 N17C3 COMPAL LA-F991P DH53F REV 1.C",
+      "description": "",
+      "added": "2026-12-21T17:27:52Z",
+      "updated": "2026-12-21T17:27:52Z",
+      "release_id": 491581929,
+      "tag": "m-acer-predator-helios-300-n17c3-compal-la-e02e09",
+      "board": null,
+      "pdf": {
+        "name": "ACER_PREDATOR_HELIOS_300_N17C3_COMPAL_LA-F991P_DH53F_REV_1.C.pdf",
+        "original_name": "ACER PREDATOR HELIOS 300 N17C3 COMPAL LA-F991P DH53F REV 1.C.pdf",
+        "size": 2969824,
+        "sha256": "4a81868a9e1518bfa874b0708b6e89ce627d62cd26318993f4dca06e20752fc4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-predator-helios-300-n17c3-compal-la-e02e09/ACER_PREDATOR_HELIOS_300_N17C3_COMPAL_LA-F991P_DH53F_REV_1.C.pdf",
+        "asset_id": 917034999
+      }
+    },
     {
       "id": "acer-one-l1410-nsbw140x-rev-b1-3d090b",
       "title": "ACER ONE L1410 (NSBW140X REV B1)",
