@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T18:54:25Z",
+  "updated": "2026-12-21T18:54:31Z",
   "models": [
+    {
+      "id": "asrock-970de3-u3s3-rev-1-02-70-mxglq0-a0-ef1a5a",
+      "title": "ASRock 970DE3-U3S3 Rev 1.02 70-MXGLQ0-A01 BoardView",
+      "description": "",
+      "added": "2026-12-21T18:54:28Z",
+      "updated": "2026-12-21T18:54:28Z",
+      "release_id": 491687012,
+      "tag": "m-asrock-970de3-u3s3-rev-1-02-70-mxglq0-a0-ef1a5a",
+      "board": {
+        "name": "ASRock_970DE3-U3S3_Rev_1.02_70-MXGLQ0-A01_BoardView.fz",
+        "original_name": "ASRock 970DE3-U3S3 Rev 1.02 70-MXGLQ0-A01 BoardView.fz",
+        "size": 422764,
+        "sha256": "cacda8411b65582bfc8c78f571a34e50a980392e99d4e2affe9f5b52bf86b61f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-970de3-u3s3-rev-1-02-70-mxglq0-a0-ef1a5a/ASRock_970DE3-U3S3_Rev_1.02_70-MXGLQ0-A01_BoardView.fz",
+        "asset_id": 917384611
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-970a-g-3-1r-rev-1-02-70-mxb0z0-a0-c6f042",
       "title": "ASRock 970A-G_3.1r Rev 1.02 70-MXB0Z0-A01",
