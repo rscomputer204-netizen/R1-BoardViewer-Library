@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:16:58Z",
+  "updated": "2026-12-21T19:17:06Z",
   "models": [
+    {
+      "id": "asrock-h81m-g-rev-1-01-70-mxgxh0-a02-boa-89380a",
+      "title": "ASRock_H81M-G_Rev_1.01_70-MXGXH0-A02_BoardView",
+      "description": "",
+      "added": "2026-12-21T19:17:02Z",
+      "updated": "2026-12-21T19:17:02Z",
+      "release_id": 491713474,
+      "tag": "m-asrock-h81m-g-rev-1-01-70-mxgxh0-a02-boa-89380a",
+      "board": {
+        "name": "ASRock_H81M-G_Rev_1.01_70-MXGXH0-A02_BoardView.fz",
+        "original_name": "ASRock_H81M-G_Rev_1.01_70-MXGXH0-A02_BoardView.fz",
+        "size": 317833,
+        "sha256": "e8042ea09ef5cf63228f198249a07252cc316b13cd5594a92f55c79100c91b12",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h81m-g-rev-1-01-70-mxgxh0-a02-boa-89380a/ASRock_H81M-G_Rev_1.01_70-MXGXH0-A02_BoardView.fz",
+        "asset_id": 917473748
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h61tm-itx-rev-1-04-70-mxgnc2-a04-fd4f42",
       "title": "ASROCK_H61TM-ITX_Rev_1.04_70-MXGNC2-A04_BoardView",
