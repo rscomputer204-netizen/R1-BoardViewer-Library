@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:34:32Z",
+  "updated": "2026-12-22T20:34:43Z",
   "models": [
+    {
+      "id": "d725-hm40-mv-sb-1201-1200-d5e2b7",
+      "title": "D725 - hm40-mv_sb_1201_1200",
+      "description": "",
+      "added": "2026-12-22T20:34:38Z",
+      "updated": "2026-12-22T20:34:38Z",
+      "release_id": 493496492,
+      "tag": "m-d725-hm40-mv-sb-1201-1200-d5e2b7",
+      "board": null,
+      "pdf": {
+        "name": "D725_-_hm40-mv_sb_1201_1200.pdf",
+        "original_name": "D725 - hm40-mv_sb_1201_1200.pdf",
+        "size": 1316737,
+        "sha256": "d3360c01d18b18e324368c849255be2072dbf9cd3374af6c18967b7fc829aca5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d725-hm40-mv-sb-1201-1200-d5e2b7/D725_-_hm40-mv_sb_1201_1200.pdf",
+        "asset_id": 923801477
+      }
+    },
     {
       "id": "compal-la-b161p-r1-0-schematics-65b633",
       "title": "compal_la-b161p_r1.0_schematics",
