@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:50:39Z",
+  "updated": "2026-12-22T20:50:49Z",
   "models": [
+    {
+      "id": "compal-la-8022p-r1-0-schematics-ab8cca",
+      "title": "compal la-8022p r1.0 schematics",
+      "description": "",
+      "added": "2026-12-22T20:50:45Z",
+      "updated": "2026-12-22T20:50:45Z",
+      "release_id": 493516949,
+      "tag": "m-compal-la-8022p-r1-0-schematics-ab8cca",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-8022p_r1.0_schematics.pdf",
+        "original_name": "compal la-8022p r1.0 schematics.pdf",
+        "size": 662806,
+        "sha256": "be182c860efd5bf64fdee45500360ac765194e59143708ab0fe4923dd0e05f7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8022p-r1-0-schematics-ab8cca/compal_la-8022p_r1.0_schematics.pdf",
+        "asset_id": 923875736
+      }
+    },
     {
       "id": "compal-gh5jj-gh7jj-la-k701p-rev-1c-0-1-p-e38b0e",
       "title": "Compal GH5JJ_GH7JJ LA-K701P Rev 1C(0.1) PDF",
