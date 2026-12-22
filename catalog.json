@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:31:28Z",
+  "updated": "2026-12-22T20:31:36Z",
   "models": [
+    {
+      "id": "aspire-5920-5920g-7115be",
+      "title": "Aspire 5920,5920G",
+      "description": "",
+      "added": "2026-12-22T20:31:33Z",
+      "updated": "2026-12-22T20:31:33Z",
+      "release_id": 493492100,
+      "tag": "m-aspire-5920-5920g-7115be",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5920_5920G.pdf",
+        "original_name": "Aspire 5920,5920G.pdf",
+        "size": 799776,
+        "sha256": "aada1f123ac682397e4d35f7b4ef4334a8e5dc6087ad15abe98cdbbd7d6095f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5920-5920g-7115be/Aspire_5920_5920G.pdf",
+        "asset_id": 923787696
+      }
+    },
     {
       "id": "aspire-5541g-fc6ca3",
       "title": "ASPIRE 5541G",
