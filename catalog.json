@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:27:08Z",
+  "updated": "2026-12-22T16:27:16Z",
   "models": [
+    {
+      "id": "msi-ms-96b3-20-081009-15-final-dc14fe",
+      "title": "MSI MS-96B3-20_081009-15-FINAL",
+      "description": "",
+      "added": "2026-12-22T16:27:12Z",
+      "updated": "2026-12-22T16:27:12Z",
+      "release_id": 493164388,
+      "tag": "m-msi-ms-96b3-20-081009-15-final-dc14fe",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-96B3-20_081009-15-FINAL.pdf",
+        "original_name": "MSI MS-96B3-20_081009-15-FINAL.pdf",
+        "size": 1307663,
+        "sha256": "9e4ca76b6b0c17b711747c7e2d3fa91088821e87aab9700d03a62830a301bf5a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-96b3-20-081009-15-final-dc14fe/MSI_MS-96B3-20_081009-15-FINAL.pdf",
+        "asset_id": 922654386
+      }
+    },
     {
       "id": "msi-ms-96b3-10-0626-c10eed",
       "title": "MSI MS-96B3-10_0626",
