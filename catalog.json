@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:23:57Z",
+  "updated": "2026-12-22T20:24:23Z",
   "models": [
+    {
+      "id": "acer-aspire3-a315-51-quanta-zav-da0zavmb-064b7d",
+      "title": "Acer Aspire3 A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G",
+      "description": "",
+      "added": "2026-12-22T20:24:19Z",
+      "updated": "2026-12-22T20:24:19Z",
+      "release_id": 493482877,
+      "tag": "m-acer-aspire3-a315-51-quanta-zav-da0zavmb-064b7d",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire3_A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G.pdf",
+        "original_name": "Acer Aspire3 A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G.pdf",
+        "size": 1377925,
+        "sha256": "750b34d1c1347a5e6a2c058184d2904f0d7eb21f924476e2d9866e0e034ac620",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire3-a315-51-quanta-zav-da0zavmb-064b7d/Acer_Aspire3_A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G.pdf",
+        "asset_id": 923755117
+      }
+    },
     {
       "id": "acer-aspire-es1-531-domino-ba-14285-1-pd-551ce3",
       "title": "Acer Aspire ES1-531 - Domino_BA 14285-1 PDF",
