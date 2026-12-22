@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:11:07Z",
+  "updated": "2026-12-22T21:11:17Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1278-13-mlb-j30-i5-2-c34b94",
+      "title": "Apple MacBook Pro A1278 13 MLB,J30 i5 2.5GHZ 051-9058 820-3115-B (03-12-2012) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:11:13Z",
+      "updated": "2026-12-22T21:11:13Z",
+      "release_id": 493542509,
+      "tag": "m-apple-macbook-pro-a1278-13-mlb-j30-i5-2-c34b94",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_A1278_13_MLB_J30_i5_2.5GHZ_051-9058_820-3115-B_03-12-2012_Schematics.pdf",
+        "original_name": "Apple MacBook Pro A1278 13 MLB,J30 i5 2.5GHZ 051-9058 820-3115-B (03-12-2012) Schematics.pdf",
+        "size": 1820918,
+        "sha256": "c34d181c79ffe1355d6aadad8884068669cc8f14bcf0c258222a361870dd4e0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1278-13-mlb-j30-i5-2-c34b94/Apple_MacBook_Pro_A1278_13_MLB_J30_i5_2.5GHZ_051-9058_820-3115-B_03-12-2012_Schematics.pdf",
+        "asset_id": 923960722
+      }
+    },
     {
       "id": "apple-macbook-pro-a1278-13-k24-mlb-051-7-7a62e8",
       "title": "Apple Macbook Pro A1278 13 K24 MLB 051-7898 820-2530 RevC.0.0 (6-12-2009) Schematics",
