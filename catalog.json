@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:57Z",
+  "updated": "2026-12-22T20:41:05Z",
   "models": [
+    {
+      "id": "slinky-17893-1-0dv07-bdv-6dc481",
+      "title": "SLINKY (17893-1 0DV07) (BDV)",
+      "description": "",
+      "added": "2026-12-22T20:41:02Z",
+      "updated": "2026-12-22T20:41:02Z",
+      "release_id": 493504505,
+      "tag": "m-slinky-17893-1-0dv07-bdv-6dc481",
+      "board": {
+        "name": "SLINKY_17893-1_0DV07_BDV.brd",
+        "original_name": "SLINKY (17893-1 0DV07) (BDV).brd",
+        "size": 232525,
+        "sha256": "8cf34d248444b29fd85a361346a7df761e4916931dd534467457ea81223a924e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-slinky-17893-1-0dv07-bdv-6dc481/SLINKY_17893-1_0DV07_BDV.brd",
+        "asset_id": 923831046
+      },
+      "pdf": null
+    },
     {
       "id": "rayleigh-sls-14302-1m-06b08-pdf-d6ada6",
       "title": "RAYLEIGH SLS (14302-1M 06B08) PDF",
