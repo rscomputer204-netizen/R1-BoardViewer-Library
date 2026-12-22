@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:46:34Z",
+  "updated": "2026-12-22T15:46:40Z",
   "models": [
+    {
+      "id": "ms-7186n1-100-4dd7fa",
+      "title": "ms-7186n1-100",
+      "description": "",
+      "added": "2026-12-22T15:46:37Z",
+      "updated": "2026-12-22T15:46:37Z",
+      "release_id": 493103758,
+      "tag": "m-ms-7186n1-100-4dd7fa",
+      "board": null,
+      "pdf": {
+        "name": "ms-7186n1-100.pdf",
+        "original_name": "ms-7186n1-100.pdf",
+        "size": 974929,
+        "sha256": "d36769f24af91ca48711629aa112c46ae7158770f90d5e31cd570b980d0eec05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7186n1-100-4dd7fa/ms-7186n1-100.pdf",
+        "asset_id": 922458552
+      }
+    },
     {
       "id": "ms-7186n1-0a-0303-f91f74",
       "title": "ms-7186n1-0a 0303",
