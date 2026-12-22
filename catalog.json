@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:37:03Z",
+  "updated": "2026-12-22T20:37:14Z",
   "models": [
+    {
+      "id": "kalg0-la4494-p02-bea3a0",
+      "title": "KALG0-LA4494-P02",
+      "description": "",
+      "added": "2026-12-22T20:37:10Z",
+      "updated": "2026-12-22T20:37:10Z",
+      "release_id": 493499607,
+      "tag": "m-kalg0-la4494-p02-bea3a0",
+      "board": {
+        "name": "KALG0-LA4494-P02.bdv",
+        "original_name": "KALG0-LA4494-P02.bdv",
+        "size": 809287,
+        "sha256": "d8da9334daebb57891a1f875c1aed360d527d72fe8ec8e1a93917ef281321eed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-kalg0-la4494-p02-bea3a0/KALG0-LA4494-P02.bdv",
+        "asset_id": 923813572
+      },
+      "pdf": null
+    },
     {
       "id": "huaqin-nb8513-r1-0-a5523c",
       "title": "HuaQin NB8513 r1.0",
