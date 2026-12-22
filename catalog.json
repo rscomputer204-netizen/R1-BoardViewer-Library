@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:04:52Z",
+  "updated": "2026-12-22T16:05:00Z",
   "models": [
+    {
+      "id": "ms7336c1-0a0828-0ff8b1",
+      "title": "ms7336c1_0a0828",
+      "description": "",
+      "added": "2026-12-22T16:04:57Z",
+      "updated": "2026-12-22T16:04:57Z",
+      "release_id": 493131909,
+      "tag": "m-ms7336c1-0a0828-0ff8b1",
+      "board": null,
+      "pdf": {
+        "name": "ms7336c1_0a0828.pdf",
+        "original_name": "ms7336c1_0a0828.pdf",
+        "size": 1034363,
+        "sha256": "68d01ff9f4d27472e277f1819edb68db1ed90ea1e9efd0146be885c443d673d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7336c1-0a0828-0ff8b1/ms7336c1_0a0828.pdf",
+        "asset_id": 922546916
+      }
+    },
     {
       "id": "ms7332-0a-0809a-30fbeb",
       "title": "MS7332-0A-0809A",
