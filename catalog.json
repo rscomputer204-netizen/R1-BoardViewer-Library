@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:28:22Z",
+  "updated": "2026-12-22T16:28:31Z",
   "models": [
+    {
+      "id": "msi-ms-6382-96b396",
+      "title": "MSI MS-6382",
+      "description": "",
+      "added": "2026-12-22T16:28:26Z",
+      "updated": "2026-12-22T16:28:26Z",
+      "release_id": 493166198,
+      "tag": "m-msi-ms-6382-96b396",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6382.pdf",
+        "original_name": "MSI MS-6382.pdf",
+        "size": 676412,
+        "sha256": "1a53941817b3fcaa4c454f9eff5f8da39b76725adbc6c6b45f6b11645df1b3ab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6382-96b396/MSI_MS-6382.pdf",
+        "asset_id": 922660417
+      }
+    },
     {
       "id": "msi-ms-1656-ms-16561-calpella-rev-0a-msi-816917",
       "title": "MSI MS-1656 MS-16561 CALPELLA REV 0A MSI GX640",
