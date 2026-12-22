@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:09:52Z",
+  "updated": "2026-12-22T21:10:02Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1226-mlb-mbp15-051-72-7fe23a",
+      "title": "Apple Macbook Pro A1226 MLB MBP15 051-7225 820-2101 RevA.0.0 Schematics (24.04.2007)",
+      "description": "",
+      "added": "2026-12-22T21:09:57Z",
+      "updated": "2026-12-22T21:09:57Z",
+      "release_id": 493540496,
+      "tag": "m-apple-macbook-pro-a1226-mlb-mbp15-051-72-7fe23a",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1226_MLB_MBP15_051-7225_820-2101_RevA.0.0_Schematics_24.04.2007.pdf",
+        "original_name": "Apple Macbook Pro A1226 MLB MBP15 051-7225 820-2101 RevA.0.0 Schematics (24.04.2007) .pdf",
+        "size": 1389717,
+        "sha256": "d1d009c6d32e5b42a2d2cdb717e98fb55636c6117e0854e60b3fa045a5810459",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1226-mlb-mbp15-051-72-7fe23a/Apple_Macbook_Pro_A1226_MLB_MBP15_051-7225_820-2101_RevA.0.0_Schematics_24.04.2007.pdf",
+        "asset_id": 923955314
+      }
+    },
     {
       "id": "apple-macbook-pro-a1212-17-051-7174-820-0fcc57",
       "title": "Apple Macbook Pro A1212 17 051-7174 820-2059 Rev06004 (9-26-2006) Schematics",
