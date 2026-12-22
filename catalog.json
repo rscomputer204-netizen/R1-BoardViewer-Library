@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:17:56Z",
+  "updated": "2026-12-22T21:18:05Z",
   "models": [
+    {
+      "id": "mbp15-lio-mbp15-051-7226-08d4ed",
+      "title": "MBP15 LIO MBP15 - 051-7226",
+      "description": "",
+      "added": "2026-12-22T21:18:01Z",
+      "updated": "2026-12-22T21:18:01Z",
+      "release_id": 493550972,
+      "tag": "m-mbp15-lio-mbp15-051-7226-08d4ed",
+      "board": null,
+      "pdf": {
+        "name": "MBP15_LIO_MBP15_-_051-7226.pdf",
+        "original_name": "MBP15 LIO MBP15 - 051-7226.pdf",
+        "size": 270377,
+        "sha256": "f05c6e4b7e104f774999bbe4fc36ea59d4f8ba01111354339acb0f1e60c95561",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-mbp15-lio-mbp15-051-7226-08d4ed/MBP15_LIO_MBP15_-_051-7226.pdf",
+        "asset_id": 923989728
+      }
+    },
     {
       "id": "mbp15-led-board-mbp15-051-7271-e958e9",
       "title": "MBP15 LED BOARD MBP15 - 051-7271",
