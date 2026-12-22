@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:20Z",
+  "updated": "2026-12-22T20:19:28Z",
   "models": [
+    {
+      "id": "8735zg-530f6a",
+      "title": "8735ZG",
+      "description": "",
+      "added": "2026-12-22T20:19:24Z",
+      "updated": "2026-12-22T20:19:24Z",
+      "release_id": 493476157,
+      "tag": "m-8735zg-530f6a",
+      "board": null,
+      "pdf": {
+        "name": "8735ZG.pdf",
+        "original_name": "8735ZG.pdf",
+        "size": 870117,
+        "sha256": "530162053cb65d6f95fab10fa5713516705002345bfacd8ea74ad5a19ce7b9bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-8735zg-530f6a/8735ZG.pdf",
+        "asset_id": 923732935
+      }
+    },
     {
       "id": "8431-8471-8531-8571-8572-d0363a",
       "title": "8431, 8471, 8531, 8571, 8572",
