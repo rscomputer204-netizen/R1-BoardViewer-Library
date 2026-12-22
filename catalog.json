@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:47:30Z",
+  "updated": "2026-12-22T20:47:39Z",
   "models": [
+    {
+      "id": "20080515100815-e1ad64",
+      "title": "20080515100815",
+      "description": "",
+      "added": "2026-12-22T20:47:35Z",
+      "updated": "2026-12-22T20:47:35Z",
+      "release_id": 493513038,
+      "tag": "m-20080515100815-e1ad64",
+      "board": {
+        "name": "20080515100815.bdv",
+        "original_name": "20080515100815.bdv",
+        "size": 664795,
+        "sha256": "bd4a4f13a211fe7574b482fee55fb1ea35985c2e3f7ca3e0703deaac6612c5c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-20080515100815-e1ad64/20080515100815.bdv",
+        "asset_id": 923861404
+      },
+      "pdf": null
+    },
     {
       "id": "20080515100414-befb57",
       "title": "20080515100414",
