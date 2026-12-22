@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:12Z",
+  "updated": "2026-12-22T20:38:20Z",
   "models": [
+    {
+      "id": "la-h781p-r1a-mb-dis-20190520-bdv-9a2436",
+      "title": "LA-H781P -R1A_MB_DIS_20190520 (BDV)",
+      "description": "",
+      "added": "2026-12-22T20:38:17Z",
+      "updated": "2026-12-22T20:38:17Z",
+      "release_id": 493501012,
+      "tag": "m-la-h781p-r1a-mb-dis-20190520-bdv-9a2436",
+      "board": {
+        "name": "LA-H781P_-R1A_MB_DIS_20190520_BDV.bdv",
+        "original_name": "LA-H781P -R1A_MB_DIS_20190520 (BDV) .bdv",
+        "size": 1048439,
+        "sha256": "dbf9e58b0c8944d290ff178ad58b196a3510d6bce5cd66902865900b59b88744",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-h781p-r1a-mb-dis-20190520-bdv-9a2436/LA-H781P_-R1A_MB_DIS_20190520_BDV.bdv",
+        "asset_id": 923818421
+      },
+      "pdf": null
+    },
     {
       "id": "la-e061p-5d40ad",
       "title": "LA-E061P",
