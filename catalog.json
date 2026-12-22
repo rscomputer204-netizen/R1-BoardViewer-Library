@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:18Z",
+  "updated": "2026-12-22T21:08:28Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-17-a1297-k20-051-7656-136ec4",
+      "title": "Apple MacBook Pro 17 A1297 K20 051-7656 820-2390 Rev31 (12-12-2008) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:08:22Z",
+      "updated": "2026-12-22T21:08:22Z",
+      "release_id": 493538689,
+      "tag": "m-apple-macbook-pro-17-a1297-k20-051-7656-136ec4",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_17_A1297_K20_051-7656_820-2390_Rev31_12-12-2008_Schematics.pdf",
+        "original_name": "Apple MacBook Pro 17 A1297 K20 051-7656 820-2390 Rev31 (12-12-2008) Schematics.pdf",
+        "size": 2264345,
+        "sha256": "02e31ce590fb9bdb8dc390afb7e96a1e532a0d1c8f5732fec816c551614f2569",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-17-a1297-k20-051-7656-136ec4/Apple_MacBook_Pro_17_A1297_K20_051-7656_820-2390_Rev31_12-12-2008_Schematics.pdf",
+        "asset_id": 923948967
+      }
+    },
     {
       "id": "apple-macbook-pro-15-retina-a1398-kepler-02d1c1",
       "title": "Apple MacBook Pro 15 Retina A1398 KEPLER_2PHASE_D2 051-9851 820-3332-A (5-9-2012) schemati",
