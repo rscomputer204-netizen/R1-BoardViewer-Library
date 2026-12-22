@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:05:35Z",
+  "updated": "2026-12-22T16:05:42Z",
   "models": [
+    {
+      "id": "ms-7341-0a-1020-3dec5b",
+      "title": "MS-7341-0A-1020",
+      "description": "",
+      "added": "2026-12-22T16:05:38Z",
+      "updated": "2026-12-22T16:05:38Z",
+      "release_id": 493132951,
+      "tag": "m-ms-7341-0a-1020-3dec5b",
+      "board": null,
+      "pdf": {
+        "name": "MS-7341-0A-1020.pdf",
+        "original_name": "MS-7341-0A-1020.pdf",
+        "size": 1109848,
+        "sha256": "19340263955829b2b4cf9717491af6a40101963dcc1554c30d39fc7454bd2414",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7341-0a-1020-3dec5b/MS-7341-0A-1020.pdf",
+        "asset_id": 922550570
+      }
+    },
     {
       "id": "ms-7340l2-0a-59f9ea",
       "title": "MS-7340L2_0A",
