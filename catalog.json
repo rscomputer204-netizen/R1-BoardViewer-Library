@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:41:36Z",
+  "updated": "2026-12-22T20:41:44Z",
   "models": [
+    {
+      "id": "wistron-6050a3087502-mb-a03-boardview-bd-388259",
+      "title": "WISTRON 6050A3087502-MB-A03 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:41:40Z",
+      "updated": "2026-12-22T20:41:40Z",
+      "release_id": 493505268,
+      "tag": "m-wistron-6050a3087502-mb-a03-boardview-bd-388259",
+      "board": {
+        "name": "WISTRON_6050A3087502-MB-A03_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "WISTRON 6050A3087502-MB-A03 BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 4007000,
+        "sha256": "b36aa38c8e6ea591b49e1efebcba64281b5de31a2fb4e26254ad5dab407dfe47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-6050a3087502-mb-a03-boardview-bd-388259/WISTRON_6050A3087502-MB-A03_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 923833877
+      },
+      "pdf": null
+    },
     {
       "id": "travelmate-6293-01cd8-inventec-carlisle-19c61d",
       "title": "travelmate_6293_01cd8_Inventec_Carlisle",
