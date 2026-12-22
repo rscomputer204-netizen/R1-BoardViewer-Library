@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:38:07Z",
+  "updated": "2026-12-22T16:38:15Z",
   "models": [
+    {
+      "id": "msi-ms-7577-rev-0a-10fa8f",
+      "title": "MSI MS-7577 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:38:11Z",
+      "updated": "2026-12-22T16:38:11Z",
+      "release_id": 493180393,
+      "tag": "m-msi-ms-7577-rev-0a-10fa8f",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7577_REV._0A.pdf",
+        "original_name": "MSI MS-7577 REV. 0A.pdf",
+        "size": 1615542,
+        "sha256": "d403f5ff2275c6467d4699d4c81a74868fff5a7c863ff2edd23dea8df3170560",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7577-rev-0a-10fa8f/MSI_MS-7577_REV._0A.pdf",
+        "asset_id": 922708120
+      }
+    },
     {
       "id": "msi-ms-7576-rev-0a-6f8229",
       "title": "MSI MS-7576 REV. 0A",
