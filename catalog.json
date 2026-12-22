@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:07:25Z",
+  "updated": "2026-12-22T21:07:33Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-a1280-a1286-k19-pvt-d17e1c",
+      "title": "Apple Macbook Pro 15 A1280 A1286 K19 PVT MBP 051-7892 820-2523 RevA00 (04-24-2009) Schemat",
+      "description": "",
+      "added": "2026-12-22T21:07:30Z",
+      "updated": "2026-12-22T21:07:30Z",
+      "release_id": 493537665,
+      "tag": "m-apple-macbook-pro-15-a1280-a1286-k19-pvt-d17e1c",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_15_A1280_A1286_K19_PVT_MBP_051-7892_820-2523_RevA00_04-24-2009_Schemat.pdf",
+        "original_name": "Apple Macbook Pro 15 A1280 A1286 K19 PVT MBP 051-7892 820-2523 RevA00 (04-24-2009) Schemat.pdf",
+        "size": 1577366,
+        "sha256": "b49bb7c2431c71d9faa394fc728e6c33e77b6c9f70bfa4f5f4bfa909a213baf4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-a1280-a1286-k19-pvt-d17e1c/Apple_Macbook_Pro_15_A1280_A1286_K19_PVT_MBP_051-7892_820-2523_RevA00_04-24-2009_Schemat.pdf",
+        "asset_id": 923945231
+      }
+    },
     {
       "id": "apple-macbook-pro-13-retina-a1425-d1-mlb-fd840b",
       "title": "Apple MacBook Pro 13'' Retina A1425 D1 MLB 820-3190 ( 7-7-2012) schematic",
