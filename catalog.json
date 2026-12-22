@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:27:42Z",
+  "updated": "2026-12-22T20:28:38Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-573g-v3-574g-quanta-zrt-z-89a172",
+      "title": "Acer_Aspire_E5_573G_V3_574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0_boardview",
+      "description": "",
+      "added": "2026-12-22T20:28:33Z",
+      "updated": "2026-12-22T20:28:33Z",
+      "release_id": 493488378,
+      "tag": "m-acer-aspire-e5-573g-v3-574g-quanta-zrt-z-89a172",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5_573G_V3_574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0_boardview.pdf",
+        "original_name": "Acer_Aspire_E5_573G_V3_574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0_boardview.pdf",
+        "size": 3194864,
+        "sha256": "255d833de67855bc32176792c22d75ac1bcfaf994fb5d257390cb521da622383",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-573g-v3-574g-quanta-zrt-z-89a172/Acer_Aspire_E5_573G_V3_574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0_boardview.pdf",
+        "asset_id": 923773767
+      }
+    },
     {
       "id": "acer-veriton-n4640-ironbox2-16531-1-r1-p-21549f",
       "title": "ACER Veriton N4640 Ironbox2 16531-1 R1 PDF",
