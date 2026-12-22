@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:58Z",
+  "updated": "2026-12-22T20:20:07Z",
   "models": [
+    {
+      "id": "12313-1-926ac1",
+      "title": "12313-1",
+      "description": "",
+      "added": "2026-12-22T20:20:03Z",
+      "updated": "2026-12-22T20:20:03Z",
+      "release_id": 493476981,
+      "tag": "m-12313-1-926ac1",
+      "board": {
+        "name": "12313-1.brd",
+        "original_name": "12313-1.brd",
+        "size": 185750,
+        "sha256": "de5e7df137546fcf6aab126ba336c2ef7bc291194ee3a9e1c2acf625ed039fc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-12313-1-926ac1/12313-1.brd",
+        "asset_id": 923735840
+      },
+      "pdf": null
+    },
     {
       "id": "12313-1-acer-v5-132p-66dd88",
       "title": "12313-1 Acer V5-132P",
