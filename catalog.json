@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:35:26Z",
+  "updated": "2026-12-22T20:35:36Z",
   "models": [
+    {
+      "id": "da0zgembce0-e-5825b7",
+      "title": "da0zgembce0-e",
+      "description": "",
+      "added": "2026-12-22T20:35:30Z",
+      "updated": "2026-12-22T20:35:30Z",
+      "release_id": 493497554,
+      "tag": "m-da0zgembce0-e-5825b7",
+      "board": {
+        "name": "da0zgembce0-e.cad",
+        "original_name": "da0zgembce0-e.cad",
+        "size": 4640902,
+        "sha256": "db270e90752ca59b22b4433ea4998b9065e1b71be9a47040359966d4e230c3b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0zgembce0-e-5825b7/da0zgembce0-e.cad",
+        "asset_id": 923805196
+      },
+      "pdf": null
+    },
     {
       "id": "da0zavmb8g0-bdv-cad-adf5d1",
       "title": "DA0ZAVMB8G0 (BDV)(CAD)",
