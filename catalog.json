@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:10:31Z",
+  "updated": "2026-12-22T21:10:39Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1260-mbp-15-mlb-taupo-17c54c",
+      "title": "Apple Macbook Pro A1260 MBP 15 MLB TAUPO M87 051-7413 820-2249 Rev16.0.0 12-07-2007 Schematics",
+      "description": "",
+      "added": "2026-12-22T21:10:36Z",
+      "updated": "2026-12-22T21:10:36Z",
+      "release_id": 493541747,
+      "tag": "m-apple-macbook-pro-a1260-mbp-15-mlb-taupo-17c54c",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1260_MBP_15_MLB_TAUPO_M87_051-7413_820-2249_Rev16.0.0_12-07-2007_Schema.pdf",
+        "original_name": "Apple Macbook Pro A1260 MBP 15 MLB TAUPO M87 051-7413 820-2249 Rev16.0.0 12-07-2007 Schematics.pdf",
+        "size": 1884933,
+        "sha256": "c436de47a73701d9f96809ca24338b5c09ec71fc455fde1a728f00f22520b1f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1260-mbp-15-mlb-taupo-17c54c/Apple_Macbook_Pro_A1260_MBP_15_MLB_TAUPO_M87_051-7413_820-2249_Rev16.0.0_12-07-2007_Schema.pdf",
+        "asset_id": 923957990
+      }
+    },
     {
       "id": "apple-macbook-pro-a1229-17-mbp17-mlb-051-20920e",
       "title": "Apple Macbook Pro A1229 17 MBP17 MLB 051-7261 820-2132 RevA.0.0 05-07-2007 Schematics",
