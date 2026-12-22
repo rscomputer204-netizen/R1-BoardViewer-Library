@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:02:27Z",
+  "updated": "2026-12-22T21:02:37Z",
   "models": [
+    {
+      "id": "a2179-820-01958-schematic-a17aea",
+      "title": "A2179 820-01958 Schematic",
+      "description": "",
+      "added": "2026-12-22T21:02:33Z",
+      "updated": "2026-12-22T21:02:33Z",
+      "release_id": 493531715,
+      "tag": "m-a2179-820-01958-schematic-a17aea",
+      "board": null,
+      "pdf": {
+        "name": "A2179_820-01958_Schematic.pdf",
+        "original_name": "A2179 820-01958 Schematic.pdf",
+        "size": 1995631,
+        "sha256": "f03ed1e6865550923c4fb0ff7e9103c12749bfc05afca4fcb71501a63d221800",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a2179-820-01958-schematic-a17aea/A2179_820-01958_Schematic.pdf",
+        "asset_id": 923925006
+      }
+    },
     {
       "id": "a2179-820-01958-pdf-boardview-21e4e4",
       "title": "A2179 820-01958 PDF BoardView",
