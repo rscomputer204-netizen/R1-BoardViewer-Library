@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:45:36Z",
+  "updated": "2026-12-22T15:45:44Z",
   "models": [
+    {
+      "id": "ms7175-1a-std-f7a077",
+      "title": "ms7175-1a-std",
+      "description": "",
+      "added": "2026-12-22T15:45:40Z",
+      "updated": "2026-12-22T15:45:40Z",
+      "release_id": 493102476,
+      "tag": "m-ms7175-1a-std-f7a077",
+      "board": null,
+      "pdf": {
+        "name": "ms7175-1a-std.pdf",
+        "original_name": "ms7175-1a-std.pdf",
+        "size": 1055332,
+        "sha256": "765c2c51155d1fd192662db2f3de08a35652068e8ed580a21d65983ec687ba9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7175-1a-std-f7a077/ms7175-1a-std.pdf",
+        "asset_id": 922454862
+      }
+    },
     {
       "id": "ms7175-0b-std-546474",
       "title": "ms7175-0b-std",
