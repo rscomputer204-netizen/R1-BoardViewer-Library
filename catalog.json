@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:10:05Z",
+  "updated": "2026-12-22T16:10:14Z",
   "models": [
+    {
+      "id": "ms-7402-0a-960622-6d308f",
+      "title": "MS-7402-0A-960622",
+      "description": "",
+      "added": "2026-12-22T16:10:09Z",
+      "updated": "2026-12-22T16:10:09Z",
+      "release_id": 493139609,
+      "tag": "m-ms-7402-0a-960622-6d308f",
+      "board": null,
+      "pdf": {
+        "name": "MS-7402-0A-960622.pdf",
+        "original_name": "MS-7402-0A-960622.pdf",
+        "size": 1088938,
+        "sha256": "b8a9e643f2aa4005c6de76f7fbbeb828a0dd742efe6690cadc875fde4ac6c956",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7402-0a-960622-6d308f/MS-7402-0A-960622.pdf",
+        "asset_id": 922572615
+      }
+    },
     {
       "id": "ms-7396l2-0a-2430f5",
       "title": "MS-7396L2-0A",
