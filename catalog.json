@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:47:39Z",
+  "updated": "2026-12-22T20:47:48Z",
   "models": [
+    {
+      "id": "acer-a715-75g-azalea-fms-fh5vf-la-j861p-c362bc",
+      "title": "ACER A715-75G Azalea_FMS(FH5VF) LA-J861P-R1A",
+      "description": "",
+      "added": "2026-12-22T20:47:44Z",
+      "updated": "2026-12-22T20:47:44Z",
+      "release_id": 493513223,
+      "tag": "m-acer-a715-75g-azalea-fms-fh5vf-la-j861p-c362bc",
+      "board": {
+        "name": "ACER_A715-75G_Azalea_FMS_FH5VF_LA-J861P-R1A.bdv",
+        "original_name": "ACER A715-75G Azalea_FMS(FH5VF) LA-J861P-R1A.bdv",
+        "size": 1333261,
+        "sha256": "f3c2c9f625d2e7fd0826a927d8c8dbd0ee40d3004df5df7b9e68772177717a65",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-a715-75g-azalea-fms-fh5vf-la-j861p-c362bc/ACER_A715-75G_Azalea_FMS_FH5VF_LA-J861P-R1A.bdv",
+        "asset_id": 923862073
+      },
+      "pdf": null
+    },
     {
       "id": "20080515100815-e1ad64",
       "title": "20080515100815",
