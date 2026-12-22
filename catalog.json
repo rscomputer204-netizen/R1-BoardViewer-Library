@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:04Z",
+  "updated": "2026-12-22T21:12:13Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-retina-a1425-mlb-d1-05-5a91f4",
+      "title": "Apple Macbook Pro Retina A1425 MLB D1 051-9216 820-3462 (8-8-2012) schematic",
+      "description": "",
+      "added": "2026-12-22T21:12:09Z",
+      "updated": "2026-12-22T21:12:09Z",
+      "release_id": 493543636,
+      "tag": "m-apple-macbook-pro-retina-a1425-mlb-d1-05-5a91f4",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_Retina_A1425_MLB_D1_051-9216_820-3462_8-8-2012_schematic.pdf",
+        "original_name": "Apple Macbook Pro Retina A1425 MLB D1 051-9216 820-3462 (8-8-2012) schematic.pdf",
+        "size": 1488710,
+        "sha256": "82b17b081e539daf7fd3db10cfa24fe010dee4b1b63d508e675a4718001cc315",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-retina-a1425-mlb-d1-05-5a91f4/Apple_Macbook_Pro_Retina_A1425_MLB_D1_051-9216_820-3462_8-8-2012_schematic.pdf",
+        "asset_id": 923964449
+      }
+    },
     {
       "id": "apple-macbook-pro-retina-15-a1398-820-00-9f90d4",
       "title": "Apple MacBook Pro Retina 15â³ A1398 820-00138 051-00330 (08-06-2014) schematic",
