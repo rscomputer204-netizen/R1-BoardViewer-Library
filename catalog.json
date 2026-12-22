@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:35:35Z",
+  "updated": "2026-12-22T16:35:44Z",
   "models": [
+    {
+      "id": "msi-ms-7560-rev-12-0a-7b2bc0",
+      "title": "MSI MS-7560 REV. 12 0A",
+      "description": "",
+      "added": "2026-12-22T16:35:40Z",
+      "updated": "2026-12-22T16:35:40Z",
+      "release_id": 493176799,
+      "tag": "m-msi-ms-7560-rev-12-0a-7b2bc0",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7560_REV._12_0A.pdf",
+        "original_name": "MSI MS-7560 REV. 12 0A.pdf",
+        "size": 1279493,
+        "sha256": "83f275a08cb1d019cfaabaadf10587492b47a6638afcf7b4de1067f23a98e390",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7560-rev-12-0a-7b2bc0/MSI_MS-7560_REV._12_0A.pdf",
+        "asset_id": 922696152
+      }
+    },
     {
       "id": "msi-ms-7559-rev-0b-443cbb",
       "title": "MSI MS-7559 REV. 0B",
