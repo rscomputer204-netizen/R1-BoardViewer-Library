@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:41:05Z",
+  "updated": "2026-12-22T20:41:12Z",
   "models": [
+    {
+      "id": "sneezy-nb8513-ub-sch-11b252",
+      "title": "Sneezy(NB8513)UB_SCH",
+      "description": "",
+      "added": "2026-12-22T20:41:09Z",
+      "updated": "2026-12-22T20:41:09Z",
+      "release_id": 493504631,
+      "tag": "m-sneezy-nb8513-ub-sch-11b252",
+      "board": null,
+      "pdf": {
+        "name": "Sneezy_NB8513_UB_SCH.pdf",
+        "original_name": "Sneezy(NB8513)UB_SCH.pdf",
+        "size": 197737,
+        "sha256": "adeaf65dcf60e52f54bf8960490d5463cf04358f4dee7ed9b5f555d658c92e26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-sneezy-nb8513-ub-sch-11b252/Sneezy_NB8513_UB_SCH.pdf",
+        "asset_id": 923831510
+      }
+    },
     {
       "id": "slinky-17893-1-0dv07-bdv-6dc481",
       "title": "SLINKY (17893-1 0DV07) (BDV)",
