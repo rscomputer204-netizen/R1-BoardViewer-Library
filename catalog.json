@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:25:46Z",
+  "updated": "2026-12-22T20:25:56Z",
   "models": [
+    {
+      "id": "acer-nitro-5-an515-44-compal-fh51s-la-k1-b9f774",
+      "title": "Acer Nitro 5 AN515-44 Compal FH51S LA-K181P Rev 1.0",
+      "description": "",
+      "added": "2026-12-22T20:25:50Z",
+      "updated": "2026-12-22T20:25:50Z",
+      "release_id": 493484959,
+      "tag": "m-acer-nitro-5-an515-44-compal-fh51s-la-k1-b9f774",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Nitro_5_AN515-44_Compal_FH51S_LA-K181P_Rev_1.0.pdf",
+        "original_name": "Acer Nitro 5 AN515-44 Compal FH51S LA-K181P Rev 1.0.pdf",
+        "size": 3719934,
+        "sha256": "31787ecce55b7dd79fc432c524eedf8a52a0cd82daf372a26d26c15c18579e6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-nitro-5-an515-44-compal-fh51s-la-k1-b9f774/Acer_Nitro_5_AN515-44_Compal_FH51S_LA-K181P_Rev_1.0.pdf",
+        "asset_id": 923762072
+      }
+    },
     {
       "id": "acer-nitro-5-an517-41-gh51z-la-k851p-pdf-8e5d46",
       "title": "Acer NITRO 5 - AN517-41 - GH51Z LA-K851P PDF",
