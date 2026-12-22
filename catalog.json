@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:54:29Z",
+  "updated": "2026-12-22T15:54:37Z",
   "models": [
+    {
+      "id": "ms-7245-0c-950331-ecra-8c6023",
+      "title": "MS-7245-0C-950331-ECRA",
+      "description": "",
+      "added": "2026-12-22T15:54:33Z",
+      "updated": "2026-12-22T15:54:33Z",
+      "release_id": 493115271,
+      "tag": "m-ms-7245-0c-950331-ecra-8c6023",
+      "board": null,
+      "pdf": {
+        "name": "MS-7245-0C-950331-ECRA.pdf",
+        "original_name": "MS-7245-0C-950331-ECRA.pdf",
+        "size": 1016355,
+        "sha256": "29a11dba5f206c818debbaf79da6dbdc80e6374dbc9ae7696e5ed5fd282b9660",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7245-0c-950331-ecra-8c6023/MS-7245-0C-950331-ECRA.pdf",
+        "asset_id": 922495405
+      }
+    },
     {
       "id": "ms-7241-111-3cae9e",
       "title": "MS-7241-111_",
