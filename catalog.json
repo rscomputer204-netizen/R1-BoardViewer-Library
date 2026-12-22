@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:56:02Z",
+  "updated": "2026-12-22T15:56:12Z",
   "models": [
+    {
+      "id": "ms-7247-0b-211899",
+      "title": "MS-7247_0B",
+      "description": "",
+      "added": "2026-12-22T15:56:08Z",
+      "updated": "2026-12-22T15:56:08Z",
+      "release_id": 493117998,
+      "tag": "m-ms-7247-0b-211899",
+      "board": null,
+      "pdf": {
+        "name": "MS-7247_0B.pdf",
+        "original_name": "MS-7247_0B.pdf",
+        "size": 906345,
+        "sha256": "9588ce8373b5cbf46331b4c73b1ce9013f8490e5239b40ed47b14b274a67099e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7247-0b-211899/MS-7247_0B.pdf",
+        "asset_id": 922503135
+      }
+    },
     {
       "id": "ms-7246-21-143300",
       "title": "MS-7246 21",
