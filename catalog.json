@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:51:46Z",
+  "updated": "2026-12-22T15:51:54Z",
   "models": [
+    {
+      "id": "ms-7231-2-1-e-3edd2f",
+      "title": "ms-7231-2.1-E",
+      "description": "",
+      "added": "2026-12-22T15:51:51Z",
+      "updated": "2026-12-22T15:51:51Z",
+      "release_id": 493111339,
+      "tag": "m-ms-7231-2-1-e-3edd2f",
+      "board": null,
+      "pdf": {
+        "name": "ms-7231-2.1-E.pdf",
+        "original_name": "ms-7231-2.1-E.pdf",
+        "size": 1275240,
+        "sha256": "ec56066bade5f9c3456b23c0a243a7c8698aee42231b23d972b9d21011c73617",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7231-2-1-e-3edd2f/ms-7231-2.1-E.pdf",
+        "asset_id": 922482125
+      }
+    },
     {
       "id": "ms-7231-2-1-d-f5164b",
       "title": "ms-7231-2.1-D",
