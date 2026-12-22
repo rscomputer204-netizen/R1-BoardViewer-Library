@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:28:49Z",
+  "updated": "2026-12-22T20:29:13Z",
   "models": [
+    {
+      "id": "acer-veriton-z291g-emachines-ez1711-wist-b18166",
+      "title": "Acer_Veriton_Z291G_Emachines_EZ1711_Wistron_Pi010L_09194_1_E_VMARR PDF",
+      "description": "",
+      "added": "2026-12-22T20:29:07Z",
+      "updated": "2026-12-22T20:29:07Z",
+      "release_id": 493489086,
+      "tag": "m-acer-veriton-z291g-emachines-ez1711-wist-b18166",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Veriton_Z291G_Emachines_EZ1711_Wistron_Pi010L_09194_1_E_VMARR_PDF.pdf",
+        "original_name": "Acer_Veriton_Z291G_Emachines_EZ1711_Wistron_Pi010L_09194_1_E_VMARR PDF .pdf",
+        "size": 3756445,
+        "sha256": "3f66b7c73cd0313768fc5c2716772daaa733592e505cd7735b7fe0447ad15584",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-veriton-z291g-emachines-ez1711-wist-b18166/Acer_Veriton_Z291G_Emachines_EZ1711_Wistron_Pi010L_09194_1_E_VMARR_PDF.pdf",
+        "asset_id": 923776301
+      }
+    },
     {
       "id": "acer-chromebook-r13-cb5-312t-quanta-zse-c505b4",
       "title": "ACER_chromebook_r13_cb5-312t_quanta_zse DA0ZSEMB6E0_rev.1a_ PDF",
