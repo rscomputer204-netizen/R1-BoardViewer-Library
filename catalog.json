@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:48:07Z",
+  "updated": "2026-12-22T15:48:15Z",
   "models": [
+    {
+      "id": "ms-7198-0c-912279",
+      "title": "MS-7198-0C",
+      "description": "",
+      "added": "2026-12-22T15:48:11Z",
+      "updated": "2026-12-22T15:48:11Z",
+      "release_id": 493105997,
+      "tag": "m-ms-7198-0c-912279",
+      "board": null,
+      "pdf": {
+        "name": "MS-7198-0C.pdf",
+        "original_name": "MS-7198-0C.pdf",
+        "size": 1128538,
+        "sha256": "c75dd142859aa6e8ba68680bf45f621190580aa1b8aa0a8b657341c51b658543",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7198-0c-912279/MS-7198-0C.pdf",
+        "asset_id": 922465473
+      }
+    },
     {
       "id": "ms-7195l2-210-1211-1451-534720",
       "title": "MS-7195L2_210-1211-1451",
