@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:36:52Z",
+  "updated": "2026-12-22T20:37:03Z",
   "models": [
+    {
+      "id": "huaqin-nb8513-r1-0-a5523c",
+      "title": "HuaQin NB8513 r1.0",
+      "description": "",
+      "added": "2026-12-22T20:36:57Z",
+      "updated": "2026-12-22T20:36:57Z",
+      "release_id": 493499338,
+      "tag": "m-huaqin-nb8513-r1-0-a5523c",
+      "board": null,
+      "pdf": {
+        "name": "HuaQin_NB8513_r1.0.pdf",
+        "original_name": "HuaQin NB8513 r1.0.pdf",
+        "size": 3490070,
+        "sha256": "ec114aa314234f6fb3c07a316b173ed7c74b8d61bfda6630106200da8f7793a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-huaqin-nb8513-r1-0-a5523c/HuaQin_NB8513_r1.0.pdf",
+        "asset_id": 923812439
+      }
+    },
     {
       "id": "h61h2-am3-reva-pdf-943d7c",
       "title": "H61H2-AM3 RevA PDF",
