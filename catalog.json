@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:39:37Z",
+  "updated": "2026-12-22T20:39:46Z",
   "models": [
+    {
+      "id": "quanta-da0z8emb8c0-cad-502b96",
+      "title": "QUANTA DA0Z8EMB8C0 (.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:39:41Z",
+      "updated": "2026-12-22T20:39:41Z",
+      "release_id": 493502829,
+      "tag": "m-quanta-da0z8emb8c0-cad-502b96",
+      "board": {
+        "name": "QUANTA_DA0Z8EMB8C0_.CAD.cad",
+        "original_name": "QUANTA DA0Z8EMB8C0 (.CAD).cad",
+        "size": 2371938,
+        "sha256": "3de63f071d17fa1e0b39d8eab85c575c394d843e85341e5eef3a436e1a24615b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-da0z8emb8c0-cad-502b96/QUANTA_DA0Z8EMB8C0_.CAD.cad",
+        "asset_id": 923824698
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-zhva-dazhvamb8c0-boardview-bdv-ca-43b5c0",
       "title": "QUANTA ZHVA DAZHVAMB8C0 BOARDVIEW(BDV)(.CAD)",
