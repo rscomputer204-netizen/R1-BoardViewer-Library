@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:08:02Z",
+  "updated": "2026-12-22T16:08:11Z",
   "models": [
+    {
+      "id": "ms7356-0b-0216-cisw-59e3fc",
+      "title": "MS7356-0B-0216_CISW",
+      "description": "",
+      "added": "2026-12-22T16:08:06Z",
+      "updated": "2026-12-22T16:08:06Z",
+      "release_id": 493136587,
+      "tag": "m-ms7356-0b-0216-cisw-59e3fc",
+      "board": null,
+      "pdf": {
+        "name": "MS7356-0B-0216_CISW.pdf",
+        "original_name": "MS7356-0B-0216_CISW.pdf",
+        "size": 1304204,
+        "sha256": "438fab59e5977664ac18adbe9e863c259284a3b535783cf6fbf8f3e50f9a6612",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7356-0b-0216-cisw-59e3fc/MS7356-0B-0216_CISW.pdf",
+        "asset_id": 922562471
+      }
+    },
     {
       "id": "ms7356-0a-1221-41572e",
       "title": "ms7356-0a-1221",
