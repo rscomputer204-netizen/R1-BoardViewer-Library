@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:04:42Z",
+  "updated": "2026-12-22T21:04:50Z",
   "models": [
+    {
+      "id": "apple-macbook-a1181-13-m42c-mlb-051-7173-937ea9",
+      "title": "Apple Macbook A1181 13 M42C MLB 051-7173 820-1889 RevC (11-27-2006) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:04:45Z",
+      "updated": "2026-12-22T21:04:45Z",
+      "release_id": 493534343,
+      "tag": "m-apple-macbook-a1181-13-m42c-mlb-051-7173-937ea9",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_A1181_13_M42C_MLB_051-7173_820-1889_RevC_11-27-2006_Schematics.pdf",
+        "original_name": "Apple Macbook A1181 13 M42C MLB 051-7173 820-1889 RevC (11-27-2006) Schematics.pdf",
+        "size": 1010279,
+        "sha256": "8e5e616761550c9b40669b0dfcc0c79d24dadfe3c777bf8516676dba7d48328e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-a1181-13-m42c-mlb-051-7173-937ea9/Apple_Macbook_A1181_13_M42C_MLB_051-7173_820-1889_RevC_11-27-2006_Schematics.pdf",
+        "asset_id": 923934010
+      }
+    },
     {
       "id": "apple-macbook-a1181-13-m42c-mlb-051-7173-4f7726",
       "title": "Apple MacBook A1181 13 M42C MLB 051-7173 820-1889 Rev0 (10-16-2006) Schematics",
