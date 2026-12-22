@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:48Z",
+  "updated": "2026-12-22T16:25:56Z",
   "models": [
+    {
+      "id": "msi-megabook-s425-ms-1022-rev-0b-fbf0de",
+      "title": "MSI MEGABOOK-S425-MS-1022-REV.-0B",
+      "description": "",
+      "added": "2026-12-22T16:25:52Z",
+      "updated": "2026-12-22T16:25:52Z",
+      "release_id": 493162401,
+      "tag": "m-msi-megabook-s425-ms-1022-rev-0b-fbf0de",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-S425-MS-1022-REV.-0B.pdf",
+        "original_name": "MSI MEGABOOK-S425-MS-1022-REV.-0B.pdf",
+        "size": 1054465,
+        "sha256": "bfcdc43f7907befb8df0808558e683bc43e3b9bf270c1b12c319acf3c386b29e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-s425-ms-1022-rev-0b-fbf0de/MSI_MEGABOOK-S425-MS-1022-REV.-0B.pdf",
+        "asset_id": 922648062
+      }
+    },
     {
       "id": "msi-megabook-s270-ms-1013-rev-0c-d19f90",
       "title": "MSI MEGABOOK-S270-MS-1013-REV.-0C",
