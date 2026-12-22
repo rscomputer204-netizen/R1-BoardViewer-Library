@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:30:53Z",
+  "updated": "2026-12-22T16:31:01Z",
   "models": [
+    {
+      "id": "msi-ms-6714-ver-300-rev-300-18a52b",
+      "title": "MSI MS-6714 VER 300 REV 300",
+      "description": "",
+      "added": "2026-12-22T16:30:57Z",
+      "updated": "2026-12-22T16:30:57Z",
+      "release_id": 493169955,
+      "tag": "m-msi-ms-6714-ver-300-rev-300-18a52b",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6714_VER_300_REV_300.pdf",
+        "original_name": "MSI MS-6714 VER 300 REV 300.pdf",
+        "size": 552170,
+        "sha256": "0c3592930f5852a7ec03d159d04d58b74d0e81ac15a05ce3d2ee42e72c2402fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6714-ver-300-rev-300-18a52b/MSI_MS-6714_VER_300_REV_300.pdf",
+        "asset_id": 922673121
+      }
+    },
     {
       "id": "msi-ms-6714-ver-100-rev-100-26c0ae",
       "title": "MSI MS-6714 VER 100 REV 100",
