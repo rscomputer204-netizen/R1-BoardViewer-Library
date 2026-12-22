@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:59:03Z",
+  "updated": "2026-12-22T15:59:12Z",
   "models": [
+    {
+      "id": "ms-7265-0b-63d042",
+      "title": "ms-7265-0b",
+      "description": "",
+      "added": "2026-12-22T15:59:07Z",
+      "updated": "2026-12-22T15:59:07Z",
+      "release_id": 493122786,
+      "tag": "m-ms-7265-0b-63d042",
+      "board": null,
+      "pdf": {
+        "name": "ms-7265-0b.pdf",
+        "original_name": "ms-7265-0b.pdf",
+        "size": 1071864,
+        "sha256": "148d58866edc27da91fe368cf1ed0772ddf44df23c648a4fa5cb72b4450ebc68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7265-0b-63d042/ms-7265-0b.pdf",
+        "asset_id": 922517344
+      }
+    },
     {
       "id": "ms-7255v22-1225t-a43acb",
       "title": "MS-7255V22_1225T",
