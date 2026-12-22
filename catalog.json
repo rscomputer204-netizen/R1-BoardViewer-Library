@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:36:57Z",
+  "updated": "2026-12-22T16:37:06Z",
   "models": [
+    {
+      "id": "msi-ms-7567-rev-1-2-924d21",
+      "title": "MSI MS-7567 REV. 1.2",
+      "description": "",
+      "added": "2026-12-22T16:37:01Z",
+      "updated": "2026-12-22T16:37:01Z",
+      "release_id": 493178779,
+      "tag": "m-msi-ms-7567-rev-1-2-924d21",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7567_REV._1.2.pdf",
+        "original_name": "MSI MS-7567 REV. 1.2.pdf",
+        "size": 1547885,
+        "sha256": "c8cfc327ba191c113915b89ab8505472f347e465d18511120b199a08a5349b13",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7567-rev-1-2-924d21/MSI_MS-7567_REV._1.2.pdf",
+        "asset_id": 922702431
+      }
+    },
     {
       "id": "msi-ms-7567-rev-1-1-7e1cc6",
       "title": "MSI MS-7567 REV. 1.1",
