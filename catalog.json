@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:32:14Z",
+  "updated": "2026-12-22T16:32:23Z",
   "models": [
+    {
+      "id": "msi-ms-7267-rev-1-0-28b2d5",
+      "title": "MSI MS-7267 REV 1.0",
+      "description": "",
+      "added": "2026-12-22T16:32:18Z",
+      "updated": "2026-12-22T16:32:18Z",
+      "release_id": 493171880,
+      "tag": "m-msi-ms-7267-rev-1-0-28b2d5",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7267_REV_1.0.pdf",
+        "original_name": "MSI MS-7267 REV 1.0.pdf",
+        "size": 1015206,
+        "sha256": "69d13522678afe8c93f18a5fd48b151974e2d314dc6f7d677b744f065f2de1c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7267-rev-1-0-28b2d5/MSI_MS-7267_REV_1.0.pdf",
+        "asset_id": 922679400
+      }
+    },
     {
       "id": "msi-ms-7260-ver10-rev10-8b5b53",
       "title": "MSI MS-7260 Ver10 Rev10",
