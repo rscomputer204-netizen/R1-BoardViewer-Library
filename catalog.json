@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:32:28Z",
+  "updated": "2026-12-22T20:32:38Z",
   "models": [
+    {
+      "id": "aspire-7520-amd-4adfcd",
+      "title": "Aspire_7520_-_AMD",
+      "description": "",
+      "added": "2026-12-22T20:32:33Z",
+      "updated": "2026-12-22T20:32:33Z",
+      "release_id": 493493342,
+      "tag": "m-aspire-7520-amd-4adfcd",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_7520_-_AMD.pdf",
+        "original_name": "Aspire_7520_-_AMD.PDF",
+        "size": 2413952,
+        "sha256": "ffbdc1f732d89b2fb305dca000bdc39a2deabafd8642e6cc52788df06627a673",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-7520-amd-4adfcd/Aspire_7520_-_AMD.pdf",
+        "asset_id": 923792303
+      }
+    },
     {
       "id": "aspire-schemetic-5105-be7657",
       "title": "Aspire Schemetic 5105",
