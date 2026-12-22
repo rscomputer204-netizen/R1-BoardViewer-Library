@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:36:03Z",
+  "updated": "2026-12-22T20:36:12Z",
   "models": [
+    {
+      "id": "dazqsamb6f1-rev-f-4f7cc9",
+      "title": "DAZQSAMB6F1 REV F",
+      "description": "",
+      "added": "2026-12-22T20:36:07Z",
+      "updated": "2026-12-22T20:36:07Z",
+      "release_id": 493498299,
+      "tag": "m-dazqsamb6f1-rev-f-4f7cc9",
+      "board": null,
+      "pdf": {
+        "name": "DAZQSAMB6F1_REV_F.pdf",
+        "original_name": "DAZQSAMB6F1 REV F.pdf",
+        "size": 1063170,
+        "sha256": "48b1d8b954c13cf724202f300034e0d0ef4c4c982ef97e253af4db3d5b3b6391",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dazqsamb6f1-rev-f-4f7cc9/DAZQSAMB6F1_REV_F.pdf",
+        "asset_id": 923808341
+      }
+    },
     {
       "id": "daz8vmb18d0-rev-d-schematic-2b862b",
       "title": "DAZ8VMB18D0 REV. D SCHEMATIC",
