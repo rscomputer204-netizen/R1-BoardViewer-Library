@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:02:44Z",
+  "updated": "2026-12-22T21:02:53Z",
   "models": [
+    {
+      "id": "a2442-820-02443-boardview-5b4031",
+      "title": "A2442 820-02443 Boardview",
+      "description": "",
+      "added": "2026-12-22T21:02:48Z",
+      "updated": "2026-12-22T21:02:48Z",
+      "release_id": 493531998,
+      "tag": "m-a2442-820-02443-boardview-5b4031",
+      "board": {
+        "name": "A2442_820-02443_Boardview.brd",
+        "original_name": "A2442 820-02443 Boardview.brd",
+        "size": 1079775,
+        "sha256": "d2b691e01cbd3077f5c36671da2c03d318f06d2f5b213d882708eead76bf94e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a2442-820-02443-boardview-5b4031/A2442_820-02443_Boardview.brd",
+        "asset_id": 923926014
+      },
+      "pdf": null
+    },
     {
       "id": "a2289-820-01987-06-pdf-boardview-d4f182",
       "title": "A2289 820-01987-06 PDF BoardView",
