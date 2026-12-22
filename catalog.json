@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:27:50Z",
+  "updated": "2026-12-22T16:27:58Z",
   "models": [
+    {
+      "id": "msi-ms-1412-rev-2-0-31a03b",
+      "title": "MSI MS-1412 Rev.2.0",
+      "description": "",
+      "added": "2026-12-22T16:27:55Z",
+      "updated": "2026-12-22T16:27:55Z",
+      "release_id": 493165455,
+      "tag": "m-msi-ms-1412-rev-2-0-31a03b",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-1412_Rev.2.0.pdf",
+        "original_name": "MSI MS-1412 Rev.2.0.pdf",
+        "size": 904199,
+        "sha256": "5fab9c976460104e92e14842ba96e5b3b9c2bf421c70330c8aceed0073542c8e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-1412-rev-2-0-31a03b/MSI_MS-1412_Rev.2.0.pdf",
+        "asset_id": 922657996
+      }
+    },
     {
       "id": "msi-ms-1011-rev-0b-f2b7e1",
       "title": "MSI MS-1011-REV.-0B",
