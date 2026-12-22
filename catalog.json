@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:31:53Z",
+  "updated": "2026-12-22T20:32:01Z",
   "models": [
+    {
+      "id": "aspire-6935-58f6b7",
+      "title": "Aspire 6935",
+      "description": "",
+      "added": "2026-12-22T20:31:57Z",
+      "updated": "2026-12-22T20:31:57Z",
+      "release_id": 493492596,
+      "tag": "m-aspire-6935-58f6b7",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_6935.pdf",
+        "original_name": "Aspire 6935.pdf",
+        "size": 694654,
+        "sha256": "fa2951575b8882c5c8bb4f1f8b5b10e72cf5134ecda65f3fed321a502b58d614",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-6935-58f6b7/Aspire_6935.pdf",
+        "asset_id": 923789500
+      }
+    },
     {
       "id": "aspire-6920-214723",
       "title": "Aspire 6920",
