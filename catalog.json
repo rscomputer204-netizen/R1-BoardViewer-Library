@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:20:59Z",
+  "updated": "2026-12-22T16:21:07Z",
   "models": [
+    {
+      "id": "ms6526200-8007ad",
+      "title": "MS6526200",
+      "description": "",
+      "added": "2026-12-22T16:21:03Z",
+      "updated": "2026-12-22T16:21:03Z",
+      "release_id": 493155482,
+      "tag": "m-ms6526200-8007ad",
+      "board": null,
+      "pdf": {
+        "name": "MS6526200.pdf",
+        "original_name": "MS6526200.pdf",
+        "size": 625642,
+        "sha256": "0c715564ad5b2e22a0b1fef9ba76d8d8250f2eff19b3dd8836a4478d9657a59c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6526200-8007ad/MS6526200.pdf",
+        "asset_id": 922625550
+      }
+    },
     {
       "id": "ms6526100-990fd6",
       "title": "MS6526100",
