@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:41Z",
+  "updated": "2026-12-22T21:12:50Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-a1278-13-m97-mlb-2-fd58b5",
+      "title": "Apple Macbook Unibody A1278 13 M97 MLB 2.0GHz 051-7537 820-2327 RevA (08-27-2008) Schemati",
+      "description": "",
+      "added": "2026-12-22T21:12:45Z",
+      "updated": "2026-12-22T21:12:45Z",
+      "release_id": 493544418,
+      "tag": "m-apple-macbook-unibody-a1278-13-m97-mlb-2-fd58b5",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Unibody_A1278_13_M97_MLB_2.0GHz_051-7537_820-2327_RevA_08-27-2008_Schemati.pdf",
+        "original_name": "Apple Macbook Unibody A1278 13 M97 MLB 2.0GHz 051-7537 820-2327 RevA (08-27-2008) Schemati.pdf",
+        "size": 1095215,
+        "sha256": "2f29c0c7621d930213cfc6de6dedd7c6eb368f0b40c545960d2ddb5aec073d8d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-a1278-13-m97-mlb-2-fd58b5/Apple_Macbook_Unibody_A1278_13_M97_MLB_2.0GHz_051-7537_820-2327_RevA_08-27-2008_Schemati.pdf",
+        "asset_id": 923966934
+      }
+    },
     {
       "id": "apple-macbook-unibody-15-a1286-k19-k19i-cc1033",
       "title": "Apple Macbook Unibody 15 A1286 K19 K19i 051-7903 820-2533 RevA (4-24-2009) Schematics",
