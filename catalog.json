@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:13:08Z",
+  "updated": "2026-12-22T21:13:17Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-a1278-13-mlb-ldo-k-a584dd",
+      "title": "Apple Macbook Unibody A1278 13 MLB_LDO K6 PVT 051-8563 820-2879 RevA.13.0 (3-18-2010) Sche",
+      "description": "",
+      "added": "2026-12-22T21:13:13Z",
+      "updated": "2026-12-22T21:13:13Z",
+      "release_id": 493545035,
+      "tag": "m-apple-macbook-unibody-a1278-13-mlb-ldo-k-a584dd",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Unibody_A1278_13_MLB_LDO_K6_PVT_051-8563_820-2879_RevA.13.0_3-18-2010_Sche.pdf",
+        "original_name": "Apple Macbook Unibody A1278 13 MLB_LDO K6 PVT 051-8563 820-2879 RevA.13.0 (3-18-2010) Sche.pdf",
+        "size": 1155984,
+        "sha256": "c7f3ebf0c9659f13de95acc3dd48704dce856ea2995b8b13fa4ee3116750aba2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-a1278-13-mlb-ldo-k-a584dd/Apple_Macbook_Unibody_A1278_13_MLB_LDO_K6_PVT_051-8563_820-2879_RevA.13.0_3-18-2010_Sche.pdf",
+        "asset_id": 923968811
+      }
+    },
     {
       "id": "apple-macbook-unibody-a1278-13-m97a-mlb-8053e0",
       "title": "Apple Macbook Unibody A1278 13 M97A MLB 051-7918 820-2327 RevC (03-11-2009) Schematics",
