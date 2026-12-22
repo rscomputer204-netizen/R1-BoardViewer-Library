@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:32:33Z",
+  "updated": "2026-12-22T16:32:41Z",
   "models": [
+    {
+      "id": "msi-ms-7267-rev-3-2-90fe6d",
+      "title": "MSI MS-7267 REV 3.2",
+      "description": "",
+      "added": "2026-12-22T16:32:37Z",
+      "updated": "2026-12-22T16:32:37Z",
+      "release_id": 493172384,
+      "tag": "m-msi-ms-7267-rev-3-2-90fe6d",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7267_REV_3.2.pdf",
+        "original_name": "MSI MS-7267 REV 3.2.pdf",
+        "size": 1195012,
+        "sha256": "5ce405951a679aeddd8003af200d8171ceff67666b5e19babf6cb4eb7b09d0ed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7267-rev-3-2-90fe6d/MSI_MS-7267_REV_3.2.pdf",
+        "asset_id": 922681012
+      }
+    },
     {
       "id": "msi-ms-7267-rev-3-1-edb36f",
       "title": "MSI MS-7267 REV 3.1",
