@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:47:48Z",
+  "updated": "2026-12-22T20:48:00Z",
   "models": [
+    {
+      "id": "acer-aspire-3-a317-51k-la-h781p-r1b-4f87dc",
+      "title": "Acer Aspire 3 A317-51K - LA-H781P r1B",
+      "description": "",
+      "added": "2026-12-22T20:47:53Z",
+      "updated": "2026-12-22T20:47:53Z",
+      "release_id": 493513412,
+      "tag": "m-acer-aspire-3-a317-51k-la-h781p-r1b-4f87dc",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3_A317-51K_-_LA-H781P_r1B.pdf",
+        "original_name": "Acer Aspire 3 A317-51K -  LA-H781P r1B.pdf",
+        "size": 3389947,
+        "sha256": "5bc88e238805c9f9978d3080fe0dc291174111a05f818ad46cfb744d55b37a51",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3-a317-51k-la-h781p-r1b-4f87dc/Acer_Aspire_3_A317-51K_-_LA-H781P_r1B.pdf",
+        "asset_id": 923862867
+      }
+    },
     {
       "id": "acer-a715-75g-azalea-fms-fh5vf-la-j861p-c362bc",
       "title": "ACER A715-75G Azalea_FMS(FH5VF) LA-J861P-R1A",
