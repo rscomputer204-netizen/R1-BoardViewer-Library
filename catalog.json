@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:24:08Z",
+  "updated": "2026-12-22T16:24:16Z",
   "models": [
+    {
+      "id": "msi-megabook-gx710-ms-171a1-11-rev-10-d0297e",
+      "title": "MSI MEGABOOK GX710 MS-171A1-11 REV. 10",
+      "description": "",
+      "added": "2026-12-22T16:24:12Z",
+      "updated": "2026-12-22T16:24:12Z",
+      "release_id": 493160045,
+      "tag": "m-msi-megabook-gx710-ms-171a1-11-rev-10-d0297e",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK_GX710_MS-171A1-11_REV._10.pdf",
+        "original_name": "MSI MEGABOOK GX710 MS-171A1-11 REV. 10.pdf",
+        "size": 763852,
+        "sha256": "ef4b4dd85f5443ef83f404c8db93703184a50a90891186f4d270dd9e96a4b0eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-gx710-ms-171a1-11-rev-10-d0297e/MSI_MEGABOOK_GX710_MS-171A1-11_REV._10.pdf",
+        "asset_id": 922640300
+      }
+    },
     {
       "id": "msi-h81m-p33-v2-ms-7846-rev-2-1-4e1e36",
       "title": "MSI H81M-P33 V2 MS-7846 Rev 2.1",
