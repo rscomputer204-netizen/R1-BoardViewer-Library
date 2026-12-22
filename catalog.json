@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:48:12Z",
+  "updated": "2026-12-22T20:48:35Z",
   "models": [
+    {
+      "id": "acer-aspire-a515-51g-c5v01-la-e892p-r1a-14a3f2",
+      "title": "Acer Aspire A515-51G C5V01 LA-E892P R1A Lid-170216-csd",
+      "description": "",
+      "added": "2026-12-22T20:48:30Z",
+      "updated": "2026-12-22T20:48:30Z",
+      "release_id": 493514174,
+      "tag": "m-acer-aspire-a515-51g-c5v01-la-e892p-r1a-14a3f2",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_A515-51G_C5V01_LA-E892P_R1A_Lid-170216-csd.pdf",
+        "original_name": "Acer Aspire A515-51G C5V01 LA-E892P R1A Lid-170216-csd.pdf",
+        "size": 37777,
+        "sha256": "871bde958033a4fb9e73e64443de81bbadb3a0fa82c241d4eee5ea783685e192",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-a515-51g-c5v01-la-e892p-r1a-14a3f2/Acer_Aspire_A515-51G_C5V01_LA-E892P_R1A_Lid-170216-csd.pdf",
+        "asset_id": 923865692
+      }
+    },
     {
       "id": "acer-aspire-7-a715-75g-compal-fh5vf-la-j-9875f2",
       "title": "Acer Aspire 7 A715-75G Compal FH5VF LA-J861P r1A",
