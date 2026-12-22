@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:36:29Z",
+  "updated": "2026-12-22T16:36:38Z",
   "models": [
+    {
+      "id": "msi-ms-7566-rev-0b-864d34",
+      "title": "MSI MS-7566 REV. 0B",
+      "description": "",
+      "added": "2026-12-22T16:36:33Z",
+      "updated": "2026-12-22T16:36:33Z",
+      "release_id": 493178095,
+      "tag": "m-msi-ms-7566-rev-0b-864d34",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7566_REV._0B.pdf",
+        "original_name": "MSI MS-7566 REV. 0B.pdf",
+        "size": 1724210,
+        "sha256": "3f108c32a1359240d02c95ec47d6750185ab6f895e204e12b900363eb74d1c1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7566-rev-0b-864d34/MSI_MS-7566_REV._0B.pdf",
+        "asset_id": 922700047
+      }
+    },
     {
       "id": "msi-ms-7565-rev-0a-5cc6f0",
       "title": "MSI MS-7565 REV. 0A",
