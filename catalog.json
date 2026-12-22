@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:16:00Z",
+  "updated": "2026-12-22T16:16:07Z",
   "models": [
+    {
+      "id": "ms-7541-0a-0313b-783cb0",
+      "title": "MS-7541-0A-0313B",
+      "description": "",
+      "added": "2026-12-22T16:16:04Z",
+      "updated": "2026-12-22T16:16:04Z",
+      "release_id": 493148323,
+      "tag": "m-ms-7541-0a-0313b-783cb0",
+      "board": null,
+      "pdf": {
+        "name": "MS-7541-0A-0313B.pdf",
+        "original_name": "MS-7541-0A-0313B.pdf",
+        "size": 1285169,
+        "sha256": "ccc22f8f59978e88ee31ac0380772ec641a46d1fd1601d9f31bddd35b2135af6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7541-0a-0313b-783cb0/MS-7541-0A-0313B.pdf",
+        "asset_id": 922600942
+      }
+    },
     {
       "id": "ms-7536-1-0-81d31f",
       "title": "ms-7536-1.0",
