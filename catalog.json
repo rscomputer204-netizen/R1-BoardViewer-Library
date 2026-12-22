@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:20:46Z",
+  "updated": "2026-12-22T20:20:57Z",
   "models": [
+    {
+      "id": "acer-aspire-3-a315-compal-ih50a-la-l978p-7973ae",
+      "title": "ACER Aspire 3 A315 Compal IH50A LA-L978P Rev 1A PDF",
+      "description": "",
+      "added": "2026-12-22T20:20:51Z",
+      "updated": "2026-12-22T20:20:51Z",
+      "release_id": 493478204,
+      "tag": "m-acer-aspire-3-a315-compal-ih50a-la-l978p-7973ae",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_3_A315_Compal_IH50A_LA-L978P_Rev_1A_PDF.pdf",
+        "original_name": "ACER Aspire 3 A315 Compal IH50A LA-L978P Rev 1A PDF .pdf",
+        "size": 4333748,
+        "sha256": "a06b36ccf48e33f80f5ffeb916be872e49813f58f0d11a6379fec8d0172450bd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3-a315-compal-ih50a-la-l978p-7973ae/ACER_Aspire_3_A315_Compal_IH50A_LA-L978P_Rev_1A_PDF.pdf",
+        "asset_id": 923739370
+      }
+    },
     {
       "id": "acer-a514-52k-nb8517-mb-v2-pdf-5d4f6e",
       "title": "ACER A514-52K - NB8517_MB_V2 PDF",
