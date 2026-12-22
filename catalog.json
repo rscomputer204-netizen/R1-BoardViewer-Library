@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:01:42Z",
+  "updated": "2026-12-22T16:01:51Z",
   "models": [
+    {
+      "id": "ms-7284-0a-0222-cd939f",
+      "title": "ms-7284_0a_0222",
+      "description": "",
+      "added": "2026-12-22T16:01:48Z",
+      "updated": "2026-12-22T16:01:48Z",
+      "release_id": 493127174,
+      "tag": "m-ms-7284-0a-0222-cd939f",
+      "board": null,
+      "pdf": {
+        "name": "ms-7284_0a_0222.pdf",
+        "original_name": "ms-7284_0a_0222.pdf",
+        "size": 1227600,
+        "sha256": "43f8a3c8f3c618cd427e6ecf82761bfd00b961e277d2cc2a3f06fc346794a230",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7284-0a-0222-cd939f/ms-7284_0a_0222.pdf",
+        "asset_id": 922530939
+      }
+    },
     {
       "id": "ms7276v111-iamt-mp-1219-d00993",
       "title": "MS7276V111_IAMT_MP_1219",
