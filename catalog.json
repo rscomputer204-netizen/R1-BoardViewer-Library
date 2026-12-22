@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:09:33Z",
+  "updated": "2026-12-22T21:09:42Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1181-k36-mlb-dvt-051-e555a8",
+      "title": "Apple Macbook Pro A1181 K36 MLB DVT 051-7455 820-2279 Rev01 (8-9-2007) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:09:39Z",
+      "updated": "2026-12-22T21:09:39Z",
+      "release_id": 493540136,
+      "tag": "m-apple-macbook-pro-a1181-k36-mlb-dvt-051-e555a8",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1181_K36_MLB_DVT_051-7455_820-2279_Rev01_8-9-2007_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1181 K36 MLB DVT 051-7455 820-2279 Rev01 (8-9-2007) Schematics.pdf",
+        "size": 1151804,
+        "sha256": "22854095fe417a992f33c499e99388b7de123edd9230769ed945a6c36e924ae0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1181-k36-mlb-dvt-051-e555a8/Apple_Macbook_Pro_A1181_K36_MLB_DVT_051-7455_820-2279_Rev01_8-9-2007_Schematics.pdf",
+        "asset_id": 923954110
+      }
+    },
     {
       "id": "apple-macbook-pro-a1151-sully-m9-mlb-dvt-f710e7",
       "title": "Apple Macbook Pro A1151 Sully M9 MLB DVT 051-7023 820-2023 Rev06 (3-3-2006) Schematics",
