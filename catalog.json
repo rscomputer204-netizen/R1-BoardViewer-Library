@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:34:43Z",
+  "updated": "2026-12-22T16:34:51Z",
   "models": [
+    {
+      "id": "msi-ms-7519-rev-2-0-653028",
+      "title": "MSI MS-7519 REV. 2.0",
+      "description": "",
+      "added": "2026-12-22T16:34:47Z",
+      "updated": "2026-12-22T16:34:47Z",
+      "release_id": 493175511,
+      "tag": "m-msi-ms-7519-rev-2-0-653028",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7519_REV._2.0.pdf",
+        "original_name": "MSI MS-7519 REV. 2.0.pdf",
+        "size": 1254061,
+        "sha256": "9594ae19a3b11b695490a01da6b3e96b21be829b33160ebfeeae4d7690d8191f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7519-rev-2-0-653028/MSI_MS-7519_REV._2.0.pdf",
+        "asset_id": 922692011
+      }
+    },
     {
       "id": "msi-ms-7500-rev-0a-7518c3",
       "title": "MSI MS-7500 REV 0A",
