@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:50:11Z",
+  "updated": "2026-12-22T20:50:20Z",
   "models": [
+    {
+      "id": "boardview-e49b5b",
+      "title": "BoardView",
+      "description": "",
+      "added": "2026-12-22T20:50:16Z",
+      "updated": "2026-12-22T20:50:16Z",
+      "release_id": 493516344,
+      "tag": "m-boardview-e49b5b",
+      "board": {
+        "name": "BoardView.brd",
+        "original_name": "BoardView.BRD",
+        "size": 279957,
+        "sha256": "065fdccbde8fc31591aa2fdfcedc1f0b26e4e003a79df85ede82c270d6c43c46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-boardview-e49b5b/BoardView.brd",
+        "asset_id": 923873535
+      },
+      "pdf": null
+    },
     {
       "id": "aspire-es1-431-quanta-z8ad-magellan-ba-z-a4cab8",
       "title": "Aspire ES1-431 Quanta Z8AD Magellan BA-Z8AD-MB-D",
