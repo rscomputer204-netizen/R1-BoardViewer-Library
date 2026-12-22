@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:06:54Z",
+  "updated": "2026-12-22T16:07:02Z",
   "models": [
+    {
+      "id": "ms7353-0a-1db48f",
+      "title": "MS7353_0A",
+      "description": "",
+      "added": "2026-12-22T16:06:58Z",
+      "updated": "2026-12-22T16:06:58Z",
+      "release_id": 493134861,
+      "tag": "m-ms7353-0a-1db48f",
+      "board": null,
+      "pdf": {
+        "name": "MS7353_0A.pdf",
+        "original_name": "MS7353_0A.pdf",
+        "size": 1472291,
+        "sha256": "502ff6b504bdb01d2e5499428c7b922a65ab24cfd6836d1c45f10740e0e97695",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7353-0a-1db48f/MS7353_0A.pdf",
+        "asset_id": 922557060
+      }
+    },
     {
       "id": "ms-7348-10-final-d5acbd",
       "title": "MS-7348-10-FINAL",
