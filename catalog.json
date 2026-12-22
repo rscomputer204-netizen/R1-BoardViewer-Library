@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:51:59Z",
+  "updated": "2026-12-22T20:52:09Z",
   "models": [
+    {
+      "id": "compal-la-a792p-r0-2-schematics-43497c",
+      "title": "compal la-a792p r0.2 schematics",
+      "description": "",
+      "added": "2026-12-22T20:52:05Z",
+      "updated": "2026-12-22T20:52:05Z",
+      "release_id": 493518454,
+      "tag": "m-compal-la-a792p-r0-2-schematics-43497c",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-a792p_r0.2_schematics.pdf",
+        "original_name": "compal la-a792p r0.2 schematics.pdf",
+        "size": 829260,
+        "sha256": "6a0e0acced0e1a64fcc69814029d734884779c0737cb43a12bce1b782b6caf03",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-a792p-r0-2-schematics-43497c/compal_la-a792p_r0.2_schematics.pdf",
+        "asset_id": 923881464
+      }
+    },
     {
       "id": "compal-la-a792p-r0-1-schematics-03f65b",
       "title": "compal la-a792p r0.1 schematics",
