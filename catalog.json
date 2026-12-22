@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:41Z",
+  "updated": "2026-12-22T21:16:50Z",
   "models": [
+    {
+      "id": "macbook-air-13-retina-2018-820-01521-02-0eaec7",
+      "title": "MacBook Air 13 Retina 2018 820-01521-02",
+      "description": "",
+      "added": "2026-12-22T21:16:46Z",
+      "updated": "2026-12-22T21:16:46Z",
+      "release_id": 493549465,
+      "tag": "m-macbook-air-13-retina-2018-820-01521-02-0eaec7",
+      "board": null,
+      "pdf": {
+        "name": "MacBook_Air_13_Retina_2018_820-01521-02.pdf",
+        "original_name": "MacBook Air 13 Retina 2018 820-01521-02.pdf",
+        "size": 1701488,
+        "sha256": "76aee6a60981b1d969c22ac9323b020374b8cf00fa553320d792ab2aa52932bc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-macbook-air-13-retina-2018-820-01521-02-0eaec7/MacBook_Air_13_Retina_2018_820-01521-02.pdf",
+        "asset_id": 923984277
+      }
+    },
     {
       "id": "m87-pvt-lio-051-7447-695662",
       "title": "M87 PVT LIO - 051-7447",
