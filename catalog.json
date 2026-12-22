@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:31:50Z",
+  "updated": "2026-12-22T16:31:58Z",
   "models": [
+    {
+      "id": "msi-ms-7222-rev-2-01-6b8436",
+      "title": "MSI MS-7222-REV-2.01",
+      "description": "",
+      "added": "2026-12-22T16:31:54Z",
+      "updated": "2026-12-22T16:31:54Z",
+      "release_id": 493171307,
+      "tag": "m-msi-ms-7222-rev-2-01-6b8436",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7222-REV-2.01.pdf",
+        "original_name": "MSI MS-7222-REV-2.01.pdf",
+        "size": 826498,
+        "sha256": "f946338b25f2edab85e95dce937868c052a423f1c63253a8974b136ba19caa1d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7222-rev-2-01-6b8436/MSI_MS-7222-REV-2.01.pdf",
+        "asset_id": 922677584
+      }
+    },
     {
       "id": "msi-ms-7222-rev-1-1-d0c08e",
       "title": "MSI MS-7222-REV-1.1",
