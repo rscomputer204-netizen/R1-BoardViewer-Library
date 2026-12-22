@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:01:15Z",
+  "updated": "2026-12-22T16:01:24Z",
   "models": [
+    {
+      "id": "ms7276v12-iamt-mp-91c4b1",
+      "title": "ms7276v12_iamt_mp",
+      "description": "",
+      "added": "2026-12-22T16:01:19Z",
+      "updated": "2026-12-22T16:01:19Z",
+      "release_id": 493126289,
+      "tag": "m-ms7276v12-iamt-mp-91c4b1",
+      "board": null,
+      "pdf": {
+        "name": "ms7276v12_iamt_mp.pdf",
+        "original_name": "ms7276v12_iamt_mp.pdf",
+        "size": 1221919,
+        "sha256": "fb8b2919773ac6c10124cddd70b386c1dd35f4d2bb750ec3e579005ad1098970",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7276v12-iamt-mp-91c4b1/ms7276v12_iamt_mp.pdf",
+        "asset_id": 922528152
+      }
+    },
     {
       "id": "ms7276v11-0919-48b111",
       "title": "ms7276v11_0919",
