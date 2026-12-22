@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:31Z",
+  "updated": "2026-12-22T21:12:41Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-15-a1286-k19-k19i-cc1033",
+      "title": "Apple Macbook Unibody 15 A1286 K19 K19i 051-7903 820-2533 RevA (4-24-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:12:36Z",
+      "updated": "2026-12-22T21:12:36Z",
+      "release_id": 493544210,
+      "tag": "m-apple-macbook-unibody-15-a1286-k19-k19i-cc1033",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Unibody_15_A1286_K19_K19i_051-7903_820-2533_RevA_4-24-2009_Schematics.pdf",
+        "original_name": "Apple Macbook Unibody 15 A1286 K19 K19i 051-7903 820-2533 RevA (4-24-2009) Schematics.pdf",
+        "size": 1192571,
+        "sha256": "7a99377a1efa70df325e93ab50c950eea6ea4775e9ec8db3c6cfdb9098901c6e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-15-a1286-k19-k19i-cc1033/Apple_Macbook_Unibody_15_A1286_K19_K19i_051-7903_820-2533_RevA_4-24-2009_Schematics.pdf",
+        "asset_id": 923966362
+      }
+    },
     {
       "id": "apple-macbook-unibody-13-a1342-k84-051-7-9667b7",
       "title": "Apple MacBook Unibody 13 A1342 K84 051-7982 820-2567 (11-01-2009) Schematics",
