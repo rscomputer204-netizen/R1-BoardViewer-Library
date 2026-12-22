@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:15:22Z",
+  "updated": "2026-12-22T21:15:29Z",
   "models": [
+    {
+      "id": "m1-dvt-sideburn-051-6990-ae7a52",
+      "title": "M1 DVT SIDEBURN - 051-6990",
+      "description": "",
+      "added": "2026-12-22T21:15:26Z",
+      "updated": "2026-12-22T21:15:26Z",
+      "release_id": 493547901,
+      "tag": "m-m1-dvt-sideburn-051-6990-ae7a52",
+      "board": null,
+      "pdf": {
+        "name": "M1_DVT_SIDEBURN_-_051-6990.pdf",
+        "original_name": "M1 DVT SIDEBURN  - 051-6990.pdf",
+        "size": 9454,
+        "sha256": "5f23024c41a0f838ec79f23754fd1617a607ea4a07920f316cebc498e4ae7c85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m1-dvt-sideburn-051-6990-ae7a52/M1_DVT_SIDEBURN_-_051-6990.pdf",
+        "asset_id": 923978814
+      }
+    },
     {
       "id": "left-i-o-audio-m9-pvt-051-7066-reva-14ab41",
       "title": "LEFT_I_O_AUDIO_M9_PVT_051-7066_RevA",
