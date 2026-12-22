@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:34:32Z",
+  "updated": "2026-12-22T16:34:43Z",
   "models": [
+    {
+      "id": "msi-ms-7500-rev-0a-7518c3",
+      "title": "MSI MS-7500 REV 0A",
+      "description": "",
+      "added": "2026-12-22T16:34:38Z",
+      "updated": "2026-12-22T16:34:38Z",
+      "release_id": 493175305,
+      "tag": "m-msi-ms-7500-rev-0a-7518c3",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7500_REV_0A.pdf",
+        "original_name": "MSI MS-7500 REV 0A.pdf",
+        "size": 1457607,
+        "sha256": "dfbd1cdc16209cb91d8b17effb6668789ea02116c3c1da3cded4f56f38433792",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7500-rev-0a-7518c3/MSI_MS-7500_REV_0A.pdf",
+        "asset_id": 922691327
+      }
+    },
     {
       "id": "msi-ms-7388-rev-3-1-e50bb9",
       "title": "MSI MS-7388 REV 3.1",
