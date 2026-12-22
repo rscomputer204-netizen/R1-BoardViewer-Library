@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:23:30Z",
+  "updated": "2026-12-22T20:23:39Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-573g-v3-574g-quanta-zrt-z-e19cec",
+      "title": "Acer Aspire E5-573G V3-574G Quanta ZRT ZRTA DA0ZRTMB6D0",
+      "description": "",
+      "added": "2026-12-22T20:23:35Z",
+      "updated": "2026-12-22T20:23:35Z",
+      "release_id": 493481785,
+      "tag": "m-acer-aspire-e5-573g-v3-574g-quanta-zrt-z-e19cec",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-573G_V3-574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0.pdf",
+        "original_name": "Acer Aspire E5-573G V3-574G Quanta ZRT ZRTA DA0ZRTMB6D0.pdf",
+        "size": 1499337,
+        "sha256": "3450d6608c294b0b39294f33904690f8da4668b538567a38448e947f793a3882",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-573g-v3-574g-quanta-zrt-z-e19cec/Acer_Aspire_E5-573G_V3-574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0.pdf",
+        "asset_id": 923751507
+      }
+    },
     {
       "id": "acer-aspire-e5-471g-v3-472p-quanta-zq0-r-17249b",
       "title": "Acer Aspire E5-471G, V3-472P-Quanta ZQ0 r3A",
