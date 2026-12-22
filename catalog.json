@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:27:58Z",
+  "updated": "2026-12-22T16:28:05Z",
   "models": [
+    {
+      "id": "msi-ms-1422-rev-0a-912a4f",
+      "title": "MSI MS-1422 Rev.0A",
+      "description": "",
+      "added": "2026-12-22T16:28:02Z",
+      "updated": "2026-12-22T16:28:02Z",
+      "release_id": 493165629,
+      "tag": "m-msi-ms-1422-rev-0a-912a4f",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-1422_Rev.0A.pdf",
+        "original_name": "MSI MS-1422 Rev.0A.pdf",
+        "size": 1161046,
+        "sha256": "2137e12c41c2c815c055c16645b02915a1650cf13ee085acc98bfccc964b613f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-1422-rev-0a-912a4f/MSI_MS-1422_Rev.0A.pdf",
+        "asset_id": 922658534
+      }
+    },
     {
       "id": "msi-ms-1412-rev-2-0-31a03b",
       "title": "MSI MS-1412 Rev.2.0",
