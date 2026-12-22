@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:25Z",
+  "updated": "2026-12-22T20:40:36Z",
   "models": [
+    {
+      "id": "quanta-zqsa-rev-f-boardview-507338",
+      "title": "Quanta ZQSA REV F - BOARDVIEW",
+      "description": "",
+      "added": "2026-12-22T20:40:33Z",
+      "updated": "2026-12-22T20:40:33Z",
+      "release_id": 493503915,
+      "tag": "m-quanta-zqsa-rev-f-boardview-507338",
+      "board": {
+        "name": "Quanta_ZQSA_REV_F_-_BOARDVIEW.brd",
+        "original_name": "Quanta ZQSA REV F - BOARDVIEW.brd",
+        "size": 320527,
+        "sha256": "c23dda54ffe57ba16255721f6a465097d3aadfb976f3c4dadc0aedf96c3ec46e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zqsa-rev-f-boardview-507338/Quanta_ZQSA_REV_F_-_BOARDVIEW.brd",
+        "asset_id": 923828816
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-zhva-rev-1a-e4f535",
       "title": "Quanta ZHVA Rev 1A",
