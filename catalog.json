@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:43:34Z",
+  "updated": "2026-12-22T15:43:41Z",
   "models": [
+    {
+      "id": "ms7169-0a-0218-d6454d",
+      "title": "ms7169-0a-0218",
+      "description": "",
+      "added": "2026-12-22T15:43:37Z",
+      "updated": "2026-12-22T15:43:37Z",
+      "release_id": 493099352,
+      "tag": "m-ms7169-0a-0218-d6454d",
+      "board": null,
+      "pdf": {
+        "name": "ms7169-0a-0218.pdf",
+        "original_name": "ms7169-0a-0218.pdf",
+        "size": 691004,
+        "sha256": "56f57173cda72e7d361bf79a9ff520ac3cebd10d4f4196c552bf6d176a67b5a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7169-0a-0218-d6454d/ms7169-0a-0218.pdf",
+        "asset_id": 922445919
+      }
+    },
     {
       "id": "ms-7160-100-02-86dc60",
       "title": "ms-7160-100_02",
