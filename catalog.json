@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:57:48Z",
+  "updated": "2026-12-22T15:57:55Z",
   "models": [
+    {
+      "id": "ms7254c1-11-0113-72-b82b74",
+      "title": "MS7254C1_11_0113-72",
+      "description": "",
+      "added": "2026-12-22T15:57:52Z",
+      "updated": "2026-12-22T15:57:52Z",
+      "release_id": 493120905,
+      "tag": "m-ms7254c1-11-0113-72-b82b74",
+      "board": null,
+      "pdf": {
+        "name": "MS7254C1_11_0113-72.pdf",
+        "original_name": "MS7254C1_11_0113-72.pdf",
+        "size": 803204,
+        "sha256": "8926a0427082a43cdb0a05584368a20f087912cd7c9bf8ac6345c38609c0391b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7254c1-11-0113-72-b82b74/MS7254C1_11_0113-72.pdf",
+        "asset_id": 922511527
+      }
+    },
     {
       "id": "ms7254c1-3-0-0530-650110",
       "title": "MS7254C1_3.0_0530",
