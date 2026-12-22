@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:38Z",
+  "updated": "2026-12-22T20:19:48Z",
   "models": [
+    {
+      "id": "8943g-796df3",
+      "title": "8943G",
+      "description": "",
+      "added": "2026-12-22T20:19:43Z",
+      "updated": "2026-12-22T20:19:43Z",
+      "release_id": 493476580,
+      "tag": "m-8943g-796df3",
+      "board": null,
+      "pdf": {
+        "name": "8943G.pdf",
+        "original_name": "8943G .pdf",
+        "size": 935543,
+        "sha256": "ad3a771c4e2e965d53c80863a2f4b2750a8b027eefc20c5920d72520599c18ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-8943g-796df3/8943G.pdf",
+        "asset_id": 923734300
+      }
+    },
     {
       "id": "8935g-ab64ce",
       "title": "8935G",
