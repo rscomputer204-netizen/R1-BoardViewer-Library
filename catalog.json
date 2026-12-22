@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:45:52Z",
+  "updated": "2026-12-22T15:46:01Z",
   "models": [
+    {
+      "id": "ms7175-30-channel-6476f8",
+      "title": "ms7175-30-channel",
+      "description": "",
+      "added": "2026-12-22T15:45:57Z",
+      "updated": "2026-12-22T15:45:57Z",
+      "release_id": 493102832,
+      "tag": "m-ms7175-30-channel-6476f8",
+      "board": null,
+      "pdf": {
+        "name": "ms7175-30-channel.pdf",
+        "original_name": "ms7175-30-channel.pdf",
+        "size": 1054177,
+        "sha256": "682b48ca7bcd41800dedb9310742b8d82f75c172bb8d6f4e57924f8d584b1eba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7175-30-channel-6476f8/ms7175-30-channel.pdf",
+        "asset_id": 922455865
+      }
+    },
     {
       "id": "ms7175-10-std-f40082",
       "title": "MS7175-10-STD",
