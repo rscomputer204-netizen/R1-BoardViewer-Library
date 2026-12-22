@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:08:19Z",
+  "updated": "2026-12-22T16:08:28Z",
   "models": [
+    {
+      "id": "ms7356-10-0613-edc97e",
+      "title": "MS7356-10-0613",
+      "description": "",
+      "added": "2026-12-22T16:08:24Z",
+      "updated": "2026-12-22T16:08:24Z",
+      "release_id": 493137059,
+      "tag": "m-ms7356-10-0613-edc97e",
+      "board": null,
+      "pdf": {
+        "name": "MS7356-10-0613.pdf",
+        "original_name": "MS7356-10-0613.pdf",
+        "size": 1319828,
+        "sha256": "088cc5db63d96c9fa77be478ed1b52daf62de1242dba349f41a64b4d331b3d33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7356-10-0613-edc97e/MS7356-10-0613.pdf",
+        "asset_id": 922563794
+      }
+    },
     {
       "id": "ms7356-10-0416-cisw-f0d94b",
       "title": "ms7356-10-0416_cisw",
