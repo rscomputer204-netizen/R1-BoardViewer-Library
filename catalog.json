@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:26Z",
+  "updated": "2026-12-22T20:55:40Z",
   "models": [
+    {
+      "id": "robin-ba-usb-ls-c341pr10-8a9dc1",
+      "title": "Robin_BA_USB_LS-C341PR10",
+      "description": "",
+      "added": "2026-12-22T20:55:37Z",
+      "updated": "2026-12-22T20:55:37Z",
+      "release_id": 493522615,
+      "tag": "m-robin-ba-usb-ls-c341pr10-8a9dc1",
+      "board": null,
+      "pdf": {
+        "name": "Robin_BA_USB_LS-C341PR10.pdf",
+        "original_name": "Robin_BA_USB_LS-C341PR10.pdf",
+        "size": 37842,
+        "sha256": "4ab53bf11b6e1bf1733a56c89f03ddf80a132c818bddbb571a5c298a6ccd81b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-robin-ba-usb-ls-c341pr10-8a9dc1/Robin_BA_USB_LS-C341PR10.pdf",
+        "asset_id": 923896868
+      }
+    },
     {
       "id": "quanta-zhn-r3b-bd28a4",
       "title": "Quanta ZHN r3B",
