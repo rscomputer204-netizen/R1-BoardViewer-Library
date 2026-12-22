@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:01:39Z",
+  "updated": "2026-12-22T21:01:49Z",
   "models": [
+    {
+      "id": "820-3299-ca7409",
+      "title": "820-3299",
+      "description": "",
+      "added": "2026-12-22T21:01:44Z",
+      "updated": "2026-12-22T21:01:44Z",
+      "release_id": 493530741,
+      "tag": "m-820-3299-ca7409",
+      "board": null,
+      "pdf": {
+        "name": "820-3299.pdf",
+        "original_name": "820-3299.pdf",
+        "size": 2405986,
+        "sha256": "33daac72130d310681ae45aff6996ab1f40f2e4c296660c85ea3035ccc27f6d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-3299-ca7409/820-3299.pdf",
+        "asset_id": 923922043
+      }
+    },
     {
       "id": "820-03286-a3114-pdf-3452c5",
       "title": "820-03286-A3114 PDF",
