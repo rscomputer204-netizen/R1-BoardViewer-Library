@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:29:44Z",
+  "updated": "2026-12-22T20:29:53Z",
   "models": [
+    {
+      "id": "as-5560-5560g-wistron-je50-sb-rev-sb-201-6a77ce",
+      "title": "AS 5560_5560G - Wistron JE50-SB - Rev SB - 2011",
+      "description": "",
+      "added": "2026-12-22T20:29:49Z",
+      "updated": "2026-12-22T20:29:49Z",
+      "release_id": 493489960,
+      "tag": "m-as-5560-5560g-wistron-je50-sb-rev-sb-201-6a77ce",
+      "board": null,
+      "pdf": {
+        "name": "AS_5560_5560G_-_Wistron_JE50-SB_-_Rev_SB_-_2011.pdf",
+        "original_name": "AS 5560_5560G - Wistron JE50-SB - Rev SB - 2011.pdf",
+        "size": 1147758,
+        "sha256": "9e1adbe30e1dc992e9e19ac772885d7e72c95809bb10c36ae00b07fc050eb5d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as-5560-5560g-wistron-je50-sb-rev-sb-201-6a77ce/AS_5560_5560G_-_Wistron_JE50-SB_-_Rev_SB_-_2011.pdf",
+        "asset_id": 923779317
+      }
+    },
     {
       "id": "as-4920-tahoe-8f697c",
       "title": "AS 4920(Tahoe)",
