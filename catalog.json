@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:09Z",
+  "updated": "2026-12-22T21:08:18Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-retina-a1398-kepler-02d1c1",
+      "title": "Apple MacBook Pro 15 Retina A1398 KEPLER_2PHASE_D2 051-9851 820-3332-A (5-9-2012) schemati",
+      "description": "",
+      "added": "2026-12-22T21:08:14Z",
+      "updated": "2026-12-22T21:08:14Z",
+      "release_id": 493538504,
+      "tag": "m-apple-macbook-pro-15-retina-a1398-kepler-02d1c1",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_15_Retina_A1398_KEPLER_2PHASE_D2_051-9851_820-3332-A_5-9-2012_schemati.pdf",
+        "original_name": "Apple MacBook Pro 15 Retina A1398 KEPLER_2PHASE_D2 051-9851 820-3332-A (5-9-2012) schemati.pdf",
+        "size": 2175249,
+        "sha256": "055d0475c0eb6f3c9414adaba120a5642a4946d4a825184ead0999ca660a7d95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-retina-a1398-kepler-02d1c1/Apple_MacBook_Pro_15_Retina_A1398_KEPLER_2PHASE_D2_051-9851_820-3332-A_5-9-2012_schemati.pdf",
+        "asset_id": 923948272
+      }
+    },
     {
       "id": "apple-macbook-pro-15-a1286-mlb-k91f-051-dfda76",
       "title": "Apple MacBook Pro 15 A1286 MLB,K91F 051-8620 820-2915 RevB (01-31-2011) Schematics",
