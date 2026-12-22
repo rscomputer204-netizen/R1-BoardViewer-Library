@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:30Z",
+  "updated": "2026-12-22T20:42:40Z",
   "models": [
+    {
+      "id": "zh7-fe4a11",
+      "title": "ZH7",
+      "description": "",
+      "added": "2026-12-22T20:42:36Z",
+      "updated": "2026-12-22T20:42:36Z",
+      "release_id": 493506482,
+      "tag": "m-zh7-fe4a11",
+      "board": null,
+      "pdf": {
+        "name": "ZH7.pdf",
+        "original_name": "ZH7.pdf",
+        "size": 680301,
+        "sha256": "4c83c45a73f7058d1b9a0b49647f2850dfa4d1779fdd993dbefb7974c63e7e1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zh7-fe4a11/ZH7.pdf",
+        "asset_id": 923838582
+      }
+    },
     {
       "id": "z8e-top-6321d3",
       "title": "Z8E TOP",
