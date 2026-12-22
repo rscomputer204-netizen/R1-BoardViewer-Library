@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:05:20Z",
+  "updated": "2026-12-22T21:05:27Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1237-m82-mlb-svt-051-a75bdf",
+      "title": "Apple Macbook Air A1237 M82 MLB SVT 051-7273 820-2179 RevJ (JAN 2007) Schematic",
+      "description": "",
+      "added": "2026-12-22T21:05:23Z",
+      "updated": "2026-12-22T21:05:23Z",
+      "release_id": 493535188,
+      "tag": "m-apple-macbook-air-a1237-m82-mlb-svt-051-a75bdf",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Air_A1237_M82_MLB_SVT_051-7273_820-2179_RevJ_JAN_2007_Schematic.pdf",
+        "original_name": "Apple Macbook Air A1237 M82 MLB SVT 051-7273 820-2179 RevJ (JAN 2007) Schematic.pdf",
+        "size": 1127392,
+        "sha256": "0db2bcf700f1903849175ce20894fd32ecf9296f0dc401be6e816ef8c0514f65",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1237-m82-mlb-svt-051-a75bdf/Apple_Macbook_Air_A1237_M82_MLB_SVT_051-7273_820-2179_RevJ_JAN_2007_Schematic.pdf",
+        "asset_id": 923936595
+      }
+    },
     {
       "id": "apple-macbook-air-13-a1466-j113-051-0038-147bdc",
       "title": "Apple MacBook Air 13 A1466 J113 051-00385 820-00165 (10-03-2014) schematic",
