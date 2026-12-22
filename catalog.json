@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:03:14Z",
+  "updated": "2026-12-22T21:03:23Z",
   "models": [
+    {
+      "id": "apple-a1534-820-00244-a-cbb-mlb-051-0053-d99c9d",
+      "title": "Apple A1534 820-00244-A CBB MLB 051-00532 Schematic",
+      "description": "",
+      "added": "2026-12-22T21:03:19Z",
+      "updated": "2026-12-22T21:03:19Z",
+      "release_id": 493532594,
+      "tag": "m-apple-a1534-820-00244-a-cbb-mlb-051-0053-d99c9d",
+      "board": null,
+      "pdf": {
+        "name": "Apple_A1534_820-00244-A_CBB_MLB_051-00532_Schematic.pdf",
+        "original_name": "Apple A1534 820-00244-A CBB MLB 051-00532 Schematic.pdf",
+        "size": 1162740,
+        "sha256": "3a6d4e772065c04f2be0ecea460286f185d0c3d2e00c5ec44b349d197480e27b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-a1534-820-00244-a-cbb-mlb-051-0053-d99c9d/Apple_A1534_820-00244-A_CBB_MLB_051-00532_Schematic.pdf",
+        "asset_id": 923928258
+      }
+    },
     {
       "id": "a2992-820-02918-bb4f49",
       "title": "A2992 820-02918",
