@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:09:41Z",
+  "updated": "2026-12-22T16:09:48Z",
   "models": [
+    {
+      "id": "ms-7389l2-0b-0828-1650-6399d4",
+      "title": "MS-7389L2-0B-0828-1650",
+      "description": "",
+      "added": "2026-12-22T16:09:45Z",
+      "updated": "2026-12-22T16:09:45Z",
+      "release_id": 493138974,
+      "tag": "m-ms-7389l2-0b-0828-1650-6399d4",
+      "board": null,
+      "pdf": {
+        "name": "MS-7389L2-0B-0828-1650.pdf",
+        "original_name": "MS-7389L2-0B-0828-1650.pdf",
+        "size": 1416230,
+        "sha256": "c06c020d2be7b156f64ced7cbe1430feb8aceea4752f685ea2c7c5282b90192b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7389l2-0b-0828-1650-6399d4/MS-7389L2-0B-0828-1650.pdf",
+        "asset_id": 922570442
+      }
+    },
     {
       "id": "ms-7389l2-0a-ade43e",
       "title": "MS-7389L2-0A",
