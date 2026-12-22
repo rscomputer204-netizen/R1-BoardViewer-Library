@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:37Z",
+  "updated": "2026-12-22T20:54:46Z",
   "models": [
+    {
+      "id": "power-board-45c42a",
+      "title": "Power_Board",
+      "description": "",
+      "added": "2026-12-22T20:54:42Z",
+      "updated": "2026-12-22T20:54:42Z",
+      "release_id": 493521511,
+      "tag": "m-power-board-45c42a",
+      "board": null,
+      "pdf": {
+        "name": "Power_Board.pdf",
+        "original_name": "Power_Board.pdf",
+        "size": 125650,
+        "sha256": "a416329c3b1aa9b40781bccb9e1bd30fa7908431f4dc5238205ab2a08fb27bc9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-power-board-45c42a/Power_Board.pdf",
+        "asset_id": 923892876
+      }
+    },
     {
       "id": "power-board-85c969",
       "title": "Power Board",
