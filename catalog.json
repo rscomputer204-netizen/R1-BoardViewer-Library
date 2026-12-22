@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:17:47Z",
+  "updated": "2026-12-22T21:17:56Z",
   "models": [
+    {
+      "id": "mbp15-led-board-mbp15-051-7271-e958e9",
+      "title": "MBP15 LED BOARD MBP15 - 051-7271",
+      "description": "",
+      "added": "2026-12-22T21:17:52Z",
+      "updated": "2026-12-22T21:17:52Z",
+      "release_id": 493550774,
+      "tag": "m-mbp15-led-board-mbp15-051-7271-e958e9",
+      "board": null,
+      "pdf": {
+        "name": "MBP15_LED_BOARD_MBP15_-_051-7271.pdf",
+        "original_name": "MBP15 LED BOARD MBP15 - 051-7271.pdf",
+        "size": 15788,
+        "sha256": "21b4dfb7e95ef6ab35b3729d68ab3363060cadc430220831cad8cae948de8966",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-mbp15-led-board-mbp15-051-7271-e958e9/MBP15_LED_BOARD_MBP15_-_051-7271.pdf",
+        "asset_id": 923989059
+      }
+    },
     {
       "id": "mbp15-irb-mbp15-051-7287-108ec1",
       "title": "MBP15 IRB MBP15 051-7287",
