@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:06:21Z",
+  "updated": "2026-12-22T21:06:32Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1465-j41-051-9795-820-2eb1aa",
+      "title": "Apple MacBook Air A1465 J41 051-9795 820-3435-A Rev6.6.0 (04-09-2013) schematic",
+      "description": "",
+      "added": "2026-12-22T21:06:27Z",
+      "updated": "2026-12-22T21:06:27Z",
+      "release_id": 493536463,
+      "tag": "m-apple-macbook-air-a1465-j41-051-9795-820-2eb1aa",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Air_A1465_J41_051-9795_820-3435-A_Rev6.6.0_04-09-2013_schematic.pdf",
+        "original_name": "Apple MacBook Air A1465 J41 051-9795 820-3435-A Rev6.6.0 (04-09-2013) schematic.pdf",
+        "size": 1204981,
+        "sha256": "9f9ffe67bb5ae950a2c759fc53ff533c79f14c993aadf9263aadf8e37299c476",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1465-j41-051-9795-820-2eb1aa/Apple_MacBook_Air_A1465_J41_051-9795_820-3435-A_Rev6.6.0_04-09-2013_schematic.pdf",
+        "asset_id": 923940700
+      }
+    },
     {
       "id": "apple-macbook-air-a1465-j11-mlb-051-9276-1b42ef",
       "title": "Apple MacBook Air A1465 J11 MLB 051-9276 820-3208-A (02-23-2012) schematic",
