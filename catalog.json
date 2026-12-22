@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:09:26Z",
+  "updated": "2026-12-22T16:09:33Z",
   "models": [
+    {
+      "id": "ms-7383-0a-c7ab82",
+      "title": "MS-7383_0a",
+      "description": "",
+      "added": "2026-12-22T16:09:30Z",
+      "updated": "2026-12-22T16:09:30Z",
+      "release_id": 493138624,
+      "tag": "m-ms-7383-0a-c7ab82",
+      "board": null,
+      "pdf": {
+        "name": "MS-7383_0a.pdf",
+        "original_name": "MS-7383_0a.pdf",
+        "size": 1047561,
+        "sha256": "4ff921ee01c97c2d853dbc703e4a1352525327413f9c472d752088d5a0d187a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7383-0a-c7ab82/MS-7383_0a.pdf",
+        "asset_id": 922569180
+      }
+    },
     {
       "id": "ms-7360v1-0-e88fc2",
       "title": "ms-7360v1.0",
