@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:51:13Z",
+  "updated": "2026-12-22T15:51:23Z",
   "models": [
+    {
+      "id": "ms7215-20-g941107-6aad31",
+      "title": "ms7215-20 (g941107)",
+      "description": "",
+      "added": "2026-12-22T15:51:17Z",
+      "updated": "2026-12-22T15:51:17Z",
+      "release_id": 493110500,
+      "tag": "m-ms7215-20-g941107-6aad31",
+      "board": null,
+      "pdf": {
+        "name": "ms7215-20_g941107.pdf",
+        "original_name": "ms7215-20 (g941107).pdf",
+        "size": 1138626,
+        "sha256": "913f972c493083687931fe824cca720fdfd31b8a475431230a2c91be07ed0069",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7215-20-g941107-6aad31/ms7215-20_g941107.pdf",
+        "asset_id": 922479368
+      }
+    },
     {
       "id": "ms7215-10-940921-438c04",
       "title": "ms7215-10 (940921)",
