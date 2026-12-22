@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:03:05Z",
+  "updated": "2026-12-22T21:03:14Z",
   "models": [
+    {
+      "id": "a2992-820-02918-bb4f49",
+      "title": "A2992 820-02918",
+      "description": "",
+      "added": "2026-12-22T21:03:10Z",
+      "updated": "2026-12-22T21:03:10Z",
+      "release_id": 493532407,
+      "tag": "m-a2992-820-02918-bb4f49",
+      "board": {
+        "name": "A2992_820-02918.brd",
+        "original_name": "A2992 820-02918.brd",
+        "size": 1048089,
+        "sha256": "7030685c9078354613d852cb1209325e568fbe34bf873a7607845f159956877a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a2992-820-02918-bb4f49/A2992_820-02918.brd",
+        "asset_id": 923927509
+      },
+      "pdf": null
+    },
     {
       "id": "a2992-820-02918-pdf-62b473",
       "title": "A2992 820-02918 pdf",
