@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:34:25Z",
+  "updated": "2026-12-22T20:34:32Z",
   "models": [
+    {
+      "id": "compal-la-b161p-r1-0-schematics-65b633",
+      "title": "compal_la-b161p_r1.0_schematics",
+      "description": "",
+      "added": "2026-12-22T20:34:29Z",
+      "updated": "2026-12-22T20:34:29Z",
+      "release_id": 493496283,
+      "tag": "m-compal-la-b161p-r1-0-schematics-65b633",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-b161p_r1.0_schematics.pdf",
+        "original_name": "compal_la-b161p_r1.0_schematics.pdf",
+        "size": 1087488,
+        "sha256": "81915102a36b31bfdbf958ad04e188bebc671eee040228291990e33c0fc1355a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b161p-r1-0-schematics-65b633/compal_la-b161p_r1.0_schematics.pdf",
+        "asset_id": 923800744
+      }
+    },
     {
       "id": "compal-la-b161p-3271c2",
       "title": "compal_la-b161p",
