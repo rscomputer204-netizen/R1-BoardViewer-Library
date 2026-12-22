@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:39:18Z",
+  "updated": "2026-12-22T20:39:27Z",
   "models": [
+    {
+      "id": "orta-sa-1212-1-481bfa",
+      "title": "ORTA_SA_1212-1",
+      "description": "",
+      "added": "2026-12-22T20:39:23Z",
+      "updated": "2026-12-22T20:39:23Z",
+      "release_id": 493502418,
+      "tag": "m-orta-sa-1212-1-481bfa",
+      "board": null,
+      "pdf": {
+        "name": "ORTA_SA_1212-1.pdf",
+        "original_name": "ORTA_SA_1212-1.pdf",
+        "size": 1217806,
+        "sha256": "dad8f92c96164f5948f1af45754c628375c9c29cfa6bf46aa123cc4a65de6502",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-orta-sa-1212-1-481bfa/ORTA_SA_1212-1.pdf",
+        "asset_id": 923823303
+      }
+    },
     {
       "id": "npn-mpsa18-45v-100ma-0-625w-hfe400-to-92-c8d06d",
       "title": "NPN_MPSA18_45V_100mA_0.625W_Hfe400_TO-92",
