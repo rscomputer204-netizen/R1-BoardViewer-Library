@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:05:11Z",
+  "updated": "2026-12-22T21:05:20Z",
   "models": [
+    {
+      "id": "apple-macbook-air-13-a1466-j113-051-0038-147bdc",
+      "title": "Apple MacBook Air 13 A1466 J113 051-00385 820-00165 (10-03-2014) schematic",
+      "description": "",
+      "added": "2026-12-22T21:05:15Z",
+      "updated": "2026-12-22T21:05:15Z",
+      "release_id": 493534997,
+      "tag": "m-apple-macbook-air-13-a1466-j113-051-0038-147bdc",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Air_13_A1466_J113_051-00385_820-00165_10-03-2014_schematic.pdf",
+        "original_name": "Apple MacBook Air 13 A1466 J113 051-00385 820-00165 (10-03-2014) schematic.pdf",
+        "size": 1322303,
+        "sha256": "06eaea3a3ae6ce9fa8343322234912fb573539ca91c3771cf4dd0eb97b114af7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-13-a1466-j113-051-0038-147bdc/Apple_MacBook_Air_13_A1466_J113_051-00385_820-00165_10-03-2014_schematic.pdf",
+        "asset_id": 923936083
+      }
+    },
     {
       "id": "apple-macbook-air-11inch-a1465-820-00164-aa97e9",
       "title": "Apple Macbook Air 11inch A1465 820-00164 051-00384",
