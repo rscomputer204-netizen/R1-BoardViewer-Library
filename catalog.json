@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:18:57Z",
+  "updated": "2026-12-22T16:19:05Z",
   "models": [
+    {
+      "id": "ms652711a-48a134",
+      "title": "ms652711a",
+      "description": "",
+      "added": "2026-12-22T16:19:01Z",
+      "updated": "2026-12-22T16:19:01Z",
+      "release_id": 493152681,
+      "tag": "m-ms652711a-48a134",
+      "board": null,
+      "pdf": {
+        "name": "ms652711a.pdf",
+        "original_name": "ms652711a.PDF",
+        "size": 575638,
+        "sha256": "0189ced04adb101966d0a0633140888b714ea53ee0e9e2ffd175e9e54cbdcbe6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms652711a-48a134/ms652711a.pdf",
+        "asset_id": 922615723
+      }
+    },
     {
       "id": "ms652700b-c9f4f6",
       "title": "ms652700b",
