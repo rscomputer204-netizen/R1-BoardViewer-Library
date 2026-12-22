@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:28:14Z",
+  "updated": "2026-12-22T16:28:22Z",
   "models": [
+    {
+      "id": "msi-ms-1656-ms-16561-calpella-rev-0a-msi-816917",
+      "title": "MSI MS-1656 MS-16561 CALPELLA REV 0A MSI GX640",
+      "description": "",
+      "added": "2026-12-22T16:28:18Z",
+      "updated": "2026-12-22T16:28:18Z",
+      "release_id": 493165988,
+      "tag": "m-msi-ms-1656-ms-16561-calpella-rev-0a-msi-816917",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-1656_MS-16561_CALPELLA_REV_0A_MSI_GX640.pdf",
+        "original_name": "MSI MS-1656 MS-16561 CALPELLA REV 0A MSI GX640.pdf",
+        "size": 2388977,
+        "sha256": "51c4b8e43dc7aa9822e02f0a9031698011f20888a2296909174e229ce400f4c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-1656-ms-16561-calpella-rev-0a-msi-816917/MSI_MS-1656_MS-16561_CALPELLA_REV_0A_MSI_GX640.pdf",
+        "asset_id": 922659765
+      }
+    },
     {
       "id": "msi-ms-1636-rev-1-1-ex600-c92ec8",
       "title": "MSI MS-1636-REV.-1.1-EX600",
