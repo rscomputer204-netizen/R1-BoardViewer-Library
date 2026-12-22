@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:23:42Z",
+  "updated": "2026-12-22T16:23:50Z",
   "models": [
+    {
+      "id": "msi-h61m-s26-v6-msi-ms-7774-v30-h61m-h61-1b362f",
+      "title": "MSI H61M-S26 v6 MSI MS-7774 V30 H61M H61GV80 REV 1.0",
+      "description": "",
+      "added": "2026-12-22T16:23:46Z",
+      "updated": "2026-12-22T16:23:46Z",
+      "release_id": 493159419,
+      "tag": "m-msi-h61m-s26-v6-msi-ms-7774-v30-h61m-h61-1b362f",
+      "board": null,
+      "pdf": {
+        "name": "MSI_H61M-S26_v6_MSI_MS-7774_V30_H61M_H61GV80_REV_1.0.pdf",
+        "original_name": "MSI H61M-S26 v6 MSI MS-7774 V30 H61M H61GV80 REV 1.0.pdf",
+        "size": 1526715,
+        "sha256": "835bbdd90096809a40b8145506c760c0f13fa8d73d7fe3f66dd59f3b21dcf976",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-h61m-s26-v6-msi-ms-7774-v30-h61m-h61-1b362f/MSI_H61M-S26_v6_MSI_MS-7774_V30_H61M_H61GV80_REV_1.0.pdf",
+        "asset_id": 922638219
+      }
+    },
     {
       "id": "msi-h61m-s26-v6-msi-ms-7774-h61m-s26-h61-636c29",
       "title": "MSI H61M-S26 v6 MSI MS-7774 H61M-S26 H61GV22D REV 1.0",
