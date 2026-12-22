@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:26:58Z",
+  "updated": "2026-12-22T20:27:10Z",
   "models": [
+    {
+      "id": "acer-swift-sf314-55g-mi4fa-pdf-36e185",
+      "title": "Acer Swift SF314-55G Mi4FA_PDF",
+      "description": "",
+      "added": "2026-12-22T20:27:04Z",
+      "updated": "2026-12-22T20:27:04Z",
+      "release_id": 493486537,
+      "tag": "m-acer-swift-sf314-55g-mi4fa-pdf-36e185",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Swift_SF314-55G_Mi4FA_PDF.pdf",
+        "original_name": "Acer Swift SF314-55G Mi4FA_PDF.pdf",
+        "size": 5140531,
+        "sha256": "cd6728b67c73ace2685402cdaf3381041c1ccc2bb5434e8b1cacc165b140a184",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-sf314-55g-mi4fa-pdf-36e185/Acer_Swift_SF314-55G_Mi4FA_PDF.pdf",
+        "asset_id": 923767539
+      }
+    },
     {
       "id": "acer-swift-3-sf315-52-sf315-52g-pegatron-b3cb61",
       "title": "Acer Swift 3 SF315-52 SF315-52G Pegatron ER5EA r2.1",
