@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:20Z",
+  "updated": "2026-12-22T20:54:29Z",
   "models": [
+    {
+      "id": "magellan-ba-z8ad-db-power-b-0169e1",
+      "title": "Magellan_BA-Z8AD-DB-Power-B",
+      "description": "",
+      "added": "2026-12-22T20:54:25Z",
+      "updated": "2026-12-22T20:54:25Z",
+      "release_id": 493521175,
+      "tag": "m-magellan-ba-z8ad-db-power-b-0169e1",
+      "board": null,
+      "pdf": {
+        "name": "Magellan_BA-Z8AD-DB-Power-B.pdf",
+        "original_name": "Magellan_BA-Z8AD-DB-Power-B.pdf",
+        "size": 31719,
+        "sha256": "c8c62211cc90a35ff25d6c8295aeab7d80c22124c07c977cd07b259e4e363310",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-magellan-ba-z8ad-db-power-b-0169e1/Magellan_BA-Z8AD-DB-Power-B.pdf",
+        "asset_id": 923891794
+      }
+    },
     {
       "id": "magellan-ba-z8ad-db-battery-b-399ff3",
       "title": "Magellan_BA-Z8AD-DB-Battery-B",
