@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:17Z",
+  "updated": "2026-12-22T21:16:24Z",
   "models": [
+    {
+      "id": "m87-led-driver-board-051-7482-aba1dd",
+      "title": "M87 LED DRIVER BOARD - 051-7482",
+      "description": "",
+      "added": "2026-12-22T21:16:21Z",
+      "updated": "2026-12-22T21:16:21Z",
+      "release_id": 493548964,
+      "tag": "m-m87-led-driver-board-051-7482-aba1dd",
+      "board": null,
+      "pdf": {
+        "name": "M87_LED_DRIVER_BOARD_-_051-7482.pdf",
+        "original_name": "M87 LED DRIVER BOARD - 051-7482.pdf",
+        "size": 31482,
+        "sha256": "61b27fdb98ab8dc5ad0ca5de8ccffba5f041f8c85d67881902a989d0ce461f16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m87-led-driver-board-051-7482-aba1dd/M87_LED_DRIVER_BOARD_-_051-7482.pdf",
+        "asset_id": 923982633
+      }
+    },
     {
       "id": "m87-ir-board-051-7494-22f069",
       "title": "M87 IR BOARD - 051-7494",
