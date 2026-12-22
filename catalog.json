@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:11:55Z",
+  "updated": "2026-12-22T21:12:04Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-retina-15-a1398-820-00-9f90d4",
+      "title": "Apple MacBook Pro Retina 15â³ A1398 820-00138 051-00330 (08-06-2014) schematic",
+      "description": "",
+      "added": "2026-12-22T21:11:59Z",
+      "updated": "2026-12-22T21:11:59Z",
+      "release_id": 493543438,
+      "tag": "m-apple-macbook-pro-retina-15-a1398-820-00-9f90d4",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_Retina_15_A1398_820-00138_051-00330_08-06-2014_schematic.pdf",
+        "original_name": "Apple MacBook Pro Retina 15â³ A1398 820-00138 051-00330 (08-06-2014) schematic.pdf",
+        "size": 1573937,
+        "sha256": "c6b1388f97aac8affd14e9439706284c20a5809172a330dfa53e46ba89f5f8f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-retina-15-a1398-820-00-9f90d4/Apple_MacBook_Pro_Retina_15_A1398_820-00138_051-00330_08-06-2014_schematic.pdf",
+        "asset_id": 923963671
+      }
+    },
     {
       "id": "apple-macbook-pro-retina-13-a1502-x304-m-218ffe",
       "title": "Apple MacBook Pro Retina 13' A1502 X304 MLB 051-1573 820-4924 (12-19-2014) schematic",
