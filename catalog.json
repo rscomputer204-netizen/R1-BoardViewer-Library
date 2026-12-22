@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:34Z",
+  "updated": "2026-12-22T16:22:41Z",
   "models": [
+    {
+      "id": "msi-ex310-ms-13331-mvt-24d5b1",
+      "title": "MSI EX310 MS-13331 MVT",
+      "description": "",
+      "added": "2026-12-22T16:22:38Z",
+      "updated": "2026-12-22T16:22:38Z",
+      "release_id": 493157749,
+      "tag": "m-msi-ex310-ms-13331-mvt-24d5b1",
+      "board": null,
+      "pdf": {
+        "name": "MSI_EX310_MS-13331_MVT.pdf",
+        "original_name": "MSI EX310 MS-13331 MVT.pdf",
+        "size": 861750,
+        "sha256": "396ee6251b13b66db16c6c4cd5cd0e50cbcad604204ca267e8cacac894741602",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ex310-ms-13331-mvt-24d5b1/MSI_EX310_MS-13331_MVT.pdf",
+        "asset_id": 922632882
+      }
+    },
     {
       "id": "msi-b85m-pro-vd-ms-7a01-rev-1-1-5d3142",
       "title": "MSI B85M PRO-VD (MS-7A01) REV 1.1",
