@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:04:05Z",
+  "updated": "2026-12-22T21:04:13Z",
   "models": [
+    {
+      "id": "apple-macbook-a1181-13-k36-051-7455-820-774678",
+      "title": "Apple Macbook A1181 13 K36 051-7455 820-2279 Rev01 (7-10-2007) Schematic",
+      "description": "",
+      "added": "2026-12-22T21:04:09Z",
+      "updated": "2026-12-22T21:04:09Z",
+      "release_id": 493533556,
+      "tag": "m-apple-macbook-a1181-13-k36-051-7455-820-774678",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_A1181_13_K36_051-7455_820-2279_Rev01_7-10-2007_Schematic.pdf",
+        "original_name": "Apple Macbook A1181 13 K36 051-7455 820-2279 Rev01 (7-10-2007) Schematic.pdf",
+        "size": 1153490,
+        "sha256": "cca6c46f7a4358de8804af480a4f9590e9bc53b9d7cff434968a6be7a7ac28b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-a1181-13-k36-051-7455-820-774678/Apple_Macbook_A1181_13_K36_051-7455_820-2279_Rev01_7-10-2007_Schematic.pdf",
+        "asset_id": 923931729
+      }
+    },
     {
       "id": "apple-macbook-12-retina-a1534-j92-emc-27-10e597",
       "title": "Apple MacBook 12'' Retina A1534 J92 EMC 2746 820-00045A (11-21-2014) schematic",
