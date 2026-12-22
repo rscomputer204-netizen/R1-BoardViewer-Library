@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:20:36Z",
+  "updated": "2026-12-22T16:20:43Z",
   "models": [
+    {
+      "id": "ms674610a-024953",
+      "title": "ms674610a",
+      "description": "",
+      "added": "2026-12-22T16:20:40Z",
+      "updated": "2026-12-22T16:20:40Z",
+      "release_id": 493154930,
+      "tag": "m-ms674610a-024953",
+      "board": null,
+      "pdf": {
+        "name": "ms674610a.pdf",
+        "original_name": "ms674610a.pdf",
+        "size": 540812,
+        "sha256": "4d5575bdfaf7c10393332a0f3f52076b1c9591d37a9b7506982941d71bfda4f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms674610a-024953/ms674610a.pdf",
+        "asset_id": 922623806
+      }
+    },
     {
       "id": "ms672310c-ff650f",
       "title": "ms672310c",
