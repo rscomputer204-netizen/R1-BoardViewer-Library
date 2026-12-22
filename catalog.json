@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:46:25Z",
+  "updated": "2026-12-22T15:46:34Z",
   "models": [
+    {
+      "id": "ms-7186n1-0a-0303-f91f74",
+      "title": "ms-7186n1-0a 0303",
+      "description": "",
+      "added": "2026-12-22T15:46:30Z",
+      "updated": "2026-12-22T15:46:30Z",
+      "release_id": 493103597,
+      "tag": "m-ms-7186n1-0a-0303-f91f74",
+      "board": null,
+      "pdf": {
+        "name": "ms-7186n1-0a_0303.pdf",
+        "original_name": "ms-7186n1-0a 0303.pdf",
+        "size": 856024,
+        "sha256": "b5e04f95fad7be0c4297026c87085b9edb60f53f20e661f6b2c327ecfa0a4a7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7186n1-0a-0303-f91f74/ms-7186n1-0a_0303.pdf",
+        "asset_id": 922458031
+      }
+    },
     {
       "id": "ms7177-21-0711-40457a",
       "title": "MS7177-21-0711",
