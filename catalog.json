@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:00:48Z",
+  "updated": "2026-12-22T16:00:56Z",
   "models": [
+    {
+      "id": "ms7276-10-bw-82566dc-0731-7ffcca",
+      "title": "ms7276-10-bw-82566DC(0731)",
+      "description": "",
+      "added": "2026-12-22T16:00:52Z",
+      "updated": "2026-12-22T16:00:52Z",
+      "release_id": 493125546,
+      "tag": "m-ms7276-10-bw-82566dc-0731-7ffcca",
+      "board": null,
+      "pdf": {
+        "name": "ms7276-10-bw-82566DC_0731.pdf",
+        "original_name": "ms7276-10-bw-82566DC(0731).pdf",
+        "size": 1174397,
+        "sha256": "02e1634884b68b5a638c92f22f0da740b694a51e2020232e036b1ae8cc702ccf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7276-10-bw-82566dc-0731-7ffcca/ms7276-10-bw-82566DC_0731.pdf",
+        "asset_id": 922525795
+      }
+    },
     {
       "id": "ms7276-1-5-90c3b3",
       "title": "ms7276-1.5",
