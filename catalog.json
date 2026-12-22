@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:18:18Z",
+  "updated": "2026-12-22T16:18:25Z",
   "models": [
+    {
+      "id": "ms651310a-581d1c",
+      "title": "MS651310A",
+      "description": "",
+      "added": "2026-12-22T16:18:22Z",
+      "updated": "2026-12-22T16:18:22Z",
+      "release_id": 493151709,
+      "tag": "m-ms651310a-581d1c",
+      "board": null,
+      "pdf": {
+        "name": "MS651310A.pdf",
+        "original_name": "MS651310A.pdf",
+        "size": 573743,
+        "sha256": "b75fa25ceea00a75d0cc22cee2374b3f9056ea2feae90f458d848995fed601ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms651310a-581d1c/MS651310A.pdf",
+        "asset_id": 922612467
+      }
+    },
     {
       "id": "ms-65290a-34a49c",
       "title": "ms-65290a",
