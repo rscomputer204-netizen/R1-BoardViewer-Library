@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:32:38Z",
+  "updated": "2026-12-22T20:32:47Z",
   "models": [
+    {
+      "id": "aspire-v3-531-571-compal-la-7912p-rev-03-66f4f6",
+      "title": "Aspire-v3-531(571)-(compal la-7912p rev.03)",
+      "description": "",
+      "added": "2026-12-22T20:32:43Z",
+      "updated": "2026-12-22T20:32:43Z",
+      "release_id": 493493558,
+      "tag": "m-aspire-v3-531-571-compal-la-7912p-rev-03-66f4f6",
+      "board": null,
+      "pdf": {
+        "name": "Aspire-v3-531_571_-_compal_la-7912p_rev.03.pdf",
+        "original_name": "Aspire-v3-531(571)-(compal la-7912p rev.03).pdf",
+        "size": 1603405,
+        "sha256": "dcf2f2df88561da3c4931e1beeb9f4a6d8393e08688985535f8d815234b441da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-v3-531-571-compal-la-7912p-rev-03-66f4f6/Aspire-v3-531_571_-_compal_la-7912p_rev.03.pdf",
+        "asset_id": 923792977
+      }
+    },
     {
       "id": "aspire-7520-amd-4adfcd",
       "title": "Aspire_7520_-_AMD",
