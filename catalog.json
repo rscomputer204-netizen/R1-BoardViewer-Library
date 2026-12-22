@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:08Z",
+  "updated": "2026-12-22T20:40:17Z",
   "models": [
+    {
+      "id": "quanta-z8v-z8g-da0z8gmb8f0-r1a-198409",
+      "title": "Quanta Z8V Z8G DA0Z8GMB8F0 r1A",
+      "description": "",
+      "added": "2026-12-22T20:40:12Z",
+      "updated": "2026-12-22T20:40:12Z",
+      "release_id": 493503497,
+      "tag": "m-quanta-z8v-z8g-da0z8gmb8f0-r1a-198409",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_Z8V_Z8G_DA0Z8GMB8F0_r1A.pdf",
+        "original_name": "Quanta Z8V Z8G DA0Z8GMB8F0 r1A.pdf",
+        "size": 1714944,
+        "sha256": "3a636ba23cbcdbf22532432bd69fea818c59e39a23f9c981cad902327dbf9f87",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8v-z8g-da0z8gmb8f0-r1a-198409/Quanta_Z8V_Z8G_DA0Z8GMB8F0_r1A.pdf",
+        "asset_id": 923827346
+      }
+    },
     {
       "id": "quanta-z8ia-zaia-daz8iambac0-rev-1a-pdf-999f3f",
       "title": "Quanta Z8IA_ZAIA DAZ8IAMBAC0 rev 1A PDF",
