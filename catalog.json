@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:32:20Z",
+  "updated": "2026-12-22T20:32:28Z",
   "models": [
+    {
+      "id": "aspire-schemetic-5105-be7657",
+      "title": "Aspire Schemetic 5105",
+      "description": "",
+      "added": "2026-12-22T20:32:24Z",
+      "updated": "2026-12-22T20:32:24Z",
+      "release_id": 493493158,
+      "tag": "m-aspire-schemetic-5105-be7657",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_Schemetic_5105.pdf",
+        "original_name": "Aspire Schemetic 5105.pdf",
+        "size": 1189571,
+        "sha256": "9b2ae7c97871fab020cf3d1efd5eda2e0ca9eebdff5d930d90e2d5e657aea93f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-schemetic-5105-be7657/Aspire_Schemetic_5105.pdf",
+        "asset_id": 923791588
+      }
+    },
     {
       "id": "aspire-8530-51432a",
       "title": "Aspire 8530",
