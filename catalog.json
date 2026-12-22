@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:43:04Z",
+  "updated": "2026-12-22T20:43:11Z",
   "models": [
+    {
+      "id": "zqr-b-f17c4e",
+      "title": "ZQR-B",
+      "description": "",
+      "added": "2026-12-22T20:43:08Z",
+      "updated": "2026-12-22T20:43:08Z",
+      "release_id": 493507148,
+      "tag": "m-zqr-b-f17c4e",
+      "board": {
+        "name": "ZQR-B.bdv",
+        "original_name": "ZQR-B.bdv",
+        "size": 589721,
+        "sha256": "6f0e52bd7e4f0b88e2eb6aa9529e0932f018b0e54df47925e6870ef62cd1d810",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zqr-b-f17c4e/ZQR-B.bdv",
+        "asset_id": 923841220
+      },
+      "pdf": null
+    },
     {
       "id": "zq2-d76099",
       "title": "ZQ2",
