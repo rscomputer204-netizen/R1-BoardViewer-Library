@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:47Z",
+  "updated": "2026-12-22T20:42:56Z",
   "models": [
+    {
+      "id": "zq0-usb-bd-rc-b84097",
+      "title": "ZQ0 USB Bd rC",
+      "description": "",
+      "added": "2026-12-22T20:42:52Z",
+      "updated": "2026-12-22T20:42:52Z",
+      "release_id": 493506813,
+      "tag": "m-zq0-usb-bd-rc-b84097",
+      "board": null,
+      "pdf": {
+        "name": "ZQ0_USB_Bd_rC.pdf",
+        "original_name": "ZQ0 USB Bd  rC.pdf",
+        "size": 32296,
+        "sha256": "4bc2ba7ae6ffa38cce9475f4bd7e87df2b45c23f519fd5de899a9afff1a38ec8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zq0-usb-bd-rc-b84097/ZQ0_USB_Bd_rC.pdf",
+        "asset_id": 923840022
+      }
+    },
     {
       "id": "zq0-pwr-bd-rb-2008be",
       "title": "ZQ0 PWR Bd rB",
