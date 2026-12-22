@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:32:01Z",
+  "updated": "2026-12-22T20:32:11Z",
   "models": [
+    {
+      "id": "aspire-7745g-f3a45e",
+      "title": "Aspire 7745G",
+      "description": "",
+      "added": "2026-12-22T20:32:07Z",
+      "updated": "2026-12-22T20:32:07Z",
+      "release_id": 493492807,
+      "tag": "m-aspire-7745g-f3a45e",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_7745G.pdf",
+        "original_name": "Aspire 7745G.pdf",
+        "size": 1043378,
+        "sha256": "84c9bd8acdf062669a72e3f46797bacca2e0ae7594d8b738457546f5eca5f82b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-7745g-f3a45e/Aspire_7745G.pdf",
+        "asset_id": 923790304
+      }
+    },
     {
       "id": "aspire-6935-58f6b7",
       "title": "Aspire 6935",
