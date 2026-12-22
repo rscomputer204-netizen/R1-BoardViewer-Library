@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:36:40Z",
+  "updated": "2026-12-22T20:36:52Z",
   "models": [
+    {
+      "id": "h61h2-am3-reva-pdf-943d7c",
+      "title": "H61H2-AM3 RevA PDF",
+      "description": "",
+      "added": "2026-12-22T20:36:46Z",
+      "updated": "2026-12-22T20:36:46Z",
+      "release_id": 493499094,
+      "tag": "m-h61h2-am3-reva-pdf-943d7c",
+      "board": null,
+      "pdf": {
+        "name": "H61H2-AM3_RevA_PDF.pdf",
+        "original_name": "H61H2-AM3 RevA  PDF .pdf",
+        "size": 2055638,
+        "sha256": "7547c33eb5e0b97e8b40852d8153ad76d93e418a9eb9e973de25934de70d715b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-h61h2-am3-reva-pdf-943d7c/H61H2-AM3_RevA_PDF.pdf",
+        "asset_id": 923811521
+      }
+    },
     {
       "id": "g1-mi4fa-14-163-armani-f4b591",
       "title": "g1-mi4fa.14.163_Armani",
