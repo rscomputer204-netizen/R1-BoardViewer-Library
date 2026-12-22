@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:33:35Z",
+  "updated": "2026-12-22T20:33:44Z",
   "models": [
+    {
+      "id": "compal-la-k701p-rev-1b-boardview-4c2c34",
+      "title": "Compal LA-K701P Rev 1B BoardView",
+      "description": "",
+      "added": "2026-12-22T20:33:40Z",
+      "updated": "2026-12-22T20:33:40Z",
+      "release_id": 493494859,
+      "tag": "m-compal-la-k701p-rev-1b-boardview-4c2c34",
+      "board": {
+        "name": "Compal_LA-K701P_Rev_1B_BoardView.bdv",
+        "original_name": "Compal LA-K701P Rev 1B BoardView.bdv",
+        "size": 781996,
+        "sha256": "4be67b7a3716fd5f24c0b02b673089aaa965b5161820f8d87055e9e4194edb76",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-k701p-rev-1b-boardview-4c2c34/Compal_LA-K701P_Rev_1B_BoardView.bdv",
+        "asset_id": 923797083
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-b162p-r0-3-schematics-c5e6e1",
       "title": "COMPAL LA-B162P R0.3 SCHEMATICS",
