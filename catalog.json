@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:41:28Z",
+  "updated": "2026-12-22T20:41:36Z",
   "models": [
+    {
+      "id": "travelmate-6293-01cd8-inventec-carlisle-19c61d",
+      "title": "travelmate_6293_01cd8_Inventec_Carlisle",
+      "description": "",
+      "added": "2026-12-22T20:41:33Z",
+      "updated": "2026-12-22T20:41:33Z",
+      "release_id": 493505131,
+      "tag": "m-travelmate-6293-01cd8-inventec-carlisle-19c61d",
+      "board": null,
+      "pdf": {
+        "name": "travelmate_6293_01cd8_Inventec_Carlisle.pdf",
+        "original_name": "travelmate_6293_01cd8_Inventec_Carlisle.PDF",
+        "size": 1157396,
+        "sha256": "947485529d3b73007a58dff79513526eb92a11f51cb34da7213c9613048ee445",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-travelmate-6293-01cd8-inventec-carlisle-19c61d/travelmate_6293_01cd8_Inventec_Carlisle.pdf",
+        "asset_id": 923833337
+      }
+    },
     {
       "id": "tm2440-as3640-schematics-garda5-1-0426-58b05b",
       "title": "TM2440_AS3640_Schematics_GARDA5_-1-0426",
