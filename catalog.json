@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:34:16Z",
+  "updated": "2026-12-22T16:34:24Z",
   "models": [
+    {
+      "id": "msi-ms-7388-rev-0a-3c1ce9",
+      "title": "MSI MS-7388 REV 0A",
+      "description": "",
+      "added": "2026-12-22T16:34:21Z",
+      "updated": "2026-12-22T16:34:21Z",
+      "release_id": 493174864,
+      "tag": "m-msi-ms-7388-rev-0a-3c1ce9",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7388_REV_0A.pdf",
+        "original_name": "MSI MS-7388 REV 0A.pdf",
+        "size": 685039,
+        "sha256": "cd88b4666de6283027ee8c7fb206fade0774249fe463f7ed2ffd79a6ff868580",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7388-rev-0a-3c1ce9/MSI_MS-7388_REV_0A.pdf",
+        "asset_id": 922689839
+      }
+    },
     {
       "id": "msi-ms-7364-rev-3-1-4f8a54",
       "title": "MSI MS-7364 REV 3.1",
