@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:46Z",
+  "updated": "2026-12-22T20:54:58Z",
   "models": [
+    {
+      "id": "quanta-zge-r1-a-3145b2",
+      "title": "Quanta ZGE_r1.A",
+      "description": "",
+      "added": "2026-12-22T20:54:52Z",
+      "updated": "2026-12-22T20:54:52Z",
+      "release_id": 493521706,
+      "tag": "m-quanta-zge-r1-a-3145b2",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZGE_r1.A.pdf",
+        "original_name": "Quanta ZGE_r1.A.pdf",
+        "size": 3692652,
+        "sha256": "c141c90f5a97b67c641fd06ae531fa511ed1a118ae932eb1ad5f5f5817ef22dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zge-r1-a-3145b2/Quanta_ZGE_r1.A.pdf",
+        "asset_id": 923893460
+      }
+    },
     {
       "id": "power-board-45c42a",
       "title": "Power_Board",
