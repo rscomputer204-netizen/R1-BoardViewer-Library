@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:33:44Z",
+  "updated": "2026-12-22T20:33:54Z",
   "models": [
+    {
+      "id": "compal-la-l141p-r1b-cfd384",
+      "title": "Compal LA-L141P r1B",
+      "description": "",
+      "added": "2026-12-22T20:33:50Z",
+      "updated": "2026-12-22T20:33:50Z",
+      "release_id": 493495102,
+      "tag": "m-compal-la-l141p-r1b-cfd384",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-L141P_r1B.pdf",
+        "original_name": "Compal LA-L141P r1B.pdf",
+        "size": 2540349,
+        "sha256": "efc871e80bd9347fcdb35c4adc745e265e381e3a42b333fe18c7fffa0c17c28c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-l141p-r1b-cfd384/Compal_LA-L141P_r1B.pdf",
+        "asset_id": 923797806
+      }
+    },
     {
       "id": "compal-la-k701p-rev-1b-boardview-4c2c34",
       "title": "Compal LA-K701P Rev 1B BoardView",
