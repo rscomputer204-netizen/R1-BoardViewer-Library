@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:18:33Z",
+  "updated": "2026-12-22T21:18:43Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-a1370-28c6a1",
+      "title": "scheme-apple-macbook-a1370",
+      "description": "",
+      "added": "2026-12-22T21:18:39Z",
+      "updated": "2026-12-22T21:18:39Z",
+      "release_id": 493551711,
+      "tag": "m-scheme-apple-macbook-a1370-28c6a1",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-a1370.pdf",
+        "original_name": "scheme-apple-macbook-a1370.pdf",
+        "size": 1303195,
+        "sha256": "685c5a44d5cbe82f8f9830c4f72954a99111901a87429cb2a0ae4845f38f2fc2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-a1370-28c6a1/scheme-apple-macbook-a1370.pdf",
+        "asset_id": 923992557
+      }
+    },
     {
       "id": "scheme-apple-macbook-a1342-mcp79-65a3d8",
       "title": "scheme-apple-macbook-a1342-(mcp79)",
