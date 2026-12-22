@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:25Z",
+  "updated": "2026-12-22T16:25:33Z",
   "models": [
+    {
+      "id": "msi-megabook-s260-ms-1012-rev-1-1-021d21",
+      "title": "MSI MEGABOOK-S260-MS-1012-REV.-1.1",
+      "description": "",
+      "added": "2026-12-22T16:25:30Z",
+      "updated": "2026-12-22T16:25:30Z",
+      "release_id": 493161866,
+      "tag": "m-msi-megabook-s260-ms-1012-rev-1-1-021d21",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-S260-MS-1012-REV.-1.1.pdf",
+        "original_name": "MSI MEGABOOK-S260-MS-1012-REV.-1.1.pdf",
+        "size": 611023,
+        "sha256": "c39b7a551c3bafa5fb16af2bbcbf211063b8c13573d38e60e6ff060abb471e04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-s260-ms-1012-rev-1-1-021d21/MSI_MEGABOOK-S260-MS-1012-REV.-1.1.pdf",
+        "asset_id": 922646268
+      }
+    },
     {
       "id": "msi-megabook-s250-ms-1006-rev-11a-e2ca1a",
       "title": "MSI MEGABOOK-S250-MS-1006-REV.-11A",
