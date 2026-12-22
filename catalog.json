@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:46:08Z",
+  "updated": "2026-12-22T15:46:17Z",
   "models": [
+    {
+      "id": "ms7177-20-316971",
+      "title": "ms7177-20",
+      "description": "",
+      "added": "2026-12-22T15:46:13Z",
+      "updated": "2026-12-22T15:46:13Z",
+      "release_id": 493103193,
+      "tag": "m-ms7177-20-316971",
+      "board": null,
+      "pdf": {
+        "name": "ms7177-20.pdf",
+        "original_name": "ms7177-20.pdf",
+        "size": 904963,
+        "sha256": "80735ec32c839db300ee78f46e6e7579685c7a7904b5858d8766554e990d646a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7177-20-316971/ms7177-20.pdf",
+        "asset_id": 922456936
+      }
+    },
     {
       "id": "ms7175-channel-0b-be6a03",
       "title": "ms7175-channel-0B",
