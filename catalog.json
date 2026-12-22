@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:12Z",
+  "updated": "2026-12-22T20:56:21Z",
   "models": [
+    {
+      "id": "usb-board-ebd8b9",
+      "title": "USB Board",
+      "description": "",
+      "added": "2026-12-22T20:56:17Z",
+      "updated": "2026-12-22T20:56:17Z",
+      "release_id": 493523527,
+      "tag": "m-usb-board-ebd8b9",
+      "board": null,
+      "pdf": {
+        "name": "USB_Board.pdf",
+        "original_name": "USB Board.pdf",
+        "size": 127360,
+        "sha256": "abee42eaa68bb3eb683812ecb4e74d63aa7bd33ea64b026b8fd9071ee39c47d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-usb-board-ebd8b9/USB_Board.pdf",
+        "asset_id": 923899671
+      }
+    },
     {
       "id": "upek-fingerprint-tcs4ea-a1e181",
       "title": "uPEK Fingerprint TCS4EA",
