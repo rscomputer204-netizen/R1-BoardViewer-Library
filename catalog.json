@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:57:34Z",
+  "updated": "2026-12-22T20:57:43Z",
   "models": [
+    {
+      "id": "zoro-ba50-sl-zrw-zrwa-usb-rev-b-0720-eaabe0",
+      "title": "Zoro(BA50)_SL (ZRW ZRWA) USB_Rev B 0720",
+      "description": "",
+      "added": "2026-12-22T20:57:39Z",
+      "updated": "2026-12-22T20:57:39Z",
+      "release_id": 493525127,
+      "tag": "m-zoro-ba50-sl-zrw-zrwa-usb-rev-b-0720-eaabe0",
+      "board": null,
+      "pdf": {
+        "name": "Zoro_BA50_SL_ZRW_ZRWA_USB_Rev_B_0720.pdf",
+        "original_name": "Zoro(BA50)_SL (ZRW ZRWA) USB_Rev B 0720.pdf",
+        "size": 105889,
+        "sha256": "04b3579777d12464e679e9b83e8e9938bb6547ccd1a3af04b0bd7e39137c4635",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zoro-ba50-sl-zrw-zrwa-usb-rev-b-0720-eaabe0/Zoro_BA50_SL_ZRW_ZRWA_USB_Rev_B_0720.pdf",
+        "asset_id": 923904945
+      }
+    },
     {
       "id": "zoro-ba50-sl-zrw-zrwa-skl-c-test-0720-f73292",
       "title": "Zoro(BA50)_SL (ZRW ZRWA) SKL_ C TEST 0720",
