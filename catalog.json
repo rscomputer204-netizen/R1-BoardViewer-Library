@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:44:18Z",
+  "updated": "2026-12-22T15:44:25Z",
   "models": [
+    {
+      "id": "ms7172-0a-0304-0d5410",
+      "title": "MS7172-0a-0304",
+      "description": "",
+      "added": "2026-12-22T15:44:22Z",
+      "updated": "2026-12-22T15:44:22Z",
+      "release_id": 493100442,
+      "tag": "m-ms7172-0a-0304-0d5410",
+      "board": null,
+      "pdf": {
+        "name": "MS7172-0a-0304.pdf",
+        "original_name": "MS7172-0a-0304.pdf",
+        "size": 777921,
+        "sha256": "aeb68b8bde4bac010362e0ea7ac9f008118a07d8657e207d8e44e292bd107959",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7172-0a-0304-0d5410/MS7172-0a-0304.pdf",
+        "asset_id": 922449293
+      }
+    },
     {
       "id": "ms7171-a20-0325-8a81ef",
       "title": "ms7171-a20-0325",
