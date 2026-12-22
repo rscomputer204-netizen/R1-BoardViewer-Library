@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:34:51Z",
+  "updated": "2026-12-22T16:35:00Z",
   "models": [
+    {
+      "id": "msi-ms-7529-v-1-6-6f479c",
+      "title": "MSI MS-7529 V 1.6",
+      "description": "",
+      "added": "2026-12-22T16:34:56Z",
+      "updated": "2026-12-22T16:34:56Z",
+      "release_id": 493175737,
+      "tag": "m-msi-ms-7529-v-1-6-6f479c",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7529_V_1.6.pdf",
+        "original_name": "MSI MS-7529 V 1.6.pdf",
+        "size": 1154185,
+        "sha256": "bb46d2c79860642f8798c89c97621e9e9056334846addd65f9050c8a84da9f26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7529-v-1-6-6f479c/MSI_MS-7529_V_1.6.pdf",
+        "asset_id": 922692652
+      }
+    },
     {
       "id": "msi-ms-7519-rev-2-0-653028",
       "title": "MSI MS-7519 REV. 2.0",
