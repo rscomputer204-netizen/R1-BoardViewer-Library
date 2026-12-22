@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:26Z",
+  "updated": "2026-12-22T16:22:34Z",
   "models": [
+    {
+      "id": "msi-b85m-pro-vd-ms-7a01-rev-1-1-5d3142",
+      "title": "MSI B85M PRO-VD (MS-7A01) REV 1.1",
+      "description": "",
+      "added": "2026-12-22T16:22:30Z",
+      "updated": "2026-12-22T16:22:30Z",
+      "release_id": 493157575,
+      "tag": "m-msi-b85m-pro-vd-ms-7a01-rev-1-1-5d3142",
+      "board": null,
+      "pdf": {
+        "name": "MSI_B85M_PRO-VD_MS-7A01_REV_1.1.pdf",
+        "original_name": "MSI B85M PRO-VD (MS-7A01) REV 1.1.pdf",
+        "size": 892099,
+        "sha256": "2119b286c0137dbb58f3e5046c6608132da1280cc958598ff7a7f6a857d6199e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-b85m-pro-vd-ms-7a01-rev-1-1-5d3142/MSI_B85M_PRO-VD_MS-7A01_REV_1.1.pdf",
+        "asset_id": 922632336
+      }
+    },
     {
       "id": "msi-ae2400-ms-ae111-rev-3-2-6741b3",
       "title": "MSI AE2400 MS-AE111 REV 3.2",
