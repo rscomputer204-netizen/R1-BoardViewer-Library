@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:08:44Z",
+  "updated": "2026-12-22T16:08:52Z",
   "models": [
+    {
+      "id": "ms7358v1-1-9843d3",
+      "title": "ms7358v1.1",
+      "description": "",
+      "added": "2026-12-22T16:08:48Z",
+      "updated": "2026-12-22T16:08:48Z",
+      "release_id": 493137655,
+      "tag": "m-ms7358v1-1-9843d3",
+      "board": null,
+      "pdf": {
+        "name": "ms7358v1.1.pdf",
+        "original_name": "ms7358v1.1.pdf",
+        "size": 1152658,
+        "sha256": "f438ad228385830c12cacc69ee7aecfb2bb522e1ce4838d3eb87a1e0788de225",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7358v1-1-9843d3/ms7358v1.1.pdf",
+        "asset_id": 922566053
+      }
+    },
     {
       "id": "ms7358v0a-vpro-0208-f575df",
       "title": "ms7358v0a_vpro_0208",
