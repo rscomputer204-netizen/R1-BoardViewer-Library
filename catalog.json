@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:52:09Z",
+  "updated": "2026-12-22T20:52:19Z",
   "models": [
+    {
+      "id": "compal-la-l201p-la-l202p-boardview-bdv-2d9f82",
+      "title": "COMPAL LA-L201P & LA-L202P BOARDVIEW(.BDV)",
+      "description": "",
+      "added": "2026-12-22T20:52:15Z",
+      "updated": "2026-12-22T20:52:15Z",
+      "release_id": 493518650,
+      "tag": "m-compal-la-l201p-la-l202p-boardview-bdv-2d9f82",
+      "board": {
+        "name": "COMPAL_LA-L201P_LA-L202P_BOARDVIEW_.BDV.bdv",
+        "original_name": "COMPAL LA-L201P & LA-L202P BOARDVIEW(.BDV) .bdv",
+        "size": 809348,
+        "sha256": "31156eadcfbc511d74b84008dcb52a3d53db014b7f7b26012c0046266bdcbb93",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-l201p-la-l202p-boardview-bdv-2d9f82/COMPAL_LA-L201P_LA-L202P_BOARDVIEW_.BDV.bdv",
+        "asset_id": 923882178
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-a792p-r0-2-schematics-43497c",
       "title": "compal la-a792p r0.2 schematics",
