@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:16Z",
+  "updated": "2026-12-22T20:42:24Z",
   "models": [
+    {
+      "id": "z8e-bottom-9e49a0",
+      "title": "Z8E BOTTOM",
+      "description": "",
+      "added": "2026-12-22T20:42:21Z",
+      "updated": "2026-12-22T20:42:21Z",
+      "release_id": 493506159,
+      "tag": "m-z8e-bottom-9e49a0",
+      "board": null,
+      "pdf": {
+        "name": "Z8E_BOTTOM.pdf",
+        "original_name": "Z8E BOTTOM.pdf",
+        "size": 412339,
+        "sha256": "d18e4bc6d4b7750868e5b6d1b1a07d115772375597f9e46b75cad99e6cdde7b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z8e-bottom-9e49a0/Z8E_BOTTOM.pdf",
+        "asset_id": 923837379
+      }
+    },
     {
       "id": "z5wah-la-b161p-rev-0-3-39dd55",
       "title": "Z5WAH LA-B161P (REV 0.3)",
