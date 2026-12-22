@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:48:00Z",
+  "updated": "2026-12-22T15:48:07Z",
   "models": [
+    {
+      "id": "ms-7195l2-210-1211-1451-534720",
+      "title": "MS-7195L2_210-1211-1451",
+      "description": "",
+      "added": "2026-12-22T15:48:04Z",
+      "updated": "2026-12-22T15:48:04Z",
+      "release_id": 493105837,
+      "tag": "m-ms-7195l2-210-1211-1451-534720",
+      "board": null,
+      "pdf": {
+        "name": "MS-7195L2_210-1211-1451.pdf",
+        "original_name": "MS-7195L2_210-1211-1451.pdf",
+        "size": 848953,
+        "sha256": "23e7f42dd1306e643737cfcb9ff5ad9d0801ac2434728739a25489b9013f4ad8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7195l2-210-1211-1451-534720/MS-7195L2_210-1211-1451.pdf",
+        "asset_id": 922464887
+      }
+    },
     {
       "id": "ms-7195l2-200-7ee512",
       "title": "MS-7195L2_200",
