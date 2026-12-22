@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:01Z",
+  "updated": "2026-12-22T21:16:09Z",
   "models": [
+    {
+      "id": "m1-dvt-goatee-dvt-051-7007-daae01",
+      "title": "M1_DVT_GOATEE DVT - 051-7007",
+      "description": "",
+      "added": "2026-12-22T21:16:05Z",
+      "updated": "2026-12-22T21:16:05Z",
+      "release_id": 493548654,
+      "tag": "m-m1-dvt-goatee-dvt-051-7007-daae01",
+      "board": null,
+      "pdf": {
+        "name": "M1_DVT_GOATEE_DVT_-_051-7007.pdf",
+        "original_name": "M1_DVT_GOATEE DVT - 051-7007.pdf",
+        "size": 12728,
+        "sha256": "7bc0f67bf7163b33f8d0cba4497ee506a31f0e1eabea39eff3193630d7ec0a32",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m1-dvt-goatee-dvt-051-7007-daae01/M1_DVT_GOATEE_DVT_-_051-7007.pdf",
+        "asset_id": 923981594
+      }
+    },
     {
       "id": "m1-dvt-audio-left-io-board-051-6951-8fcf95",
       "title": "M1_DVT AUDIO LEFT IO BOARD - 051-6951",
