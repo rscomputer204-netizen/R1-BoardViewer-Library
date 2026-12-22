@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:07:27Z",
+  "updated": "2026-12-22T16:07:35Z",
   "models": [
+    {
+      "id": "ms7353-21-46f7fd",
+      "title": "MS7353_21",
+      "description": "",
+      "added": "2026-12-22T16:07:31Z",
+      "updated": "2026-12-22T16:07:31Z",
+      "release_id": 493135698,
+      "tag": "m-ms7353-21-46f7fd",
+      "board": null,
+      "pdf": {
+        "name": "MS7353_21.pdf",
+        "original_name": "MS7353_21.pdf",
+        "size": 1498736,
+        "sha256": "60a99b03e8e12b672fc28e563cfa2d2853831fc112ec6407b2b4ba26931152f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7353-21-46f7fd/MS7353_21.pdf",
+        "asset_id": 922559860
+      }
+    },
     {
       "id": "ms7353-20-8159ed",
       "title": "MS7353_20",
