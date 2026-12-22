@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:03:47Z",
+  "updated": "2026-12-22T21:03:55Z",
   "models": [
+    {
+      "id": "apple-j41-820-3435-b-19bbde",
+      "title": "Apple J41 820-3435-b",
+      "description": "",
+      "added": "2026-12-22T21:03:51Z",
+      "updated": "2026-12-22T21:03:51Z",
+      "release_id": 493533210,
+      "tag": "m-apple-j41-820-3435-b-19bbde",
+      "board": null,
+      "pdf": {
+        "name": "Apple_J41_820-3435-b.pdf",
+        "original_name": "Apple J41 820-3435-b.pdf",
+        "size": 1226976,
+        "sha256": "e694caaac960009333357533d1bd89e4488310b9aada767ebaae0b9a42cfe2a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-j41-820-3435-b-19bbde/Apple_J41_820-3435-b.pdf",
+        "asset_id": 923930515
+      }
+    },
     {
       "id": "apple-imac-a1311-k60-820-3126-a-1326d8",
       "title": "APPLE iMac A1311 K60 820-3126-A",
