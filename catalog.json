@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:49:27Z",
+  "updated": "2026-12-22T20:49:36Z",
   "models": [
+    {
+      "id": "acer-v1jb1-la-a041p-rev-1-0-schematic-f5c169",
+      "title": "ACER V1JB1 LA-A041P REV-1.0 Schematic",
+      "description": "",
+      "added": "2026-12-22T20:49:32Z",
+      "updated": "2026-12-22T20:49:32Z",
+      "release_id": 493515429,
+      "tag": "m-acer-v1jb1-la-a041p-rev-1-0-schematic-f5c169",
+      "board": null,
+      "pdf": {
+        "name": "ACER_V1JB1_LA-A041P_REV-1.0_Schematic.pdf",
+        "original_name": "ACER V1JB1 LA-A041P REV-1.0 Schematic.pdf",
+        "size": 1135921,
+        "sha256": "c3c3d42b1466fe96165532823b37e9be4bbd5cae21630408a1b7a96491f2a5bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-v1jb1-la-a041p-rev-1-0-schematic-f5c169/ACER_V1JB1_LA-A041P_REV-1.0_Schematic.pdf",
+        "asset_id": 923870116
+      }
+    },
     {
       "id": "acer-spin-5-sp513-55n-milgauss-tl-203022-b6c622",
       "title": "Acer Spin 5 SP513-55N Milgauss-TL 203022-1 BoardView File",
