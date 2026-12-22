@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:48:45Z",
+  "updated": "2026-12-22T20:48:56Z",
   "models": [
+    {
+      "id": "acer-aspire-e-14-k4000-55zj-a4was-la-c61-9aed2c",
+      "title": "Acer Aspire E 14 K4000-55ZJ A4WAS LA-C611P REV1.0",
+      "description": "",
+      "added": "2026-12-22T20:48:50Z",
+      "updated": "2026-12-22T20:48:50Z",
+      "release_id": 493514577,
+      "tag": "m-acer-aspire-e-14-k4000-55zj-a4was-la-c61-9aed2c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E_14_K4000-55ZJ_A4WAS_LA-C611P_REV1.0.pdf",
+        "original_name": "Acer Aspire E 14 K4000-55ZJ  A4WAS LA-C611P REV1.0.pdf",
+        "size": 2086158,
+        "sha256": "933aff44317c9c5844e9cef48523328509698c73b0092145c4e4a0e5205bb633",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e-14-k4000-55zj-a4was-la-c61-9aed2c/Acer_Aspire_E_14_K4000-55ZJ_A4WAS_LA-C611P_REV1.0.pdf",
+        "asset_id": 923867034
+      }
+    },
     {
       "id": "acer-aspire-a515-51g-c5v01-la-e892p-r1a-287e73",
       "title": "Acer Aspire A515-51G C5V01 LA-E892P R1A",
