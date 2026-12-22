@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:05:58Z",
+  "updated": "2026-12-22T16:06:07Z",
   "models": [
+    {
+      "id": "ms-7341-11-0518-5114a1",
+      "title": "ms-7341-11-0518",
+      "description": "",
+      "added": "2026-12-22T16:06:03Z",
+      "updated": "2026-12-22T16:06:03Z",
+      "release_id": 493133550,
+      "tag": "m-ms-7341-11-0518-5114a1",
+      "board": null,
+      "pdf": {
+        "name": "ms-7341-11-0518.pdf",
+        "original_name": "ms-7341-11-0518.pdf",
+        "size": 1085290,
+        "sha256": "990593bded2769db51d410d4a4a6e6ded8f18ad21c89c8f4747d46e790051ec7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7341-11-0518-5114a1/ms-7341-11-0518.pdf",
+        "asset_id": 922552735
+      }
+    },
     {
       "id": "ms-7341-10-0307-64f012",
       "title": "MS-7341-10-0307",
