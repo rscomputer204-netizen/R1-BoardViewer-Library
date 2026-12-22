@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:40:37Z",
+  "updated": "2026-12-22T16:40:46Z",
   "models": [
+    {
+      "id": "msi-ms-7647-rev-0a-5acc3a",
+      "title": "MSI MS-7647 REV 0A",
+      "description": "",
+      "added": "2026-12-22T16:40:43Z",
+      "updated": "2026-12-22T16:40:43Z",
+      "release_id": 493183788,
+      "tag": "m-msi-ms-7647-rev-0a-5acc3a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7647_REV_0A.pdf",
+        "original_name": "MSI MS-7647 REV 0A.pdf",
+        "size": 1064704,
+        "sha256": "193f6f9e1dbad20dd5558bab16bd7cfa587388d1b9ca8675089bdea3ae07c594",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7647-rev-0a-5acc3a/MSI_MS-7647_REV_0A.pdf",
+        "asset_id": 922719746
+      }
+    },
     {
       "id": "msi-ms-7641-rev-4-0-5e3ebc",
       "title": "MSI MS-7641 REV. 4.0",
