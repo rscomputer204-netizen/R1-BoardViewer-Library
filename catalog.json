@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:15:46Z",
+  "updated": "2026-12-22T21:15:53Z",
   "models": [
+    {
+      "id": "m1-sideburn-051-6990-889b4a",
+      "title": "M1 SIDEBURN - 051-6990",
+      "description": "",
+      "added": "2026-12-22T21:15:50Z",
+      "updated": "2026-12-22T21:15:50Z",
+      "release_id": 493548363,
+      "tag": "m-m1-sideburn-051-6990-889b4a",
+      "board": null,
+      "pdf": {
+        "name": "M1_SIDEBURN_-_051-6990.pdf",
+        "original_name": "M1 SIDEBURN - 051-6990.PDF",
+        "size": 9454,
+        "sha256": "25c2a4f72f5b2cd8b86c4e7a1184cf095dd99773680da83f7b0485552e561cfe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m1-sideburn-051-6990-889b4a/M1_SIDEBURN_-_051-6990.pdf",
+        "asset_id": 923980563
+      }
+    },
     {
       "id": "m1-lio-audio-051-6951-rev-c-627797",
       "title": "M1 LIO_AUDIO - 051-6951 - REV C",
