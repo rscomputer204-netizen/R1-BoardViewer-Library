@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:23:06Z",
+  "updated": "2026-12-22T16:23:14Z",
   "models": [
+    {
+      "id": "msi-g41m-p23-ms-7592-ver-0a-21bb94",
+      "title": "MSI G41M-P23 MS-7592 Ver 0a",
+      "description": "",
+      "added": "2026-12-22T16:23:11Z",
+      "updated": "2026-12-22T16:23:11Z",
+      "release_id": 493158552,
+      "tag": "m-msi-g41m-p23-ms-7592-ver-0a-21bb94",
+      "board": null,
+      "pdf": {
+        "name": "MSI_G41M-P23_MS-7592_Ver_0a.pdf",
+        "original_name": "MSI G41M-P23 MS-7592 Ver 0a.pdf",
+        "size": 1090938,
+        "sha256": "9131688e7dfb268b9d07ba2dbc7922dc7429340d822601096456ad022cab34e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-g41m-p23-ms-7592-ver-0a-21bb94/MSI_G41M-P23_MS-7592_Ver_0a.pdf",
+        "asset_id": 922635540
+      }
+    },
     {
       "id": "msi-g41m-p23-ms-7592-rev-2-0-716a44",
       "title": "MSI G41M-P23 MS-7592 Rev 2.0",
