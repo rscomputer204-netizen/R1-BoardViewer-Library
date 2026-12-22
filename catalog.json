@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:30:44Z",
+  "updated": "2026-12-22T20:30:53Z",
   "models": [
+    {
+      "id": "aspire-1710-5cecc1",
+      "title": "Aspire 1710",
+      "description": "",
+      "added": "2026-12-22T20:30:49Z",
+      "updated": "2026-12-22T20:30:49Z",
+      "release_id": 493491209,
+      "tag": "m-aspire-1710-5cecc1",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_1710.pdf",
+        "original_name": "Aspire 1710.pdf",
+        "size": 711912,
+        "sha256": "5754d571ea4c9021e34cd9c1654dcdade59f1a00b81e8080d0f1b86044593a83",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-1710-5cecc1/Aspire_1710.pdf",
+        "asset_id": 923784276
+      }
+    },
     {
       "id": "aspire-3-a314-z8e-da0z8emb8c0-pdf-31b155",
       "title": "ASPIRE 3 A314 Z8E DA0Z8EMB8C0 PDF",
