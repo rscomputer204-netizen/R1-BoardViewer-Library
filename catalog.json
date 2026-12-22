@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:06:38Z",
+  "updated": "2026-12-22T16:06:46Z",
   "models": [
+    {
+      "id": "ms-7348-0a-final-efd10b",
+      "title": "MS-7348-0A-FINAL",
+      "description": "",
+      "added": "2026-12-22T16:06:43Z",
+      "updated": "2026-12-22T16:06:43Z",
+      "release_id": 493134496,
+      "tag": "m-ms-7348-0a-final-efd10b",
+      "board": null,
+      "pdf": {
+        "name": "MS-7348-0A-FINAL.pdf",
+        "original_name": "MS-7348-0A-FINAL.pdf",
+        "size": 1120294,
+        "sha256": "9ee7deee671048455c7392b4d8f4f2a6669d5996be611906f9d2e9c142aebea7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7348-0a-final-efd10b/MS-7348-0A-FINAL.pdf",
+        "asset_id": 922555772
+      }
+    },
     {
       "id": "ms-7341-v12-d6ae25",
       "title": "ms-7341-V12",
