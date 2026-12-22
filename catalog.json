@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:09:25Z",
+  "updated": "2026-12-22T21:09:33Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1151-sully-m9-mlb-dvt-f710e7",
+      "title": "Apple Macbook Pro A1151 Sully M9 MLB DVT 051-7023 820-2023 Rev06 (3-3-2006) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:09:30Z",
+      "updated": "2026-12-22T21:09:30Z",
+      "release_id": 493539990,
+      "tag": "m-apple-macbook-pro-a1151-sully-m9-mlb-dvt-f710e7",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1151_Sully_M9_MLB_DVT_051-7023_820-2023_Rev06_3-3-2006_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1151 Sully M9 MLB DVT 051-7023 820-2023 Rev06 (3-3-2006) Schematics.pdf",
+        "size": 1341312,
+        "sha256": "28a9cfbb98649874d8d6a7d909fd1a98c5a6bd326d394dbb48e9960b7cab06d5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1151-sully-m9-mlb-dvt-f710e7/Apple_Macbook_Pro_A1151_Sully_M9_MLB_DVT_051-7023_820-2023_Rev06_3-3-2006_Schematics.pdf",
+        "asset_id": 923953585
+      }
+    },
     {
       "id": "apple-macbook-pro-a1151-17-symphony-m9-e-a05ee3",
       "title": "Apple Macbook Pro A1151 17 SYMPHONY M9 EVT 051-7066 820-1970 Rev02 (1-19-2006) Schematics",
