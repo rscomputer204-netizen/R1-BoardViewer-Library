@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:23:59Z",
+  "updated": "2026-12-22T16:24:08Z",
   "models": [
+    {
+      "id": "msi-h81m-p33-v2-ms-7846-rev-2-1-4e1e36",
+      "title": "MSI H81M-P33 V2 MS-7846 Rev 2.1",
+      "description": "",
+      "added": "2026-12-22T16:24:02Z",
+      "updated": "2026-12-22T16:24:02Z",
+      "release_id": 493159812,
+      "tag": "m-msi-h81m-p33-v2-ms-7846-rev-2-1-4e1e36",
+      "board": null,
+      "pdf": {
+        "name": "MSI_H81M-P33_V2_MS-7846_Rev_2.1.pdf",
+        "original_name": "MSI H81M-P33 V2 MS-7846 Rev 2.1.pdf",
+        "size": 1302828,
+        "sha256": "1fadfe43a323e00389c153deeb2683227ed4e7af03e6a7dff720579e21c2b2b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-h81m-p33-v2-ms-7846-rev-2-1-4e1e36/MSI_H81M-P33_V2_MS-7846_Rev_2.1.pdf",
+        "asset_id": 922639492
+      }
+    },
     {
       "id": "msi-h81m-e33-ms-7817-rev-1-0-535dc9",
       "title": "MSI H81M-E33 MS-7817 REV. 1.0",
