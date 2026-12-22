@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:03:39Z",
+  "updated": "2026-12-22T21:03:47Z",
   "models": [
+    {
+      "id": "apple-imac-a1311-k60-820-3126-a-1326d8",
+      "title": "APPLE iMac A1311 K60 820-3126-A",
+      "description": "",
+      "added": "2026-12-22T21:03:44Z",
+      "updated": "2026-12-22T21:03:44Z",
+      "release_id": 493533072,
+      "tag": "m-apple-imac-a1311-k60-820-3126-a-1326d8",
+      "board": null,
+      "pdf": {
+        "name": "APPLE_iMac_A1311_K60_820-3126-A.pdf",
+        "original_name": "APPLE iMac A1311 K60 820-3126-A.pdf",
+        "size": 1574940,
+        "sha256": "145e91a8b02a2f0accc73b94068b75d7d67f55923c86f7e761634049b730de7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-imac-a1311-k60-820-3126-a-1326d8/APPLE_iMac_A1311_K60_820-3126-A.pdf",
+        "asset_id": 923929996
+      }
+    },
     {
       "id": "apple-imac-a1311-k74-051-8337-820-2784-p-419298",
       "title": "Apple iMac A1311 K74 051-8337 820-2784 PDF",
