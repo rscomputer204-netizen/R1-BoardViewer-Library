@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:39:08Z",
+  "updated": "2026-12-22T16:39:17Z",
   "models": [
+    {
+      "id": "msi-ms-7594-rev-0a-f1dcd9",
+      "title": "MSI MS-7594 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:39:13Z",
+      "updated": "2026-12-22T16:39:13Z",
+      "release_id": 493181784,
+      "tag": "m-msi-ms-7594-rev-0a-f1dcd9",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7594_REV._0A.pdf",
+        "original_name": "MSI MS-7594 REV. 0A.pdf",
+        "size": 1115513,
+        "sha256": "8643356bd51cdfe474342613ceeccfad4f8a019c3e35408136dd13e860f20d86",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7594-rev-0a-f1dcd9/MSI_MS-7594_REV._0A.pdf",
+        "asset_id": 922712950
+      }
+    },
     {
       "id": "msi-ms-7592-ver-7-1-812059",
       "title": "MSI MS-7592 VER. 7.1",
