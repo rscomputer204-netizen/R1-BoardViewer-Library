@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:15:44Z",
+  "updated": "2026-12-22T16:15:52Z",
   "models": [
+    {
+      "id": "ms7536-0a-e547d8",
+      "title": "MS7536-0A",
+      "description": "",
+      "added": "2026-12-22T16:15:48Z",
+      "updated": "2026-12-22T16:15:48Z",
+      "release_id": 493147960,
+      "tag": "m-ms7536-0a-e547d8",
+      "board": null,
+      "pdf": {
+        "name": "MS7536-0A.pdf",
+        "original_name": "MS7536-0A.pdf",
+        "size": 986280,
+        "sha256": "ab1fb1d59e3337d09eb732bb952b3c40bb80c8f0368fe715f3daec2105c9a7fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7536-0a-e547d8/MS7536-0A.pdf",
+        "asset_id": 922599927
+      }
+    },
     {
       "id": "ms-7535-0b-7-0f8307",
       "title": "ms-7535_0b-7",
