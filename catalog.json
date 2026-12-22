@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:30:29Z",
+  "updated": "2026-12-22T16:30:36Z",
   "models": [
+    {
+      "id": "msi-ms-6714-ver-2-0a-rev-20a-ba4196",
+      "title": "MSI MS-6714 VER 2.0A REV 20A",
+      "description": "",
+      "added": "2026-12-22T16:30:33Z",
+      "updated": "2026-12-22T16:30:33Z",
+      "release_id": 493169347,
+      "tag": "m-msi-ms-6714-ver-2-0a-rev-20a-ba4196",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6714_VER_2.0A_REV_20A.pdf",
+        "original_name": "MSI MS-6714 VER 2.0A REV 20A.pdf",
+        "size": 584238,
+        "sha256": "724f7f94000f844c94ddf1d07e0d199d855f031fdbc61e21c6b5043dd2d8640e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6714-ver-2-0a-rev-20a-ba4196/MSI_MS-6714_VER_2.0A_REV_20A.pdf",
+        "asset_id": 922671180
+      }
+    },
     {
       "id": "msi-ms-6714-ver-0b-rev-0b-a5a972",
       "title": "MSI MS-6714 VER 0B REV 0B",
