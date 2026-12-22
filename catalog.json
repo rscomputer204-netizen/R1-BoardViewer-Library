@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:24Z",
+  "updated": "2026-12-22T20:42:30Z",
   "models": [
+    {
+      "id": "z8e-top-6321d3",
+      "title": "Z8E TOP",
+      "description": "",
+      "added": "2026-12-22T20:42:27Z",
+      "updated": "2026-12-22T20:42:27Z",
+      "release_id": 493506298,
+      "tag": "m-z8e-top-6321d3",
+      "board": null,
+      "pdf": {
+        "name": "Z8E_TOP.pdf",
+        "original_name": "Z8E TOP.pdf",
+        "size": 366619,
+        "sha256": "f2568c817e0f6f239d80eb91db5afe70bec1411b8cd1aedf7f7b1af7671c6b88",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z8e-top-6321d3/Z8E_TOP.pdf",
+        "asset_id": 923837836
+      }
+    },
     {
       "id": "z8e-bottom-9e49a0",
       "title": "Z8E BOTTOM",
