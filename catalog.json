@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:13:43Z",
+  "updated": "2026-12-22T21:13:57Z",
   "models": [
+    {
+      "id": "apple-x1190-820-01041-051-02643-r4-0-0-417d42",
+      "title": "Apple X1190 820-01041 051-02643 r4.0.0",
+      "description": "",
+      "added": "2026-12-22T21:13:48Z",
+      "updated": "2026-12-22T21:13:48Z",
+      "release_id": 493545826,
+      "tag": "m-apple-x1190-820-01041-051-02643-r4-0-0-417d42",
+      "board": null,
+      "pdf": {
+        "name": "Apple_X1190_820-01041_051-02643_r4.0.0.pdf",
+        "original_name": "Apple X1190 820-01041 051-02643 r4.0.0.pdf",
+        "size": 8311370,
+        "sha256": "46f06cd116e3a12b9ffa284848f4c6df58c06d129d73f0342324a56206d8e754",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-x1190-820-01041-051-02643-r4-0-0-417d42/Apple_X1190_820-01041_051-02643_r4.0.0.pdf",
+        "asset_id": 923971685
+      }
+    },
     {
       "id": "apple-macbook-unibody-a1342-k87-mlb-ldo-f48901",
       "title": "APPLE MacBook Unibody A1342 K87 MLB_LDO 051-8561 820-2877 RevC.0.0 (04-26-2010) Schematics",
