@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:18:05Z",
+  "updated": "2026-12-22T21:18:14Z",
   "models": [
+    {
+      "id": "scheme-apple-k92-6c3671",
+      "title": "scheme-apple-k92",
+      "description": "",
+      "added": "2026-12-22T21:18:10Z",
+      "updated": "2026-12-22T21:18:10Z",
+      "release_id": 493551133,
+      "tag": "m-scheme-apple-k92-6c3671",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-k92.pdf",
+        "original_name": "scheme-apple-k92.pdf",
+        "size": 2425678,
+        "sha256": "0245345b62cdab95d251f5efae8b835f19baa8be7da52ee2f9728e0d3d52e53a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-k92-6c3671/scheme-apple-k92.pdf",
+        "asset_id": 923990391
+      }
+    },
     {
       "id": "mbp15-lio-mbp15-051-7226-08d4ed",
       "title": "MBP15 LIO MBP15 - 051-7226",
