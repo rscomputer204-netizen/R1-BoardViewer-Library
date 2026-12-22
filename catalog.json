@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:11:46Z",
+  "updated": "2026-12-22T16:11:55Z",
   "models": [
+    {
+      "id": "ms-7405-0a-fianl-d021b4",
+      "title": "MS-7405-0A-FIANL",
+      "description": "",
+      "added": "2026-12-22T16:11:50Z",
+      "updated": "2026-12-22T16:11:50Z",
+      "release_id": 493142222,
+      "tag": "m-ms-7405-0a-fianl-d021b4",
+      "board": null,
+      "pdf": {
+        "name": "MS-7405-0A-FIANL.pdf",
+        "original_name": "MS-7405-0A-FIANL.pdf",
+        "size": 1266222,
+        "sha256": "fe13b9a9d7be51c9358d9b9c166585bd8c08a69549095e0f7d5d8798b44b1d59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7405-0a-fianl-d021b4/MS-7405-0A-FIANL.pdf",
+        "asset_id": 922580700
+      }
+    },
     {
       "id": "ms7404-20-1107-78693f",
       "title": "ms7404_20_1107",
