@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:10:20Z",
+  "updated": "2026-12-22T21:10:31Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1229-17-mbp17-mlb-051-20920e",
+      "title": "Apple Macbook Pro A1229 17 MBP17 MLB 051-7261 820-2132 RevA.0.0 05-07-2007 Schematics",
+      "description": "",
+      "added": "2026-12-22T21:10:26Z",
+      "updated": "2026-12-22T21:10:26Z",
+      "release_id": 493541554,
+      "tag": "m-apple-macbook-pro-a1229-17-mbp17-mlb-051-20920e",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1229_17_MBP17_MLB_051-7261_820-2132_RevA.0.0_05-07-2007_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1229 17 MBP17 MLB 051-7261 820-2132 RevA.0.0 05-07-2007 Schematics.pdf",
+        "size": 1496620,
+        "sha256": "64d5b1983f32d34150e4679ebc3c88a9fe4a4c8f5e769011602b035ff0205a78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1229-17-mbp17-mlb-051-20920e/Apple_Macbook_Pro_A1229_17_MBP17_MLB_051-7261_820-2132_RevA.0.0_05-07-2007_Schematics.pdf",
+        "asset_id": 923957254
+      }
+    },
     {
       "id": "apple-macbook-pro-a1229-17-mantaro-m76-0-90ff45",
       "title": "Apple Macbook Pro A1229 17 MANTARO M76 051-7261 820-2132 Rev10.0.0 02-02-2007 Schematics",
