@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:49:54Z",
+  "updated": "2026-12-22T20:50:03Z",
   "models": [
+    {
+      "id": "aspire-4349-5bf6d8",
+      "title": "ASPIRE 4349",
+      "description": "",
+      "added": "2026-12-22T20:49:59Z",
+      "updated": "2026-12-22T20:49:59Z",
+      "release_id": 493515999,
+      "tag": "m-aspire-4349-5bf6d8",
+      "board": null,
+      "pdf": {
+        "name": "ASPIRE_4349.pdf",
+        "original_name": "ASPIRE 4349.pdf",
+        "size": 710477,
+        "sha256": "6a2df20451dc01e97371ad78f18ab5f318a1afd09ecf66f12169fb4a11a696f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-4349-5bf6d8/ASPIRE_4349.pdf",
+        "asset_id": 923872141
+      }
+    },
     {
       "id": "aspire-4290-4920g-055bc2",
       "title": "Aspire 4290-4920G",
