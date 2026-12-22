@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:58:29Z",
+  "updated": "2026-12-22T15:58:36Z",
   "models": [
+    {
+      "id": "ms-7255v20-0921-350058",
+      "title": "ms-7255v20_0921",
+      "description": "",
+      "added": "2026-12-22T15:58:33Z",
+      "updated": "2026-12-22T15:58:33Z",
+      "release_id": 493121918,
+      "tag": "m-ms-7255v20-0921-350058",
+      "board": null,
+      "pdf": {
+        "name": "ms-7255v20_0921.pdf",
+        "original_name": "ms-7255v20_0921.pdf",
+        "size": 1080746,
+        "sha256": "999b0a89b3862a9aee6ce52fcfca6380a4c5d88012948d00309fa96912a0c4ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7255v20-0921-350058/ms-7255v20_0921.pdf",
+        "asset_id": 922514652
+      }
+    },
     {
       "id": "ms7255-30-7361b3",
       "title": "ms7255-30",
