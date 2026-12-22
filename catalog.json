@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:47:42Z",
+  "updated": "2026-12-22T15:47:52Z",
   "models": [
+    {
+      "id": "ms-7194-10a-2-1305b3",
+      "title": "ms-7194-10a_2",
+      "description": "",
+      "added": "2026-12-22T15:47:47Z",
+      "updated": "2026-12-22T15:47:47Z",
+      "release_id": 493105428,
+      "tag": "m-ms-7194-10a-2-1305b3",
+      "board": null,
+      "pdf": {
+        "name": "ms-7194-10a_2.pdf",
+        "original_name": "ms-7194-10a_2.pdf",
+        "size": 1255670,
+        "sha256": "f3b99c44980a439362aecd0ebe7f85eccfafdd8be7d530e58dd20f05e375ec9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7194-10a-2-1305b3/ms-7194-10a_2.pdf",
+        "asset_id": 922463649
+      }
+    },
     {
       "id": "ms-7187m1-0b-691f19",
       "title": "MS-7187M1 0B",
