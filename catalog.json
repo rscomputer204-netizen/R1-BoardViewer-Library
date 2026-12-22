@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:44:40Z",
+  "updated": "2026-12-22T15:44:48Z",
   "models": [
+    {
+      "id": "ms7172-200-1124-697ea6",
+      "title": "MS7172-200-1124",
+      "description": "",
+      "added": "2026-12-22T15:44:45Z",
+      "updated": "2026-12-22T15:44:45Z",
+      "release_id": 493101122,
+      "tag": "m-ms7172-200-1124-697ea6",
+      "board": null,
+      "pdf": {
+        "name": "MS7172-200-1124.pdf",
+        "original_name": "MS7172-200-1124.pdf",
+        "size": 853331,
+        "sha256": "3cd46412313a750d31f7bfe3b92d783eaa4a41c083af686ede2f39b81cfe0f26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7172-200-1124-697ea6/MS7172-200-1124.pdf",
+        "asset_id": 922450957
+      }
+    },
     {
       "id": "ms7172-100-0509-cb3b1e",
       "title": "MS7172-100-0509",
