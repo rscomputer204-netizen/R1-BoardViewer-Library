@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:05:16Z",
+  "updated": "2026-12-22T16:05:27Z",
   "models": [
+    {
+      "id": "ms7336c1-100-1122-final-ead501",
+      "title": "ms7336c1_100_1122-final",
+      "description": "",
+      "added": "2026-12-22T16:05:22Z",
+      "updated": "2026-12-22T16:05:22Z",
+      "release_id": 493132544,
+      "tag": "m-ms7336c1-100-1122-final-ead501",
+      "board": null,
+      "pdf": {
+        "name": "ms7336c1_100_1122-final.pdf",
+        "original_name": "ms7336c1_100_1122-final.pdf",
+        "size": 1139514,
+        "sha256": "503bbd75eb4d3467bb7734f6612947638a866194b411ce7b70173c81a7598cfe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7336c1-100-1122-final-ead501/ms7336c1_100_1122-final.pdf",
+        "asset_id": 922549164
+      }
+    },
     {
       "id": "ms7336c1-10-1122-final-4946d9",
       "title": "ms7336c1_10_1122-final",
