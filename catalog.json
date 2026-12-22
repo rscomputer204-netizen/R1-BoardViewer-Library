@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:38Z",
+  "updated": "2026-12-22T20:38:46Z",
   "models": [
+    {
+      "id": "lal141p-r1a-mb-uma-5f7ad1",
+      "title": "LAL141P-R1A_MB_UMA",
+      "description": "",
+      "added": "2026-12-22T20:38:42Z",
+      "updated": "2026-12-22T20:38:42Z",
+      "release_id": 493501583,
+      "tag": "m-lal141p-r1a-mb-uma-5f7ad1",
+      "board": {
+        "name": "LAL141P-R1A_MB_UMA.bdv",
+        "original_name": "LAL141P-R1A_MB_UMA.BDV",
+        "size": 701102,
+        "sha256": "216f6d93906a72e5c07ed9eb215d91a45003a32738d257ae49b9976c28128ae4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lal141p-r1a-mb-uma-5f7ad1/LAL141P-R1A_MB_UMA.bdv",
+        "asset_id": 923820282
+      },
+      "pdf": null
+    },
     {
       "id": "la-k281p-rev-1a-boardview-337f2a",
       "title": "LA-K281P Rev 1A BoardView",
