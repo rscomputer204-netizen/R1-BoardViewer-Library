@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:30:20Z",
+  "updated": "2026-12-22T16:30:29Z",
   "models": [
+    {
+      "id": "msi-ms-6714-ver-0b-rev-0b-a5a972",
+      "title": "MSI MS-6714 VER 0B REV 0B",
+      "description": "",
+      "added": "2026-12-22T16:30:25Z",
+      "updated": "2026-12-22T16:30:25Z",
+      "release_id": 493169139,
+      "tag": "m-msi-ms-6714-ver-0b-rev-0b-a5a972",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6714_VER_0B_REV_0B.pdf",
+        "original_name": "MSI MS-6714 VER 0B REV 0B.pdf",
+        "size": 555351,
+        "sha256": "c33581ed136e3b7688a55c141e1e879049c273b41bac9a2844d9fbf7f1ab5dd5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6714-ver-0b-rev-0b-a5a972/MSI_MS-6714_VER_0B_REV_0B.pdf",
+        "asset_id": 922670639
+      }
+    },
     {
       "id": "msi-ms-6506-rev-1-0-d3c26a",
       "title": "MSI MS-6506 REV 1.0",
