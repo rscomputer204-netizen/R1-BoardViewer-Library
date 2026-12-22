@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:00:31Z",
+  "updated": "2026-12-22T21:00:40Z",
   "models": [
+    {
+      "id": "820-02098-brd-6df177",
+      "title": "820-02098 BRD",
+      "description": "",
+      "added": "2026-12-22T21:00:36Z",
+      "updated": "2026-12-22T21:00:36Z",
+      "release_id": 493529328,
+      "tag": "m-820-02098-brd-6df177",
+      "board": {
+        "name": "820-02098_BRD.brd",
+        "original_name": "820-02098 BRD.brd",
+        "size": 977582,
+        "sha256": "d4336309a311ed5a796d001dd186bcc8f959a60b94d1cb1495ffa7eb79d3d79c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-02098-brd-6df177/820-02098_BRD.brd",
+        "asset_id": 923917197
+      },
+      "pdf": null
+    },
     {
       "id": "820-02009-820-02009-a-pdf-c99dc1",
       "title": "820-02009 820-02009-A PDF",
