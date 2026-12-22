@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:30:23Z",
+  "updated": "2026-12-22T20:30:32Z",
   "models": [
+    {
+      "id": "as6935-kilimanjaro2-880822",
+      "title": "AS6935_Kilimanjaro2",
+      "description": "",
+      "added": "2026-12-22T20:30:27Z",
+      "updated": "2026-12-22T20:30:27Z",
+      "release_id": 493490749,
+      "tag": "m-as6935-kilimanjaro2-880822",
+      "board": null,
+      "pdf": {
+        "name": "AS6935_Kilimanjaro2.pdf",
+        "original_name": "AS6935_Kilimanjaro2.pdf",
+        "size": 1516856,
+        "sha256": "59d1d83d99495a07506026ef5f581ac298eaac133fda435fd05bf71053e03430",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as6935-kilimanjaro2-880822/AS6935_Kilimanjaro2.pdf",
+        "asset_id": 923782156
+      }
+    },
     {
       "id": "as5670-418bd4",
       "title": "AS5670",
