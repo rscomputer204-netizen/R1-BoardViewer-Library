@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:12:45Z",
+  "updated": "2026-12-22T16:12:53Z",
   "models": [
+    {
+      "id": "ms-7408-0b-final-15g-bbd4bd",
+      "title": "MS-7408_0B_Final_15G",
+      "description": "",
+      "added": "2026-12-22T16:12:49Z",
+      "updated": "2026-12-22T16:12:49Z",
+      "release_id": 493143657,
+      "tag": "m-ms-7408-0b-final-15g-bbd4bd",
+      "board": null,
+      "pdf": {
+        "name": "MS-7408_0B_Final_15G.pdf",
+        "original_name": "MS-7408_0B_Final_15G.pdf",
+        "size": 890249,
+        "sha256": "a8c45f1613e7ee79b5c2cc0d01f97f5aed41dd42dde453ad21ada91ea401cba4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7408-0b-final-15g-bbd4bd/MS-7408_0B_Final_15G.pdf",
+        "asset_id": 922585642
+      }
+    },
     {
       "id": "ms-7408-0b-final-2g-e1001c",
       "title": "MS-7408_0B_Final_2G",
