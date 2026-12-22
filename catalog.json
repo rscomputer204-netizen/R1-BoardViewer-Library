@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:46:56Z",
+  "updated": "2026-12-22T15:47:04Z",
   "models": [
+    {
+      "id": "ms-7187-3a-d162f6",
+      "title": "MS-7187-3A",
+      "description": "",
+      "added": "2026-12-22T15:47:00Z",
+      "updated": "2026-12-22T15:47:00Z",
+      "release_id": 493104357,
+      "tag": "m-ms-7187-3a-d162f6",
+      "board": null,
+      "pdf": {
+        "name": "MS-7187-3A.pdf",
+        "original_name": "MS-7187-3A.pdf",
+        "size": 1045894,
+        "sha256": "6aedc6bb126fff8048e9770527d0a7d122dbc8d0f056e6f48c17364e4f5ff2f9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7187-3a-d162f6/MS-7187-3A.pdf",
+        "asset_id": 922460324
+      }
+    },
     {
       "id": "ms-7187-1a-b288f5",
       "title": "MS-7187-1A",
