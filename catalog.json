@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:53:29Z",
+  "updated": "2026-12-22T20:53:39Z",
   "models": [
+    {
+      "id": "fingerprint-base-board-ed5254",
+      "title": "Fingerprint Base board",
+      "description": "",
+      "added": "2026-12-22T20:53:35Z",
+      "updated": "2026-12-22T20:53:35Z",
+      "release_id": 493520162,
+      "tag": "m-fingerprint-base-board-ed5254",
+      "board": null,
+      "pdf": {
+        "name": "Fingerprint_Base_board.pdf",
+        "original_name": "Fingerprint Base board.pdf",
+        "size": 120692,
+        "sha256": "2b809d4a05a0ea11ed31b4275dbc3218fedb0bc6fa78fa86571e97eb0feda38a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fingerprint-base-board-ed5254/Fingerprint_Base_board.pdf",
+        "asset_id": 923888088
+      }
+    },
     {
       "id": "dragonite-kl-d7w01-ls-f311pr10-odd-0421-6e8ac0",
       "title": "Dragonite_KL_D7W01_LS_F311PR10_ODD_0421_Acer",
