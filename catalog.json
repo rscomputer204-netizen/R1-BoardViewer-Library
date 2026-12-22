@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:16Z",
+  "updated": "2026-12-22T20:55:26Z",
   "models": [
+    {
+      "id": "quanta-zhn-r3b-bd28a4",
+      "title": "Quanta ZHN r3B",
+      "description": "",
+      "added": "2026-12-22T20:55:20Z",
+      "updated": "2026-12-22T20:55:20Z",
+      "release_id": 493522290,
+      "tag": "m-quanta-zhn-r3b-bd28a4",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZHN_r3B.pdf",
+        "original_name": "Quanta ZHN r3B.pdf",
+        "size": 6038699,
+        "sha256": "6d65ef99d26c105fe32650d3c89a2143a28d0898369f65ebf7ea33d66e0ba341",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhn-r3b-bd28a4/Quanta_ZHN_r3B.pdf",
+        "asset_id": 923895603
+      }
+    },
     {
       "id": "quanta-zhn-led-34b1e7",
       "title": "Quanta ZHN LED",
