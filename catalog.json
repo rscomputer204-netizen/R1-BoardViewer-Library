@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:40:18Z",
+  "updated": "2026-12-22T16:40:28Z",
   "models": [
+    {
+      "id": "msi-ms-7641-rev-3-d1a6b1",
+      "title": "MSI MS-7641 REV. 3",
+      "description": "",
+      "added": "2026-12-22T16:40:24Z",
+      "updated": "2026-12-22T16:40:24Z",
+      "release_id": 493183413,
+      "tag": "m-msi-ms-7641-rev-3-d1a6b1",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7641_REV._3.pdf",
+        "original_name": "MSI MS-7641 REV. 3.pdf",
+        "size": 844527,
+        "sha256": "9cebcd2019a28dfbe11bdeaaacb2256fbc908bfeaac3619c3489758481783ea1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7641-rev-3-d1a6b1/MSI_MS-7641_REV._3.pdf",
+        "asset_id": 922718324
+      }
+    },
     {
       "id": "msi-ms-7638-rev-1-0-a57606",
       "title": "MSI MS-7638 Rev 1.0",
