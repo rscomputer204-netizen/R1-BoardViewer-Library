@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:48Z",
+  "updated": "2026-12-22T20:55:56Z",
   "models": [
+    {
+      "id": "stanford-zhxs-mb-ramp-schematics-6d1fca",
+      "title": "Stanford(ZHXS)_MB_RAMP_SCHEMATICS",
+      "description": "",
+      "added": "2026-12-22T20:55:52Z",
+      "updated": "2026-12-22T20:55:52Z",
+      "release_id": 493523011,
+      "tag": "m-stanford-zhxs-mb-ramp-schematics-6d1fca",
+      "board": null,
+      "pdf": {
+        "name": "Stanford_ZHXS_MB_RAMP_SCHEMATICS.pdf",
+        "original_name": "Stanford(ZHXS)_MB_RAMP_SCHEMATICS.pdf",
+        "size": 7132305,
+        "sha256": "051e5ca387714eba69efc9779fc09f12fab0a257f6d2800c68e764b65125bb44",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-stanford-zhxs-mb-ramp-schematics-6d1fca/Stanford_ZHXS_MB_RAMP_SCHEMATICS.pdf",
+        "asset_id": 923897937
+      }
+    },
     {
       "id": "stanford-zhxs-led-ramp-schematics-d8124a",
       "title": "Stanford(ZHXS)_LED_RAMP_SCHEMATICS",
