@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:28:38Z",
+  "updated": "2026-12-22T20:28:49Z",
   "models": [
+    {
+      "id": "acer-chromebook-r13-cb5-312t-quanta-zse-c505b4",
+      "title": "ACER_chromebook_r13_cb5-312t_quanta_zse DA0ZSEMB6E0_rev.1a_ PDF",
+      "description": "",
+      "added": "2026-12-22T20:28:44Z",
+      "updated": "2026-12-22T20:28:44Z",
+      "release_id": 493488612,
+      "tag": "m-acer-chromebook-r13-cb5-312t-quanta-zse-c505b4",
+      "board": null,
+      "pdf": {
+        "name": "ACER_chromebook_r13_cb5-312t_quanta_zse_DA0ZSEMB6E0_rev.1a_PDF.pdf",
+        "original_name": "ACER_chromebook_r13_cb5-312t_quanta_zse DA0ZSEMB6E0_rev.1a_ PDF .pdf",
+        "size": 2192375,
+        "sha256": "57c242032cf6a227b853b15a937048d9ec93118a83b37c0f2785c99795c0117c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-chromebook-r13-cb5-312t-quanta-zse-c505b4/ACER_chromebook_r13_cb5-312t_quanta_zse_DA0ZSEMB6E0_rev.1a_PDF.pdf",
+        "asset_id": 923774559
+      }
+    },
     {
       "id": "acer-aspire-e5-573g-v3-574g-quanta-zrt-z-89a172",
       "title": "Acer_Aspire_E5_573G_V3_574G_Quanta_ZRT_ZRTA_DA0ZRTMB6D0_boardview",
