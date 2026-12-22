@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:48:00Z",
+  "updated": "2026-12-22T20:48:12Z",
   "models": [
+    {
+      "id": "acer-aspire-7-a715-75g-compal-fh5vf-la-j-9875f2",
+      "title": "Acer Aspire 7 A715-75G Compal FH5VF LA-J861P r1A",
+      "description": "",
+      "added": "2026-12-22T20:48:06Z",
+      "updated": "2026-12-22T20:48:06Z",
+      "release_id": 493513684,
+      "tag": "m-acer-aspire-7-a715-75g-compal-fh5vf-la-j-9875f2",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_7_A715-75G_Compal_FH5VF_LA-J861P_r1A.pdf",
+        "original_name": "Acer Aspire 7 A715-75G Compal FH5VF LA-J861P r1A.pdf",
+        "size": 2609678,
+        "sha256": "618397d0ba4b3003c9e3bbac116aab7b4ae067eebf04474915042ab204f2c4d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-7-a715-75g-compal-fh5vf-la-j-9875f2/Acer_Aspire_7_A715-75G_Compal_FH5VF_LA-J861P_r1A.pdf",
+        "asset_id": 923863961
+      }
+    },
     {
       "id": "acer-aspire-3-a317-51k-la-h781p-r1b-4f87dc",
       "title": "Acer Aspire 3 A317-51K - LA-H781P r1B",
