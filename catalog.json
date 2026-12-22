@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:09:10Z",
+  "updated": "2026-12-22T16:09:17Z",
   "models": [
+    {
+      "id": "ms-7360v0a-2030ec",
+      "title": "ms-7360v0a",
+      "description": "",
+      "added": "2026-12-22T16:09:14Z",
+      "updated": "2026-12-22T16:09:14Z",
+      "release_id": 493138249,
+      "tag": "m-ms-7360v0a-2030ec",
+      "board": null,
+      "pdf": {
+        "name": "ms-7360v0a.pdf",
+        "original_name": "ms-7360v0a.pdf",
+        "size": 1161561,
+        "sha256": "23a6ade712c293301107b72f63045e8bfa97e3f89207a59bba266a9ae310519d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7360v0a-2030ec/ms-7360v0a.pdf",
+        "asset_id": 922567868
+      }
+    },
     {
       "id": "ms7358v20-vpro-0904-1500-538e57",
       "title": "ms7358v20_vpro_0904_1500",
