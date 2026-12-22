@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:09:17Z",
+  "updated": "2026-12-22T21:09:25Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1151-17-symphony-m9-e-a05ee3",
+      "title": "Apple Macbook Pro A1151 17 SYMPHONY M9 EVT 051-7066 820-1970 Rev02 (1-19-2006) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:09:22Z",
+      "updated": "2026-12-22T21:09:22Z",
+      "release_id": 493539833,
+      "tag": "m-apple-macbook-pro-a1151-17-symphony-m9-e-a05ee3",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1151_17_SYMPHONY_M9_EVT_051-7066_820-1970_Rev02_1-19-2006_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1151 17 SYMPHONY M9 EVT 051-7066 820-1970 Rev02 (1-19-2006) Schematics.pdf",
+        "size": 194318,
+        "sha256": "f8a4127f8210e0dcea68e61dc671535eeffedaebd49e83e12e9877490c3cac4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1151-17-symphony-m9-e-a05ee3/Apple_Macbook_Pro_A1151_17_SYMPHONY_M9_EVT_051-7066_820-1970_Rev02_1-19-2006_Schematics.pdf",
+        "asset_id": 923953106
+      }
+    },
     {
       "id": "apple-macbook-pro-a1150-mullet-m1-mlb-pa-6076d3",
       "title": "Apple Macbook Pro A1150 Mullet M1 MLB Pansy 051-6941 826-4393 Rev03 (08-10-2005) Schematic",
