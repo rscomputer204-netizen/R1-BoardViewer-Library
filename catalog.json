@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:57:43Z",
+  "updated": "2026-12-22T20:59:33Z",
   "models": [
+    {
+      "id": "820-1819-backup-battery-charger-8c659c",
+      "title": "#820-1819 Backup_Battery Charger",
+      "description": "",
+      "added": "2026-12-22T20:59:29Z",
+      "updated": "2026-12-22T20:59:29Z",
+      "release_id": 493527893,
+      "tag": "m-820-1819-backup-battery-charger-8c659c",
+      "board": null,
+      "pdf": {
+        "name": "820-1819_Backup_Battery_Charger.pdf",
+        "original_name": "#820-1819 Backup_Battery Charger.pdf",
+        "size": 35045,
+        "sha256": "7e766730c83ecd8ff25a7ad6a397c78fd5d9a121c776885a4846b66d27e6d4a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-1819-backup-battery-charger-8c659c/820-1819_Backup_Battery_Charger.pdf",
+        "asset_id": 923912512
+      }
+    },
     {
       "id": "zoro-ba50-sl-zrw-zrwa-usb-rev-b-0720-eaabe0",
       "title": "Zoro(BA50)_SL (ZRW ZRWA) USB_Rev B 0720",
