@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:39:17Z",
+  "updated": "2026-12-22T16:39:26Z",
   "models": [
+    {
+      "id": "msi-ms-7596-rev-0a-83b7f7",
+      "title": "MSI MS-7596 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:39:21Z",
+      "updated": "2026-12-22T16:39:21Z",
+      "release_id": 493181989,
+      "tag": "m-msi-ms-7596-rev-0a-83b7f7",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7596_REV._0A.pdf",
+        "original_name": "MSI MS-7596 REV. 0A.pdf",
+        "size": 1269738,
+        "sha256": "aa1c35c559e9e5715155e756489984dea04bd4b530b1967fb7ae27c5b4c1edf4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7596-rev-0a-83b7f7/MSI_MS-7596_REV._0A.pdf",
+        "asset_id": 922713612
+      }
+    },
     {
       "id": "msi-ms-7594-rev-0a-f1dcd9",
       "title": "MSI MS-7594 REV. 0A",
