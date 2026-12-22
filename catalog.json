@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:14:39Z",
+  "updated": "2026-12-22T21:14:48Z",
   "models": [
+    {
+      "id": "ginsu-k51a-051-7973-bd03b9",
+      "title": "GINSU K51A 051-7973",
+      "description": "",
+      "added": "2026-12-22T21:14:43Z",
+      "updated": "2026-12-22T21:14:43Z",
+      "release_id": 493546929,
+      "tag": "m-ginsu-k51a-051-7973-bd03b9",
+      "board": null,
+      "pdf": {
+        "name": "GINSU_K51A_051-7973.pdf",
+        "original_name": "GINSU K51A 051-7973.pdf",
+        "size": 2465692,
+        "sha256": "c69b13370a9d225c9307810e3cfd8d85e393b5c6b4780e1c47d75277274dd3c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ginsu-k51a-051-7973-bd03b9/GINSU_K51A_051-7973.pdf",
+        "asset_id": 923975636
+      }
+    },
     {
       "id": "ginsu-k51-dvt-d1320a",
       "title": "GINSU K51 DVT",
