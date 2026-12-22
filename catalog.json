@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:13Z",
+  "updated": "2026-12-22T21:12:22Z",
   "models": [
+    {
+      "id": "apple-macbook-prp-15-a1707-x363g-mlb-820-e7d073",
+      "title": "Apple MacBook Prp 15 A1707 (X363G MLB) 820-00281 051-00647 R10.0.0",
+      "description": "",
+      "added": "2026-12-22T21:12:18Z",
+      "updated": "2026-12-22T21:12:18Z",
+      "release_id": 493543802,
+      "tag": "m-apple-macbook-prp-15-a1707-x363g-mlb-820-e7d073",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Prp_15_A1707_X363G_MLB_820-00281_051-00647_R10.0.0.pdf",
+        "original_name": "Apple MacBook Prp 15 A1707 (X363G MLB) 820-00281 051-00647 R10.0.0.pdf",
+        "size": 2274280,
+        "sha256": "c0b2b92a489a7abc5b7610f334548033c81577069e0c2b5bdde806bdd078f372",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-prp-15-a1707-x363g-mlb-820-e7d073/Apple_MacBook_Prp_15_A1707_X363G_MLB_820-00281_051-00647_R10.0.0.pdf",
+        "asset_id": 923965166
+      }
+    },
     {
       "id": "apple-macbook-pro-retina-a1425-mlb-d1-05-5a91f4",
       "title": "Apple Macbook Pro Retina A1425 MLB D1 051-9216 820-3462 (8-8-2012) schematic",
