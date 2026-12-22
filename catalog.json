@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:26:07Z",
+  "updated": "2026-12-22T20:26:17Z",
   "models": [
+    {
+      "id": "acer-predator-ph517-quanta-zgq-da0zgqmbc-a9f796",
+      "title": "Acer Predator PH517 Quanta ZGQ DA0ZGQMBCF",
+      "description": "",
+      "added": "2026-12-22T20:26:11Z",
+      "updated": "2026-12-22T20:26:11Z",
+      "release_id": 493485392,
+      "tag": "m-acer-predator-ph517-quanta-zgq-da0zgqmbc-a9f796",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Predator_PH517_Quanta_ZGQ_DA0ZGQMBCF.pdf",
+        "original_name": "Acer Predator PH517 Quanta ZGQ DA0ZGQMBCF.pdf",
+        "size": 3604168,
+        "sha256": "758869b8c882d4f4caffde668998673974693efdea9b62228a4e3b0d23f6c9e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-predator-ph517-quanta-zgq-da0zgqmbc-a9f796/Acer_Predator_PH517_Quanta_ZGQ_DA0ZGQMBCF.pdf",
+        "asset_id": 923763604
+      }
+    },
     {
       "id": "acer-nitro-v-16-anv16-41-la-l99dp-rev1-0-ac2325",
       "title": "ACER NITRO V 16 ANV16-41 LA-L99DP Rev1.0 Schematics",
