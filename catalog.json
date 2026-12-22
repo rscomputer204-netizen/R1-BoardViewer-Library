@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:09:03Z",
+  "updated": "2026-12-22T16:09:10Z",
   "models": [
+    {
+      "id": "ms7358v20-vpro-0904-1500-538e57",
+      "title": "ms7358v20_vpro_0904_1500",
+      "description": "",
+      "added": "2026-12-22T16:09:07Z",
+      "updated": "2026-12-22T16:09:07Z",
+      "release_id": 493138072,
+      "tag": "m-ms7358v20-vpro-0904-1500-538e57",
+      "board": null,
+      "pdf": {
+        "name": "ms7358v20_vpro_0904_1500.pdf",
+        "original_name": "ms7358v20_vpro_0904_1500.pdf",
+        "size": 1024012,
+        "sha256": "a36931588400e5d3a8bdb8beea1b2ada4297188b95e2c3d3c3a778534550e143",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7358v20-vpro-0904-1500-538e57/ms7358v20_vpro_0904_1500.pdf",
+        "asset_id": 922567291
+      }
+    },
     {
       "id": "ms-7358v12-80dd7d",
       "title": "MS-7358V12",
