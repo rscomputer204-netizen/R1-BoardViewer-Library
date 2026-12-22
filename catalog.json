@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:17Z",
+  "updated": "2026-12-22T16:25:25Z",
   "models": [
+    {
+      "id": "msi-megabook-s250-ms-1006-rev-11a-e2ca1a",
+      "title": "MSI MEGABOOK-S250-MS-1006-REV.-11A",
+      "description": "",
+      "added": "2026-12-22T16:25:22Z",
+      "updated": "2026-12-22T16:25:22Z",
+      "release_id": 493161677,
+      "tag": "m-msi-megabook-s250-ms-1006-rev-11a-e2ca1a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-S250-MS-1006-REV.-11A.pdf",
+        "original_name": "MSI MEGABOOK-S250-MS-1006-REV.-11A.pdf",
+        "size": 551068,
+        "sha256": "855d707599cc8fe904b6dab61490b1f248c3a94379f5a7712489cdcfb6d70978",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-s250-ms-1006-rev-11a-e2ca1a/MSI_MEGABOOK-S250-MS-1006-REV.-11A.pdf",
+        "asset_id": 922645669
+      }
+    },
     {
       "id": "msi-megabook-m660-ms-1034-rev-0a-36fb43",
       "title": "MSI MEGABOOK-M660-MS-1034-REV.-0A",
