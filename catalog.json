@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:41Z",
+  "updated": "2026-12-22T16:22:49Z",
   "models": [
+    {
+      "id": "msi-ex630-ms-1671-rev-0a-44bca7",
+      "title": "MSI EX630 MS-1671 REV 0A",
+      "description": "",
+      "added": "2026-12-22T16:22:46Z",
+      "updated": "2026-12-22T16:22:46Z",
+      "release_id": 493157946,
+      "tag": "m-msi-ex630-ms-1671-rev-0a-44bca7",
+      "board": null,
+      "pdf": {
+        "name": "MSI_EX630_MS-1671_REV_0A.pdf",
+        "original_name": "MSI EX630 MS-1671 REV 0A.pdf",
+        "size": 831206,
+        "sha256": "4ee05a53477d5a8be97a2906a67f9e5f388c7c366cfe8df8b059778ec260eb40",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ex630-ms-1671-rev-0a-44bca7/MSI_EX630_MS-1671_REV_0A.pdf",
+        "asset_id": 922633482
+      }
+    },
     {
       "id": "msi-ex310-ms-13331-mvt-24d5b1",
       "title": "MSI EX310 MS-13331 MVT",
