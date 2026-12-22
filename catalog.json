@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:33:54Z",
+  "updated": "2026-12-22T20:34:04Z",
   "models": [
+    {
+      "id": "compal-la-m211p-hh5a4-pdf-0abbb7",
+      "title": "Compal LA-M211P HH5A4 PDF",
+      "description": "",
+      "added": "2026-12-22T20:33:58Z",
+      "updated": "2026-12-22T20:33:58Z",
+      "release_id": 493495295,
+      "tag": "m-compal-la-m211p-hh5a4-pdf-0abbb7",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-M211P_HH5A4_PDF.pdf",
+        "original_name": "Compal LA-M211P HH5A4 PDF .pdf",
+        "size": 4325629,
+        "sha256": "84abf3c9d38e48e5c4124d5bd22c8589b3e6d1713c04a9d7f1f27e7b6e97d4e1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-m211p-hh5a4-pdf-0abbb7/Compal_LA-M211P_HH5A4_PDF.pdf",
+        "asset_id": 923798422
+      }
+    },
     {
       "id": "compal-la-l141p-r1b-cfd384",
       "title": "Compal LA-L141P r1B",
