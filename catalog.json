@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:15:04Z",
+  "updated": "2026-12-22T21:15:13Z",
   "models": [
+    {
+      "id": "lb-820-1875-051-6929-c000-399027-schemat-d6bfcf",
+      "title": "LB# 820-1875_051-6929_C000-399027.schematic",
+      "description": "",
+      "added": "2026-12-22T21:15:09Z",
+      "updated": "2026-12-22T21:15:09Z",
+      "release_id": 493547545,
+      "tag": "m-lb-820-1875-051-6929-c000-399027-schemat-d6bfcf",
+      "board": null,
+      "pdf": {
+        "name": "LB_820-1875_051-6929_C000-399027.schematic.pdf",
+        "original_name": "LB# 820-1875_051-6929_C000-399027.schematic.pdf",
+        "size": 1487094,
+        "sha256": "790c9011953b0c5f37db158e570086efac65fff713039bd31d758cc03acbb41c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lb-820-1875-051-6929-c000-399027-schemat-d6bfcf/LB_820-1875_051-6929_C000-399027.schematic.pdf",
+        "asset_id": 923977558
+      }
+    },
     {
       "id": "k50-amp-k51-dvt-audio-26da35",
       "title": "K50&amp;K51-DVT-Audio",
