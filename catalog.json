@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:17:39Z",
+  "updated": "2026-12-22T21:17:47Z",
   "models": [
+    {
+      "id": "mbp15-irb-mbp15-051-7287-108ec1",
+      "title": "MBP15 IRB MBP15 051-7287",
+      "description": "",
+      "added": "2026-12-22T21:17:44Z",
+      "updated": "2026-12-22T21:17:44Z",
+      "release_id": 493550609,
+      "tag": "m-mbp15-irb-mbp15-051-7287-108ec1",
+      "board": null,
+      "pdf": {
+        "name": "MBP15_IRB_MBP15_051-7287.pdf",
+        "original_name": "MBP15 IRB MBP15 051-7287.pdf",
+        "size": 14084,
+        "sha256": "67bd14941514dc6baa73e0ecd543e1f51d18c1091435bd7655dd796128c575fe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-mbp15-irb-mbp15-051-7287-108ec1/MBP15_IRB_MBP15_051-7287.pdf",
+        "asset_id": 923988459
+      }
+    },
     {
       "id": "macbook-pro-a1398-j145g-x425g-820-00163-81f516",
       "title": "Macbook Pro A1398 J145G-X425G 820-00163",
