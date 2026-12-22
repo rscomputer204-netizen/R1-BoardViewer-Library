@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:31:01Z",
+  "updated": "2026-12-22T20:31:09Z",
   "models": [
+    {
+      "id": "aspire-4745g-1618ea",
+      "title": "ASPIRE 4745G",
+      "description": "",
+      "added": "2026-12-22T20:31:06Z",
+      "updated": "2026-12-22T20:31:06Z",
+      "release_id": 493491568,
+      "tag": "m-aspire-4745g-1618ea",
+      "board": null,
+      "pdf": {
+        "name": "ASPIRE_4745G.pdf",
+        "original_name": "ASPIRE 4745G.pdf",
+        "size": 825697,
+        "sha256": "ae10af24f794bee9b14fb8ac6a6703bef2c4ecf5620a1f6a408688068e351d62",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-4745g-1618ea/ASPIRE_4745G.pdf",
+        "asset_id": 923785658
+      }
+    },
     {
       "id": "aspire-4738-4738g-958e1d",
       "title": "Aspire 4738, 4738G",
