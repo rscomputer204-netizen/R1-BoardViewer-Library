@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:29:33Z",
+  "updated": "2026-12-22T20:29:44Z",
   "models": [
+    {
+      "id": "as-4920-tahoe-8f697c",
+      "title": "AS 4920(Tahoe)",
+      "description": "",
+      "added": "2026-12-22T20:29:39Z",
+      "updated": "2026-12-22T20:29:39Z",
+      "release_id": 493489771,
+      "tag": "m-as-4920-tahoe-8f697c",
+      "board": null,
+      "pdf": {
+        "name": "AS_4920_Tahoe.pdf",
+        "original_name": "AS 4920(Tahoe).pdf",
+        "size": 1295249,
+        "sha256": "9ee58a2f7920a936fd00a42c353d35cd8e2ca62c2113b99cdd0ece5c6189af1d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as-4920-tahoe-8f697c/AS_4920_Tahoe.pdf",
+        "asset_id": 923778625
+      }
+    },
     {
       "id": "acer-tm4220-as5600-zb2-da0zb2mb6e5-pdf-3c347a",
       "title": "ACER-TM4220_AS5600_ZB2 DA0ZB2MB6E5 PDF",
