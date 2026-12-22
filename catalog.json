@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:28Z",
+  "updated": "2026-12-22T21:08:35Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1150-m9-mlb-pvt-051-7-b7805d",
+      "title": "Apple Macbook Pro A1150 M9 MLB PVT 051-7023 820-2023 RevB (4-12-2006) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:08:32Z",
+      "updated": "2026-12-22T21:08:32Z",
+      "release_id": 493538841,
+      "tag": "m-apple-macbook-pro-a1150-m9-mlb-pvt-051-7-b7805d",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1150_M9_MLB_PVT_051-7023_820-2023_RevB_4-12-2006_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1150 M9 MLB PVT 051-7023 820-2023 RevB (4-12-2006) Schematics.pdf",
+        "size": 1336193,
+        "sha256": "ff25b20c2367fa41ec3c894ab61e8331e9d20e17732a10ab6f90d4f9469f5186",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1150-m9-mlb-pvt-051-7-b7805d/Apple_Macbook_Pro_A1150_M9_MLB_PVT_051-7023_820-2023_RevB_4-12-2006_Schematics.pdf",
+        "asset_id": 923949610
+      }
+    },
     {
       "id": "apple-macbook-pro-17-a1297-k20-051-7656-136ec4",
       "title": "Apple MacBook Pro 17 A1297 K20 051-7656 820-2390 Rev31 (12-12-2008) Schematics",
