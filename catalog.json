@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:59:51Z",
+  "updated": "2026-12-22T21:00:03Z",
   "models": [
+    {
+      "id": "820-01987-schematic-6f0261",
+      "title": "820-01987 Schematic",
+      "description": "",
+      "added": "2026-12-22T20:59:56Z",
+      "updated": "2026-12-22T20:59:56Z",
+      "release_id": 493528446,
+      "tag": "m-820-01987-schematic-6f0261",
+      "board": null,
+      "pdf": {
+        "name": "820-01987_Schematic.pdf",
+        "original_name": "820-01987 Schematic.pdf",
+        "size": 3895356,
+        "sha256": "b41e11d28a4864a00b9885daea210dcb54feb778b27f7b904ba552aeef6db206",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-01987-schematic-6f0261/820-01987_Schematic.pdf",
+        "asset_id": 923914407
+      }
+    },
     {
       "id": "820-01958-a2179-bv-9a5be4",
       "title": "820-01958 A2179 BV",
