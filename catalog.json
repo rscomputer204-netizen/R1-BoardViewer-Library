@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:23:50Z",
+  "updated": "2026-12-22T16:23:59Z",
   "models": [
+    {
+      "id": "msi-h81m-e33-ms-7817-rev-1-0-535dc9",
+      "title": "MSI H81M-E33 MS-7817 REV. 1.0",
+      "description": "",
+      "added": "2026-12-22T16:23:55Z",
+      "updated": "2026-12-22T16:23:55Z",
+      "release_id": 493159632,
+      "tag": "m-msi-h81m-e33-ms-7817-rev-1-0-535dc9",
+      "board": null,
+      "pdf": {
+        "name": "MSI_H81M-E33_MS-7817_REV._1.0.pdf",
+        "original_name": "MSI H81M-E33 MS-7817 REV. 1.0.pdf",
+        "size": 688078,
+        "sha256": "21867c8e78a562585a7be3cdfdabea9e4b1262b3b5ce85bf0e6dc122d8f5d1b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-h81m-e33-ms-7817-rev-1-0-535dc9/MSI_H81M-E33_MS-7817_REV._1.0.pdf",
+        "asset_id": 922638898
+      }
+    },
     {
       "id": "msi-h61m-s26-v6-msi-ms-7774-v30-h61m-h61-1b362f",
       "title": "MSI H61M-S26 v6 MSI MS-7774 V30 H61M H61GV80 REV 1.0",
