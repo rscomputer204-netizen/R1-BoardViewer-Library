@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:11:37Z",
+  "updated": "2026-12-22T21:11:46Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-retina-13-a1502-j44-ml-111797",
+      "title": "Apple MacBook Pro Retina 13' A1502 J44 MLB-4G 051-0052 820-3536 (08-20-2013) schematic",
+      "description": "",
+      "added": "2026-12-22T21:11:41Z",
+      "updated": "2026-12-22T21:11:41Z",
+      "release_id": 493543076,
+      "tag": "m-apple-macbook-pro-retina-13-a1502-j44-ml-111797",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_Retina_13_A1502_J44_MLB-4G_051-0052_820-3536_08-20-2013_schematic.pdf",
+        "original_name": "Apple MacBook Pro Retina 13' A1502 J44 MLB-4G 051-0052 820-3536 (08-20-2013) schematic.pdf",
+        "size": 1627961,
+        "sha256": "3cf3dec662c3faa125ca83b8790cf622992c83f2b3b0426cc8a559992464ac60",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-retina-13-a1502-j44-ml-111797/Apple_MacBook_Pro_Retina_13_A1502_J44_MLB-4G_051-0052_820-3536_08-20-2013_schematic.pdf",
+        "asset_id": 923962494
+      }
+    },
     {
       "id": "apple-macbook-pro-a1398-j45-dvt-mlb-051-f3135c",
       "title": "Apple MacBook Pro A1398 J45-DVT-MLB 051-0456 820-3662 (8-6-2013) schematic",
