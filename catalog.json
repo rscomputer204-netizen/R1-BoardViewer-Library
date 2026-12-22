@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:43:56Z",
+  "updated": "2026-12-22T15:44:04Z",
   "models": [
+    {
+      "id": "ms7171-12-0615-c061fc",
+      "title": "MS7171-12_0615",
+      "description": "",
+      "added": "2026-12-22T15:44:01Z",
+      "updated": "2026-12-22T15:44:01Z",
+      "release_id": 493099884,
+      "tag": "m-ms7171-12-0615-c061fc",
+      "board": null,
+      "pdf": {
+        "name": "MS7171-12_0615.pdf",
+        "original_name": "MS7171-12_0615.pdf",
+        "size": 941806,
+        "sha256": "7fbbb3e41d89f50e7cef7662f2bf07c1e9073988abca2dd03ac7112b5d6bd9e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7171-12-0615-c061fc/MS7171-12_0615.pdf",
+        "asset_id": 922447633
+      }
+    },
     {
       "id": "ms7171-11-0420-c8693b",
       "title": "MS7171-11_0420",
