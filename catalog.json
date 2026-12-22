@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:51Z",
+  "updated": "2026-12-22T21:09:00Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1150-mullet-m1-mlb-05-a8450c",
+      "title": "Apple Macbook Pro A1150 Mullet M1 MLB 051-6941 Rev07001 826-4393 (09-26-2005) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:08:56Z",
+      "updated": "2026-12-22T21:08:56Z",
+      "release_id": 493539308,
+      "tag": "m-apple-macbook-pro-a1150-mullet-m1-mlb-05-a8450c",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1150_Mullet_M1_MLB_051-6941_Rev07001_826-4393_09-26-2005_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1150 Mullet M1 MLB 051-6941 Rev07001 826-4393 (09-26-2005) Schematics.pdf",
+        "size": 1061993,
+        "sha256": "e091bf0a1dfb16a5a7caf7c98c563040d8d8937d00200f8c2873ba11178cae20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1150-mullet-m1-mlb-05-a8450c/Apple_Macbook_Pro_A1150_Mullet_M1_MLB_051-6941_Rev07001_826-4393_09-26-2005_Schematics.pdf",
+        "asset_id": 923951246
+      }
+    },
     {
       "id": "apple-macbook-pro-a1150-mlb-m1-051-7099-b875c9",
       "title": "Apple MacBook Pro A1150 MLB M1 051-7099 820-1881 RevD Schematics (03-03-2006)",
