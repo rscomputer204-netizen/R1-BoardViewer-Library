@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:19:53Z",
+  "updated": "2026-12-22T16:20:01Z",
   "models": [
+    {
+      "id": "ms654910a-0315-6dd50b",
+      "title": "ms654910a 0315",
+      "description": "",
+      "added": "2026-12-22T16:19:58Z",
+      "updated": "2026-12-22T16:19:58Z",
+      "release_id": 493153974,
+      "tag": "m-ms654910a-0315-6dd50b",
+      "board": null,
+      "pdf": {
+        "name": "ms654910a_0315.pdf",
+        "original_name": "ms654910a 0315.PDF",
+        "size": 613092,
+        "sha256": "70a6828b09153a31822a44aab24153b1d8ea0a9c2057dc339cc50e007cf0929c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms654910a-0315-6dd50b/ms654910a_0315.pdf",
+        "asset_id": 922620262
+      }
+    },
     {
       "id": "ms654900b-957326",
       "title": "ms654900b",
