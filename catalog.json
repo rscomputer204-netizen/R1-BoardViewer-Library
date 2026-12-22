@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:07:05Z",
+  "updated": "2026-12-22T21:07:17Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-m1-late-2020-a2338-e937a4",
+      "title": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB",
+      "description": "",
+      "added": "2026-12-22T21:07:10Z",
+      "updated": "2026-12-22T21:07:10Z",
+      "release_id": 493537263,
+      "tag": "m-apple-macbook-pro-13-m1-late-2020-a2338-e937a4",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_13_M1_Late_2020_A2338_820-02020_T668_MLB.pdf",
+        "original_name": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB.pdf",
+        "size": 4466498,
+        "sha256": "c35181599df03119b523038983b4841141f52b23f317c26da59eda8f68f13507",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-m1-late-2020-a2338-e937a4/Apple_MacBook_Pro_13_M1_Late_2020_A2338_820-02020_T668_MLB.pdf",
+        "asset_id": 923943775
+      }
+    },
     {
       "id": "apple-macbook-pro-13-m1-late-2020-a2338-2ca317",
       "title": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB Location map",
