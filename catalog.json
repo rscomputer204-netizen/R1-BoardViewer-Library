@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:35:18Z",
+  "updated": "2026-12-22T20:35:26Z",
   "models": [
+    {
+      "id": "da0zavmb8g0-bdv-cad-adf5d1",
+      "title": "DA0ZAVMB8G0 (BDV)(CAD)",
+      "description": "",
+      "added": "2026-12-22T20:35:22Z",
+      "updated": "2026-12-22T20:35:22Z",
+      "release_id": 493497381,
+      "tag": "m-da0zavmb8g0-bdv-cad-adf5d1",
+      "board": {
+        "name": "DA0ZAVMB8G0_BDV_CAD.cad",
+        "original_name": "DA0ZAVMB8G0 (BDV)(CAD).cad",
+        "size": 1450231,
+        "sha256": "63f1cebb9340912a5f8f6773ecf38159f94cc50ccd8242bc7bd2c32b3800192c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0zavmb8g0-bdv-cad-adf5d1/DA0ZAVMB8G0_BDV_CAD.cad",
+        "asset_id": 923804625
+      },
+      "pdf": null
+    },
     {
       "id": "da0z8pmb8e0-quanta-z8p-ej14-bulbasaur-ap-a23bc0",
       "title": "DA0Z8PMB8E0 QUANTA Z8P EJ14 Bulbasaur_AP (Z8P) MB PDF",
