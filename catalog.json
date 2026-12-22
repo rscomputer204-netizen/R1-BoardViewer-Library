@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:00:30Z",
+  "updated": "2026-12-22T16:00:39Z",
   "models": [
+    {
+      "id": "ms7276-0a-bw-amt-0420-fb6fd4",
+      "title": "ms7276-0a-bw-amt(0420)",
+      "description": "",
+      "added": "2026-12-22T16:00:34Z",
+      "updated": "2026-12-22T16:00:34Z",
+      "release_id": 493125053,
+      "tag": "m-ms7276-0a-bw-amt-0420-fb6fd4",
+      "board": null,
+      "pdf": {
+        "name": "ms7276-0a-bw-amt_0420.pdf",
+        "original_name": "ms7276-0a-bw-amt(0420).pdf",
+        "size": 1197707,
+        "sha256": "8855e82aa7cb6a2257f3d10586ec78776a92eab71233694346b4947937825b0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7276-0a-bw-amt-0420-fb6fd4/ms7276-0a-bw-amt_0420.pdf",
+        "asset_id": 922524177
+      }
+    },
     {
       "id": "ms7274-10-20060228-a27451",
       "title": "MS7274-10-20060228",
