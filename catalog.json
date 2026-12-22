@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:24:43Z",
+  "updated": "2026-12-22T20:24:53Z",
   "models": [
+    {
+      "id": "acer-da0zhmmb6c0-quanta-zhm-chromebook-r-4126f4",
+      "title": "Acer DA0ZHMMB6C0 Quanta ZHM Chromebook rA1A PDF",
+      "description": "",
+      "added": "2026-12-22T20:24:49Z",
+      "updated": "2026-12-22T20:24:49Z",
+      "release_id": 493483466,
+      "tag": "m-acer-da0zhmmb6c0-quanta-zhm-chromebook-r-4126f4",
+      "board": null,
+      "pdf": {
+        "name": "Acer_DA0ZHMMB6C0_Quanta_ZHM_Chromebook_rA1A_PDF.pdf",
+        "original_name": "Acer DA0ZHMMB6C0 Quanta ZHM Chromebook rA1A PDF .pdf",
+        "size": 1456529,
+        "sha256": "22baa2848566e4aafd330f6da7dea1ede90c3760b8b1f53c45fbdfffc69127cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-da0zhmmb6c0-quanta-zhm-chromebook-r-4126f4/Acer_DA0ZHMMB6C0_Quanta_ZHM_Chromebook_rA1A_PDF.pdf",
+        "asset_id": 923757365
+      }
+    },
     {
       "id": "acer-chromebook-spin-311-cp311-3h-da0zde-a09f31",
       "title": "Acer Chromebook Spin 311 CP311-3H DA0ZDEMB8B0 REV 1A PDF",
