@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:49:10Z",
+  "updated": "2026-12-22T20:49:19Z",
   "models": [
+    {
+      "id": "acer-sfx14-42g-la-l202p-rev1a-1-0-schema-61e041",
+      "title": "Acer SFX14-42G LA-L202P Rev1A 1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-22T20:49:14Z",
+      "updated": "2026-12-22T20:49:14Z",
+      "release_id": 493515048,
+      "tag": "m-acer-sfx14-42g-la-l202p-rev1a-1-0-schema-61e041",
+      "board": null,
+      "pdf": {
+        "name": "Acer_SFX14-42G_LA-L202P_Rev1A_1.0_Schematic_Diagram.pdf",
+        "original_name": "Acer SFX14-42G LA-L202P Rev1A 1.0 Schematic Diagram.pdf",
+        "size": 2927321,
+        "sha256": "c0d0bd8a9c47c32c405fdccbba9767c52d14b4c69fefa5fe86fcc5cb6cf2815a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-sfx14-42g-la-l202p-rev1a-1-0-schema-61e041/Acer_SFX14-42G_LA-L202P_Rev1A_1.0_Schematic_Diagram.pdf",
+        "asset_id": 923868617
+      }
+    },
     {
       "id": "acer-f5-572g-da0zrwmb6g0-zrw-boardview-b-6b2637",
       "title": "ACER F5-572G - DA0ZRWMB6G0 - ZRW BOARDVIEW(BDV)(.CAD)",
