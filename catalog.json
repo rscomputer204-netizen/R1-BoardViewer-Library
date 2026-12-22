@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:43:11Z",
+  "updated": "2026-12-22T20:47:21Z",
   "models": [
+    {
+      "id": "08252-sb-307f56",
+      "title": "08252-sb",
+      "description": "",
+      "added": "2026-12-22T20:47:17Z",
+      "updated": "2026-12-22T20:47:17Z",
+      "release_id": 493512694,
+      "tag": "m-08252-sb-307f56",
+      "board": {
+        "name": "08252-sb.brd",
+        "original_name": "08252-sb.brd",
+        "size": 307824,
+        "sha256": "51507da3d9150364822d8fd2de27f4fd491a76beedd48c93ba8162856c192a20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-08252-sb-307f56/08252-sb.brd",
+        "asset_id": 923859873
+      },
+      "pdf": null
+    },
     {
       "id": "zqr-b-f17c4e",
       "title": "ZQR-B",
