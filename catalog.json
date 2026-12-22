@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:51:54Z",
+  "updated": "2026-12-22T15:52:03Z",
   "models": [
+    {
+      "id": "ms-7231-30-828e09",
+      "title": "MS-7231-30",
+      "description": "",
+      "added": "2026-12-22T15:51:58Z",
+      "updated": "2026-12-22T15:51:58Z",
+      "release_id": 493111546,
+      "tag": "m-ms-7231-30-828e09",
+      "board": null,
+      "pdf": {
+        "name": "MS-7231-30.pdf",
+        "original_name": "MS-7231-30.pdf",
+        "size": 1276006,
+        "sha256": "63c81f597c88d6f791f537befce94044309047843e6ddcc37b064b90913b4350",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7231-30-828e09/MS-7231-30.pdf",
+        "asset_id": 922482813
+      }
+    },
     {
       "id": "ms-7231-2-1-e-3edd2f",
       "title": "ms-7231-2.1-E",
