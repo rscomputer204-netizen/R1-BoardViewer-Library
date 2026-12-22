@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:53:50Z",
+  "updated": "2026-12-22T15:53:59Z",
   "models": [
+    {
+      "id": "ms7241-0b-bw-2c12b5",
+      "title": "ms7241-0b-bw",
+      "description": "",
+      "added": "2026-12-22T15:53:54Z",
+      "updated": "2026-12-22T15:53:54Z",
+      "release_id": 493114263,
+      "tag": "m-ms7241-0b-bw-2c12b5",
+      "board": null,
+      "pdf": {
+        "name": "ms7241-0b-bw.pdf",
+        "original_name": "ms7241-0b-bw.pdf",
+        "size": 1018738,
+        "sha256": "2c71ca646de9745e31a65ab47d12ebc3072cb8e81ba858196d280e90f50ab8d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7241-0b-bw-2c12b5/ms7241-0b-bw.pdf",
+        "asset_id": 922491792
+      }
+    },
     {
       "id": "ms7241-0a-bw-f2c56a",
       "title": "ms7241-0a-bw",
