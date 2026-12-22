@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:14:07Z",
+  "updated": "2026-12-22T16:14:14Z",
   "models": [
+    {
+      "id": "ms-7418-20-0624-dd7fdc",
+      "title": "ms-7418_20_0624",
+      "description": "",
+      "added": "2026-12-22T16:14:11Z",
+      "updated": "2026-12-22T16:14:11Z",
+      "release_id": 493145591,
+      "tag": "m-ms-7418-20-0624-dd7fdc",
+      "board": null,
+      "pdf": {
+        "name": "ms-7418_20_0624.pdf",
+        "original_name": "ms-7418_20_0624.pdf",
+        "size": 998280,
+        "sha256": "18d9b2a077ef592c453fed5a0314c526151ca8925cc15c6332b93d9226f21b1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7418-20-0624-dd7fdc/ms-7418_20_0624.pdf",
+        "asset_id": 922591816
+      }
+    },
     {
       "id": "ms-7418-10-0606-e70e50",
       "title": "ms-7418_10_0606",
