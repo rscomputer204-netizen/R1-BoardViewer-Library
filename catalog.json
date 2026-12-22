@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:20:16Z",
+  "updated": "2026-12-22T20:20:46Z",
   "models": [
+    {
+      "id": "acer-a514-52k-nb8517-mb-v2-pdf-5d4f6e",
+      "title": "ACER A514-52K - NB8517_MB_V2 PDF",
+      "description": "",
+      "added": "2026-12-22T20:20:39Z",
+      "updated": "2026-12-22T20:20:39Z",
+      "release_id": 493477924,
+      "tag": "m-acer-a514-52k-nb8517-mb-v2-pdf-5d4f6e",
+      "board": null,
+      "pdf": {
+        "name": "ACER_A514-52K_-_NB8517_MB_V2_PDF.pdf",
+        "original_name": "ACER A514-52K - NB8517_MB_V2 PDF .pdf",
+        "size": 4183751,
+        "sha256": "242b981f03a03cdfed35f32be62fbbf233db8943baf527f4390a8f33bd9a33a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-a514-52k-nb8517-mb-v2-pdf-5d4f6e/ACER_A514-52K_-_NB8517_MB_V2_PDF.pdf",
+        "asset_id": 923738315
+      }
+    },
     {
       "id": "17863-1-mb-bv-e08082",
       "title": "17863-1_MB BV",
