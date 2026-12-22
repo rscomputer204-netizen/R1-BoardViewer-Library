@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:20:11Z",
+  "updated": "2026-12-22T16:20:19Z",
   "models": [
+    {
+      "id": "ms655210a-2dbd30",
+      "title": "MS655210A",
+      "description": "",
+      "added": "2026-12-22T16:20:15Z",
+      "updated": "2026-12-22T16:20:15Z",
+      "release_id": 493154365,
+      "tag": "m-ms655210a-2dbd30",
+      "board": null,
+      "pdf": {
+        "name": "MS655210A.pdf",
+        "original_name": "MS655210A.PDF",
+        "size": 585784,
+        "sha256": "fd732712692626be34b3c2e670d257227482578d2f4768dd97b82ee32ed25538",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms655210a-2dbd30/MS655210A.pdf",
+        "asset_id": 922621715
+      }
+    },
     {
       "id": "ms655200a-29f31d",
       "title": "ms655200a",
