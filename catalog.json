@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:11:46Z",
+  "updated": "2026-12-22T21:11:55Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-retina-13-a1502-x304-m-218ffe",
+      "title": "Apple MacBook Pro Retina 13' A1502 X304 MLB 051-1573 820-4924 (12-19-2014) schematic",
+      "description": "",
+      "added": "2026-12-22T21:11:50Z",
+      "updated": "2026-12-22T21:11:50Z",
+      "release_id": 493543253,
+      "tag": "m-apple-macbook-pro-retina-13-a1502-x304-m-218ffe",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_Retina_13_A1502_X304_MLB_051-1573_820-4924_12-19-2014_schematic.pdf",
+        "original_name": "Apple MacBook Pro Retina 13' A1502 X304 MLB 051-1573 820-4924 (12-19-2014) schematic.pdf",
+        "size": 1459916,
+        "sha256": "c39e877e6b3f635b8672592dfd0245b3256a779793c017addb9eac8e0969ef30",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-retina-13-a1502-x304-m-218ffe/Apple_MacBook_Pro_Retina_13_A1502_X304_MLB_051-1573_820-4924_12-19-2014_schematic.pdf",
+        "asset_id": 923963105
+      }
+    },
     {
       "id": "apple-macbook-pro-retina-13-a1502-j44-ml-111797",
       "title": "Apple MacBook Pro Retina 13' A1502 J44 MLB-4G 051-0052 820-3536 (08-20-2013) schematic",
