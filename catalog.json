@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:09:57Z",
+  "updated": "2026-12-22T16:10:05Z",
   "models": [
+    {
+      "id": "ms-7396l2-0a-2430f5",
+      "title": "MS-7396L2-0A",
+      "description": "",
+      "added": "2026-12-22T16:10:01Z",
+      "updated": "2026-12-22T16:10:01Z",
+      "release_id": 493139400,
+      "tag": "m-ms-7396l2-0a-2430f5",
+      "board": null,
+      "pdf": {
+        "name": "MS-7396L2-0A.pdf",
+        "original_name": "MS-7396L2-0A.pdf",
+        "size": 1088128,
+        "sha256": "2bc28cc43b6856ec27c47c66a670aecf807235531150b56a997add6b05349d7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7396l2-0a-2430f5/MS-7396L2-0A.pdf",
+        "asset_id": 922571962
+      }
+    },
     {
       "id": "ms-7389l2-0c-0917-1513-6e848f",
       "title": "MS-7389L2-0C-0917-1513",
