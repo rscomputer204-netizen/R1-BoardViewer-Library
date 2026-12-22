@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:33:14Z",
+  "updated": "2026-12-22T20:33:24Z",
   "models": [
+    {
+      "id": "compal-la-4501p-0820-74b139",
+      "title": "Compal LA-4501P_0820",
+      "description": "",
+      "added": "2026-12-22T20:33:21Z",
+      "updated": "2026-12-22T20:33:21Z",
+      "release_id": 493494437,
+      "tag": "m-compal-la-4501p-0820-74b139",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-4501P_0820.pdf",
+        "original_name": "Compal LA-4501P_0820.pdf",
+        "size": 604251,
+        "sha256": "883af8581200541f28d4149697db909fa11de86b69c5efe59456b862f4502180",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-4501p-0820-74b139/Compal_LA-4501P_0820.pdf",
+        "asset_id": 923795807
+      }
+    },
     {
       "id": "compal-gh51z-gh71-la-k851p-rev-1a-bdv-febcc7",
       "title": "Compal GH51Z_GH71 LA-K851P Rev 1A BDV",
