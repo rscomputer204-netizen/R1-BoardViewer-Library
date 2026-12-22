@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:24:32Z",
+  "updated": "2026-12-22T16:24:40Z",
   "models": [
+    {
+      "id": "msi-megabook-m520-ms-1016-325357",
+      "title": "MSI MEGABOOK M520 MS-1016",
+      "description": "",
+      "added": "2026-12-22T16:24:36Z",
+      "updated": "2026-12-22T16:24:36Z",
+      "release_id": 493160580,
+      "tag": "m-msi-megabook-m520-ms-1016-325357",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK_M520_MS-1016.pdf",
+        "original_name": "MSI MEGABOOK M520 MS-1016.pdf",
+        "size": 739291,
+        "sha256": "8231db8f88deb684cb0252776ad84e8ef1291ae6fb46b553f5ccc479c77dbe51",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-m520-ms-1016-325357/MSI_MEGABOOK_M520_MS-1016.pdf",
+        "asset_id": 922642160
+      }
+    },
     {
       "id": "msi-megabook-m510-m510c-ms-1003-0c-d8b60d",
       "title": "MSI MEGABOOK M510 - M510C MS-1003-0C",
