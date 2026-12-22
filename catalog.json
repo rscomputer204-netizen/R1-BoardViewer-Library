@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:14:18Z",
+  "updated": "2026-12-22T21:14:29Z",
   "models": [
+    {
+      "id": "ginsu-k51-dvt-051-7840-d454dd",
+      "title": "GINSU K51 DVT 051 7840",
+      "description": "",
+      "added": "2026-12-22T21:14:23Z",
+      "updated": "2026-12-22T21:14:23Z",
+      "release_id": 493546505,
+      "tag": "m-ginsu-k51-dvt-051-7840-d454dd",
+      "board": null,
+      "pdf": {
+        "name": "GINSU_K51_DVT_051_7840.pdf",
+        "original_name": "GINSU K51 DVT  051 7840.pdf",
+        "size": 2501404,
+        "sha256": "8cee7603b3729d647551343d8a0ac7603c70d124cd24e422d83176012f501c64",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ginsu-k51-dvt-051-7840-d454dd/GINSU_K51_DVT_051_7840.pdf",
+        "asset_id": 923974246
+      }
+    },
     {
       "id": "apple-k94-chopin-820-3069-a-ra-schematic-ad6bb0",
       "title": "apple_k94_chopin_820-3069-a_ra_schematics",
