@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:28Z",
+  "updated": "2026-12-22T20:19:38Z",
   "models": [
+    {
+      "id": "8935g-ab64ce",
+      "title": "8935G",
+      "description": "",
+      "added": "2026-12-22T20:19:33Z",
+      "updated": "2026-12-22T20:19:33Z",
+      "release_id": 493476346,
+      "tag": "m-8935g-ab64ce",
+      "board": null,
+      "pdf": {
+        "name": "8935G.pdf",
+        "original_name": "8935G .pdf",
+        "size": 801500,
+        "sha256": "7602801174543c93b26314bcafcead174d08c9fd5002de31ea80dd9a35d27ecf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-8935g-ab64ce/8935G.pdf",
+        "asset_id": 923733575
+      }
+    },
     {
       "id": "8735zg-530f6a",
       "title": "8735ZG",
