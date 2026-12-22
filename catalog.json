@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:35:52Z",
+  "updated": "2026-12-22T16:36:01Z",
   "models": [
+    {
+      "id": "msi-ms-7562-rev-10-d7928b",
+      "title": "MSI MS-7562 REV. 10",
+      "description": "",
+      "added": "2026-12-22T16:35:57Z",
+      "updated": "2026-12-22T16:35:57Z",
+      "release_id": 493177220,
+      "tag": "m-msi-ms-7562-rev-10-d7928b",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7562_REV._10.pdf",
+        "original_name": "MSI MS-7562 REV. 10.pdf",
+        "size": 1393983,
+        "sha256": "eea133c6602d2398a8143ddcd8cfccc19d084db4f503c797fdb6e1a79adb911c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7562-rev-10-d7928b/MSI_MS-7562_REV._10.pdf",
+        "asset_id": 922697382
+      }
+    },
     {
       "id": "msi-ms-7561c1-rev-1-1-62c64b",
       "title": "MSI MS-7561C1 REV. 1.1",
