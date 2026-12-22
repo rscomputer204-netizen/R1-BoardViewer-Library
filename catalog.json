@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:23:39Z",
+  "updated": "2026-12-22T20:23:48Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-573g-1-da0zrtmb6d0-quanta-3a5e38",
+      "title": "Acer Aspire E5-573G=1=DA0ZRTMB6D0_Quanta ZRTA_GDDR3_BDW_ULT",
+      "description": "",
+      "added": "2026-12-22T20:23:43Z",
+      "updated": "2026-12-22T20:23:43Z",
+      "release_id": 493481943,
+      "tag": "m-acer-aspire-e5-573g-1-da0zrtmb6d0-quanta-3a5e38",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-573G_1_DA0ZRTMB6D0_Quanta_ZRTA_GDDR3_BDW_ULT.pdf",
+        "original_name": "Acer Aspire E5-573G=1=DA0ZRTMB6D0_Quanta ZRTA_GDDR3_BDW_ULT.pdf",
+        "size": 1354338,
+        "sha256": "bf056382a90254d58bfe84a84babb1fa06f9afa6eda3ceb8e1a93f45dbcab7b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-573g-1-da0zrtmb6d0-quanta-3a5e38/Acer_Aspire_E5-573G_1_DA0ZRTMB6D0_Quanta_ZRTA_GDDR3_BDW_ULT.pdf",
+        "asset_id": 923752020
+      }
+    },
     {
       "id": "acer-aspire-e5-573g-v3-574g-quanta-zrt-z-e19cec",
       "title": "Acer Aspire E5-573G V3-574G Quanta ZRT ZRTA DA0ZRTMB6D0",
