@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:20Z",
+  "updated": "2026-12-22T20:38:30Z",
   "models": [
+    {
+      "id": "la-h792p-eh7lw-eh5lw-fh5tw-eh7lc-eh5lc-u-8609ed",
+      "title": "LA-H792P EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0 Acer Aspire 3 N19C1 A315-54 A315-54G",
+      "description": "",
+      "added": "2026-12-22T20:38:24Z",
+      "updated": "2026-12-22T20:38:24Z",
+      "release_id": 493501180,
+      "tag": "m-la-h792p-eh7lw-eh5lw-fh5tw-eh7lc-eh5lc-u-8609ed",
+      "board": null,
+      "pdf": {
+        "name": "LA-H792P_EH7LW_EH5LW_FH5TW_EH7LC_EH5LC_UMA_REV_2.0_Acer_Aspire_3_N19C1_A315-54_A315-54G.pdf",
+        "original_name": "LA-H792P EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0 Acer Aspire 3 N19C1 A315-54 A315-54G.pdf",
+        "size": 2013333,
+        "sha256": "c76bfb71ed8b269ecbf7bea3dbd84e0d3986e6e63f948db51ae654c52fc6d952",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-h792p-eh7lw-eh5lw-fh5tw-eh7lc-eh5lc-u-8609ed/LA-H792P_EH7LW_EH5LW_FH5TW_EH7LC_EH5LC_UMA_REV_2.0_Acer_Aspire_3_N19C1_A315-54_A315-54G.pdf",
+        "asset_id": 923818915
+      }
+    },
     {
       "id": "la-h781p-r1a-mb-dis-20190520-bdv-9a2436",
       "title": "LA-H781P -R1A_MB_DIS_20190520 (BDV)",
