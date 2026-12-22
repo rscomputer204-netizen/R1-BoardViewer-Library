@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:48:32Z",
+  "updated": "2026-12-22T15:48:40Z",
   "models": [
+    {
+      "id": "ms7204-0a-0714-a-9e04ae",
+      "title": "ms7204-0a-0714_a",
+      "description": "",
+      "added": "2026-12-22T15:48:36Z",
+      "updated": "2026-12-22T15:48:36Z",
+      "release_id": 493106596,
+      "tag": "m-ms7204-0a-0714-a-9e04ae",
+      "board": null,
+      "pdf": {
+        "name": "ms7204-0a-0714_a.pdf",
+        "original_name": "ms7204-0a-0714_a.pdf",
+        "size": 919478,
+        "sha256": "e8f3ecde96dd9dce7830490287a325b2c845a2f2d0e07fde9a54ce5ecddd9cfd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7204-0a-0714-a-9e04ae/ms7204-0a-0714_a.pdf",
+        "asset_id": 922467375
+      }
+    },
     {
       "id": "ms-7198-100-aa9211",
       "title": "ms-7198-100",
