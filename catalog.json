@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:26:38Z",
+  "updated": "2026-12-22T20:26:48Z",
   "models": [
+    {
+      "id": "acer-swift-3-sf314-57-huaqin-nb8511-12-v-0c2c63",
+      "title": "Acer Swift 3 SF314-57 (Huaqin NB8511-12) ver 1.0 schematic",
+      "description": "",
+      "added": "2026-12-22T20:26:42Z",
+      "updated": "2026-12-22T20:26:42Z",
+      "release_id": 493486083,
+      "tag": "m-acer-swift-3-sf314-57-huaqin-nb8511-12-v-0c2c63",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Swift_3_SF314-57_Huaqin_NB8511-12_ver_1.0_schematic.pdf",
+        "original_name": "Acer Swift 3 SF314-57 (Huaqin NB8511-12) ver 1.0 schematic.pdf",
+        "size": 2452855,
+        "sha256": "62f17499646d112bea7cec9140d0708acf7e7ea5f8a14a7acfcde3edd7e06599",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-3-sf314-57-huaqin-nb8511-12-v-0c2c63/Acer_Swift_3_SF314-57_Huaqin_NB8511-12_ver_1.0_schematic.pdf",
+        "asset_id": 923765911
+      }
+    },
     {
       "id": "acer-spin-5-sp513-55n-wistron-milgauss-t-6b1539",
       "title": "Acer Spin 5 SP513-55N - Wistron Milgauss_TL - 203022-1",
