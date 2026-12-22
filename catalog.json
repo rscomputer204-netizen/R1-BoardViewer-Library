@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:35:54Z",
+  "updated": "2026-12-22T20:36:03Z",
   "models": [
+    {
+      "id": "daz8vmb18d0-rev-d-schematic-2b862b",
+      "title": "DAZ8VMB18D0 REV. D SCHEMATIC",
+      "description": "",
+      "added": "2026-12-22T20:35:59Z",
+      "updated": "2026-12-22T20:35:59Z",
+      "release_id": 493498127,
+      "tag": "m-daz8vmb18d0-rev-d-schematic-2b862b",
+      "board": null,
+      "pdf": {
+        "name": "DAZ8VMB18D0_REV._D_SCHEMATIC.pdf",
+        "original_name": "DAZ8VMB18D0 REV. D SCHEMATIC.pdf",
+        "size": 1714944,
+        "sha256": "3a636ba23cbcdbf22532432bd69fea818c59e39a23f9c981cad902327dbf9f87",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-daz8vmb18d0-rev-d-schematic-2b862b/DAZ8VMB18D0_REV._D_SCHEMATIC.pdf",
+        "asset_id": 923807542
+      }
+    },
     {
       "id": "da0zrwmb6g0-zoro-ba50-sl-zrw-zrwa-skl-c-b73041",
       "title": "DA0ZRWMB6G0 Zoro(BA50)_SL (ZRW ZRWA) SKL_ C TEST 0720 PDF",
