@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:21:06Z",
+  "updated": "2026-12-22T20:21:17Z",
   "models": [
+    {
+      "id": "acer-aspire-1410-aod1410-boardview-077cee",
+      "title": "Acer Aspire 1410 AOD1410 BOARDVIEW",
+      "description": "",
+      "added": "2026-12-22T20:21:13Z",
+      "updated": "2026-12-22T20:21:13Z",
+      "release_id": 493478691,
+      "tag": "m-acer-aspire-1410-aod1410-boardview-077cee",
+      "board": {
+        "name": "Acer_Aspire_1410_AOD1410_BOARDVIEW.brd",
+        "original_name": "Acer Aspire 1410 AOD1410 BOARDVIEW.brd",
+        "size": 204134,
+        "sha256": "5c271a4a9d98173e61d8fa6e72ad23589b5ab2107bb3afdb7f102129ed4c0fa8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-1410-aod1410-boardview-077cee/Acer_Aspire_1410_AOD1410_BOARDVIEW.brd",
+        "asset_id": 923741012
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-3-a315-56-compal-la-j801p-fh-abe4c6",
       "title": "Acer Aspire 3 A315-56 - Compal LA-J801P FH5LI",
