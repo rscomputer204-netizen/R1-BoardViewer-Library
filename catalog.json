@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:49:34Z",
+  "updated": "2026-12-22T15:49:41Z",
   "models": [
+    {
+      "id": "ms7204-100-0829-17c9c4",
+      "title": "MS7204-100-0829",
+      "description": "",
+      "added": "2026-12-22T15:49:38Z",
+      "updated": "2026-12-22T15:49:38Z",
+      "release_id": 493108094,
+      "tag": "m-ms7204-100-0829-17c9c4",
+      "board": null,
+      "pdf": {
+        "name": "MS7204-100-0829.pdf",
+        "original_name": "MS7204-100-0829.pdf",
+        "size": 1056509,
+        "sha256": "e04c3abedb2ed1db5343ff046d6655b0714ea8e13402466bddfdb1cdf517115d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7204-100-0829-17c9c4/MS7204-100-0829.pdf",
+        "asset_id": 922472090
+      }
+    },
     {
       "id": "ms-7204-31-060907k1-3e97f8",
       "title": "MS-7204-31-060907K1",
