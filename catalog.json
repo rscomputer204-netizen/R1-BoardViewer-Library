@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:56Z",
+  "updated": "2026-12-22T20:56:05Z",
   "models": [
+    {
+      "id": "touch-pad-board-00e6ca",
+      "title": "Touch Pad board",
+      "description": "",
+      "added": "2026-12-22T20:56:01Z",
+      "updated": "2026-12-22T20:56:01Z",
+      "release_id": 493523208,
+      "tag": "m-touch-pad-board-00e6ca",
+      "board": null,
+      "pdf": {
+        "name": "Touch_Pad_board.pdf",
+        "original_name": "Touch Pad board.pdf",
+        "size": 114316,
+        "sha256": "b3d261c789cfeda982dbc7edc57a630c1accc8d8c334e8d32b15afeebbf90170",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-touch-pad-board-00e6ca/Touch_Pad_board.pdf",
+        "asset_id": 923898600
+      }
+    },
     {
       "id": "stanford-zhxs-mb-ramp-schematics-6d1fca",
       "title": "Stanford(ZHXS)_MB_RAMP_SCHEMATICS",
