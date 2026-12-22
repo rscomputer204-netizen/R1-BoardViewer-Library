@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:14:22Z",
+  "updated": "2026-12-22T16:14:31Z",
   "models": [
+    {
+      "id": "ms-7420n1-0a-970121-b-8edc22",
+      "title": "MS-7420N1-0A-970121-B",
+      "description": "",
+      "added": "2026-12-22T16:14:26Z",
+      "updated": "2026-12-22T16:14:26Z",
+      "release_id": 493145990,
+      "tag": "m-ms-7420n1-0a-970121-b-8edc22",
+      "board": null,
+      "pdf": {
+        "name": "MS-7420N1-0A-970121-B.pdf",
+        "original_name": "MS-7420N1-0A-970121-B.pdf",
+        "size": 1270895,
+        "sha256": "b5c80fcd37a0f645fef1e5040e5d4c8f2535147cb1b3d5125b633670bc1dd95d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7420n1-0a-970121-b-8edc22/MS-7420N1-0A-970121-B.pdf",
+        "asset_id": 922593033
+      }
+    },
     {
       "id": "ms-7419n1-0a-970122-eb985f",
       "title": "MS-7419N1-0A-970122",
