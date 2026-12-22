@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:26:13Z",
+  "updated": "2026-12-22T16:26:22Z",
   "models": [
+    {
+      "id": "msi-ms-16gh-ms-16gh1-gp60-2pe-rev-0a-5feb61",
+      "title": "MSI MS-16GH MS-16GH1 GP60 2PE REV 0A",
+      "description": "",
+      "added": "2026-12-22T16:26:17Z",
+      "updated": "2026-12-22T16:26:17Z",
+      "release_id": 493163005,
+      "tag": "m-msi-ms-16gh-ms-16gh1-gp60-2pe-rev-0a-5feb61",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-16GH_MS-16GH1_GP60_2PE_REV_0A.pdf",
+        "original_name": "MSI MS-16GH MS-16GH1 GP60 2PE REV 0A.pdf",
+        "size": 2125064,
+        "sha256": "b5223e06e6d891148f6241993f7a79b3baa9c2e650d95f4cac5f57bc3a16e6a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-16gh-ms-16gh1-gp60-2pe-rev-0a-5feb61/MSI_MS-16GH_MS-16GH1_GP60_2PE_REV_0A.pdf",
+        "asset_id": 922650029
+      }
+    },
     {
       "id": "msi-ms-16f21-ms-16d2-rev-0c-0701-1d4d25",
       "title": "MSI MS-16F21 MS-16D2 REV. 0C 0701",
