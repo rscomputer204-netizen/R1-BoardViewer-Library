@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:21Z",
+  "updated": "2026-12-22T20:56:29Z",
   "models": [
+    {
+      "id": "usb-board-437d43",
+      "title": "USB_Board",
+      "description": "",
+      "added": "2026-12-22T20:56:25Z",
+      "updated": "2026-12-22T20:56:25Z",
+      "release_id": 493523680,
+      "tag": "m-usb-board-437d43",
+      "board": null,
+      "pdf": {
+        "name": "USB_Board.pdf",
+        "original_name": "USB_Board.pdf",
+        "size": 121381,
+        "sha256": "4a6f76b51665045d10b6a58f64759a58739dd6a9fb9acb22ed586fd194c2177e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-usb-board-437d43/USB_Board.pdf",
+        "asset_id": 923900146
+      }
+    },
     {
       "id": "usb-board-ebd8b9",
       "title": "USB Board",
