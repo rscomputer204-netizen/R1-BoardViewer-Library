@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:01Z",
+  "updated": "2026-12-22T16:22:08Z",
   "models": [
+    {
+      "id": "msi-6507-a8e3e6",
+      "title": "MSI 6507",
+      "description": "",
+      "added": "2026-12-22T16:22:05Z",
+      "updated": "2026-12-22T16:22:05Z",
+      "release_id": 493156959,
+      "tag": "m-msi-6507-a8e3e6",
+      "board": null,
+      "pdf": {
+        "name": "MSI_6507.pdf",
+        "original_name": "MSI 6507.pdf",
+        "size": 612477,
+        "sha256": "3840a395e2300914ebc0c68942250e1f0e3e0c35d22254fcf0c3650b341d96d5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-6507-a8e3e6/MSI_6507.pdf",
+        "asset_id": 922630371
+      }
+    },
     {
       "id": "msi-1003hc-r1-2-6e646a",
       "title": "MSI 1003HC R1.2",
