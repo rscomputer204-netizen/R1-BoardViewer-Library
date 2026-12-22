@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:24:16Z",
+  "updated": "2026-12-22T16:24:24Z",
   "models": [
+    {
+      "id": "msi-megabook-l610i-ms-1002-rev-0c-c3fb04",
+      "title": "MSI MEGABOOK L610I MS-1002 REV. 0C",
+      "description": "",
+      "added": "2026-12-22T16:24:20Z",
+      "updated": "2026-12-22T16:24:20Z",
+      "release_id": 493160233,
+      "tag": "m-msi-megabook-l610i-ms-1002-rev-0c-c3fb04",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK_L610I_MS-1002_REV._0C.pdf",
+        "original_name": "MSI MEGABOOK L610I MS-1002 REV. 0C.pdf",
+        "size": 1077789,
+        "sha256": "bb3074bc728a7142b2716a84629846353403c882d0502e8d48093576a4580bfd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-l610i-ms-1002-rev-0c-c3fb04/MSI_MEGABOOK_L610I_MS-1002_REV._0C.pdf",
+        "asset_id": 922640964
+      }
+    },
     {
       "id": "msi-megabook-gx710-ms-171a1-11-rev-10-d0297e",
       "title": "MSI MEGABOOK GX710 MS-171A1-11 REV. 10",
