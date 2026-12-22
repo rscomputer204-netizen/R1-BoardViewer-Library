@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:04Z",
+  "updated": "2026-12-22T16:25:17Z",
   "models": [
+    {
+      "id": "msi-megabook-m660-ms-1034-rev-0a-36fb43",
+      "title": "MSI MEGABOOK-M660-MS-1034-REV.-0A",
+      "description": "",
+      "added": "2026-12-22T16:25:14Z",
+      "updated": "2026-12-22T16:25:14Z",
+      "release_id": 493161499,
+      "tag": "m-msi-megabook-m660-ms-1034-rev-0a-36fb43",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-M660-MS-1034-REV.-0A.pdf",
+        "original_name": "MSI MEGABOOK-M660-MS-1034-REV.-0A.pdf",
+        "size": 732475,
+        "sha256": "683f4ac6ac3a0a2dde30d9bf215172302cacc2631deb46abdb9c6df01354501f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-m660-ms-1034-rev-0a-36fb43/MSI_MEGABOOK-M660-MS-1034-REV.-0A.pdf",
+        "asset_id": 922645084
+      }
+    },
     {
       "id": "msi-megabook-l720-ms-1047-alviso-rev-10-2cf396",
       "title": "MSI MEGABOOK-L720-MS-1047-ALVISO-REV.-10",
