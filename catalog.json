@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:52:28Z",
+  "updated": "2026-12-22T15:52:38Z",
   "models": [
+    {
+      "id": "ms-7231-v40-lite-5b88ac",
+      "title": "ms-7231-v40-lite",
+      "description": "",
+      "added": "2026-12-22T15:52:33Z",
+      "updated": "2026-12-22T15:52:33Z",
+      "release_id": 493112334,
+      "tag": "m-ms-7231-v40-lite-5b88ac",
+      "board": null,
+      "pdf": {
+        "name": "ms-7231-v40-lite.pdf",
+        "original_name": "ms-7231-v40-lite.pdf",
+        "size": 1273108,
+        "sha256": "abf6a17c11dd178dac8a0439c20b0f8768a65d245672ad546046b41a32df699b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7231-v40-lite-5b88ac/ms-7231-v40-lite.pdf",
+        "asset_id": 922485386
+      }
+    },
     {
       "id": "ms-7231-v30-std-385f6c",
       "title": "MS-7231-V30-STD",
