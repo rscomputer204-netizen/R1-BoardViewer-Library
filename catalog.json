@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:47:21Z",
+  "updated": "2026-12-22T20:47:30Z",
   "models": [
+    {
+      "id": "20080515100414-befb57",
+      "title": "20080515100414",
+      "description": "",
+      "added": "2026-12-22T20:47:26Z",
+      "updated": "2026-12-22T20:47:26Z",
+      "release_id": 493512850,
+      "tag": "m-20080515100414-befb57",
+      "board": {
+        "name": "20080515100414.bdv",
+        "original_name": "20080515100414.bdv",
+        "size": 670818,
+        "sha256": "f6686a6424e77364f9bdee136607a0109c7beb7fdb5f61a495db23ba3c88ba48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-20080515100414-befb57/20080515100414.bdv",
+        "asset_id": 923860597
+      },
+      "pdf": null
+    },
     {
       "id": "08252-sb-307f56",
       "title": "08252-sb",
