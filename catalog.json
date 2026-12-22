@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:30Z",
+  "updated": "2026-12-22T20:38:38Z",
   "models": [
+    {
+      "id": "la-k281p-rev-1a-boardview-337f2a",
+      "title": "LA-K281P Rev 1A BoardView",
+      "description": "",
+      "added": "2026-12-22T20:38:34Z",
+      "updated": "2026-12-22T20:38:34Z",
+      "release_id": 493501372,
+      "tag": "m-la-k281p-rev-1a-boardview-337f2a",
+      "board": {
+        "name": "LA-K281P_Rev_1A_BoardView.bdv",
+        "original_name": "LA-K281P Rev 1A BoardView.bdv",
+        "size": 861059,
+        "sha256": "35febb83caa4ae6d13b5a712e20a3a80b0f1eb904960241d4eafefc67e149913",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-k281p-rev-1a-boardview-337f2a/LA-K281P_Rev_1A_BoardView.bdv",
+        "asset_id": 923819623
+      },
+      "pdf": null
+    },
     {
       "id": "la-h792p-eh7lw-eh5lw-fh5tw-eh7lc-eh5lc-u-8609ed",
       "title": "LA-H792P EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0 Acer Aspire 3 N19C1 A315-54 A315-54G",
