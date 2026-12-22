@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:26:31Z",
+  "updated": "2026-12-22T16:26:39Z",
   "models": [
+    {
+      "id": "msi-ms-95v7-rev-0a-c3a31a",
+      "title": "MSI MS-95V7 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:26:35Z",
+      "updated": "2026-12-22T16:26:35Z",
+      "release_id": 493163449,
+      "tag": "m-msi-ms-95v7-rev-0a-c3a31a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-95V7_REV._0A.pdf",
+        "original_name": "MSI MS-95V7 REV. 0A.pdf",
+        "size": 94615,
+        "sha256": "51327b9828bb5035d818aa120ca9c95a74c260e21f74f3a50699af5d04308f38",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-95v7-rev-0a-c3a31a/MSI_MS-95V7_REV._0A.pdf",
+        "asset_id": 922651476
+      }
+    },
     {
       "id": "msi-ms-16j51-0a-ms-1795-f68f50",
       "title": "MSI MS-16J51 0A MS-1795",
