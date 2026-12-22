@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:09Z",
+  "updated": "2026-12-22T21:16:17Z",
   "models": [
+    {
+      "id": "m87-ir-board-051-7494-22f069",
+      "title": "M87 IR BOARD - 051-7494",
+      "description": "",
+      "added": "2026-12-22T21:16:14Z",
+      "updated": "2026-12-22T21:16:14Z",
+      "release_id": 493548812,
+      "tag": "m-m87-ir-board-051-7494-22f069",
+      "board": null,
+      "pdf": {
+        "name": "M87_IR_BOARD_-_051-7494.pdf",
+        "original_name": "M87 IR BOARD - 051-7494.pdf",
+        "size": 12823,
+        "sha256": "92ef7d174ec48348c5db56f4a8f5a835dea73300628c905d2a7f2a56e3352724",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m87-ir-board-051-7494-22f069/M87_IR_BOARD_-_051-7494.pdf",
+        "asset_id": 923982170
+      }
+    },
     {
       "id": "m1-dvt-goatee-dvt-051-7007-daae01",
       "title": "M1_DVT_GOATEE DVT - 051-7007",
