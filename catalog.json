@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:36:12Z",
+  "updated": "2026-12-22T20:36:23Z",
   "models": [
+    {
+      "id": "eiffel-2-icl-aspire-c24-963-aio-19450-sa-c235bc",
+      "title": "Eiffel_2_ICL (Aspire C24-963 AiO) 19450-SA PDF",
+      "description": "",
+      "added": "2026-12-22T20:36:17Z",
+      "updated": "2026-12-22T20:36:17Z",
+      "release_id": 493498486,
+      "tag": "m-eiffel-2-icl-aspire-c24-963-aio-19450-sa-c235bc",
+      "board": null,
+      "pdf": {
+        "name": "Eiffel_2_ICL_Aspire_C24-963_AiO_19450-SA_PDF.pdf",
+        "original_name": "Eiffel_2_ICL (Aspire C24-963 AiO) 19450-SA PDF .pdf",
+        "size": 2047949,
+        "sha256": "55ade2590f6c6c3b9b1468631e9d84c50dc67350d6d216cd63167f3dd77a4ce3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-eiffel-2-icl-aspire-c24-963-aio-19450-sa-c235bc/Eiffel_2_ICL_Aspire_C24-963_AiO_19450-SA_PDF.pdf",
+        "asset_id": 923809215
+      }
+    },
     {
       "id": "dazqsamb6f1-rev-f-4f7cc9",
       "title": "DAZQSAMB6F1 REV F",
