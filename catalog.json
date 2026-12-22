@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:48Z",
+  "updated": "2026-12-22T20:19:58Z",
   "models": [
+    {
+      "id": "12313-1-acer-v5-132p-66dd88",
+      "title": "12313-1 Acer V5-132P",
+      "description": "",
+      "added": "2026-12-22T20:19:53Z",
+      "updated": "2026-12-22T20:19:53Z",
+      "release_id": 493476777,
+      "tag": "m-12313-1-acer-v5-132p-66dd88",
+      "board": null,
+      "pdf": {
+        "name": "12313-1_Acer_V5-132P.pdf",
+        "original_name": "12313-1 Acer V5-132P.pdf",
+        "size": 1718015,
+        "sha256": "2ea45d67f6536eecbdbba368374e9022fbeaeb3e466910ec7c31db9128db76ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-12313-1-acer-v5-132p-66dd88/12313-1_Acer_V5-132P.pdf",
+        "asset_id": 923735005
+      }
+    },
     {
       "id": "8943g-796df3",
       "title": "8943G",
