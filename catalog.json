@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:02:08Z",
+  "updated": "2026-12-22T21:02:17Z",
   "models": [
+    {
+      "id": "a2179-820-01958-brd-d9caf9",
+      "title": "A2179 820-01958 BRD",
+      "description": "",
+      "added": "2026-12-22T21:02:12Z",
+      "updated": "2026-12-22T21:02:12Z",
+      "release_id": 493531335,
+      "tag": "m-a2179-820-01958-brd-d9caf9",
+      "board": {
+        "name": "A2179_820-01958_BRD.brd",
+        "original_name": "A2179 820-01958 BRD.brd",
+        "size": 617251,
+        "sha256": "9cc3e9ee9252b7a217f15c9b061ff70453782b37bfe8b6a9ff026b514c27dd0c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a2179-820-01958-brd-d9caf9/A2179_820-01958_BRD.brd",
+        "asset_id": 923923758
+      },
+      "pdf": null
+    },
     {
       "id": "a1708-ecm3154-820-00840-a-schematic-2ebbb5",
       "title": "A1708 ECM3154 820-00840-A schematic",
