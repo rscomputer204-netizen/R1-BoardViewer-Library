@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:07:33Z",
+  "updated": "2026-12-22T21:07:41Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-a1286-mbp-mlb-051-7-232b95",
+      "title": "Apple MacBook Pro 15 A1286 MBP,MLB 051-7546 820-2330 RevA.0.0 (08-18-2008) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:07:37Z",
+      "updated": "2026-12-22T21:07:37Z",
+      "release_id": 493537820,
+      "tag": "m-apple-macbook-pro-15-a1286-mbp-mlb-051-7-232b95",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_15_A1286_MBP_MLB_051-7546_820-2330_RevA.0.0_08-18-2008_Schematics.pdf",
+        "original_name": "Apple MacBook Pro 15 A1286 MBP,MLB 051-7546 820-2330 RevA.0.0 (08-18-2008) Schematics.pdf",
+        "size": 1561867,
+        "sha256": "05322673e503937cce8fceeee065871e93c4417c1ee2beb2b7d598a25d5192de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-a1286-mbp-mlb-051-7-232b95/Apple_MacBook_Pro_15_A1286_MBP_MLB_051-7546_820-2330_RevA.0.0_08-18-2008_Schematics.pdf",
+        "asset_id": 923945847
+      }
+    },
     {
       "id": "apple-macbook-pro-15-a1280-a1286-k19-pvt-d17e1c",
       "title": "Apple Macbook Pro 15 A1280 A1286 K19 PVT MBP 051-7892 820-2523 RevA00 (04-24-2009) Schemat",
