@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:59Z",
+  "updated": "2026-12-22T21:13:08Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-a1278-13-m97a-mlb-8053e0",
+      "title": "Apple Macbook Unibody A1278 13 M97A MLB 051-7918 820-2327 RevC (03-11-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:13:04Z",
+      "updated": "2026-12-22T21:13:04Z",
+      "release_id": 493544828,
+      "tag": "m-apple-macbook-unibody-a1278-13-m97a-mlb-8053e0",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Unibody_A1278_13_M97A_MLB_051-7918_820-2327_RevC_03-11-2009_Schematics.pdf",
+        "original_name": "Apple Macbook Unibody A1278 13 M97A MLB 051-7918 820-2327 RevC (03-11-2009) Schematics.pdf",
+        "size": 1086320,
+        "sha256": "d562cc5369e2cf334fa68ce4b427dc873bbfdf0c762c890a4f025981d3ecb010",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-a1278-13-m97a-mlb-8053e0/Apple_Macbook_Unibody_A1278_13_M97A_MLB_051-7918_820-2327_RevC_03-11-2009_Schematics.pdf",
+        "asset_id": 923968232
+      }
+    },
     {
       "id": "apple-macbook-unibody-a1278-13-m97a-mlb-79c745",
       "title": "Apple Macbook Unibody A1278 13 M97A MLB 051-7918 820-2327 Rev C 03-11-2009",
