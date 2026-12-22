@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:31:17Z",
+  "updated": "2026-12-22T20:31:28Z",
   "models": [
+    {
+      "id": "aspire-5541g-fc6ca3",
+      "title": "ASPIRE 5541G",
+      "description": "",
+      "added": "2026-12-22T20:31:21Z",
+      "updated": "2026-12-22T20:31:21Z",
+      "release_id": 493491864,
+      "tag": "m-aspire-5541g-fc6ca3",
+      "board": null,
+      "pdf": {
+        "name": "ASPIRE_5541G.pdf",
+        "original_name": "ASPIRE 5541G.pdf",
+        "size": 1876645,
+        "sha256": "0d365789ab431092d6a7f394b8f0a2de98a3e539d7f2274d1889dee18db7e0ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5541g-fc6ca3/ASPIRE_5541G.pdf",
+        "asset_id": 923786891
+      }
+    },
     {
       "id": "aspire-5336-5736z-37264c",
       "title": "Aspire 5336-5736Z",
