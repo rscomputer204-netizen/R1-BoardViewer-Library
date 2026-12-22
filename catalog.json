@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:52:03Z",
+  "updated": "2026-12-22T15:52:12Z",
   "models": [
+    {
+      "id": "ms-7231-v20-945gz-b46ed7",
+      "title": "ms-7231-v20-945gz",
+      "description": "",
+      "added": "2026-12-22T15:52:08Z",
+      "updated": "2026-12-22T15:52:08Z",
+      "release_id": 493111744,
+      "tag": "m-ms-7231-v20-945gz-b46ed7",
+      "board": null,
+      "pdf": {
+        "name": "ms-7231-v20-945gz.pdf",
+        "original_name": "ms-7231-v20-945gz.pdf",
+        "size": 1089782,
+        "sha256": "4276d234feec080ff0cc8872f120c49eb25513ca959f00e00cf19678b0d6ad04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7231-v20-945gz-b46ed7/ms-7231-v20-945gz.pdf",
+        "asset_id": 922483508
+      }
+    },
     {
       "id": "ms-7231-30-828e09",
       "title": "MS-7231-30",
