@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:03:30Z",
+  "updated": "2026-12-22T16:03:39Z",
   "models": [
+    {
+      "id": "ms-7313-11-f5ecce",
+      "title": "ms-7313-11",
+      "description": "",
+      "added": "2026-12-22T16:03:35Z",
+      "updated": "2026-12-22T16:03:35Z",
+      "release_id": 493129927,
+      "tag": "m-ms-7313-11-f5ecce",
+      "board": null,
+      "pdf": {
+        "name": "ms-7313-11.pdf",
+        "original_name": "ms-7313-11.pdf",
+        "size": 1136933,
+        "sha256": "f306fcabd2cb4a614294e7e0da0681dab57960676bfcdcd342160bdb7ddd1267",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7313-11-f5ecce/ms-7313-11.pdf",
+        "asset_id": 922540243
+      }
+    },
     {
       "id": "ms-7313-10-b448b4",
       "title": "ms-7313-10",
