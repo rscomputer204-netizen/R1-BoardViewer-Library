@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:18:41Z",
+  "updated": "2026-12-22T16:18:49Z",
   "models": [
+    {
+      "id": "ms652700a-370297",
+      "title": "ms652700a",
+      "description": "",
+      "added": "2026-12-22T16:18:46Z",
+      "updated": "2026-12-22T16:18:46Z",
+      "release_id": 493152282,
+      "tag": "m-ms652700a-370297",
+      "board": null,
+      "pdf": {
+        "name": "ms652700a.pdf",
+        "original_name": "ms652700a.PDF",
+        "size": 551628,
+        "sha256": "460120c1dc6b4e04ea8fc26edb6808e02a06e755ae2d272db74e6cbad38dd73c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms652700a-370297/ms652700a.pdf",
+        "asset_id": 922614375
+      }
+    },
     {
       "id": "ms652600b-fcc48a",
       "title": "MS652600B",
