@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:53:48Z",
+  "updated": "2026-12-22T20:54:00Z",
   "models": [
+    {
+      "id": "launch-board-2ac288",
+      "title": "Launch_Board",
+      "description": "",
+      "added": "2026-12-22T20:53:57Z",
+      "updated": "2026-12-22T20:53:57Z",
+      "release_id": 493520607,
+      "tag": "m-launch-board-2ac288",
+      "board": null,
+      "pdf": {
+        "name": "Launch_Board.pdf",
+        "original_name": "Launch_Board.pdf",
+        "size": 121877,
+        "sha256": "5e3da5dd73ed4a9cafb87e09842a0867442da1ff039615d7f0c3d766e10f4dec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-launch-board-2ac288/Launch_Board.pdf",
+        "asset_id": 923889697
+      }
+    },
     {
       "id": "floris-yebisu-nb8511-nb8512-mb-v4-final-dd9599",
       "title": "Floris Yebisu NB8511 NB8512 MB V4 FINAL",
