@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:05:27Z",
+  "updated": "2026-12-22T16:05:35Z",
   "models": [
+    {
+      "id": "ms-7340l2-0a-59f9ea",
+      "title": "MS-7340L2_0A",
+      "description": "",
+      "added": "2026-12-22T16:05:31Z",
+      "updated": "2026-12-22T16:05:31Z",
+      "release_id": 493132774,
+      "tag": "m-ms-7340l2-0a-59f9ea",
+      "board": null,
+      "pdf": {
+        "name": "MS-7340L2_0A.pdf",
+        "original_name": "MS-7340L2_0A.pdf",
+        "size": 849444,
+        "sha256": "e2cd0c63fded6c532578117d10964140953ce3c1f35ff78f8c39e81bf9c35a0f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7340l2-0a-59f9ea/MS-7340L2_0A.pdf",
+        "asset_id": 922549956
+      }
+    },
     {
       "id": "ms7336c1-100-1122-final-ead501",
       "title": "ms7336c1_100_1122-final",
