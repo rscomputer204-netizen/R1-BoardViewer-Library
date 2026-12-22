@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:13:35Z",
+  "updated": "2026-12-22T21:13:43Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-a1342-k87-mlb-ldo-f48901",
+      "title": "APPLE MacBook Unibody A1342 K87 MLB_LDO 051-8561 820-2877 RevC.0.0 (04-26-2010) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:13:39Z",
+      "updated": "2026-12-22T21:13:39Z",
+      "release_id": 493545635,
+      "tag": "m-apple-macbook-unibody-a1342-k87-mlb-ldo-f48901",
+      "board": null,
+      "pdf": {
+        "name": "APPLE_MacBook_Unibody_A1342_K87_MLB_LDO_051-8561_820-2877_RevC.0.0_04-26-2010_Schematics.pdf",
+        "original_name": "APPLE MacBook Unibody A1342 K87 MLB_LDO 051-8561 820-2877 RevC.0.0 (04-26-2010) Schematics.pdf",
+        "size": 1218596,
+        "sha256": "9879b050fac4c69a96406dddbde47ca5d9e1a6e3851f2fb2deef2449daf3c5ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-a1342-k87-mlb-ldo-f48901/APPLE_MacBook_Unibody_A1342_K87_MLB_LDO_051-8561_820-2877_RevC.0.0_04-26-2010_Schematics.pdf",
+        "asset_id": 923970910
+      }
+    },
     {
       "id": "apple-macbook-unibody-a1342-k86-mlb-051-e5faa5",
       "title": "APPLE MacBook Unibody A1342 K86-MLB 051-8407 820-2807 RevA.0.0 (2-25-2010) Schematics",
