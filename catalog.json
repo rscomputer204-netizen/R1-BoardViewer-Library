@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:20:57Z",
+  "updated": "2026-12-22T20:21:06Z",
   "models": [
+    {
+      "id": "acer-aspire-3-a315-56-compal-la-j801p-fh-abe4c6",
+      "title": "Acer Aspire 3 A315-56 - Compal LA-J801P FH5LI",
+      "description": "",
+      "added": "2026-12-22T20:21:02Z",
+      "updated": "2026-12-22T20:21:02Z",
+      "release_id": 493478435,
+      "tag": "m-acer-aspire-3-a315-56-compal-la-j801p-fh-abe4c6",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_3_A315-56_-_Compal_LA-J801P_FH5LI.pdf",
+        "original_name": "Acer Aspire 3 A315-56 - Compal LA-J801P FH5LI.pdf",
+        "size": 12145393,
+        "sha256": "10c7e2c61d4aa7aa117f15467947d4cbd3799abfac70bea6576ff8f6ca9ed60d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-3-a315-56-compal-la-j801p-fh-abe4c6/Acer_Aspire_3_A315-56_-_Compal_LA-J801P_FH5LI.pdf",
+        "asset_id": 923740218
+      }
+    },
     {
       "id": "acer-aspire-3-a315-compal-ih50a-la-l978p-7973ae",
       "title": "ACER Aspire 3 A315 Compal IH50A LA-L978P Rev 1A PDF",
