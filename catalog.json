@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:03:56Z",
+  "updated": "2026-12-22T16:04:04Z",
   "models": [
+    {
+      "id": "ms-7321-v0b-edb835",
+      "title": "ms-7321-v0b",
+      "description": "",
+      "added": "2026-12-22T16:04:00Z",
+      "updated": "2026-12-22T16:04:00Z",
+      "release_id": 493130525,
+      "tag": "m-ms-7321-v0b-edb835",
+      "board": null,
+      "pdf": {
+        "name": "ms-7321-v0b.pdf",
+        "original_name": "ms-7321-v0b.pdf",
+        "size": 1226200,
+        "sha256": "c1b5e2a23b52bc959863e7267781750b73bc2a088bc6c2cda3b12c1a2888c88e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7321-v0b-edb835/ms-7321-v0b.pdf",
+        "asset_id": 922542241
+      }
+    },
     {
       "id": "ms-7321-v0a-4e7d87",
       "title": "ms-7321-v0a",
