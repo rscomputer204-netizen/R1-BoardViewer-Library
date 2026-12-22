@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:59:42Z",
+  "updated": "2026-12-22T20:59:51Z",
   "models": [
+    {
+      "id": "820-01958-a2179-bv-9a5be4",
+      "title": "820-01958 A2179 BV",
+      "description": "",
+      "added": "2026-12-22T20:59:47Z",
+      "updated": "2026-12-22T20:59:47Z",
+      "release_id": 493528253,
+      "tag": "m-820-01958-a2179-bv-9a5be4",
+      "board": {
+        "name": "820-01958_A2179_BV.brd",
+        "original_name": "820-01958 A2179 BV.brd",
+        "size": 617251,
+        "sha256": "9cc3e9ee9252b7a217f15c9b061ff70453782b37bfe8b6a9ff026b514c27dd0c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-01958-a2179-bv-9a5be4/820-01958_A2179_BV.brd",
+        "asset_id": 923913792
+      },
+      "pdf": null
+    },
     {
       "id": "820-01814-boardview-c1bc41",
       "title": "820-01814 Boardview",
