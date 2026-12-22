@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:39:27Z",
+  "updated": "2026-12-22T20:39:37Z",
   "models": [
+    {
+      "id": "quanta-zhva-dazhvamb8c0-boardview-bdv-ca-43b5c0",
+      "title": "QUANTA ZHVA DAZHVAMB8C0 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:39:32Z",
+      "updated": "2026-12-22T20:39:32Z",
+      "release_id": 493502640,
+      "tag": "m-quanta-zhva-dazhvamb8c0-boardview-bdv-ca-43b5c0",
+      "board": {
+        "name": "QUANTA_ZHVA_DAZHVAMB8C0_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "QUANTA  ZHVA DAZHVAMB8C0 BOARDVIEW(BDV)(.CAD)  .cad",
+        "size": 1683694,
+        "sha256": "8005c6894854d4cf056384f655d8943673a41333e26f979387e73316d0758d3a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhva-dazhvamb8c0-boardview-bdv-ca-43b5c0/QUANTA_ZHVA_DAZHVAMB8C0_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 923824017
+      },
+      "pdf": null
+    },
     {
       "id": "orta-sa-1212-1-481bfa",
       "title": "ORTA_SA_1212-1",
