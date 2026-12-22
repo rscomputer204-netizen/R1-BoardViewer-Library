@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:13:57Z",
+  "updated": "2026-12-22T21:14:10Z",
   "models": [
+    {
+      "id": "apple-x1190-820-01041-051-02643-r4-0-0-7965d4",
+      "title": "Apple X1190 820-01041 051-02643) r4.0.0",
+      "description": "",
+      "added": "2026-12-22T21:14:02Z",
+      "updated": "2026-12-22T21:14:02Z",
+      "release_id": 493546094,
+      "tag": "m-apple-x1190-820-01041-051-02643-r4-0-0-7965d4",
+      "board": null,
+      "pdf": {
+        "name": "Apple_X1190_820-01041_051-02643_r4.0.0.pdf",
+        "original_name": "Apple X1190 820-01041 051-02643) r4.0.0.pdf",
+        "size": 5504983,
+        "sha256": "171994dd71c2d56bc0ed82bf2f9ba6bc42b39a8621d11863e8a1be1824f386d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-x1190-820-01041-051-02643-r4-0-0-7965d4/Apple_X1190_820-01041_051-02643_r4.0.0.pdf",
+        "asset_id": 923972777
+      }
+    },
     {
       "id": "apple-x1190-820-01041-051-02643-r4-0-0-417d42",
       "title": "Apple X1190 820-01041 051-02643 r4.0.0",
