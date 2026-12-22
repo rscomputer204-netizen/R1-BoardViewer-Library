@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:35:09Z",
+  "updated": "2026-12-22T16:35:18Z",
   "models": [
+    {
+      "id": "msi-ms-7558-rev-1-0-503962",
+      "title": "MSI MS-7558 REV. 1.0",
+      "description": "",
+      "added": "2026-12-22T16:35:14Z",
+      "updated": "2026-12-22T16:35:14Z",
+      "release_id": 493176181,
+      "tag": "m-msi-ms-7558-rev-1-0-503962",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7558_REV._1.0.pdf",
+        "original_name": "MSI MS-7558 REV. 1.0.pdf",
+        "size": 1385556,
+        "sha256": "a1f656b46ab98b363432621acd186aff15e28c87521c4f8d8d4b14f0b60c3677",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7558-rev-1-0-503962/MSI_MS-7558_REV._1.0.pdf",
+        "asset_id": 922694264
+      }
+    },
     {
       "id": "msi-ms-7529-ver-1-1-g31m3-991266",
       "title": "MSI MS-7529 VER. 1.1 (G31M3)",
