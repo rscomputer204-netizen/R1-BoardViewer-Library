@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:29:55Z",
+  "updated": "2026-12-22T16:30:04Z",
   "models": [
+    {
+      "id": "msi-ms-6505-rev-100-7f6b90",
+      "title": "MSI MS-6505 REV 100",
+      "description": "",
+      "added": "2026-12-22T16:30:00Z",
+      "updated": "2026-12-22T16:30:00Z",
+      "release_id": 493168451,
+      "tag": "m-msi-ms-6505-rev-100-7f6b90",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6505_REV_100.pdf",
+        "original_name": "MSI MS-6505 REV 100.PDF",
+        "size": 568925,
+        "sha256": "a572fb7f8050bd6994ba7453cdf9b1b7fbff9e3256b090c513f5b11b8f594261",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6505-rev-100-7f6b90/MSI_MS-6505_REV_100.pdf",
+        "asset_id": 922668475
+      }
+    },
     {
       "id": "msi-ms-6504-rev-100-131a4d",
       "title": "MSI MS-6504 REV 100",
