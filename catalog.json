@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:56:37Z",
+  "updated": "2026-12-22T15:56:47Z",
   "models": [
+    {
+      "id": "ms-7247-2-2-90883c",
+      "title": "MS-7247-2.2",
+      "description": "",
+      "added": "2026-12-22T15:56:42Z",
+      "updated": "2026-12-22T15:56:42Z",
+      "release_id": 493119180,
+      "tag": "m-ms-7247-2-2-90883c",
+      "board": null,
+      "pdf": {
+        "name": "MS-7247-2.2.pdf",
+        "original_name": "MS-7247-2.2.pdf",
+        "size": 937354,
+        "sha256": "7b38780e44d3f2b626521571c665fd608d8ac0f6d0367777fcf0eb0b1e698caf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7247-2-2-90883c/MS-7247-2.2.pdf",
+        "asset_id": 922505900
+      }
+    },
     {
       "id": "ms-7247-v20-opta-0310-383044",
       "title": "ms-7247_v20_opta_0310",
