@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:24:24Z",
+  "updated": "2026-12-22T16:24:32Z",
   "models": [
+    {
+      "id": "msi-megabook-m510-m510c-ms-1003-0c-d8b60d",
+      "title": "MSI MEGABOOK M510 - M510C MS-1003-0C",
+      "description": "",
+      "added": "2026-12-22T16:24:28Z",
+      "updated": "2026-12-22T16:24:28Z",
+      "release_id": 493160407,
+      "tag": "m-msi-megabook-m510-m510c-ms-1003-0c-d8b60d",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK_M510_-_M510C_MS-1003-0C.pdf",
+        "original_name": "MSI MEGABOOK M510 - M510C MS-1003-0C.pdf",
+        "size": 592995,
+        "sha256": "51669b03419bf3ffd3341a81c4b49496d26cc232b2f0b2f775748a9f8fa479b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-m510-m510c-ms-1003-0c-d8b60d/MSI_MEGABOOK_M510_-_M510C_MS-1003-0C.pdf",
+        "asset_id": 922641528
+      }
+    },
     {
       "id": "msi-megabook-l610i-ms-1002-rev-0c-c3fb04",
       "title": "MSI MEGABOOK L610I MS-1002 REV. 0C",
