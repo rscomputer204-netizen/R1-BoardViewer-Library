@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:02:47Z",
+  "updated": "2026-12-22T16:02:55Z",
   "models": [
+    {
+      "id": "ms-7295-10-a3e52d",
+      "title": "ms-7295-10",
+      "description": "",
+      "added": "2026-12-22T16:02:51Z",
+      "updated": "2026-12-22T16:02:51Z",
+      "release_id": 493128823,
+      "tag": "m-ms-7295-10-a3e52d",
+      "board": null,
+      "pdf": {
+        "name": "ms-7295-10.pdf",
+        "original_name": "ms-7295-10.pdf",
+        "size": 1131432,
+        "sha256": "c98284d930e3bc427de8398f339c7de6e9792ab2e97154398fc98f6f8329bc08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7295-10-a3e52d/ms-7295-10.pdf",
+        "asset_id": 922536604
+      }
+    },
     {
       "id": "ms-7295-0c-3948a4",
       "title": "ms-7295-0c",
