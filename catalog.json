@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:11:28Z",
+  "updated": "2026-12-22T21:11:37Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1398-j45-dvt-mlb-051-f3135c",
+      "title": "Apple MacBook Pro A1398 J45-DVT-MLB 051-0456 820-3662 (8-6-2013) schematic",
+      "description": "",
+      "added": "2026-12-22T21:11:32Z",
+      "updated": "2026-12-22T21:11:32Z",
+      "release_id": 493542912,
+      "tag": "m-apple-macbook-pro-a1398-j45-dvt-mlb-051-f3135c",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_A1398_J45-DVT-MLB_051-0456_820-3662_8-6-2013_schematic.pdf",
+        "original_name": "Apple MacBook Pro A1398 J45-DVT-MLB 051-0456 820-3662 (8-6-2013) schematic.pdf",
+        "size": 3234747,
+        "sha256": "883d866bd6cd88a042bd6a326aab73ef2750eeeb3c9514ac7ef292918913e426",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1398-j45-dvt-mlb-051-f3135c/Apple_MacBook_Pro_A1398_J45-DVT-MLB_051-0456_820-3662_8-6-2013_schematic.pdf",
+        "asset_id": 923961932
+      }
+    },
     {
       "id": "apple-macbook-pro-a1297-17-k92-mlb-051-8-ab6c46",
       "title": "Apple Macbook Pro A1297 17 K92 MLB 051-8618 820-2914 820-2914 rev3.11.3 (11-22-2010) schem",
