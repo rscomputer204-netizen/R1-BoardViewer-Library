@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:35:27Z",
+  "updated": "2026-12-22T16:35:35Z",
   "models": [
+    {
+      "id": "msi-ms-7559-rev-0b-443cbb",
+      "title": "MSI MS-7559 REV. 0B",
+      "description": "",
+      "added": "2026-12-22T16:35:31Z",
+      "updated": "2026-12-22T16:35:31Z",
+      "release_id": 493176611,
+      "tag": "m-msi-ms-7559-rev-0b-443cbb",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7559_REV._0B.pdf",
+        "original_name": "MSI MS-7559 REV. 0B.pdf",
+        "size": 1118884,
+        "sha256": "ee4857911cf492872090e0b4ad50dd88d5b93edd43c247f6160cd5af6c83fa35",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7559-rev-0b-443cbb/MSI_MS-7559_REV._0B.pdf",
+        "asset_id": 922695477
+      }
+    },
     {
       "id": "msi-ms-7559-rev-0a-c45c4d",
       "title": "MSI MS-7559 REV. 0A",
