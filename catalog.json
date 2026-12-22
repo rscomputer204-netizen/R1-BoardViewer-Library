@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:49:19Z",
+  "updated": "2026-12-22T20:49:27Z",
   "models": [
+    {
+      "id": "acer-spin-5-sp513-55n-milgauss-tl-203022-b6c622",
+      "title": "Acer Spin 5 SP513-55N Milgauss-TL 203022-1 BoardView File",
+      "description": "",
+      "added": "2026-12-22T20:49:23Z",
+      "updated": "2026-12-22T20:49:23Z",
+      "release_id": 493515246,
+      "tag": "m-acer-spin-5-sp513-55n-milgauss-tl-203022-b6c622",
+      "board": {
+        "name": "Acer_Spin_5_SP513-55N_Milgauss-TL_203022-1_BoardView_File.cad",
+        "original_name": "Acer Spin 5 SP513-55N Milgauss-TL 203022-1 BoardView File.cad",
+        "size": 1295311,
+        "sha256": "8397706f9b6af883f86af9fa8b751e9a158d161180a88bc56ee606ce3f5d51dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-spin-5-sp513-55n-milgauss-tl-203022-b6c622/Acer_Spin_5_SP513-55N_Milgauss-TL_203022-1_BoardView_File.cad",
+        "asset_id": 923869406
+      },
+      "pdf": null
+    },
     {
       "id": "acer-sfx14-42g-la-l202p-rev1a-1-0-schema-61e041",
       "title": "Acer SFX14-42G LA-L202P Rev1A 1.0 Schematic Diagram",
