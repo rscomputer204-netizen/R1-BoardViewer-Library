@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:12:28Z",
+  "updated": "2026-12-22T16:12:36Z",
   "models": [
+    {
+      "id": "ms-7408-0a-final-7a0ab3",
+      "title": "MS-7408_0A_Final",
+      "description": "",
+      "added": "2026-12-22T16:12:32Z",
+      "updated": "2026-12-22T16:12:32Z",
+      "release_id": 493143247,
+      "tag": "m-ms-7408-0a-final-7a0ab3",
+      "board": null,
+      "pdf": {
+        "name": "MS-7408_0A_Final.pdf",
+        "original_name": "MS-7408_0A_Final.pdf",
+        "size": 916855,
+        "sha256": "56425a61210bec8e48a3d7b2a90e20a1cc5827512889111273dba84dd57775bc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7408-0a-final-7a0ab3/MS-7408_0A_Final.pdf",
+        "asset_id": 922584306
+      }
+    },
     {
       "id": "ms-7407-dvi-2-1-1102-6e3298",
       "title": "ms-7407 dvi 2.1 1102",
