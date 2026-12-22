@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:18:01Z",
+  "updated": "2026-12-22T16:18:09Z",
   "models": [
+    {
+      "id": "ms-7569-v0a-904934",
+      "title": "ms-7569-v0a",
+      "description": "",
+      "added": "2026-12-22T16:18:05Z",
+      "updated": "2026-12-22T16:18:05Z",
+      "release_id": 493151298,
+      "tag": "m-ms-7569-v0a-904934",
+      "board": null,
+      "pdf": {
+        "name": "ms-7569-v0a.pdf",
+        "original_name": "ms-7569-v0a.pdf",
+        "size": 569239,
+        "sha256": "20495a695cea8d081dea5400469edf66950ad168eae636f151105b0850431fd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7569-v0a-904934/ms-7569-v0a.pdf",
+        "asset_id": 922611007
+      }
+    },
     {
       "id": "ms-7569-1-0-c6e95b",
       "title": "ms-7569-1.0",
