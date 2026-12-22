@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:40Z",
+  "updated": "2026-12-22T20:42:47Z",
   "models": [
+    {
+      "id": "zq0-pwr-bd-rb-2008be",
+      "title": "ZQ0 PWR Bd rB",
+      "description": "",
+      "added": "2026-12-22T20:42:44Z",
+      "updated": "2026-12-22T20:42:44Z",
+      "release_id": 493506653,
+      "tag": "m-zq0-pwr-bd-rb-2008be",
+      "board": null,
+      "pdf": {
+        "name": "ZQ0_PWR_Bd_rB.pdf",
+        "original_name": "ZQ0 PWR Bd rB.pdf",
+        "size": 21985,
+        "sha256": "e4607d1e7d01bde2bbec0ff20d69ebe642e7f3d947b64b1fd007f11d86aef4c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zq0-pwr-bd-rb-2008be/ZQ0_PWR_Bd_rB.pdf",
+        "asset_id": 923839288
+      }
+    },
     {
       "id": "zh7-fe4a11",
       "title": "ZH7",
