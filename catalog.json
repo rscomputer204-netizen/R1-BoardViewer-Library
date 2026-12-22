@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:36:20Z",
+  "updated": "2026-12-22T16:36:29Z",
   "models": [
+    {
+      "id": "msi-ms-7565-rev-0a-5cc6f0",
+      "title": "MSI MS-7565 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:36:25Z",
+      "updated": "2026-12-22T16:36:25Z",
+      "release_id": 493177892,
+      "tag": "m-msi-ms-7565-rev-0a-5cc6f0",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7565_REV._0A.pdf",
+        "original_name": "MSI MS-7565 REV. 0A.pdf",
+        "size": 1155017,
+        "sha256": "67b1bbcfc88583b6f557b0068b67fe67b09aab8b72bc5de00d7c6ee8f3ff3c21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7565-rev-0a-5cc6f0/MSI_MS-7565_REV._0A.pdf",
+        "asset_id": 922699441
+      }
+    },
     {
       "id": "msi-ms-7563-rev-10-a618eb",
       "title": "MSI MS-7563 REV. 10",
