@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:01:04Z",
+  "updated": "2026-12-22T21:01:18Z",
   "models": [
+    {
+      "id": "820-03285-a3113-pdf-82734e",
+      "title": "820-03285-A3113 PDF",
+      "description": "",
+      "added": "2026-12-22T21:01:09Z",
+      "updated": "2026-12-22T21:01:09Z",
+      "release_id": 493529990,
+      "tag": "m-820-03285-a3113-pdf-82734e",
+      "board": null,
+      "pdf": {
+        "name": "820-03285-A3113_PDF.pdf",
+        "original_name": "820-03285-A3113 PDF.pdf",
+        "size": 3974493,
+        "sha256": "3d9d4bed51cd54a28917596e81fd0db5fcb3beb62823cf20b59dc759b92557dc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-03285-a3113-pdf-82734e/820-03285-A3113_PDF.pdf",
+        "asset_id": 923919669
+      }
+    },
     {
       "id": "820-02443-schematic-c71990",
       "title": "820-02443 Schematic",
