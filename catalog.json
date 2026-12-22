@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:00:21Z",
+  "updated": "2026-12-22T16:00:30Z",
   "models": [
+    {
+      "id": "ms7274-10-20060228-a27451",
+      "title": "MS7274-10-20060228",
+      "description": "",
+      "added": "2026-12-22T16:00:26Z",
+      "updated": "2026-12-22T16:00:26Z",
+      "release_id": 493124788,
+      "tag": "m-ms7274-10-20060228-a27451",
+      "board": null,
+      "pdf": {
+        "name": "MS7274-10-20060228.pdf",
+        "original_name": "MS7274-10-20060228.pdf",
+        "size": 1181367,
+        "sha256": "4c190614d822d854a045db0098decb0839ef5a6e5d4a8a930e59ae316c3d2ae1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7274-10-20060228-a27451/MS7274-10-20060228.pdf",
+        "asset_id": 922523362
+      }
+    },
     {
       "id": "ms7274-10-20060224-5ad7b9",
       "title": "MS7274-10-20060224",
