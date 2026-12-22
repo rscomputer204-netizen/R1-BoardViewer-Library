@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:18:52Z",
+  "updated": "2026-12-22T21:19:05Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-img5-20inch-ad3b6f",
+      "title": "scheme-apple-macbook-img5_20inch",
+      "description": "",
+      "added": "2026-12-22T21:18:58Z",
+      "updated": "2026-12-22T21:18:58Z",
+      "release_id": 493552137,
+      "tag": "m-scheme-apple-macbook-img5-20inch-ad3b6f",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-img5_20inch.pdf",
+        "original_name": "scheme-apple-macbook-img5_20inch.pdf",
+        "size": 1897240,
+        "sha256": "46335362b417244274fe4d55b7a37c8e4ced01612da92ea5ac1c021203332f02",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-img5-20inch-ad3b6f/scheme-apple-macbook-img5_20inch.pdf",
+        "asset_id": 923994231
+      }
+    },
     {
       "id": "scheme-apple-macbook-air-a1369-k16-mlb-0-23b159",
       "title": "scheme-apple-macbook-air-a1369-k16-mlb-051-8467_rev3.3.0",
