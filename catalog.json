@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:27:34Z",
+  "updated": "2026-12-22T16:27:42Z",
   "models": [
+    {
+      "id": "msi-ms-171b1-rev-a-f3f9eb",
+      "title": "MSI MS-171B1 REV A",
+      "description": "",
+      "added": "2026-12-22T16:27:38Z",
+      "updated": "2026-12-22T16:27:38Z",
+      "release_id": 493165044,
+      "tag": "m-msi-ms-171b1-rev-a-f3f9eb",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-171B1_REV_A.pdf",
+        "original_name": "MSI MS-171B1 REV A.pdf",
+        "size": 859427,
+        "sha256": "bcf2f9d66446f8d36d5b327ae6c7b201b225bfdc17378131bd96080b3d9d2ecd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-171b1-rev-a-f3f9eb/MSI_MS-171B1_REV_A.pdf",
+        "asset_id": 922656679
+      }
+    },
     {
       "id": "msi-ms-163b1-r0a-d8ea54",
       "title": "MSI MS-163B1-R0A",
