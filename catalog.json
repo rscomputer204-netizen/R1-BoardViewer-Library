@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:15:13Z",
+  "updated": "2026-12-22T21:15:22Z",
   "models": [
+    {
+      "id": "left-i-o-audio-m9-pvt-051-7066-reva-14ab41",
+      "title": "LEFT_I_O_AUDIO_M9_PVT_051-7066_RevA",
+      "description": "",
+      "added": "2026-12-22T21:15:18Z",
+      "updated": "2026-12-22T21:15:18Z",
+      "release_id": 493547717,
+      "tag": "m-left-i-o-audio-m9-pvt-051-7066-reva-14ab41",
+      "board": null,
+      "pdf": {
+        "name": "LEFT_I_O_AUDIO_M9_PVT_051-7066_RevA.pdf",
+        "original_name": "LEFT_I_O_AUDIO_M9_PVT_051-7066_RevA.pdf",
+        "size": 240166,
+        "sha256": "59a5f419cc38f7a1f32547cc3482b269fd6fdf2e0a6cf7cf03c0acbc47321d1a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-left-i-o-audio-m9-pvt-051-7066-reva-14ab41/LEFT_I_O_AUDIO_M9_PVT_051-7066_RevA.pdf",
+        "asset_id": 923978186
+      }
+    },
     {
       "id": "lb-820-1875-051-6929-c000-399027-schemat-d6bfcf",
       "title": "LB# 820-1875_051-6929_C000-399027.schematic",
