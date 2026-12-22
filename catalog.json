@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:16Z",
+  "updated": "2026-12-22T16:22:26Z",
   "models": [
+    {
+      "id": "msi-ae2400-ms-ae111-rev-3-2-6741b3",
+      "title": "MSI AE2400 MS-AE111 REV 3.2",
+      "description": "",
+      "added": "2026-12-22T16:22:20Z",
+      "updated": "2026-12-22T16:22:20Z",
+      "release_id": 493157338,
+      "tag": "m-msi-ae2400-ms-ae111-rev-3-2-6741b3",
+      "board": null,
+      "pdf": {
+        "name": "MSI_AE2400_MS-AE111_REV_3.2.pdf",
+        "original_name": "MSI AE2400  MS-AE111 REV 3.2.pdf",
+        "size": 3409618,
+        "sha256": "4e87d7908e6d19eb93756836889109eef9d640f18d4ca58fde7f63ad84937a50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ae2400-ms-ae111-rev-3-2-6741b3/MSI_AE2400_MS-AE111_REV_3.2.pdf",
+        "asset_id": 922631557
+      }
+    },
     {
       "id": "msi-7769-10-8843ed",
       "title": "MSI 7769-10",
