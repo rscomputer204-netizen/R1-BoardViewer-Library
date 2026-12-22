@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:48:35Z",
+  "updated": "2026-12-22T20:48:45Z",
   "models": [
+    {
+      "id": "acer-aspire-a515-51g-c5v01-la-e892p-r1a-287e73",
+      "title": "Acer Aspire A515-51G C5V01 LA-E892P R1A",
+      "description": "",
+      "added": "2026-12-22T20:48:40Z",
+      "updated": "2026-12-22T20:48:40Z",
+      "release_id": 493514384,
+      "tag": "m-acer-aspire-a515-51g-c5v01-la-e892p-r1a-287e73",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_A515-51G_C5V01_LA-E892P_R1A.pdf",
+        "original_name": "Acer Aspire A515-51G C5V01 LA-E892P R1A.pdf",
+        "size": 1827534,
+        "sha256": "73888df54642958d71f0ffd9d78cf8c484fe7c9aec162f324c454af7628988bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-a515-51g-c5v01-la-e892p-r1a-287e73/Acer_Aspire_A515-51G_C5V01_LA-E892P_R1A.pdf",
+        "asset_id": 923866347
+      }
+    },
     {
       "id": "acer-aspire-a515-51g-c5v01-la-e892p-r1a-14a3f2",
       "title": "Acer Aspire A515-51G C5V01 LA-E892P R1A Lid-170216-csd",
