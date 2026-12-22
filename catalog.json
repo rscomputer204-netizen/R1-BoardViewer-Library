@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:41Z",
+  "updated": "2026-12-22T16:25:48Z",
   "models": [
+    {
+      "id": "msi-megabook-s270-ms-1013-rev-0c-d19f90",
+      "title": "MSI MEGABOOK-S270-MS-1013-REV.-0C",
+      "description": "",
+      "added": "2026-12-22T16:25:45Z",
+      "updated": "2026-12-22T16:25:45Z",
+      "release_id": 493162210,
+      "tag": "m-msi-megabook-s270-ms-1013-rev-0c-d19f90",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-S270-MS-1013-REV.-0C.pdf",
+        "original_name": "MSI MEGABOOK-S270-MS-1013-REV.-0C.pdf",
+        "size": 822116,
+        "sha256": "61c27aa595a7faa9e9a8092a6900c8e392ccb1adc25e3b5b334707da95f6465a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-s270-ms-1013-rev-0c-d19f90/MSI_MEGABOOK-S270-MS-1013-REV.-0C.pdf",
+        "asset_id": 922647421
+      }
+    },
     {
       "id": "msi-megabook-s262-ms-1057-rev-3-1-e6d74f",
       "title": "MSI MEGABOOK-S262-MS-1057-REV.-3.1",
