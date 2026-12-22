@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:00:39Z",
+  "updated": "2026-12-22T16:00:48Z",
   "models": [
+    {
+      "id": "ms7276-1-5-90c3b3",
+      "title": "ms7276-1.5",
+      "description": "",
+      "added": "2026-12-22T16:00:43Z",
+      "updated": "2026-12-22T16:00:43Z",
+      "release_id": 493125309,
+      "tag": "m-ms7276-1-5-90c3b3",
+      "board": null,
+      "pdf": {
+        "name": "ms7276-1.5.pdf",
+        "original_name": "ms7276-1.5.pdf",
+        "size": 1279751,
+        "sha256": "15be5a352174147741fe2de9bc405fc717be4b4422ea9492a4d4196c39557139",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7276-1-5-90c3b3/ms7276-1.5.pdf",
+        "asset_id": 922525142
+      }
+    },
     {
       "id": "ms7276-0a-bw-amt-0420-fb6fd4",
       "title": "ms7276-0a-bw-amt(0420)",
