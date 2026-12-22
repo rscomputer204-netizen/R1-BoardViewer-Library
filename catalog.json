@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:50:03Z",
+  "updated": "2026-12-22T20:50:11Z",
   "models": [
+    {
+      "id": "aspire-es1-431-quanta-z8ad-magellan-ba-z-a4cab8",
+      "title": "Aspire ES1-431 Quanta Z8AD Magellan BA-Z8AD-MB-D",
+      "description": "",
+      "added": "2026-12-22T20:50:07Z",
+      "updated": "2026-12-22T20:50:07Z",
+      "release_id": 493516184,
+      "tag": "m-aspire-es1-431-quanta-z8ad-magellan-ba-z-a4cab8",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_ES1-431_Quanta_Z8AD_Magellan_BA-Z8AD-MB-D.pdf",
+        "original_name": "Aspire ES1-431 Quanta Z8AD Magellan BA-Z8AD-MB-D.pdf",
+        "size": 1028555,
+        "sha256": "010f54bcfbbdb1bf0e99236891ee24dc3cf8d21423ea16ca7a7e5ee4c2c84f4a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-es1-431-quanta-z8ad-magellan-ba-z-a4cab8/Aspire_ES1-431_Quanta_Z8AD_Magellan_BA-Z8AD-MB-D.pdf",
+        "asset_id": 923872799
+      }
+    },
     {
       "id": "aspire-4349-5bf6d8",
       "title": "ASPIRE 4349",
