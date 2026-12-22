@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:37:24Z",
+  "updated": "2026-12-22T16:37:34Z",
   "models": [
+    {
+      "id": "msi-ms-7571-rev-1-0-f86631",
+      "title": "MSI MS-7571 REV. 1.0",
+      "description": "",
+      "added": "2026-12-22T16:37:29Z",
+      "updated": "2026-12-22T16:37:29Z",
+      "release_id": 493179429,
+      "tag": "m-msi-ms-7571-rev-1-0-f86631",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7571_REV._1.0.pdf",
+        "original_name": "MSI MS-7571 REV. 1.0.pdf",
+        "size": 1370738,
+        "sha256": "fa64626d5abc024c8267f3e411f055a503a7ef99c1a790da525c4b4c57c8a76d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7571-rev-1-0-f86631/MSI_MS-7571_REV._1.0.pdf",
+        "asset_id": 922704552
+      }
+    },
     {
       "id": "msi-ms-7571-rev-0a-434f16",
       "title": "MSI MS-7571 REV. 0A",
