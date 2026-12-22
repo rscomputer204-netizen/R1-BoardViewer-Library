@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:07:41Z",
+  "updated": "2026-12-22T21:07:51Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-a1286-mbp15-051-790-44aee3",
+      "title": "Apple Macbook Pro 15 A1286 MBP15 051-7902 820-2532 RevD (02-02-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:07:46Z",
+      "updated": "2026-12-22T21:07:46Z",
+      "release_id": 493537995,
+      "tag": "m-apple-macbook-pro-15-a1286-mbp15-051-790-44aee3",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_15_A1286_MBP15_051-7902_820-2532_RevD_02-02-2009_Schematics.pdf",
+        "original_name": "Apple Macbook Pro 15 A1286 MBP15 051-7902 820-2532 RevD (02-02-2009) Schematics.pdf",
+        "size": 1823423,
+        "sha256": "759605778f715dcf3cf4344f6aa2acf1bc611ddccbf9c9848e10e22131f6c3fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-a1286-mbp15-051-790-44aee3/Apple_Macbook_Pro_15_A1286_MBP15_051-7902_820-2532_RevD_02-02-2009_Schematics.pdf",
+        "asset_id": 923946497
+      }
+    },
     {
       "id": "apple-macbook-pro-15-a1286-mbp-mlb-051-7-232b95",
       "title": "Apple MacBook Pro 15 A1286 MBP,MLB 051-7546 820-2330 RevA.0.0 (08-18-2008) Schematics",
