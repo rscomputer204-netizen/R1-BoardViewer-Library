@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:16:07Z",
+  "updated": "2026-12-22T16:16:17Z",
   "models": [
+    {
+      "id": "ms-7541-10-0422-b-ea60af",
+      "title": "MS-7541-10-0422-B",
+      "description": "",
+      "added": "2026-12-22T16:16:12Z",
+      "updated": "2026-12-22T16:16:12Z",
+      "release_id": 493148524,
+      "tag": "m-ms-7541-10-0422-b-ea60af",
+      "board": null,
+      "pdf": {
+        "name": "MS-7541-10-0422-B.pdf",
+        "original_name": "MS-7541-10-0422-B.pdf",
+        "size": 1348652,
+        "sha256": "61f7f8da056e4845eb06e4c04480a082ccbd0dec58ba9c385612b25104f1c195",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7541-10-0422-b-ea60af/MS-7541-10-0422-B.pdf",
+        "asset_id": 922601572
+      }
+    },
     {
       "id": "ms-7541-0a-0313b-783cb0",
       "title": "MS-7541-0A-0313B",
