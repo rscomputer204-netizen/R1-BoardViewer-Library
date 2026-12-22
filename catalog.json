@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:50:20Z",
+  "updated": "2026-12-22T20:50:31Z",
   "models": [
+    {
+      "id": "ca-gh4fz-io-ls-l201pr1a-0218-0f176b",
+      "title": "CA_GH4FZ_IO_LS-L201PR1A_0218",
+      "description": "",
+      "added": "2026-12-22T20:50:28Z",
+      "updated": "2026-12-22T20:50:28Z",
+      "release_id": 493516559,
+      "tag": "m-ca-gh4fz-io-ls-l201pr1a-0218-0f176b",
+      "board": null,
+      "pdf": {
+        "name": "CA_GH4FZ_IO_LS-L201PR1A_0218.pdf",
+        "original_name": "CA_GH4FZ_IO_LS-L201PR1A_0218.pdf",
+        "size": 112143,
+        "sha256": "c14e586936d11a26708fa1aa7f5e9b640978bc2149c2e82c3382f5fbc699f8cb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ca-gh4fz-io-ls-l201pr1a-0218-0f176b/CA_GH4FZ_IO_LS-L201PR1A_0218.pdf",
+        "asset_id": 923874434
+      }
+    },
     {
       "id": "boardview-e49b5b",
       "title": "BoardView",
