@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:00Z",
+  "updated": "2026-12-22T20:42:09Z",
   "models": [
+    {
+      "id": "wistron-strongbow-kbl-17863-1-rev-1-0-pd-825cf8",
+      "title": "Wistron Strongbow_KBL 17863-1 Rev 1.0 PDF",
+      "description": "",
+      "added": "2026-12-22T20:42:05Z",
+      "updated": "2026-12-22T20:42:05Z",
+      "release_id": 493505834,
+      "tag": "m-wistron-strongbow-kbl-17863-1-rev-1-0-pd-825cf8",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_Strongbow_KBL_17863-1_Rev_1.0_PDF.pdf",
+        "original_name": "Wistron Strongbow_KBL 17863-1 Rev 1.0 PDF .pdf",
+        "size": 3543031,
+        "sha256": "5618a576f6b0b12e3daffe2134a12b3ce5e988ede6fb73b6755d8c879bd75f58",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-strongbow-kbl-17863-1-rev-1-0-pd-825cf8/Wistron_Strongbow_KBL_17863-1_Rev_1.0_PDF.pdf",
+        "asset_id": 923835934
+      }
+    },
     {
       "id": "wistron-domino-ba-14285-1-boardview-7b34b7",
       "title": "Wistron Domino_BA 14285-1 boardview",
