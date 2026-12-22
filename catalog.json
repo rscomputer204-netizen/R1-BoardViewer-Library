@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:21:54Z",
+  "updated": "2026-12-22T16:22:01Z",
   "models": [
+    {
+      "id": "msi-1003hc-r1-2-6e646a",
+      "title": "MSI 1003HC R1.2",
+      "description": "",
+      "added": "2026-12-22T16:21:57Z",
+      "updated": "2026-12-22T16:21:57Z",
+      "release_id": 493156786,
+      "tag": "m-msi-1003hc-r1-2-6e646a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_1003HC_R1.2.pdf",
+        "original_name": "MSI 1003HC R1.2 .pdf",
+        "size": 1996490,
+        "sha256": "6f4ada8e549811e9245e8f01febe8e9901ab738e1778bf14cb01ae1245b76463",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-1003hc-r1-2-6e646a/MSI_1003HC_R1.2.pdf",
+        "asset_id": 922629783
+      }
+    },
     {
       "id": "ms6746100-b793fb",
       "title": "ms6746100",
