@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:03Z",
+  "updated": "2026-12-22T20:38:12Z",
   "models": [
+    {
+      "id": "la-e061p-5d40ad",
+      "title": "LA-E061P",
+      "description": "",
+      "added": "2026-12-22T20:38:08Z",
+      "updated": "2026-12-22T20:38:08Z",
+      "release_id": 493500826,
+      "tag": "m-la-e061p-5d40ad",
+      "board": {
+        "name": "LA-E061P.brd",
+        "original_name": "LA-E061P.brd",
+        "size": 165658,
+        "sha256": "4f51c69741e0fa2f1d58ea6f11bad37d4663c3e2e7af44e97c92ac7a4a925d4c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e061p-5d40ad/LA-E061P.brd",
+        "asset_id": 923817848
+      },
+      "pdf": null
+    },
     {
       "id": "la-e061p-1-0-t-rex-sk-kl-schematic-3dd730",
       "title": "LA-E061P 1.0 T-Rex_SK_KL_schematic",
