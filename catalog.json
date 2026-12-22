@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:35:01Z",
+  "updated": "2026-12-22T20:35:10Z",
   "models": [
+    {
+      "id": "da0z8pmb8e0-quanta-z8p-boardview-bdv-cad-5d0485",
+      "title": "DA0Z8PMB8E0 QUANTA Z8P BOARDVIEW (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:35:06Z",
+      "updated": "2026-12-22T20:35:06Z",
+      "release_id": 493497027,
+      "tag": "m-da0z8pmb8e0-quanta-z8p-boardview-bdv-cad-5d0485",
+      "board": {
+        "name": "DA0Z8PMB8E0_QUANTA_Z8P_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "DA0Z8PMB8E0 QUANTA Z8P  BOARDVIEW (BDV)(.CAD) .cad",
+        "size": 1166671,
+        "sha256": "73a03e648981bc810f61fde5da434afee65e840be47fc35c6a08283de15e95c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0z8pmb8e0-quanta-z8p-boardview-bdv-cad-5d0485/DA0Z8PMB8E0_QUANTA_Z8P_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 923803253
+      },
+      "pdf": null
+    },
     {
       "id": "da0z8gmb8d0-1221-7e8a4d",
       "title": "da0z8gmb8d0-1221",
