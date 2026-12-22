@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:29Z",
+  "updated": "2026-12-22T20:56:37Z",
   "models": [
+    {
+      "id": "vinafix-com-c5mmh-ls-e911p-hs-b-charizar-936c7b",
+      "title": "vinafix.com_C5MMH LS-E911P HS B Charizard_KLS_1050_HS_Schematic",
+      "description": "",
+      "added": "2026-12-22T20:56:34Z",
+      "updated": "2026-12-22T20:56:34Z",
+      "release_id": 493523854,
+      "tag": "m-vinafix-com-c5mmh-ls-e911p-hs-b-charizar-936c7b",
+      "board": null,
+      "pdf": {
+        "name": "vinafix.com_C5MMH_LS-E911P_HS_B_Charizard_KLS_1050_HS_Schematic.pdf",
+        "original_name": "vinafix.com_C5MMH LS-E911P HS B Charizard_KLS_1050_HS_Schematic.pdf",
+        "size": 97220,
+        "sha256": "1fd4d9fd5b6aff8d74839ebedd0ab5921fec032447826a004ed79843567441fe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vinafix-com-c5mmh-ls-e911p-hs-b-charizar-936c7b/vinafix.com_C5MMH_LS-E911P_HS_B_Charizard_KLS_1050_HS_Schematic.pdf",
+        "asset_id": 923900761
+      }
+    },
     {
       "id": "usb-board-437d43",
       "title": "USB_Board",
