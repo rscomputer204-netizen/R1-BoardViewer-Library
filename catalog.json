@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:46Z",
+  "updated": "2026-12-22T20:38:57Z",
   "models": [
+    {
+      "id": "nb2250-084028",
+      "title": "NB2250",
+      "description": "",
+      "added": "2026-12-22T20:38:51Z",
+      "updated": "2026-12-22T20:38:51Z",
+      "release_id": 493501736,
+      "tag": "m-nb2250-084028",
+      "board": null,
+      "pdf": {
+        "name": "NB2250.pdf",
+        "original_name": "NB2250 .pdf",
+        "size": 3335328,
+        "sha256": "ecb9edd52357e70232ce93efd0983ac6d161b88778401c162ffaad2ca489ba51",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-nb2250-084028/NB2250.pdf",
+        "asset_id": 923820795
+      }
+    },
     {
       "id": "lal141p-r1a-mb-uma-5f7ad1",
       "title": "LAL141P-R1A_MB_UMA",
