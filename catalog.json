@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:10:38Z",
+  "updated": "2026-12-22T16:10:47Z",
   "models": [
+    {
+      "id": "ms-7402-11-961206-1-566729",
+      "title": "ms-7402-11-961206-1",
+      "description": "",
+      "added": "2026-12-22T16:10:43Z",
+      "updated": "2026-12-22T16:10:43Z",
+      "release_id": 493140486,
+      "tag": "m-ms-7402-11-961206-1-566729",
+      "board": null,
+      "pdf": {
+        "name": "ms-7402-11-961206-1.pdf",
+        "original_name": "ms-7402-11-961206-1.pdf",
+        "size": 1286427,
+        "sha256": "1f11d8a6ee52c17fb1936bbc6951c587446ec98c61f5a2cf518c9337f56c4182",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7402-11-961206-1-566729/ms-7402-11-961206-1.pdf",
+        "asset_id": 922575214
+      }
+    },
     {
       "id": "ms-7402-10-961128-irt5-a8a23c",
       "title": "ms-7402-10-961128-irt5",
