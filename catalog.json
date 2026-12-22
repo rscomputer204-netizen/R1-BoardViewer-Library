@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:02:11Z",
+  "updated": "2026-12-22T16:02:20Z",
   "models": [
+    {
+      "id": "ms7293f1-v2-1-0124-64add5",
+      "title": "MS7293F1_V2.1_0124",
+      "description": "",
+      "added": "2026-12-22T16:02:16Z",
+      "updated": "2026-12-22T16:02:16Z",
+      "release_id": 493127949,
+      "tag": "m-ms7293f1-v2-1-0124-64add5",
+      "board": null,
+      "pdf": {
+        "name": "MS7293F1_V2.1_0124.pdf",
+        "original_name": "MS7293F1_V2.1_0124.pdf",
+        "size": 1252210,
+        "sha256": "a03fd34d5ff028185e4b146d0c60432f06fa862472df57f877e021352af0731e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7293f1-v2-1-0124-64add5/MS7293F1_V2.1_0124.pdf",
+        "asset_id": 922533472
+      }
+    },
     {
       "id": "ms-7284-110-0505-09f309",
       "title": "ms-7284_110_0505",
