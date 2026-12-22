@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:33:59Z",
+  "updated": "2026-12-22T16:34:08Z",
   "models": [
+    {
+      "id": "msi-ms-7357-rev-1-0-23ed98",
+      "title": "MSI MS-7357 REV 1.0",
+      "description": "",
+      "added": "2026-12-22T16:34:04Z",
+      "updated": "2026-12-22T16:34:04Z",
+      "release_id": 493174451,
+      "tag": "m-msi-ms-7357-rev-1-0-23ed98",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7357_REV_1.0.pdf",
+        "original_name": "MSI MS-7357 REV 1.0.pdf",
+        "size": 1230725,
+        "sha256": "0b5e998c1dc9d36c0b994ef74c3a7e6f52f38a2f6c4d11340b3b8d65fc289841",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7357-rev-1-0-23ed98/MSI_MS-7357_REV_1.0.pdf",
+        "asset_id": 922688461
+      }
+    },
     {
       "id": "msi-ms-7349-rev-1-1-aa67fa",
       "title": "MSI MS-7349 REV 1.1",
