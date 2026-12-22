@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:08:52Z",
+  "updated": "2026-12-22T16:09:03Z",
   "models": [
+    {
+      "id": "ms-7358v12-80dd7d",
+      "title": "MS-7358V12",
+      "description": "",
+      "added": "2026-12-22T16:08:58Z",
+      "updated": "2026-12-22T16:08:58Z",
+      "release_id": 493137883,
+      "tag": "m-ms-7358v12-80dd7d",
+      "board": null,
+      "pdf": {
+        "name": "MS-7358V12.pdf",
+        "original_name": "MS-7358V12.pdf",
+        "size": 1358151,
+        "sha256": "84be18693f633612657df35543755e5691fb7a7994e3b7326c65b6d53ed94418",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7358v12-80dd7d/MS-7358V12.pdf",
+        "asset_id": 922566699
+      }
+    },
     {
       "id": "ms7358v1-1-9843d3",
       "title": "ms7358v1.1",
