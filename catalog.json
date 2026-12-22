@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:31:26Z",
+  "updated": "2026-12-22T16:31:33Z",
   "models": [
+    {
+      "id": "msi-ms-7053-rev-0a-a4adcd",
+      "title": "MSI MS-7053-REV.-0A",
+      "description": "",
+      "added": "2026-12-22T16:31:29Z",
+      "updated": "2026-12-22T16:31:29Z",
+      "release_id": 493170735,
+      "tag": "m-msi-ms-7053-rev-0a-a4adcd",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7053-REV.-0A.pdf",
+        "original_name": "MSI MS-7053-REV.-0A.pdf",
+        "size": 867266,
+        "sha256": "88ea300f8744f4630f5baa850540d7240ae6d5908f997fbd4c9b33d81639cb07",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7053-rev-0a-a4adcd/MSI_MS-7053-REV.-0A.pdf",
+        "asset_id": 922675746
+      }
+    },
     {
       "id": "msi-ms-7010-rev-100-12-24-2003-2f1603",
       "title": "MSI MS-7010 REV 100 (12.24.2003)",
