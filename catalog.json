@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:30:12Z",
+  "updated": "2026-12-22T16:30:20Z",
   "models": [
+    {
+      "id": "msi-ms-6506-rev-1-0-d3c26a",
+      "title": "MSI MS-6506 REV 1.0",
+      "description": "",
+      "added": "2026-12-22T16:30:17Z",
+      "updated": "2026-12-22T16:30:17Z",
+      "release_id": 493168896,
+      "tag": "m-msi-ms-6506-rev-1-0-d3c26a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6506_REV_1.0.pdf",
+        "original_name": "MSI MS-6506 REV 1.0.PDF",
+        "size": 518696,
+        "sha256": "09f48b0b37ecc6a497d27e7ee4647791ec60aa4311fbd6bf5b40eec144ee5549",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6506-rev-1-0-d3c26a/MSI_MS-6506_REV_1.0.pdf",
+        "asset_id": 922669897
+      }
+    },
     {
       "id": "msi-ms-6506-rev-0a-45c262",
       "title": "MSI MS-6506 REV 0A",
