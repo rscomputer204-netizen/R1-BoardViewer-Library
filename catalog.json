@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:14:56Z",
+  "updated": "2026-12-22T21:15:04Z",
   "models": [
+    {
+      "id": "k50-amp-k51-dvt-audio-26da35",
+      "title": "K50&amp;K51-DVT-Audio",
+      "description": "",
+      "added": "2026-12-22T21:15:01Z",
+      "updated": "2026-12-22T21:15:01Z",
+      "release_id": 493547344,
+      "tag": "m-k50-amp-k51-dvt-audio-26da35",
+      "board": {
+        "name": "K50_amp_K51-DVT-Audio.brd",
+        "original_name": "K50&amp;K51-DVT-Audio.brd",
+        "size": 31457,
+        "sha256": "2726f6698748506457fe47e44dc07cc25e0f0dbd4f72dd76dc8e89a4f77234fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k50-amp-k51-dvt-audio-26da35/K50_amp_K51-DVT-Audio.brd",
+        "asset_id": 923976906
+      },
+      "pdf": null
+    },
     {
       "id": "ir-m9-pvt-051-7031-reva-baa550",
       "title": "IR_M9_PVT_051-7031_RevA",
