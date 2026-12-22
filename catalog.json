@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:04:21Z",
+  "updated": "2026-12-22T21:04:29Z",
   "models": [
+    {
+      "id": "apple-macbook-a1181-13-k36b-mlb-051-7852-6a44da",
+      "title": "Apple Macbook A1181 13 K36B MLB 051-7852 820-2496-A Rev01(01-06-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:04:26Z",
+      "updated": "2026-12-22T21:04:26Z",
+      "release_id": 493533908,
+      "tag": "m-apple-macbook-a1181-13-k36b-mlb-051-7852-6a44da",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_A1181_13_K36B_MLB_051-7852_820-2496-A_Rev01_01-06-2009_Schematics.pdf",
+        "original_name": "Apple Macbook A1181 13 K36B MLB 051-7852 820-2496-A Rev01(01-06-2009) Schematics.pdf",
+        "size": 1068076,
+        "sha256": "96c0273c7ae39549733b6050a7f94b2048258cee0d6f80f1f2f90cc22f27e350",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-a1181-13-k36b-mlb-051-7852-6a44da/Apple_Macbook_A1181_13_K36B_MLB_051-7852_820-2496-A_Rev01_01-06-2009_Schematics.pdf",
+        "asset_id": 923932868
+      }
+    },
     {
       "id": "apple-macbook-a1181-13-k36a-mlb-051-7559-6eba94",
       "title": "Apple Macbook A1181 13 K36A MLB 051-7559 820-2279 RevH (02-15-2008) Schematics",
