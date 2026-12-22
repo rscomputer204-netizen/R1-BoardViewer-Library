@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:00Z",
+  "updated": "2026-12-22T20:19:09Z",
   "models": [
+    {
+      "id": "5739g-f781fc",
+      "title": "5739G-",
+      "description": "",
+      "added": "2026-12-22T20:19:04Z",
+      "updated": "2026-12-22T20:19:04Z",
+      "release_id": 493475720,
+      "tag": "m-5739g-f781fc",
+      "board": null,
+      "pdf": {
+        "name": "5739G-.pdf",
+        "original_name": "5739G-.pdf",
+        "size": 839675,
+        "sha256": "06d47adca09544eb10757e646b93396d164b398e03e99e72ae98491dd3991049",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5739g-f781fc/5739G-.pdf",
+        "asset_id": 923731490
+      }
+    },
     {
       "id": "4736z-la-5271p-r02-0324-795f53",
       "title": "4736Z_LA-5271P_R02_0324",
