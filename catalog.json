@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:33Z",
+  "updated": "2026-12-22T16:25:41Z",
   "models": [
+    {
+      "id": "msi-megabook-s262-ms-1057-rev-3-1-e6d74f",
+      "title": "MSI MEGABOOK-S262-MS-1057-REV.-3.1",
+      "description": "",
+      "added": "2026-12-22T16:25:37Z",
+      "updated": "2026-12-22T16:25:37Z",
+      "release_id": 493162029,
+      "tag": "m-msi-megabook-s262-ms-1057-rev-3-1-e6d74f",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK-S262-MS-1057-REV.-3.1.pdf",
+        "original_name": "MSI MEGABOOK-S262-MS-1057-REV.-3.1.pdf",
+        "size": 623913,
+        "sha256": "f1c0447b83e13fec0ed100a3efe17730412233418a4c83c9a79ca39d7d496421",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-s262-ms-1057-rev-3-1-e6d74f/MSI_MEGABOOK-S262-MS-1057-REV.-3.1.pdf",
+        "asset_id": 922646852
+      }
+    },
     {
       "id": "msi-megabook-s260-ms-1012-rev-1-1-021d21",
       "title": "MSI MEGABOOK-S260-MS-1012-REV.-1.1",
