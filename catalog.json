@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:30:32Z",
+  "updated": "2026-12-22T20:30:44Z",
   "models": [
+    {
+      "id": "aspire-3-a314-z8e-da0z8emb8c0-pdf-31b155",
+      "title": "ASPIRE 3 A314 Z8E DA0Z8EMB8C0 PDF",
+      "description": "",
+      "added": "2026-12-22T20:30:36Z",
+      "updated": "2026-12-22T20:30:36Z",
+      "release_id": 493490930,
+      "tag": "m-aspire-3-a314-z8e-da0z8emb8c0-pdf-31b155",
+      "board": null,
+      "pdf": {
+        "name": "ASPIRE_3_A314_Z8E_DA0Z8EMB8C0_PDF.pdf",
+        "original_name": "ASPIRE 3 A314 Z8E DA0Z8EMB8C0 PDF  .pdf",
+        "size": 5065673,
+        "sha256": "310582bfe73b9fdba0a7410ce70aed7cbac4cecea2285be1ad9f7598a8e573f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-3-a314-z8e-da0z8emb8c0-pdf-31b155/ASPIRE_3_A314_Z8E_DA0Z8EMB8C0_PDF.pdf",
+        "asset_id": 923783090
+      }
+    },
     {
       "id": "as6935-kilimanjaro2-880822",
       "title": "AS6935_Kilimanjaro2",
