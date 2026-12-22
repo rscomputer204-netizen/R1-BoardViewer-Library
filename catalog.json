@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:24:40Z",
+  "updated": "2026-12-22T16:24:49Z",
   "models": [
+    {
+      "id": "msi-megabook-m610-ms-1004-490b0a",
+      "title": "MSI MEGABOOK M610 MS-1004",
+      "description": "",
+      "added": "2026-12-22T16:24:45Z",
+      "updated": "2026-12-22T16:24:45Z",
+      "release_id": 493160789,
+      "tag": "m-msi-megabook-m610-ms-1004-490b0a",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MEGABOOK_M610_MS-1004.pdf",
+        "original_name": "MSI MEGABOOK M610 MS-1004.pdf",
+        "size": 590206,
+        "sha256": "5706d0f28b1f2e50a373185850eec7c4095c01cff902ca1cf3ac987946e5994d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-megabook-m610-ms-1004-490b0a/MSI_MEGABOOK_M610_MS-1004.pdf",
+        "asset_id": 922642785
+      }
+    },
     {
       "id": "msi-megabook-m520-ms-1016-325357",
       "title": "MSI MEGABOOK M520 MS-1016",
