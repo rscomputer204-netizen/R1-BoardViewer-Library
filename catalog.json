@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:21:45Z",
+  "updated": "2026-12-22T16:21:54Z",
   "models": [
+    {
+      "id": "ms6746100-b793fb",
+      "title": "ms6746100",
+      "description": "",
+      "added": "2026-12-22T16:21:49Z",
+      "updated": "2026-12-22T16:21:49Z",
+      "release_id": 493156585,
+      "tag": "m-ms6746100-b793fb",
+      "board": null,
+      "pdf": {
+        "name": "ms6746100.pdf",
+        "original_name": "ms6746100.pdf",
+        "size": 598803,
+        "sha256": "f2ba7ee69a00dab447836c5bd1d64984a3de633b3046cf30fd33654ff846c209",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms6746100-b793fb/ms6746100.pdf",
+        "asset_id": 922629321
+      }
+    },
     {
       "id": "ms6552100-90d125",
       "title": "MS6552100",
