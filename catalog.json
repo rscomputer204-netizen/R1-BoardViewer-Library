@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:45:20Z",
+  "updated": "2026-12-22T15:45:27Z",
   "models": [
+    {
+      "id": "ms7174h1-100-0420-5f0d59",
+      "title": "ms7174h1_100_0420",
+      "description": "",
+      "added": "2026-12-22T15:45:24Z",
+      "updated": "2026-12-22T15:45:24Z",
+      "release_id": 493102111,
+      "tag": "m-ms7174h1-100-0420-5f0d59",
+      "board": null,
+      "pdf": {
+        "name": "ms7174h1_100_0420.pdf",
+        "original_name": "ms7174h1_100_0420.pdf",
+        "size": 845802,
+        "sha256": "001fcf9da6c27e91f8cbdf0c1b7cb795d683408dd07ff59531c53ed58da3c35d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7174h1-100-0420-5f0d59/ms7174h1_100_0420.pdf",
+        "asset_id": 922453765
+      }
+    },
     {
       "id": "ms7174h1-1a-0523-870eb0",
       "title": "MS7174H1_1A_0523",
