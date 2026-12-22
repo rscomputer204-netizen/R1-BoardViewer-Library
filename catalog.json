@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:52:33Z",
+  "updated": "2026-12-22T20:52:41Z",
   "models": [
+    {
+      "id": "compal-ls-8023p-r1-0-schematics-469b20",
+      "title": "compal ls-8023p r1.0 schematics",
+      "description": "",
+      "added": "2026-12-22T20:52:38Z",
+      "updated": "2026-12-22T20:52:38Z",
+      "release_id": 493519104,
+      "tag": "m-compal-ls-8023p-r1-0-schematics-469b20",
+      "board": null,
+      "pdf": {
+        "name": "compal_ls-8023p_r1.0_schematics.pdf",
+        "original_name": "compal ls-8023p r1.0 schematics.pdf",
+        "size": 34510,
+        "sha256": "4c3abd1e9f019b7cc4ca615569f68a7f545add6cf742a840a3e03cdd594e779b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-8023p-r1-0-schematics-469b20/compal_ls-8023p_r1.0_schematics.pdf",
+        "asset_id": 923883969
+      }
+    },
     {
       "id": "compal-ls-8022p-r1-0-schematics-d9e588",
       "title": "compal ls-8022p r1.0 schematics",
