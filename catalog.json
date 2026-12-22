@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:56:12Z",
+  "updated": "2026-12-22T15:56:20Z",
   "models": [
+    {
+      "id": "ms-7247-v10-0116-mate-6b4028",
+      "title": "ms-7247_v10_0116_MATE",
+      "description": "",
+      "added": "2026-12-22T15:56:16Z",
+      "updated": "2026-12-22T15:56:16Z",
+      "release_id": 493118397,
+      "tag": "m-ms-7247-v10-0116-mate-6b4028",
+      "board": null,
+      "pdf": {
+        "name": "ms-7247_v10_0116_MATE.pdf",
+        "original_name": "ms-7247_v10_0116_MATE.pdf",
+        "size": 917397,
+        "sha256": "80d1e8cd1dd56934ac71c651d96c3b10f1e5b051693460b19a40666a4a0b7b8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7247-v10-0116-mate-6b4028/ms-7247_v10_0116_MATE.pdf",
+        "asset_id": 922503794
+      }
+    },
     {
       "id": "ms-7247-0b-211899",
       "title": "MS-7247_0B",
