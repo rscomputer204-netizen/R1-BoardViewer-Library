@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:22:08Z",
+  "updated": "2026-12-22T16:22:16Z",
   "models": [
+    {
+      "id": "msi-7769-10-8843ed",
+      "title": "MSI 7769-10",
+      "description": "",
+      "added": "2026-12-22T16:22:11Z",
+      "updated": "2026-12-22T16:22:11Z",
+      "release_id": 493157102,
+      "tag": "m-msi-7769-10-8843ed",
+      "board": null,
+      "pdf": {
+        "name": "MSI_7769-10.pdf",
+        "original_name": "MSI 7769-10.pdf",
+        "size": 910828,
+        "sha256": "498793805ca9567cdfc8c89f5525a773a0471c8b08ac33da29db2aabf7312f28",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-7769-10-8843ed/MSI_7769-10.pdf",
+        "asset_id": 922630839
+      }
+    },
     {
       "id": "msi-6507-a8e3e6",
       "title": "MSI 6507",
