@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:25:09Z",
+  "updated": "2026-12-22T20:25:18Z",
   "models": [
+    {
+      "id": "acer-e5-475-z8v-daz8vmb18d0-boardview-bo-f8f088",
+      "title": "ACER E5-475 Z8V DAZ8VMB18D0 BOARDVIEW boardview(bdv)(.cad)",
+      "description": "",
+      "added": "2026-12-22T20:25:14Z",
+      "updated": "2026-12-22T20:25:14Z",
+      "release_id": 493484207,
+      "tag": "m-acer-e5-475-z8v-daz8vmb18d0-boardview-bo-f8f088",
+      "board": {
+        "name": "ACER_E5-475_Z8V_DAZ8VMB18D0_BOARDVIEW_boardview_bdv_.cad.cad",
+        "original_name": "ACER E5-475 Z8V DAZ8VMB18D0 BOARDVIEW boardview(bdv)(.cad) .cad",
+        "size": 2393781,
+        "sha256": "346142179c01b51b6a93fee1e23f503a2867b87e2e92f6d601d996a8e430ef5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-475-z8v-daz8vmb18d0-boardview-bo-f8f088/ACER_E5-475_Z8V_DAZ8VMB18D0_BOARDVIEW_boardview_bdv_.cad.cad",
+        "asset_id": 923759346
+      },
+      "pdf": null
+    },
     {
       "id": "acer-e5-471g-da0zq0mb6e0-zq0-boardview-2cab8e",
       "title": "Acer E5-471G DA0ZQ0MB6E0 - ZQ0 BoardView",
