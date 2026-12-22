@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:01:18Z",
+  "updated": "2026-12-22T21:01:28Z",
   "models": [
+    {
+      "id": "820-03286-52be60",
+      "title": "820-03286",
+      "description": "",
+      "added": "2026-12-22T21:01:23Z",
+      "updated": "2026-12-22T21:01:23Z",
+      "release_id": 493530282,
+      "tag": "m-820-03286-52be60",
+      "board": null,
+      "pdf": {
+        "name": "820-03286.pdf",
+        "original_name": "820-03286.pdf",
+        "size": 3393747,
+        "sha256": "2dc3095b7ca5e3421b6ac8909b0350d49f4fe46bb3564b6fb1d0077b1c36720c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-03286-52be60/820-03286.pdf",
+        "asset_id": 923920654
+      }
+    },
     {
       "id": "820-03285-a3113-pdf-82734e",
       "title": "820-03285-A3113 PDF",
