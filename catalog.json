@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:50Z",
+  "updated": "2026-12-22T21:17:00Z",
   "models": [
+    {
+      "id": "macbook-pro-13-a1708-820-00875-schematic-ea7d4b",
+      "title": "MacBook Pro 13 A1708 820-00875 schematic",
+      "description": "",
+      "added": "2026-12-22T21:16:56Z",
+      "updated": "2026-12-22T21:16:56Z",
+      "release_id": 493549651,
+      "tag": "m-macbook-pro-13-a1708-820-00875-schematic-ea7d4b",
+      "board": null,
+      "pdf": {
+        "name": "MacBook_Pro_13_A1708_820-00875_schematic.pdf",
+        "original_name": "MacBook Pro 13 A1708 820-00875 schematic.pdf",
+        "size": 1522674,
+        "sha256": "4557f0b394c29e297c1c4dcf87820b7256bb4ed5ea0c73b649d14a6c3c8c312b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-macbook-pro-13-a1708-820-00875-schematic-ea7d4b/MacBook_Pro_13_A1708_820-00875_schematic.pdf",
+        "asset_id": 923984884
+      }
+    },
     {
       "id": "macbook-air-13-retina-2018-820-01521-02-0eaec7",
       "title": "MacBook Air 13 Retina 2018 820-01521-02",
