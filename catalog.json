@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:33:05Z",
+  "updated": "2026-12-22T20:33:14Z",
   "models": [
+    {
+      "id": "compal-gh51z-gh71-la-k851p-rev-1a-bdv-febcc7",
+      "title": "Compal GH51Z_GH71 LA-K851P Rev 1A BDV",
+      "description": "",
+      "added": "2026-12-22T20:33:10Z",
+      "updated": "2026-12-22T20:33:10Z",
+      "release_id": 493494170,
+      "tag": "m-compal-gh51z-gh71-la-k851p-rev-1a-bdv-febcc7",
+      "board": {
+        "name": "Compal_GH51Z_GH71_LA-K851P_Rev_1A_BDV.bdv",
+        "original_name": "Compal GH51Z_GH71 LA-K851P Rev 1A BDV .bdv",
+        "size": 1139991,
+        "sha256": "6cf7a5da4ba7928041e5e367df1a6d75c5607cad742531b2efc2b16c5ac2bf89",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-gh51z-gh71-la-k851p-rev-1a-bdv-febcc7/Compal_GH51Z_GH71_LA-K851P_Rev_1A_BDV.bdv",
+        "asset_id": 923794952
+      },
+      "pdf": null
+    },
     {
       "id": "compal-gh4ft-la-k281p-rev-1a-1-0-pdf-d34f00",
       "title": "Compal GH4FT LA-K281P Rev 1A(1.0) PDF",
