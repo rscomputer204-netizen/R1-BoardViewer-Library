@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:12:22Z",
+  "updated": "2026-12-22T21:12:31Z",
   "models": [
+    {
+      "id": "apple-macbook-unibody-13-a1342-k84-051-7-9667b7",
+      "title": "Apple MacBook Unibody 13 A1342 K84 051-7982 820-2567 (11-01-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:12:27Z",
+      "updated": "2026-12-22T21:12:27Z",
+      "release_id": 493544017,
+      "tag": "m-apple-macbook-unibody-13-a1342-k84-051-7-9667b7",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Unibody_13_A1342_K84_051-7982_820-2567_11-01-2009_Schematics.pdf",
+        "original_name": "Apple MacBook Unibody 13 A1342 K84 051-7982 820-2567 (11-01-2009) Schematics.pdf",
+        "size": 1107095,
+        "sha256": "32e87aa55fafb5b63bb1334a8ecef8519792f713926239728fe8e9c8cd65d0b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-unibody-13-a1342-k84-051-7-9667b7/Apple_MacBook_Unibody_13_A1342_K84_051-7982_820-2567_11-01-2009_Schematics.pdf",
+        "asset_id": 923965835
+      }
+    },
     {
       "id": "apple-macbook-prp-15-a1707-x363g-mlb-820-e7d073",
       "title": "Apple MacBook Prp 15 A1707 (X363G MLB) 820-00281 051-00647 R10.0.0",
