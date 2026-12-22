@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:19:09Z",
+  "updated": "2026-12-22T20:19:20Z",
   "models": [
+    {
+      "id": "8431-8471-8531-8571-8572-d0363a",
+      "title": "8431, 8471, 8531, 8571, 8572",
+      "description": "",
+      "added": "2026-12-22T20:19:16Z",
+      "updated": "2026-12-22T20:19:16Z",
+      "release_id": 493475976,
+      "tag": "m-8431-8471-8531-8571-8572-d0363a",
+      "board": null,
+      "pdf": {
+        "name": "8431_8471_8531_8571_8572.pdf",
+        "original_name": "8431, 8471, 8531, 8571, 8572.pdf",
+        "size": 891294,
+        "sha256": "009ba3260edda593673a488cd45940ab075c8eba0208c65268fc30168004b059",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-8431-8471-8531-8571-8572-d0363a/8431_8471_8531_8571_8572.pdf",
+        "asset_id": 923732343
+      }
+    },
     {
       "id": "5739g-f781fc",
       "title": "5739G-",
