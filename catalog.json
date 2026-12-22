@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:24:33Z",
+  "updated": "2026-12-22T20:24:43Z",
   "models": [
+    {
+      "id": "acer-chromebook-spin-311-cp311-3h-da0zde-a09f31",
+      "title": "Acer Chromebook Spin 311 CP311-3H DA0ZDEMB8B0 REV 1A PDF",
+      "description": "",
+      "added": "2026-12-22T20:24:37Z",
+      "updated": "2026-12-22T20:24:37Z",
+      "release_id": 493483203,
+      "tag": "m-acer-chromebook-spin-311-cp311-3h-da0zde-a09f31",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Chromebook_Spin_311_CP311-3H_DA0ZDEMB8B0_REV_1A_PDF.pdf",
+        "original_name": "Acer Chromebook Spin 311 CP311-3H DA0ZDEMB8B0 REV 1A PDF .pdf",
+        "size": 2470725,
+        "sha256": "99d1344d087181c69c30fbfbc7b5302778c8458f5f7b34c42a80cdb0aac812c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-chromebook-spin-311-cp311-3h-da0zde-a09f31/Acer_Chromebook_Spin_311_CP311-3H_DA0ZDEMB8B0_REV_1A_PDF.pdf",
+        "asset_id": 923756472
+      }
+    },
     {
       "id": "acer-chromebook-spin-311-cp311-2h-da0zba-2a1b36",
       "title": "ACER Chromebook Spin 311 CP311-2H - DA0ZBAMB6A0- ZBA - ZBB PDF",
