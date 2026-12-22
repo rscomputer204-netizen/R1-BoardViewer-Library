@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:27:33Z",
+  "updated": "2026-12-22T20:27:42Z",
   "models": [
+    {
+      "id": "acer-veriton-n4640-ironbox2-16531-1-r1-p-21549f",
+      "title": "ACER Veriton N4640 Ironbox2 16531-1 R1 PDF",
+      "description": "",
+      "added": "2026-12-22T20:27:37Z",
+      "updated": "2026-12-22T20:27:37Z",
+      "release_id": 493487249,
+      "tag": "m-acer-veriton-n4640-ironbox2-16531-1-r1-p-21549f",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Veriton_N4640_Ironbox2_16531-1_R1_PDF.pdf",
+        "original_name": "ACER Veriton N4640 Ironbox2 16531-1  R1 PDF .pdf",
+        "size": 2108530,
+        "sha256": "a232a5052cde54b3f391af9ded1f0163df74d06c44b9f090789873c6016cd93f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-veriton-n4640-ironbox2-16531-1-r1-p-21549f/ACER_Veriton_N4640_Ironbox2_16531-1_R1_PDF.pdf",
+        "asset_id": 923770090
+      }
+    },
     {
       "id": "acer-veriton-m4640g-wistron-14065-1-vhul-9fcab9",
       "title": "Acer Veriton M4640G Wistron 14065-1 vHULK",
