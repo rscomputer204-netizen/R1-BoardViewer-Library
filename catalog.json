@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:19:29Z",
+  "updated": "2026-12-22T16:19:36Z",
   "models": [
+    {
+      "id": "ms653210b-bcbe89",
+      "title": "ms653210b",
+      "description": "",
+      "added": "2026-12-22T16:19:32Z",
+      "updated": "2026-12-22T16:19:32Z",
+      "release_id": 493153368,
+      "tag": "m-ms653210b-bcbe89",
+      "board": null,
+      "pdf": {
+        "name": "ms653210b.pdf",
+        "original_name": "ms653210b.PDF",
+        "size": 558087,
+        "sha256": "a786562f414b747a28ace2c5a9db1489a65a2dc8cd8f53a9e326828f510facdd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms653210b-bcbe89/ms653210b.pdf",
+        "asset_id": 922618191
+      }
+    },
     {
       "id": "ms653210a-b3e762",
       "title": "ms653210a",
