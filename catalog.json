@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:28:47Z",
+  "updated": "2026-12-22T16:28:56Z",
   "models": [
+    {
+      "id": "msi-ms-6501-0c-c994ba",
+      "title": "MSI MS-6501 0c",
+      "description": "",
+      "added": "2026-12-22T16:28:51Z",
+      "updated": "2026-12-22T16:28:51Z",
+      "release_id": 493166824,
+      "tag": "m-msi-ms-6501-0c-c994ba",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-6501_0c.pdf",
+        "original_name": "MSI MS-6501 0c.pdf",
+        "size": 898729,
+        "sha256": "5ebf54902be7593e5431ab3401edb6ed3b13b2cf37d39911bce53b3c0f795b05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-6501-0c-c994ba/MSI_MS-6501_0c.pdf",
+        "asset_id": 922662398
+      }
+    },
     {
       "id": "msi-ms-6501-0b-fb5a66",
       "title": "MSI MS-6501 0b",
