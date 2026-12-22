@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:30:04Z",
+  "updated": "2026-12-22T20:30:13Z",
   "models": [
+    {
+      "id": "as5510-4cf79a",
+      "title": "AS5510",
+      "description": "",
+      "added": "2026-12-22T20:30:08Z",
+      "updated": "2026-12-22T20:30:08Z",
+      "release_id": 493490334,
+      "tag": "m-as5510-4cf79a",
+      "board": null,
+      "pdf": {
+        "name": "AS5510.pdf",
+        "original_name": "AS5510.pdf",
+        "size": 2049859,
+        "sha256": "8b8d8873380fd2aabdef0d11f2b76136b7fed5f737814f6bd8124adb6e9b2167",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as5510-4cf79a/AS5510.pdf",
+        "asset_id": 923780728
+      }
+    },
     {
       "id": "as5253-la-7092-562a18",
       "title": "AS5253_LA-7092",
