@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:36Z",
+  "updated": "2026-12-22T20:40:49Z",
   "models": [
+    {
+      "id": "rayleigh-sls-14302-1m-06b08-bdv-b48b3b",
+      "title": "RAYLEIGH SLS (14302-1M 06B08) (BDV)",
+      "description": "",
+      "added": "2026-12-22T20:40:46Z",
+      "updated": "2026-12-22T20:40:46Z",
+      "release_id": 493504173,
+      "tag": "m-rayleigh-sls-14302-1m-06b08-bdv-b48b3b",
+      "board": {
+        "name": "RAYLEIGH_SLS_14302-1M_06B08_BDV.brd",
+        "original_name": "RAYLEIGH SLS (14302-1M 06B08) (BDV).brd",
+        "size": 352201,
+        "sha256": "f8315c4fe89ce5a535626444159ccbf41678cc9b9e6e79240a45c6efca597cf2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-rayleigh-sls-14302-1m-06b08-bdv-b48b3b/RAYLEIGH_SLS_14302-1M_06B08_BDV.brd",
+        "asset_id": 923829822
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-zqsa-rev-f-boardview-507338",
       "title": "Quanta ZQSA REV F - BOARDVIEW",
