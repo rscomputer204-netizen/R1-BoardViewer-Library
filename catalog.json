@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:55:53Z",
+  "updated": "2026-12-22T15:56:02Z",
   "models": [
+    {
+      "id": "ms-7246-21-143300",
+      "title": "MS-7246 21",
+      "description": "",
+      "added": "2026-12-22T15:55:58Z",
+      "updated": "2026-12-22T15:55:58Z",
+      "release_id": 493117592,
+      "tag": "m-ms-7246-21-143300",
+      "board": null,
+      "pdf": {
+        "name": "MS-7246_21.pdf",
+        "original_name": "MS-7246 21.pdf",
+        "size": 1163920,
+        "sha256": "433d4bf5e2d8d5a4fca9e5796e6772ce4cd10e191a4a34cc3ed402df697c3b97",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7246-21-143300/MS-7246_21.pdf",
+        "asset_id": 922502301
+      }
+    },
     {
       "id": "ms-7246-10-3c5833",
       "title": "MS-7246 10",
