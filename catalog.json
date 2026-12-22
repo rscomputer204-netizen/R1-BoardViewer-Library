@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:52:19Z",
+  "updated": "2026-12-22T20:52:25Z",
   "models": [
+    {
+      "id": "compal-ls-8021p-r1-0-schematics-30ca0f",
+      "title": "compal ls-8021p r1.0 schematics",
+      "description": "",
+      "added": "2026-12-22T20:52:22Z",
+      "updated": "2026-12-22T20:52:22Z",
+      "release_id": 493518811,
+      "tag": "m-compal-ls-8021p-r1-0-schematics-30ca0f",
+      "board": null,
+      "pdf": {
+        "name": "compal_ls-8021p_r1.0_schematics.pdf",
+        "original_name": "compal ls-8021p r1.0 schematics.pdf",
+        "size": 64325,
+        "sha256": "10e049842901c5be8d0b032321ab297fadf0033044cb7d99e889f17fd66d78a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-8021p-r1-0-schematics-30ca0f/compal_ls-8021p_r1.0_schematics.pdf",
+        "asset_id": 923882767
+      }
+    },
     {
       "id": "compal-la-l201p-la-l202p-boardview-bdv-2d9f82",
       "title": "COMPAL LA-L201P & LA-L202P BOARDVIEW(.BDV)",
