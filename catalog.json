@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:18:09Z",
+  "updated": "2026-12-22T16:18:18Z",
   "models": [
+    {
+      "id": "ms-65290a-34a49c",
+      "title": "ms-65290a",
+      "description": "",
+      "added": "2026-12-22T16:18:14Z",
+      "updated": "2026-12-22T16:18:14Z",
+      "release_id": 493151516,
+      "tag": "m-ms-65290a-34a49c",
+      "board": null,
+      "pdf": {
+        "name": "ms-65290a.pdf",
+        "original_name": "ms-65290a.pdf",
+        "size": 658777,
+        "sha256": "4436d49af28cd2c6f93a4a24387e3d3bdf0f65bf11088f470f9d6f90c4e3ecd5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-65290a-34a49c/ms-65290a.pdf",
+        "asset_id": 922611845
+      }
+    },
     {
       "id": "ms-7569-v0a-904934",
       "title": "ms-7569-v0a",
