@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:05Z",
+  "updated": "2026-12-22T20:56:12Z",
   "models": [
+    {
+      "id": "upek-fingerprint-tcs4ea-a1e181",
+      "title": "uPEK Fingerprint TCS4EA",
+      "description": "",
+      "added": "2026-12-22T20:56:09Z",
+      "updated": "2026-12-22T20:56:09Z",
+      "release_id": 493523379,
+      "tag": "m-upek-fingerprint-tcs4ea-a1e181",
+      "board": null,
+      "pdf": {
+        "name": "uPEK_Fingerprint_TCS4EA.pdf",
+        "original_name": "uPEK Fingerprint TCS4EA.pdf",
+        "size": 122493,
+        "sha256": "5994f0b5cc71f3d59b1ff05bd6661cde630d4782963a82931d1c56b0d4a7438d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-upek-fingerprint-tcs4ea-a1e181/uPEK_Fingerprint_TCS4EA.pdf",
+        "asset_id": 923899140
+      }
+    },
     {
       "id": "touch-pad-board-00e6ca",
       "title": "Touch Pad board",
