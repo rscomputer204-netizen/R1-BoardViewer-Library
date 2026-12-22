@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:33:41Z",
+  "updated": "2026-12-22T16:33:51Z",
   "models": [
+    {
+      "id": "msi-ms-7309-rev-0a-d879a4",
+      "title": "MSI MS-7309 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:33:46Z",
+      "updated": "2026-12-22T16:33:46Z",
+      "release_id": 493174043,
+      "tag": "m-msi-ms-7309-rev-0a-d879a4",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7309_REV._0A.pdf",
+        "original_name": "MSI MS-7309 REV. 0A.pdf",
+        "size": 1012496,
+        "sha256": "9d30d2913407221be61701c30f0aca6ff9035e51585ee5f385970ca1cd2bd0d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7309-rev-0a-d879a4/MSI_MS-7309_REV._0A.pdf",
+        "asset_id": 922687044
+      }
+    },
     {
       "id": "msi-ms-7301-rev-10-e1a895",
       "title": "MSI MS-7301-REV.-10",
