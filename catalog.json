@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:48:56Z",
+  "updated": "2026-12-22T20:49:10Z",
   "models": [
+    {
+      "id": "acer-f5-572g-da0zrwmb6g0-zrw-boardview-b-6b2637",
+      "title": "ACER F5-572G - DA0ZRWMB6G0 - ZRW BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:49:05Z",
+      "updated": "2026-12-22T20:49:05Z",
+      "release_id": 493514854,
+      "tag": "m-acer-f5-572g-da0zrwmb6g0-zrw-boardview-b-6b2637",
+      "board": {
+        "name": "ACER_F5-572G_-_DA0ZRWMB6G0_-_ZRW_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "ACER F5-572G - DA0ZRWMB6G0 - ZRW   BOARDVIEW(BDV)(.CAD).cad",
+        "size": 2342487,
+        "sha256": "3b74b9cff77984f46b33112e1dd31069233465d406859e48b17872da6e070edb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-f5-572g-da0zrwmb6g0-zrw-boardview-b-6b2637/ACER_F5-572G_-_DA0ZRWMB6G0_-_ZRW_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 923868021
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e-14-k4000-55zj-a4was-la-c61-9aed2c",
       "title": "Acer Aspire E 14 K4000-55ZJ A4WAS LA-C611P REV1.0",
