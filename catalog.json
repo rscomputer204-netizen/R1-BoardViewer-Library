@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:07:17Z",
+  "updated": "2026-12-22T21:07:25Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-retina-a1425-d1-mlb-fd840b",
+      "title": "Apple MacBook Pro 13'' Retina A1425 D1 MLB 820-3190 ( 7-7-2012) schematic",
+      "description": "",
+      "added": "2026-12-22T21:07:22Z",
+      "updated": "2026-12-22T21:07:22Z",
+      "release_id": 493537501,
+      "tag": "m-apple-macbook-pro-13-retina-a1425-d1-mlb-fd840b",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_13_Retina_A1425_D1_MLB_820-3190_7-7-2012_schematic.pdf",
+        "original_name": "Apple MacBook Pro 13'' Retina A1425 D1 MLB 820-3190 ( 7-7-2012) schematic.pdf",
+        "size": 1662334,
+        "sha256": "170bab5eace82bcda4c80feb6b496eb87790f8e60c2ca19ff3b9dd9fdd111ae7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-retina-a1425-d1-mlb-fd840b/Apple_MacBook_Pro_13_Retina_A1425_D1_MLB_820-3190_7-7-2012_schematic.pdf",
+        "asset_id": 923944684
+      }
+    },
     {
       "id": "apple-macbook-pro-13-m1-late-2020-a2338-e937a4",
       "title": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB",
