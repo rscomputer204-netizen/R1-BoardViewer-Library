@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:20:28Z",
+  "updated": "2026-12-22T16:20:36Z",
   "models": [
+    {
+      "id": "ms672310c-ff650f",
+      "title": "ms672310c",
+      "description": "",
+      "added": "2026-12-22T16:20:32Z",
+      "updated": "2026-12-22T16:20:32Z",
+      "release_id": 493154766,
+      "tag": "m-ms672310c-ff650f",
+      "board": null,
+      "pdf": {
+        "name": "ms672310c.pdf",
+        "original_name": "ms672310c.pdf",
+        "size": 695858,
+        "sha256": "9c332ee5361ab9f2423e8596c35568cab74fe08825bddd4d0d5f5c5e868d48e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms672310c-ff650f/ms672310c.pdf",
+        "asset_id": 922623107
+      }
+    },
     {
       "id": "ms672300a-104c56",
       "title": "MS672300A",
