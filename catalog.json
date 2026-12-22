@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:17Z",
+  "updated": "2026-12-22T20:40:25Z",
   "models": [
+    {
+      "id": "quanta-zhva-rev-1a-e4f535",
+      "title": "Quanta ZHVA Rev 1A",
+      "description": "",
+      "added": "2026-12-22T20:40:22Z",
+      "updated": "2026-12-22T20:40:22Z",
+      "release_id": 493503701,
+      "tag": "m-quanta-zhva-rev-1a-e4f535",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZHVA_Rev_1A.pdf",
+        "original_name": "Quanta ZHVA Rev 1A.pdf",
+        "size": 681387,
+        "sha256": "38c5dda05f128bd7c7835ca66f4a68ff3b0551583f1c31522bb7eab548935c81",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhva-rev-1a-e4f535/Quanta_ZHVA_Rev_1A.pdf",
+        "asset_id": 923827994
+      }
+    },
     {
       "id": "quanta-z8v-z8g-da0z8gmb8f0-r1a-198409",
       "title": "Quanta Z8V Z8G DA0Z8GMB8F0 r1A",
