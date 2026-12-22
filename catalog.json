@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:07:53Z",
+  "updated": "2026-12-22T16:08:02Z",
   "models": [
+    {
+      "id": "ms7356-0a-1221-41572e",
+      "title": "ms7356-0a-1221",
+      "description": "",
+      "added": "2026-12-22T16:07:58Z",
+      "updated": "2026-12-22T16:07:58Z",
+      "release_id": 493136367,
+      "tag": "m-ms7356-0a-1221-41572e",
+      "board": null,
+      "pdf": {
+        "name": "ms7356-0a-1221.pdf",
+        "original_name": "ms7356-0a-1221.pdf",
+        "size": 1270048,
+        "sha256": "3667c0c3ded6a669857d4d53c55c4ad16f40d58f98121332e2b9c16bac98f723",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7356-0a-1221-41572e/ms7356-0a-1221.pdf",
+        "asset_id": 922561772
+      }
+    },
     {
       "id": "ms-7354-2-0-20060927-ce2c1c",
       "title": "MS-7354-2.0-20060927",
