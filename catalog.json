@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:45:27Z",
+  "updated": "2026-12-22T15:45:36Z",
   "models": [
+    {
+      "id": "ms7175-0b-std-546474",
+      "title": "ms7175-0b-std",
+      "description": "",
+      "added": "2026-12-22T15:45:32Z",
+      "updated": "2026-12-22T15:45:32Z",
+      "release_id": 493102292,
+      "tag": "m-ms7175-0b-std-546474",
+      "board": null,
+      "pdf": {
+        "name": "ms7175-0b-std.pdf",
+        "original_name": "ms7175-0b-std.pdf",
+        "size": 1045503,
+        "sha256": "9d58ef45421e750f521a71463d4b3665a3c4af439390a7392bf09036a53def04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7175-0b-std-546474/ms7175-0b-std.pdf",
+        "asset_id": 922454391
+      }
+    },
     {
       "id": "ms7174h1-100-0420-5f0d59",
       "title": "ms7174h1_100_0420",
