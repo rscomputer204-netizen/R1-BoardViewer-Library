@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:06:50Z",
+  "updated": "2026-12-22T21:07:05Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-m1-late-2020-a2338-2ca317",
+      "title": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB Location map",
+      "description": "",
+      "added": "2026-12-22T21:06:55Z",
+      "updated": "2026-12-22T21:06:55Z",
+      "release_id": 493536946,
+      "tag": "m-apple-macbook-pro-13-m1-late-2020-a2338-2ca317",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_13_M1_Late_2020_A2338_820-02020_T668_MLB_Location_map.pdf",
+        "original_name": "Apple MacBook Pro 13 M1 Late 2020 A2338 820-02020 T668 MLB Location map.pdf",
+        "size": 11300327,
+        "sha256": "e303e8c7e15b3288e4fdc7018a08213459bddf6e47c35461ed6627b188292c33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-m1-late-2020-a2338-2ca317/Apple_MacBook_Pro_13_M1_Late_2020_A2338_820-02020_T668_MLB_Location_map.pdf",
+        "asset_id": 923942555
+      }
+    },
     {
       "id": "apple-macbook-air-a1466-j13-mlb-051-9277-2dd6d2",
       "title": "Apple Macbook Air A1466 J13 MLB 051-9277 820-3209-A Rev2.0.0 (02-23-2012) schematic",
