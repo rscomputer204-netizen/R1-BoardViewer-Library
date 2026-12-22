@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:49:41Z",
+  "updated": "2026-12-22T15:49:49Z",
   "models": [
+    {
+      "id": "ms-7207-0a-8b7950",
+      "title": "MS-7207-0A",
+      "description": "",
+      "added": "2026-12-22T15:49:46Z",
+      "updated": "2026-12-22T15:49:46Z",
+      "release_id": 493108278,
+      "tag": "m-ms-7207-0a-8b7950",
+      "board": null,
+      "pdf": {
+        "name": "MS-7207-0A.pdf",
+        "original_name": "MS-7207-0A.pdf",
+        "size": 856854,
+        "sha256": "700018ef41b735b0b95fb43d125c71366e38d34d9ae851a250b4b1c9356be234",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7207-0a-8b7950/MS-7207-0A.pdf",
+        "asset_id": 922472791
+      }
+    },
     {
       "id": "ms7204-100-0829-17c9c4",
       "title": "MS7204-100-0829",
