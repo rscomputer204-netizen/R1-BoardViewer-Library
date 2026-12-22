@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:36:23Z",
+  "updated": "2026-12-22T20:36:31Z",
   "models": [
+    {
+      "id": "floris-yebisu-nb8511-nb8512-ub-v4-final-7c4c52",
+      "title": "Floris Yebisu NB8511 NB8512 UB V4 FINAL",
+      "description": "",
+      "added": "2026-12-22T20:36:27Z",
+      "updated": "2026-12-22T20:36:27Z",
+      "release_id": 493498691,
+      "tag": "m-floris-yebisu-nb8511-nb8512-ub-v4-final-7c4c52",
+      "board": null,
+      "pdf": {
+        "name": "Floris_Yebisu_NB8511_NB8512_UB_V4_FINAL.pdf",
+        "original_name": "Floris Yebisu NB8511 NB8512 UB V4 FINAL.pdf",
+        "size": 177734,
+        "sha256": "fd8a50cafea11a823d1f178f2356d3e96ee2ec061e4360c7b9eb6361a9174e25",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-floris-yebisu-nb8511-nb8512-ub-v4-final-7c4c52/Floris_Yebisu_NB8511_NB8512_UB_V4_FINAL.pdf",
+        "asset_id": 923810048
+      }
+    },
     {
       "id": "eiffel-2-icl-aspire-c24-963-aio-19450-sa-c235bc",
       "title": "Eiffel_2_ICL (Aspire C24-963 AiO) 19450-SA PDF",
