@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:35Z",
+  "updated": "2026-12-22T21:08:43Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1150-mlb-m1-051-6941-b1680e",
+      "title": "Apple Macbook Pro A1150 MLB M1 051-6941 820-1881 RevA (01-06-2006)",
+      "description": "",
+      "added": "2026-12-22T21:08:40Z",
+      "updated": "2026-12-22T21:08:40Z",
+      "release_id": 493538991,
+      "tag": "m-apple-macbook-pro-a1150-mlb-m1-051-6941-b1680e",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1150_MLB_M1_051-6941_820-1881_RevA_01-06-2006.pdf",
+        "original_name": "Apple Macbook Pro A1150 MLB M1 051-6941 820-1881 RevA (01-06-2006).pdf",
+        "size": 1050179,
+        "sha256": "67777b1fc1fcbcf657c06ccdaf0e19adbfb31107c79f79e8598331ab91000f54",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1150-mlb-m1-051-6941-b1680e/Apple_Macbook_Pro_A1150_MLB_M1_051-6941_820-1881_RevA_01-06-2006.pdf",
+        "asset_id": 923950117
+      }
+    },
     {
       "id": "apple-macbook-pro-a1150-m9-mlb-pvt-051-7-b7805d",
       "title": "Apple Macbook Pro A1150 M9 MLB PVT 051-7023 820-2023 RevB (4-12-2006) Schematics",
