@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:10:57Z",
+  "updated": "2026-12-22T21:11:07Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1278-13-k24-mlb-051-7-7a62e8",
+      "title": "Apple Macbook Pro A1278 13 K24 MLB 051-7898 820-2530 RevC.0.0 (6-12-2009) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:11:01Z",
+      "updated": "2026-12-22T21:11:01Z",
+      "release_id": 493542275,
+      "tag": "m-apple-macbook-pro-a1278-13-k24-mlb-051-7-7a62e8",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1278_13_K24_MLB_051-7898_820-2530_RevC.0.0_6-12-2009_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1278 13 K24 MLB 051-7898 820-2530 RevC.0.0 (6-12-2009) Schematics.pdf",
+        "size": 1127872,
+        "sha256": "90a783d694ffd280871e48d667b4b488d1cb8304e7b72ab1f25e870fb4518421",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1278-13-k24-mlb-051-7-7a62e8/Apple_Macbook_Pro_A1278_13_K24_MLB_051-7898_820-2530_RevC.0.0_6-12-2009_Schematics.pdf",
+        "asset_id": 923959965
+      }
+    },
     {
       "id": "apple-macbook-pro-a1278-13-i5-mlb-k90i-0-8b57fe",
       "title": "Apple Macbook Pro A1278 13 i5 MLB,K90i 051-8658 820-2936 RevD (11-22-2010) Schematics",
