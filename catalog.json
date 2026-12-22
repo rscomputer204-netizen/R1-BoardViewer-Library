@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:29:13Z",
+  "updated": "2026-12-22T20:29:33Z",
   "models": [
+    {
+      "id": "acer-tm4220-as5600-zb2-da0zb2mb6e5-pdf-3c347a",
+      "title": "ACER-TM4220_AS5600_ZB2 DA0ZB2MB6E5 PDF",
+      "description": "",
+      "added": "2026-12-22T20:29:27Z",
+      "updated": "2026-12-22T20:29:27Z",
+      "release_id": 493489530,
+      "tag": "m-acer-tm4220-as5600-zb2-da0zb2mb6e5-pdf-3c347a",
+      "board": null,
+      "pdf": {
+        "name": "ACER-TM4220_AS5600_ZB2_DA0ZB2MB6E5_PDF.pdf",
+        "original_name": "ACER-TM4220_AS5600_ZB2 DA0ZB2MB6E5 PDF.pdf",
+        "size": 2128515,
+        "sha256": "be23a2d52319534d8be6f353166e8443de912ef8005b60cc740ed8cc4ef88446",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-tm4220-as5600-zb2-da0zb2mb6e5-pdf-3c347a/ACER-TM4220_AS5600_ZB2_DA0ZB2MB6E5_PDF.pdf",
+        "asset_id": 923777810
+      }
+    },
     {
       "id": "acer-veriton-z291g-emachines-ez1711-wist-b18166",
       "title": "Acer_Veriton_Z291G_Emachines_EZ1711_Wistron_Pi010L_09194_1_E_VMARR PDF",
