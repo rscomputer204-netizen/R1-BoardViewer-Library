@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:26:27Z",
+  "updated": "2026-12-22T20:26:38Z",
   "models": [
+    {
+      "id": "acer-spin-5-sp513-55n-wistron-milgauss-t-6b1539",
+      "title": "Acer Spin 5 SP513-55N - Wistron Milgauss_TL - 203022-1",
+      "description": "",
+      "added": "2026-12-22T20:26:31Z",
+      "updated": "2026-12-22T20:26:31Z",
+      "release_id": 493485881,
+      "tag": "m-acer-spin-5-sp513-55n-wistron-milgauss-t-6b1539",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Spin_5_SP513-55N_-_Wistron_Milgauss_TL_-_203022-1.pdf",
+        "original_name": "Acer Spin 5 SP513-55N  - Wistron Milgauss_TL - 203022-1.pdf",
+        "size": 4167843,
+        "sha256": "689bc82da765c9671706d3af6fe621a3d03174a11b2d255495768b50b648f621",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-spin-5-sp513-55n-wistron-milgauss-t-6b1539/Acer_Spin_5_SP513-55N_-_Wistron_Milgauss_TL_-_203022-1.pdf",
+        "asset_id": 923765196
+      }
+    },
     {
       "id": "acer-spin-3-sp314-51-wistron-slinky-1789-aa507f",
       "title": "Acer Spin 3 SP314-51 Wistron Slinky 17893-1 PDF",
