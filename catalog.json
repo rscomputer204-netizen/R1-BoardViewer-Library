@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:23:32Z",
+  "updated": "2026-12-22T16:23:42Z",
   "models": [
+    {
+      "id": "msi-h61m-s26-v6-msi-ms-7774-h61m-s26-h61-636c29",
+      "title": "MSI H61M-S26 v6 MSI MS-7774 H61M-S26 H61GV22D REV 1.0",
+      "description": "",
+      "added": "2026-12-22T16:23:38Z",
+      "updated": "2026-12-22T16:23:38Z",
+      "release_id": 493159230,
+      "tag": "m-msi-h61m-s26-v6-msi-ms-7774-h61m-s26-h61-636c29",
+      "board": null,
+      "pdf": {
+        "name": "MSI_H61M-S26_v6_MSI_MS-7774_H61M-S26_H61GV22D_REV_1.0.pdf",
+        "original_name": "MSI H61M-S26 v6 MSI MS-7774 H61M-S26 H61GV22D REV 1.0.pdf",
+        "size": 1109255,
+        "sha256": "d62758b3ab996e37ba1525de1f8ce6ad4b32d503d3866439f026c3ebc595365c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-h61m-s26-v6-msi-ms-7774-h61m-s26-h61-636c29/MSI_H61M-S26_v6_MSI_MS-7774_H61M-S26_H61GV22D_REV_1.0.pdf",
+        "asset_id": 922637637
+      }
+    },
     {
       "id": "msi-g41tm-p33-ms-7592-ver-1-0-d68b47",
       "title": "MSI G41TM-P33 MS-7592 VER. 1.0",
