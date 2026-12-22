@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:45:44Z",
+  "updated": "2026-12-22T15:45:52Z",
   "models": [
+    {
+      "id": "ms7175-10-std-f40082",
+      "title": "MS7175-10-STD",
+      "description": "",
+      "added": "2026-12-22T15:45:48Z",
+      "updated": "2026-12-22T15:45:48Z",
+      "release_id": 493102663,
+      "tag": "m-ms7175-10-std-f40082",
+      "board": null,
+      "pdf": {
+        "name": "MS7175-10-STD.pdf",
+        "original_name": "MS7175-10-STD.pdf",
+        "size": 1122472,
+        "sha256": "a87e5a3b07dbb7beb24c0e541fc50064e57396eefae8bd0fbba52caf06275941",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7175-10-std-f40082/MS7175-10-STD.pdf",
+        "asset_id": 922455355
+      }
+    },
     {
       "id": "ms7175-1a-std-f7a077",
       "title": "ms7175-1a-std",
