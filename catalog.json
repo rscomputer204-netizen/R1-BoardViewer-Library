@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:37:55Z",
+  "updated": "2026-12-22T20:38:03Z",
   "models": [
+    {
+      "id": "la-e061p-1-0-t-rex-sk-kl-schematic-3dd730",
+      "title": "LA-E061P 1.0 T-Rex_SK_KL_schematic",
+      "description": "",
+      "added": "2026-12-22T20:37:59Z",
+      "updated": "2026-12-22T20:37:59Z",
+      "release_id": 493500636,
+      "tag": "m-la-e061p-1-0-t-rex-sk-kl-schematic-3dd730",
+      "board": null,
+      "pdf": {
+        "name": "LA-E061P_1.0_T-Rex_SK_KL_schematic.pdf",
+        "original_name": "LA-E061P 1.0 T-Rex_SK_KL_schematic .pdf",
+        "size": 1610554,
+        "sha256": "1960851acd3be2b28742a0196c13d1bf55a2a13be46040eed021d81eccb93f22",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e061p-1-0-t-rex-sk-kl-schematic-3dd730/LA-E061P_1.0_T-Rex_SK_KL_schematic.pdf",
+        "asset_id": 923817189
+      }
+    },
     {
       "id": "lab162p-r04-06ea52",
       "title": "LAB162P_r04",
