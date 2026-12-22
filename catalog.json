@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:05:03Z",
+  "updated": "2026-12-22T21:05:11Z",
   "models": [
+    {
+      "id": "apple-macbook-air-11inch-a1465-820-00164-aa97e9",
+      "title": "Apple Macbook Air 11inch A1465 820-00164 051-00384",
+      "description": "",
+      "added": "2026-12-22T21:05:08Z",
+      "updated": "2026-12-22T21:05:08Z",
+      "release_id": 493534835,
+      "tag": "m-apple-macbook-air-11inch-a1465-820-00164-aa97e9",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Air_11inch_A1465_820-00164_051-00384.pdf",
+        "original_name": "Apple Macbook Air 11inch A1465 820-00164 051-00384.pdf",
+        "size": 1558514,
+        "sha256": "12518484d31150e26f85e7e4bb9741ba24e946db9e5883016e554739a7c7608c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-11inch-a1465-820-00164-aa97e9/Apple_Macbook_Air_11inch_A1465_820-00164_051-00384.pdf",
+        "asset_id": 923935615
+      }
+    },
     {
       "id": "apple-macbook-a1181-k36c-mlb-051-8089-82-3c18f9",
       "title": "Apple Macbook A1181 K36C MLB 051-8089 820-2496 Rev02 (APR-10-2009) Schematics",
