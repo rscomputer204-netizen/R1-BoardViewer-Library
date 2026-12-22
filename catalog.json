@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:34:13Z",
+  "updated": "2026-12-22T20:34:25Z",
   "models": [
+    {
+      "id": "compal-la-b161p-3271c2",
+      "title": "compal_la-b161p",
+      "description": "",
+      "added": "2026-12-22T20:34:20Z",
+      "updated": "2026-12-22T20:34:20Z",
+      "release_id": 493496041,
+      "tag": "m-compal-la-b161p-3271c2",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-b161p.pdf",
+        "original_name": "compal_la-b161p.pdf",
+        "size": 2310644,
+        "sha256": "7d27709c0d70d3fe0d0fcfec3ea6ed9c3f2083f5149bb7da62b06713e78e8a8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b161p-3271c2/compal_la-b161p.pdf",
+        "asset_id": 923799965
+      }
+    },
     {
       "id": "compal-la-m211p-hh5a4-r1-0-boardview-6a1724",
       "title": "Compal LA-M211P HH5A4 r1.0 boardview",
