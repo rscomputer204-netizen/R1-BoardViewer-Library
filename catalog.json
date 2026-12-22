@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:02:17Z",
+  "updated": "2026-12-22T21:02:27Z",
   "models": [
+    {
+      "id": "a2179-820-01958-pdf-boardview-21e4e4",
+      "title": "A2179 820-01958 PDF BoardView",
+      "description": "",
+      "added": "2026-12-22T21:02:22Z",
+      "updated": "2026-12-22T21:02:22Z",
+      "release_id": 493531508,
+      "tag": "m-a2179-820-01958-pdf-boardview-21e4e4",
+      "board": null,
+      "pdf": {
+        "name": "A2179_820-01958_PDF_BoardView.pdf",
+        "original_name": "A2179 820-01958 PDF BoardView.pdf",
+        "size": 2517868,
+        "sha256": "93e835a6631651ced4581316c815e98320ea3fd22932a55ab3891222fa36a8b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a2179-820-01958-pdf-boardview-21e4e4/A2179_820-01958_PDF_BoardView.pdf",
+        "asset_id": 923924284
+      }
+    },
     {
       "id": "a2179-820-01958-brd-d9caf9",
       "title": "A2179 820-01958 BRD",
