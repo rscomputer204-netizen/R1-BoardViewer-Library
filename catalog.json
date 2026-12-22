@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:15:53Z",
+  "updated": "2026-12-22T21:16:01Z",
   "models": [
+    {
+      "id": "m1-dvt-audio-left-io-board-051-6951-8fcf95",
+      "title": "M1_DVT AUDIO LEFT IO BOARD - 051-6951",
+      "description": "",
+      "added": "2026-12-22T21:15:58Z",
+      "updated": "2026-12-22T21:15:58Z",
+      "release_id": 493548527,
+      "tag": "m-m1-dvt-audio-left-io-board-051-6951-8fcf95",
+      "board": null,
+      "pdf": {
+        "name": "M1_DVT_AUDIO_LEFT_IO_BOARD_-_051-6951.pdf",
+        "original_name": "M1_DVT AUDIO LEFT IO BOARD - 051-6951.pdf",
+        "size": 226607,
+        "sha256": "f044a8c417e709c48ed4575ceb85abe99bbfc40703b7d473b6cc636cb4e5f73b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m1-dvt-audio-left-io-board-051-6951-8fcf95/M1_DVT_AUDIO_LEFT_IO_BOARD_-_051-6951.pdf",
+        "asset_id": 923981184
+      }
+    },
     {
       "id": "m1-sideburn-051-6990-889b4a",
       "title": "M1 SIDEBURN - 051-6990",
