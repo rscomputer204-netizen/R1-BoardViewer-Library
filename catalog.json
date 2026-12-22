@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:25:56Z",
+  "updated": "2026-12-22T20:26:07Z",
   "models": [
+    {
+      "id": "acer-nitro-v-16-anv16-41-la-l99dp-rev1-0-ac2325",
+      "title": "ACER NITRO V 16 ANV16-41 LA-L99DP Rev1.0 Schematics",
+      "description": "",
+      "added": "2026-12-22T20:26:00Z",
+      "updated": "2026-12-22T20:26:00Z",
+      "release_id": 493485176,
+      "tag": "m-acer-nitro-v-16-anv16-41-la-l99dp-rev1-0-ac2325",
+      "board": null,
+      "pdf": {
+        "name": "ACER_NITRO_V_16_ANV16-41_LA-L99DP_Rev1.0_Schematics.pdf",
+        "original_name": "ACER NITRO V 16 ANV16-41 LA-L99DP Rev1.0  Schematics.pdf",
+        "size": 4451979,
+        "sha256": "8a7cb3df89c47006263836b2008cd2e2f94e79972b85ab01fe528b8d07a0773b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-nitro-v-16-anv16-41-la-l99dp-rev1-0-ac2325/ACER_NITRO_V_16_ANV16-41_LA-L99DP_Rev1.0_Schematics.pdf",
+        "asset_id": 923762861
+      }
+    },
     {
       "id": "acer-nitro-5-an515-44-compal-fh51s-la-k1-b9f774",
       "title": "Acer Nitro 5 AN515-44 Compal FH51S LA-K181P Rev 1.0",
