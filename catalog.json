@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:09:42Z",
+  "updated": "2026-12-22T21:09:52Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1212-17-051-7174-820-0fcc57",
+      "title": "Apple Macbook Pro A1212 17 051-7174 820-2059 Rev06004 (9-26-2006) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:09:47Z",
+      "updated": "2026-12-22T21:09:47Z",
+      "release_id": 493540299,
+      "tag": "m-apple-macbook-pro-a1212-17-051-7174-820-0fcc57",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1212_17_051-7174_820-2059_Rev06004_9-26-2006_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1212 17 051-7174 820-2059 Rev06004 (9-26-2006) Schematics.pdf",
+        "size": 1283433,
+        "sha256": "65e8149454508be1934ad596259308c6098fb113784bed5e54ab7f1157ba5a4d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1212-17-051-7174-820-0fcc57/Apple_Macbook_Pro_A1212_17_051-7174_820-2059_Rev06004_9-26-2006_Schematics.pdf",
+        "asset_id": 923954620
+      }
+    },
     {
       "id": "apple-macbook-pro-a1181-k36-mlb-dvt-051-e555a8",
       "title": "Apple Macbook Pro A1181 K36 MLB DVT 051-7455 820-2279 Rev01 (8-9-2007) Schematics",
