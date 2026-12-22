@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:00:03Z",
+  "updated": "2026-12-22T21:00:12Z",
   "models": [
+    {
+      "id": "820-01987-brd-01b005",
+      "title": "820-01987.BRD",
+      "description": "",
+      "added": "2026-12-22T21:00:08Z",
+      "updated": "2026-12-22T21:00:08Z",
+      "release_id": 493528744,
+      "tag": "m-820-01987-brd-01b005",
+      "board": {
+        "name": "820-01987.BRD.brd",
+        "original_name": "820-01987.BRD.brd",
+        "size": 865618,
+        "sha256": "0ad7fa44dce24c5b41a32639c08545c7f93e3b7cd1bc88e0df02a9934d1fb328",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-01987-brd-01b005/820-01987.BRD.brd",
+        "asset_id": 923915238
+      },
+      "pdf": null
+    },
     {
       "id": "820-01987-schematic-6f0261",
       "title": "820-01987 Schematic",
