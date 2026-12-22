@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:12:20Z",
+  "updated": "2026-12-22T16:12:28Z",
   "models": [
+    {
+      "id": "ms-7407-dvi-2-1-1102-6e3298",
+      "title": "ms-7407 dvi 2.1 1102",
+      "description": "",
+      "added": "2026-12-22T16:12:25Z",
+      "updated": "2026-12-22T16:12:25Z",
+      "release_id": 493143082,
+      "tag": "m-ms-7407-dvi-2-1-1102-6e3298",
+      "board": null,
+      "pdf": {
+        "name": "ms-7407_dvi_2.1_1102.pdf",
+        "original_name": "ms-7407 dvi 2.1 1102.pdf",
+        "size": 1257041,
+        "sha256": "245fb7ba342e5ff1fb05b61c8a46a85d6df93968103dd63c7ca24ca962252974",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7407-dvi-2-1-1102-6e3298/ms-7407_dvi_2.1_1102.pdf",
+        "asset_id": 922583634
+      }
+    },
     {
       "id": "ms-7407-20-0827-b2b458",
       "title": "ms-7407 -20 0827",
