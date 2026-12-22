@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:15:29Z",
+  "updated": "2026-12-22T16:15:38Z",
   "models": [
+    {
+      "id": "ms7534-10-080822jk1-22ff3e",
+      "title": "MS7534-10-080822JK1",
+      "description": "",
+      "added": "2026-12-22T16:15:33Z",
+      "updated": "2026-12-22T16:15:33Z",
+      "release_id": 493147631,
+      "tag": "m-ms7534-10-080822jk1-22ff3e",
+      "board": null,
+      "pdf": {
+        "name": "MS7534-10-080822JK1.pdf",
+        "original_name": "MS7534-10-080822JK1.pdf",
+        "size": 1124735,
+        "sha256": "12bf332278dd56c100417583eeaf1f935cd3fc99f6a606ca06b43b5aa178a409",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7534-10-080822jk1-22ff3e/MS7534-10-080822JK1.pdf",
+        "asset_id": 922598848
+      }
+    },
     {
       "id": "ms7534-0b-080506jk1-f8ab09",
       "title": "ms7534-0b-080506jk1",
