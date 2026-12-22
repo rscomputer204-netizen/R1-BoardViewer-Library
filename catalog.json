@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:17:00Z",
+  "updated": "2026-12-22T21:17:12Z",
   "models": [
+    {
+      "id": "macbook-pro-15-retina-a1398-emc-2910-820-b7d74c",
+      "title": "Macbook Pro 15 Retina A1398 EMC 2910 820-00426 Schematic",
+      "description": "",
+      "added": "2026-12-22T21:17:05Z",
+      "updated": "2026-12-22T21:17:05Z",
+      "release_id": 493549827,
+      "tag": "m-macbook-pro-15-retina-a1398-emc-2910-820-b7d74c",
+      "board": null,
+      "pdf": {
+        "name": "Macbook_Pro_15_Retina_A1398_EMC_2910_820-00426_Schematic.pdf",
+        "original_name": "Macbook Pro 15 Retina A1398 EMC 2910 820-00426 Schematic.pdf",
+        "size": 6072045,
+        "sha256": "e4f14a8d73dd75ed0c018dd0df3d1dc2de3ad1a4c8d6b581c771e11a249d9ce0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-macbook-pro-15-retina-a1398-emc-2910-820-b7d74c/Macbook_Pro_15_Retina_A1398_EMC_2910_820-00426_Schematic.pdf",
+        "asset_id": 923985463
+      }
+    },
     {
       "id": "macbook-pro-13-a1708-820-00875-schematic-ea7d4b",
       "title": "MacBook Pro 13 A1708 820-00875 schematic",
