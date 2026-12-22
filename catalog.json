@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:00:51Z",
+  "updated": "2026-12-22T21:01:04Z",
   "models": [
+    {
+      "id": "820-02443-schematic-c71990",
+      "title": "820-02443 Schematic",
+      "description": "",
+      "added": "2026-12-22T21:00:56Z",
+      "updated": "2026-12-22T21:00:56Z",
+      "release_id": 493529762,
+      "tag": "m-820-02443-schematic-c71990",
+      "board": null,
+      "pdf": {
+        "name": "820-02443_Schematic.pdf",
+        "original_name": "820-02443 Schematic.pdf",
+        "size": 6150417,
+        "sha256": "15d21e9c543cc997750088e97c81130c94cdfeff9c561cde5febe801f3757982",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-02443-schematic-c71990/820-02443_Schematic.pdf",
+        "asset_id": 923918785
+      }
+    },
     {
       "id": "820-02098-schematic-98a452",
       "title": "820-02098 Schematic",
