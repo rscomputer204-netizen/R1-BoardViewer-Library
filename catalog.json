@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:24:23Z",
+  "updated": "2026-12-22T20:24:33Z",
   "models": [
+    {
+      "id": "acer-chromebook-spin-311-cp311-2h-da0zba-2a1b36",
+      "title": "ACER Chromebook Spin 311 CP311-2H - DA0ZBAMB6A0- ZBA - ZBB PDF",
+      "description": "",
+      "added": "2026-12-22T20:24:29Z",
+      "updated": "2026-12-22T20:24:29Z",
+      "release_id": 493483037,
+      "tag": "m-acer-chromebook-spin-311-cp311-2h-da0zba-2a1b36",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Chromebook_Spin_311_CP311-2H_-_DA0ZBAMB6A0-_ZBA_-_ZBB_PDF.pdf",
+        "original_name": "ACER Chromebook Spin 311 CP311-2H - DA0ZBAMB6A0- ZBA - ZBB PDF  .pdf",
+        "size": 1644298,
+        "sha256": "61a4591492c8bf0f9e8893d9553fb95422322d3f16a9fdf7dce2f6c46c1f750a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-chromebook-spin-311-cp311-2h-da0zba-2a1b36/ACER_Chromebook_Spin_311_CP311-2H_-_DA0ZBAMB6A0-_ZBA_-_ZBB_PDF.pdf",
+        "asset_id": 923755847
+      }
+    },
     {
       "id": "acer-aspire3-a315-51-quanta-zav-da0zavmb-064b7d",
       "title": "Acer Aspire3 A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G",
