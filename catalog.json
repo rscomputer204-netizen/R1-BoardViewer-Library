@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:07Z",
+  "updated": "2026-12-22T20:55:16Z",
   "models": [
+    {
+      "id": "quanta-zhn-led-34b1e7",
+      "title": "Quanta ZHN LED",
+      "description": "",
+      "added": "2026-12-22T20:55:12Z",
+      "updated": "2026-12-22T20:55:12Z",
+      "release_id": 493522123,
+      "tag": "m-quanta-zhn-led-34b1e7",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZHN_LED.pdf",
+        "original_name": "Quanta ZHN LED.pdf",
+        "size": 407962,
+        "sha256": "43cd6f6145d3da8dc058db010ae253d487a3b66c7724e05222e8796e9af170f7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhn-led-34b1e7/Quanta_ZHN_LED.pdf",
+        "asset_id": 923894973
+      }
+    },
     {
       "id": "quanta-zhn-cr-usb-5d6ba2",
       "title": "Quanta ZHN CR-USB",
