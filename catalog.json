@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:34:51Z",
+  "updated": "2026-12-22T20:35:01Z",
   "models": [
+    {
+      "id": "da0z8gmb8d0-1221-7e8a4d",
+      "title": "da0z8gmb8d0-1221",
+      "description": "",
+      "added": "2026-12-22T20:34:56Z",
+      "updated": "2026-12-22T20:34:56Z",
+      "release_id": 493496822,
+      "tag": "m-da0z8gmb8d0-1221-7e8a4d",
+      "board": {
+        "name": "da0z8gmb8d0-1221.cad",
+        "original_name": "da0z8gmb8d0-1221.cad",
+        "size": 1863799,
+        "sha256": "09eec9bf789189963242ba8231134979eddb44437918af90e4785c01f927acbc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0z8gmb8d0-1221-7e8a4d/da0z8gmb8d0-1221.cad",
+        "asset_id": 923802609
+      },
+      "pdf": null
+    },
     {
       "id": "d725-hm40-1m-966a0d",
       "title": "D725 HM40-1M",
