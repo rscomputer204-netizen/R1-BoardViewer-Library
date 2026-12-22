@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:38:57Z",
+  "updated": "2026-12-22T20:39:07Z",
   "models": [
+    {
+      "id": "nb8513-mb-v3-cad-530b5f",
+      "title": "NB8513_MB_V3 (.CAD)",
+      "description": "",
+      "added": "2026-12-22T20:39:02Z",
+      "updated": "2026-12-22T20:39:02Z",
+      "release_id": 493501972,
+      "tag": "m-nb8513-mb-v3-cad-530b5f",
+      "board": {
+        "name": "NB8513_MB_V3_.CAD.cad",
+        "original_name": "NB8513_MB_V3 (.CAD).cad",
+        "size": 2688400,
+        "sha256": "00fb4b77d9a0d1a3eb3e66fb027f854db1fb81e7de5875e09f0a5016f31dab3f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-nb8513-mb-v3-cad-530b5f/NB8513_MB_V3_.CAD.cad",
+        "asset_id": 923821591
+      },
+      "pdf": null
+    },
     {
       "id": "nb2250-084028",
       "title": "NB2250",
