@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:25:18Z",
+  "updated": "2026-12-22T20:25:46Z",
   "models": [
+    {
+      "id": "acer-nitro-5-an517-41-gh51z-la-k851p-pdf-8e5d46",
+      "title": "Acer NITRO 5 - AN517-41 - GH51Z LA-K851P PDF",
+      "description": "",
+      "added": "2026-12-22T20:25:40Z",
+      "updated": "2026-12-22T20:25:40Z",
+      "release_id": 493484755,
+      "tag": "m-acer-nitro-5-an517-41-gh51z-la-k851p-pdf-8e5d46",
+      "board": null,
+      "pdf": {
+        "name": "Acer_NITRO_5_-_AN517-41_-_GH51Z_LA-K851P_PDF.pdf",
+        "original_name": "Acer NITRO 5 - AN517-41 - GH51Z LA-K851P PDF  .pdf",
+        "size": 2630166,
+        "sha256": "1830ddc5eb95b6f4d8501e99ad807387e90aaef8d3a41e86006869994d80492d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-nitro-5-an517-41-gh51z-la-k851p-pdf-8e5d46/Acer_NITRO_5_-_AN517-41_-_GH51Z_LA-K851P_PDF.pdf",
+        "asset_id": 923761364
+      }
+    },
     {
       "id": "acer-e5-475-z8v-daz8vmb18d0-boardview-bo-f8f088",
       "title": "ACER E5-475 Z8V DAZ8VMB18D0 BOARDVIEW boardview(bdv)(.cad)",
