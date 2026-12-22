@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:05:52Z",
+  "updated": "2026-12-22T21:06:02Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1370-k78-mlb-051-8871-6fe5be",
+      "title": "Apple Macbook Air A1370 K78 MLB 051-8871 820-3024 Rev2.5.0 (04-08-2011) schematic",
+      "description": "",
+      "added": "2026-12-22T21:05:57Z",
+      "updated": "2026-12-22T21:05:57Z",
+      "release_id": 493535869,
+      "tag": "m-apple-macbook-air-a1370-k78-mlb-051-8871-6fe5be",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Air_A1370_K78_MLB_051-8871_820-3024_Rev2.5.0_04-08-2011_schematic.pdf",
+        "original_name": "Apple Macbook Air A1370 K78 MLB 051-8871 820-3024 Rev2.5.0 (04-08-2011) schematic.pdf",
+        "size": 1181332,
+        "sha256": "1c41e46e841c126874a9a8d1a3c5dd6e8fa734123970f9491804fdaeac2fcfab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1370-k78-mlb-051-8871-6fe5be/Apple_Macbook_Air_A1370_K78_MLB_051-8871_820-3024_Rev2.5.0_04-08-2011_schematic.pdf",
+        "asset_id": 923938657
+      }
+    },
     {
       "id": "apple-macbook-air-a1369-k21-mlb-051-8870-d86979",
       "title": "Apple MacBook Air A1369 K21 MLB 051-8870 820-3023 Rev3.13.0 (04-18-2011) schematic",
