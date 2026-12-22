@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:09Z",
+  "updated": "2026-12-22T20:42:16Z",
   "models": [
+    {
+      "id": "z5wah-la-b161p-rev-0-3-39dd55",
+      "title": "Z5WAH LA-B161P (REV 0.3)",
+      "description": "",
+      "added": "2026-12-22T20:42:12Z",
+      "updated": "2026-12-22T20:42:12Z",
+      "release_id": 493505982,
+      "tag": "m-z5wah-la-b161p-rev-0-3-39dd55",
+      "board": {
+        "name": "Z5WAH_LA-B161P_REV_0.3.bdv",
+        "original_name": "Z5WAH LA-B161P (REV 0.3).bdv",
+        "size": 591204,
+        "sha256": "d93b9f06fb1dcfc2dee1caa965685c0437d986c7e13daaaaefbdde38da3b35be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z5wah-la-b161p-rev-0-3-39dd55/Z5WAH_LA-B161P_REV_0.3.bdv",
+        "asset_id": 923836654
+      },
+      "pdf": null
+    },
     {
       "id": "wistron-strongbow-kbl-17863-1-rev-1-0-pd-825cf8",
       "title": "Wistron Strongbow_KBL 17863-1 Rev 1.0 PDF",
