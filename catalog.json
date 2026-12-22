@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:23:22Z",
+  "updated": "2026-12-22T20:23:30Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-471g-v3-472p-quanta-zq0-r-17249b",
+      "title": "Acer Aspire E5-471G, V3-472P-Quanta ZQ0 r3A",
+      "description": "",
+      "added": "2026-12-22T20:23:27Z",
+      "updated": "2026-12-22T20:23:27Z",
+      "release_id": 493481585,
+      "tag": "m-acer-aspire-e5-471g-v3-472p-quanta-zq0-r-17249b",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-471G_V3-472P-Quanta_ZQ0_r3A.pdf",
+        "original_name": "Acer Aspire E5-471G, V3-472P-Quanta ZQ0 r3A.pdf",
+        "size": 1768047,
+        "sha256": "720f48f122dc51a26233eca4734068cf77266accb070ce42dd6d2f1f724c8b02",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-471g-v3-472p-quanta-zq0-r-17249b/Acer_Aspire_E5-471G_V3-472P-Quanta_ZQ0_r3A.pdf",
+        "asset_id": 923750944
+      }
+    },
     {
       "id": "acer-aspire-e3-111-quanta-zhj-daozhjmb6e-f3048c",
       "title": "Acer Aspire E3-111 Quanta ZHJ DAOZHJMB6E0 REV E",
