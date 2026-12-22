@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:38:51Z",
+  "updated": "2026-12-22T16:38:59Z",
   "models": [
+    {
+      "id": "msi-ms-7592-g41tm-p33-v10-f0b403",
+      "title": "MSI MS-7592 (G41TM-P33) V10",
+      "description": "",
+      "added": "2026-12-22T16:38:55Z",
+      "updated": "2026-12-22T16:38:55Z",
+      "release_id": 493181386,
+      "tag": "m-msi-ms-7592-g41tm-p33-v10-f0b403",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7592_G41TM-P33_V10.pdf",
+        "original_name": "MSI MS-7592 (G41TM-P33) V10.pdf",
+        "size": 1102478,
+        "sha256": "20c38fd53cbb557c756aa20704208c568b654bce6d70a1e24c7d4db0b84485cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7592-g41tm-p33-v10-f0b403/MSI_MS-7592_G41TM-P33_V10.pdf",
+        "asset_id": 922711662
+      }
+    },
     {
       "id": "msi-ms-7591-rev-0a-9605ea",
       "title": "MSI MS-7591 REV. 0A",
