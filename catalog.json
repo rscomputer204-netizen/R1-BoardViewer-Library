@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:08:00Z",
+  "updated": "2026-12-22T21:08:09Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-a1286-mlb-k91f-051-dfda76",
+      "title": "Apple MacBook Pro 15 A1286 MLB,K91F 051-8620 820-2915 RevB (01-31-2011) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:08:05Z",
+      "updated": "2026-12-22T21:08:05Z",
+      "release_id": 493538324,
+      "tag": "m-apple-macbook-pro-15-a1286-mlb-k91f-051-dfda76",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_Pro_15_A1286_MLB_K91F_051-8620_820-2915_RevB_01-31-2011_Schematics.pdf",
+        "original_name": "Apple MacBook Pro 15 A1286 MLB,K91F 051-8620 820-2915 RevB (01-31-2011) Schematics.pdf",
+        "size": 1997845,
+        "sha256": "58e324d6be4424202d55c77943a35d4e3ac7487fd7637964ea0cf4d95a4b58a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-a1286-mlb-k91f-051-dfda76/Apple_MacBook_Pro_15_A1286_MLB_K91F_051-8620_820-2915_RevB_01-31-2011_Schematics.pdf",
+        "asset_id": 923947697
+      }
+    },
     {
       "id": "apple-macbook-pro-15-a1286-mlb-k18-051-8-cd8fee",
       "title": "Apple Macbook Pro 15 A1286 MLB,K18 051-8504 820-2850 WHITE ARROW (02-01-10) Schematics",
