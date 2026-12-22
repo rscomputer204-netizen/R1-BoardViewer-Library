@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:25:56Z",
+  "updated": "2026-12-22T16:26:03Z",
   "models": [
+    {
+      "id": "msi-ms-7a01-b85m-pro-vd-rev-1-1-a8ee5d",
+      "title": "MSI MS-7A01 (B85M PRO-VD) REV 1.1",
+      "description": "",
+      "added": "2026-12-22T16:26:00Z",
+      "updated": "2026-12-22T16:26:00Z",
+      "release_id": 493162587,
+      "tag": "m-msi-ms-7a01-b85m-pro-vd-rev-1-1-a8ee5d",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7A01_B85M_PRO-VD_REV_1.1.pdf",
+        "original_name": "MSI MS-7A01 (B85M PRO-VD) REV 1.1.pdf",
+        "size": 818498,
+        "sha256": "1a7b42ba3f8b1a09ac923d09eb850bf4bd63ebabe6b6c80df74a42cacb8b2ba4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7a01-b85m-pro-vd-rev-1-1-a8ee5d/MSI_MS-7A01_B85M_PRO-VD_REV_1.1.pdf",
+        "asset_id": 922648717
+      }
+    },
     {
       "id": "msi-megabook-s425-ms-1022-rev-0b-fbf0de",
       "title": "MSI MEGABOOK-S425-MS-1022-REV.-0B",
