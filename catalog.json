@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:45Z",
+  "updated": "2026-12-22T20:56:55Z",
   "models": [
+    {
+      "id": "vinafix-com-la-e911p-acer-a715-71-8c9e73",
+      "title": "vinafix.com_LA-E911P Acer A715-71",
+      "description": "",
+      "added": "2026-12-22T20:56:51Z",
+      "updated": "2026-12-22T20:56:51Z",
+      "release_id": 493524184,
+      "tag": "m-vinafix-com-la-e911p-acer-a715-71-8c9e73",
+      "board": null,
+      "pdf": {
+        "name": "vinafix.com_LA-E911P_Acer_A715-71.pdf",
+        "original_name": "vinafix.com_LA-E911P Acer A715-71.pdf",
+        "size": 1988569,
+        "sha256": "20ee11f06eba95947d9f1d193d861e1389afecda1034bb3ee56d7aad6951e64c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vinafix-com-la-e911p-acer-a715-71-8c9e73/vinafix.com_LA-E911P_Acer_A715-71.pdf",
+        "asset_id": 923901855
+      }
+    },
     {
       "id": "vinafix-com-c5mmh-ls-e912p-charizard-kls-776c59",
       "title": "vinafix.com_C5MMH LS-E912P Charizard_KLS_1050_USB_Schematic",
