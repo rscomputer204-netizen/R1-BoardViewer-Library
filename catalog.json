@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:50:33Z",
+  "updated": "2026-12-22T15:50:40Z",
   "models": [
+    {
+      "id": "ms-7212l2-v101-v72-dfc978",
+      "title": "MS-7212L2_V101_v72",
+      "description": "",
+      "added": "2026-12-22T15:50:36Z",
+      "updated": "2026-12-22T15:50:36Z",
+      "release_id": 493109498,
+      "tag": "m-ms-7212l2-v101-v72-dfc978",
+      "board": null,
+      "pdf": {
+        "name": "MS-7212L2_V101_v72.pdf",
+        "original_name": "MS-7212L2_V101_v72.pdf",
+        "size": 877864,
+        "sha256": "1705aa38e300327632bd1ca04b76ab2b2d9a62144b799a08aca299f9b3f4cec3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7212l2-v101-v72-dfc978/MS-7212L2_V101_v72.pdf",
+        "asset_id": 922476114
+      }
+    },
     {
       "id": "ms-7212l2-v20-v72-457a58",
       "title": "MS-7212L2_V20_V72",
