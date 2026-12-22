@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:04:44Z",
+  "updated": "2026-12-22T16:04:52Z",
   "models": [
+    {
+      "id": "ms7332-0a-0809a-30fbeb",
+      "title": "MS7332-0A-0809A",
+      "description": "",
+      "added": "2026-12-22T16:04:48Z",
+      "updated": "2026-12-22T16:04:48Z",
+      "release_id": 493131691,
+      "tag": "m-ms7332-0a-0809a-30fbeb",
+      "board": null,
+      "pdf": {
+        "name": "MS7332-0A-0809A.pdf",
+        "original_name": "MS7332-0A-0809A.pdf",
+        "size": 1160183,
+        "sha256": "ec2cd4972385a28f319dc5e65acaec3f3fa868454082fdb77291ffe8b68c8940",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7332-0a-0809a-30fbeb/MS7332-0A-0809A.pdf",
+        "asset_id": 922546277
+      }
+    },
     {
       "id": "ms-7321-v14-c52808",
       "title": "ms-7321-v14",
