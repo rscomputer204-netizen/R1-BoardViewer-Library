@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:41:44Z",
+  "updated": "2026-12-22T20:41:52Z",
   "models": [
+    {
+      "id": "wistron-6050a3087502-mb-a03-pdf-75b39c",
+      "title": "WISTRON 6050A3087502-MB-A03 PDF",
+      "description": "",
+      "added": "2026-12-22T20:41:48Z",
+      "updated": "2026-12-22T20:41:48Z",
+      "release_id": 493505442,
+      "tag": "m-wistron-6050a3087502-mb-a03-pdf-75b39c",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_6050A3087502-MB-A03_PDF.pdf",
+        "original_name": "WISTRON 6050A3087502-MB-A03 PDF.pdf",
+        "size": 2729082,
+        "sha256": "49f4904b9ea6bac6ce6c6e5977e3681a8fc396150542fc7f5b873a097069e30c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-6050a3087502-mb-a03-pdf-75b39c/WISTRON_6050A3087502-MB-A03_PDF.pdf",
+        "asset_id": 923834494
+      }
+    },
     {
       "id": "wistron-6050a3087502-mb-a03-boardview-bd-388259",
       "title": "WISTRON 6050A3087502-MB-A03 BOARDVIEW(BDV)(.CAD)",
