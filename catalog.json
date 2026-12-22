@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:59:33Z",
+  "updated": "2026-12-22T20:59:42Z",
   "models": [
+    {
+      "id": "820-01814-boardview-c1bc41",
+      "title": "820-01814 Boardview",
+      "description": "",
+      "added": "2026-12-22T20:59:37Z",
+      "updated": "2026-12-22T20:59:37Z",
+      "release_id": 493528050,
+      "tag": "m-820-01814-boardview-c1bc41",
+      "board": {
+        "name": "820-01814_Boardview.brd",
+        "original_name": "820-01814 Boardview.brd",
+        "size": 1199598,
+        "sha256": "8643e125cb77cbbf809a940d21046a5086e4f9018b409cc6dbcee4870e816c9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-01814-boardview-c1bc41/820-01814_Boardview.brd",
+        "asset_id": 923913034
+      },
+      "pdf": null
+    },
     {
       "id": "820-1819-backup-battery-charger-8c659c",
       "title": "#820-1819 Backup_Battery Charger",
