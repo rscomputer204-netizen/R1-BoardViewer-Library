@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:29Z",
+  "updated": "2026-12-22T20:54:37Z",
   "models": [
+    {
+      "id": "power-board-85c969",
+      "title": "Power Board",
+      "description": "",
+      "added": "2026-12-22T20:54:33Z",
+      "updated": "2026-12-22T20:54:33Z",
+      "release_id": 493521349,
+      "tag": "m-power-board-85c969",
+      "board": null,
+      "pdf": {
+        "name": "Power_Board.pdf",
+        "original_name": "Power Board.pdf",
+        "size": 115519,
+        "sha256": "50771883e4fb7faec97982555d932916e4c07ad110b2064ce920f07a9c8956e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-power-board-85c969/Power_Board.pdf",
+        "asset_id": 923892340
+      }
+    },
     {
       "id": "magellan-ba-z8ad-db-power-b-0169e1",
       "title": "Magellan_BA-Z8AD-DB-Power-B",
