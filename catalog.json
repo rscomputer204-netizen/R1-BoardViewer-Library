@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:00:21Z",
+  "updated": "2026-12-22T21:00:31Z",
   "models": [
+    {
+      "id": "820-02009-820-02009-a-pdf-c99dc1",
+      "title": "820-02009 820-02009-A PDF",
+      "description": "",
+      "added": "2026-12-22T21:00:26Z",
+      "updated": "2026-12-22T21:00:26Z",
+      "release_id": 493529093,
+      "tag": "m-820-02009-820-02009-a-pdf-c99dc1",
+      "board": null,
+      "pdf": {
+        "name": "820-02009_820-02009-A_PDF.pdf",
+        "original_name": "820-02009 820-02009-A PDF.pdf",
+        "size": 1575056,
+        "sha256": "1ed9cffff7d9620f63e631606029cc165a1fd15c574a8974412451d1bfd4844d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-820-02009-820-02009-a-pdf-c99dc1/820-02009_820-02009-A_PDF.pdf",
+        "asset_id": 923916444
+      }
+    },
     {
       "id": "820-02009-820-02009-a-abf1fd",
       "title": "820-02009 820-02009-A",
