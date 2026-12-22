@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:24:53Z",
+  "updated": "2026-12-22T20:25:01Z",
   "models": [
+    {
+      "id": "acer-e1-472-boardview-ea40-hw-12243-1-bd-20551e",
+      "title": "Acer E1-472 BoardView EA40-HW 12243-1 BDV",
+      "description": "",
+      "added": "2026-12-22T20:24:57Z",
+      "updated": "2026-12-22T20:24:57Z",
+      "release_id": 493483695,
+      "tag": "m-acer-e1-472-boardview-ea40-hw-12243-1-bd-20551e",
+      "board": {
+        "name": "Acer_E1-472_BoardView_EA40-HW_12243-1_BDV.brd",
+        "original_name": "Acer E1-472 BoardView EA40-HW  12243-1 BDV.brd",
+        "size": 249723,
+        "sha256": "613a76c4566db0ca6c25a0127e8884f178dd386fe223c44923fd2b35416df2ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e1-472-boardview-ea40-hw-12243-1-bd-20551e/Acer_E1-472_BoardView_EA40-HW_12243-1_BDV.brd",
+        "asset_id": 923758071
+      },
+      "pdf": null
+    },
     {
       "id": "acer-da0zhmmb6c0-quanta-zhm-chromebook-r-4126f4",
       "title": "Acer DA0ZHMMB6C0 Quanta ZHM Chromebook rA1A PDF",
