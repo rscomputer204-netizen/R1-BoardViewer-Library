@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:55:40Z",
+  "updated": "2026-12-22T20:55:48Z",
   "models": [
+    {
+      "id": "stanford-zhxs-led-ramp-schematics-d8124a",
+      "title": "Stanford(ZHXS)_LED_RAMP_SCHEMATICS",
+      "description": "",
+      "added": "2026-12-22T20:55:45Z",
+      "updated": "2026-12-22T20:55:45Z",
+      "release_id": 493522762,
+      "tag": "m-stanford-zhxs-led-ramp-schematics-d8124a",
+      "board": null,
+      "pdf": {
+        "name": "Stanford_ZHXS_LED_RAMP_SCHEMATICS.pdf",
+        "original_name": "Stanford(ZHXS)_LED_RAMP_SCHEMATICS.pdf",
+        "size": 548566,
+        "sha256": "784de2d931f1407d46687a41bf1b6310f4100892b8eaa5f3b394c0483bd9ea15",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-stanford-zhxs-led-ramp-schematics-d8124a/Stanford_ZHXS_LED_RAMP_SCHEMATICS.pdf",
+        "asset_id": 923897428
+      }
+    },
     {
       "id": "robin-ba-usb-ls-c341pr10-8a9dc1",
       "title": "Robin_BA_USB_LS-C341PR10",
