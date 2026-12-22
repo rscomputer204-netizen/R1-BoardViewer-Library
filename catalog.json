@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:23:14Z",
+  "updated": "2026-12-22T20:23:22Z",
   "models": [
+    {
+      "id": "acer-aspire-e3-111-quanta-zhj-daozhjmb6e-f3048c",
+      "title": "Acer Aspire E3-111 Quanta ZHJ DAOZHJMB6E0 REV E",
+      "description": "",
+      "added": "2026-12-22T20:23:18Z",
+      "updated": "2026-12-22T20:23:18Z",
+      "release_id": 493481415,
+      "tag": "m-acer-aspire-e3-111-quanta-zhj-daozhjmb6e-f3048c",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E3-111_Quanta_ZHJ_DAOZHJMB6E0_REV_E.pdf",
+        "original_name": "Acer Aspire E3-111 Quanta ZHJ DAOZHJMB6E0 REV E .pdf",
+        "size": 913123,
+        "sha256": "9fc2eae0482131644c85db8ab5b99b0f0850ce713876a75d446a604e96a138cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e3-111-quanta-zhj-daozhjmb6e-f3048c/Acer_Aspire_E3-111_Quanta_ZHJ_DAOZHJMB6E0_REV_E.pdf",
+        "asset_id": 923750435
+      }
+    },
     {
       "id": "acer-aspire-e1-432472-wistron-ea40-hw-ul-fb5cab",
       "title": "Acer Aspire E1-432472 Wistron EA40-HW ULV 12243-1 PDF",
