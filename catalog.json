@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:49:45Z",
+  "updated": "2026-12-22T20:49:54Z",
   "models": [
+    {
+      "id": "aspire-4290-4920g-055bc2",
+      "title": "Aspire 4290-4920G",
+      "description": "",
+      "added": "2026-12-22T20:49:49Z",
+      "updated": "2026-12-22T20:49:49Z",
+      "release_id": 493515793,
+      "tag": "m-aspire-4290-4920g-055bc2",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_4290-4920G.pdf",
+        "original_name": "Aspire 4290-4920G.pdf",
+        "size": 826138,
+        "sha256": "1fa19221eb6b2656c93306b34b3026593b9ee050ee4ff9d47ed68ae1590b7adc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-4290-4920g-055bc2/Aspire_4290-4920G.pdf",
+        "asset_id": 923871424
+      }
+    },
     {
       "id": "acer-v1jb1-la-a041p-rev-2-0-schematic-e784b3",
       "title": "ACER V1JB1 LA-A041P REV-2.0 Schematic",
