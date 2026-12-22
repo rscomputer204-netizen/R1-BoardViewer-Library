@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:16:24Z",
+  "updated": "2026-12-22T21:16:32Z",
   "models": [
+    {
+      "id": "m87-left-als-051-7462-be9f77",
+      "title": "M87 LEFT ALS - 051-7462",
+      "description": "",
+      "added": "2026-12-22T21:16:29Z",
+      "updated": "2026-12-22T21:16:29Z",
+      "release_id": 493549135,
+      "tag": "m-m87-left-als-051-7462-be9f77",
+      "board": null,
+      "pdf": {
+        "name": "M87_LEFT_ALS_-_051-7462.pdf",
+        "original_name": "M87 LEFT ALS - 051-7462.pdf",
+        "size": 12311,
+        "sha256": "15851b118cdaa678bea6aea95692684cf7c6dcfaa4557fae0c2385b9c8d8b26a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m87-left-als-051-7462-be9f77/M87_LEFT_ALS_-_051-7462.pdf",
+        "asset_id": 923983135
+      }
+    },
     {
       "id": "m87-led-driver-board-051-7482-aba1dd",
       "title": "M87 LED DRIVER BOARD - 051-7482",
