@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:33:51Z",
+  "updated": "2026-12-22T16:33:59Z",
   "models": [
+    {
+      "id": "msi-ms-7349-rev-1-1-aa67fa",
+      "title": "MSI MS-7349 REV 1.1",
+      "description": "",
+      "added": "2026-12-22T16:33:55Z",
+      "updated": "2026-12-22T16:33:55Z",
+      "release_id": 493174255,
+      "tag": "m-msi-ms-7349-rev-1-1-aa67fa",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7349_REV_1.1.pdf",
+        "original_name": "MSI MS-7349 REV 1.1.pdf",
+        "size": 1505375,
+        "sha256": "e1722661b7cec049a0962149c52df36e2041594de0a0f178faf774d6a7947eda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7349-rev-1-1-aa67fa/MSI_MS-7349_REV_1.1.pdf",
+        "asset_id": 922687800
+      }
+    },
     {
       "id": "msi-ms-7309-rev-0a-d879a4",
       "title": "MSI MS-7309 REV. 0A",
