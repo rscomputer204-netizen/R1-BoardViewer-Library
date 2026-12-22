@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:10:11Z",
+  "updated": "2026-12-22T21:10:20Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1229-17-mantaro-m76-0-90ff45",
+      "title": "Apple Macbook Pro A1229 17 MANTARO M76 051-7261 820-2132 Rev10.0.0 02-02-2007 Schematics",
+      "description": "",
+      "added": "2026-12-22T21:10:15Z",
+      "updated": "2026-12-22T21:10:15Z",
+      "release_id": 493541240,
+      "tag": "m-apple-macbook-pro-a1229-17-mantaro-m76-0-90ff45",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Pro_A1229_17_MANTARO_M76_051-7261_820-2132_Rev10.0.0_02-02-2007_Schematics.pdf",
+        "original_name": "Apple Macbook Pro A1229 17 MANTARO M76 051-7261 820-2132 Rev10.0.0 02-02-2007 Schematics.pdf",
+        "size": 1497820,
+        "sha256": "bc8344285622f82b82fea71a13fefcbfbb76338fdec71a9e2f6efc0714f1c7e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1229-17-mantaro-m76-0-90ff45/Apple_Macbook_Pro_A1229_17_MANTARO_M76_051-7261_820-2132_Rev10.0.0_02-02-2007_Schematics.pdf",
+        "asset_id": 923956534
+      }
+    },
     {
       "id": "apple-macbook-pro-a1229-17-mantaro-dvt-m-c5a43d",
       "title": "Apple Macbook Pro A1229 17 MANTARO DVT M76 051-7261 820-2132 Rev16 04-02-2007 Schematics",
