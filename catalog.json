@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:00Z",
+  "updated": "2026-12-22T20:54:11Z",
   "models": [
+    {
+      "id": "lepus-zhx-usb-ramp-schematics-c30140",
+      "title": "Lepus(ZHX)_USB_RAMP_SCHEMATICS",
+      "description": "",
+      "added": "2026-12-22T20:54:06Z",
+      "updated": "2026-12-22T20:54:06Z",
+      "release_id": 493520794,
+      "tag": "m-lepus-zhx-usb-ramp-schematics-c30140",
+      "board": null,
+      "pdf": {
+        "name": "Lepus_ZHX_USB_RAMP_SCHEMATICS.pdf",
+        "original_name": "Lepus(ZHX)_USB_RAMP_SCHEMATICS.pdf",
+        "size": 530947,
+        "sha256": "3b55f74e1a3d886369ae7988a0cc252591ee0fec78b3e6f23b5675a210904980",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lepus-zhx-usb-ramp-schematics-c30140/Lepus_ZHX_USB_RAMP_SCHEMATICS.pdf",
+        "asset_id": 923890444
+      }
+    },
     {
       "id": "launch-board-2ac288",
       "title": "Launch_Board",
