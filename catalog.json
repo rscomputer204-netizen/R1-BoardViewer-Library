@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:56:28Z",
+  "updated": "2026-12-22T15:56:37Z",
   "models": [
+    {
+      "id": "ms-7247-v20-opta-0310-383044",
+      "title": "ms-7247_v20_opta_0310",
+      "description": "",
+      "added": "2026-12-22T15:56:33Z",
+      "updated": "2026-12-22T15:56:33Z",
+      "release_id": 493118981,
+      "tag": "m-ms-7247-v20-opta-0310-383044",
+      "board": null,
+      "pdf": {
+        "name": "ms-7247_v20_opta_0310.pdf",
+        "original_name": "ms-7247_v20_opta_0310.pdf",
+        "size": 929808,
+        "sha256": "ca4d423d5eae7bf0a0758e3cab3d339626abec68cb7c02678555bb071e17f964",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7247-v20-opta-0310-383044/ms-7247_v20_opta_0310.pdf",
+        "asset_id": 922505164
+      }
+    },
     {
       "id": "ms-7247-v10-opta-0116-vs-8e21f2",
       "title": "ms-7247_v10_opta_0116_VS",
