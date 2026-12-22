@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:54:06Z",
+  "updated": "2026-12-22T15:54:14Z",
   "models": [
+    {
+      "id": "ms7241-10-bw-a3e3b5",
+      "title": "ms7241-10-bw",
+      "description": "",
+      "added": "2026-12-22T15:54:10Z",
+      "updated": "2026-12-22T15:54:10Z",
+      "release_id": 493114691,
+      "tag": "m-ms7241-10-bw-a3e3b5",
+      "board": null,
+      "pdf": {
+        "name": "ms7241-10-bw.pdf",
+        "original_name": "ms7241-10-bw.pdf",
+        "size": 1028765,
+        "sha256": "0a87fb18bb180e3b5aa3ae2b072f5c86f6c457233e9663fedce83354557b150e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7241-10-bw-a3e3b5/ms7241-10-bw.pdf",
+        "asset_id": 922493255
+      }
+    },
     {
       "id": "ms7241-1-1-0a6dab",
       "title": "ms7241-1.1",
