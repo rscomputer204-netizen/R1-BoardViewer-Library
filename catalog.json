@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:42:56Z",
+  "updated": "2026-12-22T20:43:04Z",
   "models": [
+    {
+      "id": "zq2-d76099",
+      "title": "ZQ2",
+      "description": "",
+      "added": "2026-12-22T20:43:00Z",
+      "updated": "2026-12-22T20:43:00Z",
+      "release_id": 493507000,
+      "tag": "m-zq2-d76099",
+      "board": null,
+      "pdf": {
+        "name": "ZQ2.pdf",
+        "original_name": "ZQ2 .pdf",
+        "size": 930160,
+        "sha256": "2fe584ffc74d712302101f213e2e0670b06a397db53805f5f9ac8ceb14bf439b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zq2-d76099/ZQ2.pdf",
+        "asset_id": 923840703
+      }
+    },
     {
       "id": "zq0-usb-bd-rc-b84097",
       "title": "ZQ0 USB Bd rC",
