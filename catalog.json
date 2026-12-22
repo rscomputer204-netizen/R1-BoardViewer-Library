@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:39:46Z",
+  "updated": "2026-12-22T20:39:57Z",
   "models": [
+    {
+      "id": "quanta-z8e-da0z8emb8c0-rev-c-boardview-p-c8a93c",
+      "title": "Quanta Z8E_DA0Z8EMB8C0_REV .C_boardview PDF",
+      "description": "",
+      "added": "2026-12-22T20:39:52Z",
+      "updated": "2026-12-22T20:39:52Z",
+      "release_id": 493503048,
+      "tag": "m-quanta-z8e-da0z8emb8c0-rev-c-boardview-p-c8a93c",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_Z8E_DA0Z8EMB8C0_REV_.C_boardview_PDF.pdf",
+        "original_name": "Quanta Z8E_DA0Z8EMB8C0_REV .C_boardview PDF .pdf",
+        "size": 752658,
+        "sha256": "179c02a711ffbaa952edfaa56b6b23e830884d0c2c3569398e9dc063b9daa6fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8e-da0z8emb8c0-rev-c-boardview-p-c8a93c/Quanta_Z8E_DA0Z8EMB8C0_REV_.C_boardview_PDF.pdf",
+        "asset_id": 923825578
+      }
+    },
     {
       "id": "quanta-da0z8emb8c0-cad-502b96",
       "title": "QUANTA DA0Z8EMB8C0 (.CAD)",
