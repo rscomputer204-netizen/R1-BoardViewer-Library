@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:40:49Z",
+  "updated": "2026-12-22T20:40:57Z",
   "models": [
+    {
+      "id": "rayleigh-sls-14302-1m-06b08-pdf-d6ada6",
+      "title": "RAYLEIGH SLS (14302-1M 06B08) PDF",
+      "description": "",
+      "added": "2026-12-22T20:40:53Z",
+      "updated": "2026-12-22T20:40:53Z",
+      "release_id": 493504313,
+      "tag": "m-rayleigh-sls-14302-1m-06b08-pdf-d6ada6",
+      "board": null,
+      "pdf": {
+        "name": "RAYLEIGH_SLS_14302-1M_06B08_PDF.pdf",
+        "original_name": "RAYLEIGH SLS (14302-1M 06B08) PDF.pdf",
+        "size": 2168154,
+        "sha256": "5fce5866a4dc74099ff619b689d678fce2a90043bdf0aa1cebb170e127baad2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-rayleigh-sls-14302-1m-06b08-pdf-d6ada6/RAYLEIGH_SLS_14302-1M_06B08_PDF.pdf",
+        "asset_id": 923830392
+      }
+    },
     {
       "id": "rayleigh-sls-14302-1m-06b08-bdv-b48b3b",
       "title": "RAYLEIGH SLS (14302-1M 06B08) (BDV)",
