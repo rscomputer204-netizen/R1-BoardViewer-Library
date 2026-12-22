@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:58:12Z",
+  "updated": "2026-12-22T15:58:20Z",
   "models": [
+    {
+      "id": "ms7255-v31-5c9b9b",
+      "title": "MS7255 V31",
+      "description": "",
+      "added": "2026-12-22T15:58:16Z",
+      "updated": "2026-12-22T15:58:16Z",
+      "release_id": 493121495,
+      "tag": "m-ms7255-v31-5c9b9b",
+      "board": null,
+      "pdf": {
+        "name": "MS7255_V31.pdf",
+        "original_name": "MS7255 V31.pdf",
+        "size": 988184,
+        "sha256": "9761eee9de1c02df0e98e8d5af781795d9128667e1a58385d2dfaffb7d06fe8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7255-v31-5c9b9b/MS7255_V31.pdf",
+        "asset_id": 922513372
+      }
+    },
     {
       "id": "ms7254h1-0b-1125-bda0ec",
       "title": "MS7254H1_0B_1125",
