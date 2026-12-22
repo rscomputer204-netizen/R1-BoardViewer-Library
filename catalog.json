@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:05:27Z",
+  "updated": "2026-12-22T21:05:34Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1304-m96-mlb-051-7631-2da1ec",
+      "title": "Apple Macbook Air A1304 M96_MLB 051-7631 820-2375 Rev2.3.0 (08-01-2008) Schematics",
+      "description": "",
+      "added": "2026-12-22T21:05:31Z",
+      "updated": "2026-12-22T21:05:31Z",
+      "release_id": 493535359,
+      "tag": "m-apple-macbook-air-a1304-m96-mlb-051-7631-2da1ec",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Air_A1304_M96_MLB_051-7631_820-2375_Rev2.3.0_08-01-2008_Schematics.pdf",
+        "original_name": "Apple Macbook Air A1304 M96_MLB 051-7631 820-2375 Rev2.3.0 (08-01-2008) Schematics.pdf",
+        "size": 964843,
+        "sha256": "2d26bf9dc4d4af00c5fe12488d2514d2be6e68ff9855bfbccbd7810ab8aa0a1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1304-m96-mlb-051-7631-2da1ec/Apple_Macbook_Air_A1304_M96_MLB_051-7631_820-2375_Rev2.3.0_08-01-2008_Schematics.pdf",
+        "asset_id": 923937082
+      }
+    },
     {
       "id": "apple-macbook-air-a1237-m82-mlb-svt-051-a75bdf",
       "title": "Apple Macbook Air A1237 M82 MLB SVT 051-7273 820-2179 RevJ (JAN 2007) Schematic",
