@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:37:36Z",
+  "updated": "2026-12-22T20:37:46Z",
   "models": [
+    {
+      "id": "la-a001p-acer-aspire-r7-571-ca8e38",
+      "title": "LA-A001P ACER Aspire R7-571",
+      "description": "",
+      "added": "2026-12-22T20:37:40Z",
+      "updated": "2026-12-22T20:37:40Z",
+      "release_id": 493500253,
+      "tag": "m-la-a001p-acer-aspire-r7-571-ca8e38",
+      "board": null,
+      "pdf": {
+        "name": "LA-A001P_ACER_Aspire_R7-571.pdf",
+        "original_name": "LA-A001P ACER Aspire R7-571.pdf",
+        "size": 1367370,
+        "sha256": "20552bb81cff5bf1af6125c540fc667451134cbaf31cdc539682022e6b7884e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-a001p-acer-aspire-r7-571-ca8e38/LA-A001P_ACER_Aspire_R7-571.pdf",
+        "asset_id": 923815881
+      }
+    },
     {
       "id": "la-a001p-acer-acer-r7-571-uma-r7-571-boa-0c3eac",
       "title": "LA-A001P ACER ACER R7-571 UMA R7-571 boardview",
