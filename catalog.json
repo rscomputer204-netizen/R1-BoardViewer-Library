@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:53:12Z",
+  "updated": "2026-12-22T20:53:22Z",
   "models": [
+    {
+      "id": "dragonite-kl-d7w01-ls-e893pr1a-io-170601-3a2394",
+      "title": "Dragonite_KL_D7W01_LS_E893PR1A_IO_170601_Acer",
+      "description": "",
+      "added": "2026-12-22T20:53:18Z",
+      "updated": "2026-12-22T20:53:18Z",
+      "release_id": 493519883,
+      "tag": "m-dragonite-kl-d7w01-ls-e893pr1a-io-170601-3a2394",
+      "board": null,
+      "pdf": {
+        "name": "Dragonite_KL_D7W01_LS_E893PR1A_IO_170601_Acer.pdf",
+        "original_name": "Dragonite_KL_D7W01_LS_E893PR1A_IO_170601_Acer.pdf",
+        "size": 79296,
+        "sha256": "0d9e882c0b81339d89e6e8c0adb0b1ffb5578522072e30373825657632236e66",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dragonite-kl-d7w01-ls-e893pr1a-io-170601-3a2394/Dragonite_KL_D7W01_LS_E893PR1A_IO_170601_Acer.pdf",
+        "asset_id": 923886963
+      }
+    },
     {
       "id": "compal-ls-a411p-r1-0-schematics-069c86",
       "title": "compal ls-a411p r1.0 schematics",
