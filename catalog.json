@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:27:10Z",
+  "updated": "2026-12-22T20:27:33Z",
   "models": [
+    {
+      "id": "acer-veriton-m4640g-wistron-14065-1-vhul-9fcab9",
+      "title": "Acer Veriton M4640G Wistron 14065-1 vHULK",
+      "description": "",
+      "added": "2026-12-22T20:27:28Z",
+      "updated": "2026-12-22T20:27:28Z",
+      "release_id": 493487046,
+      "tag": "m-acer-veriton-m4640g-wistron-14065-1-vhul-9fcab9",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Veriton_M4640G_Wistron_14065-1_vHULK.pdf",
+        "original_name": "Acer Veriton M4640G Wistron 14065-1 vHULK.pdf",
+        "size": 2315818,
+        "sha256": "28a9d8799ba8689979aa75d09eb99e7229ba40c792f69ab0c10524eaac377641",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-veriton-m4640g-wistron-14065-1-vhul-9fcab9/Acer_Veriton_M4640G_Wistron_14065-1_vHULK.pdf",
+        "asset_id": 923769388
+      }
+    },
     {
       "id": "acer-swift-sf314-55g-mi4fa-pdf-36e185",
       "title": "Acer Swift SF314-55G Mi4FA_PDF",
