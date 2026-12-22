@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:25:01Z",
+  "updated": "2026-12-22T20:25:09Z",
   "models": [
+    {
+      "id": "acer-e5-471g-da0zq0mb6e0-zq0-boardview-2cab8e",
+      "title": "Acer E5-471G DA0ZQ0MB6E0 - ZQ0 BoardView",
+      "description": "",
+      "added": "2026-12-22T20:25:05Z",
+      "updated": "2026-12-22T20:25:05Z",
+      "release_id": 493484014,
+      "tag": "m-acer-e5-471g-da0zq0mb6e0-zq0-boardview-2cab8e",
+      "board": {
+        "name": "Acer_E5-471G_DA0ZQ0MB6E0_-_ZQ0_BoardView.cad",
+        "original_name": "Acer E5-471G DA0ZQ0MB6E0 - ZQ0 BoardView.cad",
+        "size": 1610190,
+        "sha256": "af9ff23d723ba704bf27fdbfa3a94a1a19f122e178cac68f4f5c0488c513d490",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-471g-da0zq0mb6e0-zq0-boardview-2cab8e/Acer_E5-471G_DA0ZQ0MB6E0_-_ZQ0_BoardView.cad",
+        "asset_id": 923758733
+      },
+      "pdf": null
+    },
     {
       "id": "acer-e1-472-boardview-ea40-hw-12243-1-bd-20551e",
       "title": "Acer E1-472 BoardView EA40-HW 12243-1 BDV",
