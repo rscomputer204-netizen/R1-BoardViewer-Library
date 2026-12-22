@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:14:57Z",
+  "updated": "2026-12-22T16:15:05Z",
   "models": [
+    {
+      "id": "ms7508-10-77fd57",
+      "title": "ms7508-10",
+      "description": "",
+      "added": "2026-12-22T16:15:01Z",
+      "updated": "2026-12-22T16:15:01Z",
+      "release_id": 493146846,
+      "tag": "m-ms7508-10-77fd57",
+      "board": null,
+      "pdf": {
+        "name": "ms7508-10.pdf",
+        "original_name": "ms7508-10.pdf",
+        "size": 1090622,
+        "sha256": "8a0e3a3f91330967b3bb25d554d4a301c98dabef2eb4512db9a65a7d28dccbb2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7508-10-77fd57/ms7508-10.pdf",
+        "asset_id": 922596231
+      }
+    },
     {
       "id": "ms-7420n1-10-970721-6b1c33",
       "title": "MS-7420N1-10-970721",
