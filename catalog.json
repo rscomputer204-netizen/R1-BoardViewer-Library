@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:26:03Z",
+  "updated": "2026-12-22T16:26:13Z",
   "models": [
+    {
+      "id": "msi-ms-16f21-ms-16d2-rev-0c-0701-1d4d25",
+      "title": "MSI MS-16F21 MS-16D2 REV. 0C 0701",
+      "description": "",
+      "added": "2026-12-22T16:26:08Z",
+      "updated": "2026-12-22T16:26:08Z",
+      "release_id": 493162789,
+      "tag": "m-msi-ms-16f21-ms-16d2-rev-0c-0701-1d4d25",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-16F21_MS-16D2_REV._0C_0701.pdf",
+        "original_name": "MSI MS-16F21 MS-16D2 REV. 0C 0701.pdf",
+        "size": 1174466,
+        "sha256": "5bcddc84a22dca5603d752ab71b6fe5f37c5a4d729c0e068982a73b031bf9170",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-16f21-ms-16d2-rev-0c-0701-1d4d25/MSI_MS-16F21_MS-16D2_REV._0C_0701.pdf",
+        "asset_id": 922649400
+      }
+    },
     {
       "id": "msi-ms-7a01-b85m-pro-vd-rev-1-1-a8ee5d",
       "title": "MSI MS-7A01 (B85M PRO-VD) REV 1.1",
