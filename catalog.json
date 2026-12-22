@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:12:12Z",
+  "updated": "2026-12-22T16:12:20Z",
   "models": [
+    {
+      "id": "ms-7407-20-0827-b2b458",
+      "title": "ms-7407 -20 0827",
+      "description": "",
+      "added": "2026-12-22T16:12:16Z",
+      "updated": "2026-12-22T16:12:16Z",
+      "release_id": 493142843,
+      "tag": "m-ms-7407-20-0827-b2b458",
+      "board": null,
+      "pdf": {
+        "name": "ms-7407_-20_0827.pdf",
+        "original_name": "ms-7407 -20 0827.pdf",
+        "size": 1255281,
+        "sha256": "7119ecc47017d0d4b372c4db9175684fbc07d116989b25994ffb626d36406a41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7407-20-0827-b2b458/ms-7407_-20_0827.pdf",
+        "asset_id": 922582860
+      }
+    },
     {
       "id": "ms-7407-1-0-pcie-0815-43a261",
       "title": "MS-7407 1.0 PCIE 0815",
