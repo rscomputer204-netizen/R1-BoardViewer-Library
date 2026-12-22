@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:53:26Z",
+  "updated": "2026-12-22T15:53:33Z",
   "models": [
+    {
+      "id": "ms7238-10-8d74e9",
+      "title": "MS7238_10",
+      "description": "",
+      "added": "2026-12-22T15:53:30Z",
+      "updated": "2026-12-22T15:53:30Z",
+      "release_id": 493113681,
+      "tag": "m-ms7238-10-8d74e9",
+      "board": null,
+      "pdf": {
+        "name": "MS7238_10.pdf",
+        "original_name": "MS7238_10.pdf",
+        "size": 1074401,
+        "sha256": "0cfd1c3efa9de0020ae1c567291539bae7b59806f48e4ab9e0084416dbe5a97e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7238-10-8d74e9/MS7238_10.pdf",
+        "asset_id": 922489827
+      }
+    },
     {
       "id": "ms7238-0b-160aea",
       "title": "MS7238_0B",
