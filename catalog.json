@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:21:17Z",
+  "updated": "2026-12-22T20:23:14Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-432472-wistron-ea40-hw-ul-fb5cab",
+      "title": "Acer Aspire E1-432472 Wistron EA40-HW ULV 12243-1 PDF",
+      "description": "",
+      "added": "2026-12-22T20:23:09Z",
+      "updated": "2026-12-22T20:23:09Z",
+      "release_id": 493481230,
+      "tag": "m-acer-aspire-e1-432472-wistron-ea40-hw-ul-fb5cab",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E1-432472_Wistron_EA40-HW_ULV_12243-1_PDF.pdf",
+        "original_name": "Acer Aspire E1-432472 Wistron EA40-HW ULV 12243-1 PDF .pdf",
+        "size": 2062717,
+        "sha256": "1bbe9ef25fd1554d93f00155aad1426bffff53458c3a7579527bffac032800f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-432472-wistron-ea40-hw-ul-fb5cab/Acer_Aspire_E1-432472_Wistron_EA40-HW_ULV_12243-1_PDF.pdf",
+        "asset_id": 923749786
+      }
+    },
     {
       "id": "acer-aspire-1410-aod1410-boardview-077cee",
       "title": "Acer Aspire 1410 AOD1410 BOARDVIEW",
