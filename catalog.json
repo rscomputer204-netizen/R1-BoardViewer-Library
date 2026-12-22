@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:54:58Z",
+  "updated": "2026-12-22T20:55:07Z",
   "models": [
+    {
+      "id": "quanta-zhn-cr-usb-5d6ba2",
+      "title": "Quanta ZHN CR-USB",
+      "description": "",
+      "added": "2026-12-22T20:55:03Z",
+      "updated": "2026-12-22T20:55:03Z",
+      "release_id": 493521942,
+      "tag": "m-quanta-zhn-cr-usb-5d6ba2",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_ZHN_CR-USB.pdf",
+        "original_name": "Quanta ZHN CR-USB.pdf",
+        "size": 371990,
+        "sha256": "a1b4b84de4be31e942edb6b0834a9280ae2deddf209ccd305eb22826e5bc1985",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhn-cr-usb-5d6ba2/Quanta_ZHN_CR-USB.pdf",
+        "asset_id": 923894236
+      }
+    },
     {
       "id": "quanta-zge-r1-a-3145b2",
       "title": "Quanta ZGE_r1.A",
