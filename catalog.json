@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:41:04Z",
+  "updated": "2026-12-22T20:19:00Z",
   "models": [
+    {
+      "id": "4736z-la-5271p-r02-0324-795f53",
+      "title": "4736Z_LA-5271P_R02_0324",
+      "description": "",
+      "added": "2026-12-22T20:18:55Z",
+      "updated": "2026-12-22T20:18:55Z",
+      "release_id": 493475532,
+      "tag": "m-4736z-la-5271p-r02-0324-795f53",
+      "board": null,
+      "pdf": {
+        "name": "4736Z_LA-5271P_R02_0324.pdf",
+        "original_name": "4736Z_LA-5271P_R02_0324.pdf",
+        "size": 1382317,
+        "sha256": "4b669510d2ec6fe9e9d5160ab40a9ff45488e08dc9cbe85e464c609822bf0402",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-4736z-la-5271p-r02-0324-795f53/4736Z_LA-5271P_R02_0324.pdf",
+        "asset_id": 923730897
+      }
+    },
     {
       "id": "msi-ms-7677-rev-1-0-e73f71",
       "title": "MSI MS-7677 REV 1.0",
