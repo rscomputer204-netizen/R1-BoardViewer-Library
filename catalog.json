@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:14:10Z",
+  "updated": "2026-12-22T21:14:18Z",
   "models": [
+    {
+      "id": "apple-k94-chopin-820-3069-a-ra-schematic-ad6bb0",
+      "title": "apple_k94_chopin_820-3069-a_ra_schematics",
+      "description": "",
+      "added": "2026-12-22T21:14:14Z",
+      "updated": "2026-12-22T21:14:14Z",
+      "release_id": 493546345,
+      "tag": "m-apple-k94-chopin-820-3069-a-ra-schematic-ad6bb0",
+      "board": null,
+      "pdf": {
+        "name": "apple_k94_chopin_820-3069-a_ra_schematics.pdf",
+        "original_name": "apple_k94_chopin_820-3069-a_ra_schematics.pdf",
+        "size": 661597,
+        "sha256": "733be1d1618db88e626b7e9f645df17382080fd5eead2f150b1bf912b20210f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-k94-chopin-820-3069-a-ra-schematic-ad6bb0/apple_k94_chopin_820-3069-a_ra_schematics.pdf",
+        "asset_id": 923973743
+      }
+    },
     {
       "id": "apple-x1190-820-01041-051-02643-r4-0-0-7965d4",
       "title": "Apple X1190 820-01041 051-02643) r4.0.0",
