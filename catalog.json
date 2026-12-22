@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:26:22Z",
+  "updated": "2026-12-22T16:26:31Z",
   "models": [
+    {
+      "id": "msi-ms-16j51-0a-ms-1795-f68f50",
+      "title": "MSI MS-16J51 0A MS-1795",
+      "description": "",
+      "added": "2026-12-22T16:26:26Z",
+      "updated": "2026-12-22T16:26:26Z",
+      "release_id": 493163236,
+      "tag": "m-msi-ms-16j51-0a-ms-1795-f68f50",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-16J51_0A_MS-1795.pdf",
+        "original_name": "MSI MS-16J51 0A MS-1795.pdf",
+        "size": 1396058,
+        "sha256": "4b04a7e66ba6477369244246f093e27f2a64bca99377dc657b4cdbf8317b1521",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-16j51-0a-ms-1795-f68f50/MSI_MS-16J51_0A_MS-1795.pdf",
+        "asset_id": 922650823
+      }
+    },
     {
       "id": "msi-ms-16gh-ms-16gh1-gp60-2pe-rev-0a-5feb61",
       "title": "MSI MS-16GH MS-16GH1 GP60 2PE REV 0A",
