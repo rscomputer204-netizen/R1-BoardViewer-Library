@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:08:36Z",
+  "updated": "2026-12-22T16:08:44Z",
   "models": [
+    {
+      "id": "ms7358v0a-vpro-0208-f575df",
+      "title": "ms7358v0a_vpro_0208",
+      "description": "",
+      "added": "2026-12-22T16:08:40Z",
+      "updated": "2026-12-22T16:08:40Z",
+      "release_id": 493137465,
+      "tag": "m-ms7358v0a-vpro-0208-f575df",
+      "board": null,
+      "pdf": {
+        "name": "ms7358v0a_vpro_0208.pdf",
+        "original_name": "ms7358v0a_vpro_0208.pdf",
+        "size": 1210600,
+        "sha256": "7e1549ecd2c8e801e63978bfe774794b9e6b2baa78a8c0ed58cf88600ab138f9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms7358v0a-vpro-0208-f575df/ms7358v0a_vpro_0208.pdf",
+        "asset_id": 922565018
+      }
+    },
     {
       "id": "ms7356-11-0601-cisw-1f98b0",
       "title": "ms7356-11-0601_cisw",
