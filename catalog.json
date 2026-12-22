@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:20:07Z",
+  "updated": "2026-12-22T20:20:16Z",
   "models": [
+    {
+      "id": "17863-1-mb-bv-e08082",
+      "title": "17863-1_MB BV",
+      "description": "",
+      "added": "2026-12-22T20:20:12Z",
+      "updated": "2026-12-22T20:20:12Z",
+      "release_id": 493477184,
+      "tag": "m-17863-1-mb-bv-e08082",
+      "board": {
+        "name": "17863-1_MB_BV.brd",
+        "original_name": "17863-1_MB BV.BRD",
+        "size": 249510,
+        "sha256": "1146547b677077da8c54691dfe55920deccd977722cf47e8e9e616d417c3027d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-17863-1-mb-bv-e08082/17863-1_MB_BV.brd",
+        "asset_id": 923736428
+      },
+      "pdf": null
+    },
     {
       "id": "12313-1-926ac1",
       "title": "12313-1",
