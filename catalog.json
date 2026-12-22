@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:03:55Z",
+  "updated": "2026-12-22T21:04:05Z",
   "models": [
+    {
+      "id": "apple-macbook-12-retina-a1534-j92-emc-27-10e597",
+      "title": "Apple MacBook 12'' Retina A1534 J92 EMC 2746 820-00045A (11-21-2014) schematic",
+      "description": "",
+      "added": "2026-12-22T21:03:59Z",
+      "updated": "2026-12-22T21:03:59Z",
+      "release_id": 493533356,
+      "tag": "m-apple-macbook-12-retina-a1534-j92-emc-27-10e597",
+      "board": null,
+      "pdf": {
+        "name": "Apple_MacBook_12_Retina_A1534_J92_EMC_2746_820-00045A_11-21-2014_schematic.pdf",
+        "original_name": "Apple MacBook 12'' Retina A1534 J92 EMC 2746 820-00045A (11-21-2014) schematic.pdf",
+        "size": 1291344,
+        "sha256": "f0fff4035baa9879d6c693775910f1dd142f84096e7811dab131ddb1fd27d60a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-12-retina-a1534-j92-emc-27-10e597/Apple_MacBook_12_Retina_A1534_J92_EMC_2746_820-00045A_11-21-2014_schematic.pdf",
+        "asset_id": 923931092
+      }
+    },
     {
       "id": "apple-j41-820-3435-b-19bbde",
       "title": "Apple J41 820-3435-b",
