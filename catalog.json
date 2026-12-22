@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:38:15Z",
+  "updated": "2026-12-22T16:38:24Z",
   "models": [
+    {
+      "id": "msi-ms-7580-rev-0a-f04ffc",
+      "title": "MSI MS-7580 REV. 0A",
+      "description": "",
+      "added": "2026-12-22T16:38:19Z",
+      "updated": "2026-12-22T16:38:19Z",
+      "release_id": 493180572,
+      "tag": "m-msi-ms-7580-rev-0a-f04ffc",
+      "board": null,
+      "pdf": {
+        "name": "MSI_MS-7580_REV._0A.pdf",
+        "original_name": "MSI MS-7580 REV. 0A.pdf",
+        "size": 2035042,
+        "sha256": "2d113e346965e46df3074915a94317e0f948111a576eb8af58f2c5b7625df03b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7580-rev-0a-f04ffc/MSI_MS-7580_REV._0A.pdf",
+        "asset_id": 922708805
+      }
+    },
     {
       "id": "msi-ms-7577-rev-0a-10fa8f",
       "title": "MSI MS-7577 REV. 0A",
