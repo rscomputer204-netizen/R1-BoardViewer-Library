@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:26:17Z",
+  "updated": "2026-12-22T20:26:27Z",
   "models": [
+    {
+      "id": "acer-spin-3-sp314-51-wistron-slinky-1789-aa507f",
+      "title": "Acer Spin 3 SP314-51 Wistron Slinky 17893-1 PDF",
+      "description": "",
+      "added": "2026-12-22T20:26:22Z",
+      "updated": "2026-12-22T20:26:22Z",
+      "release_id": 493485671,
+      "tag": "m-acer-spin-3-sp314-51-wistron-slinky-1789-aa507f",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Spin_3_SP314-51_Wistron_Slinky_17893-1_PDF.pdf",
+        "original_name": "Acer Spin 3 SP314-51 Wistron Slinky 17893-1 PDF .pdf",
+        "size": 3395723,
+        "sha256": "8b641a0bc5194c4d2816a938a65ba3ff5d2f9d4c79f2e27666a95d4268abf867",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-spin-3-sp314-51-wistron-slinky-1789-aa507f/Acer_Spin_3_SP314-51_Wistron_Slinky_17893-1_PDF.pdf",
+        "asset_id": 923764386
+      }
+    },
     {
       "id": "acer-predator-ph517-quanta-zgq-da0zgqmbc-a9f796",
       "title": "Acer Predator PH517 Quanta ZGQ DA0ZGQMBCF",
