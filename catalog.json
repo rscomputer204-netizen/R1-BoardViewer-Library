@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:32:11Z",
+  "updated": "2026-12-22T20:32:20Z",
   "models": [
+    {
+      "id": "aspire-8530-51432a",
+      "title": "Aspire 8530",
+      "description": "",
+      "added": "2026-12-22T20:32:16Z",
+      "updated": "2026-12-22T20:32:16Z",
+      "release_id": 493492978,
+      "tag": "m-aspire-8530-51432a",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_8530.pdf",
+        "original_name": "Aspire 8530.pdf",
+        "size": 841719,
+        "sha256": "4aa21b0540f6cc86c273a6f03ec2014513a6cb0adaa4ff1b438386fb3c8b8297",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-8530-51432a/Aspire_8530.pdf",
+        "asset_id": 923790996
+      }
+    },
     {
       "id": "aspire-7745g-f3a45e",
       "title": "Aspire 7745G",
