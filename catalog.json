@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:06:40Z",
+  "updated": "2026-12-22T21:06:50Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1466-j13-mlb-051-9277-2dd6d2",
+      "title": "Apple Macbook Air A1466 J13 MLB 051-9277 820-3209-A Rev2.0.0 (02-23-2012) schematic",
+      "description": "",
+      "added": "2026-12-22T21:06:45Z",
+      "updated": "2026-12-22T21:06:45Z",
+      "release_id": 493536783,
+      "tag": "m-apple-macbook-air-a1466-j13-mlb-051-9277-2dd6d2",
+      "board": null,
+      "pdf": {
+        "name": "Apple_Macbook_Air_A1466_J13_MLB_051-9277_820-3209-A_Rev2.0.0_02-23-2012_schematic.pdf",
+        "original_name": "Apple Macbook Air A1466 J13 MLB 051-9277 820-3209-A Rev2.0.0 (02-23-2012) schematic.pdf",
+        "size": 1353452,
+        "sha256": "0ac09c011a202cdb48d3877faebc885572caa071193132613c347c830979d74f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1466-j13-mlb-051-9277-2dd6d2/Apple_Macbook_Air_A1466_J13_MLB_051-9277_820-3209-A_Rev2.0.0_02-23-2012_schematic.pdf",
+        "asset_id": 923941965
+      }
+    },
     {
       "id": "apple-macbook-air-a1466-bj43-mlb-051-980-5646a0",
       "title": "Apple MacBook Air A1466 BJ43 MLB 051-9800 820-3437 (4-09-2013) schematic",
