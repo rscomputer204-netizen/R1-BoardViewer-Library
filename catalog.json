@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:17:21Z",
+  "updated": "2026-12-22T16:17:29Z",
   "models": [
+    {
+      "id": "ms-7550-11-0724-496247",
+      "title": "ms-7550-11-0724",
+      "description": "",
+      "added": "2026-12-22T16:17:25Z",
+      "updated": "2026-12-22T16:17:25Z",
+      "release_id": 493150301,
+      "tag": "m-ms-7550-11-0724-496247",
+      "board": null,
+      "pdf": {
+        "name": "ms-7550-11-0724.pdf",
+        "original_name": "ms-7550-11-0724.pdf",
+        "size": 1548152,
+        "sha256": "d4d24f1ec13440d2a91b84c4a6f55dceaff31187d423f7d956628394756f74b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7550-11-0724-496247/ms-7550-11-0724.pdf",
+        "asset_id": 922607549
+      }
+    },
     {
       "id": "ms-7550-10-0626-eb18d2",
       "title": "MS-7550-10-0626",
