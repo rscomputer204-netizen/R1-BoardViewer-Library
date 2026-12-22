@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T20:56:55Z",
+  "updated": "2026-12-22T20:57:25Z",
   "models": [
+    {
+      "id": "zgq-ae878d",
+      "title": "ZGQ",
+      "description": "",
+      "added": "2026-12-22T20:57:20Z",
+      "updated": "2026-12-22T20:57:20Z",
+      "release_id": 493524767,
+      "tag": "m-zgq-ae878d",
+      "board": {
+        "name": "ZGQ.cad",
+        "original_name": "ZGQ.cad",
+        "size": 4122041,
+        "sha256": "49eebf2539724ad0940055c94f1b32e19dd308ff4e0f5e2d9bdde20671468e59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zgq-ae878d/ZGQ.cad",
+        "asset_id": 923903920
+      },
+      "pdf": null
+    },
     {
       "id": "vinafix-com-la-e911p-acer-a715-71-8c9e73",
       "title": "vinafix.com_LA-E911P Acer A715-71",
