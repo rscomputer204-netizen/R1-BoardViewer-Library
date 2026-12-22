@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T16:19:45Z",
+  "updated": "2026-12-22T16:19:53Z",
   "models": [
+    {
+      "id": "ms654900b-957326",
+      "title": "ms654900b",
+      "description": "",
+      "added": "2026-12-22T16:19:49Z",
+      "updated": "2026-12-22T16:19:49Z",
+      "release_id": 493153750,
+      "tag": "m-ms654900b-957326",
+      "board": null,
+      "pdf": {
+        "name": "ms654900b.pdf",
+        "original_name": "ms654900b.PDF",
+        "size": 622786,
+        "sha256": "1571e14cf2a984d9010896c92aee09af080160466e5345a09b7d516d6ad03a62",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms654900b-957326/ms654900b.pdf",
+        "asset_id": 922619455
+      }
+    },
     {
       "id": "ms654900a-b5f0dd",
       "title": "ms654900a",
