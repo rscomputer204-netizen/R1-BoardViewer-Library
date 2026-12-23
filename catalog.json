@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:34Z",
+  "updated": "2026-12-23T08:11:43Z",
   "models": [
+    {
+      "id": "e520-e720-2dd507",
+      "title": "E520, E720",
+      "description": "",
+      "added": "2026-12-23T08:11:39Z",
+      "updated": "2026-12-23T08:11:39Z",
+      "release_id": 494227213,
+      "tag": "m-e520-e720-2dd507",
+      "board": null,
+      "pdf": {
+        "name": "E520_E720.pdf",
+        "original_name": "E520, E720.pdf",
+        "size": 639540,
+        "sha256": "ae47801bda3ccacb35c33607e0ec151c8deed8bad8075b64ad49335b593f916c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e520-e720-2dd507/E520_E720.pdf",
+        "asset_id": 926689858
+      }
+    },
     {
       "id": "dabkxbmbad0-quanta-bkxb-r1a-amd-n18e-pdf-c54169",
       "title": "DABKXBMBAD0 Quanta BKXB, r1A AMD+N18E PDF",
