@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:25:06Z",
+  "updated": "2026-12-23T16:25:19Z",
   "models": [
+    {
+      "id": "wistron-slinky-uma-mb-8l-203032-2-boardv-89d74b",
+      "title": "Wistron_SLINKY_UMA_MB_8L_203032-2 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T16:25:13Z",
+      "updated": "2026-12-23T16:25:13Z",
+      "release_id": 494881132,
+      "tag": "m-wistron-slinky-uma-mb-8l-203032-2-boardv-89d74b",
+      "board": {
+        "name": "Wistron_SLINKY_UMA_MB_8L_203032-2_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "Wistron_SLINKY_UMA_MB_8L_203032-2 BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 2545622,
+        "sha256": "b3743fc5891fffef0acacf6e600013ac3b28ce32c4dff6c786b7200144570084",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-slinky-uma-mb-8l-203032-2-boardv-89d74b/Wistron_SLINKY_UMA_MB_8L_203032-2_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 929097024
+      },
+      "pdf": null
+    },
     {
       "id": "wistron-slinky-203032-1-hp-pavilion-x360-ba5068",
       "title": "Wistron_SLINKY_203032-1_HP-Pavilion-X360_14-DY_TGL-U PDF",
