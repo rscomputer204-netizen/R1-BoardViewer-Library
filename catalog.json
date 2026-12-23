@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:08:38Z",
+  "updated": "2026-12-23T15:08:49Z",
   "models": [
+    {
+      "id": "hp-g7000-compaq-presario-c700-compal-la-278dbf",
+      "title": "HP G7000 Compaq Presario C700 Compal LA-3732P Spartan1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:08:45Z",
+      "updated": "2026-12-23T15:08:45Z",
+      "release_id": 494773797,
+      "tag": "m-hp-g7000-compaq-presario-c700-compal-la-278dbf",
+      "board": null,
+      "pdf": {
+        "name": "HP_G7000_Compaq_Presario_C700_Compal_LA-3732P_Spartan1.0_Schematics.pdf",
+        "original_name": "HP G7000 Compaq Presario C700 Compal LA-3732P Spartan1.0 Schematics.pdf",
+        "size": 664292,
+        "sha256": "3c2cfc6d24239377194baae0d82e724ef790c90dc4653e6b7461def04a37f462",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g7000-compaq-presario-c700-compal-la-278dbf/HP_G7000_Compaq_Presario_C700_Compal_LA-3732P_Spartan1.0_Schematics.pdf",
+        "asset_id": 928704909
+      }
+    },
     {
       "id": "hp-g62-g72-compaq-presario-cq42-cq45-cq6-c67901",
       "title": "HP G62 G72 Compaq Presario CQ42 CQ45 CQ62 wimbledon AX3_5 Rev 1A schematics",
