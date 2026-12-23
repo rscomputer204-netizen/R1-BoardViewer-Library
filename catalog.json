@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:41Z",
+  "updated": "2026-12-23T07:32:48Z",
   "models": [
+    {
+      "id": "asus-k53e-repair-guide-1a0032",
+      "title": "Asus K53E Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:32:45Z",
+      "updated": "2026-12-23T07:32:45Z",
+      "release_id": 494187156,
+      "tag": "m-asus-k53e-repair-guide-1a0032",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53E_Repair_Guide.pdf",
+        "original_name": "Asus K53E Repair Guide.pdf",
+        "size": 238426,
+        "sha256": "836cca3a4f6983515ca717b0083c8a4253ed29c2a69ee373332fbf65f2fd5b77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53e-repair-guide-1a0032/Asus_K53E_Repair_Guide.pdf",
+        "asset_id": 926522783
+      }
+    },
     {
       "id": "asus-k53-u-drawings-la-7322pr10-0217d-pb-e88061",
       "title": "ASUS K53 U drawings la-7322pr10_0217d--PBL60",
