@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:38Z",
+  "updated": "2026-12-23T07:20:45Z",
   "models": [
+    {
+      "id": "asus-f3e-rev1-1-schematic-dcf6c9",
+      "title": "ASUS F3E Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:20:42Z",
+      "updated": "2026-12-23T07:20:42Z",
+      "release_id": 494174760,
+      "tag": "m-asus-f3e-rev1-1-schematic-dcf6c9",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3E_Rev1.1_Schematic.pdf",
+        "original_name": "ASUS F3E Rev1.1 Schematic.pdf",
+        "size": 1948792,
+        "sha256": "fe8fc71362793c7df34eef1906cca8b01e54e9096e7f51e50bf57dc93b6afd71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3e-rev1-1-schematic-dcf6c9/ASUS_F3E_Rev1.1_Schematic.pdf",
+        "asset_id": 926468621
+      }
+    },
     {
       "id": "asus-f2j-rev1-1-schematic-8a543d",
       "title": "ASUS F2J Rev1.1 Schematic",
