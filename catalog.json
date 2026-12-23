@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:40:00Z",
+  "updated": "2026-12-23T11:40:13Z",
   "models": [
+    {
+      "id": "dell-vostro-1015-quanta-vm9m-rev-f3b-sch-b07e87",
+      "title": "Dell Vostro 1015 Quanta VM9M Rev F3B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:40:07Z",
+      "updated": "2026-12-23T11:40:07Z",
+      "release_id": 494488815,
+      "tag": "m-dell-vostro-1015-quanta-vm9m-rev-f3b-sch-b07e87",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1015_Quanta_VM9M_Rev_F3B_Schematics.pdf",
+        "original_name": "Dell Vostro 1015 Quanta VM9M Rev F3B Schematics.pdf",
+        "size": 885754,
+        "sha256": "cf192a39499d2b486480bb1077abe726965880496237c476dec12fe7010ac746",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1015-quanta-vm9m-rev-f3b-sch-b07e87/Dell_Vostro_1015_Quanta_VM9M_Rev_F3B_Schematics.pdf",
+        "asset_id": 927678459
+      }
+    },
     {
       "id": "dell-vostro-1014-quanta-vm8m-intel-uma-r-80a827",
       "title": "Dell Vostro 1014 Quanta VM8M Intel UMA Rev E3B Schematics",
