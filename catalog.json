@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:32:55Z",
+  "updated": "2026-12-23T12:33:06Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-n6010-quanta-aw1-m-b-sc-bef7c8",
+      "title": "Fujitsu LifeBook N6010 QUANTA AW1 M_B Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:33:01Z",
+      "updated": "2026-12-23T12:33:01Z",
+      "release_id": 494555456,
+      "tag": "m-fujitsu-lifebook-n6010-quanta-aw1-m-b-sc-bef7c8",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_N6010_QUANTA_AW1_M_B_Schematic_Diagram.pdf",
+        "original_name": "Fujitsu LifeBook N6010 QUANTA AW1 M_B Schematic Diagram.pdf",
+        "size": 999471,
+        "sha256": "ea88fee6e4b8a89e6571ac2c752e7af490a48a2be80be21da54f1dbd54c97fdc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-n6010-quanta-aw1-m-b-sc-bef7c8/Fujitsu_LifeBook_N6010_QUANTA_AW1_M_B_Schematic_Diagram.pdf",
+        "asset_id": 927930382
+      }
+    },
     {
       "id": "fujitsu-lifebook-lh530-quanta-fh1a-iinte-7f620e",
       "title": "Fujitsu LifeBook LH530 Quanta FH1A IIntel DISCRETE Rev1A Schematic",
