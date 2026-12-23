@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:44:20Z",
+  "updated": "2026-12-23T14:44:33Z",
   "models": [
+    {
+      "id": "hp-compaq-cq61-quanta-op6-op7-uma-dis-da-a1c377",
+      "title": "HP Compaq CQ61 QUANTA OP6_OP7 UMA DIS DA00P6MB6D0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:44:27Z",
+      "updated": "2026-12-23T14:44:27Z",
+      "release_id": 494738553,
+      "tag": "m-hp-compaq-cq61-quanta-op6-op7-uma-dis-da-a1c377",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ61_QUANTA_OP6_OP7_UMA_DIS_DA00P6MB6D0_Schematics.pdf",
+        "original_name": "HP Compaq CQ61 QUANTA OP6_OP7 UMA DIS DA00P6MB6D0 Schematics.pdf",
+        "size": 779970,
+        "sha256": "e1b4e451075e6f6090927c5c615bb8dd0854c1050f9159b4af46cf3022f8b246",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq61-quanta-op6-op7-uma-dis-da-a1c377/HP_Compaq_CQ61_QUANTA_OP6_OP7_UMA_DIS_DA00P6MB6D0_Schematics.pdf",
+        "asset_id": 928582658
+      }
+    },
     {
       "id": "hp-compaq-cq61-g61-op8-amd-da0op8mb6d0-3-9b1757",
       "title": "HP Compaq CQ61 G61 OP8 AMD DA0OP8MB6D0 ( 31OP8MB0030 ) Rev D Schematics",
