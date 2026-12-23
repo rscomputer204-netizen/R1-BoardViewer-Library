@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:39:29Z",
+  "updated": "2026-12-23T18:39:45Z",
   "models": [
+    {
+      "id": "la-d641p-r10-b1bebd",
+      "title": "LA-D641P R10",
+      "description": "",
+      "added": "2026-12-23T18:39:40Z",
+      "updated": "2026-12-23T18:39:40Z",
+      "release_id": 495055821,
+      "tag": "m-la-d641p-r10-b1bebd",
+      "board": {
+        "name": "LA-D641P_R10.bdv",
+        "original_name": "LA-D641P R10.bdv",
+        "size": 707872,
+        "sha256": "0193b4b37a0342de155fe2499af36a4626c902171d1353d922d0c5fed5fd095a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d641p-r10-b1bebd/LA-D641P_R10.bdv",
+        "asset_id": 929765830
+      },
+      "pdf": null
+    },
     {
       "id": "lad301p-r10-4c987e",
       "title": "LAD301P-R10",
