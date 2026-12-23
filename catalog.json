@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:07:54Z",
+  "updated": "2026-12-23T13:08:07Z",
   "models": [
+    {
+      "id": "b460-hd3-r101-854005",
+      "title": "B460 HD3_R101",
+      "description": "",
+      "added": "2026-12-23T13:08:02Z",
+      "updated": "2026-12-23T13:08:02Z",
+      "release_id": 494602096,
+      "tag": "m-b460-hd3-r101-854005",
+      "board": null,
+      "pdf": {
+        "name": "B460_HD3_R101.pdf",
+        "original_name": "B460 HD3_R101.pdf",
+        "size": 3311975,
+        "sha256": "f565c098b79a99a025549764117147c1a535301f859d807ee5cdb94d6c44c8b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b460-hd3-r101-854005/B460_HD3_R101.pdf",
+        "asset_id": 928097929
+      }
+    },
     {
       "id": "b460-hd3-1-01-f4cbfd",
       "title": "B460 HD3_1.01",
