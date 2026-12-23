@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:56Z",
+  "updated": "2026-12-23T14:44:10Z",
   "models": [
+    {
+      "id": "hp-compaq-cq57-foxconn-chicago-br-hpc-mv-1a902d",
+      "title": "HP Compaq CQ57 foxconn CHICAGO_BR_HPC MV_MB_V2 schematics",
+      "description": "",
+      "added": "2026-12-23T14:44:05Z",
+      "updated": "2026-12-23T14:44:05Z",
+      "release_id": 494737999,
+      "tag": "m-hp-compaq-cq57-foxconn-chicago-br-hpc-mv-1a902d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ57_foxconn_CHICAGO_BR_HPC_MV_MB_V2_schematics.pdf",
+        "original_name": "HP Compaq CQ57 foxconn CHICAGO_BR_HPC MV_MB_V2 schematics.pdf",
+        "size": 931799,
+        "sha256": "c114ee0b3c08588ee9460c78eb0de5c897255c730e44ef498fd44195554e182f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq57-foxconn-chicago-br-hpc-mv-1a902d/HP_Compaq_CQ57_foxconn_CHICAGO_BR_HPC_MV_MB_V2_schematics.pdf",
+        "asset_id": 928580857
+      }
+    },
     {
       "id": "hp-compaq-cq43-cq57-foxconn-chicago-hr-h-8e4f55",
       "title": "HP Compaq CQ43 CQ57 FOXCONN CHICAGO_HR_HPC Rev mv schematics",
