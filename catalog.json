@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:30:44Z",
+  "updated": "2026-12-23T07:30:51Z",
   "models": [
+    {
+      "id": "asus-k42jr-rev2-0-schematic-diagram-722cc6",
+      "title": "ASUS K42JR Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:30:48Z",
+      "updated": "2026-12-23T07:30:48Z",
+      "release_id": 494184972,
+      "tag": "m-asus-k42jr-rev2-0-schematic-diagram-722cc6",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K42JR_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS K42JR Rev2.0 Schematic Diagram.pdf",
+        "size": 1563770,
+        "sha256": "e9646d9a30eaa4a4ff437e328b0f58bfb658d38aa3d7c5729984b89dc63c0aae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k42jr-rev2-0-schematic-diagram-722cc6/ASUS_K42JR_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926513773
+      }
+    },
     {
       "id": "asus-k42f-rev1-0-schematic-diagram-c3d3be",
       "title": "Asus K42F Rev1.0 Schematic Diagram",
