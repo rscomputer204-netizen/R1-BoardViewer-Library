@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:14Z",
+  "updated": "2026-12-23T07:48:23Z",
   "models": [
+    {
+      "id": "asus-u6v-rev2-0-schematic-diagram-324952",
+      "title": "ASUS U6V Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:48:20Z",
+      "updated": "2026-12-23T07:48:20Z",
+      "release_id": 494203022,
+      "tag": "m-asus-u6v-rev2-0-schematic-diagram-324952",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_U6V_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS U6V Rev2.0 Schematic Diagram.pdf",
+        "size": 1165808,
+        "sha256": "4749f8a76523cdd7935bb619041b3491d4b985a15aaf685de02827a97612696a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-u6v-rev2-0-schematic-diagram-324952/ASUS_U6V_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926591395
+      }
+    },
     {
       "id": "asus-u5a-rev2-0-schematic-diagram-a47240",
       "title": "ASUS U5A Rev2.0 Schematic Diagram",
