@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:14:45Z",
+  "updated": "2026-12-23T10:14:55Z",
   "models": [
+    {
+      "id": "compal-nm-a281p-r0-4-schematics-7cbf52",
+      "title": "COMPAL NM-A281P R0.4 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:14:50Z",
+      "updated": "2026-12-23T10:14:50Z",
+      "release_id": 494380084,
+      "tag": "m-compal-nm-a281p-r0-4-schematics-7cbf52",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_NM-A281P_R0.4_SCHEMATICS.pdf",
+        "original_name": "COMPAL NM-A281P R0.4 SCHEMATICS.pdf",
+        "size": 910142,
+        "sha256": "31a5fbe1ce4514cfcedcf99597b8f8ee8fa15c4ebf09c0a35bd7455d7e4d6328",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-a281p-r0-4-schematics-7cbf52/COMPAL_NM-A281P_R0.4_SCHEMATICS.pdf",
+        "asset_id": 927264632
+      }
+    },
     {
       "id": "compal-nm-a272-r1-0-schematics-c29448",
       "title": "COMPAL NM-A272 R1.0 SCHEMATICS",
