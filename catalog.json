@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:46Z",
+  "updated": "2026-12-23T12:10:59Z",
   "models": [
+    {
+      "id": "cyborg-tgl-203067-1-rev-a00-2f46b6",
+      "title": "Cyborg_TGL 203067-1 REV A00",
+      "description": "",
+      "added": "2026-12-23T12:10:50Z",
+      "updated": "2026-12-23T12:10:50Z",
+      "release_id": 494526844,
+      "tag": "m-cyborg-tgl-203067-1-rev-a00-2f46b6",
+      "board": null,
+      "pdf": {
+        "name": "Cyborg_TGL_203067-1_REV_A00.pdf",
+        "original_name": "Cyborg_TGL 203067-1 REV A00.pdf",
+        "size": 8472277,
+        "sha256": "f332b55d8cf742b91d83204db2271ec3e834601221dba8b8be6aeacbb1818eb6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cyborg-tgl-203067-1-rev-a00-2f46b6/Cyborg_TGL_203067-1_REV_A00.pdf",
+        "asset_id": 927825837
+      }
+    },
     {
       "id": "compal-la-f292p-dda30-boardview-61a757",
       "title": "Compal_LA-F292P_DDA30_boardview",
