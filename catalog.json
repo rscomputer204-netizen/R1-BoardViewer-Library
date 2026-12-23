@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:55:40Z",
+  "updated": "2026-12-23T17:55:52Z",
   "models": [
+    {
+      "id": "f200-service-schematics-rev1-4-efrcom-adf622",
+      "title": "F200 Service Schematics rev1.4_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:55:48Z",
+      "updated": "2026-12-23T17:55:48Z",
+      "release_id": 494999409,
+      "tag": "m-f200-service-schematics-rev1-4-efrcom-adf622",
+      "board": null,
+      "pdf": {
+        "name": "F200_Service_Schematics_rev1.4_efrcom.pdf",
+        "original_name": "F200 Service Schematics rev1.4_efrcom.pdf",
+        "size": 599706,
+        "sha256": "928db5513f6d003353d8959d40feb65be5aa27221eb3eda78a201759cc730b05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f200-service-schematics-rev1-4-efrcom-adf622/F200_Service_Schematics_rev1.4_efrcom.pdf",
+        "asset_id": 929553768
+      }
+    },
     {
       "id": "f200-service-schematics-rev0-4-efrcom-e80bc8",
       "title": "F200 Service Schematics rev0.4_efrcom",
