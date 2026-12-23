@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:16:25Z",
+  "updated": "2026-12-23T16:16:40Z",
   "models": [
+    {
+      "id": "quanta-x1a-r1a-bc34ef",
+      "title": "QUANTA X1A R1A",
+      "description": "",
+      "added": "2026-12-23T16:16:35Z",
+      "updated": "2026-12-23T16:16:35Z",
+      "release_id": 494869264,
+      "tag": "m-quanta-x1a-r1a-bc34ef",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_X1A_R1A.pdf",
+        "original_name": "QUANTA X1A R1A.pdf",
+        "size": 1642997,
+        "sha256": "ba865ed305e3c2d0329cd6c576d105b3f5270792427559761d49e176daf8bf85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x1a-r1a-bc34ef/QUANTA_X1A_R1A.pdf",
+        "asset_id": 929052826
+      }
+    },
     {
       "id": "quanta-u72-da0u72mb6d0-rev-1a-hp-14-f023-0612c0",
       "title": "QUANTA U72 DA0U72MB6D0 REV 1A (HP 14-F023CL)",
