@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:12:34Z",
+  "updated": "2026-12-23T14:12:47Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-s-r10-42e0b5",
+      "title": "GIGABYTE_GA-H81M-S_R10",
+      "description": "",
+      "added": "2026-12-23T14:12:42Z",
+      "updated": "2026-12-23T14:12:42Z",
+      "release_id": 494692807,
+      "tag": "m-gigabyte-ga-h81m-s-r10-42e0b5",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H81M-S_R10.pdf",
+        "original_name": "GIGABYTE_GA-H81M-S_R10.pdf",
+        "size": 655185,
+        "sha256": "edb69b0989c4ce1bb66abbffd6c27d52378887d135ebd7916f1486db29c09ed4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-s-r10-42e0b5/GIGABYTE_GA-H81M-S_R10.pdf",
+        "asset_id": 928422696
+      }
+    },
     {
       "id": "gigabyte-xp-k8u-x-r1-0-0a2cb2",
       "title": "GIGABYTE XP-K8U-X R1.0",
