@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:37Z",
+  "updated": "2026-12-23T07:49:44Z",
   "models": [
+    {
+      "id": "asus-ux305ca-rg-7a3c96",
+      "title": "ASUS UX305CA RG",
+      "description": "",
+      "added": "2026-12-23T07:49:41Z",
+      "updated": "2026-12-23T07:49:41Z",
+      "release_id": 494204427,
+      "tag": "m-asus-ux305ca-rg-7a3c96",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_UX305CA_RG.pdf",
+        "original_name": "ASUS UX305CA RG.pdf",
+        "size": 1174263,
+        "sha256": "9ecfeb3256ed305963537545d9a3967696904eb502f8b1863f2bb1922b44155a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux305ca-rg-7a3c96/ASUS_UX305CA_RG.pdf",
+        "asset_id": 926597569
+      }
+    },
     {
       "id": "asus-ux31e-repair-guide-rev3-2-f4c407",
       "title": "Asus UX31E Repair Guide Rev3.2",
