@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:20:49Z",
+  "updated": "2026-12-23T08:21:00Z",
   "models": [
+    {
+      "id": "t12rg-e4cb62",
+      "title": "T12RG",
+      "description": "",
+      "added": "2026-12-23T08:20:55Z",
+      "updated": "2026-12-23T08:20:55Z",
+      "release_id": 494237556,
+      "tag": "m-t12rg-e4cb62",
+      "board": null,
+      "pdf": {
+        "name": "T12RG.pdf",
+        "original_name": "T12RG.pdf",
+        "size": 3075577,
+        "sha256": "e52c36b6f6c2f2824222a9ed35d81c6b2c912a9c1eb7d9574c134e6b48590e3a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t12rg-e4cb62/T12RG.pdf",
+        "asset_id": 926731889
+      }
+    },
     {
       "id": "t12m-e01829",
       "title": "T12M",
