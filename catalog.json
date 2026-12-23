@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:29:00Z",
+  "updated": "2026-12-23T14:29:12Z",
   "models": [
+    {
+      "id": "hp-8-1401-tablet-hp-8-1401-tablet-user-g-d23ca2",
+      "title": "HP 8 1401 Tablet - HP 8 1401 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T14:29:07Z",
+      "updated": "2026-12-23T14:29:07Z",
+      "release_id": 494715958,
+      "tag": "m-hp-8-1401-tablet-hp-8-1401-tablet-user-g-d23ca2",
+      "board": null,
+      "pdf": {
+        "name": "HP_8_1401_Tablet_-_HP_8_1401_Tablet_User_Guide.pdf",
+        "original_name": "HP 8 1401 Tablet - HP 8 1401 Tablet User Guide.pdf",
+        "size": 490870,
+        "sha256": "9cba4535af9581299741bbeed39b030b20a7dfd70ac7680f10d350381769ac3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-8-1401-tablet-hp-8-1401-tablet-user-g-d23ca2/HP_8_1401_Tablet_-_HP_8_1401_Tablet_User_Guide.pdf",
+        "asset_id": 928505013
+      }
+    },
     {
       "id": "hp-7-plus-g2-1331-tablet-hp-7-plus-g2-ta-482a17",
       "title": "HP 7 Plus G2 1331 TabletÂ - HP 7 Plus G2 Tablet User Guide",
