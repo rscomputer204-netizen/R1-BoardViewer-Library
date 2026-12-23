@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:13:35Z",
+  "updated": "2026-12-23T13:13:46Z",
   "models": [
+    {
+      "id": "gigabyte-8i915g-mf-rev-1-0-aaf2b6",
+      "title": "GIGABYTE 8I915G-MF - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:13:42Z",
+      "updated": "2026-12-23T13:13:42Z",
+      "release_id": 494610502,
+      "tag": "m-gigabyte-8i915g-mf-rev-1-0-aaf2b6",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915G-MF_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8I915G-MF - REV 1.0.pdf",
+        "size": 896102,
+        "sha256": "21c9b4352dce82f598b964de3f4386a9a72f8aa7d607b8798de69e6a2e77d95f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915g-mf-rev-1-0-aaf2b6/GIGABYTE_8I915G-MF_-_REV_1.0.pdf",
+        "asset_id": 928124792
+      }
+    },
     {
       "id": "gigabyte-8i915g-duo-rev-1-4-a5dbe2",
       "title": "GIGABYTE 8I915G DUO - REV 1.4",
