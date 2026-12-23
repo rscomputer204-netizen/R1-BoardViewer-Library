@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:53:42Z",
+  "updated": "2026-12-23T18:53:57Z",
   "models": [
+    {
+      "id": "apple-macbook-air-13-a1466-820-3437-b-bo-39805a",
+      "title": "Apple Macbook Air 13 A1466 820-3437-B BoardView",
+      "description": "",
+      "added": "2026-12-23T18:53:52Z",
+      "updated": "2026-12-23T18:53:52Z",
+      "release_id": 495075416,
+      "tag": "m-apple-macbook-air-13-a1466-820-3437-b-bo-39805a",
+      "board": {
+        "name": "Apple_Macbook_Air_13_A1466_820-3437-B_BoardView.brd",
+        "original_name": "Apple Macbook Air 13 A1466 820-3437-B BoardView.brd",
+        "size": 534966,
+        "sha256": "33117532f017dc37f01eaa0f640e13821285e69a0ff4bf913415e457d88e1e77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-13-a1466-820-3437-b-bo-39805a/Apple_Macbook_Air_13_A1466_820-3437-B_BoardView.brd",
+        "asset_id": 929830489
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-13-a1466-820-3209-a-bo-77d638",
       "title": "Apple MacBook Air 13 A1466 820-3209-A BoardView",
