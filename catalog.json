@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:46Z",
+  "updated": "2026-12-23T07:31:54Z",
   "models": [
+    {
+      "id": "asus-k45dr-xy1-da0xy1mb6e0-repair-guide-2b9e31",
+      "title": "Asus K45DR_XY1 DA0XY1MB6E0_Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:31:50Z",
+      "updated": "2026-12-23T07:31:50Z",
+      "release_id": 494186155,
+      "tag": "m-asus-k45dr-xy1-da0xy1mb6e0-repair-guide-2b9e31",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K45DR_XY1_DA0XY1MB6E0_Repair_Guide.pdf",
+        "original_name": "Asus K45DR_XY1 DA0XY1MB6E0_Repair Guide.pdf",
+        "size": 1862887,
+        "sha256": "d013997c2d59f3200edebce2263af917c19feb508a544263702f7d8bb4f43d5d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k45dr-xy1-da0xy1mb6e0-repair-guide-2b9e31/Asus_K45DR_XY1_DA0XY1MB6E0_Repair_Guide.pdf",
+        "asset_id": 926518721
+      }
+    },
     {
       "id": "asus-k45a-qcl40-la-8221p-rev0-2-schemati-1b7a25",
       "title": "Asus K45A QCL40 LA-8221P Rev0.2 schematic",
