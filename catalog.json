@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:18:53Z",
+  "updated": "2026-12-23T12:28:17Z",
   "models": [
+    {
+      "id": "foxconn-915a01-rb-schematics-800856",
+      "title": "FOXCONN 915A01 RB SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:28:12Z",
+      "updated": "2026-12-23T12:28:12Z",
+      "release_id": 494549122,
+      "tag": "m-foxconn-915a01-rb-schematics-800856",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_915A01_RB_SCHEMATICS.pdf",
+        "original_name": "FOXCONN 915A01 RB SCHEMATICS.pdf",
+        "size": 1408111,
+        "sha256": "3ddc367c6941cc08e1013a35e8ef35fe7f736157525aaf07976be9696ac8c5d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-915a01-rb-schematics-800856/FOXCONN_915A01_RB_SCHEMATICS.pdf",
+        "asset_id": 927906022
+      }
+    },
     {
       "id": "wistron-broadmoor-15-qn20-p1-203061-1-pd-759187",
       "title": "Wistron BROADMOOR 15 QN20-P1 203061 -1 PDF",
