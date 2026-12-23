@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:06:03Z",
+  "updated": "2026-12-23T15:06:15Z",
   "models": [
+    {
+      "id": "hp-envy-touchsmart-15-u-quanta-y62p-y63p-b2cd0d",
+      "title": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_PV Rev 1A",
+      "description": "",
+      "added": "2026-12-23T15:06:11Z",
+      "updated": "2026-12-23T15:06:11Z",
+      "release_id": 494770047,
+      "tag": "m-hp-envy-touchsmart-15-u-quanta-y62p-y63p-b2cd0d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_TouchSmart_15-u_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_PV_Rev_1A.pdf",
+        "original_name": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_PV Rev 1A.pdf",
+        "size": 1089357,
+        "sha256": "6567945ea00f84ba81c6d0e354f442314e9a0b4946e91e3a298c4eea9029c44b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-touchsmart-15-u-quanta-y62p-y63p-b2cd0d/HP_Envy_TouchSmart_15-u_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_PV_Rev_1A.pdf",
+        "asset_id": 928691290
+      }
+    },
     {
       "id": "hp-envy-touchsmart-15-u-quanta-y62p-y63p-1170a5",
       "title": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_MV Rev 1A",
