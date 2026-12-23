@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:44:44Z",
+  "updated": "2026-12-23T14:44:55Z",
   "models": [
+    {
+      "id": "hp-compaq-cq515-cq615-inventec-6050a2258-b2d138",
+      "title": "HP Compaq CQ515-CQ615 Inventec 6050A2258701 REV AX1 AMD-UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T14:44:51Z",
+      "updated": "2026-12-23T14:44:51Z",
+      "release_id": 494739104,
+      "tag": "m-hp-compaq-cq515-cq615-inventec-6050a2258-b2d138",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ515-CQ615_Inventec_6050A2258701_REV_AX1_AMD-UMA_Schematics.pdf",
+        "original_name": "HP Compaq CQ515-CQ615 Inventec 6050A2258701 REV AX1 AMD-UMA Schematics.pdf",
+        "size": 611105,
+        "sha256": "5fa4982986d659c990736aed251f926b0105f0c0106965e7190d0ed756544093",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq515-cq615-inventec-6050a2258-b2d138/HP_Compaq_CQ515-CQ615_Inventec_6050A2258701_REV_AX1_AMD-UMA_Schematics.pdf",
+        "asset_id": 928584605
+      }
+    },
     {
       "id": "hp-compaq-cq320-cq321-inventec-villemont-a5704c",
       "title": "HP Compaq CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL DIS 6050A2327701 REV A01 Schematic",
