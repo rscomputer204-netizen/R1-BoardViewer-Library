@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:26:13Z",
+  "updated": "2026-12-23T15:26:27Z",
   "models": [
+    {
+      "id": "hp-pavilion-tx2000-tx2500-quanta-tt9-soy-f542dd",
+      "title": "HP Pavilion tx2000-tx2500 Quanta TT9 Soyuz2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:26:21Z",
+      "updated": "2026-12-23T15:26:21Z",
+      "release_id": 494799379,
+      "tag": "m-hp-pavilion-tx2000-tx2500-quanta-tt9-soy-f542dd",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_tx2000-tx2500_Quanta_TT9_Soyuz2.0_Schematics.pdf",
+        "original_name": "HP Pavilion tx2000-tx2500 Quanta TT9 Soyuz2.0 Schematics.pdf",
+        "size": 851588,
+        "sha256": "6302ee55fe4ca0a444fb3c1cd2c6661ac7428144ce09a5ca108d685f3955e9c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-tx2000-tx2500-quanta-tt9-soy-f542dd/HP_Pavilion_tx2000-tx2500_Quanta_TT9_Soyuz2.0_Schematics.pdf",
+        "asset_id": 928794209
+      }
+    },
     {
       "id": "hp-pavilion-tx1000-tx1320-tablet-pc-quan-a089f0",
       "title": "HP Pavilion tx1000-tx1320 Tablet PC Quanta TT8 Sputnic Schematics",
