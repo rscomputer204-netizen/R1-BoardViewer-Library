@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:48:05Z",
+  "updated": "2026-12-23T17:48:19Z",
   "models": [
+    {
+      "id": "e2210l-service-manual-763ef0",
+      "title": "E2210L Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:48:14Z",
+      "updated": "2026-12-23T17:48:14Z",
+      "release_id": 494990093,
+      "tag": "m-e2210l-service-manual-763ef0",
+      "board": null,
+      "pdf": {
+        "name": "E2210L_Service_Manual.pdf",
+        "original_name": "E2210L Service Manual.PDF",
+        "size": 3335367,
+        "sha256": "4dd9bac7b0c25542f9afbf75297c5557c4659a36e4832d154f5440b206743d26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2210l-service-manual-763ef0/E2210L_Service_Manual.pdf",
+        "asset_id": 929517588
+      }
+    },
     {
       "id": "e2130-service-schematics-rev0-5-efrcom-c835d7",
       "title": "E2130 Service Schematics rev0.5_efrcom",
