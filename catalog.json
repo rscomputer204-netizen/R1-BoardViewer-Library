@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:58:40Z",
+  "updated": "2026-12-23T12:58:51Z",
   "models": [
+    {
+      "id": "gateway-nv53-series-wistron-sjv50-tr-092-c01547",
+      "title": "Gateway NV53 Series Wistron SJV50-TR 09228-1 48.4FM01.011 Rev1M Schematic",
+      "description": "",
+      "added": "2026-12-23T12:58:46Z",
+      "updated": "2026-12-23T12:58:46Z",
+      "release_id": 494589506,
+      "tag": "m-gateway-nv53-series-wistron-sjv50-tr-092-c01547",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV53_Series_Wistron_SJV50-TR_09228-1_48.4FM01.011_Rev1M_Schematic.pdf",
+        "original_name": "Gateway NV53 Series Wistron SJV50-TR 09228-1 48.4FM01.011 Rev1M Schematic.pdf",
+        "size": 1101245,
+        "sha256": "75b3bc49ded2139310cf94985605975aab3da0e3dede30b6b84224e03e3bb758",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv53-series-wistron-sjv50-tr-092-c01547/Gateway_NV53_Series_Wistron_SJV50-TR_09228-1_48.4FM01.011_Rev1M_Schematic.pdf",
+        "asset_id": 928055223
+      }
+    },
     {
       "id": "gateway-nv52-wistron-sjv50-pu-08260-1-48-48eefc",
       "title": "Gateway NV52 Wistron SJV50-PU 08260-1 48.4BX04.011 Rev1 Schematic",
