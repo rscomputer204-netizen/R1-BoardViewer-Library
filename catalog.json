@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:23Z",
+  "updated": "2026-12-23T10:30:34Z",
   "models": [
+    {
+      "id": "213251-2-quake-n14-16-rpl-a01-pdf-50476d",
+      "title": "213251-2 Quake_N14_16_RPL_A01_PDF",
+      "description": "",
+      "added": "2026-12-23T10:30:29Z",
+      "updated": "2026-12-23T10:30:29Z",
+      "release_id": 494400955,
+      "tag": "m-213251-2-quake-n14-16-rpl-a01-pdf-50476d",
+      "board": null,
+      "pdf": {
+        "name": "213251-2_Quake_N14_16_RPL_A01_PDF.pdf",
+        "original_name": "213251-2 Quake_N14_16_RPL_A01_PDF.pdf",
+        "size": 7941354,
+        "sha256": "a43fd6ff8cdac306e3d77a6eec47503db040b7c8d496d947096def67c3ccf9b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-213251-2-quake-n14-16-rpl-a01-pdf-50476d/213251-2_Quake_N14_16_RPL_A01_PDF.pdf",
+        "asset_id": 927339964
+      }
+    },
     {
       "id": "213251-2-bv-cad-8a0155",
       "title": "213251-2 BV CAD",
