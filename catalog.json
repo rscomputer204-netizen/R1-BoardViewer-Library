@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:25Z",
+  "updated": "2026-12-23T12:10:36Z",
   "models": [
+    {
+      "id": "compal-la-7782p-e7a480",
+      "title": "Compal_LA-7782P",
+      "description": "",
+      "added": "2026-12-23T12:10:32Z",
+      "updated": "2026-12-23T12:10:32Z",
+      "release_id": 494526474,
+      "tag": "m-compal-la-7782p-e7a480",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-7782P.pdf",
+        "original_name": "Compal_LA-7782P.pdf",
+        "size": 1435498,
+        "sha256": "dfcf2cc83a14955fb385901742ef2291ce454ae71ca36150c40485f964ddea6e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7782p-e7a480/Compal_LA-7782P.pdf",
+        "asset_id": 927824178
+      }
+    },
     {
       "id": "compal-la-f292p-dda30-r1-0-a00-09b58e",
       "title": "Compal LA-F292P DDA30 r1.0(A00)",
