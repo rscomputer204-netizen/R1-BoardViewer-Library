@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:39:00Z",
+  "updated": "2026-12-23T07:39:08Z",
   "models": [
+    {
+      "id": "asus-n501jw-repair-guide-eb35b3",
+      "title": "ASUS N501JW (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:39:05Z",
+      "updated": "2026-12-23T07:39:05Z",
+      "release_id": 494193549,
+      "tag": "m-asus-n501jw-repair-guide-eb35b3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N501JW_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS N501JW (REPAIR GUIDE).pdf",
+        "size": 782580,
+        "sha256": "174232f051e74430f9d5e13a55f32660e4b24f9bb8c087764bf3f223999bfd5d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n501jw-repair-guide-eb35b3/ASUS_N501JW_REPAIR_GUIDE.pdf",
+        "asset_id": 926552308
+      }
+    },
     {
       "id": "asus-n73sv-rev1-0-schematic-diagram-a811f3",
       "title": "ASUS N73SV Rev1.0 Schematic Diagram",
