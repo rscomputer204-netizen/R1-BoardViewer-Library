@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:14:55Z",
+  "updated": "2026-12-23T16:15:08Z",
   "models": [
+    {
+      "id": "quanta-sw7-9ba337",
+      "title": "QUANTA SW7",
+      "description": "",
+      "added": "2026-12-23T16:15:04Z",
+      "updated": "2026-12-23T16:15:04Z",
+      "release_id": 494867112,
+      "tag": "m-quanta-sw7-9ba337",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SW7.pdf",
+        "original_name": "QUANTA SW7.pdf",
+        "size": 1301029,
+        "sha256": "219e0b279450d9ea355b1dbabe4e4a6ae4ccf533ffc305c8ab06cb20df8fd233",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sw7-9ba337/QUANTA_SW7.pdf",
+        "asset_id": 929044277
+      }
+    },
     {
       "id": "quanta-sw1-rev-1a-78d89a",
       "title": "QUANTA SW1 REV 1A",
