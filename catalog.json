@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:50:46Z",
+  "updated": "2026-12-23T16:50:57Z",
   "models": [
+    {
+      "id": "06-alignment-adjustment-f37e01",
+      "title": "06_Alignment & Adjustment",
+      "description": "",
+      "added": "2026-12-23T16:50:53Z",
+      "updated": "2026-12-23T16:50:53Z",
+      "release_id": 494915465,
+      "tag": "m-06-alignment-adjustment-f37e01",
+      "board": null,
+      "pdf": {
+        "name": "06_Alignment_Adjustment.pdf",
+        "original_name": "06_Alignment & Adjustment.pdf",
+        "size": 221967,
+        "sha256": "4c74a47998a5da7979ee0cf97851646fbf399ee189586bddb1ecb8918c3f7934",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-06-alignment-adjustment-f37e01/06_Alignment_Adjustment.pdf",
+        "asset_id": 929227164
+      }
+    },
     {
       "id": "5-7169a1",
       "title": "5",
