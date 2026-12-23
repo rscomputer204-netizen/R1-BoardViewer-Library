@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:06:14Z",
+  "updated": "2026-12-23T11:06:24Z",
   "models": [
+    {
+      "id": "dell-inspiron-mini-1012-compal-la-5732p-3f9f47",
+      "title": "Dell Inspiron Mini 1012 Compal LA-5732P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:06:20Z",
+      "updated": "2026-12-23T11:06:20Z",
+      "release_id": 494447251,
+      "tag": "m-dell-inspiron-mini-1012-compal-la-5732p-3f9f47",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_Mini_1012_Compal_LA-5732P_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron Mini 1012 Compal LA-5732P Rev 0.2 Schematics.pdf",
+        "size": 480076,
+        "sha256": "0d1591ae6394db64c1cd264ab09689bcbbefedbc909a0e981e2f4344f3ebf9ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-mini-1012-compal-la-5732p-3f9f47/Dell_Inspiron_Mini_1012_Compal_LA-5732P_Rev_0.2_Schematics.pdf",
+        "asset_id": 927520834
+      }
+    },
     {
       "id": "dell-inspiron-mini-11-compal-la-5461p-re-c0c905",
       "title": "Dell Inspiron Mini 11 Compal LA-5461P Rev 1.0 Schematics",
