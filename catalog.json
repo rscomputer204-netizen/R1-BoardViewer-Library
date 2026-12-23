@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:27:59Z",
+  "updated": "2026-12-23T17:28:11Z",
   "models": [
+    {
+      "id": "c3050-schematics-rev0-3-07d3d4",
+      "title": "C3050_Schematics rev0.3",
+      "description": "",
+      "added": "2026-12-23T17:28:07Z",
+      "updated": "2026-12-23T17:28:07Z",
+      "release_id": 494964100,
+      "tag": "m-c3050-schematics-rev0-3-07d3d4",
+      "board": null,
+      "pdf": {
+        "name": "C3050_Schematics_rev0.3.pdf",
+        "original_name": "C3050_Schematics rev0.3.pdf",
+        "size": 227595,
+        "sha256": "2719d4aa6144cdde82e6d2edc359042288ba32601d912e0852a0526b15d7e6fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3050-schematics-rev0-3-07d3d4/C3050_Schematics_rev0.3.pdf",
+        "asset_id": 929420231
+      }
+    },
     {
       "id": "c3050-service-schematics-rev0-3-efrcom-9b2359",
       "title": "C3050 Service Schematics rev0.3_efrcom",
