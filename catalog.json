@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:43:20Z",
+  "updated": "2026-12-23T13:43:29Z",
   "models": [
+    {
+      "id": "gigabyte-ga-970a-ud3p-r102-pdf-dfd16b",
+      "title": "GIGABYTE GA-970A-UD3P_R102 PDF",
+      "description": "",
+      "added": "2026-12-23T13:43:26Z",
+      "updated": "2026-12-23T13:43:26Z",
+      "release_id": 494651812,
+      "tag": "m-gigabyte-ga-970a-ud3p-r102-pdf-dfd16b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-970A-UD3P_R102_PDF.pdf",
+        "original_name": "GIGABYTE GA-970A-UD3P_R102 PDF .pdf",
+        "size": 926726,
+        "sha256": "e4c90ef303a1aa8ec6e99f01b3c3cb26bf1679f8cf556f1256e85a9954ebbd2b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-970a-ud3p-r102-pdf-dfd16b/GIGABYTE_GA-970A-UD3P_R102_PDF.pdf",
+        "asset_id": 928272621
+      }
+    },
     {
       "id": "gigabyte-ga-970a-ud3p-r101-pdf-ec7d97",
       "title": "GIGABYTE GA-970A-UD3P_R101 PDF",
