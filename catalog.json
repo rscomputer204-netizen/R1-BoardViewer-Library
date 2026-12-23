@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:06Z",
+  "updated": "2026-12-23T07:53:17Z",
   "models": [
+    {
+      "id": "asus-x510unr-x510ua-x510uq-rev3-0-be9cdd",
+      "title": "ASUS X510UNR X510UA X510UQ REV3.0",
+      "description": "",
+      "added": "2026-12-23T07:53:11Z",
+      "updated": "2026-12-23T07:53:11Z",
+      "release_id": 494207799,
+      "tag": "m-asus-x510unr-x510ua-x510uq-rev3-0-be9cdd",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X510UNR_X510UA_X510UQ_REV3.0.pdf",
+        "original_name": "ASUS X510UNR X510UA X510UQ REV3.0.pdf",
+        "size": 12821037,
+        "sha256": "b8ef068d60cc848ddf6b180ca02ee7c9c5c432efff0fcc5d17932a27289bef36",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x510unr-x510ua-x510uq-rev3-0-be9cdd/ASUS_X510UNR_X510UA_X510UQ_REV3.0.pdf",
+        "asset_id": 926611574
+      }
+    },
     {
       "id": "asus-x510unr-rev-3-0-60nb0gs0-mb4030-0a2570",
       "title": "Asus X510UNR Rev 3.0 60NB0GS0-MB4030",
