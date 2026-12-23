@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:12:08Z",
+  "updated": "2026-12-23T11:12:21Z",
   "models": [
+    {
+      "id": "dell-latitude-5420-la-k491p-rev-2-0-a01-32f267",
+      "title": "Dell Latitude 5420 LA-K491P Rev 2.0(A01) Schematic",
+      "description": "",
+      "added": "2026-12-23T11:12:15Z",
+      "updated": "2026-12-23T11:12:15Z",
+      "release_id": 494454579,
+      "tag": "m-dell-latitude-5420-la-k491p-rev-2-0-a01-32f267",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5420_LA-K491P_Rev_2.0_A01_Schematic.pdf",
+        "original_name": "Dell Latitude 5420 LA-K491P Rev 2.0(A01) Schematic.pdf",
+        "size": 2801083,
+        "sha256": "b1a9846da68697c1a36f861a3948a250662bf8953f13effa3d4af43bb3608dfa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5420-la-k491p-rev-2-0-a01-32f267/Dell_Latitude_5420_LA-K491P_Rev_2.0_A01_Schematic.pdf",
+        "asset_id": 927549473
+      }
+    },
     {
       "id": "dell-latitude-5420-bord-la-k491p-rev-1-0-f6cde1",
       "title": "Dell Latitude 5420 bord LA-k491P Rev 1.0 (A00)",
