@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:30:15Z",
+  "updated": "2026-12-23T17:30:27Z",
   "models": [
+    {
+      "id": "c6112-schematic-49644e",
+      "title": "C6112_schematic",
+      "description": "",
+      "added": "2026-12-23T17:30:23Z",
+      "updated": "2026-12-23T17:30:23Z",
+      "release_id": 494967144,
+      "tag": "m-c6112-schematic-49644e",
+      "board": null,
+      "pdf": {
+        "name": "C6112_schematic.pdf",
+        "original_name": "C6112_schematic.pdf",
+        "size": 600464,
+        "sha256": "bc8521fac607e30536b98d4640e58c2bbcc7a0c15946d3edaad17236af4e6990",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c6112-schematic-49644e/C6112_schematic.pdf",
+        "asset_id": 929431025
+      }
+    },
     {
       "id": "c5212-tshoo-6-d26e5f",
       "title": "C5212-TSHOO-6",
