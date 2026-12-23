@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:51:35Z",
+  "updated": "2026-12-23T16:51:48Z",
   "models": [
+    {
+      "id": "07-block-diagram-69921f",
+      "title": "07_Block Diagram",
+      "description": "",
+      "added": "2026-12-23T16:51:43Z",
+      "updated": "2026-12-23T16:51:43Z",
+      "release_id": 494916518,
+      "tag": "m-07-block-diagram-69921f",
+      "board": null,
+      "pdf": {
+        "name": "07_Block_Diagram.pdf",
+        "original_name": "07_Block Diagram.pdf",
+        "size": 498492,
+        "sha256": "6b3b8ec03c0f4d658ffdfd2eaff81c9aa4327d271f5fcdea89bb2d08e3228843",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-07-block-diagram-69921f/07_Block_Diagram.pdf",
+        "asset_id": 929231492
+      }
+    },
     {
       "id": "6-f1b9e1",
       "title": "6",
