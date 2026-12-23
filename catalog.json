@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:32:26Z",
+  "updated": "2026-12-23T11:32:40Z",
   "models": [
+    {
+      "id": "dell-precision-m4800-vaq10-la-9771p-rev-54d388",
+      "title": "Dell Precision M4800 VAQ10 LA-9771P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T11:32:33Z",
+      "updated": "2026-12-23T11:32:33Z",
+      "release_id": 494479526,
+      "tag": "m-dell-precision-m4800-vaq10-la-9771p-rev-54d388",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M4800_VAQ10_LA-9771P_Rev_1.0.pdf",
+        "original_name": "Dell Precision M4800 VAQ10 LA-9771P Rev 1.0.pdf",
+        "size": 5244882,
+        "sha256": "a2c5126673c3e563f2ce32e2843901fc6eaade6aa61806b957a247a917e59bb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m4800-vaq10-la-9771p-rev-54d388/Dell_Precision_M4800_VAQ10_LA-9771P_Rev_1.0.pdf",
+        "asset_id": 927642026
+      }
+    },
     {
       "id": "dell-precision-m4700-la-7931p-rev-10-a00-5a6bdf",
       "title": "Dell Precision M4700 LA-7931P Rev 10(A00) Schematics",
