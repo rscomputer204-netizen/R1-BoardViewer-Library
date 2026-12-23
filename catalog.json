@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:11:24Z",
+  "updated": "2026-12-23T14:11:34Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z270x-ultra-gaming-rev-1-03-9c5fc7",
+      "title": "GIGABYTE GA-Z270X ULTRA GAMING REV 1.03 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:11:31Z",
+      "updated": "2026-12-23T14:11:31Z",
+      "release_id": 494691050,
+      "tag": "m-gigabyte-ga-z270x-ultra-gaming-rev-1-03-9c5fc7",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z270X_ULTRA_GAMING_REV_1.03_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z270X ULTRA GAMING REV 1.03 (BOARDVIEW).pdf",
+        "size": 138348,
+        "sha256": "c66946611d965d8986b17236a8e566e8fb2b5589537623259dc7f8385e67e479",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z270x-ultra-gaming-rev-1-03-9c5fc7/GIGABYTE_GA-Z270X_ULTRA_GAMING_REV_1.03_BOARDVIEW.pdf",
+        "asset_id": 928416859
+      }
+    },
     {
       "id": "gigabyte-ga-z270x-ultra-gaming-rev-1-0-b-d37bc2",
       "title": "GIGABYTE GA-Z270X ULTRA GAMING REV 1.0 (BOARDVIEW)",
