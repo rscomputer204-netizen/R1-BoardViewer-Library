@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:13:53Z",
+  "updated": "2026-12-23T11:14:06Z",
   "models": [
+    {
+      "id": "dell-latitude-7280-compal-caz10-la-e121p-c3df59",
+      "title": "Dell Latitude 7280 Compal CAZ10 LA-E121P Rev 0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:13:59Z",
+      "updated": "2026-12-23T11:13:59Z",
+      "release_id": 494456781,
+      "tag": "m-dell-latitude-7280-compal-caz10-la-e121p-c3df59",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_7280_Compal_CAZ10_LA-E121P_Rev_0.1_Schematic.pdf",
+        "original_name": "Dell Latitude 7280 Compal CAZ10 LA-E121P Rev 0.1 Schematic.pdf",
+        "size": 2736396,
+        "sha256": "0e61b012eff2c868f70cf983a8ede5c16349616492a2258db92df4d2ed96c5d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7280-compal-caz10-la-e121p-c3df59/Dell_Latitude_7280_Compal_CAZ10_LA-E121P_Rev_0.1_Schematic.pdf",
+        "asset_id": 927557328
+      }
+    },
     {
       "id": "dell-latitude-7280-compal-caz10-la-e121p-28a74e",
       "title": "Dell Latitude 7280 Compal CAZ10 LA-E121P r0.1",
