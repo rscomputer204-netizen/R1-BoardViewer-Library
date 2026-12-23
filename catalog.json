@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:58:18Z",
+  "updated": "2026-12-23T16:58:31Z",
   "models": [
+    {
+      "id": "901-4c4adb",
+      "title": "901按键板原理图",
+      "description": "",
+      "added": "2026-12-23T16:58:27Z",
+      "updated": "2026-12-23T16:58:27Z",
+      "release_id": 494925315,
+      "tag": "m-901-4c4adb",
+      "board": null,
+      "pdf": {
+        "name": "901.pdf",
+        "original_name": "901按键板原理图.pdf",
+        "size": 37266,
+        "sha256": "c5fb4de8a0743e7e90ecf7dbb3592314296370a561bdb0e15e7406a8ef7ee99f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-901-4c4adb/901.pdf",
+        "asset_id": 929266419
+      }
+    },
     {
       "id": "901-2f1959",
       "title": "901按键板元件位号图",
