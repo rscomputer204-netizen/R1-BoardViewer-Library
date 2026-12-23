@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:56:42Z",
+  "updated": "2026-12-23T18:56:54Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-a1286-820-2850-a-board-a4014d",
+      "title": "Apple Macbook Pro A1286 820-2850-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:56:50Z",
+      "updated": "2026-12-23T18:56:50Z",
+      "release_id": 495079087,
+      "tag": "m-apple-macbook-pro-a1286-820-2850-a-board-a4014d",
+      "board": {
+        "name": "Apple_Macbook_Pro_A1286_820-2850-A_BoardView.brd",
+        "original_name": "Apple Macbook Pro A1286 820-2850-A BoardView.brd",
+        "size": 718458,
+        "sha256": "f049089a06b8c1961ce9d351168b3f54a40e6dd006f58e39ac53cd2a987b8d92",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-a1286-820-2850-a-board-a4014d/Apple_Macbook_Pro_A1286_820-2850-A_BoardView.brd",
+        "asset_id": 929845035
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-a1286-820-2532-boardvi-698aef",
       "title": "Apple Macbook Pro A1286 820-2532 BoardView",
