@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:19Z",
+  "updated": "2026-12-23T07:26:28Z",
   "models": [
+    {
+      "id": "asus-fx506l-fx706l-dabkxdmb8e0-bkxd-sche-454427",
+      "title": "ASUS FX506L-FX706L DABKXDMB8E0-BKXD schematic",
+      "description": "",
+      "added": "2026-12-23T07:26:23Z",
+      "updated": "2026-12-23T07:26:23Z",
+      "release_id": 494180439,
+      "tag": "m-asus-fx506l-fx706l-dabkxdmb8e0-bkxd-sche-454427",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_FX506L-FX706L_DABKXDMB8E0-BKXD_schematic.pdf",
+        "original_name": "ASUS FX506L-FX706L DABKXDMB8E0-BKXD schematic.pdf",
+        "size": 9493136,
+        "sha256": "42ffde864d661bc303d81135d1953c8acd94d41b86f5949bf4c84d3f78dcd807",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-fx506l-fx706l-dabkxdmb8e0-bkxd-sche-454427/ASUS_FX506L-FX706L_DABKXDMB8E0-BKXD_schematic.pdf",
+        "asset_id": 926494001
+      }
+    },
     {
       "id": "asus-fx505gm-rev-2-0-boardview-bdv-fz-321c71",
       "title": "ASUS FX505GM REV 2.0 Boardview(BDV)(FZ)",
