@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:23:24Z",
+  "updated": "2026-12-23T16:23:34Z",
   "models": [
+    {
+      "id": "quantax31-dax31mb1aa0-boardview-bdv-brd-db2dbe",
+      "title": "QuantaX31 DAX31MB1AA0 BOARDVIEW(BDV)(.BRD)",
+      "description": "",
+      "added": "2026-12-23T16:23:30Z",
+      "updated": "2026-12-23T16:23:30Z",
+      "release_id": 494878837,
+      "tag": "m-quantax31-dax31mb1aa0-boardview-bdv-brd-db2dbe",
+      "board": {
+        "name": "QuantaX31_DAX31MB1AA0_BOARDVIEW_BDV_.BRD.brd",
+        "original_name": "QuantaX31 DAX31MB1AA0  BOARDVIEW(BDV)(.BRD) .brd",
+        "size": 244727,
+        "sha256": "d782fa02179840be8d3a936682a4b5fd750d19fc1429aae59960f2de5cfefc00",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quantax31-dax31mb1aa0-boardview-bdv-brd-db2dbe/QuantaX31_DAX31MB1AA0_BOARDVIEW_BDV_.BRD.brd",
+        "asset_id": 929087520
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g3kb-5caa92",
       "title": "quanta-g3kb",
