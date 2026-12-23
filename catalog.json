@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:31Z",
+  "updated": "2026-12-23T07:48:39Z",
   "models": [
+    {
+      "id": "asus-u47a-repair-guide-8ab961",
+      "title": "ASUS U47A (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:48:36Z",
+      "updated": "2026-12-23T07:48:36Z",
+      "release_id": 494203292,
+      "tag": "m-asus-u47a-repair-guide-8ab961",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_U47A_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS U47A (REPAIR GUIDE).pdf",
+        "size": 1529027,
+        "sha256": "3d89fe9bbf118f25a279296b6e6d7240fe2609152b982cfe23cf9ce1dc9c82b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-u47a-repair-guide-8ab961/ASUS_U47A_REPAIR_GUIDE.pdf",
+        "asset_id": 926592581
+      }
+    },
     {
       "id": "asus-u35jc-rev1-0-schematic-diagram-218803",
       "title": "ASUS U35JC Rev1.0 Schematic diagram",
