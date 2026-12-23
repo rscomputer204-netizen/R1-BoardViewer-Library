@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:34:23Z",
+  "updated": "2026-12-23T11:34:34Z",
   "models": [
+    {
+      "id": "dell-studio-1555-quanta-fm8b-uma-rev-3a-ef85f1",
+      "title": "Dell Studio 1555 Quanta FM8B UMA Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:34:29Z",
+      "updated": "2026-12-23T11:34:29Z",
+      "release_id": 494482032,
+      "tag": "m-dell-studio-1555-quanta-fm8b-uma-rev-3a-ef85f1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1555_Quanta_FM8B_UMA_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Studio 1555 Quanta FM8B UMA Rev 3A Schematics.pdf",
+        "size": 1132520,
+        "sha256": "3f62d22b991c6985b7e84ab24293864dedb2b63c9db6dc64a6ab826705d790f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1555-quanta-fm8b-uma-rev-3a-ef85f1/Dell_Studio_1555_Quanta_FM8B_UMA_Rev_3A_Schematics.pdf",
+        "asset_id": 927651265
+      }
+    },
     {
       "id": "dell-studio-1555-quanta-fm8-daofm8mb8e0-acde7f",
       "title": "Dell Studio 1555 Quanta FM8 DAOFM8MB8E0 Discrete Rev 3A Schematics",
