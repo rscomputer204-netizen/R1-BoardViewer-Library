@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:57:23Z",
+  "updated": "2026-12-23T12:57:33Z",
   "models": [
+    {
+      "id": "gateway-mx8738-8711-8708-mp8708-quanta-p-ecd01f",
+      "title": "Gateway MX8738_8711_8708 MP8708 Quanta PA6A Rev2A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:57:29Z",
+      "updated": "2026-12-23T12:57:29Z",
+      "release_id": 494587689,
+      "tag": "m-gateway-mx8738-8711-8708-mp8708-quanta-p-ecd01f",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MX8738_8711_8708_MP8708_Quanta_PA6A_Rev2A_Schematic.pdf",
+        "original_name": "Gateway MX8738_8711_8708 MP8708 Quanta PA6A Rev2A Schematic.pdf",
+        "size": 701675,
+        "sha256": "0c9f0d4190411ee76f958d077230a89f84ee336a0fb163fa09b20b150a02dea0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mx8738-8711-8708-mp8708-quanta-p-ecd01f/Gateway_MX8738_8711_8708_MP8708_Quanta_PA6A_Rev2A_Schematic.pdf",
+        "asset_id": 928049377
+      }
+    },
     {
       "id": "gateway-mx8715-8721m-8734-8739-8741-quan-701bb9",
       "title": "Gateway MX8715_8721m_8734_8739_8741 Quanta PA6 Rev1A Schematic",
