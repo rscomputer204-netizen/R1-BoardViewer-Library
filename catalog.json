@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:40:54Z",
+  "updated": "2026-12-23T11:41:07Z",
   "models": [
+    {
+      "id": "dell-vostro-1310-compal-la-4231p-rev-0-2-b6f99f",
+      "title": "Dell Vostro 1310 Compal LA-4231P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:41:02Z",
+      "updated": "2026-12-23T11:41:02Z",
+      "release_id": 494489919,
+      "tag": "m-dell-vostro-1310-compal-la-4231p-rev-0-2-b6f99f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1310_Compal_LA-4231P_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Vostro 1310 Compal LA-4231P Rev 0.2 Schematics.pdf",
+        "size": 815018,
+        "sha256": "f55771ebb9eeb658eb63f9ce57bcbbe4010a5cf9edcbb219b81cdbc07b7a35ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1310-compal-la-4231p-rev-0-2-b6f99f/Dell_Vostro_1310_Compal_LA-4231P_Rev_0.2_Schematics.pdf",
+        "asset_id": 927683398
+      }
+    },
     {
       "id": "dell-vostro-1220-quanta-am3-vev-c3a-sche-8533ec",
       "title": "Dell Vostro 1220 Quanta AM3 Vev C3A Schematics",
