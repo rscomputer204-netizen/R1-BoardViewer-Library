@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:57Z",
+  "updated": "2026-12-23T10:46:10Z",
   "models": [
+    {
+      "id": "dell-inspiron-14z-5423-wistron-dmb40-bmw-1aa7e3",
+      "title": "Dell Inspiron 14z-5423 Wistron DMB40 (BMW-Z4-DIS) 11289-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:46:05Z",
+      "updated": "2026-12-23T10:46:05Z",
+      "release_id": 494421687,
+      "tag": "m-dell-inspiron-14z-5423-wistron-dmb40-bmw-1aa7e3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_14z-5423_Wistron_DMB40_BMW-Z4-DIS_11289-1_Schematics.pdf",
+        "original_name": "Dell Inspiron 14z-5423 Wistron DMB40 (BMW-Z4-DIS) 11289-1 Schematics.pdf",
+        "size": 1841108,
+        "sha256": "fae8d831bf4fdbfe8650a564ea170baf831d04ce5332f8e9e5db6b5fe0ded406",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-14z-5423-wistron-dmb40-bmw-1aa7e3/Dell_Inspiron_14z-5423_Wistron_DMB40_BMW-Z4-DIS_11289-1_Schematics.pdf",
+        "asset_id": 927419343
+      }
+    },
     {
       "id": "dell-inspiron-14-n4050-dv14-hr-mb-uma-10-4bfb64",
       "title": "Dell Inspiron 14 N4050 DV14_HR_MB UMA 10315-SC Schematics",
