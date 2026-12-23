@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:17:41Z",
+  "updated": "2026-12-23T11:17:52Z",
   "models": [
+    {
+      "id": "dell-latitude-d810-compal-la-2112-rev-0-100e41",
+      "title": "Dell Latitude D810 Compal LA-2112 Rev 0.4 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:17:47Z",
+      "updated": "2026-12-23T11:17:47Z",
+      "release_id": 494461540,
+      "tag": "m-dell-latitude-d810-compal-la-2112-rev-0-100e41",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D810_Compal_LA-2112_Rev_0.4_Schematics.pdf",
+        "original_name": "Dell Latitude D810 Compal LA-2112 Rev 0.4 Schematics.pdf",
+        "size": 955809,
+        "sha256": "fe7d6c42172d0455674cfbbb2955b73bf8c92bc8d1ba66439b11f6bcd21d4797",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d810-compal-la-2112-rev-0-100e41/Dell_Latitude_D810_Compal_LA-2112_Rev_0.4_Schematics.pdf",
+        "asset_id": 927574840
+      }
+    },
     {
       "id": "dell-latitude-d800-compal-la-1901-rev-3-f9d5fb",
       "title": "Dell Latitude D800 Compal LA-1901 Rev 3.0 Schematics",
