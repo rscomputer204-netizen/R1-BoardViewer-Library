@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:01:07Z",
+  "updated": "2026-12-23T15:01:19Z",
   "models": [
+    {
+      "id": "hp-elitebook-8440p-8840w-compal-la-4902p-822d6b",
+      "title": "hp elitebook 8440p 8840W Compal LA-4902P UMA Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:01:15Z",
+      "updated": "2026-12-23T15:01:15Z",
+      "release_id": 494762843,
+      "tag": "m-hp-elitebook-8440p-8840w-compal-la-4902p-822d6b",
+      "board": null,
+      "pdf": {
+        "name": "hp_elitebook_8440p_8840W_Compal_LA-4902P_UMA_Rev_1.0_Schematics.pdf",
+        "original_name": "hp elitebook 8440p 8840W Compal LA-4902P UMA Rev 1.0 Schematics.pdf",
+        "size": 1009079,
+        "sha256": "8cd54896f93c5477fdebeadb6e63ac06c5486f7e447a2f766de6a3b95379ef29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8440p-8840w-compal-la-4902p-822d6b/hp_elitebook_8440p_8840W_Compal_LA-4902P_UMA_Rev_1.0_Schematics.pdf",
+        "asset_id": 928664441
+      }
+    },
     {
       "id": "hp-elitebook-6930p-wistron-karia-uma-sch-7187b2",
       "title": "HP Elitebook 6930p Wistron Karia UMA schematic",
