@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:09:39Z",
+  "updated": "2026-12-23T16:09:55Z",
   "models": [
+    {
+      "id": "quanta-n83-da0n83mb6f0-saipan-c-sky-1217-1bfef5",
+      "title": "Quanta N83 DA0N83MB6F0 saipan-c-sky_1217",
+      "description": "",
+      "added": "2026-12-23T16:09:47Z",
+      "updated": "2026-12-23T16:09:47Z",
+      "release_id": 494859932,
+      "tag": "m-quanta-n83-da0n83mb6f0-saipan-c-sky-1217-1bfef5",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_N83_DA0N83MB6F0_saipan-c-sky_1217.pdf",
+        "original_name": "Quanta N83 DA0N83MB6F0 saipan-c-sky_1217.pdf",
+        "size": 3707858,
+        "sha256": "ebe67cf52f2d3cc8f059280c6238a3170f2561b79abd7ac42fdfa4f3b45d04a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-n83-da0n83mb6f0-saipan-c-sky-1217-1bfef5/Quanta_N83_DA0N83MB6F0_saipan-c-sky_1217.pdf",
+        "asset_id": 929017405
+      }
+    },
     {
       "id": "quanta-lz9a-dis-14-optimus-intel-shark-b-3d1d5d",
       "title": "QUANTA LZ9A DIS 14 OPTIMUS INTEL SHARK BAY ULT REV 1A (LENOVO IDEAPAD U430 TOUCH 14)",
