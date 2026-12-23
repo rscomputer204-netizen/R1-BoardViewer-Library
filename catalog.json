@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:12:50Z",
+  "updated": "2026-12-23T12:13:00Z",
   "models": [
+    {
+      "id": "dell-n5010-wistron-berry-intel-discrete-b36dad",
+      "title": "Dell N5010 WISTRON Berry INTEL Discrete UMA REV A00 (09909-1 48.4HH01.0SA) Schematics",
+      "description": "",
+      "added": "2026-12-23T12:12:56Z",
+      "updated": "2026-12-23T12:12:56Z",
+      "release_id": 494529456,
+      "tag": "m-dell-n5010-wistron-berry-intel-discrete-b36dad",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N5010_WISTRON_Berry_INTEL_Discrete_UMA_REV_A00_09909-1_48.4HH01.0SA_Schematics.pdf",
+        "original_name": "Dell N5010 WISTRON Berry INTEL Discrete UMA REV A00 (09909-1 48.4HH01.0SA) Schematics .pdf",
+        "size": 1336649,
+        "sha256": "c809424ff000bb4bcf5f0f957008e86fd078d067cfa801f2fa66b39e62fa9dd5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5010-wistron-berry-intel-discrete-b36dad/Dell_N5010_WISTRON_Berry_INTEL_Discrete_UMA_REV_A00_09909-1_48.4HH01.0SA_Schematics.pdf",
+        "asset_id": 927836097
+      }
+    },
     {
       "id": "dell-n5010-wistron-berry-intel-io-board-966dbd",
       "title": "DELL N5010 - WISTRON Berry INTEL IO Board - REV A00 (09909-1 48.4HH01.0SA)",
