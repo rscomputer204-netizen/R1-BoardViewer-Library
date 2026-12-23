@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:34:42Z",
+  "updated": "2026-12-23T10:34:52Z",
   "models": [
+    {
+      "id": "compal-la-b751p-la-b753p-b2d394",
+      "title": "COMPAL LA-b751p la-b753p",
+      "description": "",
+      "added": "2026-12-23T10:34:47Z",
+      "updated": "2026-12-23T10:34:47Z",
+      "release_id": 494407798,
+      "tag": "m-compal-la-b751p-la-b753p-b2d394",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-b751p_la-b753p.pdf",
+        "original_name": "COMPAL LA-b751p la-b753p.pdf",
+        "size": 2168665,
+        "sha256": "ad58c554743371c223df96ea6cead10ce61483ef475e330618bb32c8315b1d14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b751p-la-b753p-b2d394/COMPAL_LA-b751p_la-b753p.pdf",
+        "asset_id": 927362937
+      }
+    },
     {
       "id": "compal-la-b052p-zsjet-r01-130925-2f709c",
       "title": "COMPAL LA-B052P ZSJET R01 130925",
