@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:43Z",
+  "updated": "2026-12-23T07:05:50Z",
   "models": [
+    {
+      "id": "5760-5760g-657b03",
+      "title": "5760, 5760G",
+      "description": "",
+      "added": "2026-12-23T07:05:47Z",
+      "updated": "2026-12-23T07:05:47Z",
+      "release_id": 494155847,
+      "tag": "m-5760-5760g-657b03",
+      "board": null,
+      "pdf": {
+        "name": "5760_5760G.pdf",
+        "original_name": "5760, 5760G.pdf",
+        "size": 918711,
+        "sha256": "82f5210a8799365e3b51f1985eddcf021c6c0db479c2595ecd505af7fabd0eaa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5760-5760g-657b03/5760_5760G.pdf",
+        "asset_id": 926405260
+      }
+    },
     {
       "id": "1201t-r2-unlocked-5c3538",
       "title": "1201t_r2-unlocked",
