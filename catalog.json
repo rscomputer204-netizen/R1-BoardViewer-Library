@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:49:48Z",
+  "updated": "2026-12-23T19:50:04Z",
   "models": [
+    {
+      "id": "wistron-beema-seattle-mb-13120-1-rev1-0-af84b6",
+      "title": "Wistron Beema Seattle MB 13120-1 Rev1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T19:49:58Z",
+      "updated": "2026-12-23T19:49:58Z",
+      "release_id": 495144177,
+      "tag": "m-wistron-beema-seattle-mb-13120-1-rev1-0-af84b6",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_Beema_Seattle_MB_13120-1_Rev1.0_BoardView.pdf",
+        "original_name": "Wistron Beema Seattle MB 13120-1 Rev1.0 BoardView.pdf",
+        "size": 1332899,
+        "sha256": "23bc25af3bc902bdeac307d493fa2c875ecb0b78346532b9418b798d5c647cde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-beema-seattle-mb-13120-1-rev1-0-af84b6/Wistron_Beema_Seattle_MB_13120-1_Rev1.0_BoardView.pdf",
+        "asset_id": 930099023
+      }
+    },
     {
       "id": "dell-vostro-1520-gm2-0102-boardview-7acf57",
       "title": "DELL Vostro 1520 GM2-0102 boardview",
