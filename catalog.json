@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:26Z",
+  "updated": "2026-12-23T07:09:35Z",
   "models": [
+    {
+      "id": "aspire-5560-wistron-grada-d-ag1-pdf-a2f354",
+      "title": "Aspire 5560 Wistron Grada-D AG1 pdf",
+      "description": "",
+      "added": "2026-12-23T07:09:30Z",
+      "updated": "2026-12-23T07:09:30Z",
+      "release_id": 494159264,
+      "tag": "m-aspire-5560-wistron-grada-d-ag1-pdf-a2f354",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5560_Wistron_Grada-D_AG1_pdf.pdf",
+        "original_name": "Aspire 5560 Wistron Grada-D AG1 pdf.pdf",
+        "size": 1806317,
+        "sha256": "e48986b7522c0a44fa9a8460bea2b5a6051ac0994c4aa314a22ae25cae117ec0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5560-wistron-grada-d-ag1-pdf-a2f354/Aspire_5560_Wistron_Grada-D_AG1_pdf.pdf",
+        "asset_id": 926421024
+      }
+    },
     {
       "id": "aspire-5542-5542g-2b37c5",
       "title": "Aspire 5542 - 5542G",
