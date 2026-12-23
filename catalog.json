@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:29Z",
+  "updated": "2026-12-23T17:10:42Z",
   "models": [
+    {
+      "id": "alto-exploded-diagram-e71df8",
+      "title": "Alto Exploded diagram",
+      "description": "",
+      "added": "2026-12-23T17:10:38Z",
+      "updated": "2026-12-23T17:10:38Z",
+      "release_id": 494941368,
+      "tag": "m-alto-exploded-diagram-e71df8",
+      "board": null,
+      "pdf": {
+        "name": "Alto_Exploded_diagram.pdf",
+        "original_name": "Alto Exploded diagram.pdf",
+        "size": 147389,
+        "sha256": "031151c0cdaebf17dfce82de179ee800d4f47f6df100ea834606978d96544eb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-alto-exploded-diagram-e71df8/Alto_Exploded_diagram.pdf",
+        "asset_id": 929331087
+      }
+    },
     {
       "id": "altair-z433-eng-681d61",
       "title": "Altair_Z433_Eng",
