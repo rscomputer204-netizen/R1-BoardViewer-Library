@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:27:02Z",
+  "updated": "2026-12-23T18:27:19Z",
   "models": [
+    {
+      "id": "acer-aspire-5534-5538-5538g-acer-emachin-a8e534",
+      "title": "Acer Aspire 5534, 5538, 5538G Acer eMachines E628 LA-5401P",
+      "description": "",
+      "added": "2026-12-23T18:27:14Z",
+      "updated": "2026-12-23T18:27:14Z",
+      "release_id": 495040398,
+      "tag": "m-acer-aspire-5534-5538-5538g-acer-emachin-a8e534",
+      "board": {
+        "name": "Acer_Aspire_5534_5538_5538G_Acer_eMachines_E628_LA-5401P.bdv",
+        "original_name": "Acer Aspire 5534, 5538, 5538G Acer eMachines E628 LA-5401P.bdv",
+        "size": 709297,
+        "sha256": "b9e07f02b4c253dc47f8afb6c7a3cb48f472dd048e1cf7b87b732463e65d3a7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5534-5538-5538g-acer-emachin-a8e534/Acer_Aspire_5534_5538_5538G_Acer_eMachines_E628_LA-5401P.bdv",
+        "asset_id": 929705499
+      },
+      "pdf": null
+    },
     {
       "id": "acer-a315-56-la-h801p-fh5li-rev1-0-10ad54",
       "title": "Acer A315-56 LA-H801P FH5LI Rev1.0",
