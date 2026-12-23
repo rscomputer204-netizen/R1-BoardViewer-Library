@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:43:16Z",
+  "updated": "2026-12-23T17:43:29Z",
   "models": [
+    {
+      "id": "e1081-service-manual-6c5475",
+      "title": "E1081 Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:43:24Z",
+      "updated": "2026-12-23T17:43:24Z",
+      "release_id": 494983895,
+      "tag": "m-e1081-service-manual-6c5475",
+      "board": null,
+      "pdf": {
+        "name": "E1081_Service_Manual.pdf",
+        "original_name": "E1081 Service Manual.PDF",
+        "size": 2293805,
+        "sha256": "674a4e4f2aa7b2f50c8cacfc0cf7ac23bed7f530e0c0e0a064f1821390aed568",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1081-service-manual-6c5475/E1081_Service_Manual.pdf",
+        "asset_id": 929492794
+      }
+    },
     {
       "id": "e1080t-service-schematics-rev0-3-efrcom-1b2344",
       "title": "E1080T Service Schematics rev0.3_efrcom",
