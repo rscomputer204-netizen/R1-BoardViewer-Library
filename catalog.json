@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:08:42Z",
+  "updated": "2026-12-23T16:08:55Z",
   "models": [
+    {
+      "id": "quanta-lg3-5-rev-2a-daolg3mb6g04mb-c5ce54",
+      "title": "QUANTA LG3-5 REV 2A DAOLG3MB6G04MB",
+      "description": "",
+      "added": "2026-12-23T16:08:50Z",
+      "updated": "2026-12-23T16:08:50Z",
+      "release_id": 494858595,
+      "tag": "m-quanta-lg3-5-rev-2a-daolg3mb6g04mb-c5ce54",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_LG3-5_REV_2A_DAOLG3MB6G04MB.pdf",
+        "original_name": "QUANTA LG3-5 REV 2A DAOLG3MB6G04MB.pdf",
+        "size": 1004303,
+        "sha256": "8fcc67ab174390c3fe23c7518fb3c449e58edd824f8a585e15c9a02b95413d7e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-lg3-5-rev-2a-daolg3mb6g04mb-c5ce54/QUANTA_LG3-5_REV_2A_DAOLG3MB6G04MB.pdf",
+        "asset_id": 929012996
+      }
+    },
     {
       "id": "quanta-lg2c-4c-14-15-6-uma-rev-1a-lg-s46-2be94c",
       "title": "QUANTA LG2C 4C (14,15.6) UMA REV 1A (LG S460-L)",
