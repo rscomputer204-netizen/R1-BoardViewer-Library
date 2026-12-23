@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:27Z",
+  "updated": "2026-12-23T11:33:37Z",
   "models": [
+    {
+      "id": "dell-studio-14z-1440-compal-la-4631p-rev-c431eb",
+      "title": "Dell Studio 14Z 1440 Compal LA-4631P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:33:33Z",
+      "updated": "2026-12-23T11:33:33Z",
+      "release_id": 494480843,
+      "tag": "m-dell-studio-14z-1440-compal-la-4631p-rev-c431eb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_14Z_1440_Compal_LA-4631P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Studio 14Z 1440 Compal LA-4631P Rev 1.0 Schematics.pdf",
+        "size": 724194,
+        "sha256": "2fbdb825942475ddd1d0fb83e09dc1691d80820c72eeb519c52da2e250022801",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-14z-1440-compal-la-4631p-rev-c431eb/Dell_Studio_14Z_1440_Compal_LA-4631P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927646626
+      }
+    },
     {
       "id": "dell-schematic-inspiron-6400-1505-ea01e5",
       "title": "Dell Schematic Inspiron 6400_1505",
