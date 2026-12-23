@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:09Z",
+  "updated": "2026-12-23T06:53:17Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-pg1pg3-m42cm42b-a39884",
+      "title": "scheme-apple-macbook-pg1pg3(m42cm42b)",
+      "description": "",
+      "added": "2026-12-23T06:53:13Z",
+      "updated": "2026-12-23T06:53:13Z",
+      "release_id": 494143897,
+      "tag": "m-scheme-apple-macbook-pg1pg3-m42cm42b-a39884",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-pg1pg3_m42cm42b.pdf",
+        "original_name": "scheme-apple-macbook-pg1pg3(m42cm42b).pdf",
+        "size": 1596168,
+        "sha256": "4056466b5309f04479e5f9395e033e384620caffdb9ab1954d3793e649860f82",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-pg1pg3-m42cm42b-a39884/scheme-apple-macbook-pg1pg3_m42cm42b.pdf",
+        "asset_id": 926350891
+      }
+    },
     {
       "id": "scheme-apple-macbook-pb17-p84-74aa71",
       "title": "scheme-apple-macbook-pb17_p84",
