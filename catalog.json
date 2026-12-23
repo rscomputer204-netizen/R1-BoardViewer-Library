@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:03Z",
+  "updated": "2026-12-23T07:15:13Z",
   "models": [
+    {
+      "id": "asus-a8jr-troubleshooting-guide-6bae67",
+      "title": "Asus A8Jr Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:15:09Z",
+      "updated": "2026-12-23T07:15:09Z",
+      "release_id": 494168926,
+      "tag": "m-asus-a8jr-troubleshooting-guide-6bae67",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8Jr_Troubleshooting_Guide.pdf",
+        "original_name": "Asus A8Jr Troubleshooting Guide.pdf",
+        "size": 581267,
+        "sha256": "8b2a1803cf2243010416796a20122d03c04ad0f9f9eef3a24b70677b39716e2b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8jr-troubleshooting-guide-6bae67/Asus_A8Jr_Troubleshooting_Guide.pdf",
+        "asset_id": 926445163
+      }
+    },
     {
       "id": "asus-a8j-a8f-rev1-1-schematic-86f696",
       "title": "Asus A8J_A8F Rev1.1 Schematic",
