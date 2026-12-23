@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:11:34Z",
+  "updated": "2026-12-23T14:11:45Z",
   "models": [
+    {
+      "id": "gigabyte-p41t-d3p-rev-1-31-boardview-in-2262d1",
+      "title": "GIGABYTE -P41T-D3P REV 1.31 (BOARDVIEW IN PDF)",
+      "description": "",
+      "added": "2026-12-23T14:11:42Z",
+      "updated": "2026-12-23T14:11:42Z",
+      "release_id": 494691303,
+      "tag": "m-gigabyte-p41t-d3p-rev-1-31-boardview-in-2262d1",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_-P41T-D3P_REV_1.31_BOARDVIEW_IN_PDF.pdf",
+        "original_name": "GIGABYTE -P41T-D3P REV 1.31 (BOARDVIEW IN PDF).pdf",
+        "size": 89751,
+        "sha256": "96a4e7bdbdc0d0e43f94bdaf4abf797a702658c8559a281df7bed5009b49712d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-p41t-d3p-rev-1-31-boardview-in-2262d1/GIGABYTE_-P41T-D3P_REV_1.31_BOARDVIEW_IN_PDF.pdf",
+        "asset_id": 928417677
+      }
+    },
     {
       "id": "gigabyte-ga-z270x-ultra-gaming-rev-1-03-9c5fc7",
       "title": "GIGABYTE GA-Z270X ULTRA GAMING REV 1.03 (BOARDVIEW)",
