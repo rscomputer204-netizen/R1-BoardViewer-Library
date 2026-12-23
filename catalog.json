@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:11:11Z",
+  "updated": "2026-12-23T12:11:22Z",
   "models": [
+    {
+      "id": "dell-latitude-5431-compal-hdb45-la-l871p-bc0e7f",
+      "title": "Dell Latitude 5431 Compal HDB45 LA-L871P Rev 1.0 (A00)",
+      "description": "",
+      "added": "2026-12-23T12:11:16Z",
+      "updated": "2026-12-23T12:11:16Z",
+      "release_id": 494527366,
+      "tag": "m-dell-latitude-5431-compal-hdb45-la-l871p-bc0e7f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5431_Compal_HDB45_LA-L871P_Rev_1.0_A00.pdf",
+        "original_name": "Dell Latitude 5431 Compal HDB45 LA-L871P Rev 1.0 (A00).pdf",
+        "size": 3981873,
+        "sha256": "e970d850929a6f14ab174385191421e076ee43e3f5f6c1442b8a8d035a5b8c61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5431-compal-hdb45-la-l871p-bc0e7f/Dell_Latitude_5431_Compal_HDB45_LA-L871P_Rev_1.0_A00.pdf",
+        "asset_id": 927827977
+      }
+    },
     {
       "id": "dell-alienwarem-15-r2-compal-edq51-la-h3-183639",
       "title": "Dell Alienwarem 15 R2 Compal EDQ51 LA-H351P LA-F552P LA-F553P 1.0 (XA00)",
