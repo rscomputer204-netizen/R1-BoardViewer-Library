@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:18:35Z",
+  "updated": "2026-12-23T15:18:47Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6-quanta-lx3-lx5-huron-riv-9ed373",
+      "title": "HP Pavilion DV6 Quanta LX3_LX5 (Huron River) Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:18:41Z",
+      "updated": "2026-12-23T15:18:41Z",
+      "release_id": 494788282,
+      "tag": "m-hp-pavilion-dv6-quanta-lx3-lx5-huron-riv-9ed373",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV6_Quanta_LX3_LX5_Huron_River_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion DV6 Quanta LX3_LX5 (Huron River) Rev 1A Schematics.pdf",
+        "size": 1580294,
+        "sha256": "7ae2a4bc6ded05c057915761e10079d7feae63f611cf1fcbee90deea55256bd6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6-quanta-lx3-lx5-huron-riv-9ed373/HP_Pavilion_DV6_Quanta_LX3_LX5_Huron_River_Rev_1A_Schematics.pdf",
+        "asset_id": 928755715
+      }
+    },
     {
       "id": "hp-pavilion-dv5-quanta-qt6-uma-rev-2a-sc-731f5b",
       "title": "HP Pavilion dv5 Quanta QT6 UMA Rev 2A Schematics",
