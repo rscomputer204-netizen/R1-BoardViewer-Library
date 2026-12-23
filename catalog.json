@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:00:01Z",
+  "updated": "2026-12-23T18:00:16Z",
   "models": [
+    {
+      "id": "griffin-lcfc-nm-d882-rev-0-1-pdf-5d0fb3",
+      "title": "Griffin LCFC NM-D882 REV 0.1 PDF",
+      "description": "",
+      "added": "2026-12-23T18:00:09Z",
+      "updated": "2026-12-23T18:00:09Z",
+      "release_id": 495004853,
+      "tag": "m-griffin-lcfc-nm-d882-rev-0-1-pdf-5d0fb3",
+      "board": null,
+      "pdf": {
+        "name": "Griffin_LCFC_NM-D882_REV_0.1_PDF.pdf",
+        "original_name": "Griffin LCFC  NM-D882 REV 0.1 PDF .pdf",
+        "size": 9004973,
+        "sha256": "023824bd2014b738af167209b8328f3eb250e0d4f0577b2584c34b08b984e971",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-griffin-lcfc-nm-d882-rev-0-1-pdf-5d0fb3/Griffin_LCFC_NM-D882_REV_0.1_PDF.pdf",
+        "asset_id": 929576109
+      }
+    },
     {
       "id": "gf200-all-map-c644ac",
       "title": "gf200_all_map",
