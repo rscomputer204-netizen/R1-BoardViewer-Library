@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:38:34Z",
+  "updated": "2026-12-23T14:38:46Z",
   "models": [
+    {
+      "id": "hp-all-in-one-20-c001la-dan91amb6d0-revd-a3ec14",
+      "title": "HP All-in-One 20-c001la DAN91AMB6D0 RevD",
+      "description": "",
+      "added": "2026-12-23T14:38:42Z",
+      "updated": "2026-12-23T14:38:42Z",
+      "release_id": 494729924,
+      "tag": "m-hp-all-in-one-20-c001la-dan91amb6d0-revd-a3ec14",
+      "board": null,
+      "pdf": {
+        "name": "HP_All-in-One_20-c001la_DAN91AMB6D0_RevD.pdf",
+        "original_name": "HP All-in-One 20-c001la DAN91AMB6D0 RevD.pdf",
+        "size": 1067696,
+        "sha256": "1a78197d6d08532c59e3fef215d66b893d9a25dbac4c1d2a53506ab8a4f6dbb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-all-in-one-20-c001la-dan91amb6d0-revd-a3ec14/HP_All-in-One_20-c001la_DAN91AMB6D0_RevD.pdf",
+        "asset_id": 928554384
+      }
+    },
     {
       "id": "hp-8710w-8710p-compal-ial80-la-3331p-ver-f34ee3",
       "title": "HP 8710W 8710P Compal IAL80 LA-3331P Ver 1.0 Schematics",
