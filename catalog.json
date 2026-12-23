@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:53:08Z",
+  "updated": "2026-12-23T17:53:25Z",
   "models": [
+    {
+      "id": "en-lg-p715-svc-eng-130308-501f18",
+      "title": "EN_LG-P715_SVC_ENG_130308",
+      "description": "",
+      "added": "2026-12-23T17:53:14Z",
+      "updated": "2026-12-23T17:53:14Z",
+      "release_id": 494996386,
+      "tag": "m-en-lg-p715-svc-eng-130308-501f18",
+      "board": null,
+      "pdf": {
+        "name": "EN_LG-P715_SVC_ENG_130308.pdf",
+        "original_name": "EN_LG-P715_SVC_ENG_130308.pdf",
+        "size": 49943257,
+        "sha256": "f1015c67ad50752194a69180dc2d7f1d7d6c5b8e280562842ae09bae8edf10b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-lg-p715-svc-eng-130308-501f18/EN_LG-P715_SVC_ENG_130308.pdf",
+        "asset_id": 929541250
+      }
+    },
     {
       "id": "en-lg-a258-svc-eng-110616-63def6",
       "title": "EN_LG-A258_SVC_ENG_110616",
