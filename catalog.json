@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:29:20Z",
+  "updated": "2026-12-23T07:29:28Z",
   "models": [
+    {
+      "id": "asus-k7s8x-rev-1-02-2e6add",
+      "title": "ASUS K7S8X REV 1.02",
+      "description": "",
+      "added": "2026-12-23T07:29:25Z",
+      "updated": "2026-12-23T07:29:25Z",
+      "release_id": 494183497,
+      "tag": "m-asus-k7s8x-rev-1-02-2e6add",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K7S8X_REV_1.02.pdf",
+        "original_name": "ASUS K7S8X REV 1.02.pdf",
+        "size": 583617,
+        "sha256": "7e276c0d91c581abc819a306129439cc4acfe10f23f23a9d5ab77e2679126090",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k7s8x-rev-1-02-2e6add/ASUS_K7S8X_REV_1.02.pdf",
+        "asset_id": 926507025
+      }
+    },
     {
       "id": "asus-h110m-ks-rg-pdf-fe5bc3",
       "title": "ASUS H110M-KS RG PDF",
