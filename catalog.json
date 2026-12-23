@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:23Z",
+  "updated": "2026-12-23T11:15:34Z",
   "models": [
+    {
+      "id": "dell-latitude-d500m-quanta-dm1-schematic-812e60",
+      "title": "Dell Latitude D500M Quanta DM1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:15:29Z",
+      "updated": "2026-12-23T11:15:29Z",
+      "release_id": 494458703,
+      "tag": "m-dell-latitude-d500m-quanta-dm1-schematic-812e60",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D500M_Quanta_DM1_Schematic.pdf",
+        "original_name": "Dell Latitude D500M Quanta DM1 Schematic.pdf",
+        "size": 2053457,
+        "sha256": "43ed6f99afbb0135374ac25f2fa819dbeea68b404558524534d1ee9e1fab3829",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d500m-quanta-dm1-schematic-812e60/Dell_Latitude_D500M_Quanta_DM1_Schematic.pdf",
+        "asset_id": 927564371
+      }
+    },
     {
       "id": "dell-latitude-d420-compal-la-3071p-rev-1-faa22c",
       "title": "DELL Latitude D420 COMPAL LA-3071P Rev 1.0 Schematics",
