@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:48:30Z",
+  "updated": "2026-12-23T13:48:38Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b250m-ds3h-rev-1-0-pdf-board-07029a",
+      "title": "GIGABYTE GA-B250M-DS3H REV. 1.0 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:48:35Z",
+      "updated": "2026-12-23T13:48:35Z",
+      "release_id": 494658963,
+      "tag": "m-gigabyte-ga-b250m-ds3h-rev-1-0-pdf-board-07029a",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B250M-DS3H_REV._1.0_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-B250M-DS3H REV. 1.0 (PDF BOARDVIEW).pdf",
+        "size": 99140,
+        "sha256": "8e76ec3b9882b1e0623670911ae1e917b015fedc01ffebfd37b553a3d9c08f6e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b250m-ds3h-rev-1-0-pdf-board-07029a/GIGABYTE_GA-B250M-DS3H_REV._1.0_PDF_BOARDVIEW.pdf",
+        "asset_id": 928297969
+      }
+    },
     {
       "id": "gigabyte-ga-b150m-hd3-ddr3-power-sequenc-591ed2",
       "title": "GIGABYTE GA-B150M-HD3 DDR3 (POWER SEQUENCE)",
