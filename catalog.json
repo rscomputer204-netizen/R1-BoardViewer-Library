@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:41:23Z",
+  "updated": "2026-12-23T17:41:36Z",
   "models": [
+    {
+      "id": "e780-schematics-248ec3",
+      "title": "E780_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:41:32Z",
+      "updated": "2026-12-23T17:41:32Z",
+      "release_id": 494981555,
+      "tag": "m-e780-schematics-248ec3",
+      "board": null,
+      "pdf": {
+        "name": "E780_Schematics.pdf",
+        "original_name": "E780_Schematics.pdf",
+        "size": 370959,
+        "sha256": "551e3d780097f2624a8c61fa3c78cb9e313301be9dce43adb94d08d58312d043",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e780-schematics-248ec3/E780_Schematics.pdf",
+        "asset_id": 929483368
+      }
+    },
     {
       "id": "e760-rev2-0-schematics-73d549",
       "title": "E760 REV2_0_Schematics",
