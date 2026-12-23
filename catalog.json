@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:41:11Z",
+  "updated": "2026-12-23T18:41:27Z",
   "models": [
+    {
+      "id": "quanta-zl6-8d8e85",
+      "title": "Quanta_zl6",
+      "description": "",
+      "added": "2026-12-23T18:41:22Z",
+      "updated": "2026-12-23T18:41:22Z",
+      "release_id": 495057900,
+      "tag": "m-quanta-zl6-8d8e85",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_zl6.pdf",
+        "original_name": "Quanta_zl6.pdf",
+        "size": 893464,
+        "sha256": "963106d390024283b43d247ca4ed146b04c3ad8f7fff32df1abda0c540bdb385",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zl6-8d8e85/Quanta_zl6.pdf",
+        "asset_id": 929773215
+      }
+    },
     {
       "id": "quanta-z8ia-daz8iambac0-cad-1f7fc4",
       "title": "Quanta Z8IA DAZ8IAMBAC0_CAD",
