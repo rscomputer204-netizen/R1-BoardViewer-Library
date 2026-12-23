@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:16:41Z",
+  "updated": "2026-12-23T08:16:50Z",
   "models": [
+    {
+      "id": "k42f-538ed5",
+      "title": "K42F",
+      "description": "",
+      "added": "2026-12-23T08:16:47Z",
+      "updated": "2026-12-23T08:16:47Z",
+      "release_id": 494232855,
+      "tag": "m-k42f-538ed5",
+      "board": null,
+      "pdf": {
+        "name": "K42F.pdf",
+        "original_name": "K42F.pdf",
+        "size": 1471760,
+        "sha256": "5052cff1acfda8fff45c36f168ed625c642d165269f2bffb5f0123bb5ee516fe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k42f-538ed5/K42F.pdf",
+        "asset_id": 926711886
+      }
+    },
     {
       "id": "k40ab-r1-2-ba2960",
       "title": "K40AB-R1.2",
