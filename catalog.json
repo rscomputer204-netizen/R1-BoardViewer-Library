@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:57Z",
+  "updated": "2026-12-23T08:16:07Z",
   "models": [
+    {
+      "id": "gl504gw-mb-4-x-schematic-30fb1a",
+      "title": "GL504GW_MB 4.x schematic",
+      "description": "",
+      "added": "2026-12-23T08:16:02Z",
+      "updated": "2026-12-23T08:16:02Z",
+      "release_id": 494232003,
+      "tag": "m-gl504gw-mb-4-x-schematic-30fb1a",
+      "board": null,
+      "pdf": {
+        "name": "GL504GW_MB_4.x_schematic.pdf",
+        "original_name": "GL504GW_MB 4.x schematic.pdf",
+        "size": 10867583,
+        "sha256": "a15bdb569ec71290013a465c29a9138c106782823233888663a18b9b05380043",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gl504gw-mb-4-x-schematic-30fb1a/GL504GW_MB_4.x_schematic.pdf",
+        "asset_id": 926708822
+      }
+    },
     {
       "id": "gl504gw-mb-4-x-boardview-pdf-bc476b",
       "title": "GL504GW_MB 4.x boardview pdf",
