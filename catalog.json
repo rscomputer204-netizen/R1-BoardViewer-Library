@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:58:03Z",
+  "updated": "2026-12-23T10:58:17Z",
   "models": [
+    {
+      "id": "dell-inspiron-3459-3559-iris-skl-14236-1-c64ef5",
+      "title": "Dell Inspiron 3459 3559 Iris SKL 14236-1 PWB CPWW0 REV A00 PDF",
+      "description": "",
+      "added": "2026-12-23T10:58:09Z",
+      "updated": "2026-12-23T10:58:09Z",
+      "release_id": 494436748,
+      "tag": "m-dell-inspiron-3459-3559-iris-skl-14236-1-c64ef5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3459_3559_Iris_SKL_14236-1_PWB_CPWW0_REV_A00_PDF.pdf",
+        "original_name": "Dell Inspiron 3459 3559 Iris SKL 14236-1 PWB CPWW0 REV A00 PDF.pdf",
+        "size": 4647996,
+        "sha256": "b86f94bdcad56b07a971f577517bf726ef8da279e6c6c130e588a38dec1543b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3459-3559-iris-skl-14236-1-c64ef5/Dell_Inspiron_3459_3559_Iris_SKL_14236-1_PWB_CPWW0_REV_A00_PDF.pdf",
+        "asset_id": 927478359
+      }
+    },
     {
       "id": "dell-inspiron-3455-vostro-3055-15019-1-21bba2",
       "title": "Dell Inspiron 3455 Vostro 3055 15019-1",
