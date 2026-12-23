@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:36:51Z",
+  "updated": "2026-12-23T12:37:02Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-xa3530-wistron-x17-142edb",
+      "title": "Fujitsu Siemens Amilo Xa3530 Wistron X17 RevSB Schematic",
+      "description": "",
+      "added": "2026-12-23T12:36:57Z",
+      "updated": "2026-12-23T12:36:57Z",
+      "release_id": 494560547,
+      "tag": "m-fujitsu-siemens-amilo-xa3530-wistron-x17-142edb",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Xa3530_Wistron_X17_RevSB_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Xa3530 Wistron X17 RevSB Schematic.pdf",
+        "size": 1129942,
+        "sha256": "31598efe748eb71d6d6b1e757058d93cfff9a06f6a29fbbd87e67f0c52d8c8ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-xa3530-wistron-x17-142edb/Fujitsu_Siemens_Amilo_Xa3530_Wistron_X17_RevSB_Schematic.pdf",
+        "asset_id": 927949762
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-ui3520-fic-cw0a0-s-8fd414",
       "title": "Fujitsu Siemens Amilo Ui3520 FIC CW0A0 Schematic Diagram",
