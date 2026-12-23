@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:37:25Z",
+  "updated": "2026-12-23T10:37:38Z",
   "models": [
+    {
+      "id": "cyborg-h-tgl-h-203060-1-618a60",
+      "title": "CYBORG-H TGL-H 203060-1",
+      "description": "",
+      "added": "2026-12-23T10:37:31Z",
+      "updated": "2026-12-23T10:37:31Z",
+      "release_id": 494411091,
+      "tag": "m-cyborg-h-tgl-h-203060-1-618a60",
+      "board": null,
+      "pdf": {
+        "name": "CYBORG-H_TGL-H_203060-1.pdf",
+        "original_name": "CYBORG-H TGL-H 203060-1.pdf",
+        "size": 4444782,
+        "sha256": "ceff9edc174bccf8be3ef848fa38bcfa6c8b58763c8bf89cb5b9d4d71bb0f506",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cyborg-h-tgl-h-203060-1-618a60/CYBORG-H_TGL-H_203060-1.pdf",
+        "asset_id": 927376915
+      }
+    },
     {
       "id": "cyborg-tgl-rev-a00-pdf-1e3f99",
       "title": "Cyborg_TGL REV A00 PDF",
