@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:39:57Z",
+  "updated": "2026-12-23T14:40:08Z",
   "models": [
+    {
+      "id": "hp-compaq-620-621-cq320-cq321-inventec-6-50bef3",
+      "title": "HP Compaq 620 621 CQ320 CQ321 Inventec 6050A2364401-MB-A01 DDR3 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:40:04Z",
+      "updated": "2026-12-23T14:40:04Z",
+      "release_id": 494732047,
+      "tag": "m-hp-compaq-620-621-cq320-cq321-inventec-6-50bef3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_620_621_CQ320_CQ321_Inventec_6050A2364401-MB-A01_DDR3_Schematic.pdf",
+        "original_name": "HP Compaq 620 621 CQ320 CQ321 Inventec 6050A2364401-MB-A01 DDR3 Schematic.pdf",
+        "size": 927019,
+        "sha256": "6a126f51ceb8f666197395c606868b8832e0e14abb5b9139593007aaaffdcd82",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-620-621-cq320-cq321-inventec-6-50bef3/HP_Compaq_620_621_CQ320_CQ321_Inventec_6050A2364401-MB-A01_DDR3_Schematic.pdf",
+        "asset_id": 928560940
+      }
+    },
     {
       "id": "hp-compaq-540-6520s-6720s-inventec-ddd-u-b6d19f",
       "title": "HP Compaq 540 6520s 6720s Inventec DDD UMA REV AX1 Schematics",
