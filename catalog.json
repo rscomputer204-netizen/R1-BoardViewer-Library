@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:48:15Z",
+  "updated": "2026-12-23T11:48:25Z",
   "models": [
+    {
+      "id": "dell-xps-15-9550-la-c361p-rev-0-0-m00-sc-94daf0",
+      "title": "Dell XPS 15 9550 LA-C361P Rev 0.0 (M00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:48:21Z",
+      "updated": "2026-12-23T11:48:21Z",
+      "release_id": 494498838,
+      "tag": "m-dell-xps-15-9550-la-c361p-rev-0-0-m00-sc-94daf0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_15_9550_LA-C361P_Rev_0.0_M00_Schematics.pdf",
+        "original_name": "Dell XPS 15 9550 LA-C361P Rev 0.0 (M00) Schematics.pdf",
+        "size": 1792432,
+        "sha256": "72c1929a0790daf6bb35d492a6020ce0532debc79799ae361ea97168346e2de3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15-9550-la-c361p-rev-0-0-m00-sc-94daf0/Dell_XPS_15_9550_LA-C361P_Rev_0.0_M00_Schematics.pdf",
+        "asset_id": 927717827
+      }
+    },
     {
       "id": "dell-xps-15-9530-la-9941p-rev-0-1-schema-13a498",
       "title": "Dell XPS 15 9530 LA-9941p Rev 0.1 Schematic",
