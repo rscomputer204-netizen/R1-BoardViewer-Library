@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:23:02Z",
+  "updated": "2026-12-23T07:23:11Z",
   "models": [
+    {
+      "id": "asus-f6e-rev1-10-schematic-diagram-5c6478",
+      "title": "ASUS F6E Rev1.10 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:23:07Z",
+      "updated": "2026-12-23T07:23:07Z",
+      "release_id": 494177119,
+      "tag": "m-asus-f6e-rev1-10-schematic-diagram-5c6478",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F6E_Rev1.10_Schematic_Diagram.pdf",
+        "original_name": "ASUS F6E Rev1.10 Schematic Diagram.pdf",
+        "size": 952849,
+        "sha256": "8063ae0ed307a72f018fda2a2e9d412cfe72eb1f39b788832bfc610492201f93",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f6e-rev1-10-schematic-diagram-5c6478/ASUS_F6E_Rev1.10_Schematic_Diagram.pdf",
+        "asset_id": 926478955
+      }
+    },
     {
       "id": "asus-f5z-rev2-0-schematic-diagram-1d37d1",
       "title": "ASUS F5Z Rev2.0 schematic Diagram",
