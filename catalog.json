@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:37:53Z",
+  "updated": "2026-12-23T13:38:04Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8s661fxm-775-rev-1-0-c4127e",
+      "title": "GIGABYTE GA-8S661FXM-775 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:38:00Z",
+      "updated": "2026-12-23T13:38:00Z",
+      "release_id": 494644258,
+      "tag": "m-gigabyte-ga-8s661fxm-775-rev-1-0-c4127e",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8S661FXM-775_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8S661FXM-775 - REV 1.0.pdf",
+        "size": 804584,
+        "sha256": "e5e02095019a3c376aff13d7e6a195750d801f400e7908f0119844d4a2017423",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8s661fxm-775-rev-1-0-c4127e/GIGABYTE_GA-8S661FXM-775_-_REV_1.0.pdf",
+        "asset_id": 928244407
+      }
+    },
     {
       "id": "gigabyte-ga-8penxp-rev-2-0-1440e4",
       "title": "GIGABYTE GA-8PENXP - REV 2.0",
