@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:24:32Z",
+  "updated": "2026-12-23T13:24:44Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i845pe-pro-rev-1-01-62051c",
+      "title": "GIGABYTE GA-8I845PE PRO - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:24:39Z",
+      "updated": "2026-12-23T13:24:39Z",
+      "release_id": 494625783,
+      "tag": "m-gigabyte-ga-8i845pe-pro-rev-1-01-62051c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I845PE_PRO_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8I845PE PRO - REV 1.01.pdf",
+        "size": 1397291,
+        "sha256": "98806b9437fe3ede08ada0a5e2e636f70d2c5b34eeaa66a3b323c054d18c924a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i845pe-pro-rev-1-01-62051c/GIGABYTE_GA-8I845PE_PRO_-_REV_1.01.pdf",
+        "asset_id": 928177919
+      }
+    },
     {
       "id": "gigabyte-ga-8i845gv-rev-1-03-09e3d7",
       "title": "GIGABYTE GA-8I845GV - REV 1.03",
