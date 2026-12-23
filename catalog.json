@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:55:10Z",
+  "updated": "2026-12-23T18:55:22Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-unibody-a1278-intel-c5126f",
+      "title": "Apple MacBook PRO 13 UNIBODY A1278 Intel 820-2879 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:55:18Z",
+      "updated": "2026-12-23T18:55:18Z",
+      "release_id": 495077213,
+      "tag": "m-apple-macbook-pro-13-unibody-a1278-intel-c5126f",
+      "board": {
+        "name": "Apple_MacBook_PRO_13_UNIBODY_A1278_Intel_820-2879_BoardView.brd",
+        "original_name": "Apple MacBook PRO 13 UNIBODY A1278 Intel 820-2879 BoardView.brd",
+        "size": 448340,
+        "sha256": "8ee82aefc1604530bf1d1b23d816545d84b357a4419d1bc6677ec15964e66785",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-unibody-a1278-intel-c5126f/Apple_MacBook_PRO_13_UNIBODY_A1278_Intel_820-2879_BoardView.brd",
+        "asset_id": 929837595
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-13-a1278-i5-2-5ghz-820-3d5bc4",
       "title": "Apple MacBook Pro 13 A1278 i5 2.5GHz 820-3115-B Boardview",
