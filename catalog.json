@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:00:51Z",
+  "updated": "2026-12-23T11:01:03Z",
   "models": [
+    {
+      "id": "dell-inspiron-7437-7537-7737-12311-1-doh-bfd41b",
+      "title": "Dell Inspiron 7437-7537-7737 12311-1 DOH50_HW_ULT_MB Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:00:57Z",
+      "updated": "2026-12-23T11:00:57Z",
+      "release_id": 494440389,
+      "tag": "m-dell-inspiron-7437-7537-7737-12311-1-doh-bfd41b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_7437-7537-7737_12311-1_DOH50_HW_ULT_MB_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron 7437-7537-7737 12311-1 DOH50_HW_ULT_MB Rev A00 Schematics.pdf",
+        "size": 1979848,
+        "sha256": "6888430db7923d471b9c08ebc71ebcb6fd69bdd2f0ee89d7869a477f84935c3b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-7437-7537-7737-12311-1-doh-bfd41b/Dell_Inspiron_7437-7537-7737_12311-1_DOH50_HW_ULT_MB_Rev_A00_Schematics.pdf",
+        "asset_id": 927492354
+      }
+    },
     {
       "id": "dell-inspiron-7386-ro13-mb-17925-1-reva0-16a6fa",
       "title": "Dell Inspiron 7386 RO13_MB 17925-1 RevA00 Schematic",
