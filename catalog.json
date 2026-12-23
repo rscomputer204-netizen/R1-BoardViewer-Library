@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:58:13Z",
+  "updated": "2026-12-23T18:58:25Z",
   "models": [
+    {
+      "id": "dc-jack-power-audio-board-820-3053-a-boa-c8fd33",
+      "title": "DC Jack Power Audio Board 820-3053-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:58:21Z",
+      "updated": "2026-12-23T18:58:21Z",
+      "release_id": 495080970,
+      "tag": "m-dc-jack-power-audio-board-820-3053-a-boa-c8fd33",
+      "board": {
+        "name": "DC_Jack_Power_Audio_Board_820-3053-A_BoardView.brd",
+        "original_name": "DC Jack Power Audio Board 820-3053-A BoardView.brd",
+        "size": 36450,
+        "sha256": "4d9d50346977ef4204391c7e790f6f5d25cae76ca6bc08e496e24faf33bf4cde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dc-jack-power-audio-board-820-3053-a-boa-c8fd33/DC_Jack_Power_Audio_Board_820-3053-A_BoardView.brd",
+        "asset_id": 929852216
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-retina-15-a1398-820-33-3567e3",
       "title": "Apple Macbook Pro Retina 15 A1398 820-3332-A BoardView",
