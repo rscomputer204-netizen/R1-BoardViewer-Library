@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:33:09Z",
+  "updated": "2026-12-23T17:33:19Z",
   "models": [
+    {
+      "id": "compal-nm-d041-bdv-tvw-217047",
+      "title": "Compal NM-D041 (BDV)(.TVW)",
+      "description": "",
+      "added": "2026-12-23T17:33:14Z",
+      "updated": "2026-12-23T17:33:14Z",
+      "release_id": 494970867,
+      "tag": "m-compal-nm-d041-bdv-tvw-217047",
+      "board": {
+        "name": "Compal_NM-D041_BDV_.TVW.tvw",
+        "original_name": "Compal  NM-D041 (BDV)(.TVW).tvw",
+        "size": 6918078,
+        "sha256": "f4915d3506e4c3d57f577e4c56e0f92df56546ee914a04e904b0ad8a52c659f7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-d041-bdv-tvw-217047/Compal_NM-D041_BDV_.TVW.tvw",
+        "asset_id": 929444550
+      },
+      "pdf": null
+    },
     {
       "id": "ce570-nm-a831-rev2-0-sovp-a4c798",
       "title": "ce570 NM-A831 Rev2.0 sovp",
