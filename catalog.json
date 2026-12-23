@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:13:26Z",
+  "updated": "2026-12-23T13:13:35Z",
   "models": [
+    {
+      "id": "gigabyte-8i915g-duo-rev-1-4-a5dbe2",
+      "title": "GIGABYTE 8I915G DUO - REV 1.4",
+      "description": "",
+      "added": "2026-12-23T13:13:32Z",
+      "updated": "2026-12-23T13:13:32Z",
+      "release_id": 494610248,
+      "tag": "m-gigabyte-8i915g-duo-rev-1-4-a5dbe2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915G_DUO_-_REV_1.4.pdf",
+        "original_name": "GIGABYTE 8I915G DUO - REV 1.4.pdf",
+        "size": 1401400,
+        "sha256": "e318f0007749fcba16727489cc9db966470ada9620cff3ade72f4f7836cc402c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915g-duo-rev-1-4-a5dbe2/GIGABYTE_8I915G_DUO_-_REV_1.4.pdf",
+        "asset_id": 928124032
+      }
+    },
     {
       "id": "gigabyte-8i865pe775-g-rh-rev-2-02-0db0f7",
       "title": "GIGABYTE 8I865PE775-G-RH - REV 2.02",
