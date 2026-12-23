@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:07:14Z",
+  "updated": "2026-12-23T12:07:28Z",
   "models": [
+    {
+      "id": "wistron-rosa-mission-hills-sawgrass-rev-c8e122",
+      "title": "WISTRON ROSA MISSION HILLS-SAWGRASS REV. SA",
+      "description": "",
+      "added": "2026-12-23T12:07:21Z",
+      "updated": "2026-12-23T12:07:21Z",
+      "release_id": 494522574,
+      "tag": "m-wistron-rosa-mission-hills-sawgrass-rev-c8e122",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_ROSA_MISSION_HILLS-SAWGRASS_REV._SA.pdf",
+        "original_name": "WISTRON ROSA MISSION HILLS-SAWGRASS REV. SA.pdf",
+        "size": 4420127,
+        "sha256": "fb76cde2c43f0e0bc1f65230165ef0ca7bfe026a6fbc201fd22852cc9d7a0036",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-rosa-mission-hills-sawgrass-rev-c8e122/WISTRON_ROSA_MISSION_HILLS-SAWGRASS_REV._SA.pdf",
+        "asset_id": 927809592
+      }
+    },
     {
       "id": "wistron-riya-amd-discrete-rev-a00-dell-i-7533c1",
       "title": "WISTRON RIYA AMD DISCRETE - REV A00 (DELL INSPIRON 1546)",
