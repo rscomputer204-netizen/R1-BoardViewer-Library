@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:39:40Z",
+  "updated": "2026-12-23T15:39:52Z",
   "models": [
+    {
+      "id": "hp-slate-8-plus-hp-slate-8-plus-user-gui-07d23f",
+      "title": "HP Slate 8 Plus - HP Slate 8 Plus User Guide",
+      "description": "",
+      "added": "2026-12-23T15:39:48Z",
+      "updated": "2026-12-23T15:39:48Z",
+      "release_id": 494818313,
+      "tag": "m-hp-slate-8-plus-hp-slate-8-plus-user-gui-07d23f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_8_Plus_-_HP_Slate_8_Plus_User_Guide.pdf",
+        "original_name": "HP Slate 8 Plus - HP Slate 8 Plus User Guide.pdf",
+        "size": 665351,
+        "sha256": "1c2c7a0a19ca783033c34939d8108ab9d1e51cfddf152b11a8dd974266d6134f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-8-plus-hp-slate-8-plus-user-gui-07d23f/HP_Slate_8_Plus_-_HP_Slate_8_Plus_User_Guide.pdf",
+        "asset_id": 928863866
+      }
+    },
     {
       "id": "hp-slate-7-voice-tab-ultra-hp-slate-7-vo-790333",
       "title": "HP Slate 7 Voice Tab Ultra - HP Slate 7 Voice Tab Ultra User Guide",
