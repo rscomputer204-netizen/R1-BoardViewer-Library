@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:32:39Z",
+  "updated": "2026-12-23T10:32:49Z",
   "models": [
+    {
+      "id": "compal-la-7851p-la-7852p-a1d251",
+      "title": "COMPAL LA-7851P LA-7852P",
+      "description": "",
+      "added": "2026-12-23T10:32:45Z",
+      "updated": "2026-12-23T10:32:45Z",
+      "release_id": 494403834,
+      "tag": "m-compal-la-7851p-la-7852p-a1d251",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7851P_LA-7852P.pdf",
+        "original_name": "COMPAL LA-7851P LA-7852P.pdf",
+        "size": 2690771,
+        "sha256": "f2807502eba84a358c00de4e5175fc48e6f12c8b3b22189322a32dd3e2c6c604",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7851p-la-7852p-a1d251/COMPAL_LA-7851P_LA-7852P.pdf",
+        "asset_id": 927352025
+      }
+    },
     {
       "id": "compal-la-7822p-r1-0-nec-lavie-ll750-f656fa",
       "title": "COMPAL LA-7822P R1.0 (NEC LAVIE LL750)",
