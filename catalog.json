@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:13Z",
+  "updated": "2026-12-23T07:42:20Z",
   "models": [
+    {
+      "id": "asus-p1000-rev1-2g-schematic-diagram-ce668a",
+      "title": "ASUS P1000 Rev1.2G Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:42:17Z",
+      "updated": "2026-12-23T07:42:17Z",
+      "release_id": 494196759,
+      "tag": "m-asus-p1000-rev1-2g-schematic-diagram-ce668a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P1000_Rev1.2G_Schematic_diagram.pdf",
+        "original_name": "ASUS P1000 Rev1.2G Schematic diagram.pdf",
+        "size": 805953,
+        "sha256": "f720f45329860945fc0d28c30ceeadc4de71e667353d429099e4e20729e1ec6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p1000-rev1-2g-schematic-diagram-ce668a/ASUS_P1000_Rev1.2G_Schematic_diagram.pdf",
+        "asset_id": 926565190
+      }
+    },
     {
       "id": "asus-p901-rev1-3g-schematic-diagram-b5e1d5",
       "title": "ASUS P901 Rev1.3G Schematic Diagram",
