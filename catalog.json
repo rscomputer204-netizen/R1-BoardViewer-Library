@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:09:29Z",
+  "updated": "2026-12-23T12:09:39Z",
   "models": [
+    {
+      "id": "aam00-lsc362pr10-0724-ks-12c9fd",
+      "title": "aam00_lsc362pr10-0724_KS",
+      "description": "",
+      "added": "2026-12-23T12:09:36Z",
+      "updated": "2026-12-23T12:09:36Z",
+      "release_id": 494525367,
+      "tag": "m-aam00-lsc362pr10-0724-ks-12c9fd",
+      "board": null,
+      "pdf": {
+        "name": "aam00_lsc362pr10-0724_KS.pdf",
+        "original_name": "aam00_lsc362pr10-0724_KS.pdf",
+        "size": 110469,
+        "sha256": "803e121dd8af6cd260b9b8e4901f5ab1d17846067513507abdf596c49f727aba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aam00-lsc362pr10-0724-ks-12c9fd/aam00_lsc362pr10-0724_KS.pdf",
+        "asset_id": 927819721
+      }
+    },
     {
       "id": "aam00-lsc361pr10-20150718-ks-a7df4f",
       "title": "aam00_lsc361pr10_20150718_KS",
