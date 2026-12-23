@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:56:52Z",
+  "updated": "2026-12-23T10:57:01Z",
   "models": [
+    {
+      "id": "dell-inspiron-2410-schematics-e1c4c9",
+      "title": "Dell Inspiron 2410 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:58Z",
+      "updated": "2026-12-23T10:56:58Z",
+      "release_id": 494435249,
+      "tag": "m-dell-inspiron-2410-schematics-e1c4c9",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_2410_Schematics.pdf",
+        "original_name": "Dell Inspiron 2410 Schematics.pdf",
+        "size": 656843,
+        "sha256": "90f20f98ad790545cb8cc9b78141c805bf46e8be2bc374fe7812866b9da6a3fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2410-schematics-e1c4c9/Dell_Inspiron_2410_Schematics.pdf",
+        "asset_id": 927471943
+      }
+    },
     {
       "id": "dell-inspiron-2200-quanta-vm7-tonga-tyle-addd5c",
       "title": "Dell Inspiron 2200 QUANTA VM7 TONGA & TYLER Rev 1A Schematics",
