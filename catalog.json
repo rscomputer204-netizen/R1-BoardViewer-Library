@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:04:50Z",
+  "updated": "2026-12-23T17:05:05Z",
   "models": [
+    {
+      "id": "a500-service-manual-fdc8d9",
+      "title": "A500 SERVICE MANUAL",
+      "description": "",
+      "added": "2026-12-23T17:04:57Z",
+      "updated": "2026-12-23T17:04:57Z",
+      "release_id": 494933968,
+      "tag": "m-a500-service-manual-fdc8d9",
+      "board": null,
+      "pdf": {
+        "name": "A500_SERVICE_MANUAL.pdf",
+        "original_name": "A500 SERVICE MANUAL.pdf",
+        "size": 5162373,
+        "sha256": "f1b9c0a8c2e5102ab955a62a41092bdc0fbf181d02e1b68ee91b8c681c209d72",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a500-service-manual-fdc8d9/A500_SERVICE_MANUAL.pdf",
+        "asset_id": 929301295
+      }
+    },
     {
       "id": "a500-ae-v1-0-silk-20130914-1158c0",
       "title": "A500 AE_V1.0_SILK_20130914",
