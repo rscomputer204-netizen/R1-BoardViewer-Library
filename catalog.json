@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:27:47Z",
+  "updated": "2026-12-23T14:28:01Z",
   "models": [
+    {
+      "id": "hedwig02-6050a3285801-mb-a01-pdf-a3ecd8",
+      "title": "HEDWIG02-6050A3285801-MB-A01 PDF",
+      "description": "",
+      "added": "2026-12-23T14:27:55Z",
+      "updated": "2026-12-23T14:27:55Z",
+      "release_id": 494714339,
+      "tag": "m-hedwig02-6050a3285801-mb-a01-pdf-a3ecd8",
+      "board": null,
+      "pdf": {
+        "name": "HEDWIG02-6050A3285801-MB-A01_PDF.pdf",
+        "original_name": "HEDWIG02-6050A3285801-MB-A01 PDF .pdf",
+        "size": 3454833,
+        "sha256": "f04f0258db9562402c45ab06b63b4a195fd948e8d6da4a94b7acb21852d8da6d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hedwig02-6050a3285801-mb-a01-pdf-a3ecd8/HEDWIG02-6050A3285801-MB-A01_PDF.pdf",
+        "asset_id": 928498646
+      }
+    },
     {
       "id": "fpi50-mb-a-h329p-rev-1-0-pdf-d6af26",
       "title": "FPI50 MB A-H329P REV 1.0 PDF",
