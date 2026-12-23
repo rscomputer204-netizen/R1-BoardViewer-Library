@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:14:26Z",
+  "updated": "2026-12-23T17:14:37Z",
   "models": [
+    {
+      "id": "apc-smart-ups-1000-1400-a221e0",
+      "title": "APC Smart-UPS 1000 1400",
+      "description": "",
+      "added": "2026-12-23T17:14:33Z",
+      "updated": "2026-12-23T17:14:33Z",
+      "release_id": 494946369,
+      "tag": "m-apc-smart-ups-1000-1400-a221e0",
+      "board": null,
+      "pdf": {
+        "name": "APC_Smart-UPS_1000_1400.pdf",
+        "original_name": "APC Smart-UPS 1000 1400.pdf",
+        "size": 568269,
+        "sha256": "f2726f70f1b6d1fdbf854409c114731e58b83f9e98f7669506027657552b74a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-smart-ups-1000-1400-a221e0/APC_Smart-UPS_1000_1400.pdf",
+        "asset_id": 929350588
+      }
+    },
     {
       "id": "apc-smart-ups-900-1250-2000-shassis-640-95d3f5",
       "title": "APC Smart-UPS 900 1250 2000 Shassis 640-0702",
