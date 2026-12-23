@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:03Z",
+  "updated": "2026-12-23T10:55:17Z",
   "models": [
+    {
+      "id": "dell-inspiron-1501-quanta-kirin-fx2-with-b2f6dc",
+      "title": "DELL Inspiron 1501 Quanta KIRIN FX2 with NS Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T10:55:09Z",
+      "updated": "2026-12-23T10:55:09Z",
+      "release_id": 494433012,
+      "tag": "m-dell-inspiron-1501-quanta-kirin-fx2-with-b2f6dc",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Inspiron_1501_Quanta_KIRIN_FX2_with_NS_Rev_1A_Schematics.pdf",
+        "original_name": "DELL Inspiron 1501 Quanta KIRIN FX2 with NS Rev 1A Schematics.pdf",
+        "size": 982412,
+        "sha256": "7abb9fef9e3ba2147ce0ce8c34e6988cf7144849de7bce3819b3c8b6be9c8426",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1501-quanta-kirin-fx2-with-b2f6dc/DELL_Inspiron_1501_Quanta_KIRIN_FX2_with_NS_Rev_1A_Schematics.pdf",
+        "asset_id": 927463676
+      }
+    },
     {
       "id": "dell-inspiron-1501-quanta-fx2-da0fx2mbad-ad9edd",
       "title": "Dell Inspiron 1501 Quanta FX2 DA0FX2MBAD7 Rev D Schematics",
