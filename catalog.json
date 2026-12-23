@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:42Z",
+  "updated": "2026-12-23T17:10:53Z",
   "models": [
+    {
+      "id": "alto-pcba-layout-a515e-mb-location-v2-02-48a9f2",
+      "title": "Alto PCBA layout A515E_MB_LOCATION_v2.02_130913",
+      "description": "",
+      "added": "2026-12-23T17:10:50Z",
+      "updated": "2026-12-23T17:10:50Z",
+      "release_id": 494941647,
+      "tag": "m-alto-pcba-layout-a515e-mb-location-v2-02-48a9f2",
+      "board": null,
+      "pdf": {
+        "name": "Alto_PCBA_layout_A515E_MB_LOCATION_v2.02_130913.pdf",
+        "original_name": "Alto PCBA layout A515E_MB_LOCATION_v2.02_130913.pdf",
+        "size": 252849,
+        "sha256": "df100f129b43e11712564d8cf71101537f0881afe37927d1bd9b33f4cd58fac2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-alto-pcba-layout-a515e-mb-location-v2-02-48a9f2/Alto_PCBA_layout_A515E_MB_LOCATION_v2.02_130913.pdf",
+        "asset_id": 929331953
+      }
+    },
     {
       "id": "alto-exploded-diagram-e71df8",
       "title": "Alto Exploded diagram",
