@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:59Z",
+  "updated": "2026-12-23T07:37:07Z",
   "models": [
+    {
+      "id": "asus-m60j-rev2-0-schematic-diagram-1fad2a",
+      "title": "ASUS M60J Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:37:03Z",
+      "updated": "2026-12-23T07:37:03Z",
+      "release_id": 494191456,
+      "tag": "m-asus-m60j-rev2-0-schematic-diagram-1fad2a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M60J_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS M60J Rev2.0 Schematic Diagram.pdf",
+        "size": 1687824,
+        "sha256": "33642d310a24ac3b14f6e45021e2bc6b50343eef6c448d3be1e8b728d8d7ec77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m60j-rev2-0-schematic-diagram-1fad2a/ASUS_M60J_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926543264
+      }
+    },
     {
       "id": "asus-m52v-pegatron-g60vx-rev-r1-2-12857d",
       "title": "ASUS M52V PEGATRON G60VX REV R1.2",
