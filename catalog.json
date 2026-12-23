@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:46:59Z",
+  "updated": "2026-12-23T07:47:09Z",
   "models": [
+    {
+      "id": "asus-t19r-rev2-0-schematic-diagram-f68778",
+      "title": "ASUS T19R Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:47:03Z",
+      "updated": "2026-12-23T07:47:03Z",
+      "release_id": 494201623,
+      "tag": "m-asus-t19r-rev2-0-schematic-diagram-f68778",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T19R_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS T19R Rev2.0 Schematic Diagram.pdf",
+        "size": 2184550,
+        "sha256": "f263875d70b44a09ec0df32c1d06a1d2e028498f13906d39a9141e7becb11c38",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t19r-rev2-0-schematic-diagram-f68778/ASUS_T19R_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926585945
+      }
+    },
     {
       "id": "asus-t13m-rev1-1-schematic-diagram-286dbe",
       "title": "ASUS T13M Rev1.1 Schematic Diagram",
