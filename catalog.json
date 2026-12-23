@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:07:55Z",
+  "updated": "2026-12-23T12:08:07Z",
   "models": [
+    {
+      "id": "xps-15-9570-la-g341p-mb-4phase-schematic-215b38",
+      "title": "XPS 15 9570 LA-G341P MB_4PHASE_Schematic",
+      "description": "",
+      "added": "2026-12-23T12:08:02Z",
+      "updated": "2026-12-23T12:08:02Z",
+      "release_id": 494523467,
+      "tag": "m-xps-15-9570-la-g341p-mb-4phase-schematic-215b38",
+      "board": null,
+      "pdf": {
+        "name": "XPS_15_9570_LA-G341P_MB_4PHASE_Schematic.pdf",
+        "original_name": "XPS 15 9570 LA-G341P MB_4PHASE_Schematic.pdf",
+        "size": 2768993,
+        "sha256": "1629205ec4b56ea6bf69368d50b3d1c8d994a9302f566b8ff0dba3cc86d43dc9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-xps-15-9570-la-g341p-mb-4phase-schematic-215b38/XPS_15_9570_LA-G341P_MB_4PHASE_Schematic.pdf",
+        "asset_id": 927812679
+      }
+    },
     {
       "id": "xps-15-9570-la-g341p-mb-4phase-schematic-4dc7b1",
       "title": "XPS 15 9570 LA-G341P MB 4PHASE Schematic",
