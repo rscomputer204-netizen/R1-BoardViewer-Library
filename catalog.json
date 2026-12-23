@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:32:44Z",
+  "updated": "2026-12-23T18:33:03Z",
   "models": [
+    {
+      "id": "acer-predator-helios-neo-16-phn16-71-qua-070e67",
+      "title": "ACER Predator_Helios_Neo_16_PHN16_71_Quanta_ZGRC_DAZGRMB2AC0 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T18:32:58Z",
+      "updated": "2026-12-23T18:32:58Z",
+      "release_id": 495047820,
+      "tag": "m-acer-predator-helios-neo-16-phn16-71-qua-070e67",
+      "board": {
+        "name": "ACER_Predator_Helios_Neo_16_PHN16_71_Quanta_ZGRC_DAZGRMB2AC0_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "ACER Predator_Helios_Neo_16_PHN16_71_Quanta_ZGRC_DAZGRMB2AC0 BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 1535824,
+        "sha256": "aeaf2ce499949f14602c0e4ae6fe1354ea205398a8d692016093e1c2d8cabf08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-predator-helios-neo-16-phn16-71-qua-070e67/ACER_Predator_Helios_Neo_16_PHN16_71_Quanta_ZGRC_DAZGRMB2AC0_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 929733723
+      },
+      "pdf": null
+    },
     {
       "id": "acer-nitro-an515-52-m-b-compal-la-f951p-98c918",
       "title": "Acer Nitro AN515-52 M_B Compal LA-F951P Rev 1A BoardView",
