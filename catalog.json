@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:45:07Z",
+  "updated": "2026-12-23T13:45:19Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ax370-gaming-5-990833",
+      "title": "GIGABYTE GA-AX370 GAMING 5",
+      "description": "",
+      "added": "2026-12-23T13:45:15Z",
+      "updated": "2026-12-23T13:45:15Z",
+      "release_id": 494654290,
+      "tag": "m-gigabyte-ga-ax370-gaming-5-990833",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-AX370_GAMING_5.pdf",
+        "original_name": "GIGABYTE GA-AX370 GAMING 5.pdf",
+        "size": 1892790,
+        "sha256": "f1ce0076a443a9cbfff3c93691034b54d3628cd04a670f5c6239c05aff7561a5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ax370-gaming-5-990833/GIGABYTE_GA-AX370_GAMING_5.pdf",
+        "asset_id": 928281398
+      }
+    },
     {
       "id": "gigabyte-ga-ab350-gaming-3-r101-fdb94f",
       "title": "GIGABYTE GA-AB350 GAMING 3 R101",
