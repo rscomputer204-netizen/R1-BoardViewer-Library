@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:26:44Z",
+  "updated": "2026-12-23T13:26:55Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i915g-mfd-rev-1-0-67ffec",
+      "title": "GIGABYTE GA-8I915G-MFD - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:26:51Z",
+      "updated": "2026-12-23T13:26:51Z",
+      "release_id": 494628768,
+      "tag": "m-gigabyte-ga-8i915g-mfd-rev-1-0-67ffec",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I915G-MFD_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8I915G-MFD - REV 1.0.pdf",
+        "size": 883117,
+        "sha256": "1fb76da9fb6c79055788dfe14c387b0343f551645b19439c4c3eb7e9a3bfedf0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i915g-mfd-rev-1-0-67ffec/GIGABYTE_GA-8I915G-MFD_-_REV_1.0.pdf",
+        "asset_id": 928188559
+      }
+    },
     {
       "id": "gigabyte-ga-8i915g-pro-r2-1-52b11d",
       "title": "GIGABYTE GA-8I915G PRO R2.1",
