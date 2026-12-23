@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:17:14Z",
+  "updated": "2026-12-23T15:17:26Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-compaq-presario-cq40-cq4-b4a235",
+      "title": "HP Pavilion DV4 Compaq Presario CQ40 CQ45 Compal LA-4101P Intel (UMA) Schematic",
+      "description": "",
+      "added": "2026-12-23T15:17:21Z",
+      "updated": "2026-12-23T15:17:21Z",
+      "release_id": 494786312,
+      "tag": "m-hp-pavilion-dv4-compaq-presario-cq40-cq4-b4a235",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV4_Compaq_Presario_CQ40_CQ45_Compal_LA-4101P_Intel_UMA_Schematic.pdf",
+        "original_name": "HP Pavilion DV4 Compaq Presario CQ40 CQ45 Compal LA-4101P Intel (UMA) Schematic.pdf",
+        "size": 1151066,
+        "sha256": "13232eab906d5967dcb0209f2ae6c07482cc25ead11b597f246f94876ef781eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-compaq-presario-cq40-cq4-b4a235/HP_Pavilion_DV4_Compaq_Presario_CQ40_CQ45_Compal_LA-4101P_Intel_UMA_Schematic.pdf",
+        "asset_id": 928748899
+      }
+    },
     {
       "id": "hp-pavilion-dv4-compaq-cq40-cq45-intel-d-ba13bb",
       "title": "HP Pavilion DV4 Compaq CQ40 CQ45 INTEL DISCRETE LA-4102P Schematics",
