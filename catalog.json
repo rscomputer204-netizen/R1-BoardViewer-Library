@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:02:41Z",
+  "updated": "2026-12-23T08:02:51Z",
   "models": [
+    {
+      "id": "asus-1001px-unlocked-62c660",
+      "title": "asus_1001px-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:02:46Z",
+      "updated": "2026-12-23T08:02:46Z",
+      "release_id": 494217705,
+      "tag": "m-asus-1001px-unlocked-62c660",
+      "board": null,
+      "pdf": {
+        "name": "asus_1001px-unlocked.pdf",
+        "original_name": "asus_1001px-unlocked.pdf",
+        "size": 551380,
+        "sha256": "a12a8231c01d926eed2993f8250af2582071c2cd93b69de20948fd37442b204e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1001px-unlocked-62c660/asus_1001px-unlocked.pdf",
+        "asset_id": 926650618
+      }
+    },
     {
       "id": "asus-1000-r1-2g-schematics-85cf85",
       "title": "asus_1000_r1.2g_schematics",
