@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:58:28Z",
+  "updated": "2026-12-23T17:58:40Z",
   "models": [
+    {
+      "id": "g400l-service-schematics-rev0-1-efrcom-2f2d2f",
+      "title": "G400L Service Schematics rev0.1_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:58:36Z",
+      "updated": "2026-12-23T17:58:36Z",
+      "release_id": 495002787,
+      "tag": "m-g400l-service-schematics-rev0-1-efrcom-2f2d2f",
+      "board": null,
+      "pdf": {
+        "name": "G400L_Service_Schematics_rev0.1_efrcom.pdf",
+        "original_name": "G400L Service Schematics rev0.1_efrcom.pdf",
+        "size": 1446822,
+        "sha256": "779bde0876ee61ade0219374412391c6309d56a1a7cdb5a2e397dc39b7ffc32f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g400l-service-schematics-rev0-1-efrcom-2f2d2f/G400L_Service_Schematics_rev0.1_efrcom.pdf",
+        "asset_id": 929567651
+      }
+    },
     {
       "id": "fx490-nm-b861-rev10-4f68b7",
       "title": "FX490 NM-B861 Rev10",
