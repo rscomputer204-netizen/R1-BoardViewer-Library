@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:25:40Z",
+  "updated": "2026-12-23T17:25:53Z",
   "models": [
+    {
+      "id": "c120-schematics-rev09a-1-b811b3",
+      "title": "C120_Schematics_REV09A_1",
+      "description": "",
+      "added": "2026-12-23T17:25:48Z",
+      "updated": "2026-12-23T17:25:48Z",
+      "release_id": 494961261,
+      "tag": "m-c120-schematics-rev09a-1-b811b3",
+      "board": null,
+      "pdf": {
+        "name": "C120_Schematics_REV09A_1.pdf",
+        "original_name": "C120_Schematics_REV09A_1.pdf",
+        "size": 186829,
+        "sha256": "9dee480e10fa4987537e8d80da2ef836904c10437360eccf881a51aa641185bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c120-schematics-rev09a-1-b811b3/C120_Schematics_REV09A_1.pdf",
+        "asset_id": 929408904
+      }
+    },
     {
       "id": "bottom-d6774a",
       "title": "BOTTOM",
