@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:21:34Z",
+  "updated": "2026-12-23T13:21:45Z",
   "models": [
+    {
+      "id": "gigabyte-a520m-s2h-rev1-02-pdf-72c1af",
+      "title": "GIGABYTE A520M S2H REV1.02 PDF",
+      "description": "",
+      "added": "2026-12-23T13:21:41Z",
+      "updated": "2026-12-23T13:21:41Z",
+      "release_id": 494621630,
+      "tag": "m-gigabyte-a520m-s2h-rev1-02-pdf-72c1af",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_A520M_S2H_REV1.02_PDF.pdf",
+        "original_name": "GIGABYTE A520M S2H REV1.02 PDF .pdf",
+        "size": 1230302,
+        "sha256": "c6c9688a984b690c418344a395051d6b46fa71bf0c2a7f7f72d9edde9a5e9c13",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-a520m-s2h-rev1-02-pdf-72c1af/GIGABYTE_A520M_S2H_REV1.02_PDF.pdf",
+        "asset_id": 928162873
+      }
+    },
     {
       "id": "gigabyte-a520m-s2h-rev1-0-pdf-0efd9a",
       "title": "GIGABYTE A520M S2H REV1.0 PDF",
