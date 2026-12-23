@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:16:00Z",
+  "updated": "2026-12-23T14:16:12Z",
   "models": [
+    {
+      "id": "bandit-6050a2569401-mb-a01-pdf-18b35c",
+      "title": "BANDIT-6050A2569401-MB-A01 PDF",
+      "description": "",
+      "added": "2026-12-23T14:16:07Z",
+      "updated": "2026-12-23T14:16:07Z",
+      "release_id": 494697710,
+      "tag": "m-bandit-6050a2569401-mb-a01-pdf-18b35c",
+      "board": null,
+      "pdf": {
+        "name": "BANDIT-6050A2569401-MB-A01_PDF.pdf",
+        "original_name": "BANDIT-6050A2569401-MB-A01 PDF .pdf",
+        "size": 1002500,
+        "sha256": "9e1369aff926d684fc4a66f50d543ace965c6cb0744ee3c97c59b3f17b0a5f82",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bandit-6050a2569401-mb-a01-pdf-18b35c/BANDIT-6050A2569401-MB-A01_PDF.pdf",
+        "asset_id": 928439369
+      }
+    },
     {
       "id": "aso56-la-b972p-rev-1-0-b7e075",
       "title": "ASO56 LA-B972P (REV 1.0)",
