@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:16:32Z",
+  "updated": "2026-12-23T08:16:41Z",
   "models": [
+    {
+      "id": "k40ab-r1-2-ba2960",
+      "title": "K40AB-R1.2",
+      "description": "",
+      "added": "2026-12-23T08:16:37Z",
+      "updated": "2026-12-23T08:16:37Z",
+      "release_id": 494232681,
+      "tag": "m-k40ab-r1-2-ba2960",
+      "board": null,
+      "pdf": {
+        "name": "K40AB-R1.2.pdf",
+        "original_name": "K40AB-R1.2.pdf",
+        "size": 1333967,
+        "sha256": "631a766aa4b5b2cb1524730997d0c248b4edd78ea70502c5aef24bfcb01eb902",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k40ab-r1-2-ba2960/K40AB-R1.2.pdf",
+        "asset_id": 926711260
+      }
+    },
     {
       "id": "k40-t-57efde",
       "title": "K40_T",
