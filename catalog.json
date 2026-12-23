@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:00:13Z",
+  "updated": "2026-12-23T12:00:26Z",
   "models": [
+    {
+      "id": "la-l564pr10-schematic-be6ec0",
+      "title": "LA-L564PR10 SCHEMATIC",
+      "description": "",
+      "added": "2026-12-23T12:00:20Z",
+      "updated": "2026-12-23T12:00:20Z",
+      "release_id": 494513857,
+      "tag": "m-la-l564pr10-schematic-be6ec0",
+      "board": null,
+      "pdf": {
+        "name": "LA-L564PR10_SCHEMATIC.pdf",
+        "original_name": "LA-L564PR10 SCHEMATIC.PDF",
+        "size": 3153632,
+        "sha256": "4ff0e66c6a59d9f34f561a242aed9cec5f26b8f86d84088c7a4360f5c66b3d1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l564pr10-schematic-be6ec0/LA-L564PR10_SCHEMATIC.pdf",
+        "asset_id": 927776483
+      }
+    },
     {
       "id": "la-l562pr10-schematic-6ca95a",
       "title": "LA-L562PR10 SCHEMATIC",
