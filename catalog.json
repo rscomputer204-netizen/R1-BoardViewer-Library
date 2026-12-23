@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:34:18Z",
+  "updated": "2026-12-23T15:34:33Z",
   "models": [
+    {
+      "id": "hp-probook-4411s-4515s-4710s-inventec-s-543c0f",
+      "title": "HP Probook 4411s 4515s 4710s Inventec S-series Intel-Discrete Rev A03 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:34:27Z",
+      "updated": "2026-12-23T15:34:27Z",
+      "release_id": 494810664,
+      "tag": "m-hp-probook-4411s-4515s-4710s-inventec-s-543c0f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_4411s_4515s_4710s_Inventec_S-series_Intel-Discrete_Rev_A03_Schematics.pdf",
+        "original_name": "HP Probook 4411s 4515s 4710s Inventec S-series Intel-Discrete Rev A03 Schematics.pdf",
+        "size": 941363,
+        "sha256": "187ebfbe188d5ee5239705e60b5d8922d4a7154defaa38d1a8d5b53bdf56c9b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4411s-4515s-4710s-inventec-s-543c0f/HP_Probook_4411s_4515s_4710s_Inventec_S-series_Intel-Discrete_Rev_A03_Schematics.pdf",
+        "asset_id": 928837147
+      }
+    },
     {
       "id": "hp-probook-4410s-4411s-inventec-zenith-u-b3d40b",
       "title": "HP ProBook 4410s 4411s Inventec Zenith UMA Rev A03 Schematic",
