@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:28:17Z",
+  "updated": "2026-12-23T12:28:29Z",
   "models": [
+    {
+      "id": "foxconn-915a01-schematics-9d4d3b",
+      "title": "FOXCONN 915A01 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:28:24Z",
+      "updated": "2026-12-23T12:28:24Z",
+      "release_id": 494549366,
+      "tag": "m-foxconn-915a01-schematics-9d4d3b",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_915A01_SCHEMATICS.pdf",
+        "original_name": "FOXCONN 915A01 SCHEMATICS.pdf",
+        "size": 1405305,
+        "sha256": "860f4eb90a275a5f47d32f03a3c26a01bc82c81c219d0c93ea37e0f24daf3043",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-915a01-schematics-9d4d3b/FOXCONN_915A01_SCHEMATICS.pdf",
+        "asset_id": 927906972
+      }
+    },
     {
       "id": "foxconn-915a01-rb-schematics-800856",
       "title": "FOXCONN 915A01 RB SCHEMATICS",
