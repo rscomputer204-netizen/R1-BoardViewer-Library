@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:27:40Z",
+  "updated": "2026-12-23T18:27:52Z",
   "models": [
+    {
+      "id": "acer-aspire-5745-quanta-zr7-mb-c-boardvi-dee4fa",
+      "title": "Acer Aspire 5745 Quanta ZR7-MB-C Boardview",
+      "description": "",
+      "added": "2026-12-23T18:27:49Z",
+      "updated": "2026-12-23T18:27:49Z",
+      "release_id": 495041158,
+      "tag": "m-acer-aspire-5745-quanta-zr7-mb-c-boardvi-dee4fa",
+      "board": {
+        "name": "Acer_Aspire_5745_Quanta_ZR7-MB-C_Boardview.brd",
+        "original_name": "Acer Aspire 5745 Quanta ZR7-MB-C Boardview.brd",
+        "size": 346635,
+        "sha256": "929aca62b4f5d580bef98917b182a89a8e2dde684d461e98b1bc7e46c3281fff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5745-quanta-zr7-mb-c-boardvi-dee4fa/Acer_Aspire_5745_Quanta_ZR7-MB-C_Boardview.brd",
+        "asset_id": 929708163
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-5740-5741-5742-compal-new70-c7b02e",
       "title": "Acer Aspire 5740 5741 5742 (Compal NEW70 LA-5892P)",
