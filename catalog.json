@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:51:56Z",
+  "updated": "2026-12-23T15:52:24Z",
   "models": [
+    {
+      "id": "ms-7860-rev1-1-pdf-9ebaa3",
+      "title": "MS-7860 REV1.1 PDF",
+      "description": "",
+      "added": "2026-12-23T15:52:12Z",
+      "updated": "2026-12-23T15:52:12Z",
+      "release_id": 494835916,
+      "tag": "m-ms-7860-rev1-1-pdf-9ebaa3",
+      "board": null,
+      "pdf": {
+        "name": "MS-7860_REV1.1_PDF.pdf",
+        "original_name": "MS-7860 REV1.1 PDF .pdf",
+        "size": 3414266,
+        "sha256": "b22db80887f9ca9439d1aa0645c8ffa855dde6249697f07d4bba492cf7afb9bd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7860-rev1-1-pdf-9ebaa3/MS-7860_REV1.1_PDF.pdf",
+        "asset_id": 928927546
+      }
+    },
     {
       "id": "ms-7860-rev1-0-pdf-4ee4db",
       "title": "MS-7860 REV1.0 PDF",
