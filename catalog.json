@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:05:29Z",
+  "updated": "2026-12-23T15:05:40Z",
   "models": [
+    {
+      "id": "hp-envy-note-8-hp-envy-note-8-tablet-use-248695",
+      "title": "HP Envy Note 8 - HP Envy Note 8 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:05:36Z",
+      "updated": "2026-12-23T15:05:36Z",
+      "release_id": 494769247,
+      "tag": "m-hp-envy-note-8-hp-envy-note-8-tablet-use-248695",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_Note_8_-_HP_Envy_Note_8_Tablet_User_Guide.pdf",
+        "original_name": "HP Envy Note 8 - HP Envy Note 8 Tablet User Guide.pdf",
+        "size": 496572,
+        "sha256": "77904ca87bcfdd6a04952500fe7339b39c553426cb343f0cd4f72525859a7801",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-note-8-hp-envy-note-8-tablet-use-248695/HP_Envy_Note_8_-_HP_Envy_Note_8_Tablet_User_Guide.pdf",
+        "asset_id": 928688154
+      }
+    },
     {
       "id": "hp-envy-m6-k010dx-sleekbook-vpu11-la-985-3b1621",
       "title": "HP ENVY M6 k010dx Sleekbook vpu11 LA-9851P Schematics",
