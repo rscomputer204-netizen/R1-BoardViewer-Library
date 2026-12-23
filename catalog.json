@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:14:17Z",
+  "updated": "2026-12-23T11:14:28Z",
   "models": [
+    {
+      "id": "dell-latitude-7480-la-e131p-boardview-ca-d96c0b",
+      "title": "Dell Latitude 7480 - LA-E131P Boardview (.CAD)",
+      "description": "",
+      "added": "2026-12-23T11:14:23Z",
+      "updated": "2026-12-23T11:14:23Z",
+      "release_id": 494457304,
+      "tag": "m-dell-latitude-7480-la-e131p-boardview-ca-d96c0b",
+      "board": {
+        "name": "Dell_Latitude_7480_-_LA-E131P_Boardview_.CAD.cad",
+        "original_name": "Dell Latitude 7480 -  LA-E131P Boardview (.CAD).cad",
+        "size": 2279313,
+        "sha256": "d6acb870764e8ee87824bc6ba23cdd0707fa2d0566cb80c632f221d287ad31de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7480-la-e131p-boardview-ca-d96c0b/Dell_Latitude_7480_-_LA-E131P_Boardview_.CAD.cad",
+        "asset_id": 927559343
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-7400-la-g871p-bdv-cad-673fbb",
       "title": "DELL Latitude 7400-LA-G871P (BDV) (CAD)",
