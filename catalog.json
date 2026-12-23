@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:57:22Z",
+  "updated": "2026-12-23T18:57:36Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-retina-13-820-4924-820-e31869",
+      "title": "Apple MacBook Pro Retina 13 820-4924 820-3476-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:57:31Z",
+      "updated": "2026-12-23T18:57:31Z",
+      "release_id": 495079979,
+      "tag": "m-apple-macbook-pro-retina-13-820-4924-820-e31869",
+      "board": {
+        "name": "Apple_MacBook_Pro_Retina_13_820-4924_820-3476-A_BoardView.brd",
+        "original_name": "Apple MacBook Pro Retina 13 820-4924 820-3476-A BoardView.brd",
+        "size": 557749,
+        "sha256": "425b1f0b443505b471d7023ff26f478624a8722406246554b29954f2c3e0969f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-retina-13-820-4924-820-e31869/Apple_MacBook_Pro_Retina_13_820-4924_820-3476-A_BoardView.brd",
+        "asset_id": 929848466
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-a1425-retina-820-3462-0e88ad",
       "title": "Apple MacBook Pro A1425 Retina 820-3462-A BoardView",
