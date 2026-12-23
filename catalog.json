@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:15:10Z",
+  "updated": "2026-12-23T14:15:30Z",
   "models": [
+    {
+      "id": "acer-travelmate-p645-s-p645-sg-bad40-bw-cd96bb",
+      "title": "ACER TRAVELMATE P645-S P645-SG BAD40_BW LA-B731P R 1.0 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:15:26Z",
+      "updated": "2026-12-23T14:15:26Z",
+      "release_id": 494696791,
+      "tag": "m-acer-travelmate-p645-s-p645-sg-bad40-bw-cd96bb",
+      "board": {
+        "name": "ACER_TRAVELMATE_P645-S_P645-SG_BAD40_BW_LA-B731P_R_1.0_BOARDVIEW.bdv",
+        "original_name": "ACER TRAVELMATE P645-S P645-SG BAD40_BW LA-B731P R 1.0 (BOARDVIEW).bdv",
+        "size": 1034285,
+        "sha256": "96329832131e773bc2e34b6918ce2b3ba8be5f1f6997394f541b409933db78ee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-travelmate-p645-s-p645-sg-bad40-bw-cd96bb/ACER_TRAVELMATE_P645-S_P645-SG_BAD40_BW_LA-B731P_R_1.0_BOARDVIEW.bdv",
+        "asset_id": 928435975
+      },
+      "pdf": null
+    },
     {
       "id": "01-quanta-xw3e-daxw3embad0-boardview-62817e",
       "title": "01 Quanta XW3E DAXW3EMBAD0 Boardview",
