@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:00:15Z",
+  "updated": "2026-12-23T16:00:28Z",
   "models": [
+    {
+      "id": "quanta-dw1-rev-1a-sti-is1253-gigabyte-w2-de7cdd",
+      "title": "QUANTA DW1 REV 1A - STI IS1253 GIGABYTE W251U",
+      "description": "",
+      "added": "2026-12-23T16:00:23Z",
+      "updated": "2026-12-23T16:00:23Z",
+      "release_id": 494847093,
+      "tag": "m-quanta-dw1-rev-1a-sti-is1253-gigabyte-w2-de7cdd",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_DW1_REV_1A_-_STI_IS1253_GIGABYTE_W251U.pdf",
+        "original_name": "QUANTA DW1 REV 1A - STI IS1253 GIGABYTE W251U.pdf",
+        "size": 984570,
+        "sha256": "b5a261b23962cb500cbecb0594e3610420cb09bc5bfdf94ecf9e58671255fdab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-dw1-rev-1a-sti-is1253-gigabyte-w2-de7cdd/QUANTA_DW1_REV_1A_-_STI_IS1253_GIGABYTE_W251U.pdf",
+        "asset_id": 928968769
+      }
+    },
     {
       "id": "quanta-dajw8cmb8e1-rev-a-5b17c3",
       "title": "QUANTA DAJW8CMB8E1 REV. A",
