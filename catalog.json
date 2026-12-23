@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:37:55Z",
+  "updated": "2026-12-23T18:38:08Z",
   "models": [
+    {
+      "id": "fh5vq-la-j812p-rev-1a-io-bd-bdv-659a33",
+      "title": "FH5VQ LA-J812P (REV 1A) (IO_BD) (BDV)",
+      "description": "",
+      "added": "2026-12-23T18:38:04Z",
+      "updated": "2026-12-23T18:38:04Z",
+      "release_id": 495053897,
+      "tag": "m-fh5vq-la-j812p-rev-1a-io-bd-bdv-659a33",
+      "board": {
+        "name": "FH5VQ_LA-J812P_REV_1A_IO_BD_BDV.bdv",
+        "original_name": "FH5VQ LA-J812P (REV 1A) (IO_BD) (BDV).bdv",
+        "size": 20042,
+        "sha256": "d2e54c1fc45046b01c6477f038fc3409cbe77a81c819e414bcb96fbde6c19fb8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fh5vq-la-j812p-rev-1a-io-bd-bdv-659a33/FH5VQ_LA-J812P_REV_1A_IO_BD_BDV.bdv",
+        "asset_id": 929758330
+      },
+      "pdf": null
+    },
     {
       "id": "fh5vq-la-j812p-rev-1a-bdv-6721d4",
       "title": "FH5VQ LA-J812P (REV 1A) (BDV)",
