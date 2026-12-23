@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:37:38Z",
+  "updated": "2026-12-23T15:37:52Z",
   "models": [
+    {
+      "id": "hp-slate-6-voice-tab-slate6voicetabuserg-a33137",
+      "title": "HP Slate 6 Voice Tab - Slate6VoiceTabUserGuide",
+      "description": "",
+      "added": "2026-12-23T15:37:47Z",
+      "updated": "2026-12-23T15:37:47Z",
+      "release_id": 494815388,
+      "tag": "m-hp-slate-6-voice-tab-slate6voicetabuserg-a33137",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_6_Voice_Tab_-_Slate6VoiceTabUserGuide.pdf",
+        "original_name": "HP Slate 6 Voice Tab - Slate6VoiceTabUserGuide.pdf",
+        "size": 559947,
+        "sha256": "5fb55ee19099013e1c2500553ecc26b798ebf4d2a00964abd6a043b89dbe6873",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-6-voice-tab-slate6voicetabuserg-a33137/HP_Slate_6_Voice_Tab_-_Slate6VoiceTabUserGuide.pdf",
+        "asset_id": 928853727
+      }
+    },
     {
       "id": "hp-quanta-g34a-dag34amb6d0-bdv-brd-1d2eaf",
       "title": "HP Quanta_G34A_DAG34AMB6D0 (BDV)(.BRD)",
