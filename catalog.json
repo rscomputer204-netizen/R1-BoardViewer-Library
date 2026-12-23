@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:24:21Z",
+  "updated": "2026-12-23T13:24:32Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i845gv-rev-1-03-09e3d7",
+      "title": "GIGABYTE GA-8I845GV - REV 1.03",
+      "description": "",
+      "added": "2026-12-23T13:24:28Z",
+      "updated": "2026-12-23T13:24:28Z",
+      "release_id": 494625550,
+      "tag": "m-gigabyte-ga-8i845gv-rev-1-03-09e3d7",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I845GV_-_REV_1.03.pdf",
+        "original_name": "GIGABYTE GA-8I845GV - REV 1.03.pdf",
+        "size": 1291643,
+        "sha256": "815366bbf2bf25f152df275f3accc792b7dc8508b17e16daa5133e9d8f4c8ac2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i845gv-rev-1-03-09e3d7/GIGABYTE_GA-8I845GV_-_REV_1.03.pdf",
+        "asset_id": 928176887
+      }
+    },
     {
       "id": "gigabyte-ga-8i845ge775-g-r1-0-0807ff",
       "title": "GIGABYTE GA-8I845GE775-G R1.0",
