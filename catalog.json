@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:46:41Z",
+  "updated": "2026-12-23T11:46:51Z",
   "models": [
+    {
+      "id": "dell-xps-12-compal-la-9262p-rev-1-0-sche-5bb4e0",
+      "title": "Dell XPS 12 Compal LA-9262P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:46:46Z",
+      "updated": "2026-12-23T11:46:46Z",
+      "release_id": 494496829,
+      "tag": "m-dell-xps-12-compal-la-9262p-rev-1-0-sche-5bb4e0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_12_Compal_LA-9262P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell XPS 12 Compal LA-9262P Rev 1.0 Schematics.pdf",
+        "size": 1727485,
+        "sha256": "77d749350852a5ffda046b93bf1d300207d5efc877df4845ed3f2d6f7ac87b46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-12-compal-la-9262p-rev-1-0-sche-5bb4e0/Dell_XPS_12_Compal_LA-9262P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927710250
+      }
+    },
     {
       "id": "dell-xps-12-compal-la-8821p-rev-1-0-sche-f65561",
       "title": "Dell XPS 12 Compal LA-8821P Rev 1.0 Schematics",
