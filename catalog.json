@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:18:02Z",
+  "updated": "2026-12-23T15:18:13Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv5-amd-quanta-qt8g-discrete-638b51",
+      "title": "HP Pavilion DV5 AMD Quanta QT8G Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T15:18:08Z",
+      "updated": "2026-12-23T15:18:08Z",
+      "release_id": 494787422,
+      "tag": "m-hp-pavilion-dv5-amd-quanta-qt8g-discrete-638b51",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV5_AMD_Quanta_QT8G_Discrete_Schematics.pdf",
+        "original_name": "HP Pavilion DV5 AMD Quanta QT8G Discrete Schematics.pdf",
+        "size": 1334314,
+        "sha256": "bb7370f785052190d011c416f816c936cab135fcc23a4a1f501694b0e9e58b02",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv5-amd-quanta-qt8g-discrete-638b51/HP_Pavilion_DV5_AMD_Quanta_QT8G_Discrete_Schematics.pdf",
+        "asset_id": 928752487
+      }
+    },
     {
       "id": "hp-pavilion-dv5-amd-quanta-qt8-discrete-a49ae7",
       "title": "HP Pavilion dv5 AMD Quanta QT8 Discrete Rev 1A Schematics",
