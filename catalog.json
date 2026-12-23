@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:00:52Z",
+  "updated": "2026-12-23T14:01:03Z",
   "models": [
+    {
+      "id": "gigabyte-ga-p41t-d3p-rev-1-6-1dc577",
+      "title": "GIGABYTE GA-P41T-D3P REV 1.6",
+      "description": "",
+      "added": "2026-12-23T14:00:59Z",
+      "updated": "2026-12-23T14:00:59Z",
+      "release_id": 494676006,
+      "tag": "m-gigabyte-ga-p41t-d3p-rev-1-6-1dc577",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-P41T-D3P_REV_1.6.pdf",
+        "original_name": "GIGABYTE GA-P41T-D3P REV 1.6.pdf",
+        "size": 916490,
+        "sha256": "36e1e7fc4f2dd5da89c6ba3aaef418a5d3641b21ce5d663179ca23d5e711f5af",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-p41t-d3p-rev-1-6-1dc577/GIGABYTE_GA-P41T-D3P_REV_1.6.pdf",
+        "asset_id": 928360288
+      }
+    },
     {
       "id": "gigabyte-ga-p41t-d3p-rev-1-5-8eea2e",
       "title": "GIGABYTE GA-P41T-D3P REV 1.5",
