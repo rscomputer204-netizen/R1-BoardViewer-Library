@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:55:18Z",
+  "updated": "2026-12-23T16:55:29Z",
   "models": [
+    {
+      "id": "11-reference-information-d433d0",
+      "title": "11_Reference Information",
+      "description": "",
+      "added": "2026-12-23T16:55:25Z",
+      "updated": "2026-12-23T16:55:25Z",
+      "release_id": 494921193,
+      "tag": "m-11-reference-information-d433d0",
+      "board": null,
+      "pdf": {
+        "name": "11_Reference_Information.pdf",
+        "original_name": "11_Reference Information.pdf",
+        "size": 18899,
+        "sha256": "460d86a96792aebc6d2daf26fae76d80fa1be7573cce53d02d3390c4eed77d47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-11-reference-information-d433d0/11_Reference_Information.pdf",
+        "asset_id": 929250424
+      }
+    },
     {
       "id": "10-operation-instruction-installation-30913a",
       "title": "10_Operation Instruction & Installation",
