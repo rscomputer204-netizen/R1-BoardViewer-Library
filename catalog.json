@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:33:19Z",
+  "updated": "2026-12-23T17:33:29Z",
   "models": [
+    {
+      "id": "compal-gy55h-gy55j-gy55k-gy55l-nm-d041-r-908927",
+      "title": "Compal GY55H,GY55J,GY55K,GY55L NM-D041 Rev.1.0 NV N18P-G61G62 GPU PDF",
+      "description": "",
+      "added": "2026-12-23T17:33:25Z",
+      "updated": "2026-12-23T17:33:25Z",
+      "release_id": 494971090,
+      "tag": "m-compal-gy55h-gy55j-gy55k-gy55l-nm-d041-r-908927",
+      "board": null,
+      "pdf": {
+        "name": "Compal_GY55H_GY55J_GY55K_GY55L_NM-D041_Rev.1.0_NV_N18P-G61G62_GPU_PDF.pdf",
+        "original_name": "Compal GY55H,GY55J,GY55K,GY55L NM-D041 Rev.1.0 NV N18P-G61G62 GPU  PDF .pdf",
+        "size": 1763283,
+        "sha256": "268932bfef05d21cf22667ec55b8c44a9b466962e9b85b04b3e6227146606ff4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-gy55h-gy55j-gy55k-gy55l-nm-d041-r-908927/Compal_GY55H_GY55J_GY55K_GY55L_NM-D041_Rev.1.0_NV_N18P-G61G62_GPU_PDF.pdf",
+        "asset_id": 929445451
+      }
+    },
     {
       "id": "compal-nm-d041-bdv-tvw-217047",
       "title": "Compal NM-D041 (BDV)(.TVW)",
