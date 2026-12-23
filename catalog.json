@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:35Z",
+  "updated": "2026-12-23T10:45:46Z",
   "models": [
+    {
+      "id": "dell-inspiron-14-5452-la-c571p-rev1-0-a0-8fa69b",
+      "title": "Dell Inspiron 14 5452 LA-C571P REV1.0(A00) R10-BSW 0616",
+      "description": "",
+      "added": "2026-12-23T10:45:42Z",
+      "updated": "2026-12-23T10:45:42Z",
+      "release_id": 494421232,
+      "tag": "m-dell-inspiron-14-5452-la-c571p-rev1-0-a0-8fa69b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_14_5452_LA-C571P_REV1.0_A00_R10-BSW_0616.pdf",
+        "original_name": "Dell Inspiron 14 5452 LA-C571P REV1.0(A00) R10-BSW 0616.pdf",
+        "size": 909451,
+        "sha256": "c9420da669e9d698011aebcfb88c9e094b0beecd62e8977fde29cb7f80f543c1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-14-5452-la-c571p-rev1-0-a0-8fa69b/Dell_Inspiron_14_5452_LA-C571P_REV1.0_A00_R10-BSW_0616.pdf",
+        "asset_id": 927417502
+      }
+    },
     {
       "id": "dell-inspiron-14-3421-wistron-dne40-cr-1-35d19a",
       "title": "Dell Inspiron 14 3421 WISTRON DNE40-CR 12204-1 (A00) Schematics",
