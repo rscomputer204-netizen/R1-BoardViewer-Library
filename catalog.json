@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:20Z",
+  "updated": "2026-12-23T07:33:29Z",
   "models": [
+    {
+      "id": "asus-k53u-pbl60-la-7322p-amd-rev1-0-sche-82787b",
+      "title": "Asus K53U PBL60 LA-7322P AMD Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:33:25Z",
+      "updated": "2026-12-23T07:33:25Z",
+      "release_id": 494187877,
+      "tag": "m-asus-k53u-pbl60-la-7322p-amd-rev1-0-sche-82787b",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53U_PBL60_LA-7322P_AMD_Rev1.0_Schematic.pdf",
+        "original_name": "Asus K53U PBL60 LA-7322P AMD Rev1.0 Schematic.pdf",
+        "size": 1204802,
+        "sha256": "8e2d39ce049bfe24489ff1b86010e0443e005a00030d4ac733b305663d94e5d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53u-pbl60-la-7322p-amd-rev1-0-sche-82787b/Asus_K53U_PBL60_LA-7322P_AMD_Rev1.0_Schematic.pdf",
+        "asset_id": 926525960
+      }
+    },
     {
       "id": "asus-k53t-x53t-u53f-qbl60-la-7552-amd-sa-47d910",
       "title": "Asus K53T X53T U53F QBL60 LA-7552 AMD Sabina Rev0.03 schemaic",
