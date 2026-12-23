@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:25:30Z",
+  "updated": "2026-12-23T14:25:39Z",
   "models": [
+    {
+      "id": "da0x9mmb8f0-f-boardview-471340",
+      "title": "da0x9mmb8f0-f boardview",
+      "description": "",
+      "added": "2026-12-23T14:25:35Z",
+      "updated": "2026-12-23T14:25:35Z",
+      "release_id": 494710953,
+      "tag": "m-da0x9mmb8f0-f-boardview-471340",
+      "board": {
+        "name": "da0x9mmb8f0-f_boardview.cad",
+        "original_name": "da0x9mmb8f0-f boardview.cad",
+        "size": 1290804,
+        "sha256": "b62cf452823745bdeb3ac8bf423e0d854e903975d4b74c74a496bb235488af30",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0x9mmb8f0-f-boardview-471340/da0x9mmb8f0-f_boardview.cad",
+        "asset_id": 928485634
+      },
+      "pdf": null
+    },
     {
       "id": "da0g3jmb8d0-pdf-2c4149",
       "title": "DA0G3JMB8D0.pdf",
