@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:59:20Z",
+  "updated": "2026-12-23T16:59:32Z",
   "models": [
+    {
+      "id": "925-fc0857",
+      "title": "925主板原理图",
+      "description": "",
+      "added": "2026-12-23T16:59:28Z",
+      "updated": "2026-12-23T16:59:28Z",
+      "release_id": 494926656,
+      "tag": "m-925-fc0857",
+      "board": null,
+      "pdf": {
+        "name": "925.pdf",
+        "original_name": "925主板原理图.pdf",
+        "size": 255989,
+        "sha256": "d6a53c7591bddaaf6f8d722a422695ac8d18c33546e7c18a183f41670bf134a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-925-fc0857/925.pdf",
+        "asset_id": 929271288
+      }
+    },
     {
       "id": "925-ddcf89",
       "title": "925主板元件位号图",
