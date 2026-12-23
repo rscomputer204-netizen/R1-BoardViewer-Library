@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:16:34Z",
+  "updated": "2026-12-23T14:16:45Z",
   "models": [
+    {
+      "id": "calvin-dis-6050a247001-mb-ax1-si-2011-08-919d96",
+      "title": "Calvin Dis 6050A247001-MB-AX1 SI 2011-08-02",
+      "description": "",
+      "added": "2026-12-23T14:16:41Z",
+      "updated": "2026-12-23T14:16:41Z",
+      "release_id": 494698496,
+      "tag": "m-calvin-dis-6050a247001-mb-ax1-si-2011-08-919d96",
+      "board": null,
+      "pdf": {
+        "name": "Calvin_Dis_6050A247001-MB-AX1_SI_2011-08-02.pdf",
+        "original_name": "Calvin Dis 6050A247001-MB-AX1 SI 2011-08-02.pdf",
+        "size": 1117649,
+        "sha256": "d40a165840332e80872917258d868d76197c50d6ea4747edcbe7a7e777525b03",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-calvin-dis-6050a247001-mb-ax1-si-2011-08-919d96/Calvin_Dis_6050A247001-MB-AX1_SI_2011-08-02.pdf",
+        "asset_id": 928441982
+      }
+    },
     {
       "id": "calvin-dis-6050a247001-mb-a02-mv-2012-04-acd203",
       "title": "Calvin Dis 6050A247001-MB-A02 MV 2012-04-23",
