@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:39:58Z",
+  "updated": "2026-12-23T18:40:10Z",
   "models": [
+    {
+      "id": "lsh432p-r10-1660ti-hs-b-d8846e",
+      "title": "LSH432P R10-1660ti HS_B",
+      "description": "",
+      "added": "2026-12-23T18:40:05Z",
+      "updated": "2026-12-23T18:40:05Z",
+      "release_id": 495056358,
+      "tag": "m-lsh432p-r10-1660ti-hs-b-d8846e",
+      "board": {
+        "name": "LSH432P_R10-1660ti_HS_B.brd",
+        "original_name": "LSH432P R10-1660ti HS_B.brd",
+        "size": 2923,
+        "sha256": "2e54f2e5303f252ddde0a0228cca28dd683629a97836044a2f5fe652e3505909",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsh432p-r10-1660ti-hs-b-d8846e/LSH432P_R10-1660ti_HS_B.brd",
+        "asset_id": 929767550
+      },
+      "pdf": null
+    },
     {
       "id": "la-h791p-rev20-d8ebdf",
       "title": "LA-H791P Rev20",
