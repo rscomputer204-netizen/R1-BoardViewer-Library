@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:35Z",
+  "updated": "2026-12-23T07:43:44Z",
   "models": [
+    {
+      "id": "asus-rx570-rx580-rog-strix-4gb-gddr5-oc-556a4f",
+      "title": "Asus RX570 - RX580 ROG Strix 4GB GDDR5 OC C940PI",
+      "description": "",
+      "added": "2026-12-23T07:43:40Z",
+      "updated": "2026-12-23T07:43:40Z",
+      "release_id": 494198185,
+      "tag": "m-asus-rx570-rx580-rog-strix-4gb-gddr5-oc-556a4f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_RX570_-_RX580_ROG_Strix_4GB_GDDR5_OC_C940PI.pdf",
+        "original_name": "Asus RX570 - RX580 ROG Strix 4GB GDDR5 OC C940PI.pdf",
+        "size": 1288637,
+        "sha256": "6d652c722426a6fdbf4f7c8f8c1fff1d630158e75a2bb497e164a89f60102ce6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-rx570-rx580-rog-strix-4gb-gddr5-oc-556a4f/Asus_RX570_-_RX580_ROG_Strix_4GB_GDDR5_OC_C940PI.pdf",
+        "asset_id": 926571192
+      }
+    },
     {
       "id": "asus-rog-strix-gl702vsk-60nb0dz0-mb1260-617b3d",
       "title": "ASUS ROG Strix GL702VSK (60NB0DZ0-MB1260) REV 2.0 - BoardView (.FZ)",
