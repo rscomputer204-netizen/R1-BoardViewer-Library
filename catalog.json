@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:44:33Z",
+  "updated": "2026-12-23T07:44:42Z",
   "models": [
+    {
+      "id": "asus-s121-ux20-rev-2-0-4975af",
+      "title": "ASUS S121 UX20 REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:44:38Z",
+      "updated": "2026-12-23T07:44:38Z",
+      "release_id": 494199128,
+      "tag": "m-asus-s121-ux20-rev-2-0-4975af",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_S121_UX20_REV_2.0.pdf",
+        "original_name": "ASUS S121 UX20 REV 2.0 .pdf",
+        "size": 1218859,
+        "sha256": "62536ec5849b82c098f11fba20e20ba72f6c6f614a3a8fc5afb6509f510d2878",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s121-ux20-rev-2-0-4975af/ASUS_S121_UX20_REV_2.0.pdf",
+        "asset_id": 926575235
+      }
+    },
     {
       "id": "asus-s101-rev1-2g-schematic-diagram-df8f2c",
       "title": "ASUS S101 Rev1.2G Schematic Diagram",
