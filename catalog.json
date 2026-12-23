@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:01Z",
+  "updated": "2026-12-23T07:51:12Z",
   "models": [
+    {
+      "id": "asus-x51h-rev2-2-schematic-diagram-281f5d",
+      "title": "ASUS X51H Rev2.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:51:06Z",
+      "updated": "2026-12-23T07:51:06Z",
+      "release_id": 494205810,
+      "tag": "m-asus-x51h-rev2-2-schematic-diagram-281f5d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X51H_Rev2.2_Schematic_Diagram.pdf",
+        "original_name": "ASUS X51H Rev2.2 Schematic Diagram.pdf",
+        "size": 2766006,
+        "sha256": "0c31e959be0f2fdc3b77438b47ea65a81a44c8c2f5055117c7dd302d6d4760e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x51h-rev2-2-schematic-diagram-281f5d/ASUS_X51H_Rev2.2_Schematic_Diagram.pdf",
+        "asset_id": 926603490
+      }
+    },
     {
       "id": "asus-x8as-k40c-333902",
       "title": "ASUS X8AS-K40C",
