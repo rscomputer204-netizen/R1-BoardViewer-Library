@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:34Z",
+  "updated": "2026-12-23T07:26:41Z",
   "models": [
+    {
+      "id": "asus-g60j-rev1-5-schematic-diagram-244ad4",
+      "title": "ASUS G60J Rev1.5 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:26:38Z",
+      "updated": "2026-12-23T07:26:38Z",
+      "release_id": 494180708,
+      "tag": "m-asus-g60j-rev1-5-schematic-diagram-244ad4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G60J_Rev1.5_Schematic_Diagram.pdf",
+        "original_name": "ASUS G60J Rev1.5 Schematic Diagram.pdf",
+        "size": 1519234,
+        "sha256": "fb89c3d33176b6b0fa9fec2c4f3357819278a25882e9b3fd02d9d2f8d7ae46aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g60j-rev1-5-schematic-diagram-244ad4/ASUS_G60J_Rev1.5_Schematic_Diagram.pdf",
+        "asset_id": 926495059
+      }
+    },
     {
       "id": "asus-g1s-rev1-1-schematic-diagram-f6332a",
       "title": "ASUS G1S Rev1.1 Schematic Diagram",
