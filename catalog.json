@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:31:53Z",
+  "updated": "2026-12-23T11:32:06Z",
   "models": [
+    {
+      "id": "dell-precision-7520-7720-cap10-la-e321p-e1edbb",
+      "title": "Dell Precision 7520 7720 CAP10 LA-E321P Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:32:00Z",
+      "updated": "2026-12-23T11:32:00Z",
+      "release_id": 494478895,
+      "tag": "m-dell-precision-7520-7720-cap10-la-e321p-e1edbb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_7520_7720_CAP10_LA-E321P_Rev1.0_Schematic.pdf",
+        "original_name": "Dell Precision 7520 7720 CAP10 LA-E321P Rev1.0 Schematic.pdf",
+        "size": 2263453,
+        "sha256": "3b21aae5df080caed5c5fd0dab3bbd68d74440e8e9f5180e9f0127bdeb177691",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-7520-7720-cap10-la-e321p-e1edbb/Dell_Precision_7520_7720_CAP10_LA-E321P_Rev1.0_Schematic.pdf",
+        "asset_id": 927639774
+      }
+    },
     {
       "id": "dell-precision-3520-compal-cdp81-la-e153-17c5ab",
       "title": "Dell Precision 3520 Compal CDP81 LA-E153P",
