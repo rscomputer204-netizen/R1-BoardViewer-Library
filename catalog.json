@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:36Z",
+  "updated": "2026-12-23T08:00:46Z",
   "models": [
+    {
+      "id": "asus-zenfone-go-4-5-lte-zb450kl-asus-zen-07cff9",
+      "title": "Asus ZenFone Go 4.5 LTE ZB450KL - Asus ZenFone Go ZB450KL User Guide",
+      "description": "",
+      "added": "2026-12-23T08:00:42Z",
+      "updated": "2026-12-23T08:00:42Z",
+      "release_id": 494215511,
+      "tag": "m-asus-zenfone-go-4-5-lte-zb450kl-asus-zen-07cff9",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_Go_4.5_LTE_ZB450KL_-_Asus_ZenFone_Go_ZB450KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone Go 4.5 LTE ZB450KL - Asus ZenFone Go ZB450KL User Guide.pdf",
+        "size": 3070148,
+        "sha256": "109c21cb7764a5ebc6cf956cf61286f84cf18d48c2012e93def42494235886da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-go-4-5-lte-zb450kl-asus-zen-07cff9/Asus_ZenFone_Go_4.5_LTE_ZB450KL_-_Asus_ZenFone_Go_ZB450KL_User_Guide.pdf",
+        "asset_id": 926641495
+      }
+    },
     {
       "id": "asus-zenfone-ar-asus-zenfone-ar-user-gui-eabd23",
       "title": "Asus ZenFone AR - Asus ZenFone AR User Guide",
