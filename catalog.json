@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:40:40Z",
+  "updated": "2026-12-23T15:40:51Z",
   "models": [
+    {
+      "id": "hp-spectre-x2-quanta-yb1-da0yb1mbai0-ra-7b07ec",
+      "title": "HP Spectre X2 Quanta YB1 DA0YB1MBAI0 RA 0828",
+      "description": "",
+      "added": "2026-12-23T15:40:47Z",
+      "updated": "2026-12-23T15:40:47Z",
+      "release_id": 494819791,
+      "tag": "m-hp-spectre-x2-quanta-yb1-da0yb1mbai0-ra-7b07ec",
+      "board": null,
+      "pdf": {
+        "name": "HP_Spectre_X2_Quanta_YB1_DA0YB1MBAI0_RA_0828.pdf",
+        "original_name": "HP Spectre X2 Quanta YB1 DA0YB1MBAI0 RA 0828.pdf",
+        "size": 1295208,
+        "sha256": "a27821cf83235e139a4edc961d8b2a93cfbd7507a43730de85a98a52751c78cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-spectre-x2-quanta-yb1-da0yb1mbai0-ra-7b07ec/HP_Spectre_X2_Quanta_YB1_DA0YB1MBAI0_RA_0828.pdf",
+        "asset_id": 928869217
+      }
+    },
     {
       "id": "hp-slate-12-pro-tablet-hp-pro-slate-12-t-aaee95",
       "title": "HP Slate 12 Pro Tablet - HP Pro Slate 12 Tablet User Guide",
