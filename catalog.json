@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:18:57Z",
+  "updated": "2026-12-23T15:19:08Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6-dv7-amd-quanta-ut12-disc-b20159",
+      "title": "HP Pavilion dv6-dv7 AMD Quanta UT12 Discrete Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:19:04Z",
+      "updated": "2026-12-23T15:19:04Z",
+      "release_id": 494788841,
+      "tag": "m-hp-pavilion-dv6-dv7-amd-quanta-ut12-disc-b20159",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv6-dv7_AMD_Quanta_UT12_Discrete_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion dv6-dv7 AMD Quanta UT12 Discrete Rev 1A Schematics.pdf",
+        "size": 911906,
+        "sha256": "2c62eae89775ef7dcb0204de24e296b0d07ece6a58b2560326a2a16294c8923f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6-dv7-amd-quanta-ut12-disc-b20159/HP_Pavilion_dv6-dv7_AMD_Quanta_UT12_Discrete_Rev_1A_Schematics.pdf",
+        "asset_id": 928757703
+      }
+    },
     {
       "id": "hp-pavilion-dv6-6000-amd-flex-h510ua1-hp-0a109e",
       "title": "HP Pavilion DV6-6000 AMD Flex H510UA1 HPMH-40GAB6300-D Rev D Schematics",
