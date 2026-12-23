@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:35:53Z",
+  "updated": "2026-12-23T12:36:05Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pro-v3505-wistron-03caba",
+      "title": "Fujitsu Siemens Amilo Pro V3505 Wistron Y41_Y40 Rev-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:36:00Z",
+      "updated": "2026-12-23T12:36:00Z",
+      "release_id": 494559316,
+      "tag": "m-fujitsu-siemens-amilo-pro-v3505-wistron-03caba",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pro_V3505_Wistron_Y41_Y40_Rev-1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pro V3505 Wistron Y41_Y40 Rev-1 Schematic.pdf",
+        "size": 904395,
+        "sha256": "d5720f971451ff2b0e7d3d5be469103fb885e01ec8f2a8bb956acafaa4f44753",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pro-v3505-wistron-03caba/Fujitsu_Siemens_Amilo_Pro_V3505_Wistron_Y41_Y40_Rev-1_Schematic.pdf",
+        "asset_id": 927945574
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pro-v3405-wistron-ac0f40",
       "title": "Fujitsu Siemens Amilo Pro V3405 Wistron X40 Rev-1 Schematic",
