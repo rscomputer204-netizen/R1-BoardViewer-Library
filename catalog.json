@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:13:14Z",
+  "updated": "2026-12-23T13:13:26Z",
   "models": [
+    {
+      "id": "gigabyte-8i865pe775-g-rh-rev-2-02-0db0f7",
+      "title": "GIGABYTE 8I865PE775-G-RH - REV 2.02",
+      "description": "",
+      "added": "2026-12-23T13:13:22Z",
+      "updated": "2026-12-23T13:13:22Z",
+      "release_id": 494610006,
+      "tag": "m-gigabyte-8i865pe775-g-rh-rev-2-02-0db0f7",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I865PE775-G-RH_-_REV_2.02.pdf",
+        "original_name": "GIGABYTE 8I865PE775-G-RH - REV 2.02.pdf",
+        "size": 1400982,
+        "sha256": "b667568304487b7f6636fa838ce53972e239856677a7dfaaf392c074acadfbb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i865pe775-g-rh-rev-2-02-0db0f7/GIGABYTE_8I865PE775-G-RH_-_REV_2.02.pdf",
+        "asset_id": 928123208
+      }
+    },
     {
       "id": "gigabyte-8i865gvme-rev-1-0-08cc30",
       "title": "GIGABYTE 8I865GVME - REV 1.0",
