@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:35:27Z",
+  "updated": "2026-12-23T13:35:37Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8irm-rev-4-0-d1d404",
+      "title": "GIGABYTE GA-8IRM - REV 4.0",
+      "description": "",
+      "added": "2026-12-23T13:35:33Z",
+      "updated": "2026-12-23T13:35:33Z",
+      "release_id": 494640817,
+      "tag": "m-gigabyte-ga-8irm-rev-4-0-d1d404",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IRM_-_REV_4.0.pdf",
+        "original_name": "GIGABYTE GA-8IRM - REV 4.0.pdf",
+        "size": 699890,
+        "sha256": "31e1db4e4f9e3cf19667599d56ea6f64cea88e5e66bb65d9adde5ce85fca8193",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8irm-rev-4-0-d1d404/GIGABYTE_GA-8IRM_-_REV_4.0.pdf",
+        "asset_id": 928232163
+      }
+    },
     {
       "id": "gigabyte-ga-8irm-rev-2-2-b4b009",
       "title": "GIGABYTE GA-8IRM - REV 2.2",
