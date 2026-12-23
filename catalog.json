@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:25:45Z",
+  "updated": "2026-12-23T13:25:54Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i865gmk-775-rev-1-0-13d642",
+      "title": "GIGABYTE GA-8I865GMK-775 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:25:51Z",
+      "updated": "2026-12-23T13:25:51Z",
+      "release_id": 494627395,
+      "tag": "m-gigabyte-ga-8i865gmk-775-rev-1-0-13d642",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I865GMK-775_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8I865GMK-775 - REV 1.0.pdf",
+        "size": 293967,
+        "sha256": "d9533569f6434e1c4b0d2036482ac0733bd2e422f6047345994f659f06a7f3c1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i865gmk-775-rev-1-0-13d642/GIGABYTE_GA-8I865GMK-775_-_REV_1.0.pdf",
+        "asset_id": 928183433
+      }
+    },
     {
       "id": "gigabyte-ga-8i848p-l-rev-1-0-36fbfc",
       "title": "GIGABYTE GA-8I848P-L - REV 1.0",
