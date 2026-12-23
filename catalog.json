@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:08:49Z",
+  "updated": "2026-12-23T15:09:00Z",
   "models": [
+    {
+      "id": "hp-hdx-series-quanta-ut7-discrete-rev-e3-8128e2",
+      "title": "HP HDX series Quanta UT7 Discrete Rev E3A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:08:56Z",
+      "updated": "2026-12-23T15:08:56Z",
+      "release_id": 494774047,
+      "tag": "m-hp-hdx-series-quanta-ut7-discrete-rev-e3-8128e2",
+      "board": null,
+      "pdf": {
+        "name": "HP_HDX_series_Quanta_UT7_Discrete_Rev_E3A_Schematics.pdf",
+        "original_name": "HP HDX series Quanta UT7 Discrete Rev E3A Schematics.pdf",
+        "size": 1683253,
+        "sha256": "2fbf9feb0fff6542e5938973002bfb8525ba9d9f0a49bd375a0b04e021772a0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-hdx-series-quanta-ut7-discrete-rev-e3-8128e2/HP_HDX_series_Quanta_UT7_Discrete_Rev_E3A_Schematics.pdf",
+        "asset_id": 928706020
+      }
+    },
     {
       "id": "hp-g7000-compaq-presario-c700-compal-la-278dbf",
       "title": "HP G7000 Compaq Presario C700 Compal LA-3732P Spartan1.0 Schematics",
