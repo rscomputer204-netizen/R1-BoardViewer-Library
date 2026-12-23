@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:52:32Z",
+  "updated": "2026-12-23T10:52:41Z",
   "models": [
+    {
+      "id": "dell-inspiron-1100-compal-la-1452-rev-0-ef041b",
+      "title": "Dell Inspiron 1100 Compal LA-1452 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:52:36Z",
+      "updated": "2026-12-23T10:52:36Z",
+      "release_id": 494429795,
+      "tag": "m-dell-inspiron-1100-compal-la-1452-rev-0-ef041b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1100_Compal_LA-1452_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron 1100 Compal LA-1452 Rev 0.2 Schematics.pdf",
+        "size": 822182,
+        "sha256": "436fdadb946acb9ffae0ec2ac9799ae01cd5775f008b085e8bf467211fcf7171",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1100-compal-la-1452-rev-0-ef041b/Dell_Inspiron_1100_Compal_LA-1452_Rev_0.2_Schematics.pdf",
+        "asset_id": 927451305
+      }
+    },
     {
       "id": "dell-inspiron-1000-quanta-vm5-rev-3a-sch-839f5f",
       "title": "Dell Inspiron 1000 Quanta VM5 Rev 3A Schematics",
