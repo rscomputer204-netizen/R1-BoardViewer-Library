@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:48:06Z",
+  "updated": "2026-12-23T19:48:19Z",
   "models": [
+    {
+      "id": "dell-latitude-e5450-zam70-la-a901p-d7daab",
+      "title": "Dell Latitude E5450 ZAM70 LA-A901P",
+      "description": "",
+      "added": "2026-12-23T19:48:14Z",
+      "updated": "2026-12-23T19:48:14Z",
+      "release_id": 495142184,
+      "tag": "m-dell-latitude-e5450-zam70-la-a901p-d7daab",
+      "board": {
+        "name": "Dell_Latitude_E5450_ZAM70_LA-A901P.cad",
+        "original_name": "Dell Latitude E5450 ZAM70 LA-A901P.cad",
+        "size": 2027284,
+        "sha256": "3e27879b282c1e7e5ef98868cce58cb786719742fe3607e279965ad10df31924",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5450-zam70-la-a901p-d7daab/Dell_Latitude_E5450_ZAM70_LA-A901P.cad",
+        "asset_id": 930092238
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e5410-wistron-df3-09281-1-08d4d8",
       "title": "Dell Latitude E5410 WISTRON DF3 09281-1 boardview",
