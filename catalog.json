@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:38:20Z",
+  "updated": "2026-12-23T18:38:32Z",
   "models": [
+    {
+      "id": "hm42-cp-0122-b08c28",
+      "title": "HM42_CP_0122",
+      "description": "",
+      "added": "2026-12-23T18:38:27Z",
+      "updated": "2026-12-23T18:38:27Z",
+      "release_id": 495054371,
+      "tag": "m-hm42-cp-0122-b08c28",
+      "board": null,
+      "pdf": {
+        "name": "HM42_CP_0122.pdf",
+        "original_name": "HM42_CP_0122.pdf",
+        "size": 2256590,
+        "sha256": "8ac85b349d7632437ed17faa3e21b9b14b677eff6f5515c0560a9adc47c80a59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hm42-cp-0122-b08c28/HM42_CP_0122.pdf",
+        "asset_id": 929760434
+      }
+    },
     {
       "id": "hall-sensor-board-compal-ls-e911p-rev-1a-ec6633",
       "title": "Hall sensor board Compal LS-E911P Rev 1A BoardView",
