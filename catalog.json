@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:13Z",
+  "updated": "2026-12-23T15:09:26Z",
   "models": [
+    {
+      "id": "hp-hdx16-quanta-ut6-da0ut6mb8e0-discrete-8a589a",
+      "title": "HP HDX16 Quanta UT6 DA0UT6MB8E0 Discrete Rev E3A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:09:21Z",
+      "updated": "2026-12-23T15:09:21Z",
+      "release_id": 494774703,
+      "tag": "m-hp-hdx16-quanta-ut6-da0ut6mb8e0-discrete-8a589a",
+      "board": null,
+      "pdf": {
+        "name": "HP_HDX16_Quanta_UT6_DA0UT6MB8E0_Discrete_Rev_E3A_Schematics.pdf",
+        "original_name": "HP HDX16 Quanta UT6 DA0UT6MB8E0 Discrete Rev E3A Schematics.pdf",
+        "size": 1751750,
+        "sha256": "ca7da34597e20cce1374a4d544a9cbddcddcf4c0049048d9cffb4f08ba34560d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-hdx16-quanta-ut6-da0ut6mb8e0-discrete-8a589a/HP_HDX16_Quanta_UT6_DA0UT6MB8E0_Discrete_Rev_E3A_Schematics.pdf",
+        "asset_id": 928708320
+      }
+    },
     {
       "id": "hp-hdx-series-quanta-ut7d-discrete-rev-3-c0dd85",
       "title": "HP HDX series Quanta UT7D Discrete Rev 3A Schematics",
