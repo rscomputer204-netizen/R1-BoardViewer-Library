@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:39:17Z",
+  "updated": "2026-12-23T07:39:24Z",
   "models": [
+    {
+      "id": "asus-n550lf-repair-guide-5cb97f",
+      "title": "Asus N550LF Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:39:21Z",
+      "updated": "2026-12-23T07:39:21Z",
+      "release_id": 494193789,
+      "tag": "m-asus-n550lf-repair-guide-5cb97f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_N550LF_Repair_Guide.pdf",
+        "original_name": "Asus N550LF Repair Guide.pdf",
+        "size": 466964,
+        "sha256": "9ec0a74e886e91f937419298ca0b1659a93fa7c82c7bcd03a71282302c229113",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n550lf-repair-guide-5cb97f/Asus_N550LF_Repair_Guide.pdf",
+        "asset_id": 926553249
+      }
+    },
     {
       "id": "asus-n501jw-repair-guide-48194f",
       "title": "Asus N501JW Repair Guide",
