@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:58:00Z",
+  "updated": "2026-12-23T13:58:11Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h97n-wifi-r11-pdf-3d6c90",
+      "title": "GIGABYTE GA-H97N-WIFI_R11 PDF",
+      "description": "",
+      "added": "2026-12-23T13:58:07Z",
+      "updated": "2026-12-23T13:58:07Z",
+      "release_id": 494671967,
+      "tag": "m-gigabyte-ga-h97n-wifi-r11-pdf-3d6c90",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H97N-WIFI_R11_PDF.pdf",
+        "original_name": "GIGABYTE GA-H97N-WIFI_R11 PDF .pdf",
+        "size": 666332,
+        "sha256": "9b4388344133b88bad9e81cac05db73c4cfe09bc2c05c0c7b61308d606f47b16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h97n-wifi-r11-pdf-3d6c90/GIGABYTE_GA-H97N-WIFI_R11_PDF.pdf",
+        "asset_id": 928345849
+      }
+    },
     {
       "id": "gigabyte-ga-h97n-wifi-r10-pdf-e37ea6",
       "title": "GIGABYTE GA-H97N-WIFI_R10 PDF",
