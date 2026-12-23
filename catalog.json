@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:31:08Z",
+  "updated": "2026-12-23T10:31:19Z",
   "models": [
+    {
+      "id": "caz20-la-e132p-rev-1-0-a00-bdv-cad-dde90f",
+      "title": "CAZ20 LA-E132P (REV 1.0) (A00) (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T10:31:13Z",
+      "updated": "2026-12-23T10:31:13Z",
+      "release_id": 494401880,
+      "tag": "m-caz20-la-e132p-rev-1-0-a00-bdv-cad-dde90f",
+      "board": {
+        "name": "CAZ20_LA-E132P_REV_1.0_A00_BDV_.CAD.cad",
+        "original_name": "CAZ20 LA-E132P (REV 1.0) (A00) (BDV)(.CAD).cad",
+        "size": 3515114,
+        "sha256": "f20dfbbd9c7729f350e011dfa22de2a0c64241586d6681acf9eed53e8d6aef0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-caz20-la-e132p-rev-1-0-a00-bdv-cad-dde90f/CAZ20_LA-E132P_REV_1.0_A00_BDV_.CAD.cad",
+        "asset_id": 927343713
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-vn7-592g-wistron-rayleigh-sl-44a74d",
       "title": "Acer Aspire VN7-592G Wistron Rayleigh_SLS 14302-1M BoardView",
