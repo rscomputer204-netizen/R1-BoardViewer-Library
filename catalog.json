@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:57:55Z",
+  "updated": "2026-12-23T12:58:06Z",
   "models": [
+    {
+      "id": "gateway-nv50a-compal-la-6552p-rev1-0-sch-3f5cf2",
+      "title": "Gateway NV50A Compal LA-6552P Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:58:02Z",
+      "updated": "2026-12-23T12:58:02Z",
+      "release_id": 494588516,
+      "tag": "m-gateway-nv50a-compal-la-6552p-rev1-0-sch-3f5cf2",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV50A_Compal_LA-6552P_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "Gateway NV50A Compal LA-6552P Rev1.0 Schematic Diagram.pdf",
+        "size": 610169,
+        "sha256": "1525b2762e2372b36d367370c904d9345676bd26f3cc1096b8971f7dfc31cf6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv50a-compal-la-6552p-rev1-0-sch-3f5cf2/Gateway_NV50A_Compal_LA-6552P_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 928052050
+      }
+    },
     {
       "id": "gateway-nv44-nv48-quanta-z06-rev1a-schem-1e2223",
       "title": "Gateway NV44_NV48 Quanta Z06 Rev1A Schematic Diagram",
