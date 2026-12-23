@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:00Z",
+  "updated": "2026-12-23T08:21:10Z",
   "models": [
+    {
+      "id": "t12r-unlocked-d0a17c",
+      "title": "t12r-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:21:04Z",
+      "updated": "2026-12-23T08:21:04Z",
+      "release_id": 494237738,
+      "tag": "m-t12r-unlocked-d0a17c",
+      "board": null,
+      "pdf": {
+        "name": "t12r-unlocked.pdf",
+        "original_name": "t12r-unlocked.pdf",
+        "size": 1107006,
+        "sha256": "cc7144c9659da4b519b9b846534df703b4e4cf8b7353f7a21c377157bcbb4b5a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t12r-unlocked-d0a17c/t12r-unlocked.pdf",
+        "asset_id": 926732653
+      }
+    },
     {
       "id": "t12rg-e4cb62",
       "title": "T12RG",
