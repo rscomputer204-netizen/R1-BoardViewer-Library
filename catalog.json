@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:24:20Z",
+  "updated": "2026-12-23T17:24:35Z",
   "models": [
+    {
+      "id": "bm5104-ver1-5-9d131a",
+      "title": "bm5104 ver1.5原理图",
+      "description": "",
+      "added": "2026-12-23T17:24:27Z",
+      "updated": "2026-12-23T17:24:27Z",
+      "release_id": 494959530,
+      "tag": "m-bm5104-ver1-5-9d131a",
+      "board": null,
+      "pdf": {
+        "name": "bm5104_ver1.5.pdf",
+        "original_name": "bm5104 ver1.5原理图.pdf",
+        "size": 4028128,
+        "sha256": "f9de62de8e59f95a8e41b3f45a41e445b547531572298d339a23efc9fe0f93c3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bm5104-ver1-5-9d131a/bm5104_ver1.5.pdf",
+        "asset_id": 929401812
+      }
+    },
     {
       "id": "bm5104-ver1-5-d08cfb",
       "title": "bm5104 ver1.5位置图",
