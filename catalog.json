@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:30Z",
+  "updated": "2026-12-23T07:27:39Z",
   "models": [
+    {
+      "id": "asus-gl502vm-ver-2-1-1060f5",
+      "title": "ASUS GL502VM VER. 2.1",
+      "description": "",
+      "added": "2026-12-23T07:27:35Z",
+      "updated": "2026-12-23T07:27:35Z",
+      "release_id": 494181622,
+      "tag": "m-asus-gl502vm-ver-2-1-1060f5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GL502VM_VER._2.1.pdf",
+        "original_name": "ASUS GL502VM VER. 2.1.pdf",
+        "size": 3463049,
+        "sha256": "152c6337af400430a14316082d34eda454854d640720b6245c9719f28d530cc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl502vm-ver-2-1-1060f5/ASUS_GL502VM_VER._2.1.pdf",
+        "asset_id": 926498819
+      }
+    },
     {
       "id": "asus-ga401qm-schematic-008463",
       "title": "ASUS GA401QM schematic",
