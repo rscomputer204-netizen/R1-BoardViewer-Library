@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:12Z",
+  "updated": "2026-12-23T12:29:23Z",
   "models": [
+    {
+      "id": "foxconn-star-federer-r0-4-schematics-5fd5ea",
+      "title": "FOXCONN STAR FEDERER R0.4 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:29:19Z",
+      "updated": "2026-12-23T12:29:19Z",
+      "release_id": 494550605,
+      "tag": "m-foxconn-star-federer-r0-4-schematics-5fd5ea",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_STAR_FEDERER_R0.4_SCHEMATICS.pdf",
+        "original_name": "FOXCONN STAR FEDERER R0.4 SCHEMATICS.pdf",
+        "size": 1086252,
+        "sha256": "37242641e3b0f02a03dc57af0d1fa5bd3868088a94c2bd8fc40471c2c386e247",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-star-federer-r0-4-schematics-5fd5ea/FOXCONN_STAR_FEDERER_R0.4_SCHEMATICS.pdf",
+        "asset_id": 927911242
+      }
+    },
     {
       "id": "foxconn-m960-m970-h-model-rsa-schematics-70c1e3",
       "title": "FOXCONN M960, M970 H MODEL RSA SCHEMATICS",
