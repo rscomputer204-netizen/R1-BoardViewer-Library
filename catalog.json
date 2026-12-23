@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:08:53Z",
+  "updated": "2026-12-23T07:09:00Z",
   "models": [
+    {
+      "id": "aspire-1700-b75a10",
+      "title": "Aspire 1700",
+      "description": "",
+      "added": "2026-12-23T07:08:57Z",
+      "updated": "2026-12-23T07:08:57Z",
+      "release_id": 494158734,
+      "tag": "m-aspire-1700-b75a10",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_1700.pdf",
+        "original_name": "Aspire 1700.pdf",
+        "size": 615092,
+        "sha256": "e5b4314424c444d3cbc06daccfa08217947a464e1aecd1b14aa040b5477a91b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-1700-b75a10/Aspire_1700.pdf",
+        "asset_id": 926418574
+      }
+    },
     {
       "id": "as8942-as8943-5acea0",
       "title": "AS8942, AS8943",
