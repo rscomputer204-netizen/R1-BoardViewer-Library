@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:27:12Z",
+  "updated": "2026-12-23T11:27:29Z",
   "models": [
+    {
+      "id": "dell-latitude-e7440-compal-la-9591p-lapt-1bacb5",
+      "title": "Dell Latitude E7440 (Compal LA-9591P) Laptop Schematics",
+      "description": "",
+      "added": "2026-12-23T11:27:20Z",
+      "updated": "2026-12-23T11:27:20Z",
+      "release_id": 494473260,
+      "tag": "m-dell-latitude-e7440-compal-la-9591p-lapt-1bacb5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E7440_Compal_LA-9591P_Laptop_Schematics.pdf",
+        "original_name": "Dell Latitude E7440 (Compal LA-9591P) Laptop Schematics.pdf",
+        "size": 1554170,
+        "sha256": "f0447fd3f97aca9d1486964335d91c4225a15fb4755ad141cd7b8e0c8ec79d1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7440-compal-la-9591p-lapt-1bacb5/Dell_Latitude_E7440_Compal_LA-9591P_Laptop_Schematics.pdf",
+        "asset_id": 927617890
+      }
+    },
     {
       "id": "dell-latitude-e7250-compal-la-a972p-aso5-4cb0a5",
       "title": "Dell Latitude E7250 Compal LA-A972P ASO56 Schematics",
