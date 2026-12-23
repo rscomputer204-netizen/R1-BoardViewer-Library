@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:40:08Z",
+  "updated": "2026-12-23T14:40:20Z",
   "models": [
+    {
+      "id": "hp-compaq-620-cq320-cq321-inventec-ville-1e34ef",
+      "title": "HP Compaq 620 CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL UMA 6050A2364601 REV A02 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:40:17Z",
+      "updated": "2026-12-23T14:40:17Z",
+      "release_id": 494732352,
+      "tag": "m-hp-compaq-620-cq320-cq321-inventec-ville-1e34ef",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_620_CQ320_CQ321_INVENTEC_VILLEMONT_VV10_INTEL_UMA_6050A2364601_REV_A02_Schematic.pdf",
+        "original_name": "HP Compaq 620 CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL UMA 6050A2364601 REV A02 Schematic.pdf",
+        "size": 772014,
+        "sha256": "f61984de4687875582216d0d1d9017e87cca110632599d0029ae1b5a095c4a1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-620-cq320-cq321-inventec-ville-1e34ef/HP_Compaq_620_CQ320_CQ321_INVENTEC_VILLEMONT_VV10_INTEL_UMA_6050A2364601_REV_A02_Schematic.pdf",
+        "asset_id": 928561892
+      }
+    },
     {
       "id": "hp-compaq-620-621-cq320-cq321-inventec-6-50bef3",
       "title": "HP Compaq 620 621 CQ320 CQ321 Inventec 6050A2364401-MB-A01 DDR3 Schematic",
