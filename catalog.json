@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:02:21Z",
+  "updated": "2026-12-23T17:02:34Z",
   "models": [
+    {
+      "id": "20070406163237843-sgh-f300-tshoo-6-ce6ba1",
+      "title": "20070406163237843_SGH-F300-TSHOO-6",
+      "description": "",
+      "added": "2026-12-23T17:02:29Z",
+      "updated": "2026-12-23T17:02:29Z",
+      "release_id": 494930607,
+      "tag": "m-20070406163237843-sgh-f300-tshoo-6-ce6ba1",
+      "board": null,
+      "pdf": {
+        "name": "20070406163237843_SGH-F300-TSHOO-6.pdf",
+        "original_name": "20070406163237843_SGH-F300-TSHOO-6.pdf",
+        "size": 2777693,
+        "sha256": "e8bd3b51c26281325e7ac416edcd993e751cbea8f7091c000aa2385eff70afc9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-20070406163237843-sgh-f300-tshoo-6-ce6ba1/20070406163237843_SGH-F300-TSHOO-6.pdf",
+        "asset_id": 929287932
+      }
+    },
     {
       "id": "511163232-samsung-galaxy-a405f-schematic-a4a3dd",
       "title": "511163232-Samsung-Galaxy-A405F-Schematic-Diagram",
