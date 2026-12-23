@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:11:17Z",
+  "updated": "2026-12-23T17:11:30Z",
   "models": [
+    {
+      "id": "amazfit-watch-en-3af672",
+      "title": "Amazfit_Watch-EN",
+      "description": "",
+      "added": "2026-12-23T17:11:25Z",
+      "updated": "2026-12-23T17:11:25Z",
+      "release_id": 494942426,
+      "tag": "m-amazfit-watch-en-3af672",
+      "board": null,
+      "pdf": {
+        "name": "Amazfit_Watch-EN.pdf",
+        "original_name": "Amazfit_Watch-EN.pdf",
+        "size": 585532,
+        "sha256": "d8d1c7db62ea0455319f287a225aa1329ba3431c69a56f4fb8904dfba55a490a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-amazfit-watch-en-3af672/Amazfit_Watch-EN.pdf",
+        "asset_id": 929335003
+      }
+    },
     {
       "id": "amazfit-band-en-ccde66",
       "title": "Amazfit Band-EN",
