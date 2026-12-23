@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:10:48Z",
+  "updated": "2026-12-23T08:10:56Z",
   "models": [
+    {
+      "id": "asus-z97v-unlocked-782d3e",
+      "title": "asus-z97v-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:10:52Z",
+      "updated": "2026-12-23T08:10:52Z",
+      "release_id": 494226354,
+      "tag": "m-asus-z97v-unlocked-782d3e",
+      "board": null,
+      "pdf": {
+        "name": "asus-z97v-unlocked.pdf",
+        "original_name": "asus-z97v-unlocked.pdf",
+        "size": 871988,
+        "sha256": "32d838ee599bce46c8dd37716bcee46ac38e18db84837f23e836538e4627fcb3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z97v-unlocked-782d3e/asus-z97v-unlocked.pdf",
+        "asset_id": 926686111
+      }
+    },
     {
       "id": "asus-z96s-unlocked-20e70b",
       "title": "asus-z96s-unlocked",
