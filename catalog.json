@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:20:06Z",
+  "updated": "2026-12-23T13:20:18Z",
   "models": [
+    {
+      "id": "gigabyte-8tx-rev-1-0-699643",
+      "title": "GIGABYTE 8TX - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:20:14Z",
+      "updated": "2026-12-23T13:20:14Z",
+      "release_id": 494619673,
+      "tag": "m-gigabyte-8tx-rev-1-0-699643",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8TX_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8TX - REV 1.0.PDF",
+        "size": 1109227,
+        "sha256": "8e365706856243205fc4ee1112de1508037f11c5e8317b20884314cc5d7f0ef9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8tx-rev-1-0-699643/GIGABYTE_8TX_-_REV_1.0.pdf",
+        "asset_id": 928155588
+      }
+    },
     {
       "id": "gigabyte-8st800-rev-1-0-bfe1e5",
       "title": "GIGABYTE 8ST800 - REV 1.0",
