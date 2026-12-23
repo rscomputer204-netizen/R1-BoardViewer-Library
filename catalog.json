@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:23:10Z",
+  "updated": "2026-12-23T14:23:20Z",
   "models": [
+    {
+      "id": "compal-qla13-la-8502p-r10-lenovo-b545-edb601",
+      "title": "COMPAL QLA13 LA-8502P R10 (LENOVO B545)",
+      "description": "",
+      "added": "2026-12-23T14:23:17Z",
+      "updated": "2026-12-23T14:23:17Z",
+      "release_id": 494707632,
+      "tag": "m-compal-qla13-la-8502p-r10-lenovo-b545-edb601",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_QLA13_LA-8502P_R10_LENOVO_B545.pdf",
+        "original_name": "COMPAL QLA13 LA-8502P R10 (LENOVO B545).pdf",
+        "size": 1726007,
+        "sha256": "4d6672e3ca70ce1b318ea2ab4bf59befdd99a2b1c4b04b0251fb799416086a76",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-qla13-la-8502p-r10-lenovo-b545-edb601/COMPAL_QLA13_LA-8502P_R10_LENOVO_B545.pdf",
+        "asset_id": 928474258
+      }
+    },
     {
       "id": "compal-qala1-la-7762a-r1-0-a00-dell-e653-c59283",
       "title": "COMPAL QALA1 LA-7762A R1.0 A00 (DELL E6530)",
