@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:54:23Z",
+  "updated": "2026-12-23T10:54:32Z",
   "models": [
+    {
+      "id": "dell-inspiron-1440-wistron-alba-uma-0824-3d4634",
+      "title": "Dell Inspiron 1440 Wistron Alba UMA 08243 91.4BK01.001 Rev 1 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:54:28Z",
+      "updated": "2026-12-23T10:54:28Z",
+      "release_id": 494432172,
+      "tag": "m-dell-inspiron-1440-wistron-alba-uma-0824-3d4634",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1440_Wistron_Alba_UMA_08243_91.4BK01.001_Rev_1_Schematics.pdf",
+        "original_name": "Dell Inspiron 1440 Wistron Alba UMA 08243 91.4BK01.001 Rev 1 Schematics.pdf",
+        "size": 1198477,
+        "sha256": "04d9052966f3abeaf15dd7fce232710cd1f8b24dfc73b179e2e7e41bf6e763c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1440-wistron-alba-uma-0824-3d4634/Dell_Inspiron_1440_Wistron_Alba_UMA_08243_91.4BK01.001_Rev_1_Schematics.pdf",
+        "asset_id": 927460580
+      }
+    },
     {
       "id": "dell-inspiron-1440-alba-discrete-ati-092-ff5bfb",
       "title": "Dell Inspiron 1440 Alba Discrete ATI 09207 91.4BK01.001 Rev SA Schematics",
