@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:31:22Z",
+  "updated": "2026-12-23T18:31:35Z",
   "models": [
+    {
+      "id": "acer-emachines-e520-e720-kawe0-la-4431p-f1e3b8",
+      "title": "Acer eMachines E520 E720 KAWE0 LA-4431P",
+      "description": "",
+      "added": "2026-12-23T18:31:30Z",
+      "updated": "2026-12-23T18:31:30Z",
+      "release_id": 495045986,
+      "tag": "m-acer-emachines-e520-e720-kawe0-la-4431p-f1e3b8",
+      "board": {
+        "name": "Acer_eMachines_E520_E720_KAWE0_LA-4431P.bdv",
+        "original_name": "Acer eMachines E520 E720 KAWE0 LA-4431P.bdv",
+        "size": 605430,
+        "sha256": "c8e16d366120b6a0d8209f8e18700cafedd6d6eac9a6837f0d57a790cec86d82",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-emachines-e520-e720-kawe0-la-4431p-f1e3b8/Acer_eMachines_E520_E720_KAWE0_LA-4431P.bdv",
+        "asset_id": 929726965
+      },
+      "pdf": null
+    },
     {
       "id": "acer-e5-572g-e5-536w-la-b702p-rev1-0-e7e61e",
       "title": "Acer E5-572G E5-536W LA-B702P Rev1.0",
