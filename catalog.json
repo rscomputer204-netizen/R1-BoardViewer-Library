@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:57:52Z",
+  "updated": "2026-12-23T15:58:03Z",
   "models": [
+    {
+      "id": "quanta-bh2-rev-1a-touchpad-board-691562",
+      "title": "Quanta BH2 REV 1A - TOUCHPAD BOARD",
+      "description": "",
+      "added": "2026-12-23T15:57:59Z",
+      "updated": "2026-12-23T15:57:59Z",
+      "release_id": 494843805,
+      "tag": "m-quanta-bh2-rev-1a-touchpad-board-691562",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_BH2_REV_1A_-_TOUCHPAD_BOARD.pdf",
+        "original_name": "Quanta BH2 REV 1A - TOUCHPAD BOARD.pdf",
+        "size": 18791,
+        "sha256": "b8e403e4689eb9e117412636fa76e9ccf8dc8946ae3a9483472085b2c0431c77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-bh2-rev-1a-touchpad-board-691562/Quanta_BH2_REV_1A_-_TOUCHPAD_BOARD.pdf",
+        "asset_id": 928956667
+      }
+    },
     {
       "id": "quanta-bh2-rev-1a-toshiba-satellite-pro-1f086f",
       "title": "Quanta BH2 REV 1A - Toshiba Satellite Pro L100",
