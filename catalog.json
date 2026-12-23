@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:47:07Z",
+  "updated": "2026-12-23T09:47:17Z",
   "models": [
+    {
+      "id": "compal-la-9331p-rx00-schematics-cdfddf",
+      "title": "COMPAL LA-9331P RX00 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:47:12Z",
+      "updated": "2026-12-23T09:47:12Z",
+      "release_id": 494342898,
+      "tag": "m-compal-la-9331p-rx00-schematics-cdfddf",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-9331P_RX00_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-9331P RX00 SCHEMATICS.pdf",
+        "size": 1341998,
+        "sha256": "c72fb23764ba74d86dc00e675a4cbbba513873a1c438fbccaea574189323e1bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-9331p-rx00-schematics-cdfddf/COMPAL_LA-9331P_RX00_SCHEMATICS.pdf",
+        "asset_id": 927128716
+      }
+    },
     {
       "id": "compal-la-9262p-r1-0-schematics-ddb365",
       "title": "COMPAL LA-9262P R1.0 SCHEMATICS",
