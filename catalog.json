@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:38Z",
+  "updated": "2026-12-23T08:21:48Z",
   "models": [
+    {
+      "id": "t19r-075213",
+      "title": "T19R",
+      "description": "",
+      "added": "2026-12-23T08:21:44Z",
+      "updated": "2026-12-23T08:21:44Z",
+      "release_id": 494238555,
+      "tag": "m-t19r-075213",
+      "board": null,
+      "pdf": {
+        "name": "T19R.pdf",
+        "original_name": "T19R.pdf",
+        "size": 2620966,
+        "sha256": "eff3491129bb3ac5ffd778baf736e90f356071aaade63c75cd0adf8293382895",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t19r-075213/T19R.pdf",
+        "asset_id": 926735872
+      }
+    },
     {
       "id": "t13m-unlocked-1f27d1",
       "title": "t13m-unlocked",
