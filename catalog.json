@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:39:34Z",
+  "updated": "2026-12-23T14:39:45Z",
   "models": [
+    {
+      "id": "hp-compaq-540-6520s-6720s-schematics-inv-601906",
+      "title": "HP Compaq 540 – 6520s – 6720s schematics (Inventec DDD UMA)",
+      "description": "",
+      "added": "2026-12-23T14:39:40Z",
+      "updated": "2026-12-23T14:39:40Z",
+      "release_id": 494731374,
+      "tag": "m-hp-compaq-540-6520s-6720s-schematics-inv-601906",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_540_6520s_6720s_schematics_Inventec_DDD_UMA.pdf",
+        "original_name": "HP Compaq 540 – 6520s – 6720s schematics (Inventec DDD UMA).pdf",
+        "size": 1083567,
+        "sha256": "fb814d8c398862b2b1d3c3a43e608fd587359724c7523636d767f97d19c9d482",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-540-6520s-6720s-schematics-inv-601906/HP_Compaq_540_6520s_6720s_schematics_Inventec_DDD_UMA.pdf",
+        "asset_id": 928559176
+      }
+    },
     {
       "id": "hp-compaq-520-530-compal-la-3491p-schema-841e69",
       "title": "HP Compaq 520 530 Compal LA-3491P Schematics",
