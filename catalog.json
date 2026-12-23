@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:32:57Z",
+  "updated": "2026-12-23T17:33:09Z",
   "models": [
+    {
+      "id": "ce570-nm-a831-rev2-0-sovp-a4c798",
+      "title": "ce570 NM-A831 Rev2.0 sovp",
+      "description": "",
+      "added": "2026-12-23T17:33:05Z",
+      "updated": "2026-12-23T17:33:05Z",
+      "release_id": 494970641,
+      "tag": "m-ce570-nm-a831-rev2-0-sovp-a4c798",
+      "board": null,
+      "pdf": {
+        "name": "ce570_NM-A831_Rev2.0_sovp.pdf",
+        "original_name": "ce570 NM-A831 Rev2.0 sovp.pdf",
+        "size": 3496999,
+        "sha256": "b15b32b658ff6a5e53c52472e4e8102d493b58cdb86d6cd127a14f8bd7b4da0d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ce570-nm-a831-rev2-0-sovp-a4c798/ce570_NM-A831_Rev2.0_sovp.pdf",
+        "asset_id": 929443648
+      }
+    },
     {
       "id": "cat-s60-cat-s60-user-guide-e72d1b",
       "title": "Cat S60 - Cat S60 User Guide",
