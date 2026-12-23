@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:16:56Z",
+  "updated": "2026-12-23T13:17:06Z",
   "models": [
+    {
+      "id": "gigabyte-8i915pl-g-rev-2-0-d06c0f",
+      "title": "GIGABYTE 8I915PL-G - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T13:17:03Z",
+      "updated": "2026-12-23T13:17:03Z",
+      "release_id": 494615010,
+      "tag": "m-gigabyte-8i915pl-g-rev-2-0-d06c0f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915PL-G_-_REV_2.0.pdf",
+        "original_name": "GIGABYTE 8I915PL-G - REV 2.0.pdf",
+        "size": 1012869,
+        "sha256": "9261bf19fab76853ad0bae7bc6b72f64552adb4564dcfa8256089fabeef38a7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915pl-g-rev-2-0-d06c0f/GIGABYTE_8I915PL-G_-_REV_2.0.pdf",
+        "asset_id": 928140071
+      }
+    },
     {
       "id": "gigabyte-8i915pl-g-rev-1-0-ab4898",
       "title": "GIGABYTE 8I915PL-G - REV 1.0",
