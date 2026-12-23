@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:17:03Z",
+  "updated": "2026-12-23T12:17:15Z",
   "models": [
+    {
+      "id": "lag711pr10-1109-047e64",
+      "title": "LAG711PR10-1109",
+      "description": "",
+      "added": "2026-12-23T12:17:11Z",
+      "updated": "2026-12-23T12:17:11Z",
+      "release_id": 494534580,
+      "tag": "m-lag711pr10-1109-047e64",
+      "board": {
+        "name": "LAG711PR10-1109.cad",
+        "original_name": "LAG711PR10-1109.cad",
+        "size": 2298934,
+        "sha256": "0e80343d41d99322f4986add2d29334db145ec89f406f874c747349382f6b2c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lag711pr10-1109-047e64/LAG711PR10-1109.cad",
+        "asset_id": 927855598
+      },
+      "pdf": null
+    },
     {
       "id": "la-f391p-top-343b40",
       "title": "LA-F391P TOP",
