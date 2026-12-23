@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:38:45Z",
+  "updated": "2026-12-23T17:38:58Z",
   "models": [
+    {
+      "id": "e400-schematics-rev10-bc90a2",
+      "title": "E400 Schematics rev10",
+      "description": "",
+      "added": "2026-12-23T17:38:53Z",
+      "updated": "2026-12-23T17:38:53Z",
+      "release_id": 494978234,
+      "tag": "m-e400-schematics-rev10-bc90a2",
+      "board": null,
+      "pdf": {
+        "name": "E400_Schematics_rev10.pdf",
+        "original_name": "E400 Schematics rev10.pdf",
+        "size": 193276,
+        "sha256": "04e7a7b04831c663d1ed30a1c1b8be92100223fb7f74eda2e1da2337e7052375",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e400-schematics-rev10-bc90a2/E400_Schematics_rev10.pdf",
+        "asset_id": 929470785
+      }
+    },
     {
       "id": "e340-schematics-rev-1-1-a87efc",
       "title": "E340_Schematics_REV 1_1",
