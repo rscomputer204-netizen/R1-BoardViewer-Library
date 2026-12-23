@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:42:19Z",
+  "updated": "2026-12-23T13:42:32Z",
   "models": [
+    {
+      "id": "gigabyte-ga-970a-ds3-rev-1-0-pdf-boardvi-48d4f9",
+      "title": "GIGABYTE GA-970A-DS3 REV 1.0 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:42:26Z",
+      "updated": "2026-12-23T13:42:26Z",
+      "release_id": 494650472,
+      "tag": "m-gigabyte-ga-970a-ds3-rev-1-0-pdf-boardvi-48d4f9",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-970A-DS3_REV_1.0_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-970A-DS3 REV 1.0 (PDF BOARDVIEW).pdf",
+        "size": 1264093,
+        "sha256": "8430cc97789b083e6bd7c809a51e68490a6067cca812382dae888e0d7897e682",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-970a-ds3-rev-1-0-pdf-boardvi-48d4f9/GIGABYTE_GA-970A-DS3_REV_1.0_PDF_BOARDVIEW.pdf",
+        "asset_id": 928267741
+      }
+    },
     {
       "id": "gigabyte-ga-965qm-ds2-r-2-0-b14bcf",
       "title": "GIGABYTE GA-965QM-DS2 R.2.0",
