@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:33:44Z",
+  "updated": "2026-12-23T14:33:55Z",
   "models": [
+    {
+      "id": "hp-15-j-15cru-6050a2548201-mb-a02-mv-201-5d7977",
+      "title": "HP 15-J 15CRU 6050A2548201-MB-A02 MV 2013-02-21",
+      "description": "",
+      "added": "2026-12-23T14:33:50Z",
+      "updated": "2026-12-23T14:33:50Z",
+      "release_id": 494722726,
+      "tag": "m-hp-15-j-15cru-6050a2548201-mb-a02-mv-201-5d7977",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-J_15CRU_6050A2548201-MB-A02_MV_2013-02-21.pdf",
+        "original_name": "HP 15-J 15CRU 6050A2548201-MB-A02 MV 2013-02-21.pdf",
+        "size": 1139045,
+        "sha256": "cacaf0f6b032aa0be1469c113277390115a80840768ece2d0d10263f5a247557",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-j-15cru-6050a2548201-mb-a02-mv-201-5d7977/HP_15-J_15CRU_6050A2548201-MB-A02_MV_2013-02-21.pdf",
+        "asset_id": 928529094
+      }
+    },
     {
       "id": "hp-15-j-15cru-6050a2548201-mb-a02-mv-201-66df7d",
       "title": "HP 15-J 15CRU 6050A2548201-MB-A02 MV 2013-01-18",
