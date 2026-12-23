@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:46:37Z",
+  "updated": "2026-12-23T19:46:49Z",
   "models": [
+    {
+      "id": "dell-inspiron-1464-1564-1764-um3b-boardv-13b988",
+      "title": "Dell Inspiron 1464 1564 1764 UM3B boardview",
+      "description": "",
+      "added": "2026-12-23T19:46:44Z",
+      "updated": "2026-12-23T19:46:44Z",
+      "release_id": 495140456,
+      "tag": "m-dell-inspiron-1464-1564-1764-um3b-boardv-13b988",
+      "board": {
+        "name": "Dell_Inspiron_1464_1564_1764_UM3B_boardview.brd",
+        "original_name": "Dell Inspiron 1464 1564 1764 UM3B boardview.brd",
+        "size": 412955,
+        "sha256": "33d082a31524a538cd9c01242cb4822f0433b4a4dbda6bf33d18c1d529616261",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1464-1564-1764-um3b-boardv-13b988/Dell_Inspiron_1464_1564_1764_UM3B_boardview.brd",
+        "asset_id": 930085465
+      },
+      "pdf": null
+    },
     {
       "id": "dell-inspiron-1440-09207-sa-boardview-803c3d",
       "title": "Dell Inspiron 1440 09207-SA boardview",
