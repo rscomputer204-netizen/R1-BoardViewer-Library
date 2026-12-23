@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:02:23Z",
+  "updated": "2026-12-23T08:02:31Z",
   "models": [
+    {
+      "id": "asus-900pv-unlocked-d1c9b9",
+      "title": "asus_900pv-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:02:27Z",
+      "updated": "2026-12-23T08:02:27Z",
+      "release_id": 494217364,
+      "tag": "m-asus-900pv-unlocked-d1c9b9",
+      "board": null,
+      "pdf": {
+        "name": "asus_900pv-unlocked.pdf",
+        "original_name": "asus_900pv-unlocked.pdf",
+        "size": 755603,
+        "sha256": "14ffbb6cf9f1862dd2ae52d64c89361a37a5c9ebb2fb84b2e0f241f9fcc131b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-900pv-unlocked-d1c9b9/asus_900pv-unlocked.pdf",
+        "asset_id": 926649063
+      }
+    },
     {
       "id": "asus-zenpad-z10-zt500kl-asus-zenpad-z10-7956d1",
       "title": "Asus ZenPad Z10 ZT500KL - Asus ZenPad Z10 User Guide",
