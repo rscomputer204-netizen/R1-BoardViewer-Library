@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:09Z",
+  "updated": "2026-12-23T14:42:18Z",
   "models": [
+    {
+      "id": "hp-compaq-6530s-6531s-6730s-6820s-6830s-5a422a",
+      "title": "HP Compaq 6530s 6531s 6730S 6820s 6830s S-SERIES Discrete Rev A03 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:42:14Z",
+      "updated": "2026-12-23T14:42:14Z",
+      "release_id": 494735372,
+      "tag": "m-hp-compaq-6530s-6531s-6730s-6820s-6830s-5a422a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6530s_6531s_6730S_6820s_6830s_S-SERIES_Discrete_Rev_A03_Schematics.pdf",
+        "original_name": "HP Compaq 6530s 6531s 6730S 6820s 6830s S-SERIES Discrete Rev A03 Schematics.pdf",
+        "size": 900758,
+        "sha256": "1c28ef5f1ca510e1f58c97827bfbf4e4eab0c6acbecfa1ae1da7a65aa913cd59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6530s-6531s-6730s-6820s-6830s-5a422a/HP_Compaq_6530s_6531s_6730S_6820s_6830s_S-SERIES_Discrete_Rev_A03_Schematics.pdf",
+        "asset_id": 928571914
+      }
+    },
     {
       "id": "hp-compaq-6530b-6730b-inventec-6050a2219-f90b4d",
       "title": "HP Compaq 6530B 6730B Inventec 6050A2219901-MB-A03 Rev AX1 Schematics",
