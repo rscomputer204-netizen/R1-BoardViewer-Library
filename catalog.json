@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:08:54Z",
+  "updated": "2026-12-23T11:09:09Z",
   "models": [
+    {
+      "id": "dell-la-l242p-rev-1-0-a00-386487",
+      "title": "DELL LA-L242P REV 1.0(A00)",
+      "description": "",
+      "added": "2026-12-23T11:09:01Z",
+      "updated": "2026-12-23T11:09:01Z",
+      "release_id": 494450722,
+      "tag": "m-dell-la-l242p-rev-1-0-a00-386487",
+      "board": null,
+      "pdf": {
+        "name": "DELL_LA-L242P_REV_1.0_A00.pdf",
+        "original_name": "DELL LA-L242P REV 1.0(A00).pdf",
+        "size": 4848153,
+        "sha256": "f3fa73c9d1251b1d02d9365f89ff54dab58572fc24302f7278c549b8c0dd15c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-la-l242p-rev-1-0-a00-386487/DELL_LA-L242P_REV_1.0_A00.pdf",
+        "asset_id": 927533514
+      }
+    },
     {
       "id": "dell-la-j522p-rev1-0-schematic-23c0fe",
       "title": "Dell LA-J522P REV1.0 Schematic",
