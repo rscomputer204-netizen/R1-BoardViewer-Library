@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:17:52Z",
+  "updated": "2026-12-23T16:18:05Z",
   "models": [
+    {
+      "id": "quanta-x63-da0x63mb6h1-rev-1a-hp-probook-3ca56a",
+      "title": "QUANTA X63 DA0X63MB6H1 REV 1A (HP PROBOOK 450 G3)",
+      "description": "",
+      "added": "2026-12-23T16:18:00Z",
+      "updated": "2026-12-23T16:18:00Z",
+      "release_id": 494871167,
+      "tag": "m-quanta-x63-da0x63mb6h1-rev-1a-hp-probook-3ca56a",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_X63_DA0X63MB6H1_REV_1A_HP_PROBOOK_450_G3.pdf",
+        "original_name": "QUANTA X63 DA0X63MB6H1 REV 1A (HP PROBOOK 450 G3).pdf",
+        "size": 1877169,
+        "sha256": "88d8e368c32e498fb25acc889bfccdeae98f64c0b38cf649bf0faa248dd2b2d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x63-da0x63mb6h1-rev-1a-hp-probook-3ca56a/QUANTA_X63_DA0X63MB6H1_REV_1A_HP_PROBOOK_450_G3.pdf",
+        "asset_id": 929060776
+      }
+    },
     {
       "id": "quanta-x63-boardview-1d963d",
       "title": "Quanta X63 boardview",
