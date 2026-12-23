@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:14Z",
+  "updated": "2026-12-23T07:34:22Z",
   "models": [
+    {
+      "id": "asus-k72jk-rev2-0-shematic-diagram-0c0dd3",
+      "title": "ASUS K72JK Rev2.0 Shematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:34:19Z",
+      "updated": "2026-12-23T07:34:19Z",
+      "release_id": 494188791,
+      "tag": "m-asus-k72jk-rev2-0-shematic-diagram-0c0dd3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K72JK_Rev2.0_Shematic_Diagram.pdf",
+        "original_name": "ASUS K72JK Rev2.0 Shematic Diagram.pdf",
+        "size": 1700587,
+        "sha256": "7a8f206980603fabfd051d1f3a33b74580ac01e658aae2b3b338500cb9dd8bf7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k72jk-rev2-0-shematic-diagram-0c0dd3/ASUS_K72JK_Rev2.0_Shematic_Diagram.pdf",
+        "asset_id": 926530132
+      }
+    },
     {
       "id": "asus-k70ij-rev2-0-schematic-diagram-320023",
       "title": "ASUS K70IJ Rev2.0 Schematic Diagram",
