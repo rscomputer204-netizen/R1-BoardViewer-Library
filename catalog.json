@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:28:50Z",
+  "updated": "2026-12-23T10:29:01Z",
   "models": [
+    {
+      "id": "203076-1-0118wzs0829-ec59b5",
+      "title": "203076-1.0118WZS0829",
+      "description": "",
+      "added": "2026-12-23T10:28:56Z",
+      "updated": "2026-12-23T10:28:56Z",
+      "release_id": 494399083,
+      "tag": "m-203076-1-0118wzs0829-ec59b5",
+      "board": null,
+      "pdf": {
+        "name": "203076-1.0118WZS0829.pdf",
+        "original_name": "203076-1.0118WZS0829.pdf",
+        "size": 1972791,
+        "sha256": "be08fcf341619ae015eadc86dbd9249a1f7339124ecdea800dba8c008dae6c71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-203076-1-0118wzs0829-ec59b5/203076-1.0118WZS0829.pdf",
+        "asset_id": 927332741
+      }
+    },
     {
       "id": "203076-1-boardview-5c4727",
       "title": "203076-1 boardview",
