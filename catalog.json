@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:42Z",
+  "updated": "2026-12-23T12:13:53Z",
   "models": [
+    {
+      "id": "dell-xps-15-9550-aam00-la-c361p-2014-05-ae56b5",
+      "title": "Dell XPS 15 9550 AAM00 LA-C361P 2014-05-22",
+      "description": "",
+      "added": "2026-12-23T12:13:49Z",
+      "updated": "2026-12-23T12:13:49Z",
+      "release_id": 494530511,
+      "tag": "m-dell-xps-15-9550-aam00-la-c361p-2014-05-ae56b5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_15_9550_AAM00_LA-C361P_2014-05-22.pdf",
+        "original_name": "Dell XPS 15 9550 AAM00 LA-C361P 2014-05-22.pdf",
+        "size": 1433871,
+        "sha256": "e81cfaee478b912b953c3feebb1c3ebed455cf21cdb77c222a2f8f0967dd2e41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15-9550-aam00-la-c361p-2014-05-ae56b5/Dell_XPS_15_9550_AAM00_LA-C361P_2014-05-22.pdf",
+        "asset_id": 927840141
+      }
+    },
     {
       "id": "dell-vostro-5460-quanta-jw8-mb-c-boardvi-e6f598",
       "title": "Dell Vostro 5460 Quanta JW8-MB-C boardview",
