@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:35:37Z",
+  "updated": "2026-12-23T11:35:50Z",
   "models": [
+    {
+      "id": "dell-studio-1735-quanta-gm3-b-rev-3a-sch-8971d6",
+      "title": "Dell Studio 1735 Quanta GM3(B) Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:35:45Z",
+      "updated": "2026-12-23T11:35:45Z",
+      "release_id": 494483585,
+      "tag": "m-dell-studio-1735-quanta-gm3-b-rev-3a-sch-8971d6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1735_Quanta_GM3_B_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Studio 1735 Quanta GM3(B) Rev 3A Schematics.pdf",
+        "size": 1455073,
+        "sha256": "5f5a4590020ff426bc490e7c36fa3c46cb908b8278ffaa70b95a53163b20ab3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1735-quanta-gm3-b-rev-3a-sch-8971d6/Dell_Studio_1735_Quanta_GM3_B_Rev_3A_Schematics.pdf",
+        "asset_id": 927657218
+      }
+    },
     {
       "id": "dell-studio-1735-quanta-gm3-b-rev-2a-sch-72eef0",
       "title": "Dell Studio 1735 Quanta GM3(B) Rev 2A Schematics",
