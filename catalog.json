@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:07Z",
+  "updated": "2026-12-23T07:37:15Z",
   "models": [
+    {
+      "id": "asus-m90v-rev2-0g-schematic-diagram-c3604f",
+      "title": "ASUS M90V Rev2.0G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:37:11Z",
+      "updated": "2026-12-23T07:37:11Z",
+      "release_id": 494191576,
+      "tag": "m-asus-m90v-rev2-0g-schematic-diagram-c3604f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M90V_Rev2.0G_Schematic_Diagram.pdf",
+        "original_name": "ASUS M90V Rev2.0G Schematic Diagram.pdf",
+        "size": 1055387,
+        "sha256": "fa395e3075b0cdd69458c9eb6f19dcffa7945b11c32518e5e837b2612a335a4f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m90v-rev2-0g-schematic-diagram-c3604f/ASUS_M90V_Rev2.0G_Schematic_Diagram.pdf",
+        "asset_id": 926543858
+      }
+    },
     {
       "id": "asus-m60j-rev2-0-schematic-diagram-1fad2a",
       "title": "ASUS M60J Rev2.0 Schematic Diagram",
