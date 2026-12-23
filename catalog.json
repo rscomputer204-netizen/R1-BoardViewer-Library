@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:32:19Z",
+  "updated": "2026-12-23T18:32:31Z",
   "models": [
+    {
+      "id": "acer-extensa-5235-5635-5635z-quanta-zr6-b04d2d",
+      "title": "ACER EXTENSA 5235 5635 5635Z QUANTA ZR6 ZR6E MB-B",
+      "description": "",
+      "added": "2026-12-23T18:32:27Z",
+      "updated": "2026-12-23T18:32:27Z",
+      "release_id": 495047230,
+      "tag": "m-acer-extensa-5235-5635-5635z-quanta-zr6-b04d2d",
+      "board": {
+        "name": "ACER_EXTENSA_5235_5635_5635Z_QUANTA_ZR6_ZR6E_MB-B.brd",
+        "original_name": "ACER EXTENSA 5235 5635 5635Z QUANTA ZR6 ZR6E MB-B.brd",
+        "size": 298618,
+        "sha256": "266b1728ff59462d4b73ce590489b0c54111e228eafe97fb651e653749f2caee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-extensa-5235-5635-5635z-quanta-zr6-b04d2d/ACER_EXTENSA_5235_5635_5635Z_QUANTA_ZR6_ZR6E_MB-B.brd",
+        "asset_id": 929731473
+      },
+      "pdf": null
+    },
     {
       "id": "acer-es1-532g-compal-b5v1l-la-d921p-boar-55c652",
       "title": "Acer ES1-532G Compal B5V1L LA-D921P BoardView",
