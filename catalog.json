@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:58:23Z",
+  "updated": "2026-12-23T14:58:37Z",
   "models": [
+    {
+      "id": "hp-elitebook-840-zbook-14-6050a2559101-m-2d9c80",
+      "title": "HP EliteBook 840 - ZBOOK 14 6050A2559101-MB-AX1 COMET DIS SI1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:58:31Z",
+      "updated": "2026-12-23T14:58:31Z",
+      "release_id": 494758745,
+      "tag": "m-hp-elitebook-840-zbook-14-6050a2559101-m-2d9c80",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_840_-_ZBOOK_14_6050A2559101-MB-AX1_COMET_DIS_SI1_Schematics.pdf",
+        "original_name": "HP EliteBook 840 - ZBOOK 14 6050A2559101-MB-AX1 COMET DIS SI1 Schematics.pdf",
+        "size": 1441383,
+        "sha256": "d52054489c8f1165fb5c0d5340f5954faf5fbaf780184ab78485c1e33eb3096a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-840-zbook-14-6050a2559101-m-2d9c80/HP_EliteBook_840_-_ZBOOK_14_6050A2559101-MB-AX1_COMET_DIS_SI1_Schematics.pdf",
+        "asset_id": 928650235
+      }
+    },
     {
       "id": "hp-elitebook-820-g2-snickers-6050a263570-99ce6e",
       "title": "HP ELITEBOOK 820 G2 SNICKERS-6050A2635701-MB-A02 Schematic",
