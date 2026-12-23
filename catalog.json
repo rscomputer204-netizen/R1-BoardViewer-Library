@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:35Z",
+  "updated": "2026-12-23T07:58:44Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-5-2-ze520kl-asus-zenfone-db9857",
+      "title": "Asus ZenFone 3 5.2 ZE520KL - Asus ZenFone 3 5.2 ZE520KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:58:40Z",
+      "updated": "2026-12-23T07:58:40Z",
+      "release_id": 494213296,
+      "tag": "m-asus-zenfone-3-5-2-ze520kl-asus-zenfone-db9857",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_5.2_ZE520KL_-_Asus_ZenFone_3_5.2_ZE520KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 5.2 ZE520KL - Asus ZenFone 3 5.2 ZE520KL User Guide.pdf",
+        "size": 4161028,
+        "sha256": "024a906c9ae549e61769381528c0e3334c9fede007de6de03dfef85236867d6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-5-2-ze520kl-asus-zenfone-db9857/Asus_ZenFone_3_5.2_ZE520KL_-_Asus_ZenFone_3_5.2_ZE520KL_User_Guide.pdf",
+        "asset_id": 926633235
+      }
+    },
     {
       "id": "asus-z99m-sc-a8t-m-r2-1-975d5f",
       "title": "ASUS Z99M SC A8T-M R2.1",
