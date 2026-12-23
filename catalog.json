@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:36:07Z",
+  "updated": "2026-12-23T11:36:21Z",
   "models": [
+    {
+      "id": "dell-studio-1745-compal-la-5151p-kat00-d-7cd594",
+      "title": "Dell Studio 1745 Compal LA-5151P KAT00 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:36:15Z",
+      "updated": "2026-12-23T11:36:15Z",
+      "release_id": 494484128,
+      "tag": "m-dell-studio-1745-compal-la-5151p-kat00-d-7cd594",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1745_Compal_LA-5151P_KAT00_Discrete_Schematics.pdf",
+        "original_name": "Dell Studio 1745 Compal LA-5151P KAT00 Discrete Schematics.pdf",
+        "size": 1470478,
+        "sha256": "976e5e057aeadef5f9a0544cb72f4fc5e9187089aac912c46a290989fca7d758",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1745-compal-la-5151p-kat00-d-7cd594/Dell_Studio_1745_Compal_LA-5151P_KAT00_Discrete_Schematics.pdf",
+        "asset_id": 927659669
+      }
+    },
     {
       "id": "dell-studio-1737-quanta-gm5-b-rev-b2a-sc-1b2e9d",
       "title": "Dell Studio 1737 Quanta GM5(B) REV B2A Schematic",
