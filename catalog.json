@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:41:54Z",
+  "updated": "2026-12-23T18:42:08Z",
   "models": [
+    {
+      "id": "wistron-woody-kbl-16924-2-boardview-file-29b6a3",
+      "title": "WISTRON WOODY KBL 16924-2 Boardview File",
+      "description": "",
+      "added": "2026-12-23T18:42:03Z",
+      "updated": "2026-12-23T18:42:03Z",
+      "release_id": 495058678,
+      "tag": "m-wistron-woody-kbl-16924-2-boardview-file-29b6a3",
+      "board": {
+        "name": "WISTRON_WOODY_KBL_16924-2_Boardview_File.brd",
+        "original_name": "WISTRON WOODY  KBL 16924-2 Boardview File.brd",
+        "size": 229203,
+        "sha256": "968fb9f42a2fd87f4662a85f0eb16a061a20c731365305ca881401e5ae68adbf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-woody-kbl-16924-2-boardview-file-29b6a3/WISTRON_WOODY_KBL_16924-2_Boardview_File.brd",
+        "asset_id": 929776115
+      },
+      "pdf": null
+    },
     {
       "id": "utf-8-compal-la3481p-965g-kb926-3d10d5",
       "title": "utf-8__Compal_LA3481P_965G_KB926",
