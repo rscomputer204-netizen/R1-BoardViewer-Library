@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:32Z",
+  "updated": "2026-12-23T08:26:41Z",
   "models": [
+    {
+      "id": "z84fm-9e74fd",
+      "title": "Z84FM",
+      "description": "",
+      "added": "2026-12-23T08:26:36Z",
+      "updated": "2026-12-23T08:26:36Z",
+      "release_id": 494244518,
+      "tag": "m-z84fm-9e74fd",
+      "board": null,
+      "pdf": {
+        "name": "Z84FM.pdf",
+        "original_name": "Z84FM.pdf",
+        "size": 921533,
+        "sha256": "afba6dd99cd38d2c3095e88b96f17fafde8a8dd6798b3159602b473e2ce29785",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z84fm-9e74fd/Z84FM.pdf",
+        "asset_id": 926758462
+      }
+    },
     {
       "id": "z84f-200dda",
       "title": "Z84F",
