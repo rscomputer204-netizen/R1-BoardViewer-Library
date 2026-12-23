@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:17:45Z",
+  "updated": "2026-12-23T17:17:57Z",
   "models": [
+    {
+      "id": "aw849a-mb-device-number-diagram-v2-02-14-20d58f",
+      "title": "AW849A_MB_Device number diagram_V2.02_140227",
+      "description": "",
+      "added": "2026-12-23T17:17:53Z",
+      "updated": "2026-12-23T17:17:53Z",
+      "release_id": 494950886,
+      "tag": "m-aw849a-mb-device-number-diagram-v2-02-14-20d58f",
+      "board": null,
+      "pdf": {
+        "name": "AW849A_MB_Device_number_diagram_V2.02_140227.pdf",
+        "original_name": "AW849A_MB_Device number diagram_V2.02_140227.pdf",
+        "size": 306508,
+        "sha256": "1d8d1a082e2957129b6c2fe32d69aa41ab7c8900603259db39c5c5e1b72e38eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aw849a-mb-device-number-diagram-v2-02-14-20d58f/AW849A_MB_Device_number_diagram_V2.02_140227.pdf",
+        "asset_id": 929367432
+      }
+    },
     {
       "id": "avidtm-4g-eng-c49d7e",
       "title": "AvidTM_4G_Eng",
