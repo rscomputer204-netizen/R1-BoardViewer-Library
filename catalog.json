@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T21:19:05Z",
+  "updated": "2026-12-23T06:51:00Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-k19-bak-3518e2",
+      "title": "scheme-apple-macbook-k19.bak",
+      "description": "",
+      "added": "2026-12-23T06:50:54Z",
+      "updated": "2026-12-23T06:50:54Z",
+      "release_id": 494141704,
+      "tag": "m-scheme-apple-macbook-k19-bak-3518e2",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-k19.bak.pdf",
+        "original_name": "scheme-apple-macbook-k19.bak.pdf",
+        "size": 2012715,
+        "sha256": "f92a71e027cce56ee79f24411e4bff42e29a58f756228947cdfff5f0ffeedccf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-k19-bak-3518e2/scheme-apple-macbook-k19.bak.pdf",
+        "asset_id": 926339438
+      }
+    },
     {
       "id": "scheme-apple-macbook-img5-20inch-ad3b6f",
       "title": "scheme-apple-macbook-img5_20inch",
