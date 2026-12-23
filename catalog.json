@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:15:42Z",
+  "updated": "2026-12-23T10:15:55Z",
   "models": [
+    {
+      "id": "lenovo-yoga-710-compal-la-d471p-rev2-0-888997",
+      "title": "Lenovo Yoga 710 Compal LA-D471P Rev2.0",
+      "description": "",
+      "added": "2026-12-23T10:15:49Z",
+      "updated": "2026-12-23T10:15:49Z",
+      "release_id": 494381388,
+      "tag": "m-lenovo-yoga-710-compal-la-d471p-rev2-0-888997",
+      "board": null,
+      "pdf": {
+        "name": "Lenovo_Yoga_710_Compal_LA-D471P_Rev2.0.pdf",
+        "original_name": "Lenovo Yoga 710 Compal LA-D471P Rev2.0.pdf",
+        "size": 2880630,
+        "sha256": "c53adc662f1521690b6a3ac857346407e2d809cf44bc74c9df2127aed273faaa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lenovo-yoga-710-compal-la-d471p-rev2-0-888997/Lenovo_Yoga_710_Compal_LA-D471P_Rev2.0.pdf",
+        "asset_id": 927269366
+      }
+    },
     {
       "id": "lenovo-ideapad-320-15iap-compal-dg424-dg-b8aa70",
       "title": "Lenovo IdeaPad 320-15iap Compal DG424_DG524 NM-B301 Rev1.0",
