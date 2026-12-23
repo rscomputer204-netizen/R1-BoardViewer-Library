@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:48:49Z",
+  "updated": "2026-12-23T13:49:00Z",
   "models": [
+    {
+      "id": "gigabyte-ga-eg31m-s2-53fcc5",
+      "title": "GIGABYTE GA-EG31M S2",
+      "description": "",
+      "added": "2026-12-23T13:48:56Z",
+      "updated": "2026-12-23T13:48:56Z",
+      "release_id": 494659446,
+      "tag": "m-gigabyte-ga-eg31m-s2-53fcc5",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-EG31M_S2.pdf",
+        "original_name": "GIGABYTE GA-EG31M S2.pdf",
+        "size": 1610423,
+        "sha256": "66dcbca2b49454f4e3010cfa43bef85b084ab666efa15e75e8ae06e71c925a85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-eg31m-s2-53fcc5/GIGABYTE_GA-EG31M_S2.pdf",
+        "asset_id": 928300078
+      }
+    },
     {
       "id": "gigabyte-ga-d1usa22-r1-1-046a11",
       "title": "GIGABYTE GA-D1USA22 R1.1",
