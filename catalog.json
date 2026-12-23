@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:01:15Z",
+  "updated": "2026-12-23T08:01:26Z",
   "models": [
+    {
+      "id": "asus-zenfone-live-asus-zenfone-live-user-39bb7c",
+      "title": "Asus ZenFone Live - Asus ZenFone Live User Guide",
+      "description": "",
+      "added": "2026-12-23T08:01:21Z",
+      "updated": "2026-12-23T08:01:21Z",
+      "release_id": 494216254,
+      "tag": "m-asus-zenfone-live-asus-zenfone-live-user-39bb7c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_Live_-_Asus_ZenFone_Live_User_Guide.pdf",
+        "original_name": "Asus ZenFone Live - Asus ZenFone Live User Guide.pdf",
+        "size": 1437986,
+        "sha256": "ae01bf83b9987c0e75b27ec5e1a2e5f1076603e1472101091b7e06dbce0ec69f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-live-asus-zenfone-live-user-39bb7c/Asus_ZenFone_Live_-_Asus_ZenFone_Live_User_Guide.pdf",
+        "asset_id": 926644436
+      }
+    },
     {
       "id": "asus-zenfone-go-zb500kl-asus-zenfone-go-26d1b1",
       "title": "Asus ZenFone Go ZB500KL - Asus ZenFone Go ZB500KL User Guide",
