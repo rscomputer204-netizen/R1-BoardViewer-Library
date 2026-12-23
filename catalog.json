@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:12Z",
+  "updated": "2026-12-23T07:51:21Z",
   "models": [
+    {
+      "id": "asus-x51l-rev2-0m-schematic-diagram-3038a8",
+      "title": "ASUS X51L Rev2.0M Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:51:17Z",
+      "updated": "2026-12-23T07:51:17Z",
+      "release_id": 494205992,
+      "tag": "m-asus-x51l-rev2-0m-schematic-diagram-3038a8",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X51L_Rev2.0M_Schematic_Diagram.pdf",
+        "original_name": "ASUS X51L Rev2.0M Schematic Diagram.pdf",
+        "size": 1795772,
+        "sha256": "d01b24c36b038ef7c47822f82957da9b2c2cd5747b8326f29df093a8e5c56fbe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x51l-rev2-0m-schematic-diagram-3038a8/ASUS_X51L_Rev2.0M_Schematic_Diagram.pdf",
+        "asset_id": 926604245
+      }
+    },
     {
       "id": "asus-x51h-rev2-2-schematic-diagram-281f5d",
       "title": "ASUS X51H Rev2.2 Schematic Diagram",
