@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:59:07Z",
+  "updated": "2026-12-23T17:59:21Z",
   "models": [
+    {
+      "id": "g800-sm-ff6316",
+      "title": "G800_sm",
+      "description": "",
+      "added": "2026-12-23T17:59:15Z",
+      "updated": "2026-12-23T17:59:15Z",
+      "release_id": 495003642,
+      "tag": "m-g800-sm-ff6316",
+      "board": null,
+      "pdf": {
+        "name": "G800_sm.pdf",
+        "original_name": "G800_sm.pdf",
+        "size": 6583277,
+        "sha256": "9635bfff9910d1ccab5720f985f5e8f451882565dcba9bdeba7f4c8e5970341e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g800-sm-ff6316/G800_sm.pdf",
+        "asset_id": 929571040
+      }
+    },
     {
       "id": "g600l-service-schematics-rev0-1-efrcom-be9682",
       "title": "G600L Service Schematics rev0.1_efrcom",
