@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:52Z",
+  "updated": "2026-12-23T07:43:00Z",
   "models": [
+    {
+      "id": "asus-q503ua-repair-guide-e9e6fe",
+      "title": "Asus Q503UA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:42:57Z",
+      "updated": "2026-12-23T07:42:57Z",
+      "release_id": 494197450,
+      "tag": "m-asus-q503ua-repair-guide-e9e6fe",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Q503UA_Repair_Guide.pdf",
+        "original_name": "Asus Q503UA Repair Guide.pdf",
+        "size": 1030089,
+        "sha256": "a1f045ad65bee40ddc63de71dbd8e2062a82869c65f0acc3047bc181d0ba4152",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-q503ua-repair-guide-e9e6fe/Asus_Q503UA_Repair_Guide.pdf",
+        "asset_id": 926568094
+      }
+    },
     {
       "id": "asus-ptgd2-la-rev-1-03-4d9eed",
       "title": "ASUS PTGD2-LA REV 1.03",
