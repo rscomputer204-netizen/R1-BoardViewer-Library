@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:18:25Z",
+  "updated": "2026-12-23T12:18:37Z",
   "models": [
+    {
+      "id": "vegas-turis-skl-kbl-15341-1-91n85-bdv-10e493",
+      "title": "VEGAS TURIS SKL-KBL 15341-1 91N85 BDV",
+      "description": "",
+      "added": "2026-12-23T12:18:32Z",
+      "updated": "2026-12-23T12:18:32Z",
+      "release_id": 494536359,
+      "tag": "m-vegas-turis-skl-kbl-15341-1-91n85-bdv-10e493",
+      "board": {
+        "name": "VEGAS_TURIS_SKL-KBL_15341-1_91N85_BDV.cad",
+        "original_name": "VEGAS TURIS SKL-KBL 15341-1 91N85 BDV.cad",
+        "size": 2418397,
+        "sha256": "c7ef45541d1cf537adbf9106f58aab5773056515166bf60f2c8a4a07ff560eab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vegas-turis-skl-kbl-15341-1-91n85-bdv-10e493/VEGAS_TURIS_SKL-KBL_15341-1_91N85_BDV.cad",
+        "asset_id": 927862003
+      },
+      "pdf": null
+    },
     {
       "id": "roundrock-mlk-15203-1-jm7hc-rev-a00-bdv-9279a3",
       "title": "ROUNDROCK MLK (15203-1 JM7HC) (REV A00) (BDV)",
