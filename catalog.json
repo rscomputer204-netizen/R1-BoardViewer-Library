@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:03Z",
+  "updated": "2026-12-23T07:17:13Z",
   "models": [
+    {
+      "id": "asus-c90s-rev2-03-schematic-14eae0",
+      "title": "ASUS C90S Rev2.03 schematic",
+      "description": "",
+      "added": "2026-12-23T07:17:08Z",
+      "updated": "2026-12-23T07:17:08Z",
+      "release_id": 494170915,
+      "tag": "m-asus-c90s-rev2-03-schematic-14eae0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_C90S_Rev2.03_schematic.pdf",
+        "original_name": "ASUS C90S Rev2.03 schematic.pdf",
+        "size": 3245617,
+        "sha256": "0570ff59e8a71fa4376ee9176f733fe4820146810241ca380ea2d22c427c6275",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-c90s-rev2-03-schematic-14eae0/ASUS_C90S_Rev2.03_schematic.pdf",
+        "asset_id": 926453332
+      }
+    },
     {
       "id": "asus-c90p-troubleshooting-guide-800d8d",
       "title": "ASUS C90P Troubleshooting Guide",
