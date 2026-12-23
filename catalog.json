@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:32:58Z",
+  "updated": "2026-12-23T13:33:08Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ip775-g-rev-1-01-e8ae84",
+      "title": "GIGABYTE GA-8IP775-G - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:33:03Z",
+      "updated": "2026-12-23T13:33:03Z",
+      "release_id": 494637203,
+      "tag": "m-gigabyte-ga-8ip775-g-rev-1-01-e8ae84",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IP775-G_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8IP775-G - REV 1.01.pdf",
+        "size": 1005781,
+        "sha256": "bbccd43bef109b9813203c3f7e1dc2837db9db1c29ffefbcba82cbb8c7ccb539",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ip775-g-rev-1-01-e8ae84/GIGABYTE_GA-8IP775-G_-_REV_1.01.pdf",
+        "asset_id": 928219493
+      }
+    },
     {
       "id": "gigabyte-ga-8inxp-rev-1-01-8ea530",
       "title": "GIGABYTE GA-8INXP - REV 1.01",
