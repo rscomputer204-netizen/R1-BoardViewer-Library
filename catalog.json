@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:26:19Z",
+  "updated": "2026-12-23T10:26:30Z",
   "models": [
+    {
+      "id": "14279-1-boardview-09dbcd",
+      "title": "14279-1 Boardview",
+      "description": "",
+      "added": "2026-12-23T10:26:24Z",
+      "updated": "2026-12-23T10:26:24Z",
+      "release_id": 494395795,
+      "tag": "m-14279-1-boardview-09dbcd",
+      "board": {
+        "name": "14279-1_Boardview.cad",
+        "original_name": "14279-1 Boardview.cad",
+        "size": 1782535,
+        "sha256": "3ed0d1cf99e760937a3ac880cab11070005bed6a9784b751a68a9e340d80dc4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-14279-1-boardview-09dbcd/14279-1_Boardview.cad",
+        "asset_id": 927321179
+      },
+      "pdf": null
+    },
     {
       "id": "13048-1-inspiron-3048-boardview-bf8ebb",
       "title": "13048-1_Inspiron 3048 Boardview",
