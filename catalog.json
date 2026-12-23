@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:20:29Z",
+  "updated": "2026-12-23T13:20:40Z",
   "models": [
+    {
+      "id": "gigabyte-8vm800m-rev-1-01-61de34",
+      "title": "GIGABYTE 8VM800M - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:20:36Z",
+      "updated": "2026-12-23T13:20:36Z",
+      "release_id": 494620163,
+      "tag": "m-gigabyte-8vm800m-rev-1-01-61de34",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8VM800M_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE 8VM800M - REV 1.01.pdf",
+        "size": 737799,
+        "sha256": "1d801f2bd55d34dc9ef3c09404b27b7b7b12e2e8e4c794513a571df1b932a83a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8vm800m-rev-1-01-61de34/GIGABYTE_8VM800M_-_REV_1.01.pdf",
+        "asset_id": 928157620
+      }
+    },
     {
       "id": "gigabyte-8vm533m-rz-rev-1-03-dcf86a",
       "title": "GIGABYTE 8VM533M-RZ - REV 1.03",
