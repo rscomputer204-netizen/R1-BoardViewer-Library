@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:56:42Z",
+  "updated": "2026-12-23T10:56:52Z",
   "models": [
+    {
+      "id": "dell-inspiron-2200-quanta-vm7-tonga-tyle-addd5c",
+      "title": "Dell Inspiron 2200 QUANTA VM7 TONGA & TYLER Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:48Z",
+      "updated": "2026-12-23T10:56:48Z",
+      "release_id": 494435060,
+      "tag": "m-dell-inspiron-2200-quanta-vm7-tonga-tyle-addd5c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_2200_QUANTA_VM7_TONGA_TYLER_Rev_1A_Schematics.pdf",
+        "original_name": "Dell Inspiron 2200 QUANTA VM7 TONGA & TYLER Rev 1A Schematics.pdf",
+        "size": 796934,
+        "sha256": "e66525540457a8d26b34b47387238e5a1f4186da84eed7dc1f156f24d64a6110",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2200-quanta-vm7-tonga-tyle-addd5c/Dell_Inspiron_2200_QUANTA_VM7_TONGA_TYLER_Rev_1A_Schematics.pdf",
+        "asset_id": 927471253
+      }
+    },
     {
       "id": "dell-inspiron-1745-compal-la-5151p-rev-1-502768",
       "title": "Dell Inspiron 1745 Compal LA-5151P Rev 1.0 Schematics",
