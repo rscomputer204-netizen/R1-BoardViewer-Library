@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:24:49Z",
+  "updated": "2026-12-23T11:25:04Z",
   "models": [
+    {
+      "id": "dell-latitude-e6500-la-4043-schematics-2befaa",
+      "title": "Dell Latitude E6500 LA-4043 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:24:58Z",
+      "updated": "2026-12-23T11:24:58Z",
+      "release_id": 494470385,
+      "tag": "m-dell-latitude-e6500-la-4043-schematics-2befaa",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6500_LA-4043_Schematics.pdf",
+        "original_name": "Dell Latitude E6500 LA-4043 Schematics.pdf",
+        "size": 1052694,
+        "sha256": "19ab7c3bc3b64cb520a9e84e46592377322c11eaa72ddb6b08838b064afcd93f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6500-la-4043-schematics-2befaa/Dell_Latitude_E6500_LA-4043_Schematics.pdf",
+        "asset_id": 927607230
+      }
+    },
     {
       "id": "dell-latitude-e6440-val90-la-9931p-schem-8f4d5f",
       "title": "Dell Latitude E6440 VAL90 LA-9931P Schematics",
