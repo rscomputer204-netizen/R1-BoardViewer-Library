@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:17:17Z",
+  "updated": "2026-12-23T13:17:29Z",
   "models": [
+    {
+      "id": "gigabyte-8n-sli-royal-rev-1-02-0c9226",
+      "title": "GIGABYTE 8N-SLI ROYAL - REV 1.02",
+      "description": "",
+      "added": "2026-12-23T13:17:25Z",
+      "updated": "2026-12-23T13:17:25Z",
+      "release_id": 494615516,
+      "tag": "m-gigabyte-8n-sli-royal-rev-1-02-0c9226",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8N-SLI_ROYAL_-_REV_1.02.pdf",
+        "original_name": "GIGABYTE 8N-SLI ROYAL - REV 1.02.pdf",
+        "size": 1130020,
+        "sha256": "e4de064ee9bc937c4fc6df274fa2f9108dc1a2251c5f3f207513d0c2c8f7e998",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8n-sli-royal-rev-1-02-0c9226/GIGABYTE_8N-SLI_ROYAL_-_REV_1.02.pdf",
+        "asset_id": 928141532
+      }
+    },
     {
       "id": "gigabyte-8i915p-mf-rev-2-2-6ed419",
       "title": "GIGABYTE 8I915P-MF - REV 2.2",
