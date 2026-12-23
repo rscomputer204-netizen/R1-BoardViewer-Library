@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:15Z",
+  "updated": "2026-12-23T07:31:23Z",
   "models": [
+    {
+      "id": "asus-k43b-k43br-k43u-x43b-pbl50-la-7321p-6908b0",
+      "title": "Asus K43B K43BR K43U X43B PBL50 LA-7321P Rev0.22 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:31:19Z",
+      "updated": "2026-12-23T07:31:19Z",
+      "release_id": 494185532,
+      "tag": "m-asus-k43b-k43br-k43u-x43b-pbl50-la-7321p-6908b0",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K43B_K43BR_K43U_X43B_PBL50_LA-7321P_Rev0.22_Schematic.pdf",
+        "original_name": "Asus K43B K43BR K43U X43B PBL50 LA-7321P Rev0.22 Schematic.pdf",
+        "size": 1176677,
+        "sha256": "9c59de82edc1e86da886d91f83058838e08bf31cc60b5a2736432331600ab02d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k43b-k43br-k43u-x43b-pbl50-la-7321p-6908b0/Asus_K43B_K43BR_K43U_X43B_PBL50_LA-7321P_Rev0.22_Schematic.pdf",
+        "asset_id": 926516061
+      }
+    },
     {
       "id": "asus-k42n-fbc5d0",
       "title": "ASUS K42N",
