@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:27:55Z",
+  "updated": "2026-12-23T11:28:13Z",
   "models": [
+    {
+      "id": "dell-latitude-g3-loki-g-15-17-la-f611p-r-0b3e3f",
+      "title": "Dell Latitude G3 Loki-G 15-17 la-f611p r10",
+      "description": "",
+      "added": "2026-12-23T11:28:03Z",
+      "updated": "2026-12-23T11:28:03Z",
+      "release_id": 494474131,
+      "tag": "m-dell-latitude-g3-loki-g-15-17-la-f611p-r-0b3e3f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_G3_Loki-G_15-17_la-f611p_r10.pdf",
+        "original_name": "Dell Latitude G3 Loki-G 15-17 la-f611p r10.pdf",
+        "size": 2093080,
+        "sha256": "afa205a10260ec4c6b21e62369a7247c752130c1116b817ded62b13ef2a7ab5f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-g3-loki-g-15-17-la-f611p-r-0b3e3f/Dell_Latitude_G3_Loki-G_15-17_la-f611p_r10.pdf",
+        "asset_id": 927621296
+      }
+    },
     {
       "id": "dell-latitude-e7470-compal-la-c461p-rev1-7103e6",
       "title": "Dell Latitude E7470 Compal LA-C461P Rev1.0",
