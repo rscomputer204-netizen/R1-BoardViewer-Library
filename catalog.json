@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:00Z",
+  "updated": "2026-12-23T15:09:13Z",
   "models": [
+    {
+      "id": "hp-hdx-series-quanta-ut7d-discrete-rev-3-c0dd85",
+      "title": "HP HDX series Quanta UT7D Discrete Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:09:08Z",
+      "updated": "2026-12-23T15:09:08Z",
+      "release_id": 494774343,
+      "tag": "m-hp-hdx-series-quanta-ut7d-discrete-rev-3-c0dd85",
+      "board": null,
+      "pdf": {
+        "name": "HP_HDX_series_Quanta_UT7D_Discrete_Rev_3A_Schematics.pdf",
+        "original_name": "HP HDX series Quanta UT7D Discrete Rev 3A Schematics.pdf",
+        "size": 862493,
+        "sha256": "58a6877a3876305427c5bf1e8e3331dbaab6cb7e8092a1a841d76c4cc051c472",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-hdx-series-quanta-ut7d-discrete-rev-3-c0dd85/HP_HDX_series_Quanta_UT7D_Discrete_Rev_3A_Schematics.pdf",
+        "asset_id": 928707120
+      }
+    },
     {
       "id": "hp-hdx-series-quanta-ut7-discrete-rev-e3-8128e2",
       "title": "HP HDX series Quanta UT7 Discrete Rev E3A Schematics",
