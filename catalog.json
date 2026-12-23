@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:55:02Z",
+  "updated": "2026-12-23T17:55:15Z",
   "models": [
+    {
+      "id": "exploded-view-2f3826",
+      "title": "Exploded View",
+      "description": "",
+      "added": "2026-12-23T17:55:10Z",
+      "updated": "2026-12-23T17:55:10Z",
+      "release_id": 494998716,
+      "tag": "m-exploded-view-2f3826",
+      "board": null,
+      "pdf": {
+        "name": "Exploded_View.pdf",
+        "original_name": "Exploded View.pdf",
+        "size": 204544,
+        "sha256": "8bffd00f6109eedf34e42f5b0872f339bba82b051584e15aa383a90c42785143",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-exploded-view-2f3826/Exploded_View.pdf",
+        "asset_id": 929550831
+      }
+    },
     {
       "id": "exploded-view-and-part-list-2d7b8b",
       "title": "Exploded view and part list",
