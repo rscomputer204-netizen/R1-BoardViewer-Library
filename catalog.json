@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:31:59Z",
+  "updated": "2026-12-23T12:32:11Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-ah530-ah531-quanta-fh5-59ea8a",
+      "title": "Fujitsu LifeBook AH530_AH531 Quanta FH5 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:32:06Z",
+      "updated": "2026-12-23T12:32:06Z",
+      "release_id": 494554255,
+      "tag": "m-fujitsu-lifebook-ah530-ah531-quanta-fh5-59ea8a",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_AH530_AH531_Quanta_FH5_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu LifeBook AH530_AH531 Quanta FH5 Rev1A Schematic.pdf",
+        "size": 1140691,
+        "sha256": "5d5b305ba8765a7b73fadf643033534a5340abaee43af5f53002f4d1aaa166c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-ah530-ah531-quanta-fh5-59ea8a/Fujitsu_LifeBook_AH530_AH531_Quanta_FH5_Rev1A_Schematic.pdf",
+        "asset_id": 927925092
+      }
+    },
     {
       "id": "fujitsu-lifebook-a3110-vb313aa-falcon-re-a5793d",
       "title": "Fujitsu LifeBook A3110 VB313AA Falcon RevF schematic",
