@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:35:20Z",
+  "updated": "2026-12-23T15:35:36Z",
   "models": [
+    {
+      "id": "hp-probook-4525s-wistron-patek-dis-schem-ebd3d8",
+      "title": "HP ProBook 4525S Wistron Patek DIS Schematics",
+      "description": "",
+      "added": "2026-12-23T15:35:29Z",
+      "updated": "2026-12-23T15:35:29Z",
+      "release_id": 494812145,
+      "tag": "m-hp-probook-4525s-wistron-patek-dis-schem-ebd3d8",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4525S_Wistron_Patek_DIS_Schematics.pdf",
+        "original_name": "HP ProBook 4525S Wistron Patek DIS Schematics.pdf",
+        "size": 1432666,
+        "sha256": "3ceb85ab33f55ea3435e661b7f5296c6d97fe5f4c389f4c25531b8777fb22394",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4525s-wistron-patek-dis-schem-ebd3d8/HP_ProBook_4525S_Wistron_Patek_DIS_Schematics.pdf",
+        "asset_id": 928842004
+      }
+    },
     {
       "id": "hp-probook-4520s-quanta-gc9a-rev-1a-sche-e713ac",
       "title": "HP Probook 4520s QUANTA GC9A Rev 1A Schematics",
