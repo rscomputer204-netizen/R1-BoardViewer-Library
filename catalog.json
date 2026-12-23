@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:28:39Z",
+  "updated": "2026-12-23T12:28:50Z",
   "models": [
+    {
+      "id": "foxconn-m850-mbx-204-mbx-218-r1-1-schema-0fbf4e",
+      "title": "FOXCONN M850 MBX-204, MBX-218 R1.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:28:46Z",
+      "updated": "2026-12-23T12:28:46Z",
+      "release_id": 494549868,
+      "tag": "m-foxconn-m850-mbx-204-mbx-218-r1-1-schema-0fbf4e",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_M850_MBX-204_MBX-218_R1.1_SCHEMATICS.pdf",
+        "original_name": "FOXCONN M850 MBX-204, MBX-218 R1.1 SCHEMATICS.pdf",
+        "size": 962683,
+        "sha256": "97d4ec0e772e27c9c60cf6cff42228157e5936044a16c17e157babb7f9a424a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-m850-mbx-204-mbx-218-r1-1-schema-0fbf4e/FOXCONN_M850_MBX-204_MBX-218_R1.1_SCHEMATICS.pdf",
+        "asset_id": 927908704
+      }
+    },
     {
       "id": "foxconn-m760-irx-4370-mbx-189-r1-0-schem-5fad78",
       "title": "FOXCONN M760 IRX-4370 MBX-189 R1.0 SCHEMATICS",
