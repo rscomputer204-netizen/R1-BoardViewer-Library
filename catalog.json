@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:37Z",
+  "updated": "2026-12-23T11:33:47Z",
   "models": [
+    {
+      "id": "dell-studio-1435-08217-1-wistron-diaz-um-e4eb8e",
+      "title": "Dell Studio 1435 08217-1 Wistron Diaz UMA Rev A00 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:33:42Z",
+      "updated": "2026-12-23T11:33:42Z",
+      "release_id": 494481057,
+      "tag": "m-dell-studio-1435-08217-1-wistron-diaz-um-e4eb8e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1435_08217-1_Wistron_Diaz_UMA_Rev_A00_Schematic.pdf",
+        "original_name": "Dell Studio 1435 08217-1 Wistron Diaz UMA Rev A00 Schematic.pdf",
+        "size": 1043784,
+        "sha256": "b287f764551a263d596846ceafcc4beb9313d8eb84da5205f4af3e8aa1154416",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1435-08217-1-wistron-diaz-um-e4eb8e/Dell_Studio_1435_08217-1_Wistron_Diaz_UMA_Rev_A00_Schematic.pdf",
+        "asset_id": 927647451
+      }
+    },
     {
       "id": "dell-studio-14z-1440-compal-la-4631p-rev-c431eb",
       "title": "Dell Studio 14Z 1440 Compal LA-4631P Rev 1.0 Schematics",
