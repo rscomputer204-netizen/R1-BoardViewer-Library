@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:47Z",
+  "updated": "2026-12-23T11:33:59Z",
   "models": [
+    {
+      "id": "dell-studio-1450-1458-h902-discrete-sche-35a3a3",
+      "title": "Dell Studio 1450 1458 H902 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:33:53Z",
+      "updated": "2026-12-23T11:33:53Z",
+      "release_id": 494481300,
+      "tag": "m-dell-studio-1450-1458-h902-discrete-sche-35a3a3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1450_1458_H902_Discrete_Schematics.pdf",
+        "original_name": "Dell Studio 1450 1458 H902 Discrete Schematics.pdf",
+        "size": 1352673,
+        "sha256": "1e96fa3cc5348ef2c7013d9b39da06a04ec819f094abefbddf023c942f10807f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1450-1458-h902-discrete-sche-35a3a3/Dell_Studio_1450_1458_H902_Discrete_Schematics.pdf",
+        "asset_id": 927648411
+      }
+    },
     {
       "id": "dell-studio-1435-08217-1-wistron-diaz-um-e4eb8e",
       "title": "Dell Studio 1435 08217-1 Wistron Diaz UMA Rev A00 Schematic",
