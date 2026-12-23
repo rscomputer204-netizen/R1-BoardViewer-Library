@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:48:21Z",
+  "updated": "2026-12-23T13:48:30Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b150m-hd3-ddr3-power-sequenc-591ed2",
+      "title": "GIGABYTE GA-B150M-HD3 DDR3 (POWER SEQUENCE)",
+      "description": "",
+      "added": "2026-12-23T13:48:26Z",
+      "updated": "2026-12-23T13:48:26Z",
+      "release_id": 494658778,
+      "tag": "m-gigabyte-ga-b150m-hd3-ddr3-power-sequenc-591ed2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B150M-HD3_DDR3_POWER_SEQUENCE.pdf",
+        "original_name": "GIGABYTE GA-B150M-HD3 DDR3 (POWER SEQUENCE).pdf",
+        "size": 618685,
+        "sha256": "86caf520067961d92712ed1f02f0268e5b5143320076c352e27d75a4def0fbf0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b150m-hd3-ddr3-power-sequenc-591ed2/GIGABYTE_GA-B150M-HD3_DDR3_POWER_SEQUENCE.pdf",
+        "asset_id": 928297174
+      }
+    },
     {
       "id": "gigabyte-ga-b85m-hd3-rev-3-1-pdf-boardvi-49ea2d",
       "title": "GIGABYTE GA-B85M-HD3 REV 3.1 (PDF BOARDVIEW)",
