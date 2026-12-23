@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:15:55Z",
+  "updated": "2026-12-23T10:16:06Z",
   "models": [
+    {
+      "id": "nitro-an515-54-eh50f-eh51f-eh5vf-eh70f-c-7b78e2",
+      "title": "Nitro AN515-54 EH50F,EH51F,EH5VF,EH70F) Compal LA-H501P Rev.1A",
+      "description": "",
+      "added": "2026-12-23T10:16:01Z",
+      "updated": "2026-12-23T10:16:01Z",
+      "release_id": 494381624,
+      "tag": "m-nitro-an515-54-eh50f-eh51f-eh5vf-eh70f-c-7b78e2",
+      "board": null,
+      "pdf": {
+        "name": "Nitro_AN515-54_EH50F_EH51F_EH5VF_EH70F_Compal_LA-H501P_Rev.1A.pdf",
+        "original_name": "Nitro AN515-54 EH50F,EH51F,EH5VF,EH70F) Compal LA-H501P Rev.1A.pdf",
+        "size": 2032313,
+        "sha256": "b7ab53aa9babd0c1cd7ab4193c5fb0312b8e559d12ed7f98370a1304a071e9b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-nitro-an515-54-eh50f-eh51f-eh5vf-eh70f-c-7b78e2/Nitro_AN515-54_EH50F_EH51F_EH5VF_EH70F_Compal_LA-H501P_Rev.1A.pdf",
+        "asset_id": 927270284
+      }
+    },
     {
       "id": "lenovo-yoga-710-compal-la-d471p-rev2-0-888997",
       "title": "Lenovo Yoga 710 Compal LA-D471P Rev2.0",
