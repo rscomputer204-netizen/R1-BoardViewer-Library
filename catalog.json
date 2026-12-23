@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:36Z",
+  "updated": "2026-12-23T17:40:47Z",
   "models": [
+    {
+      "id": "e715-troubleshooting-70656c",
+      "title": "E715_Troubleshooting",
+      "description": "",
+      "added": "2026-12-23T17:40:44Z",
+      "updated": "2026-12-23T17:40:44Z",
+      "release_id": 494980567,
+      "tag": "m-e715-troubleshooting-70656c",
+      "board": null,
+      "pdf": {
+        "name": "E715_Troubleshooting.pdf",
+        "original_name": "E715_Troubleshooting.pdf",
+        "size": 172828,
+        "sha256": "390b261299e9606dd05a4dbac3b4c274cd5b9f2b791cb829baf3c95d2806c589",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e715-troubleshooting-70656c/E715_Troubleshooting.pdf",
+        "asset_id": 929479653
+      }
+    },
     {
       "id": "e715-pcb-diagram-295b4b",
       "title": "E715_PCB Diagram",
