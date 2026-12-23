@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:06Z",
+  "updated": "2026-12-23T07:56:16Z",
   "models": [
+    {
+      "id": "asus-z65r-h-rev1-1-schematic-diagram-e0b572",
+      "title": "ASUS Z65R-H Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:56:10Z",
+      "updated": "2026-12-23T07:56:10Z",
+      "release_id": 494210754,
+      "tag": "m-asus-z65r-h-rev1-1-schematic-diagram-e0b572",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z65R-H_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z65R-H Rev1.1 Schematic Diagram.pdf",
+        "size": 1350021,
+        "sha256": "7357e7f1a74359ee22da2a0c0e78006f591a26df7828707e5aaa442e880497d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z65r-h-rev1-1-schematic-diagram-e0b572/ASUS_Z65R-H_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926623564
+      }
+    },
     {
       "id": "asus-z62jm-rev2-3-schematic-diagram-050d46",
       "title": "ASUS Z62JM Rev2.3 Schematic Diagram",
