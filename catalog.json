@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:17:06Z",
+  "updated": "2026-12-23T17:17:18Z",
   "models": [
+    {
+      "id": "atlanta-orange-544e34",
+      "title": "Atlanta_Orange",
+      "description": "",
+      "added": "2026-12-23T17:17:14Z",
+      "updated": "2026-12-23T17:17:14Z",
+      "release_id": 494949967,
+      "tag": "m-atlanta-orange-544e34",
+      "board": null,
+      "pdf": {
+        "name": "Atlanta_Orange.pdf",
+        "original_name": "Atlanta_Orange.pdf",
+        "size": 472226,
+        "sha256": "46657affc7af202d000ea68e1b015965788830ca747a4e06bc41a75c875053be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-atlanta-orange-544e34/Atlanta_Orange.pdf",
+        "asset_id": 929364079
+      }
+    },
     {
       "id": "at01-l2-service-manual-655fbc",
       "title": "AT01 L2 Service Manual",
