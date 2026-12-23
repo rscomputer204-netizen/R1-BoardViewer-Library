@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:28:41Z",
+  "updated": "2026-12-23T10:28:50Z",
   "models": [
+    {
+      "id": "203076-1-boardview-5c4727",
+      "title": "203076-1 boardview",
+      "description": "",
+      "added": "2026-12-23T10:28:47Z",
+      "updated": "2026-12-23T10:28:47Z",
+      "release_id": 494398862,
+      "tag": "m-203076-1-boardview-5c4727",
+      "board": {
+        "name": "203076-1_boardview.cad",
+        "original_name": "203076-1 boardview.CAD",
+        "size": 546358,
+        "sha256": "f3f6cbd570d141b05284919d01ff7014c54976e5958ec0959763da0a81d26f61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-203076-1-boardview-5c4727/203076-1_boardview.cad",
+        "asset_id": 927331944
+      },
+      "pdf": null
+    },
     {
       "id": "19861-1-pdf-03b456",
       "title": "19861-1 PDF",
