@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:48:16Z",
+  "updated": "2026-12-23T10:48:27Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5548-compal-la-b016p-re-84d2cb",
+      "title": "Dell Inspiron 15 5548 Compal LA-B016P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:48:22Z",
+      "updated": "2026-12-23T10:48:22Z",
+      "release_id": 494424496,
+      "tag": "m-dell-inspiron-15-5548-compal-la-b016p-re-84d2cb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_5548_Compal_LA-B016P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 5548 Compal LA-B016P Rev 1.0 Schematics.pdf",
+        "size": 1756328,
+        "sha256": "02c8df069f2fdbd9957b65d302c7188d6cc753abf02cb37c6a85419334eda52c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5548-compal-la-b016p-re-84d2cb/Dell_Inspiron_15_5548_Compal_LA-B016P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927430373
+      }
+    },
     {
       "id": "dell-inspiron-15-5548-compal-la-b015p-re-7f36ed",
       "title": "Dell Inspiron 15 5548 Compal LA-B015P Rev 1.0 Schematics",
