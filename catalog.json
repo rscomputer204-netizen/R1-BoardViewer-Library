@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:37Z",
+  "updated": "2026-12-23T08:04:46Z",
   "models": [
+    {
+      "id": "asus-f5n-r1-0-schematics-9173a1",
+      "title": "asus_f5n_r1.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:04:42Z",
+      "updated": "2026-12-23T08:04:42Z",
+      "release_id": 494219860,
+      "tag": "m-asus-f5n-r1-0-schematics-9173a1",
+      "board": null,
+      "pdf": {
+        "name": "asus_f5n_r1.0_schematics.pdf",
+        "original_name": "asus_f5n_r1.0_schematics.pdf",
+        "size": 2436584,
+        "sha256": "d7c1af369d58f5028d379fbaac8c6837fee142b9d09079d50df2e82d3d727f20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f5n-r1-0-schematics-9173a1/asus_f5n_r1.0_schematics.pdf",
+        "asset_id": 926658530
+      }
+    },
     {
       "id": "asus-f3sc-f3sv-r2-0-schematics-872305",
       "title": "asus_f3sc,_f3sv_r2.0_schematics",
