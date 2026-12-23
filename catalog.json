@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:21:36Z",
+  "updated": "2026-12-23T16:22:06Z",
   "models": [
+    {
+      "id": "quanta-zrx-rev-1a-7232c4",
+      "title": "QUANTA ZRX REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:22:01Z",
+      "updated": "2026-12-23T16:22:01Z",
+      "release_id": 494876712,
+      "tag": "m-quanta-zrx-rev-1a-7232c4",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZRX_REV_1A.pdf",
+        "original_name": "QUANTA ZRX REV 1A.pdf",
+        "size": 871907,
+        "sha256": "62dbd631267ef7b6f5f1e29781b5bc4d45f407af2b1e8769b7a1da013249b3ad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zrx-rev-1a-7232c4/QUANTA_ZRX_REV_1A.pdf",
+        "asset_id": 929080689
+      }
+    },
     {
       "id": "quanta-zl8-rev-1a-860bd9",
       "title": "QUANTA ZL8 - REV 1A",
