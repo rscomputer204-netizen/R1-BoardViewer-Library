@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:22:20Z",
+  "updated": "2026-12-23T15:22:33Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4000-wistron-leopard2-48-4-8e7fac",
+      "title": "HP Pavilion DV4000 Wistron Leopard2 48.4C701.011 Rev 05202-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:22:28Z",
+      "updated": "2026-12-23T15:22:28Z",
+      "release_id": 494793964,
+      "tag": "m-hp-pavilion-dv4000-wistron-leopard2-48-4-8e7fac",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV4000_Wistron_Leopard2_48.4C701.011_Rev_05202-1_Schematics.pdf",
+        "original_name": "HP Pavilion DV4000 Wistron Leopard2 48.4C701.011 Rev 05202-1 Schematics.pdf",
+        "size": 883747,
+        "sha256": "6b310b11376abca4b5287de4d0f6fdb7ec8a4991abe42989c622ba15b57780b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4000-wistron-leopard2-48-4-8e7fac/HP_Pavilion_DV4000_Wistron_Leopard2_48.4C701.011_Rev_05202-1_Schematics.pdf",
+        "asset_id": 928774469
+      }
+    },
     {
       "id": "hp-pavilion-dv4000-compaq-presario-m2000-491f09",
       "title": "HP Pavilion dv4000 Compaq Presario M2000 Quanta CT3 Schematics",
