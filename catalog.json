@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:14:06Z",
+  "updated": "2026-12-23T11:14:17Z",
   "models": [
+    {
+      "id": "dell-latitude-7400-la-g871p-bdv-cad-673fbb",
+      "title": "DELL Latitude 7400-LA-G871P (BDV) (CAD)",
+      "description": "",
+      "added": "2026-12-23T11:14:12Z",
+      "updated": "2026-12-23T11:14:12Z",
+      "release_id": 494457068,
+      "tag": "m-dell-latitude-7400-la-g871p-bdv-cad-673fbb",
+      "board": {
+        "name": "DELL_Latitude_7400-LA-G871P_BDV_CAD.cad",
+        "original_name": "DELL Latitude 7400-LA-G871P (BDV) (CAD) .cad",
+        "size": 2724090,
+        "sha256": "a9eadf01ca5b6f4a721107be226c2a03bf1504147c1abb81d5bbe9f4db7b660d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7400-la-g871p-bdv-cad-673fbb/DELL_Latitude_7400-LA-G871P_BDV_CAD.cad",
+        "asset_id": 927558480
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-7280-compal-caz10-la-e121p-c3df59",
       "title": "Dell Latitude 7280 Compal CAZ10 LA-E121P Rev 0.1 Schematic",
