@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:44:50Z",
+  "updated": "2026-12-23T11:45:03Z",
   "models": [
+    {
+      "id": "dell-vostro-5368-5468-inspiron-7569-7778-b33a83",
+      "title": "Dell Vostro 5368 5468 Inspiron 7569 7778 LA-D822P UMA Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:44:58Z",
+      "updated": "2026-12-23T11:44:58Z",
+      "release_id": 494494705,
+      "tag": "m-dell-vostro-5368-5468-inspiron-7569-7778-b33a83",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_5368_5468_Inspiron_7569_7778_LA-D822P_UMA_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Vostro 5368 5468 Inspiron 7569 7778 LA-D822P UMA Rev 1.0 Schematics.pdf",
+        "size": 1392453,
+        "sha256": "a4990016b2d8fb09018350d74b415d8ea5974550fca28814e930002335f93a05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-5368-5468-inspiron-7569-7778-b33a83/Dell_Vostro_5368_5468_Inspiron_7569_7778_LA-D822P_UMA_Rev_1.0_Schematics.pdf",
+        "asset_id": 927701354
+      }
+    },
     {
       "id": "dell-vostro-3700-wistron-winery-calpella-3dcf18",
       "title": "Dell Vostro 3700 Wistron Winery Calpella 09297 Rev SA Schematics",
