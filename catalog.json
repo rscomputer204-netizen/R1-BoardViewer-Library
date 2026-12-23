@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:02Z",
+  "updated": "2026-12-23T07:32:11Z",
   "models": [
+    {
+      "id": "asus-k45vd-val40-la-8226p-rev1-0-schemat-1e1719",
+      "title": "Asus K45VD VAL40 LA-8226P Rev1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:32:06Z",
+      "updated": "2026-12-23T07:32:06Z",
+      "release_id": 494186448,
+      "tag": "m-asus-k45vd-val40-la-8226p-rev1-0-schemat-1e1719",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K45VD_VAL40_LA-8226P_Rev1.0_schematic.pdf",
+        "original_name": "Asus K45VD VAL40 LA-8226P Rev1.0 schematic.pdf",
+        "size": 1328545,
+        "sha256": "1bea6c68427b758d62c27ba12a0ffc98c641db7bc55ea991becbf9c834b6176a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k45vd-val40-la-8226p-rev1-0-schemat-1e1719/Asus_K45VD_VAL40_LA-8226P_Rev1.0_schematic.pdf",
+        "asset_id": 926520028
+      }
+    },
     {
       "id": "asus-k45vd-qcl40-la-8224-rev0-2-schemati-a34d15",
       "title": "Asus K45VD QCL40 LA-8224 Rev0.2 schematic",
