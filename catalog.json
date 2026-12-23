@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:29:24Z",
+  "updated": "2026-12-23T10:29:37Z",
   "models": [
+    {
+      "id": "213203-1-arches15-45p-rpl-dsc-bv-6ca5b3",
+      "title": "213203-1 ARCHES15_45P_RPL_DSC BV",
+      "description": "",
+      "added": "2026-12-23T10:29:30Z",
+      "updated": "2026-12-23T10:29:30Z",
+      "release_id": 494399746,
+      "tag": "m-213203-1-arches15-45p-rpl-dsc-bv-6ca5b3",
+      "board": {
+        "name": "213203-1_ARCHES15_45P_RPL_DSC_BV.cad",
+        "original_name": "213203-1 ARCHES15_45P_RPL_DSC BV.cad",
+        "size": 3512879,
+        "sha256": "e4ece59d107769d0462da3828e51604ea5cea3b7336e0126e3c0d625ce95fc2d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-213203-1-arches15-45p-rpl-dsc-bv-6ca5b3/213203-1_ARCHES15_45P_RPL_DSC_BV.cad",
+        "asset_id": 927335450
+      },
+      "pdf": null
+    },
     {
       "id": "213108-1-a456ff",
       "title": "213108-1",
