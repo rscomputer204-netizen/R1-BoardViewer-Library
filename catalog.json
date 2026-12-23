@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:13:31Z",
+  "updated": "2026-12-23T08:13:40Z",
   "models": [
+    {
+      "id": "f9e-7a408e",
+      "title": "F9E",
+      "description": "",
+      "added": "2026-12-23T08:13:35Z",
+      "updated": "2026-12-23T08:13:35Z",
+      "release_id": 494229354,
+      "tag": "m-f9e-7a408e",
+      "board": null,
+      "pdf": {
+        "name": "F9E.pdf",
+        "original_name": "F9E.pdf",
+        "size": 3336387,
+        "sha256": "6af6c306c967876a5cfbd7a4d1678ac4411990d6903714a8acdf9aa0b1ac1199",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f9e-7a408e/F9E.pdf",
+        "asset_id": 926698226
+      }
+    },
     {
       "id": "f8va-8fb7f7",
       "title": "F8Va",
