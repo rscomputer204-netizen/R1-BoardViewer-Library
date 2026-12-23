@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:00Z",
+  "updated": "2026-12-23T10:51:11Z",
   "models": [
+    {
+      "id": "dell-inspiron-17r-m731r-compal-la-a691p-bbecf7",
+      "title": "Dell Inspiron 17R M731R Compal LA-A691P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:07Z",
+      "updated": "2026-12-23T10:51:07Z",
+      "release_id": 494427964,
+      "tag": "m-dell-inspiron-17r-m731r-compal-la-a691p-bbecf7",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_17R_M731R_Compal_LA-A691P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 17R M731R Compal LA-A691P Rev 1.0 Schematics.pdf",
+        "size": 1496997,
+        "sha256": "8f9e3028c5371632c8a25a34c05c8275c04136139638aa30ce931ea656292e32",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-17r-m731r-compal-la-a691p-bbecf7/Dell_Inspiron_17R_M731R_Compal_LA-A691P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927443317
+      }
+    },
     {
       "id": "dell-inspiron-17r-5735-compal-la-a691p-r-d0c405",
       "title": "Dell Inspiron 17R 5735 Compal LA-A691P Rev 1.0 Schematics",
