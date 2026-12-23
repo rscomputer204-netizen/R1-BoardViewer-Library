@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:17:11Z",
+  "updated": "2026-12-23T16:17:24Z",
   "models": [
+    {
+      "id": "quanta-x12-x12a-dax12amb6d0-hp-15-ab225u-3a959f",
+      "title": "QUANTA X12 X12A DAX12AMB6D0 (HP 15-AB225UR)",
+      "description": "",
+      "added": "2026-12-23T16:17:19Z",
+      "updated": "2026-12-23T16:17:19Z",
+      "release_id": 494870289,
+      "tag": "m-quanta-x12-x12a-dax12amb6d0-hp-15-ab225u-3a959f",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_X12_X12A_DAX12AMB6D0_HP_15-AB225UR.pdf",
+        "original_name": "QUANTA X12 X12A DAX12AMB6D0 (HP 15-AB225UR).pdf",
+        "size": 1342013,
+        "sha256": "0c7703e722d671d567c20bf21839dd40520d0e994bc32d576b155357146c65d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x12-x12a-dax12amb6d0-hp-15-ab225u-3a959f/QUANTA_X12_X12A_DAX12AMB6D0_HP_15-AB225UR.pdf",
+        "asset_id": 929057316
+      }
+    },
     {
       "id": "quanta-x8b-da0x8bmb6f0-bdv-brd-01f97a",
       "title": "Quanta X8B DA0X8BMB6F0 (BDV)(.BRD)",
