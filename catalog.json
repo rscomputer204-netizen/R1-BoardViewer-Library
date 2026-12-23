@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:12:09Z",
+  "updated": "2026-12-23T15:12:21Z",
   "models": [
+    {
+      "id": "hp-omnibook-6100-quanta-rt2-0-shematics-2cf07e",
+      "title": "HP OmniBook 6100 Quanta RT2.0 Shematics",
+      "description": "",
+      "added": "2026-12-23T15:12:16Z",
+      "updated": "2026-12-23T15:12:16Z",
+      "release_id": 494779104,
+      "tag": "m-hp-omnibook-6100-quanta-rt2-0-shematics-2cf07e",
+      "board": null,
+      "pdf": {
+        "name": "HP_OmniBook_6100_Quanta_RT2.0_Shematics.pdf",
+        "original_name": "HP OmniBook 6100 Quanta RT2.0 Shematics.pdf",
+        "size": 1062863,
+        "sha256": "7396aee7d1c4430b36747eca16bd808769bb86a362b9ead2e536a68eb4346ba0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omnibook-6100-quanta-rt2-0-shematics-2cf07e/HP_OmniBook_6100_Quanta_RT2.0_Shematics.pdf",
+        "asset_id": 928723535
+      }
+    },
     {
       "id": "hp-omni-10-5600us-hpomni10userguide-bfe823",
       "title": "HP Omni 10 5600US - HPOmni10UserGuide",
