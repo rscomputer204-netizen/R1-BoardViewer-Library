@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:52:03Z",
+  "updated": "2026-12-23T17:52:20Z",
   "models": [
+    {
+      "id": "en-ax300-service-manual-4dcc14",
+      "title": "EN_AX300_Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:52:12Z",
+      "updated": "2026-12-23T17:52:12Z",
+      "release_id": 494995083,
+      "tag": "m-en-ax300-service-manual-4dcc14",
+      "board": null,
+      "pdf": {
+        "name": "EN_AX300_Service_Manual.pdf",
+        "original_name": "EN_AX300_Service Manual.pdf",
+        "size": 11740201,
+        "sha256": "68ab20cc74e0375c182cc4f26b7dc8a0e05ca46fd6468f4251d0858cd6c37979",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-ax300-service-manual-4dcc14/EN_AX300_Service_Manual.pdf",
+        "asset_id": 929536273
+      }
+    },
     {
       "id": "en-ax260-service-manual-final-2c8a84",
       "title": "EN_AX260_Service_Manual(Final)",
