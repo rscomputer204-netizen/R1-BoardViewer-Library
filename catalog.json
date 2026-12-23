@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:27:45Z",
+  "updated": "2026-12-23T15:27:58Z",
   "models": [
+    {
+      "id": "hp-pavilion-zv5200-compaq-nx9105-compal-551e42",
+      "title": "HP Pavilion zv5200 Compaq nx9105 Compal ASSY LA-2392 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:27:54Z",
+      "updated": "2026-12-23T15:27:54Z",
+      "release_id": 494801450,
+      "tag": "m-hp-pavilion-zv5200-compaq-nx9105-compal-551e42",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_zv5200_Compaq_nx9105_Compal_ASSY_LA-2392_Rev_1.0_Schematics.pdf",
+        "original_name": "HP Pavilion zv5200 Compaq nx9105 Compal ASSY LA-2392 Rev 1.0 Schematics.pdf",
+        "size": 798244,
+        "sha256": "15bd727138dd56626c38b1f65b2ba216d4dfcd9b2b1821b7689c48be721e2252",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-zv5200-compaq-nx9105-compal-551e42/HP_Pavilion_zv5200_Compaq_nx9105_Compal_ASSY_LA-2392_Rev_1.0_Schematics.pdf",
+        "asset_id": 928802706
+      }
+    },
     {
       "id": "hp-pavilion-zv5000-zx5000-compal-la-1811-7b86ea",
       "title": "HP Pavilion ZV5000 ZX5000 Compal LA-1811 Schematics",
