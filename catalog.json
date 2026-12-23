@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:31:37Z",
+  "updated": "2026-12-23T13:31:46Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ig1000-pro-rev-2-03-9f0d9b",
+      "title": "GIGABYTE GA-8IG1000 PRO - REV 2.03",
+      "description": "",
+      "added": "2026-12-23T13:31:42Z",
+      "updated": "2026-12-23T13:31:42Z",
+      "release_id": 494635360,
+      "tag": "m-gigabyte-ga-8ig1000-pro-rev-2-03-9f0d9b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IG1000_PRO_-_REV_2.03.pdf",
+        "original_name": "GIGABYTE GA-8IG1000 PRO - REV 2.03.pdf",
+        "size": 944674,
+        "sha256": "3f496ad7d4ba29a5ae26e8b95928ec26df8ebb4cb69aac6f7ffb38343b9eaafb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ig1000-pro-rev-2-03-9f0d9b/GIGABYTE_GA-8IG1000_PRO_-_REV_2.03.pdf",
+        "asset_id": 928212346
+      }
+    },
     {
       "id": "gigabyte-ga-8ig1000-rev-3-1-20c124",
       "title": "GIGABYTE GA-8IG1000 - REV 3.1",
