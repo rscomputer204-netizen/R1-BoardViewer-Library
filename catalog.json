@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:28:28Z",
+  "updated": "2026-12-23T18:28:41Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-510-la-a621p-boardview-09cbc9",
+      "title": "ACER ASPIRE E1-510 LA-A621P BoardView",
+      "description": "",
+      "added": "2026-12-23T18:28:36Z",
+      "updated": "2026-12-23T18:28:36Z",
+      "release_id": 495042206,
+      "tag": "m-acer-aspire-e1-510-la-a621p-boardview-09cbc9",
+      "board": {
+        "name": "ACER_ASPIRE_E1-510_LA-A621P_BoardView.bdv",
+        "original_name": "ACER ASPIRE E1-510 LA-A621P BoardView.bdv",
+        "size": 514463,
+        "sha256": "48d3fb6df650e9851fe536c8c664dbe4d621a13031679da11f5465bd579ba73a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-510-la-a621p-boardview-09cbc9/ACER_ASPIRE_E1-510_LA-A621P_BoardView.bdv",
+        "asset_id": 929711898
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e-14-k4000-55zj-a4was-la-c61-dbbd26",
       "title": "Acer Aspire E 14 K4000-55ZJ A4WAS LA-C611P R1.0",
