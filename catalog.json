@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:43:03Z",
+  "updated": "2026-12-23T17:43:16Z",
   "models": [
+    {
+      "id": "e1080t-service-schematics-rev0-3-efrcom-1b2344",
+      "title": "E1080T Service Schematics rev0.3_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:43:12Z",
+      "updated": "2026-12-23T17:43:12Z",
+      "release_id": 494983679,
+      "tag": "m-e1080t-service-schematics-rev0-3-efrcom-1b2344",
+      "board": null,
+      "pdf": {
+        "name": "E1080T_Service_Schematics_rev0.3_efrcom.pdf",
+        "original_name": "E1080T Service Schematics rev0.3_efrcom.pdf",
+        "size": 160961,
+        "sha256": "8f0917bb55dc6d37627acfab8ff43f73518af1e434f7dc62600fff42a6c08314",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1080t-service-schematics-rev0-3-efrcom-1b2344/E1080T_Service_Schematics_rev0.3_efrcom.pdf",
+        "asset_id": 929491924
+      }
+    },
     {
       "id": "e1075l-service-manual-af3e69",
       "title": "E1075L Service Manual",
