@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:10:24Z",
+  "updated": "2026-12-23T11:10:37Z",
   "models": [
+    {
+      "id": "dell-latitude-3390-17810-1-schematic-cadee2",
+      "title": "Dell Latitude 3390 17810-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:10:29Z",
+      "updated": "2026-12-23T11:10:29Z",
+      "release_id": 494452518,
+      "tag": "m-dell-latitude-3390-17810-1-schematic-cadee2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3390_17810-1_Schematic.pdf",
+        "original_name": "Dell Latitude 3390 17810-1 Schematic.pdf",
+        "size": 4830067,
+        "sha256": "c296339242f0bec33fe35bcf1d5cbac1556a5aea81d7c58c1dc677201f217937",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3390-17810-1-schematic-cadee2/Dell_Latitude_3390_17810-1_Schematic.pdf",
+        "asset_id": 927541039
+      }
+    },
     {
       "id": "dell-latitude-3390-17810-1-boardview-2ceec6",
       "title": "Dell Latitude 3390 17810-1 Boardview",
