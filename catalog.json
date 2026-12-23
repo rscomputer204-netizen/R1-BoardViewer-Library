@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:47:31Z",
+  "updated": "2026-12-23T10:47:42Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3558-iris-hsw-bdw-14216-b94521",
+      "title": "Dell Inspiron 15 3558 Iris HSW_BDW 14216-1 RevA00",
+      "description": "",
+      "added": "2026-12-23T10:47:37Z",
+      "updated": "2026-12-23T10:47:37Z",
+      "release_id": 494423618,
+      "tag": "m-dell-inspiron-15-3558-iris-hsw-bdw-14216-b94521",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3558_Iris_HSW_BDW_14216-1_RevA00.pdf",
+        "original_name": "Dell Inspiron 15 3558 Iris HSW_BDW 14216-1 RevA00.pdf",
+        "size": 2454523,
+        "sha256": "7561b8e94cff05cef3e36010e1eef3c9d82b1200b18a2d72658dc2fb01e51a92",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3558-iris-hsw-bdw-14216-b94521/Dell_Inspiron_15_3558_Iris_HSW_BDW_14216-1_RevA00.pdf",
+        "asset_id": 927426653
+      }
+    },
     {
       "id": "dell-inspiron-15-3542-wistron-cedar-1326-584601",
       "title": "Dell Inspiron 15 3542 wistron cedar 13269 1 fx3mc Schematics",
