@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:55:59Z",
+  "updated": "2026-12-23T16:56:13Z",
   "models": [
+    {
+      "id": "71r-h14bt4-t830-h14bt01-4l-pdf-01b795",
+      "title": "71R-H14BT4-T830-H14BT01-4l PDF",
+      "description": "",
+      "added": "2026-12-23T16:56:07Z",
+      "updated": "2026-12-23T16:56:07Z",
+      "release_id": 494922136,
+      "tag": "m-71r-h14bt4-t830-h14bt01-4l-pdf-01b795",
+      "board": null,
+      "pdf": {
+        "name": "71R-H14BT4-T830-H14BT01-4l_PDF.pdf",
+        "original_name": "71R-H14BT4-T830-H14BT01-4l PDF .pdf",
+        "size": 906401,
+        "sha256": "b3805cd5c6319d74c7bc987985af0a6093bdbc01efb8fff3a094e4ea1d83ae7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-71r-h14bt4-t830-h14bt01-4l-pdf-01b795/71R-H14BT4-T830-H14BT01-4l_PDF.pdf",
+        "asset_id": 929253993
+      }
+    },
     {
       "id": "12-precaution-0f084b",
       "title": "12_Precaution",
