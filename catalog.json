@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:27:03Z",
+  "updated": "2026-12-23T08:27:13Z",
   "models": [
+    {
+      "id": "z94rp-3e1320",
+      "title": "Z94Rp",
+      "description": "",
+      "added": "2026-12-23T08:27:08Z",
+      "updated": "2026-12-23T08:27:08Z",
+      "release_id": 494245160,
+      "tag": "m-z94rp-3e1320",
+      "board": null,
+      "pdf": {
+        "name": "Z94Rp.pdf",
+        "original_name": "Z94Rp.pdf",
+        "size": 920897,
+        "sha256": "961d99ffb9d500a0970a9ad8db5fa737cd47beaed833cf1a58c6a6b4636a9bbe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z94rp-3e1320/Z94Rp.pdf",
+        "asset_id": 926760971
+      }
+    },
     {
       "id": "z94-r-1-1-5f0312",
       "title": "Z94_R-1.1",
