@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:30:46Z",
+  "updated": "2026-12-23T11:30:59Z",
   "models": [
+    {
+      "id": "dell-n5050-dv15-uma-caruso15-hr-h00rx-re-ec41cb",
+      "title": "Dell N5050 DV15 UMA Caruso15 HR H00RX Rev A00 MB 10316-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:30:53Z",
+      "updated": "2026-12-23T11:30:53Z",
+      "release_id": 494477556,
+      "tag": "m-dell-n5050-dv15-uma-caruso15-hr-h00rx-re-ec41cb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N5050_DV15_UMA_Caruso15_HR_H00RX_Rev_A00_MB_10316-1_Schematics.pdf",
+        "original_name": "Dell N5050 DV15 UMA Caruso15 HR H00RX Rev A00 MB 10316-1 Schematics.pdf",
+        "size": 1563029,
+        "sha256": "4641fa522b9f29bb20e8353a9458bab3b6cbba3097941aee8968cf079ea0843c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5050-dv15-uma-caruso15-hr-h00rx-re-ec41cb/Dell_N5050_DV15_UMA_Caruso15_HR_H00RX_Rev_A00_MB_10316-1_Schematics.pdf",
+        "asset_id": 927634375
+      }
+    },
     {
       "id": "dell-n5040-dv15-cp-10263-1-48-4ip01-011-01c4c1",
       "title": "Dell N5040 dv15 cp 10263-1 48.4IP01.011 Rev A00 Schematics",
