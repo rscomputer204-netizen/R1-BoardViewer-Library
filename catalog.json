@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:02:24Z",
+  "updated": "2026-12-23T12:02:35Z",
   "models": [
+    {
+      "id": "la-n411pr10-20231227100828-78c838",
+      "title": "LA-N411PR10_20231227100828",
+      "description": "",
+      "added": "2026-12-23T12:02:29Z",
+      "updated": "2026-12-23T12:02:29Z",
+      "release_id": 494516590,
+      "tag": "m-la-n411pr10-20231227100828-78c838",
+      "board": {
+        "name": "LA-N411PR10_20231227100828.cad",
+        "original_name": "LA-N411PR10_20231227100828.cad",
+        "size": 2732569,
+        "sha256": "77190a7b9e5740eaea09a8a8416f158394c30013036dc2089fbb02bbeb7851eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-n411pr10-20231227100828-78c838/LA-N411PR10_20231227100828.cad",
+        "asset_id": 927786697
+      },
+      "pdf": null
+    },
     {
       "id": "la-n411p-rev-1-0-schematic-7f2aee",
       "title": "LA-N411P rev 1.0 schematic",
