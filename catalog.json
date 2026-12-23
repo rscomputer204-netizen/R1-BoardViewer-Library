@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:12Z",
+  "updated": "2026-12-23T12:55:23Z",
   "models": [
+    {
+      "id": "gateway-id58-series-wistron-sjm50-mv-rev-03787e",
+      "title": "Gateway ID58 Series Wistron SJM50-MV RevSA Schematic",
+      "description": "",
+      "added": "2026-12-23T12:55:18Z",
+      "updated": "2026-12-23T12:55:18Z",
+      "release_id": 494584801,
+      "tag": "m-gateway-id58-series-wistron-sjm50-mv-rev-03787e",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_ID58_Series_Wistron_SJM50-MV_RevSA_Schematic.pdf",
+        "original_name": "Gateway ID58 Series Wistron SJM50-MV RevSA Schematic.pdf",
+        "size": 1140829,
+        "sha256": "85aa8318d564b2b10574d8f09831ef7382ec365404d367e5c24e00bddb7cf4d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-id58-series-wistron-sjm50-mv-rev-03787e/Gateway_ID58_Series_Wistron_SJM50-MV_RevSA_Schematic.pdf",
+        "asset_id": 928038365
+      }
+    },
     {
       "id": "gateway-id57h-p5lj0-p5ls0-compal-la-7221-f560e9",
       "title": "Gateway ID57H P5LJ0 & P5LS0 Compal LA-7221P R1.0 Schematic",
