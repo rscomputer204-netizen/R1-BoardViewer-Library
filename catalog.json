@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:38:29Z",
+  "updated": "2026-12-23T19:45:33Z",
   "models": [
+    {
+      "id": "dell-1440-wistron-alba-uma-148-4bk04-osa-67fd5c",
+      "title": "Dell 1440 Wistron ALBA UMA 148.4BK04.OSA 08243-SA Boardview",
+      "description": "",
+      "added": "2026-12-23T19:45:29Z",
+      "updated": "2026-12-23T19:45:29Z",
+      "release_id": 495138814,
+      "tag": "m-dell-1440-wistron-alba-uma-148-4bk04-osa-67fd5c",
+      "board": {
+        "name": "Dell_1440_Wistron_ALBA_UMA_148.4BK04.OSA_08243-SA_Boardview.brd",
+        "original_name": "Dell 1440 Wistron ALBA UMA 148.4BK04.OSA 08243-SA Boardview.brd",
+        "size": 228769,
+        "sha256": "d5aa5af7512f51bebff037689a33c393eb70655e9e4af4e69a2b4aa96ae6c68e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1440-wistron-alba-uma-148-4bk04-osa-67fd5c/Dell_1440_Wistron_ALBA_UMA_148.4BK04.OSA_08243-SA_Boardview.brd",
+        "asset_id": 930079071
+      },
+      "pdf": null
+    },
     {
       "id": "dabklgmb8d0-47e7f9",
       "title": "DABKLGMB8D0",
