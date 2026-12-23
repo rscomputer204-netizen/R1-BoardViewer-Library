@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:02:19Z",
+  "updated": "2026-12-23T15:02:30Z",
   "models": [
+    {
+      "id": "hp-elitebook-8730w-inventec-absolut-rev-d843b0",
+      "title": "HP Elitebook 8730W INVENTEC ABSOLUT Rev AX1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:02:26Z",
+      "updated": "2026-12-23T15:02:26Z",
+      "release_id": 494764659,
+      "tag": "m-hp-elitebook-8730w-inventec-absolut-rev-d843b0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_8730W_INVENTEC_ABSOLUT_Rev_AX1_Schematics.pdf",
+        "original_name": "HP Elitebook 8730W INVENTEC ABSOLUT Rev AX1 Schematics.pdf",
+        "size": 1066009,
+        "sha256": "7d8a9f9d4af70acf5f357912814f54d5833f8d1ed3ab63cceb3a560045b450ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8730w-inventec-absolut-rev-d843b0/HP_Elitebook_8730W_INVENTEC_ABSOLUT_Rev_AX1_Schematics.pdf",
+        "asset_id": 928671433
+      }
+    },
     {
       "id": "hp-elitebook-8540p-8540w-compal-la-4951p-959452",
       "title": "HP EliteBook 8540p 8540w Compal LA-4951P Rev 0.4 Schematics",
