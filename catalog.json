@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:32:32Z",
+  "updated": "2026-12-23T14:32:43Z",
   "models": [
+    {
+      "id": "hp-15-b142dx-quanta-u56-da0u56mb6e0-reve-2691dd",
+      "title": "HP 15-B142DX Quanta U56 DA0U56MB6E0 RevE schematics",
+      "description": "",
+      "added": "2026-12-23T14:32:40Z",
+      "updated": "2026-12-23T14:32:40Z",
+      "release_id": 494720999,
+      "tag": "m-hp-15-b142dx-quanta-u56-da0u56mb6e0-reve-2691dd",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-B142DX_Quanta_U56_DA0U56MB6E0_RevE_schematics.pdf",
+        "original_name": "HP 15-B142DX Quanta U56 DA0U56MB6E0 RevE schematics.pdf",
+        "size": 1004250,
+        "sha256": "77d663c2de16e661737a84411c479fa25563ece67a215500e8ab6f4ccca1dfd7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-b142dx-quanta-u56-da0u56mb6e0-reve-2691dd/HP_15-B142DX_Quanta_U56_DA0U56MB6E0_RevE_schematics.pdf",
+        "asset_id": 928523208
+      }
+    },
     {
       "id": "hp-15-ay001nx-bdl50-la-d702p-7675c7",
       "title": "HP 15-ay001nx BDL50 LA-D702P",
