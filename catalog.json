@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:08:30Z",
+  "updated": "2026-12-23T17:08:42Z",
   "models": [
+    {
+      "id": "gt-e1125-96c393",
+      "title": "Äí½«ª¬á_GT_E1125",
+      "description": "",
+      "added": "2026-12-23T17:08:38Z",
+      "updated": "2026-12-23T17:08:38Z",
+      "release_id": 494938819,
+      "tag": "m-gt-e1125-96c393",
+      "board": null,
+      "pdf": {
+        "name": "GT_E1125.pdf",
+        "original_name": "Äí½«ª¬á_GT_E1125.pdf",
+        "size": 290204,
+        "sha256": "82146936c8db95dcbb3ba74aec02ec30359a864f8377f9ebfbe54f823a454b3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gt-e1125-96c393/GT_E1125.pdf",
+        "asset_id": 929320774
+      }
+    },
     {
       "id": "agent-metro-pcs-8d1c32",
       "title": "Agent_metro_PCS",
