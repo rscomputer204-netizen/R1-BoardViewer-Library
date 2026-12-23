@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:03Z",
+  "updated": "2026-12-23T08:05:11Z",
   "models": [
+    {
+      "id": "asus-f80s-f81s-rev-1-1-570400",
+      "title": "ASUS_F80S_F81S_-_REV_1.1",
+      "description": "",
+      "added": "2026-12-23T08:05:07Z",
+      "updated": "2026-12-23T08:05:07Z",
+      "release_id": 494220321,
+      "tag": "m-asus-f80s-f81s-rev-1-1-570400",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F80S_F81S_-_REV_1.1.pdf",
+        "original_name": "ASUS_F80S_F81S_-_REV_1.1.pdf",
+        "size": 3381953,
+        "sha256": "019d4ebcea197bb6cb006e1f15bb6500e8f4856595da254a0b606681bfd187b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f80s-f81s-rev-1-1-570400/ASUS_F80S_F81S_-_REV_1.1.pdf",
+        "asset_id": 926660583
+      }
+    },
     {
       "id": "asus-f9s-8bee95",
       "title": "ASUS_F9S",
