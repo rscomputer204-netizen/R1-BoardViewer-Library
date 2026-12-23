@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:46:08Z",
+  "updated": "2026-12-23T17:46:22Z",
   "models": [
+    {
+      "id": "e1225f-service-manual-8cbdce",
+      "title": "E1225F Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:46:16Z",
+      "updated": "2026-12-23T17:46:16Z",
+      "release_id": 494987552,
+      "tag": "m-e1225f-service-manual-8cbdce",
+      "board": null,
+      "pdf": {
+        "name": "E1225F_Service_Manual.pdf",
+        "original_name": "E1225F Service Manual.pdf",
+        "size": 1693966,
+        "sha256": "fec38c5b2d08204dc93f9a80deb06994b1d298f31ad5a2f4a36757993e24a115",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1225f-service-manual-8cbdce/E1225F_Service_Manual.pdf",
+        "asset_id": 929507526
+      }
+    },
     {
       "id": "e1210s-service-schematics-rev0-4-efrcom-965214",
       "title": "E1210S Service Schematics rev0.4_efrcom",
