@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:59:56Z",
+  "updated": "2026-12-23T14:00:09Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ma74gm-s2h-rev-4-11-44f341",
+      "title": "GIGABYTE GA-MA74GM-S2H REV 4.11",
+      "description": "",
+      "added": "2026-12-23T14:00:03Z",
+      "updated": "2026-12-23T14:00:03Z",
+      "release_id": 494674713,
+      "tag": "m-gigabyte-ga-ma74gm-s2h-rev-4-11-44f341",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-MA74GM-S2H_REV_4.11.pdf",
+        "original_name": "GIGABYTE GA-MA74GM-S2H REV 4.11.pdf",
+        "size": 869205,
+        "sha256": "ac215dd22a6a3509c9146c15ace978f2890f1a9cf6cbb5a219eef8ed55767aac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ma74gm-s2h-rev-4-11-44f341/GIGABYTE_GA-MA74GM-S2H_REV_4.11.pdf",
+        "asset_id": 928355207
+      }
+    },
     {
       "id": "gigabyte-ga-m61vme-s2-r1-02-d3fdf6",
       "title": "GIGABYTE GA-M61VME-S2 R1.02",
