@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:30:27Z",
+  "updated": "2026-12-23T07:30:35Z",
   "models": [
+    {
+      "id": "asus-k40in-rev1-0-schematic-diagram-af1607",
+      "title": "ASUS K40IN Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:30:31Z",
+      "updated": "2026-12-23T07:30:31Z",
+      "release_id": 494184670,
+      "tag": "m-asus-k40in-rev1-0-schematic-diagram-af1607",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K40IN_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS K40IN Rev1.0 Schematic Diagram.pdf",
+        "size": 926805,
+        "sha256": "53218115f4b2dd19c3b17e1e671dee5575b07c86efa4b1b1a3a74acd554aa3e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40in-rev1-0-schematic-diagram-af1607/ASUS_K40IN_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926512474
+      }
+    },
     {
       "id": "asus-k40ij-k50ij-rev-1-1-e7df00",
       "title": "ASUS K40IJ K50IJ REV 1.1",
