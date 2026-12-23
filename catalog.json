@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:04Z",
+  "updated": "2026-12-23T11:33:15Z",
   "models": [
+    {
+      "id": "dell-precision-m6500-xm2-da0xm2mbag-rev-bb652f",
+      "title": "Dell Precision M6500 XM2 DA0XM2MBAG REV D Schematics",
+      "description": "",
+      "added": "2026-12-23T11:33:10Z",
+      "updated": "2026-12-23T11:33:10Z",
+      "release_id": 494480301,
+      "tag": "m-dell-precision-m6500-xm2-da0xm2mbag-rev-bb652f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M6500_XM2_DA0XM2MBAG_REV_D_Schematics.pdf",
+        "original_name": "Dell Precision M6500 XM2 DA0XM2MBAG REV D Schematics.pdf",
+        "size": 897440,
+        "sha256": "7582299120620e0be1823c1888590a55dee40fab5d5f4698cb1398a7f2710ad4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m6500-xm2-da0xm2mbag-rev-bb652f/Dell_Precision_M6500_XM2_DA0XM2MBAG_REV_D_Schematics.pdf",
+        "asset_id": 927644800
+      }
+    },
     {
       "id": "dell-precision-m6400-xm1-daxm1mb1ae0-rev-fce833",
       "title": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev E(A00) Schematics",
