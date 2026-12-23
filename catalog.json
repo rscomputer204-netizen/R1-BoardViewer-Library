@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:01Z",
+  "updated": "2026-12-23T07:26:10Z",
   "models": [
+    {
+      "id": "asus-f83vf-mb-r11-872466",
+      "title": "ASUS f83vf_mb_r11",
+      "description": "",
+      "added": "2026-12-23T07:26:06Z",
+      "updated": "2026-12-23T07:26:06Z",
+      "release_id": 494180120,
+      "tag": "m-asus-f83vf-mb-r11-872466",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_f83vf_mb_r11.pdf",
+        "original_name": "ASUS f83vf_mb_r11.pdf",
+        "size": 1027654,
+        "sha256": "5b48f67abadf2ab12c728e000c8cd67b4dd012e36be83cf90dbe68e02975f270",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f83vf-mb-r11-872466/ASUS_f83vf_mb_r11.pdf",
+        "asset_id": 926492523
+      }
+    },
     {
       "id": "asus-f83vf-rev1-1-schematic-diagram-fb08cb",
       "title": "ASUS F83Vf Rev1.1 Schematic Diagram",
