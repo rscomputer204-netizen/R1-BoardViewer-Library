@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:44:42Z",
+  "updated": "2026-12-23T07:44:51Z",
   "models": [
+    {
+      "id": "asus-s300ca-repair-guide-03be97",
+      "title": "Asus S300CA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:44:47Z",
+      "updated": "2026-12-23T07:44:47Z",
+      "release_id": 494199299,
+      "tag": "m-asus-s300ca-repair-guide-03be97",
+      "board": null,
+      "pdf": {
+        "name": "Asus_S300CA_Repair_Guide.pdf",
+        "original_name": "Asus S300CA Repair Guide.pdf",
+        "size": 906479,
+        "sha256": "bf287719c6ba9cbe57687230b495351a7bb0e9cb51bc2a4cc00bd8c25a30108c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s300ca-repair-guide-03be97/Asus_S300CA_Repair_Guide.pdf",
+        "asset_id": 926576006
+      }
+    },
     {
       "id": "asus-s121-ux20-rev-2-0-4975af",
       "title": "ASUS S121 UX20 REV 2.0",
