@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:27:37Z",
+  "updated": "2026-12-23T14:27:47Z",
   "models": [
+    {
+      "id": "fpi50-mb-a-h329p-rev-1-0-pdf-d6af26",
+      "title": "FPI50 MB A-H329P REV 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T14:27:43Z",
+      "updated": "2026-12-23T14:27:43Z",
+      "release_id": 494714024,
+      "tag": "m-fpi50-mb-a-h329p-rev-1-0-pdf-d6af26",
+      "board": null,
+      "pdf": {
+        "name": "FPI50_MB_A-H329P_REV_1.0_PDF.pdf",
+        "original_name": "FPI50 MB A-H329P REV 1.0 PDF .pdf",
+        "size": 4345628,
+        "sha256": "3d46ee119b3cae19cc96f51bd781177c30e10ccb00e58604db08d2451f850d43",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fpi50-mb-a-h329p-rev-1-0-pdf-d6af26/FPI50_MB_A-H329P_REV_1.0_PDF.pdf",
+        "asset_id": 928497351
+      }
+    },
     {
       "id": "faroe-dis-x32-mb-mv-18742-1-0gg02-pdf-ecafec",
       "title": "FAROE DIS X32 MB MV (18742-1 0GG02) PDF",
