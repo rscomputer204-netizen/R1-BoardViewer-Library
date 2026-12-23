@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:52:51Z",
+  "updated": "2026-12-23T10:53:02Z",
   "models": [
+    {
+      "id": "dell-inspiron-1100-compal-la-1452-rev-1c-16ce8d",
+      "title": "Dell Inspiron 1100 Compal LA-1452 Rev 1c Schematics",
+      "description": "",
+      "added": "2026-12-23T10:52:58Z",
+      "updated": "2026-12-23T10:52:58Z",
+      "release_id": 494430266,
+      "tag": "m-dell-inspiron-1100-compal-la-1452-rev-1c-16ce8d",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1100_Compal_LA-1452_Rev_1c_Schematics.pdf",
+        "original_name": "Dell Inspiron 1100 Compal LA-1452 Rev 1c Schematics.pdf",
+        "size": 697181,
+        "sha256": "37575dfdca06fcf05173f23c970df8ead81112ef29c30f979c912aeb1dd5900f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1100-compal-la-1452-rev-1c-16ce8d/Dell_Inspiron_1100_Compal_LA-1452_Rev_1c_Schematics.pdf",
+        "asset_id": 927453004
+      }
+    },
     {
       "id": "dell-inspiron-1100-compal-la-1452-rev-1-4dbbc1",
       "title": "Dell Inspiron 1100 Compal LA-1452 Rev 1.0 Schematics",
