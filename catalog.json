@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:34:29Z",
+  "updated": "2026-12-23T17:34:39Z",
   "models": [
+    {
+      "id": "compal-la-9641p-r1-0-pdf-7b2892",
+      "title": "compal_la-9641p_r1.0_PDF",
+      "description": "",
+      "added": "2026-12-23T17:34:35Z",
+      "updated": "2026-12-23T17:34:35Z",
+      "release_id": 494972581,
+      "tag": "m-compal-la-9641p-r1-0-pdf-7b2892",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-9641p_r1.0_PDF.pdf",
+        "original_name": "compal_la-9641p_r1.0_PDF.pdf",
+        "size": 1514734,
+        "sha256": "c6009eb37e28e08bb83a0fb5b3cca04f9bb906734cbdc3acc04fdcddcf007374",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-9641p-r1-0-pdf-7b2892/compal_la-9641p_r1.0_PDF.pdf",
+        "asset_id": 929451539
+      }
+    },
     {
       "id": "compal-valea-valeb-la-8127p-rev-1-0-ceaf2b",
       "title": "COMPAL VALEA VALEB LA-8127P Rev 1.0",
