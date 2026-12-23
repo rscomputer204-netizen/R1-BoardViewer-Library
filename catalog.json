@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:37:24Z",
+  "updated": "2026-12-23T15:37:38Z",
   "models": [
+    {
+      "id": "hp-quanta-g34a-dag34amb6d0-bdv-brd-1d2eaf",
+      "title": "HP Quanta_G34A_DAG34AMB6D0 (BDV)(.BRD)",
+      "description": "",
+      "added": "2026-12-23T15:37:32Z",
+      "updated": "2026-12-23T15:37:32Z",
+      "release_id": 494815037,
+      "tag": "m-hp-quanta-g34a-dag34amb6d0-bdv-brd-1d2eaf",
+      "board": {
+        "name": "HP_Quanta_G34A_DAG34AMB6D0_BDV_.BRD.brd",
+        "original_name": "HP Quanta_G34A_DAG34AMB6D0 (BDV)(.BRD).brd",
+        "size": 291940,
+        "sha256": "6c0cabb693db2e0d0b6b6b5751063b193c564361d88af35973a033e90d797a67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-quanta-g34a-dag34amb6d0-bdv-brd-1d2eaf/HP_Quanta_G34A_DAG34AMB6D0_BDV_.BRD.brd",
+        "asset_id": 928852565
+      },
+      "pdf": null
+    },
     {
       "id": "hp-probook-6550b-inventec-diesel-10-uma-94dc75",
       "title": "HP Probook 6550B Inventec Diesel 10 UMA 6050A2326601 Rev A01 Schematics",
