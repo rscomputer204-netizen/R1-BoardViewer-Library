@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:35:38Z",
+  "updated": "2026-12-23T07:35:47Z",
   "models": [
+    {
+      "id": "asus-m7v-rev1-1schematic-diagram-e5c9bc",
+      "title": "ASUS M7V Rev1.1Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:35:43Z",
+      "updated": "2026-12-23T07:35:43Z",
+      "release_id": 494190176,
+      "tag": "m-asus-m7v-rev1-1schematic-diagram-e5c9bc",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M7V_Rev1.1Schematic_Diagram.pdf",
+        "original_name": "ASUS M7V Rev1.1Schematic Diagram.pdf",
+        "size": 787602,
+        "sha256": "9ac17445679b043fc21917bec68f3860ca0a844e7a6975d734fb742989d3a0f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m7v-rev1-1schematic-diagram-e5c9bc/ASUS_M7V_Rev1.1Schematic_Diagram.pdf",
+        "asset_id": 926537346
+      }
+    },
     {
       "id": "asus-l5g-l5h-rev-1-0-3d0d95",
       "title": "ASUS L5G L5H REV 1.0",
