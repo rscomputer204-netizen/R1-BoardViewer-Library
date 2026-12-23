@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:14:42Z",
+  "updated": "2026-12-23T13:14:53Z",
   "models": [
+    {
+      "id": "gigabyte-8i915me-g-rev-1-03-8772de",
+      "title": "GIGABYTE 8I915ME-G - REV 1.03",
+      "description": "",
+      "added": "2026-12-23T13:14:49Z",
+      "updated": "2026-12-23T13:14:49Z",
+      "release_id": 494612030,
+      "tag": "m-gigabyte-8i915me-g-rev-1-03-8772de",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915ME-G_-_REV_1.03.pdf",
+        "original_name": "GIGABYTE 8I915ME-G - REV 1.03.pdf",
+        "size": 1396218,
+        "sha256": "77d179d894626e010574a709fb428d1daf4d67125edea156fdfa5904ca1ea275",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915me-g-rev-1-03-8772de/GIGABYTE_8I915ME-G_-_REV_1.03.pdf",
+        "asset_id": 928129738
+      }
+    },
     {
       "id": "gigabyte-8i915me-c-rev-1-02-74cefb",
       "title": "GIGABYTE 8I915ME-C - REV 1.02",
