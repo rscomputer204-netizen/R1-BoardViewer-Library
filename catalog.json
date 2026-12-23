@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:26Z",
+  "updated": "2026-12-23T07:32:34Z",
   "models": [
+    {
+      "id": "asus-k52n-x52n-rev1-0-schematic-diagram-020e5c",
+      "title": "Asus K52N X52N Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:32:30Z",
+      "updated": "2026-12-23T07:32:30Z",
+      "release_id": 494186866,
+      "tag": "m-asus-k52n-x52n-rev1-0-schematic-diagram-020e5c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K52N_X52N_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "Asus K52N X52N Rev1.0 Schematic Diagram.pdf",
+        "size": 765534,
+        "sha256": "fe62e3f96f8ac102f66ea1af8e0297e54f72ef8cb43d455e70a5cd81c04d7416",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k52n-x52n-rev1-0-schematic-diagram-020e5c/Asus_K52N_X52N_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926521693
+      }
+    },
     {
       "id": "asus-k52n-rev1-0-schematic-diagram-4485a6",
       "title": "Asus K52N Rev1.0 schematic Diagram",
