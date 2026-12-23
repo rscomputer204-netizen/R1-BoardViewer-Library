@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:00Z",
+  "updated": "2026-12-23T07:24:08Z",
   "models": [
+    {
+      "id": "asus-f7z-rev-2-0-e3dcec",
+      "title": "Asus F7Z - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:24:04Z",
+      "updated": "2026-12-23T07:24:04Z",
+      "release_id": 494178051,
+      "tag": "m-asus-f7z-rev-2-0-e3dcec",
+      "board": null,
+      "pdf": {
+        "name": "Asus_F7Z_-_REV_2.0.pdf",
+        "original_name": "Asus F7Z - REV 2.0.pdf",
+        "size": 1693169,
+        "sha256": "945e0ee782ad66b194d2f97d5028ff5604b50fe1788409b1461b7c9ad5fddd0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f7z-rev-2-0-e3dcec/Asus_F7Z_-_REV_2.0.pdf",
+        "asset_id": 926483381
+      }
+    },
     {
       "id": "asus-f7sr-rev1-1-schematic-diagram-777fab",
       "title": "ASUS F7Sr Rev1.1 Schematic Diagram",
