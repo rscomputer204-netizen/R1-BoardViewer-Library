@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:49Z",
+  "updated": "2026-12-23T08:15:57Z",
   "models": [
+    {
+      "id": "gl504gw-mb-4-x-boardview-pdf-bc476b",
+      "title": "GL504GW_MB 4.x boardview pdf",
+      "description": "",
+      "added": "2026-12-23T08:15:54Z",
+      "updated": "2026-12-23T08:15:54Z",
+      "release_id": 494231883,
+      "tag": "m-gl504gw-mb-4-x-boardview-pdf-bc476b",
+      "board": null,
+      "pdf": {
+        "name": "GL504GW_MB_4.x_boardview_pdf.pdf",
+        "original_name": "GL504GW_MB 4.x boardview pdf.pdf",
+        "size": 778417,
+        "sha256": "2edae37740cf713de436c85ca90ccd5a50fa5451bc24d8a1fdb537542bf26c69",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gl504gw-mb-4-x-boardview-pdf-bc476b/GL504GW_MB_4.x_boardview_pdf.pdf",
+        "asset_id": 926708310
+      }
+    },
     {
       "id": "g533qs-g733qs-inventec-g533-6050a3250201-b9acda",
       "title": "G533QS_G733QS Inventec G533-6050A3250201,6050A3250203 Rev 2.0 boardview PDF",
