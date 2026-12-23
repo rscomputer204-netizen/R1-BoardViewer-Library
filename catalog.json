@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:55:04Z",
+  "updated": "2026-12-23T14:55:16Z",
   "models": [
+    {
+      "id": "hp-dv4-compaq-cq40-compal-la-4117p-nbw20-804d5f",
+      "title": "HP DV4 COMPAQ CQ40 Compal LA-4117P NBW20 Rev 0.3 AMD Schematics",
+      "description": "",
+      "added": "2026-12-23T14:55:11Z",
+      "updated": "2026-12-23T14:55:11Z",
+      "release_id": 494753946,
+      "tag": "m-hp-dv4-compaq-cq40-compal-la-4117p-nbw20-804d5f",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4_COMPAQ_CQ40_Compal_LA-4117P_NBW20_Rev_0.3_AMD_Schematics.pdf",
+        "original_name": "HP DV4 COMPAQ CQ40 Compal LA-4117P NBW20 Rev 0.3 AMD Schematics.pdf",
+        "size": 1116644,
+        "sha256": "6b0ad284d8757d90b107535bf71ecbc2898566a3f6934446524bc08543b5caf1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4-compaq-cq40-compal-la-4117p-nbw20-804d5f/HP_DV4_COMPAQ_CQ40_Compal_LA-4117P_NBW20_Rev_0.3_AMD_Schematics.pdf",
+        "asset_id": 928633675
+      }
+    },
     {
       "id": "hp-dv3-la-4732p-uma-schematics-95cf1d",
       "title": "HP DV3 LA-4732P UMA Schematics",
