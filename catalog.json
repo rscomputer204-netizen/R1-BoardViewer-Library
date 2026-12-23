@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:36:27Z",
+  "updated": "2026-12-23T18:36:41Z",
   "models": [
+    {
+      "id": "compal-eh50f-la-h431p-rev-1-0-1660ti-boa-7dcd8a",
+      "title": "Compal EH50F LA-H431P Rev 1.0 1660ti BoardView",
+      "description": "",
+      "added": "2026-12-23T18:36:37Z",
+      "updated": "2026-12-23T18:36:37Z",
+      "release_id": 495052160,
+      "tag": "m-compal-eh50f-la-h431p-rev-1-0-1660ti-boa-7dcd8a",
+      "board": {
+        "name": "Compal_EH50F_LA-H431P_Rev_1.0_1660ti_BoardView.brd",
+        "original_name": "Compal EH50F LA-H431P  Rev 1.0 1660ti BoardView.brd",
+        "size": 704284,
+        "sha256": "df67077c4dd652281714ff14fe695b240a44cb26eae2088d10762b955deee576",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-eh50f-la-h431p-rev-1-0-1660ti-boa-7dcd8a/Compal_EH50F_LA-H431P_Rev_1.0_1660ti_BoardView.brd",
+        "asset_id": 929750467
+      },
+      "pdf": null
+    },
     {
       "id": "caltech-6050a2767601-mb-a01-modify01-bv-b707ae",
       "title": "CALTECH-6050A2767601-MB-A01-MODIFY01 BV",
