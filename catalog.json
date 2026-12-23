@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:41:12Z",
+  "updated": "2026-12-23T17:41:23Z",
   "models": [
+    {
+      "id": "e760-rev2-0-schematics-73d549",
+      "title": "E760 REV2_0_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:41:20Z",
+      "updated": "2026-12-23T17:41:20Z",
+      "release_id": 494981278,
+      "tag": "m-e760-rev2-0-schematics-73d549",
+      "board": null,
+      "pdf": {
+        "name": "E760_REV2_0_Schematics.pdf",
+        "original_name": "E760 REV2_0_Schematics.pdf",
+        "size": 387157,
+        "sha256": "000fdfd5cd32b81788b9cf530f8b0f9f438de293ad8cd40f0a1699e25bb89528",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e760-rev2-0-schematics-73d549/E760_REV2_0_Schematics.pdf",
+        "asset_id": 929482536
+      }
+    },
     {
       "id": "e740s-sm-15a242",
       "title": "E740S_sm",
