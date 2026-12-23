@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:35Z",
+  "updated": "2026-12-23T07:09:42Z",
   "models": [
+    {
+      "id": "aspire-3680-zr1mbcircuit-254f76",
+      "title": "Aspire_3680_ZR1MBcircuit",
+      "description": "",
+      "added": "2026-12-23T07:09:38Z",
+      "updated": "2026-12-23T07:09:38Z",
+      "release_id": 494159508,
+      "tag": "m-aspire-3680-zr1mbcircuit-254f76",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_3680_ZR1MBcircuit.pdf",
+        "original_name": "Aspire_3680_ZR1MBcircuit.pdf",
+        "size": 1070021,
+        "sha256": "37ff256cccfe24d27aa28109e711be371f6bca38da85895050c5766323849e3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-3680-zr1mbcircuit-254f76/Aspire_3680_ZR1MBcircuit.pdf",
+        "asset_id": 926421619
+      }
+    },
     {
       "id": "aspire-5560-wistron-grada-d-ag1-pdf-a2f354",
       "title": "Aspire 5560 Wistron Grada-D AG1 pdf",
