@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:47:30Z",
+  "updated": "2026-12-23T15:47:44Z",
   "models": [
+    {
+      "id": "la-e051p-r1-0-243212",
+      "title": "LA-E051P r1.0",
+      "description": "",
+      "added": "2026-12-23T15:47:39Z",
+      "updated": "2026-12-23T15:47:39Z",
+      "release_id": 494829085,
+      "tag": "m-la-e051p-r1-0-243212",
+      "board": {
+        "name": "LA-E051P_r1.0.brd",
+        "original_name": "LA-E051P r1.0.brd",
+        "size": 1082222,
+        "sha256": "dcb6dd8420f1edb9abe96634f228397b7926d6658c35d46e850ac51d1ccbe568",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e051p-r1-0-243212/LA-E051P_r1.0.brd",
+        "asset_id": 928904206
+      },
+      "pdf": null
+    },
     {
       "id": "la-d707p-la-d704p-la-e811p-pdf-920e68",
       "title": "LA-D707P _ LA-D704P_La-e811p PDF",
