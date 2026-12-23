@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:23:51Z",
+  "updated": "2026-12-23T16:24:11Z",
   "models": [
+    {
+      "id": "snickers-6050a2635701-mb-a02-boardview-83693b",
+      "title": "SNICKERS 6050A2635701-MB-A02 Boardview",
+      "description": "",
+      "added": "2026-12-23T16:24:03Z",
+      "updated": "2026-12-23T16:24:03Z",
+      "release_id": 494879555,
+      "tag": "m-snickers-6050a2635701-mb-a02-boardview-83693b",
+      "board": {
+        "name": "SNICKERS_6050A2635701-MB-A02_Boardview.cad",
+        "original_name": "SNICKERS 6050A2635701-MB-A02 Boardview.cad",
+        "size": 5513967,
+        "sha256": "04c5dced703650012532b96d6f9f71551ad5d1d88406b441401a6a24fefa1397",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-snickers-6050a2635701-mb-a02-boardview-83693b/SNICKERS_6050A2635701-MB-A02_Boardview.cad",
+        "asset_id": 929090184
+      },
+      "pdf": null
+    },
     {
       "id": "snickers-6050a2635701-mb-a02-boardview-b-a4cff1",
       "title": "SNICKERS 6050A2635701-MB-A02 BOARDVIEW (BDV)(.CAD)",
