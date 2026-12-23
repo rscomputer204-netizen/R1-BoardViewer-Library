@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:35:02Z",
+  "updated": "2026-12-23T11:35:23Z",
   "models": [
+    {
+      "id": "dell-studio-1569-quamta-rm6-intel-uma-an-e57470",
+      "title": "Dell Studio 1569 Quamta RM6 Intel UMA and Discrete GFX Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:35:17Z",
+      "updated": "2026-12-23T11:35:17Z",
+      "release_id": 494483032,
+      "tag": "m-dell-studio-1569-quamta-rm6-intel-uma-an-e57470",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1569_Quamta_RM6_Intel_UMA_and_Discrete_GFX_Rev_1A_Schematics.pdf",
+        "original_name": "Dell Studio 1569 Quamta RM6 Intel UMA and Discrete GFX Rev 1A Schematics.pdf",
+        "size": 1163849,
+        "sha256": "67fc82c6de59a384178061f16d29984228051c01be05d9d9d721766f9839a3ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1569-quamta-rm6-intel-uma-an-e57470/Dell_Studio_1569_Quamta_RM6_Intel_UMA_and_Discrete_GFX_Rev_1A_Schematics.pdf",
+        "asset_id": 927654809
+      }
+    },
     {
       "id": "dell-studio-1557-1558-quanta-fm9b-uma-re-f97216",
       "title": "Dell Studio 1557 1558 Quanta FM9B UMA Rev 3A Schematics",
