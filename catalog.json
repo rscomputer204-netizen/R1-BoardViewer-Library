@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:31:26Z",
+  "updated": "2026-12-23T14:31:36Z",
   "models": [
+    {
+      "id": "hp-15-ab-dax12amb6d0-quanta-x12-x12a-mb-7fbc6f",
+      "title": "HP 15-ab DAX12AMB6D0 Quanta X12 X12A-MB-6L-D",
+      "description": "",
+      "added": "2026-12-23T14:31:33Z",
+      "updated": "2026-12-23T14:31:33Z",
+      "release_id": 494719348,
+      "tag": "m-hp-15-ab-dax12amb6d0-quanta-x12-x12a-mb-7fbc6f",
+      "board": {
+        "name": "HP_15-ab_DAX12AMB6D0_Quanta_X12_X12A-MB-6L-D.bdv",
+        "original_name": "HP 15-ab DAX12AMB6D0 Quanta X12 X12A-MB-6L-D.bdv",
+        "size": 896229,
+        "sha256": "77dc0db79f8f112d1c61b12c8bad8660d0b79dfb83c38b4316435dc02aa0ab7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ab-dax12amb6d0-quanta-x12-x12a-mb-7fbc6f/HP_15-ab_DAX12AMB6D0_Quanta_X12_X12A-MB-6L-D.bdv",
+        "asset_id": 928517267
+      },
+      "pdf": null
+    },
     {
       "id": "hp-15-zbook-compal-la-9241p-vbl20-schema-9546a0",
       "title": "HP 15 ZBook Compal LA-9241P vbl20 Schematics",
