@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:23:20Z",
+  "updated": "2026-12-23T14:23:32Z",
   "models": [
+    {
+      "id": "compal-selene-3c-la-8351p-r0-1-nec-value-e4482b",
+      "title": "COMPAL SELENE 3C LA-8351P R0.1 (NEC VALUESTAR)",
+      "description": "",
+      "added": "2026-12-23T14:23:27Z",
+      "updated": "2026-12-23T14:23:27Z",
+      "release_id": 494707875,
+      "tag": "m-compal-selene-3c-la-8351p-r0-1-nec-value-e4482b",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_SELENE_3C_LA-8351P_R0.1_NEC_VALUESTAR.pdf",
+        "original_name": "COMPAL SELENE 3C LA-8351P R0.1 (NEC VALUESTAR).pdf",
+        "size": 1676625,
+        "sha256": "18b02fa49912420441efb820ed472e70a5535e59a6eebc36d3a54987af82be63",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-selene-3c-la-8351p-r0-1-nec-value-e4482b/COMPAL_SELENE_3C_LA-8351P_R0.1_NEC_VALUESTAR.pdf",
+        "asset_id": 928475099
+      }
+    },
     {
       "id": "compal-qla13-la-8502p-r10-lenovo-b545-edb601",
       "title": "COMPAL QLA13 LA-8502P R10 (LENOVO B545)",
