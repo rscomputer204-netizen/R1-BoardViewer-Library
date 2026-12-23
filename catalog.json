@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:52:40Z",
+  "updated": "2026-12-23T06:52:47Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m97a-051-7918-c000-a8ca22",
+      "title": "scheme-apple-macbook-m97a 051-7918_c000.macbook a1278 mcp79",
+      "description": "",
+      "added": "2026-12-23T06:52:44Z",
+      "updated": "2026-12-23T06:52:44Z",
+      "release_id": 494143410,
+      "tag": "m-scheme-apple-macbook-m97a-051-7918-c000-a8ca22",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m97a_051-7918_c000.macbook_a1278_mcp79.pdf",
+        "original_name": "scheme-apple-macbook-m97a 051-7918_c000.macbook a1278 mcp79.pdf",
+        "size": 1426234,
+        "sha256": "ebeb80c71a8630e9a2890bc3e8c3cb30caa44162a5d67c1f4229629057ca7769",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m97a-051-7918-c000-a8ca22/scheme-apple-macbook-m97a_051-7918_c000.macbook_a1278_mcp79.pdf",
+        "asset_id": 926348361
+      }
+    },
     {
       "id": "scheme-apple-macbook-m97-051-7537-a000-1-53e257",
       "title": "scheme-apple-macbook-m97_051-7537_a000[1].schematic",
