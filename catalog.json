@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:29:13Z",
+  "updated": "2026-12-23T13:29:25Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i945p-g-rh-10a-aa1a31",
+      "title": "GIGABYTE GA-8I945P-G-RH 10A",
+      "description": "",
+      "added": "2026-12-23T13:29:20Z",
+      "updated": "2026-12-23T13:29:20Z",
+      "release_id": 494632262,
+      "tag": "m-gigabyte-ga-8i945p-g-rh-10a-aa1a31",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I945P-G-RH_10A.pdf",
+        "original_name": "GIGABYTE GA-8I945P-G-RH 10A.pdf",
+        "size": 968256,
+        "sha256": "56c355ac8b81bee8c811acd68fbc14b138e011dfb30ad444dbde153ed87a5578",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i945p-g-rh-10a-aa1a31/GIGABYTE_GA-8I945P-G-RH_10A.pdf",
+        "asset_id": 928200427
+      }
+    },
     {
       "id": "gigabyte-ga-8i945g-pro-r1-0-d4bfad",
       "title": "GIGABYTE GA-8I945G-PRO R1.0",
