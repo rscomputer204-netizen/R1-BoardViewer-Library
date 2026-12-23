@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:23Z",
+  "updated": "2026-12-23T07:31:31Z",
   "models": [
+    {
+      "id": "asus-k43sv-rev3-0-rg-1ce57a",
+      "title": "asus K43SV rev3.0 RG",
+      "description": "",
+      "added": "2026-12-23T07:31:26Z",
+      "updated": "2026-12-23T07:31:26Z",
+      "release_id": 494185652,
+      "tag": "m-asus-k43sv-rev3-0-rg-1ce57a",
+      "board": null,
+      "pdf": {
+        "name": "asus_K43SV_rev3.0_RG.pdf",
+        "original_name": "asus K43SV rev3.0 RG.pdf",
+        "size": 626773,
+        "sha256": "0d07376a32d4a635f67b9bfcc50eadcbaef463e36644cab8ff51fd0249d45108",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k43sv-rev3-0-rg-1ce57a/asus_K43SV_rev3.0_RG.pdf",
+        "asset_id": 926516616
+      }
+    },
     {
       "id": "asus-k43b-k43br-k43u-x43b-pbl50-la-7321p-6908b0",
       "title": "Asus K43B K43BR K43U X43B PBL50 LA-7321P Rev0.22 Schematic",
