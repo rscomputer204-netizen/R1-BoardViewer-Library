@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:40:49Z",
+  "updated": "2026-12-23T12:41:01Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-e8310-inventec-649878",
+      "title": "Fujitsu-Siemens LifeBook E8310 Inventec J11 Eagle Rev0.4 schematic",
+      "description": "",
+      "added": "2026-12-23T12:40:56Z",
+      "updated": "2026-12-23T12:40:56Z",
+      "release_id": 494566224,
+      "tag": "m-fujitsu-siemens-lifebook-e8310-inventec-649878",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu-Siemens_LifeBook_E8310_Inventec_J11_Eagle_Rev0.4_schematic.pdf",
+        "original_name": "Fujitsu-Siemens LifeBook E8310 Inventec J11 Eagle Rev0.4 schematic.pdf",
+        "size": 1714641,
+        "sha256": "b0d96e32938ec7ce68f280aeba0640abaa628a60dc2fbc4bc22861b32c88ed9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-e8310-inventec-649878/Fujitsu-Siemens_LifeBook_E8310_Inventec_J11_Eagle_Rev0.4_schematic.pdf",
+        "asset_id": 927968983
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-si2636-fic-mr030-r-2c58d7",
       "title": "Fujitsu-Siemens Amilo Si2636 Fic MR030 Rev0.6 schematic",
