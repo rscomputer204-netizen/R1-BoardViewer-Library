@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:40:11Z",
+  "updated": "2026-12-23T10:40:21Z",
   "models": [
+    {
+      "id": "dell-alienware-17-la-b753p-rev0-1-x00-684fc3",
+      "title": "Dell Alienware 17 LA-B753P Rev0.1(X00)",
+      "description": "",
+      "added": "2026-12-23T10:40:17Z",
+      "updated": "2026-12-23T10:40:17Z",
+      "release_id": 494414391,
+      "tag": "m-dell-alienware-17-la-b753p-rev0-1-x00-684fc3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_17_LA-B753P_Rev0.1_X00.pdf",
+        "original_name": "Dell Alienware 17 LA-B753P Rev0.1(X00).pdf",
+        "size": 1978590,
+        "sha256": "947df67ee4f4a57271209ae9e2c58fbcd1a9e0ad2d6e7efbeb6c2751e6e359b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-17-la-b753p-rev0-1-x00-684fc3/Dell_Alienware_17_LA-B753P_Rev0.1_X00.pdf",
+        "asset_id": 927390232
+      }
+    },
     {
       "id": "dell-alienware-13-r2-compal-la-c901p-rev-acd7a0",
       "title": "Dell Alienware 13 R2 Compal LA-C901P Rev1.0(A00) Schematics",
