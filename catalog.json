@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:46:49Z",
+  "updated": "2026-12-23T19:47:02Z",
   "models": [
+    {
+      "id": "dell-latitude-3340-wistron-dlr30-round-r-c434a6",
+      "title": "Dell Latitude 3340 Wistron DLR30 Round Rock 13.3 UMA 13229-1",
+      "description": "",
+      "added": "2026-12-23T19:46:57Z",
+      "updated": "2026-12-23T19:46:57Z",
+      "release_id": 495140676,
+      "tag": "m-dell-latitude-3340-wistron-dlr30-round-r-c434a6",
+      "board": {
+        "name": "Dell_Latitude_3340_Wistron_DLR30_Round_Rock_13.3_UMA_13229-1.cad",
+        "original_name": "Dell Latitude 3340 Wistron DLR30 Round Rock 13.3 UMA 13229-1.cad",
+        "size": 2050282,
+        "sha256": "8f4fb295880350b03260f184e65ae9b625b7eb8a8efbbec4d5f6a348271dafc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3340-wistron-dlr30-round-r-c434a6/Dell_Latitude_3340_Wistron_DLR30_Round_Rock_13.3_UMA_13229-1.cad",
+        "asset_id": 930086497
+      },
+      "pdf": null
+    },
     {
       "id": "dell-inspiron-1464-1564-1764-um3b-boardv-13b988",
       "title": "Dell Inspiron 1464 1564 1764 UM3B boardview",
