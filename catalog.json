@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:49:57Z",
+  "updated": "2026-12-23T13:50:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-f2a68hm-ds2-rev-1-01-d2ec2c",
+      "title": "GIGABYTE GA-F2A68HM-DS2 REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:50:03Z",
+      "updated": "2026-12-23T13:50:03Z",
+      "release_id": 494660963,
+      "tag": "m-gigabyte-ga-f2a68hm-ds2-rev-1-01-d2ec2c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-F2A68HM-DS2_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-F2A68HM-DS2 REV 1.01.pdf",
+        "size": 719194,
+        "sha256": "98f4b79c5ca71335340190ba0d4496b0d079872442c96c2a807d86cf7d25fc9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-f2a68hm-ds2-rev-1-01-d2ec2c/GIGABYTE_GA-F2A68HM-DS2_REV_1.01.pdf",
+        "asset_id": 928306603
+      }
+    },
     {
       "id": "gigabyte-ga-ep45-ud3r-rev-1-61-pdf-board-f9194d",
       "title": "GIGABYTE GA-EP45-UD3R REV 1.61 (PDF BOARDVIEW)",
