@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:08:37Z",
+  "updated": "2026-12-23T14:08:49Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z97x-gaming-g1-rev-1-0-fd6bb8",
+      "title": "GIGABYTE GA-Z97X GAMING G1 REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:08:44Z",
+      "updated": "2026-12-23T14:08:44Z",
+      "release_id": 494687110,
+      "tag": "m-gigabyte-ga-z97x-gaming-g1-rev-1-0-fd6bb8",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z97X_GAMING_G1_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-Z97X GAMING G1 REV 1.0.pdf",
+        "size": 14490434,
+        "sha256": "d3aba1a45a5cca2f3556a8d40234341b956fc1e03739a3d9c925ada2001b7637",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z97x-gaming-g1-rev-1-0-fd6bb8/GIGABYTE_GA-Z97X_GAMING_G1_REV_1.0.pdf",
+        "asset_id": 928402117
+      }
+    },
     {
       "id": "gigabyte-ga-z97x-gaming-g1-rev-1-0-pdf-e75a4f",
       "title": "GIGABYTE GA-Z97X GAMING G1 REV 1.0 PDF",
