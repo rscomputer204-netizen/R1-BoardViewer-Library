@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:36:05Z",
+  "updated": "2026-12-23T14:36:17Z",
   "models": [
+    {
+      "id": "hp-540-dv2-quanta-ql6-rev-2a-schematics-e73da2",
+      "title": "HP 540 DV2 Quanta QL6 Rev 2A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:36:13Z",
+      "updated": "2026-12-23T14:36:13Z",
+      "release_id": 494726234,
+      "tag": "m-hp-540-dv2-quanta-ql6-rev-2a-schematics-e73da2",
+      "board": null,
+      "pdf": {
+        "name": "HP_540_DV2_Quanta_QL6_Rev_2A_Schematics.pdf",
+        "original_name": "HP 540 DV2 Quanta QL6 Rev 2A Schematics.pdf",
+        "size": 854436,
+        "sha256": "dd5b6d8a7522025c6332d2de6979f385b91dd797b1855aacca67c7bb111c4ff4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-540-dv2-quanta-ql6-rev-2a-schematics-e73da2/HP_540_DV2_Quanta_QL6_Rev_2A_Schematics.pdf",
+        "asset_id": 928542062
+      }
+    },
     {
       "id": "hp-500-510-compal-la-3361p-rev-1-0-schem-4bdf45",
       "title": "hp 500 510 Compal LA-3361p Rev 1.0 Schematics",
