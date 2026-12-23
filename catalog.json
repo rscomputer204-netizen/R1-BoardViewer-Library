@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:20:34Z",
+  "updated": "2026-12-23T15:20:46Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv7-compal-la-4081p-uma-rev-1ac218",
+      "title": "HP Pavilion DV7 Compal LA-4081P UMA Rev 0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:20:42Z",
+      "updated": "2026-12-23T15:20:42Z",
+      "release_id": 494791329,
+      "tag": "m-hp-pavilion-dv7-compal-la-4081p-uma-rev-1ac218",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV7_Compal_LA-4081P_UMA_Rev_0.3_Schematics.pdf",
+        "original_name": "HP Pavilion DV7 Compal LA-4081P UMA Rev 0.3 Schematics.pdf",
+        "size": 736064,
+        "sha256": "a983456afde4b5bd05ed10e45089263470413bffde1e544e8a8709d1ea798d9d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv7-compal-la-4081p-uma-rev-1ac218/HP_Pavilion_DV7_Compal_LA-4081P_UMA_Rev_0.3_Schematics.pdf",
+        "asset_id": 928765848
+      }
+    },
     {
       "id": "hp-pavilion-dv7-compal-la-4042p-jal21-ja-30cdfa",
       "title": "HP Pavilion DV7 Compal LA-4042P JAL21(JAL22) Discrete Rev 0.1 Schematics",
