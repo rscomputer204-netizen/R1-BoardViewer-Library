@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:12:34Z",
+  "updated": "2026-12-23T07:12:42Z",
   "models": [
+    {
+      "id": "asus-a6f-rev-1-1-schematic-7338eb",
+      "title": "Asus A6F Rev.1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:12:38Z",
+      "updated": "2026-12-23T07:12:38Z",
+      "release_id": 494165838,
+      "tag": "m-asus-a6f-rev-1-1-schematic-7338eb",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A6F_Rev.1.1_Schematic.pdf",
+        "original_name": "Asus A6F Rev.1.1 Schematic.pdf",
+        "size": 883559,
+        "sha256": "ccd6ba759ef29edafa8b7475120bee2ce031de7fe6d53b32ad4f9b061b90c780",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6f-rev-1-1-schematic-7338eb/Asus_A6F_Rev.1.1_Schematic.pdf",
+        "asset_id": 926434695
+      }
+    },
     {
       "id": "asus-a3v-rev1-1-schematic-40ef95",
       "title": "Asus A3V Rev1.1 Schematic",
