@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:20:46Z",
+  "updated": "2026-12-23T17:21:00Z",
   "models": [
+    {
+      "id": "b3410w-service-manual-8876d4",
+      "title": "B3410W Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:20:54Z",
+      "updated": "2026-12-23T17:20:54Z",
+      "release_id": 494954958,
+      "tag": "m-b3410w-service-manual-8876d4",
+      "board": null,
+      "pdf": {
+        "name": "B3410W_Service_Manual.pdf",
+        "original_name": "B3410W Service Manual.pdf",
+        "size": 3722508,
+        "sha256": "017382d7ede009fcaad51de985a767ec2c97ffd7990ad6f674145a6f906dc23f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b3410w-service-manual-8876d4/B3410W_Service_Manual.pdf",
+        "asset_id": 929383743
+      }
+    },
     {
       "id": "b3410-service-manual-886159",
       "title": "B3410_Service_Manual",
