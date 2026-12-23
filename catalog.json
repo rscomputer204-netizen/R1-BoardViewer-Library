@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:42Z",
+  "updated": "2026-12-23T07:09:50Z",
   "models": [
+    {
+      "id": "aspire-5551-5551g-la-5912p-24f887",
+      "title": "Aspire_5551_5551G LA-5912P",
+      "description": "",
+      "added": "2026-12-23T07:09:46Z",
+      "updated": "2026-12-23T07:09:46Z",
+      "release_id": 494159806,
+      "tag": "m-aspire-5551-5551g-la-5912p-24f887",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5551_5551G_LA-5912P.pdf",
+        "original_name": "Aspire_5551_5551G LA-5912P.pdf",
+        "size": 718966,
+        "sha256": "fb57fb561d2c331d63d4a1bb19028e716a7c17d60c0ef6b36821e5bcccefae7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5551-5551g-la-5912p-24f887/Aspire_5551_5551G_LA-5912P.pdf",
+        "asset_id": 926422191
+      }
+    },
     {
       "id": "aspire-3680-zr1mbcircuit-254f76",
       "title": "Aspire_3680_ZR1MBcircuit",
