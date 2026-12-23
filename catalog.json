@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:58:34Z",
+  "updated": "2026-12-23T13:58:45Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h110m-h-ddr3-1-0-pdf-boardvi-9b74af",
+      "title": "GIGABYTE GA-H110M-H-DDR3-1.0 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:58:41Z",
+      "updated": "2026-12-23T13:58:41Z",
+      "release_id": 494672770,
+      "tag": "m-gigabyte-ga-h110m-h-ddr3-1-0-pdf-boardvi-9b74af",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H110M-H-DDR3-1.0_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-H110M-H-DDR3-1.0 (PDF BOARDVIEW).pdf",
+        "size": 83734,
+        "sha256": "9721066c4986a15d6267a0ae5aa44093904d8407fb182c6f851e5ade4656c79a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h110m-h-ddr3-1-0-pdf-boardvi-9b74af/GIGABYTE_GA-H110M-H-DDR3-1.0_PDF_BOARDVIEW.pdf",
+        "asset_id": 928348493
+      }
+    },
     {
       "id": "gigabyte-ga-h110m-h-ddr3-rev-1-0-b39d05",
       "title": "GIGABYTE GA-H110M-H DDR3 REV. 1.0",
