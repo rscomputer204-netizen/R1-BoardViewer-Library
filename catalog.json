@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:05Z",
+  "updated": "2026-12-23T07:16:13Z",
   "models": [
+    {
+      "id": "asus-a45v-a45vd-compal-la-8224p-rev0-2-s-5c19a1",
+      "title": "Asus A45V_A45VD Compal LA-8224P Rev0.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:16:09Z",
+      "updated": "2026-12-23T07:16:09Z",
+      "release_id": 494169954,
+      "tag": "m-asus-a45v-a45vd-compal-la-8224p-rev0-2-s-5c19a1",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A45V_A45VD_Compal_LA-8224P_Rev0.2_schematic.pdf",
+        "original_name": "Asus A45V_A45VD Compal LA-8224P Rev0.2 schematic.pdf",
+        "size": 1223878,
+        "sha256": "91e1c4152ec669c2ccae2a9570a2b53bbb6bfbfb7e9ac204f4704ff26333fecb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a45v-a45vd-compal-la-8224p-rev0-2-s-5c19a1/Asus_A45V_A45VD_Compal_LA-8224P_Rev0.2_schematic.pdf",
+        "asset_id": 926449348
+      }
+    },
     {
       "id": "asus-a8sc-troubleshooting-guide-105b40",
       "title": "ASUS A8Sc Troubleshooting Guide",
