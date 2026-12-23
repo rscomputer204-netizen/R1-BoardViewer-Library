@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:39:08Z",
+  "updated": "2026-12-23T07:39:17Z",
   "models": [
+    {
+      "id": "asus-n501jw-repair-guide-48194f",
+      "title": "Asus N501JW Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:39:12Z",
+      "updated": "2026-12-23T07:39:12Z",
+      "release_id": 494193660,
+      "tag": "m-asus-n501jw-repair-guide-48194f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_N501JW_Repair_Guide.pdf",
+        "original_name": "Asus N501JW Repair Guide.pdf",
+        "size": 784717,
+        "sha256": "1991aca156d25d1f5b035000253b1acd3fc2464d0bc6094f004ba11e938318ad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n501jw-repair-guide-48194f/Asus_N501JW_Repair_Guide.pdf",
+        "asset_id": 926552760
+      }
+    },
     {
       "id": "asus-n501jw-repair-guide-eb35b3",
       "title": "ASUS N501JW (REPAIR GUIDE)",
