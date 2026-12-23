@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:35:17Z",
+  "updated": "2026-12-23T10:35:27Z",
   "models": [
+    {
+      "id": "compal-la-d671p-r10-boardview-77bf88",
+      "title": "COMPAL LA-D671P-R10 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T10:35:23Z",
+      "updated": "2026-12-23T10:35:23Z",
+      "release_id": 494408610,
+      "tag": "m-compal-la-d671p-r10-boardview-77bf88",
+      "board": {
+        "name": "COMPAL_LA-D671P-R10_BOARDVIEW.bdv",
+        "original_name": "COMPAL LA-D671P-R10 (BOARDVIEW).bdv",
+        "size": 705666,
+        "sha256": "081f1476a44d49acf2a1903c9f5d359434a4409bef64933895e076e94362cb3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d671p-r10-boardview-77bf88/COMPAL_LA-D671P-R10_BOARDVIEW.bdv",
+        "asset_id": 927366411
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-c611p-r10-boardview-97036f",
       "title": "COMPAL LA-C611P R10 (BOARDVIEW)",
