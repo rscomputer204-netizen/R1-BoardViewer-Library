@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:18:12Z",
+  "updated": "2026-12-23T07:18:20Z",
   "models": [
+    {
+      "id": "asus-eee-pc-900-900sd-rev1-0g-schematic-d84eed",
+      "title": "ASUS Eee PC 900_900SD Rev1.0G schematic",
+      "description": "",
+      "added": "2026-12-23T07:18:16Z",
+      "updated": "2026-12-23T07:18:16Z",
+      "release_id": 494172109,
+      "tag": "m-asus-eee-pc-900-900sd-rev1-0g-schematic-d84eed",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Eee_PC_900_900SD_Rev1.0G_schematic.pdf",
+        "original_name": "ASUS Eee PC 900_900SD Rev1.0G schematic.pdf",
+        "size": 887493,
+        "sha256": "9b38415ff8aab823e47b52038836bba72c131e009c6c5796e5f4146003ac8621",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-900-900sd-rev1-0g-schematic-d84eed/ASUS_Eee_PC_900_900SD_Rev1.0G_schematic.pdf",
+        "asset_id": 926458592
+      }
+    },
     {
       "id": "asus-eee-pc-701-p701-rev1-2g-shematic-2aebb0",
       "title": "ASUS Eee PC 701_P701 Rev1.2G Shematic",
