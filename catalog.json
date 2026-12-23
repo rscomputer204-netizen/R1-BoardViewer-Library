@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:10:10Z",
+  "updated": "2026-12-23T15:10:22Z",
   "models": [
+    {
+      "id": "hp-mini-311-pavilion-dm1-quanta-fp7-culv-2fb4b7",
+      "title": "HP Mini 311 Pavilion DM1 Quanta FP7 CULV Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:10:17Z",
+      "updated": "2026-12-23T15:10:17Z",
+      "release_id": 494776170,
+      "tag": "m-hp-mini-311-pavilion-dm1-quanta-fp7-culv-2fb4b7",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_311_Pavilion_DM1_Quanta_FP7_CULV_Rev_1A_Schematics.pdf",
+        "original_name": "HP Mini 311 Pavilion DM1 Quanta FP7 CULV Rev 1A Schematics.pdf",
+        "size": 792366,
+        "sha256": "afeb02d7aacfd284438bb83c4e49ad9dc5fa8ad2630878f7f94187c7a23c8373",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-311-pavilion-dm1-quanta-fp7-culv-2fb4b7/HP_Mini_311_Pavilion_DM1_Quanta_FP7_CULV_Rev_1A_Schematics.pdf",
+        "asset_id": 928713454
+      }
+    },
     {
       "id": "hp-mini-210-ddr3-quanta-annika1-1-rev-1a-e5565f",
       "title": "HP Mini 210 DDR3 Quanta Annika1.1 Rev 1A Schematics",
