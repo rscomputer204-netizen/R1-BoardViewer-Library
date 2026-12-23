@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:26:59Z",
+  "updated": "2026-12-23T11:27:12Z",
   "models": [
+    {
+      "id": "dell-latitude-e7250-compal-la-a972p-aso5-4cb0a5",
+      "title": "Dell Latitude E7250 Compal LA-A972P ASO56 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:27:07Z",
+      "updated": "2026-12-23T11:27:07Z",
+      "release_id": 494473007,
+      "tag": "m-dell-latitude-e7250-compal-la-a972p-aso5-4cb0a5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E7250_Compal_LA-A972P_ASO56_Schematics.pdf",
+        "original_name": "Dell Latitude E7250 Compal LA-A972P ASO56 Schematics.pdf",
+        "size": 909634,
+        "sha256": "f24766d9039c60957a10239c1111b9556b8866d999a591dc09b132696632b676",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7250-compal-la-a972p-aso5-4cb0a5/Dell_Latitude_E7250_Compal_LA-A972P_ASO56_Schematics.pdf",
+        "asset_id": 927616914
+      }
+    },
     {
       "id": "dell-latitude-e7250-compal-la-a971p-rev-a2ebe3",
       "title": "Dell Latitude E7250 Compal LA-A971P Rev 0.3 Schematics",
