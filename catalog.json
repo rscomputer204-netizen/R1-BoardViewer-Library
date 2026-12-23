@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:10:26Z",
+  "updated": "2026-12-23T14:10:39Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z270-phoenix-gaming-rev-1-0-c59c6c",
+      "title": "Gigabyte GA-Z270-Phoenix-Gaming Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T14:10:33Z",
+      "updated": "2026-12-23T14:10:33Z",
+      "release_id": 494689693,
+      "tag": "m-gigabyte-ga-z270-phoenix-gaming-rev-1-0-c59c6c",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-Z270-Phoenix-Gaming_Rev_1.0_BoardView.pdf",
+        "original_name": "Gigabyte GA-Z270-Phoenix-Gaming Rev 1.0 BoardView.pdf",
+        "size": 1654466,
+        "sha256": "db6c140f1c81cf996c8cceedc7e644c3702bb10dbbbb20daba99dbb845cf1b27",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z270-phoenix-gaming-rev-1-0-c59c6c/Gigabyte_GA-Z270-Phoenix-Gaming_Rev_1.0_BoardView.pdf",
+        "asset_id": 928412186
+      }
+    },
     {
       "id": "gigabyte-ga-z270-gaming-k3-rev-1-01-boar-c6d624",
       "title": "GIGABYTE GA-Z270 GAMING-K3 REV 1.01 (BOARDVIEW)",
