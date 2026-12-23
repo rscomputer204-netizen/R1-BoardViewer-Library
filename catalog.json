@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:38:08Z",
+  "updated": "2026-12-23T17:38:21Z",
   "models": [
+    {
+      "id": "e310-schematics-b7331c",
+      "title": "E310_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:38:17Z",
+      "updated": "2026-12-23T17:38:17Z",
+      "release_id": 494977399,
+      "tag": "m-e310-schematics-b7331c",
+      "board": null,
+      "pdf": {
+        "name": "E310_Schematics.pdf",
+        "original_name": "E310_Schematics.pdf",
+        "size": 589559,
+        "sha256": "c06e4acf1d47231623c7c3c6f52a0ea440d112b4c1d6080fc25caad5d3319874",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e310-schematics-b7331c/E310_Schematics.pdf",
+        "asset_id": 929467685
+      }
+    },
     {
       "id": "e300-schematics-rev1-2a-3ba764",
       "title": "E300_Schematics_rev1_2A",
