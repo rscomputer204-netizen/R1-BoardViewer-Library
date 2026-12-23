@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:17:31Z",
+  "updated": "2026-12-23T17:17:45Z",
   "models": [
+    {
+      "id": "avidtm-4g-eng-c49d7e",
+      "title": "AvidTM_4G_Eng",
+      "description": "",
+      "added": "2026-12-23T17:17:38Z",
+      "updated": "2026-12-23T17:17:38Z",
+      "release_id": 494950549,
+      "tag": "m-avidtm-4g-eng-c49d7e",
+      "board": null,
+      "pdf": {
+        "name": "AvidTM_4G_Eng.pdf",
+        "original_name": "AvidTM_4G_Eng.pdf",
+        "size": 6304559,
+        "sha256": "eace639acd0706c385a1d91a7b202ce0349593bc05849f070c669043a0bdb4e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-avidtm-4g-eng-c49d7e/AvidTM_4G_Eng.pdf",
+        "asset_id": 929366174
+      }
+    },
     {
       "id": "avid-4-um-english-bbc010",
       "title": "Avid_4_UM_English",
