@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:46Z",
+  "updated": "2026-12-23T07:17:54Z",
   "models": [
+    {
+      "id": "asus-e502na-repair-guide-f98a1f",
+      "title": "Asus E502NA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:17:50Z",
+      "updated": "2026-12-23T07:17:50Z",
+      "release_id": 494171693,
+      "tag": "m-asus-e502na-repair-guide-f98a1f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_E502NA_Repair_Guide.pdf",
+        "original_name": "Asus E502NA Repair Guide.pdf",
+        "size": 662043,
+        "sha256": "ba5c70317204afdcd8ed7bbf9c7a4f45d75f6c19bacca95043fe4054a5bae438",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-e502na-repair-guide-f98a1f/Asus_E502NA_Repair_Guide.pdf",
+        "asset_id": 926456573
+      }
+    },
     {
       "id": "asus-e502na-repair-guide-c0f3bb",
       "title": "ASUS E502NA (REPAIR GUIDE)",
