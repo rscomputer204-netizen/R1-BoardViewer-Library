@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:26:32Z",
+  "updated": "2026-12-23T13:26:44Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i915g-pro-r2-1-52b11d",
+      "title": "GIGABYTE GA-8I915G PRO R2.1",
+      "description": "",
+      "added": "2026-12-23T13:26:40Z",
+      "updated": "2026-12-23T13:26:40Z",
+      "release_id": 494628472,
+      "tag": "m-gigabyte-ga-8i915g-pro-r2-1-52b11d",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I915G_PRO_R2.1.pdf",
+        "original_name": "GIGABYTE GA-8I915G PRO R2.1 .pdf",
+        "size": 938097,
+        "sha256": "9a9f88c392f6cd4ae674d11faa9f2107b50f198389ae3160cfc08cfde30fab67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i915g-pro-r2-1-52b11d/GIGABYTE_GA-8I915G_PRO_R2.1.pdf",
+        "asset_id": 928187645
+      }
+    },
     {
       "id": "gigabyte-ga-8i865gvmk-775-rev-1-0-3aca91",
       "title": "GIGABYTE GA-8I865GVMK-775 - REV 1.0",
