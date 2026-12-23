@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:59:48Z",
+  "updated": "2026-12-23T16:00:02Z",
   "models": [
+    {
+      "id": "quanta-dag7hgmb8b0-boardview-db01a3",
+      "title": "Quanta DAG7HGMB8B0 Boardview",
+      "description": "",
+      "added": "2026-12-23T15:59:56Z",
+      "updated": "2026-12-23T15:59:56Z",
+      "release_id": 494846438,
+      "tag": "m-quanta-dag7hgmb8b0-boardview-db01a3",
+      "board": {
+        "name": "Quanta_DAG7HGMB8B0_Boardview.cad",
+        "original_name": "Quanta DAG7HGMB8B0 Boardview.cad",
+        "size": 2621651,
+        "sha256": "584aed4c62fbbd4ffffebde31355cc79cf327535927fe91719987eadd5217d29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-dag7hgmb8b0-boardview-db01a3/Quanta_DAG7HGMB8B0_Boardview.cad",
+        "asset_id": 928966289
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-daam9amb8d0-dell-15-d8ce26",
       "title": "QUANTA DAAM9AMB8D0 (DELL 15)",
