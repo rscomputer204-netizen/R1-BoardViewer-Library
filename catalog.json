@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:25:17Z",
+  "updated": "2026-12-23T15:25:28Z",
   "models": [
+    {
+      "id": "hp-pavilion-g6-1000-2000-series-6050a241-af5495",
+      "title": "HP Pavilion G6 1000_2000 series 6050A2412701 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:25:24Z",
+      "updated": "2026-12-23T15:25:24Z",
+      "release_id": 494798077,
+      "tag": "m-hp-pavilion-g6-1000-2000-series-6050a241-af5495",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_G6_1000_2000_series_6050A2412701_Schematics.pdf",
+        "original_name": "HP Pavilion G6 1000_2000 series 6050A2412701 Schematics.pdf",
+        "size": 483144,
+        "sha256": "11e43aac42084f7742e202a495057ab6008a2bbdb7b84a5ad7eeb31faa618de9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g6-1000-2000-series-6050a241-af5495/HP_Pavilion_G6_1000_2000_series_6050A2412701_Schematics.pdf",
+        "asset_id": 928789087
+      }
+    },
     {
       "id": "hp-pavilion-g4-g6-g7-quanta-r12-daor12mb-d8b1e0",
       "title": "HP Pavilion G4-G6-G7 Quanta R12 DAOR12MB6E0 Intel UMA_DISCRETE Rev 1A Schematics",
