@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:25:58Z",
+  "updated": "2026-12-23T14:26:08Z",
   "models": [
+    {
+      "id": "dag7hgmb8b0-rev-b-quanta-g7h-r1a-pdf-cf8b4e",
+      "title": "DAG7HGMB8B0 REV B Quanta G7H R1A PDF",
+      "description": "",
+      "added": "2026-12-23T14:26:03Z",
+      "updated": "2026-12-23T14:26:03Z",
+      "release_id": 494711599,
+      "tag": "m-dag7hgmb8b0-rev-b-quanta-g7h-r1a-pdf-cf8b4e",
+      "board": null,
+      "pdf": {
+        "name": "DAG7HGMB8B0_REV_B_Quanta_G7H_R1A_PDF.pdf",
+        "original_name": "DAG7HGMB8B0 REV B Quanta G7H R1A PDF .pdf",
+        "size": 3589112,
+        "sha256": "de667972e917a5d952360b6e2573842adb43fdff9c2105836e820682b8bb8118",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dag7hgmb8b0-rev-b-quanta-g7h-r1a-pdf-cf8b4e/DAG7HGMB8B0_REV_B_Quanta_G7H_R1A_PDF.pdf",
+        "asset_id": 928488084
+      }
+    },
     {
       "id": "da0y0hmb6f0-boardviw-706879",
       "title": "DA0Y0HMB6F0 Boardviw",
