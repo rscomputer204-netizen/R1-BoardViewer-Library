@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:40Z",
+  "updated": "2026-12-23T10:51:51Z",
   "models": [
+    {
+      "id": "dell-inspiron-600m-quanta-jm2-schematics-ae1da3",
+      "title": "Dell Inspiron 600M Quanta JM2 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:47Z",
+      "updated": "2026-12-23T10:51:47Z",
+      "release_id": 494428794,
+      "tag": "m-dell-inspiron-600m-quanta-jm2-schematics-ae1da3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_600M_Quanta_JM2_Schematics.pdf",
+        "original_name": "Dell Inspiron 600M Quanta JM2 Schematics.pdf",
+        "size": 1071492,
+        "sha256": "24767bcfe9ce6c63c764e260c044d602e55cf3f206154524486c44658ea46512",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-600m-quanta-jm2-schematics-ae1da3/Dell_Inspiron_600M_Quanta_JM2_Schematics.pdf",
+        "asset_id": 927446545
+      }
+    },
     {
       "id": "dell-inspiron-500m-510m-quanta-dm1-schem-4c2b55",
       "title": "Dell Inspiron 500M 510M Quanta DM1 Schematics",
