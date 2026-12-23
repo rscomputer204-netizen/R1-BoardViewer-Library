@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:44:47Z",
+  "updated": "2026-12-23T17:45:00Z",
   "models": [
+    {
+      "id": "e1117l-service-manual-179705",
+      "title": "E1117L Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:44:55Z",
+      "updated": "2026-12-23T17:44:55Z",
+      "release_id": 494985798,
+      "tag": "m-e1117l-service-manual-179705",
+      "board": null,
+      "pdf": {
+        "name": "E1117L_Service_Manual.pdf",
+        "original_name": "E1117L Service Manual.pdf",
+        "size": 1287787,
+        "sha256": "f04dcb90c75adaf56e9df9ee0428b4c01e8e4aad9bc69b8c8ab93a7732553b64",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1117l-service-manual-179705/E1117L_Service_Manual.pdf",
+        "asset_id": 929500775
+      }
+    },
     {
       "id": "e1100t-schematics-rev0-1-7c7fac",
       "title": "E1100T_Schematics rev0.1",
