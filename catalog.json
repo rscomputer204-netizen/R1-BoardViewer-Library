@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:12:08Z",
+  "updated": "2026-12-23T14:12:22Z",
   "models": [
+    {
+      "id": "gigabyte-x299-aorus-gaming-7-rev-1-0-int-e7892c",
+      "title": "GIGABYTE X299 AORUS GAMING 7 REV. 1.0 (INTRODUCTION)",
+      "description": "",
+      "added": "2026-12-23T14:12:16Z",
+      "updated": "2026-12-23T14:12:16Z",
+      "release_id": 494692121,
+      "tag": "m-gigabyte-x299-aorus-gaming-7-rev-1-0-int-e7892c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_X299_AORUS_GAMING_7_REV._1.0_INTRODUCTION.pdf",
+        "original_name": "GIGABYTE X299 AORUS GAMING 7 REV. 1.0 (INTRODUCTION).pdf",
+        "size": 3979283,
+        "sha256": "da53c7f9b6a6cd1c6ea2403e45e921b458a0a5c7e93b55fd32b4bcff4546607e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-x299-aorus-gaming-7-rev-1-0-int-e7892c/GIGABYTE_X299_AORUS_GAMING_7_REV._1.0_INTRODUCTION.pdf",
+        "asset_id": 928420427
+      }
+    },
     {
       "id": "gigabyte-x99-ud7-wifi-rev1-0-boardview-p-49810a",
       "title": "Gigabyte X99-UD7 WIFI Rev1.0 Boardview(PDF)",
