@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:51:32Z",
+  "updated": "2026-12-23T17:51:50Z",
   "models": [
+    {
+      "id": "en-as740-svc-manual-101029-up-by-nasirah-1ddd54",
+      "title": "EN_AS740 SVC Manual_101029[up.by.nasirahmed]",
+      "description": "",
+      "added": "2026-12-23T17:51:42Z",
+      "updated": "2026-12-23T17:51:42Z",
+      "release_id": 494994456,
+      "tag": "m-en-as740-svc-manual-101029-up-by-nasirah-1ddd54",
+      "board": null,
+      "pdf": {
+        "name": "EN_AS740_SVC_Manual_101029_up.by.nasirahmed.pdf",
+        "original_name": "EN_AS740 SVC Manual_101029[up.by.nasirahmed].pdf",
+        "size": 29087532,
+        "sha256": "3b06ad2bc61c8ccd5cc26eac479a9a0d5c419a14ab8eb0b6188124a1d7ca16f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-as740-svc-manual-101029-up-by-nasirah-1ddd54/EN_AS740_SVC_Manual_101029_up.by.nasirahmed.pdf",
+        "asset_id": 929534311
+      }
+    },
     {
       "id": "en-an430-svc-100617-up-by-nasirahmed-da932b",
       "title": "EN_AN430_SVC_100617[up.by.nasirahmed]",
