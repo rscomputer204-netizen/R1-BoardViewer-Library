@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:29Z",
+  "updated": "2026-12-23T07:49:37Z",
   "models": [
+    {
+      "id": "asus-ux31e-repair-guide-rev3-2-f4c407",
+      "title": "Asus UX31E Repair Guide Rev3.2",
+      "description": "",
+      "added": "2026-12-23T07:49:33Z",
+      "updated": "2026-12-23T07:49:33Z",
+      "release_id": 494204307,
+      "tag": "m-asus-ux31e-repair-guide-rev3-2-f4c407",
+      "board": null,
+      "pdf": {
+        "name": "Asus_UX31E_Repair_Guide_Rev3.2.pdf",
+        "original_name": "Asus UX31E Repair Guide Rev3.2.pdf",
+        "size": 286494,
+        "sha256": "8b93bcd688c919ed2c94539a62ed7e183aa41fb44d6f7fe2c2123d77aee34b71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux31e-repair-guide-rev3-2-f4c407/Asus_UX31E_Repair_Guide_Rev3.2.pdf",
+        "asset_id": 926596916
+      }
+    },
     {
       "id": "asus-ux31a2-bm-rev2-0-28f2aa",
       "title": "Asus UX31A2 BM REV2.0",
