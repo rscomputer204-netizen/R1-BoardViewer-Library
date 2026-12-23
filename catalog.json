@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:33:40Z",
+  "updated": "2026-12-23T10:33:49Z",
   "models": [
+    {
+      "id": "compal-la-8481p-r10-boardview-71b6f9",
+      "title": "COMPAL LA-8481P-R10 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T10:33:45Z",
+      "updated": "2026-12-23T10:33:45Z",
+      "release_id": 494405988,
+      "tag": "m-compal-la-8481p-r10-boardview-71b6f9",
+      "board": {
+        "name": "COMPAL_LA-8481P-R10_BOARDVIEW.bdv",
+        "original_name": "COMPAL LA-8481P-R10 (BOARDVIEW).bdv",
+        "size": 790724,
+        "sha256": "d52b627612cbd2dc28afe28b021e4361516bf096b7aed4c47128cbe170f6f6a3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8481p-r10-boardview-71b6f9/COMPAL_LA-8481P-R10_BOARDVIEW.bdv",
+        "asset_id": 927357163
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-7987p-rev-1-0-lenovo-g580-g580-16a084",
       "title": "COMPAL LA-7987P REV. 1.0 (LENOVO G580 G580A G585 SERIES)",
