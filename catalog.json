@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:46:29Z",
+  "updated": "2026-12-23T13:46:39Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b85-d3v-rev-1-1-pdf-boardvie-f61d98",
+      "title": "GIGABYTE GA-B85-D3V REV 1.1 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:46:35Z",
+      "updated": "2026-12-23T13:46:35Z",
+      "release_id": 494656158,
+      "tag": "m-gigabyte-ga-b85-d3v-rev-1-1-pdf-boardvie-f61d98",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B85-D3V_REV_1.1_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-B85-D3V REV 1.1 (PDF BOARDVIEW).pdf",
+        "size": 82464,
+        "sha256": "7374d9272d33af16673056675e6273b83957d3ca4b7cb5d4ec6a34de9c063b6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b85-d3v-rev-1-1-pdf-boardvie-f61d98/GIGABYTE_GA-B85-D3V_REV_1.1_PDF_BOARDVIEW.pdf",
+        "asset_id": 928287920
+      }
+    },
     {
       "id": "gigabyte-ga-b75m-s-r10-pdf-e3af1a",
       "title": "GIGABYTE GA-B75M-S_R10 PDF",
