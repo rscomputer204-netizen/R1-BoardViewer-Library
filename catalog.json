@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:38:59Z",
+  "updated": "2026-12-23T12:39:10Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-pi2512-ecs-l53ii6-revc1-aa2eef",
+      "title": "Fujitsu Siemens Pi2512 ECS L53II6 RevC1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:39:06Z",
+      "updated": "2026-12-23T12:39:06Z",
+      "release_id": 494563510,
+      "tag": "m-fujitsu-siemens-pi2512-ecs-l53ii6-revc1-aa2eef",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Pi2512_ECS_L53II6_RevC1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Pi2512 ECS L53II6 RevC1 Schematic.pdf",
+        "size": 827051,
+        "sha256": "4d050ebe0fa515e21434fe9520b9b99abb95d269038f85887871a59e40736cad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-pi2512-ecs-l53ii6-revc1-aa2eef/Fujitsu_Siemens_Pi2512_ECS_L53II6_RevC1_Schematic.pdf",
+        "asset_id": 927960528
+      }
+    },
     {
       "id": "fujitsu-siemens-pi1536-uniwill-p72ia0-p5-0e6d1f",
       "title": "Fujitsu Siemens Pi1536 Uniwill P72IA0_P53Ix0 RevC Schematic",
