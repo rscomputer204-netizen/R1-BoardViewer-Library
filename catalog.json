@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:12Z",
+  "updated": "2026-12-23T07:33:20Z",
   "models": [
+    {
+      "id": "asus-k53t-x53t-u53f-qbl60-la-7552-amd-sa-47d910",
+      "title": "Asus K53T X53T U53F QBL60 LA-7552 AMD Sabina Rev0.03 schemaic",
+      "description": "",
+      "added": "2026-12-23T07:33:16Z",
+      "updated": "2026-12-23T07:33:16Z",
+      "release_id": 494187719,
+      "tag": "m-asus-k53t-x53t-u53f-qbl60-la-7552-amd-sa-47d910",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53T_X53T_U53F_QBL60_LA-7552_AMD_Sabina_Rev0.03_schemaic.pdf",
+        "original_name": "Asus K53T X53T U53F QBL60 LA-7552 AMD Sabina Rev0.03 schemaic.pdf",
+        "size": 1068444,
+        "sha256": "3f32fccae35222ae3100e04ba97bea58a6aa79935d7b39b1b3f7654a0751fa14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53t-x53t-u53f-qbl60-la-7552-amd-sa-47d910/Asus_K53T_X53T_U53F_QBL60_LA-7552_AMD_Sabina_Rev0.03_schemaic.pdf",
+        "asset_id": 926525262
+      }
+    },
     {
       "id": "asus-k53t-x53t-qbl60-la-7552p-amd-rev0-1-630170",
       "title": "Asus K53T X53T QBL60 LA-7552P AMD Rev0.1 schematic",
