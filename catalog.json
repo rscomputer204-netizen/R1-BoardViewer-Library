@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:23:56Z",
+  "updated": "2026-12-23T14:24:07Z",
   "models": [
+    {
+      "id": "compal-la-a994p-r1-0-hp-250-g3255-g3-pav-263658",
+      "title": "compal_la-a994p_r1.0_HP 250 G3255 G3,_Pavilion 15_r000 DC02C008600 _Compal ZSO50",
+      "description": "",
+      "added": "2026-12-23T14:24:02Z",
+      "updated": "2026-12-23T14:24:02Z",
+      "release_id": 494708731,
+      "tag": "m-compal-la-a994p-r1-0-hp-250-g3255-g3-pav-263658",
+      "board": null,
+      "pdf": {
+        "name": "compal_la-a994p_r1.0_HP_250_G3255_G3_Pavilion_15_r000_DC02C008600_Compal_ZSO50.pdf",
+        "original_name": "compal_la-a994p_r1.0_HP 250 G3255 G3,_Pavilion 15_r000 DC02C008600 _Compal ZSO50.pdf",
+        "size": 1006188,
+        "sha256": "5c5754112a9c11d4a39a893058cee0c2fba0f8315303841b276e3331459b9b38",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-a994p-r1-0-hp-250-g3255-g3-pav-263658/compal_la-a994p_r1.0_HP_250_G3255_G3_Pavilion_15_r000_DC02C008600_Compal_ZSO50.pdf",
+        "asset_id": 928477988
+      }
+    },
     {
       "id": "compal-vaqya-la-8642p-r01-lenovo-y485p-c2c4e9",
       "title": "COMPAL VAQYA LA-8642P R01 (LENOVO Y485P)",
