@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:02:31Z",
+  "updated": "2026-12-23T14:02:46Z",
   "models": [
+    {
+      "id": "gigabyte-ga-tg965mp-rh-gw-r2-1-d7e035",
+      "title": "GIGABYTE GA-TG965MP-RH-GW R2.1",
+      "description": "",
+      "added": "2026-12-23T14:02:38Z",
+      "updated": "2026-12-23T14:02:38Z",
+      "release_id": 494678323,
+      "tag": "m-gigabyte-ga-tg965mp-rh-gw-r2-1-d7e035",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-TG965MP-RH-GW_R2.1.pdf",
+        "original_name": "GIGABYTE GA-TG965MP-RH-GW R2.1 .pdf",
+        "size": 1535465,
+        "sha256": "3ebc1d590a88487782afe05943f161a9ffe1eb586a1c9f0dfd0cea79c633eb7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-tg965mp-rh-gw-r2-1-d7e035/GIGABYTE_GA-TG965MP-RH-GW_R2.1.pdf",
+        "asset_id": 928368269
+      }
+    },
     {
       "id": "gigabyte-ga-q87m-d2h-rev-1-11-e63739",
       "title": "Gigabyte GA-Q87M-D2H Rev 1.11",
