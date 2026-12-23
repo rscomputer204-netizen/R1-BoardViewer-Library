@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:13:41Z",
+  "updated": "2026-12-23T07:13:49Z",
   "models": [
+    {
+      "id": "asus-a6vc-rev2-0-schematic-fd1af9",
+      "title": "Asus A6VC Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:13:45Z",
+      "updated": "2026-12-23T07:13:45Z",
+      "release_id": 494167565,
+      "tag": "m-asus-a6vc-rev2-0-schematic-fd1af9",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A6VC_Rev2.0_Schematic.pdf",
+        "original_name": "Asus A6VC Rev2.0 Schematic.pdf",
+        "size": 1088555,
+        "sha256": "8ecec7205ab79313280fd2099d5be2d54144e052ca287a27514e6edc00269a88",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6vc-rev2-0-schematic-fd1af9/Asus_A6VC_Rev2.0_Schematic.pdf",
+        "asset_id": 926439464
+      }
+    },
     {
       "id": "asus-a6u-rev2-1-schematic-a1760a",
       "title": "Asus A6U Rev2.1 Schematic",
