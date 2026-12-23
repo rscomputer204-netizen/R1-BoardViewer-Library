@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:45Z",
+  "updated": "2026-12-23T14:43:56Z",
   "models": [
+    {
+      "id": "hp-compaq-cq43-cq57-foxconn-chicago-hr-h-8e4f55",
+      "title": "HP Compaq CQ43 CQ57 FOXCONN CHICAGO_HR_HPC Rev mv schematics",
+      "description": "",
+      "added": "2026-12-23T14:43:52Z",
+      "updated": "2026-12-23T14:43:52Z",
+      "release_id": 494737684,
+      "tag": "m-hp-compaq-cq43-cq57-foxconn-chicago-hr-h-8e4f55",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ43_CQ57_FOXCONN_CHICAGO_HR_HPC_Rev_mv_schematics.pdf",
+        "original_name": "HP Compaq CQ43 CQ57 FOXCONN CHICAGO_HR_HPC Rev mv schematics.pdf",
+        "size": 1025520,
+        "sha256": "5e8eda7c01135d70bd675494e1f0199da144b40b9d6d37cb29edd07d8b8eceda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq43-cq57-foxconn-chicago-hr-h-8e4f55/HP_Compaq_CQ43_CQ57_FOXCONN_CHICAGO_HR_HPC_Rev_mv_schematics.pdf",
+        "asset_id": 928579902
+      }
+    },
     {
       "id": "hp-compaq-a900-la-3981p-jbl81-rev-0-2-sc-d6ee39",
       "title": "HP COMPAQ A900 LA-3981P JBL81 Rev 0.2 Schematics",
