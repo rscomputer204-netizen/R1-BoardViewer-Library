@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:23Z",
+  "updated": "2026-12-23T12:55:35Z",
   "models": [
+    {
+      "id": "gateway-m465-quanta-ma6-rev1a-schematic-2a4e0e",
+      "title": "Gateway M465 Quanta MA6 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:55:30Z",
+      "updated": "2026-12-23T12:55:30Z",
+      "release_id": 494585062,
+      "tag": "m-gateway-m465-quanta-ma6-rev1a-schematic-2a4e0e",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_M465_Quanta_MA6_Rev1A_Schematic.pdf",
+        "original_name": "Gateway M465 Quanta MA6 Rev1A Schematic.pdf",
+        "size": 897150,
+        "sha256": "8785b3456b57985a2c22513925f0f5beaef3cdc83aec71adacdc1ac45c527297",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-m465-quanta-ma6-rev1a-schematic-2a4e0e/Gateway_M465_Quanta_MA6_Rev1A_Schematic.pdf",
+        "asset_id": 928039327
+      }
+    },
     {
       "id": "gateway-id58-series-wistron-sjm50-mv-rev-03787e",
       "title": "Gateway ID58 Series Wistron SJM50-MV RevSA Schematic",
