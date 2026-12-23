@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:08:31Z",
+  "updated": "2026-12-23T10:08:41Z",
   "models": [
+    {
+      "id": "compal-ls-5655p-r1-0-schematics-89f770",
+      "title": "COMPAL LS-5655P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:08:37Z",
+      "updated": "2026-12-23T10:08:37Z",
+      "release_id": 494371755,
+      "tag": "m-compal-ls-5655p-r1-0-schematics-89f770",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-5655P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-5655P R1.0 SCHEMATICS.pdf",
+        "size": 440476,
+        "sha256": "1a8b20db70abfe3189caad91de75eb6eed489bc3e7e9ea60d5b14fce5ced42a1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-5655p-r1-0-schematics-89f770/COMPAL_LS-5655P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927234909
+      }
+    },
     {
       "id": "compal-ls-5588p-r0-3-schematics-8a41c4",
       "title": "COMPAL LS-5588P R0.3 SCHEMATICS",
