@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:12:21Z",
+  "updated": "2026-12-23T11:12:31Z",
   "models": [
+    {
+      "id": "dell-latitude-5450-compal-jdb41-la-n381p-41d7ea",
+      "title": "Dell Latitude 5450 Compal JDB41 LA-N381P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T11:12:26Z",
+      "updated": "2026-12-23T11:12:26Z",
+      "release_id": 494454802,
+      "tag": "m-dell-latitude-5450-compal-jdb41-la-n381p-41d7ea",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5450_Compal_JDB41_LA-N381P_Rev_1.0.pdf",
+        "original_name": "Dell Latitude 5450 Compal JDB41 LA-N381P Rev 1.0.pdf",
+        "size": 3252144,
+        "sha256": "40ac042281fa55dfdfc16a615cfe19058deddb7e8c7595fb9b20c0e82ca5fa9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5450-compal-jdb41-la-n381p-41d7ea/Dell_Latitude_5450_Compal_JDB41_LA-N381P_Rev_1.0.pdf",
+        "asset_id": 927550446
+      }
+    },
     {
       "id": "dell-latitude-5420-la-k491p-rev-2-0-a01-32f267",
       "title": "Dell Latitude 5420 LA-K491P Rev 2.0(A01) Schematic",
