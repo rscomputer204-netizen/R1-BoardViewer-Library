@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:11:56Z",
+  "updated": "2026-12-23T14:12:08Z",
   "models": [
+    {
+      "id": "gigabyte-x99-ud7-wifi-rev1-0-boardview-p-49810a",
+      "title": "Gigabyte X99-UD7 WIFI Rev1.0 Boardview(PDF)",
+      "description": "",
+      "added": "2026-12-23T14:12:04Z",
+      "updated": "2026-12-23T14:12:04Z",
+      "release_id": 494691855,
+      "tag": "m-gigabyte-x99-ud7-wifi-rev1-0-boardview-p-49810a",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_X99-UD7_WIFI_Rev1.0_Boardview_PDF.pdf",
+        "original_name": "Gigabyte X99-UD7 WIFI Rev1.0 Boardview(PDF).pdf",
+        "size": 680938,
+        "sha256": "7345941910dd3dfe7c54582d72c1e593adc6d5bcde9b9785e32b79cffdbd0b47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-x99-ud7-wifi-rev1-0-boardview-p-49810a/Gigabyte_X99-UD7_WIFI_Rev1.0_Boardview_PDF.pdf",
+        "asset_id": 928419491
+      }
+    },
     {
       "id": "gigabyte-x48-ds5-rev1-11-6242b2",
       "title": "Gigabyte x48-ds5 Rev1.11",
