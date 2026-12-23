@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:11:39Z",
+  "updated": "2026-12-23T16:11:49Z",
   "models": [
+    {
+      "id": "quanta-qu2-rev-b-lenovo-c300-3a8596",
+      "title": "QUANTA QU2 REV B (LENOVO C300)",
+      "description": "",
+      "added": "2026-12-23T16:11:44Z",
+      "updated": "2026-12-23T16:11:44Z",
+      "release_id": 494862638,
+      "tag": "m-quanta-qu2-rev-b-lenovo-c300-3a8596",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_QU2_REV_B_LENOVO_C300.pdf",
+        "original_name": "QUANTA QU2 REV B (LENOVO C300).pdf",
+        "size": 1803397,
+        "sha256": "3c50206221caf26a94f13f0b55620fa71ac42a575dc2c366534999419710ff0d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-qu2-rev-b-lenovo-c300-3a8596/QUANTA_QU2_REV_B_LENOVO_C300.pdf",
+        "asset_id": 929026748
+      }
+    },
     {
       "id": "quanta-qlc-daoqlcmb8do-rev-d-lg-p420-49f8ca",
       "title": "QUANTA QLC DAOQLCMB8DO REV.D (LG P420)",
