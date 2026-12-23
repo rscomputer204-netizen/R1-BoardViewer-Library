@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:53:53Z",
+  "updated": "2026-12-23T15:54:07Z",
   "models": [
+    {
+      "id": "qd-n83c-ac8d9a",
+      "title": "QD-N83C",
+      "description": "",
+      "added": "2026-12-23T15:54:02Z",
+      "updated": "2026-12-23T15:54:02Z",
+      "release_id": 494838432,
+      "tag": "m-qd-n83c-ac8d9a",
+      "board": {
+        "name": "QD-N83C.brd",
+        "original_name": "QD-N83C.brd",
+        "size": 496067,
+        "sha256": "91a579704738ff5b60427412c2650e688c7339b1bf54044d714c399e634ea2d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-qd-n83c-ac8d9a/QD-N83C.brd",
+        "asset_id": 928936588
+      },
+      "pdf": null
+    },
     {
       "id": "msi-ms-7860-rev1-6-boardview-bdv-cad-08e97e",
       "title": "MSI MS-7860 Rev1.6 BOARDVIEW(BDV)(.CAD)",
