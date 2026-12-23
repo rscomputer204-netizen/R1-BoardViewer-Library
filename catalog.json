@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:16:12Z",
+  "updated": "2026-12-23T14:16:22Z",
   "models": [
+    {
+      "id": "boardview-b5w1e-la-d121p-rev-1-0-0a64c3",
+      "title": "Boardview B5W1E LA-D121P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T14:16:18Z",
+      "updated": "2026-12-23T14:16:18Z",
+      "release_id": 494697976,
+      "tag": "m-boardview-b5w1e-la-d121p-rev-1-0-0a64c3",
+      "board": {
+        "name": "Boardview_B5W1E_LA-D121P_Rev_1.0.bdv",
+        "original_name": "Boardview B5W1E LA-D121P Rev 1.0.bdv",
+        "size": 555186,
+        "sha256": "72fb0e866f8d937b4ec6092e900c1274b5929d5d7634e20271ebd5886f382f36",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-boardview-b5w1e-la-d121p-rev-1-0-0a64c3/Boardview_B5W1E_LA-D121P_Rev_1.0.bdv",
+        "asset_id": 928440220
+      },
+      "pdf": null
+    },
     {
       "id": "bandit-6050a2569401-mb-a01-pdf-18b35c",
       "title": "BANDIT-6050A2569401-MB-A01 PDF",
