@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:13Z",
+  "updated": "2026-12-23T12:10:25Z",
   "models": [
+    {
+      "id": "compal-la-f292p-dda30-r1-0-a00-09b58e",
+      "title": "Compal LA-F292P DDA30 r1.0(A00)",
+      "description": "",
+      "added": "2026-12-23T12:10:19Z",
+      "updated": "2026-12-23T12:10:19Z",
+      "release_id": 494526195,
+      "tag": "m-compal-la-f292p-dda30-r1-0-a00-09b58e",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-F292P_DDA30_r1.0_A00.pdf",
+        "original_name": "Compal LA-F292P DDA30 r1.0(A00).pdf",
+        "size": 1746052,
+        "sha256": "0c0da0a9bc481c3c3f03474f9c50968c0947406bae9b4045aeec39f4f2db9ad1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-f292p-dda30-r1-0-a00-09b58e/Compal_LA-F292P_DDA30_r1.0_A00.pdf",
+        "asset_id": 927823113
+      }
+    },
     {
       "id": "boardview-dell-v5460-daojw8mb6e0-jw8-mb-559951",
       "title": "BoardView Dell V5460 DAOJW8MB6E0 JW8-MB-C",
