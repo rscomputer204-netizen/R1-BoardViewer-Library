@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:13:27Z",
+  "updated": "2026-12-23T15:13:39Z",
   "models": [
+    {
+      "id": "hp-pavilion-14-quanta-u33-da0u33mb6d0-vo-1e430e",
+      "title": "HP Pavilion 14 Quanta U33 DA0U33MB6D0 VOLKS PV schematics",
+      "description": "",
+      "added": "2026-12-23T15:13:34Z",
+      "updated": "2026-12-23T15:13:34Z",
+      "release_id": 494781021,
+      "tag": "m-hp-pavilion-14-quanta-u33-da0u33mb6d0-vo-1e430e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_14_Quanta_U33_DA0U33MB6D0_VOLKS_PV_schematics.pdf",
+        "original_name": "HP Pavilion 14 Quanta U33 DA0U33MB6D0 VOLKS PV schematics.pdf",
+        "size": 1292342,
+        "sha256": "30801fbe7036a9410e39d9db59375b23279c6f1f06feeb8ba30c047b80a6303d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-14-quanta-u33-da0u33mb6d0-vo-1e430e/HP_Pavilion_14_Quanta_U33_DA0U33MB6D0_VOLKS_PV_schematics.pdf",
+        "asset_id": 928729873
+      }
+    },
     {
       "id": "hp-pavilion-14-15-quanta-u81-dis-uma-da0-4369bd",
       "title": "HP Pavilion 14 15 Quanta U81 DIS_UMA DA0U81MB6C0 Rev 1A Schematics",
