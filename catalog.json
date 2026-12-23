@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:13:13Z",
+  "updated": "2026-12-23T16:13:25Z",
   "models": [
+    {
+      "id": "quanta-rd1-rev-1a-ae9700",
+      "title": "QUANTA RD1 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:13:20Z",
+      "updated": "2026-12-23T16:13:20Z",
+      "release_id": 494864806,
+      "tag": "m-quanta-rd1-rev-1a-ae9700",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_RD1_REV_1A.pdf",
+        "original_name": "QUANTA RD1 REV 1A.pdf",
+        "size": 1035631,
+        "sha256": "61e41d9f3c6cb6be6e01284584fa116ef00b7ea0a8c234b7789a013653020523",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-rd1-rev-1a-ae9700/QUANTA_RD1_REV_1A.pdf",
+        "asset_id": 929034945
+      }
+    },
     {
       "id": "quanta-r62-r1a-ee5a7f",
       "title": "QUANTA R62 R1A",
