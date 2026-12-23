@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:18Z",
+  "updated": "2026-12-23T14:48:30Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6120-inventec-davos-ff-rev-a-6138fa",
+      "title": "HP Compaq nx6120 Inventec Davos-FF Rev A08 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:48:25Z",
+      "updated": "2026-12-23T14:48:25Z",
+      "release_id": 494744171,
+      "tag": "m-hp-compaq-nx6120-inventec-davos-ff-rev-a-6138fa",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx6120_Inventec_Davos-FF_Rev_A08_Schematic.pdf",
+        "original_name": "HP Compaq nx6120 Inventec Davos-FF Rev A08 Schematic.pdf",
+        "size": 1233610,
+        "sha256": "c8cf889e12489e1a8f934f4c8d3f8a3a7ad6052973f5e2a1aebe5e62c439908e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6120-inventec-davos-ff-rev-a-6138fa/HP_Compaq_nx6120_Inventec_Davos-FF_Rev_A08_Schematic.pdf",
+        "asset_id": 928600917
+      }
+    },
     {
       "id": "hp-compaq-nx5000-crystal-1-0-schematic-0f7b46",
       "title": "HP Compaq nx5000 CRYSTAL 1.0 Schematic",
