@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:24Z",
+  "updated": "2026-12-23T12:01:35Z",
   "models": [
+    {
+      "id": "la-m401p-r10-final-b6fc92",
+      "title": "LA-M401P R10-_final",
+      "description": "",
+      "added": "2026-12-23T12:01:31Z",
+      "updated": "2026-12-23T12:01:31Z",
+      "release_id": 494515373,
+      "tag": "m-la-m401p-r10-final-b6fc92",
+      "board": {
+        "name": "LA-M401P_R10-_final.cad",
+        "original_name": "LA-M401P R10-_final.cad",
+        "size": 1604391,
+        "sha256": "fca95f6e1ac9cc175b088a089fc2a7e14094b6d94168a136126f02fdefbd3329",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-m401p-r10-final-b6fc92/LA-M401P_R10-_final.cad",
+        "asset_id": 927782122
+      },
+      "pdf": null
+    },
     {
       "id": "la-l762p-alienware-m17-r5-g15-series-hdq-28e6b5",
       "title": "LA-L762P (Alienware M17 R5, G15 series) HDQ53 Rev 1.0",
