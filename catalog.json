@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:11:17Z",
+  "updated": "2026-12-23T15:11:29Z",
   "models": [
+    {
+      "id": "hp-omen-15-en-series-quanta-g3ef-rev-1a-62c281",
+      "title": "HP Omen 15-EN Series Quanta G3EF Rev 1A PDF",
+      "description": "",
+      "added": "2026-12-23T15:11:24Z",
+      "updated": "2026-12-23T15:11:24Z",
+      "release_id": 494777790,
+      "tag": "m-hp-omen-15-en-series-quanta-g3ef-rev-1a-62c281",
+      "board": null,
+      "pdf": {
+        "name": "HP_Omen_15-EN_Series_Quanta_G3EF_Rev_1A_PDF.pdf",
+        "original_name": "HP Omen 15-EN Series Quanta G3EF Rev 1A PDF .pdf",
+        "size": 2320960,
+        "sha256": "1d883fa3ae7abc5ea16665057f10ff5f1d0c45a18278a887e3a48b3b2e0c7292",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omen-15-en-series-quanta-g3ef-rev-1a-62c281/HP_Omen_15-EN_Series_Quanta_G3EF_Rev_1A_PDF.pdf",
+        "asset_id": 928718891
+      }
+    },
     {
       "id": "hp-omen-15-ax-dag35amb8e0-rev-e-6d789c",
       "title": "HP OMEN 15-AX DAG35AMB8E0 REV E",
