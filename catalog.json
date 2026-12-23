@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:26Z",
+  "updated": "2026-12-23T10:38:36Z",
   "models": [
+    {
+      "id": "dell-15140-1-pdf-3d03cf",
+      "title": "DELL _15140-1 PDF",
+      "description": "",
+      "added": "2026-12-23T10:38:32Z",
+      "updated": "2026-12-23T10:38:32Z",
+      "release_id": 494412358,
+      "tag": "m-dell-15140-1-pdf-3d03cf",
+      "board": null,
+      "pdf": {
+        "name": "DELL_15140-1_PDF.pdf",
+        "original_name": "DELL _15140-1 PDF .pdf",
+        "size": 1736062,
+        "sha256": "84c1480974d17eb579b69b1c7de200aa1e01c90fc3dbeb1bbe05393af5c9b9fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-15140-1-pdf-3d03cf/DELL_15140-1_PDF.pdf",
+        "asset_id": 927381399
+      }
+    },
     {
       "id": "dam00-dam01-la-f541p-r20-3ph-mb-20180328-59a291",
       "title": "DAM00 DAM01 LA-F541P R20_3PH MB-20180328 Coffee Lake-H",
