@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:01:14Z",
+  "updated": "2026-12-23T11:01:25Z",
   "models": [
+    {
+      "id": "dell-inspiron-7460-la-d821p-r1-0-2a0ca1",
+      "title": "Dell Inspiron 7460 LA-D821P R1.0",
+      "description": "",
+      "added": "2026-12-23T11:01:20Z",
+      "updated": "2026-12-23T11:01:20Z",
+      "release_id": 494440922,
+      "tag": "m-dell-inspiron-7460-la-d821p-r1-0-2a0ca1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_7460_LA-D821P_R1.0.pdf",
+        "original_name": "Dell Inspiron 7460 LA-D821P R1.0.pdf",
+        "size": 2521798,
+        "sha256": "a76fb2dd4cc30bd2cd24542ec77d06e8785f9d6c0b139954dad38d190987f5d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-7460-la-d821p-r1-0-2a0ca1/Dell_Inspiron_7460_LA-D821P_R1.0.pdf",
+        "asset_id": 927494785
+      }
+    },
     {
       "id": "dell-inspiron-7437-7537-7737-doh50-mb-12-b25ebb",
       "title": "Dell Inspiron 7437-7537-7737 DOH50 MB 12311-1 48.47L01.021",
