@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:42:12Z",
+  "updated": "2026-12-23T17:42:24Z",
   "models": [
+    {
+      "id": "e900-schematics-f7288e",
+      "title": "E900_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:42:20Z",
+      "updated": "2026-12-23T17:42:20Z",
+      "release_id": 494982537,
+      "tag": "m-e900-schematics-f7288e",
+      "board": null,
+      "pdf": {
+        "name": "E900_Schematics.pdf",
+        "original_name": "E900_Schematics.pdf",
+        "size": 272803,
+        "sha256": "e25a78ab90203ab4c8370c32977bfa46b0e9e91807ba0cd8d0a26910e33e5d1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e900-schematics-f7288e/E900_Schematics.pdf",
+        "asset_id": 929487187
+      }
+    },
     {
       "id": "e880-schematic-main-rev-1-4-97f232",
       "title": "E880_Schematic_Main rev_1_4",
