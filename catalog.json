@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:06:52Z",
+  "updated": "2026-12-23T15:07:05Z",
   "models": [
+    {
+      "id": "hp-g6-inventec-rky15dn-6050a2412601-mb-a-0393bf",
+      "title": "HP G6 Inventec RKY15DN 6050A2412601-MB-A02",
+      "description": "",
+      "added": "2026-12-23T15:07:01Z",
+      "updated": "2026-12-23T15:07:01Z",
+      "release_id": 494771304,
+      "tag": "m-hp-g6-inventec-rky15dn-6050a2412601-mb-a-0393bf",
+      "board": {
+        "name": "HP_G6_Inventec_RKY15DN_6050A2412601-MB-A02.brd",
+        "original_name": "HP G6 Inventec RKY15DN 6050A2412601-MB-A02.brd",
+        "size": 238672,
+        "sha256": "a5cf2c66e915a1d057961877c039ba2959887288906e193fad2f1f97a2293919",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g6-inventec-rky15dn-6050a2412601-mb-a-0393bf/HP_G6_Inventec_RKY15DN_6050A2412601-MB-A02.brd",
+        "asset_id": 928696063
+      },
+      "pdf": null
+    },
     {
       "id": "hp-envy-x360-a-series-quanta-y61-da0y61m-43fa3a",
       "title": "HP Envy x360-A Series Quanta Y61 DA0Y61MB6E0 Rev 1A Schematics",
