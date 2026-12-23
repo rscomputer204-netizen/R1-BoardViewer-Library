@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:33Z",
+  "updated": "2026-12-23T07:14:40Z",
   "models": [
+    {
+      "id": "asus-a8e-a8s-rev2-0-schematic-188f46",
+      "title": "Asus A8E_A8S Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:14:36Z",
+      "updated": "2026-12-23T07:14:36Z",
+      "release_id": 494168389,
+      "tag": "m-asus-a8e-a8s-rev2-0-schematic-188f46",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8E_A8S_Rev2.0_Schematic.pdf",
+        "original_name": "Asus A8E_A8S Rev2.0 Schematic.pdf",
+        "size": 2403238,
+        "sha256": "009505d0588c8918fe3911d626d15be8151ba7d9c2830657c83a4b3aa93c1ea7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8e-a8s-rev2-0-schematic-188f46/Asus_A8E_A8S_Rev2.0_Schematic.pdf",
+        "asset_id": 926442881
+      }
+    },
     {
       "id": "asus-a8e-troubleshooting-guide-ebefb8",
       "title": "Asus A8E Troubleshooting Guide",
