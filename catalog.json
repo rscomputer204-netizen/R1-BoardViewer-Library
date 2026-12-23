@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:57Z",
+  "updated": "2026-12-23T07:29:05Z",
   "models": [
+    {
+      "id": "asus-h110m-d-d3-rg-pdf-955a4c",
+      "title": "ASUS H110M-D-D3 RG PDF",
+      "description": "",
+      "added": "2026-12-23T07:29:01Z",
+      "updated": "2026-12-23T07:29:01Z",
+      "release_id": 494183081,
+      "tag": "m-asus-h110m-d-d3-rg-pdf-955a4c",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_H110M-D-D3_RG_PDF.pdf",
+        "original_name": "ASUS H110M-D-D3 RG PDF .pdf",
+        "size": 1397911,
+        "sha256": "26bd1828535ed13a124ae9e99493fb7e67c279c3be41228fb314693f4e5a20b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-h110m-d-d3-rg-pdf-955a4c/ASUS_H110M-D-D3_RG_PDF.pdf",
+        "asset_id": 926505374
+      }
+    },
     {
       "id": "asus-h81m-k-repair-guide-231d76",
       "title": "Asus H81M-K Repair Guide",
