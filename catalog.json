@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:33:41Z",
+  "updated": "2026-12-23T17:33:52Z",
   "models": [
+    {
+      "id": "compal-la-k321p-boardview-bdv-cad-f25bc1",
+      "title": "COMPAL LA-K321P BOARDVIEW (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T17:33:47Z",
+      "updated": "2026-12-23T17:33:47Z",
+      "release_id": 494971548,
+      "tag": "m-compal-la-k321p-boardview-bdv-cad-f25bc1",
+      "board": {
+        "name": "COMPAL_LA-K321P_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "COMPAL LA-K321P BOARDVIEW (BDV)(.CAD) .cad",
+        "size": 1304568,
+        "sha256": "6c801bf87221d23d1bbdb7415c9e1f749ab6a75023f9f06557102ec90e5132c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-k321p-boardview-bdv-cad-f25bc1/COMPAL_LA-K321P_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 929447431
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-k051p-pdf-ea0090",
       "title": "COMPAL LA-K051P PDF",
