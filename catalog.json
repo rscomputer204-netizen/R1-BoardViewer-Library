@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:05:47Z",
+  "updated": "2026-12-23T12:06:00Z",
   "models": [
+    {
+      "id": "wistron-203005-1-pdf-222f2e",
+      "title": "WISTRON _203005-1 PDF",
+      "description": "",
+      "added": "2026-12-23T12:05:54Z",
+      "updated": "2026-12-23T12:05:54Z",
+      "release_id": 494520832,
+      "tag": "m-wistron-203005-1-pdf-222f2e",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_203005-1_PDF.pdf",
+        "original_name": "WISTRON _203005-1 PDF .pdf",
+        "size": 7375823,
+        "sha256": "644d4da5e1e885d727782f15206810a40a331ea2f84642e93c9ab43eb044e658",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-203005-1-pdf-222f2e/WISTRON_203005-1_PDF.pdf",
+        "asset_id": 927802544
+      }
+    },
     {
       "id": "vegas-turis-sklkbl-15341-1-91n85-9ff5f6",
       "title": "Vegas turis SKLkbl 15341-1 91n85",
