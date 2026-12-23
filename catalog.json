@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:04Z",
+  "updated": "2026-12-23T11:05:15Z",
   "models": [
+    {
+      "id": "dell-inspiron-m5030-amd-10211-1-48-4em18-b0d670",
+      "title": "Dell Inspiron M5030 AMD 10211-1 48.4EM18.110 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:05:10Z",
+      "updated": "2026-12-23T11:05:10Z",
+      "release_id": 494445835,
+      "tag": "m-dell-inspiron-m5030-amd-10211-1-48-4em18-b0d670",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M5030_AMD_10211-1_48.4EM18.110_Schematics.pdf",
+        "original_name": "Dell Inspiron M5030 AMD 10211-1 48.4EM18.110 Schematics.pdf",
+        "size": 947185,
+        "sha256": "b1efd36e6ba8ab7322b3cfdeb5cf792f7ccdb118339394edad0c994af9867075",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m5030-amd-10211-1-48-4em18-b0d670/Dell_Inspiron_M5030_AMD_10211-1_48.4EM18.110_Schematics.pdf",
+        "asset_id": 927515268
+      }
+    },
     {
       "id": "dell-inspiron-m4010-ansenal-dj1-amd-uma-14e6b7",
       "title": "Dell Inspiron M4010 ANSENAL DJ1 AMD UMA 09940-sc Schematics",
