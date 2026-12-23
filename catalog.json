@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:11:29Z",
+  "updated": "2026-12-23T15:11:42Z",
   "models": [
+    {
+      "id": "hp-omen-17-dag37amb8d0-quanta-g37a-949920",
+      "title": "HP OMEN 17 DAG37AMB8D0 Quanta G37A",
+      "description": "",
+      "added": "2026-12-23T15:11:37Z",
+      "updated": "2026-12-23T15:11:37Z",
+      "release_id": 494778132,
+      "tag": "m-hp-omen-17-dag37amb8d0-quanta-g37a-949920",
+      "board": null,
+      "pdf": {
+        "name": "HP_OMEN_17_DAG37AMB8D0_Quanta_G37A.pdf",
+        "original_name": "HP OMEN 17 DAG37AMB8D0 Quanta G37A.pdf",
+        "size": 2270416,
+        "sha256": "0780a5176e862351fa3df6f323ea1f617878e5c937991e62ca5890e63d02f367",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omen-17-dag37amb8d0-quanta-g37a-949920/HP_OMEN_17_DAG37AMB8D0_Quanta_G37A.pdf",
+        "asset_id": 928720030
+      }
+    },
     {
       "id": "hp-omen-15-en-series-quanta-g3ef-rev-1a-62c281",
       "title": "HP Omen 15-EN Series Quanta G3EF Rev 1A PDF",
