@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:48Z",
+  "updated": "2026-12-23T07:32:56Z",
   "models": [
+    {
+      "id": "asus-k53sv-repair-guide-1aa134",
+      "title": "Asus K53SV Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:32:53Z",
+      "updated": "2026-12-23T07:32:53Z",
+      "release_id": 494187316,
+      "tag": "m-asus-k53sv-repair-guide-1aa134",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53SV_Repair_Guide.pdf",
+        "original_name": "Asus K53SV Repair Guide.pdf",
+        "size": 433559,
+        "sha256": "d30f88819c8e819d9e9d6bf9715620ecb9ac30584183aeeaa523032eff27ec8c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53sv-repair-guide-1aa134/Asus_K53SV_Repair_Guide.pdf",
+        "asset_id": 926523339
+      }
+    },
     {
       "id": "asus-k53e-repair-guide-1a0032",
       "title": "Asus K53E Repair Guide",
