@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:53:48Z",
+  "updated": "2026-12-23T13:53:58Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h61m-s2p-gq-rev-1-0-78ffda",
+      "title": "GIGABYTE GA-H61M-S2P-GQ REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:53:54Z",
+      "updated": "2026-12-23T13:53:54Z",
+      "release_id": 494666237,
+      "tag": "m-gigabyte-ga-h61m-s2p-gq-rev-1-0-78ffda",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H61M-S2P-GQ_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-H61M-S2P-GQ REV 1.0.pdf",
+        "size": 784224,
+        "sha256": "31a74ba4310b247c78c34ba6b48c36b212ad067aa2ee3a0cd86db7eeb36f7194",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h61m-s2p-gq-rev-1-0-78ffda/GIGABYTE_GA-H61M-S2P-GQ_REV_1.0.pdf",
+        "asset_id": 928326595
+      }
+    },
     {
       "id": "gigabyte-ga-h61m-s2p-b3-rev-1-1-a5dca2",
       "title": "GIGABYTE GA-H61M-S2P-B3 REV 1.1",
