@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:57:11Z",
+  "updated": "2026-12-23T16:57:24Z",
   "models": [
+    {
+      "id": "309-176071",
+      "title": "309屏组件板原理图",
+      "description": "",
+      "added": "2026-12-23T16:57:20Z",
+      "updated": "2026-12-23T16:57:20Z",
+      "release_id": 494923833,
+      "tag": "m-309-176071",
+      "board": null,
+      "pdf": {
+        "name": "309.pdf",
+        "original_name": "309屏组件板原理图.pdf",
+        "size": 81926,
+        "sha256": "703193d6effb12dd04b6de3539f3b09339192947359625a4add2b17909c8e694",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-176071/309.pdf",
+        "asset_id": 929260631
+      }
+    },
     {
       "id": "309-8262f9",
       "title": "309屏组件板元件位号图",
