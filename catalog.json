@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:36:26Z",
+  "updated": "2026-12-23T17:36:39Z",
   "models": [
+    {
+      "id": "da0gd5mb8e0-schematics-041b9b",
+      "title": "DA0GD5MB8E0 schematics",
+      "description": "",
+      "added": "2026-12-23T17:36:34Z",
+      "updated": "2026-12-23T17:36:34Z",
+      "release_id": 494975276,
+      "tag": "m-da0gd5mb8e0-schematics-041b9b",
+      "board": null,
+      "pdf": {
+        "name": "DA0GD5MB8E0_schematics.pdf",
+        "original_name": "DA0GD5MB8E0 schematics.pdf",
+        "size": 1363110,
+        "sha256": "138829f5dbfec8bf03cc11d3b00a0e623e3ba6128af2d4d2cee66463951bd09c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0gd5mb8e0-schematics-041b9b/DA0GD5MB8E0_schematics.pdf",
+        "asset_id": 929460550
+      }
+    },
     {
       "id": "d900-rev-1-5-1d1e5b",
       "title": "D900 Rev 1.5",
