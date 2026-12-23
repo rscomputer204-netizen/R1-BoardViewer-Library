@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:19Z",
+  "updated": "2026-12-23T08:25:29Z",
   "models": [
+    {
+      "id": "z37s-8dd067",
+      "title": "Z37S",
+      "description": "",
+      "added": "2026-12-23T08:25:25Z",
+      "updated": "2026-12-23T08:25:25Z",
+      "release_id": 494242914,
+      "tag": "m-z37s-8dd067",
+      "board": null,
+      "pdf": {
+        "name": "Z37S.pdf",
+        "original_name": "Z37S.pdf",
+        "size": 2456208,
+        "sha256": "b8cb55e9e04767725ad79f7a62d34b6461d6a20f31244abc2dd7d15a74e6111c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z37s-8dd067/Z37S.pdf",
+        "asset_id": 926753106
+      }
+    },
     {
       "id": "x456uj-rg-maintenance-guide-302607",
       "title": "X456UJ RG Maintenance guide",
