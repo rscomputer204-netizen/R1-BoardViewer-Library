@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:56:09Z",
+  "updated": "2026-12-23T17:56:23Z",
   "models": [
+    {
+      "id": "f250-sm-5b2f3f",
+      "title": "F250_sm",
+      "description": "",
+      "added": "2026-12-23T17:56:18Z",
+      "updated": "2026-12-23T17:56:18Z",
+      "release_id": 495000024,
+      "tag": "m-f250-sm-5b2f3f",
+      "board": null,
+      "pdf": {
+        "name": "F250_sm.pdf",
+        "original_name": "F250_sm.pdf",
+        "size": 3697560,
+        "sha256": "765a3eb21d202d8584a9e1a002ce817d2f24bb32b3598f7a07a093d0a1b895d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f250-sm-5b2f3f/F250_sm.pdf",
+        "asset_id": 929556456
+      }
+    },
     {
       "id": "f210-sm-dc52ef",
       "title": "F210_sm",
