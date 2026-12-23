@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:32Z",
+  "updated": "2026-12-23T08:18:41Z",
   "models": [
+    {
+      "id": "p5kpl-am-se-141ff0",
+      "title": "P5KPL-AM_SE",
+      "description": "",
+      "added": "2026-12-23T08:18:37Z",
+      "updated": "2026-12-23T08:18:37Z",
+      "release_id": 494235017,
+      "tag": "m-p5kpl-am-se-141ff0",
+      "board": null,
+      "pdf": {
+        "name": "P5KPL-AM_SE.pdf",
+        "original_name": "P5KPL-AM_SE.pdf",
+        "size": 124661,
+        "sha256": "9b8381c35d4f3b390c25abbcd5a41dadbaa8fd0a29b94ba527da94cbb732fe9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-p5kpl-am-se-141ff0/P5KPL-AM_SE.pdf",
+        "asset_id": 926720912
+      }
+    },
     {
       "id": "nr2301l-mb-2-1-ef8d91",
       "title": "NR2301L_MB_2.1",
