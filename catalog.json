@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:02:54Z",
+  "updated": "2026-12-23T12:03:04Z",
   "models": [
+    {
+      "id": "lsn2-uma-09247-3-96b3f0",
+      "title": "LSN2 UMA 09247-3",
+      "description": "",
+      "added": "2026-12-23T12:03:00Z",
+      "updated": "2026-12-23T12:03:00Z",
+      "release_id": 494517201,
+      "tag": "m-lsn2-uma-09247-3-96b3f0",
+      "board": {
+        "name": "LSN2_UMA_09247-3.brd",
+        "original_name": "LSN2 UMA 09247-3.brd",
+        "size": 268193,
+        "sha256": "d808768166e6056e442b966e14d513192516cc70efa435cfe869c5876ad31b0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsn2-uma-09247-3-96b3f0/LSN2_UMA_09247-3.brd",
+        "asset_id": 927788908
+      },
+      "pdf": null
+    },
     {
       "id": "latitude-e5270-e5470-e5570-and-precision-a35502",
       "title": "Latitude_E5270_E5470_E5570_and_Precision_3510_SMDPC15H_DSC_LA_C841P",
