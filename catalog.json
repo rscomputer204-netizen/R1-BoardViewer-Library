@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:39Z",
+  "updated": "2026-12-23T07:27:47Z",
   "models": [
+    {
+      "id": "asus-gl502vm-ver2-1-schematic-123b9f",
+      "title": "Asus GL502VM Ver2.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:27:43Z",
+      "updated": "2026-12-23T07:27:43Z",
+      "release_id": 494181755,
+      "tag": "m-asus-gl502vm-ver2-1-schematic-123b9f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_GL502VM_Ver2.1_Schematic.pdf",
+        "original_name": "Asus GL502VM Ver2.1 Schematic.pdf",
+        "size": 3612374,
+        "sha256": "97690f9eb099375dba2c63d8b0892c76d123ffd348e9616263621d4b981d33f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl502vm-ver2-1-schematic-123b9f/Asus_GL502VM_Ver2.1_Schematic.pdf",
+        "asset_id": 926499340
+      }
+    },
     {
       "id": "asus-gl502vm-ver-2-1-1060f5",
       "title": "ASUS GL502VM VER. 2.1",
