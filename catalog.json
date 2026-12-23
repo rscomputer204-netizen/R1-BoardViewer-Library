@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:21:55Z",
+  "updated": "2026-12-23T07:22:03Z",
   "models": [
+    {
+      "id": "asus-f3sv-f3sc-rev2-0-schematic-5deed3",
+      "title": "ASUS F3Sv F3Sc Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:21:59Z",
+      "updated": "2026-12-23T07:21:59Z",
+      "release_id": 494175995,
+      "tag": "m-asus-f3sv-f3sc-rev2-0-schematic-5deed3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3Sv_F3Sc_Rev2.0_Schematic.pdf",
+        "original_name": "ASUS F3Sv F3Sc Rev2.0 Schematic.pdf",
+        "size": 2178821,
+        "sha256": "8f9fc26eecc8163372b584a77a788c8c8f144fce6095785ccbfe07375a8ecfe1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3sv-f3sc-rev2-0-schematic-5deed3/ASUS_F3Sv_F3Sc_Rev2.0_Schematic.pdf",
+        "asset_id": 926474180
+      }
+    },
     {
       "id": "asus-f3ka-f3ke-rev2-0-schematic-8b2b0f",
       "title": "ASUS F3Ka F3Ke Rev2.0 Schematic",
