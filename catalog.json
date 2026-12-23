@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:00:38Z",
+  "updated": "2026-12-23T11:00:51Z",
   "models": [
+    {
+      "id": "dell-inspiron-7386-ro13-mb-17925-1-reva0-16a6fa",
+      "title": "Dell Inspiron 7386 RO13_MB 17925-1 RevA00 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:00:45Z",
+      "updated": "2026-12-23T11:00:45Z",
+      "release_id": 494440153,
+      "tag": "m-dell-inspiron-7386-ro13-mb-17925-1-reva0-16a6fa",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_7386_RO13_MB_17925-1_RevA00_Schematic.pdf",
+        "original_name": "Dell Inspiron 7386 RO13_MB 17925-1 RevA00 Schematic.pdf",
+        "size": 4589241,
+        "sha256": "d4ef1adeeb407a0ce732f879f6e0922b5ae662dd52c557b9f9a3afa952afe93d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-7386-ro13-mb-17925-1-reva0-16a6fa/Dell_Inspiron_7386_RO13_MB_17925-1_RevA00_Schematic.pdf",
+        "asset_id": 927491388
+      }
+    },
     {
       "id": "dell-inspiron-6400-fm1-rev-1a-schematics-46a10b",
       "title": "Dell Inspiron 6400 FM1 Rev 1A Schematics",
