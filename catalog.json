@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:10:18Z",
+  "updated": "2026-12-23T16:10:31Z",
   "models": [
+    {
+      "id": "quanta-n91-d-boardview-a7bbeb",
+      "title": "QUANTA N91-D (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T16:10:26Z",
+      "updated": "2026-12-23T16:10:26Z",
+      "release_id": 494860798,
+      "tag": "m-quanta-n91-d-boardview-a7bbeb",
+      "board": {
+        "name": "QUANTA_N91-D_BOARDVIEW.brd",
+        "original_name": "QUANTA N91-D (BOARDVIEW).brd",
+        "size": 299290,
+        "sha256": "92224975040947f226307b3c98cdf3973c862eb03fa39af52726c17270cea844",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-n91-d-boardview-a7bbeb/QUANTA_N91-D_BOARDVIEW.brd",
+        "asset_id": 929020406
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-n91-schematic-cb4829",
       "title": "Quanta N91 schematic",
