@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:25:31Z",
+  "updated": "2026-12-23T16:25:45Z",
   "models": [
+    {
+      "id": "yanma-daytona-ati-4p901-06201-1-3aa16d",
+      "title": "yanma Daytona ATI 4p901 06201-1",
+      "description": "",
+      "added": "2026-12-23T16:25:38Z",
+      "updated": "2026-12-23T16:25:38Z",
+      "release_id": 494881648,
+      "tag": "m-yanma-daytona-ati-4p901-06201-1-3aa16d",
+      "board": null,
+      "pdf": {
+        "name": "yanma_Daytona_ATI_4p901_06201-1.pdf",
+        "original_name": "yanma Daytona ATI 4p901 06201-1.pdf",
+        "size": 4225650,
+        "sha256": "55e14f5e6bc6f99967ce8a4a97f64365cf37a7a8423be00efd938ffdeba2391c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-yanma-daytona-ati-4p901-06201-1-3aa16d/yanma_Daytona_ATI_4p901_06201-1.pdf",
+        "asset_id": 929099359
+      }
+    },
     {
       "id": "x61c-mb-c-3ddd57",
       "title": "X61C-MB-C",
