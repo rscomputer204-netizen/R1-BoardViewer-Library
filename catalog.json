@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:06:19Z",
+  "updated": "2026-12-23T13:06:31Z",
   "models": [
+    {
+      "id": "b460-aorus-pro-ac-r102-1d6d17",
+      "title": "B460 AORUS PRO AC_R102",
+      "description": "",
+      "added": "2026-12-23T13:06:26Z",
+      "updated": "2026-12-23T13:06:26Z",
+      "release_id": 494599960,
+      "tag": "m-b460-aorus-pro-ac-r102-1d6d17",
+      "board": null,
+      "pdf": {
+        "name": "B460_AORUS_PRO_AC_R102.pdf",
+        "original_name": "B460 AORUS PRO AC_R102.pdf",
+        "size": 3497863,
+        "sha256": "637e413d0d7069232bc7beca103a23e8479fae6c36623e63f6f717847090ed58",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b460-aorus-pro-ac-r102-1d6d17/B460_AORUS_PRO_AC_R102.pdf",
+        "asset_id": 928090394
+      }
+    },
     {
       "id": "b460-aorus-pro-ac-r101-3da051",
       "title": "B460 AORUS PRO AC_R101",
