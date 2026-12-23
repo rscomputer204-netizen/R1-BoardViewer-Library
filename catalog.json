@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:21:01Z",
+  "updated": "2026-12-23T13:21:12Z",
   "models": [
+    {
+      "id": "gigabyte-945g-ds3-rev-2-02-a59dcf",
+      "title": "GIGABYTE 945G-DS3 - REV 2.02",
+      "description": "",
+      "added": "2026-12-23T13:21:08Z",
+      "updated": "2026-12-23T13:21:08Z",
+      "release_id": 494620875,
+      "tag": "m-gigabyte-945g-ds3-rev-2-02-a59dcf",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_945G-DS3_-_REV_2.02.pdf",
+        "original_name": "GIGABYTE 945G-DS3 - REV 2.02.pdf",
+        "size": 1402541,
+        "sha256": "45ae1a88f4567873343e56ab2a75ba578bf1d4b776dda5f9b7c409b8571e705d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-945g-ds3-rev-2-02-a59dcf/GIGABYTE_945G-DS3_-_REV_2.02.pdf",
+        "asset_id": 928160261
+      }
+    },
     {
       "id": "gigabyte-945gcm-s2c-rev-1-02-60e754",
       "title": "GIGABYTE 945GCM-S2C - REV 1.02",
