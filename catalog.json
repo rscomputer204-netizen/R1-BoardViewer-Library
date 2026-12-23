@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:47Z",
+  "updated": "2026-12-23T17:40:59Z",
   "models": [
+    {
+      "id": "e730-schematics-rev20-d07304",
+      "title": "E730_Schematics Rev20",
+      "description": "",
+      "added": "2026-12-23T17:40:55Z",
+      "updated": "2026-12-23T17:40:55Z",
+      "release_id": 494980787,
+      "tag": "m-e730-schematics-rev20-d07304",
+      "board": null,
+      "pdf": {
+        "name": "E730_Schematics_Rev20.pdf",
+        "original_name": "E730_Schematics Rev20.pdf",
+        "size": 313250,
+        "sha256": "886249a79828bdb8377b8c273166e7dc44ef019586ffd7a58a8f0243d6f177bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e730-schematics-rev20-d07304/E730_Schematics_Rev20.pdf",
+        "asset_id": 929480578
+      }
+    },
     {
       "id": "e715-troubleshooting-70656c",
       "title": "E715_Troubleshooting",
