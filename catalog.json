@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:38:07Z",
+  "updated": "2026-12-23T19:38:18Z",
   "models": [
+    {
+      "id": "asus-x542uq-x542uqr-rev2-0-cff467",
+      "title": "Asus X542UQ X542UQR Rev2.0",
+      "description": "",
+      "added": "2026-12-23T19:38:13Z",
+      "updated": "2026-12-23T19:38:13Z",
+      "release_id": 495129915,
+      "tag": "m-asus-x542uq-x542uqr-rev2-0-cff467",
+      "board": {
+        "name": "Asus_X542UQ_X542UQR_Rev2.0.fz",
+        "original_name": "Asus X542UQ X542UQR Rev2.0.fz",
+        "size": 118004,
+        "sha256": "4828fdb50f1457b9698c5b9d6185d54a0d060f130aa0263750fa5f4897e28d64",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x542uq-x542uqr-rev2-0-cff467/Asus_X542UQ_X542UQR_Rev2.0.fz",
+        "asset_id": 930045476
+      },
+      "pdf": null
+    },
     {
       "id": "asus-rog-gl702vmk-mb-0m-r2-60nb0dq0-mb22-8f78b5",
       "title": "ASUS ROG GL702VMK MB._0M_R2(60NB0DQ0-MB2200)",
