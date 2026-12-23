@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:17:50Z",
+  "updated": "2026-12-23T15:18:02Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv5-amd-quanta-qt8-discrete-a49ae7",
+      "title": "HP Pavilion dv5 AMD Quanta QT8 Discrete Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:17:57Z",
+      "updated": "2026-12-23T15:17:57Z",
+      "release_id": 494787168,
+      "tag": "m-hp-pavilion-dv5-amd-quanta-qt8-discrete-a49ae7",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv5_AMD_Quanta_QT8_Discrete_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion dv5 AMD Quanta QT8 Discrete Rev 1A Schematics.pdf",
+        "size": 956607,
+        "sha256": "c1811a6bd11ff87c404a5929122641ab0ca0c5ffc46bef6d0effe99b6e5e1561",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv5-amd-quanta-qt8-discrete-a49ae7/HP_Pavilion_dv5_AMD_Quanta_QT8_Discrete_Rev_1A_Schematics.pdf",
+        "asset_id": 928751460
+      }
+    },
     {
       "id": "hp-pavilion-dv4-intel-compal-la-4105p-re-9667b2",
       "title": "hp Pavilion dv4 intel Compal LA-4105P Rev 1.4 Schematics",
