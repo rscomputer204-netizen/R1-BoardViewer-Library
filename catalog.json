@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:32:43Z",
+  "updated": "2026-12-23T14:32:56Z",
   "models": [
+    {
+      "id": "hp-15-da-series-epk50-la-g07dp-la-g07ep-6c25f1",
+      "title": "HP 15-DA Series EPK50 LA-G07DP LA-G07EP Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T14:32:52Z",
+      "updated": "2026-12-23T14:32:52Z",
+      "release_id": 494721305,
+      "tag": "m-hp-15-da-series-epk50-la-g07dp-la-g07ep-6c25f1",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-DA_Series_EPK50_LA-G07DP_LA-G07EP_Schematic_Diagram.pdf",
+        "original_name": "HP 15-DA Series  EPK50 LA-G07DP LA-G07EP Schematic Diagram.pdf",
+        "size": 2538028,
+        "sha256": "dc820423874571978917aa94e3782db16270d766bf3a6d75431239d5559b043d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-da-series-epk50-la-g07dp-la-g07ep-6c25f1/HP_15-DA_Series_EPK50_LA-G07DP_LA-G07EP_Schematic_Diagram.pdf",
+        "asset_id": 928524259
+      }
+    },
     {
       "id": "hp-15-b142dx-quanta-u56-da0u56mb6e0-reve-2691dd",
       "title": "HP 15-B142DX Quanta U56 DA0U56MB6E0 RevE schematics",
