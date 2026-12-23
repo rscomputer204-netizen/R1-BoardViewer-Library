@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:31Z",
+  "updated": "2026-12-23T07:15:40Z",
   "models": [
+    {
+      "id": "asus-a8n-vm-user-manual-2-6f2af9",
+      "title": "Asus a8n vm User Manual (2)",
+      "description": "",
+      "added": "2026-12-23T07:15:35Z",
+      "updated": "2026-12-23T07:15:35Z",
+      "release_id": 494169370,
+      "tag": "m-asus-a8n-vm-user-manual-2-6f2af9",
+      "board": null,
+      "pdf": {
+        "name": "Asus_a8n_vm_User_Manual_2.pdf",
+        "original_name": "Asus a8n vm User Manual (2).pdf",
+        "size": 2310823,
+        "sha256": "49130aa6aecbc29c20bdb494fcbfa95dbc303647fb9ee77083c5a02284f12abf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8n-vm-user-manual-2-6f2af9/Asus_a8n_vm_User_Manual_2.pdf",
+        "asset_id": 926447258
+      }
+    },
     {
       "id": "asus-a8m-a8t-rev2-1-schematic-2c4dc2",
       "title": "Asus A8M_A8T Rev2.1 Schematic",
