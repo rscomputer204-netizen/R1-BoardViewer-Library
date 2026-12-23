@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:09:29Z",
+  "updated": "2026-12-23T13:09:40Z",
   "models": [
+    {
+      "id": "ga-b75m-s-83150d",
+      "title": "GA-B75M-S",
+      "description": "",
+      "added": "2026-12-23T13:09:34Z",
+      "updated": "2026-12-23T13:09:34Z",
+      "release_id": 494604262,
+      "tag": "m-ga-b75m-s-83150d",
+      "board": {
+        "name": "GA-B75M-S.tvw",
+        "original_name": "GA-B75M-S.tvw",
+        "size": 2114343,
+        "sha256": "1b7d0a9aeb6afa8952767eaf6c305015332078243bb87efe07cd2b7dcddbc8aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ga-b75m-s-83150d/GA-B75M-S.tvw",
+        "asset_id": 928105577
+      },
+      "pdf": null
+    },
     {
       "id": "boardview-gigabyte-h510m-h-r1-01-c25fc5",
       "title": "Boardview Gigabyte H510M H R1.01",
