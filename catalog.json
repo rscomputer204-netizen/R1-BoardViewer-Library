@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:06:14Z",
+  "updated": "2026-12-23T07:06:23Z",
   "models": [
+    {
+      "id": "a7j-0e6ced",
+      "title": "A7J",
+      "description": "",
+      "added": "2026-12-23T07:06:18Z",
+      "updated": "2026-12-23T07:06:18Z",
+      "release_id": 494156308,
+      "tag": "m-a7j-0e6ced",
+      "board": null,
+      "pdf": {
+        "name": "A7J.pdf",
+        "original_name": "A7J.pdf",
+        "size": 1090186,
+        "sha256": "7c107ea3c09051f0cb27ec7d686118a00de21e21d2c83e0373c80bdab375e140",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a7j-0e6ced/A7J.pdf",
+        "asset_id": 926407559
+      }
+    },
     {
       "id": "a6km-r10-080205-377974",
       "title": "A6KM_R10_080205",
