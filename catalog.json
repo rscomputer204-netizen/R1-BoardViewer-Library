@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:22:06Z",
+  "updated": "2026-12-23T13:22:17Z",
   "models": [
+    {
+      "id": "gigabyte-ga-6iem-rev-1-1a-20cdb3",
+      "title": "GIGABYTE GA-6IEM - REV 1.1A",
+      "description": "",
+      "added": "2026-12-23T13:22:12Z",
+      "updated": "2026-12-23T13:22:12Z",
+      "release_id": 494622399,
+      "tag": "m-gigabyte-ga-6iem-rev-1-1a-20cdb3",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-6IEM_-_REV_1.1A.pdf",
+        "original_name": "GIGABYTE GA-6IEM - REV 1.1A.pdf",
+        "size": 1455642,
+        "sha256": "ede824f23b736c4441fe1fcfe025006412329bfd478abb7177e6addfb4bdd7f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-6iem-rev-1-1a-20cdb3/GIGABYTE_GA-6IEM_-_REV_1.1A.pdf",
+        "asset_id": 928165211
+      }
+    },
     {
       "id": "gigabyte-b450m-ds3h-wifi-v2-y1-rev1-0-pd-37b58e",
       "title": "GIGABYTE B450M DS3H WIFI V2 Y1 REV1.0 PDF",
