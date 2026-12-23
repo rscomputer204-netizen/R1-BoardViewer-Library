@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:36:57Z",
+  "updated": "2026-12-23T14:37:11Z",
   "models": [
+    {
+      "id": "hp-5220m-sx1a-dasx1amb8e0-schematics-c14d32",
+      "title": "Hp 5220m SX1A dasx1amb8e0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:37:05Z",
+      "updated": "2026-12-23T14:37:05Z",
+      "release_id": 494727598,
+      "tag": "m-hp-5220m-sx1a-dasx1amb8e0-schematics-c14d32",
+      "board": null,
+      "pdf": {
+        "name": "Hp_5220m_SX1A_dasx1amb8e0_Schematics.pdf",
+        "original_name": "Hp 5220m SX1A dasx1amb8e0 Schematics.pdf",
+        "size": 1881205,
+        "sha256": "4861b774fe3525feef220d5fc0406d38d68b91372fbc0c320ab3c8e90e51dba3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-5220m-sx1a-dasx1amb8e0-schematics-c14d32/Hp_5220m_SX1A_dasx1amb8e0_Schematics.pdf",
+        "asset_id": 928546439
+      }
+    },
     {
       "id": "hp-2000-2301tu-hp-650-compaq-cq68-newton-06a636",
       "title": "HP 2000-2301TU HP 650 COMPAQ CQ68 NEWTON_CR&HR_HPC MV_MB_V1 Rev MV Schematics",
