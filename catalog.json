@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:49Z",
+  "updated": "2026-12-23T07:19:58Z",
   "models": [
+    {
+      "id": "asus-eee-pc-p703-rev1-2g-schematic-346bdd",
+      "title": "ASUS Eee PC P703 Rev1.2G schematic",
+      "description": "",
+      "added": "2026-12-23T07:19:54Z",
+      "updated": "2026-12-23T07:19:54Z",
+      "release_id": 494173861,
+      "tag": "m-asus-eee-pc-p703-rev1-2g-schematic-346bdd",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Eee_PC_P703_Rev1.2G_schematic.pdf",
+        "original_name": "ASUS Eee PC P703 Rev1.2G schematic.pdf",
+        "size": 943017,
+        "sha256": "83a664a8db59737ba3b250af8d8f45d31fc51d59bbd16de44b138d29ac2d0879",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-p703-rev1-2g-schematic-346bdd/ASUS_Eee_PC_P703_Rev1.2G_schematic.pdf",
+        "asset_id": 926465250
+      }
+    },
     {
       "id": "asus-eee-pc-p700-rev2-3g-schematic-315d9c",
       "title": "Asus Eee PC P700 Rev2.3G schematic",
