@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:54Z",
+  "updated": "2026-12-23T08:01:03Z",
   "models": [
+    {
+      "id": "asus-zenfone-go-zb500kg-asus-zenfone-go-5c2377",
+      "title": "Asus ZenFone Go ZB500KG - Asus ZenFone Go ZB500KG User Guide",
+      "description": "",
+      "added": "2026-12-23T08:00:59Z",
+      "updated": "2026-12-23T08:00:59Z",
+      "release_id": 494215804,
+      "tag": "m-asus-zenfone-go-zb500kg-asus-zenfone-go-5c2377",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_Go_ZB500KG_-_Asus_ZenFone_Go_ZB500KG_User_Guide.pdf",
+        "original_name": "Asus ZenFone Go ZB500KG - Asus ZenFone Go ZB500KG User Guide.pdf",
+        "size": 868951,
+        "sha256": "41957416b85b042fd002ce516903a67cbad007c58660207ef2ca4a2591160336",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-go-zb500kg-asus-zenfone-go-5c2377/Asus_ZenFone_Go_ZB500KG_-_Asus_ZenFone_Go_ZB500KG_User_Guide.pdf",
+        "asset_id": 926642716
+      }
+    },
     {
       "id": "asus-zenfone-go-6-9-zb690kg-asus-zenfone-05a0ea",
       "title": "Asus ZenFone Go 6.9 ZB690KG - Asus ZenFone Go 6.9 ZB690KG User Guide",
