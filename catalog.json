@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:34:17Z",
+  "updated": "2026-12-23T18:34:31Z",
   "models": [
+    {
+      "id": "aspire-1450-ferrari-3000-quanta-z13-33c706",
+      "title": "Aspire 1450_Ferrari 3000_Quanta_Z13",
+      "description": "",
+      "added": "2026-12-23T18:34:26Z",
+      "updated": "2026-12-23T18:34:26Z",
+      "release_id": 495049535,
+      "tag": "m-aspire-1450-ferrari-3000-quanta-z13-33c706",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_1450_Ferrari_3000_Quanta_Z13.pdf",
+        "original_name": "Aspire 1450_Ferrari 3000_Quanta_Z13.pdf",
+        "size": 1155679,
+        "sha256": "7a3b38479b04b89c130d1084d99e7c04813092fb95c67b67e5c18a54cefb3814",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-1450-ferrari-3000-quanta-z13-33c706/Aspire_1450_Ferrari_3000_Quanta_Z13.pdf",
+        "asset_id": 929740386
+      }
+    },
     {
       "id": "acer-vn7-571g-wistron-hades-840m-14205-1-6b9133",
       "title": "Acer VN7-571G WISTRON Hades 840M 14205-1 boardview",
