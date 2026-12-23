@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:27:06Z",
+  "updated": "2026-12-23T15:27:18Z",
   "models": [
+    {
+      "id": "hp-pavilion-ze4600-quanta-kt3d-rev-a3-sc-a5c45a",
+      "title": "HP Pavilion ZE4600 Quanta KT3D Rev A3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:27:14Z",
+      "updated": "2026-12-23T15:27:14Z",
+      "release_id": 494800530,
+      "tag": "m-hp-pavilion-ze4600-quanta-kt3d-rev-a3-sc-a5c45a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_ZE4600_Quanta_KT3D_Rev_A3_Schematics.pdf",
+        "original_name": "HP Pavilion ZE4600 Quanta KT3D Rev A3 Schematics.pdf",
+        "size": 749136,
+        "sha256": "7dd6017c5c159fa6c3a21a36e58651e644b418661076603f8235afe0b50c4252",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-ze4600-quanta-kt3d-rev-a3-sc-a5c45a/HP_Pavilion_ZE4600_Quanta_KT3D_Rev_A3_Schematics.pdf",
+        "asset_id": 928799050
+      }
+    },
     {
       "id": "hp-pavilion-ze2000-compaq-presario-m2000-edbe81",
       "title": "HP Pavilion ZE2000 Compaq Presario M2000(AMD) Quanta CT8 Schematics",
