@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:52Z",
+  "updated": "2026-12-23T08:08:01Z",
   "models": [
+    {
+      "id": "asus-1201n-i-unlocked-3788ee",
+      "title": "asus-1201n-i-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:07:57Z",
+      "updated": "2026-12-23T08:07:57Z",
+      "release_id": 494223263,
+      "tag": "m-asus-1201n-i-unlocked-3788ee",
+      "board": null,
+      "pdf": {
+        "name": "asus-1201n-i-unlocked.pdf",
+        "original_name": "asus-1201n-i-unlocked.pdf",
+        "size": 748923,
+        "sha256": "cb678f9271393cbbc8c3872c2d2119aca7ecb661a639a1fe4eaba96a56637f69",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1201n-i-unlocked-3788ee/asus-1201n-i-unlocked.pdf",
+        "asset_id": 926673560
+      }
+    },
     {
       "id": "asus-1101hag-unlocked-adf1ab",
       "title": "asus-1101hag-unlocked",
