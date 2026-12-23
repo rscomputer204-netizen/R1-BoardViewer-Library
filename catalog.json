@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:19:26Z",
+  "updated": "2026-12-23T17:19:43Z",
   "models": [
+    {
+      "id": "b100-sm-19912d",
+      "title": "B100_sm",
+      "description": "",
+      "added": "2026-12-23T17:19:35Z",
+      "updated": "2026-12-23T17:19:35Z",
+      "release_id": 494953205,
+      "tag": "m-b100-sm-19912d",
+      "board": null,
+      "pdf": {
+        "name": "B100_sm.pdf",
+        "original_name": "B100_sm.pdf",
+        "size": 3009426,
+        "sha256": "1a856c75d108968d36f28f996959da1ad3ab22a52d23ffca1639c73fb5889422",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b100-sm-19912d/B100_sm.pdf",
+        "asset_id": 929375998
+      }
+    },
     {
       "id": "axon-pro-user-manual-english-a9f25d",
       "title": "Axon_Pro_User_Manual_English",
