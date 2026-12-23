@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:05:52Z",
+  "updated": "2026-12-23T15:06:03Z",
   "models": [
+    {
+      "id": "hp-envy-touchsmart-15-u-quanta-y62p-y63p-1170a5",
+      "title": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_MV Rev 1A",
+      "description": "",
+      "added": "2026-12-23T15:05:59Z",
+      "updated": "2026-12-23T15:05:59Z",
+      "release_id": 494769748,
+      "tag": "m-hp-envy-touchsmart-15-u-quanta-y62p-y63p-1170a5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_TouchSmart_15-u_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_MV_Rev_1A.pdf",
+        "original_name": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_MV Rev 1A.pdf",
+        "size": 949110,
+        "sha256": "d6e1a0d0295803db83dd08cb2cfe726f5fd6d90914d7f633952c1ff98a1af56c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-touchsmart-15-u-quanta-y62p-y63p-1170a5/HP_Envy_TouchSmart_15-u_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_MV_Rev_1A.pdf",
+        "asset_id": 928690128
+      }
+    },
     {
       "id": "hp-envy-touchsmart-15-15sbgv2d-6050a2548-41c333",
       "title": "HP Envy TouchSmart 15 15SBGV2D 6050A2548101 MB-A02 Schematics",
