@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:12Z",
+  "updated": "2026-12-23T12:01:24Z",
   "models": [
+    {
+      "id": "la-l762p-alienware-m17-r5-g15-series-hdq-28e6b5",
+      "title": "LA-L762P (Alienware M17 R5, G15 series) HDQ53 Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T12:01:19Z",
+      "updated": "2026-12-23T12:01:19Z",
+      "release_id": 494515091,
+      "tag": "m-la-l762p-alienware-m17-r5-g15-series-hdq-28e6b5",
+      "board": null,
+      "pdf": {
+        "name": "LA-L762P_Alienware_M17_R5_G15_series_HDQ53_Rev_1.0.pdf",
+        "original_name": "LA-L762P (Alienware M17 R5, G15 series) HDQ53 Rev 1.0.pdf",
+        "size": 2993366,
+        "sha256": "2844de6c791cd1c0539909332046fcaac5ee7d02549256544c7bc1b28d833908",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l762p-alienware-m17-r5-g15-series-hdq-28e6b5/LA-L762P_Alienware_M17_R5_G15_series_HDQ53_Rev_1.0.pdf",
+        "asset_id": 927781104
+      }
+    },
     {
       "id": "la-l761pr10-c92e44",
       "title": "LA-L761PR10",
