@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:41Z",
+  "updated": "2026-12-23T08:26:54Z",
   "models": [
+    {
+      "id": "z84j-f90d1e",
+      "title": "Z84J",
+      "description": "",
+      "added": "2026-12-23T08:26:48Z",
+      "updated": "2026-12-23T08:26:48Z",
+      "release_id": 494244747,
+      "tag": "m-z84j-f90d1e",
+      "board": null,
+      "pdf": {
+        "name": "Z84J.pdf",
+        "original_name": "Z84J.pdf",
+        "size": 2681362,
+        "sha256": "3d094d6700715923e00fd3271047ab30b3fce23995a4855597c38b0a2283cf50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z84j-f90d1e/Z84J.pdf",
+        "asset_id": 926759325
+      }
+    },
     {
       "id": "z84fm-9e74fd",
       "title": "Z84FM",
