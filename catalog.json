@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:21Z",
+  "updated": "2026-12-23T07:49:29Z",
   "models": [
+    {
+      "id": "asus-ux31a2-bm-rev2-0-28f2aa",
+      "title": "Asus UX31A2 BM REV2.0",
+      "description": "",
+      "added": "2026-12-23T07:49:25Z",
+      "updated": "2026-12-23T07:49:25Z",
+      "release_id": 494204168,
+      "tag": "m-asus-ux31a2-bm-rev2-0-28f2aa",
+      "board": null,
+      "pdf": {
+        "name": "Asus_UX31A2_BM_REV2.0.pdf",
+        "original_name": "Asus UX31A2 BM REV2.0.pdf",
+        "size": 1627915,
+        "sha256": "5175dba174f92226cf36d851306586747616e8b629017ea4290d219a7083bc2a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux31a2-bm-rev2-0-28f2aa/Asus_UX31A2_BM_REV2.0.pdf",
+        "asset_id": 926596383
+      }
+    },
     {
       "id": "asus-ux31a2-bm-rev-2-0-ae8186",
       "title": "ASUS UX31A2 BM REV 2.0",
