@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:01:36Z",
+  "updated": "2026-12-23T11:01:47Z",
   "models": [
+    {
+      "id": "dell-inspiron-8200-compal-la-1221-rev-4a-b34093",
+      "title": "Dell Inspiron 8200 Compal LA-1221 Rev 4A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:01:43Z",
+      "updated": "2026-12-23T11:01:43Z",
+      "release_id": 494441407,
+      "tag": "m-dell-inspiron-8200-compal-la-1221-rev-4a-b34093",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_8200_Compal_LA-1221_Rev_4A_Schematics.pdf",
+        "original_name": "Dell Inspiron 8200 Compal LA-1221 Rev 4A Schematics.pdf",
+        "size": 763907,
+        "sha256": "980ba87bd7b5346517cca59715512b3e252b78188bfa4ed940b4687009cc78fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-8200-compal-la-1221-rev-4a-b34093/Dell_Inspiron_8200_Compal_LA-1221_Rev_4A_Schematics.pdf",
+        "asset_id": 927496811
+      }
+    },
     {
       "id": "dell-inspiron-7490-fdi50-la-g717p-uma-727a12",
       "title": "Dell inspiron 7490 FDI50 LA-G717P UMA",
