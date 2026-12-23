@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:11:42Z",
+  "updated": "2026-12-23T15:11:57Z",
   "models": [
+    {
+      "id": "hp-omen17-cb003nu-compal-la-h492p-5d91b3",
+      "title": "HP OMEN17-CB003NU COMPAL LA-H492P",
+      "description": "",
+      "added": "2026-12-23T15:11:51Z",
+      "updated": "2026-12-23T15:11:51Z",
+      "release_id": 494778487,
+      "tag": "m-hp-omen17-cb003nu-compal-la-h492p-5d91b3",
+      "board": null,
+      "pdf": {
+        "name": "HP_OMEN17-CB003NU_COMPAL_LA-H492P.pdf",
+        "original_name": "HP OMEN17-CB003NU COMPAL LA-H492P.pdf",
+        "size": 4371038,
+        "sha256": "cab75b24e79e811503ad1933928e4384e177b68bd3595c29ac0dc4ea85e1af3f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omen17-cb003nu-compal-la-h492p-5d91b3/HP_OMEN17-CB003NU_COMPAL_LA-H492P.pdf",
+        "asset_id": 928721311
+      }
+    },
     {
       "id": "hp-omen-17-dag37amb8d0-quanta-g37a-949920",
       "title": "HP OMEN 17 DAG37AMB8D0 Quanta G37A",
