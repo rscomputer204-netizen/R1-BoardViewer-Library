@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:25Z",
+  "updated": "2026-12-23T14:43:35Z",
   "models": [
+    {
+      "id": "hp-compaq-8710w-compal-la-3331p-abita-ia-e57606",
+      "title": "HP Compaq 8710w Compal LA-3331P ABITA IAL80 Rev 0.4 Shematics",
+      "description": "",
+      "added": "2026-12-23T14:43:30Z",
+      "updated": "2026-12-23T14:43:30Z",
+      "release_id": 494737158,
+      "tag": "m-hp-compaq-8710w-compal-la-3331p-abita-ia-e57606",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_8710w_Compal_LA-3331P_ABITA_IAL80_Rev_0.4_Shematics.pdf",
+        "original_name": "HP Compaq 8710w Compal LA-3331P ABITA IAL80 Rev 0.4 Shematics.pdf",
+        "size": 1017184,
+        "sha256": "f68c075fc08dde3b56ff355f5cdfed40c7fdc196f080bb1bd358738bca4b6e69",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-8710w-compal-la-3331p-abita-ia-e57606/HP_Compaq_8710w_Compal_LA-3331P_ABITA_IAL80_Rev_0.4_Shematics.pdf",
+        "asset_id": 928578310
+      }
+    },
     {
       "id": "hp-compaq-8510p-8510w-inventec-vb1-0-mv-e3cac4",
       "title": "HP Compaq 8510p 8510w Inventec VB1.0 MV Rev A04 Schematics",
