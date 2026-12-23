@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:06:23Z",
+  "updated": "2026-12-23T07:06:30Z",
   "models": [
+    {
+      "id": "a7s-034af1",
+      "title": "A7S",
+      "description": "",
+      "added": "2026-12-23T07:06:27Z",
+      "updated": "2026-12-23T07:06:27Z",
+      "release_id": 494156433,
+      "tag": "m-a7s-034af1",
+      "board": null,
+      "pdf": {
+        "name": "A7S.pdf",
+        "original_name": "A7S.pdf",
+        "size": 4567301,
+        "sha256": "74396b6b38043a45d933dd0883807c253028be182634f9780c751684ecfd8b13",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a7s-034af1/A7S.pdf",
+        "asset_id": 926408338
+      }
+    },
     {
       "id": "a7j-0e6ced",
       "title": "A7J",
