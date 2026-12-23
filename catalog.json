@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:47:44Z",
+  "updated": "2026-12-23T15:48:30Z",
   "models": [
+    {
+      "id": "la-g07ap-la-g07bp-la-g07cp-la-g07dp-la-g-f5181d",
+      "title": "LA-G07AP LA-G07BP LA-G07CP LA-G07DP LA-G07EP PDF",
+      "description": "",
+      "added": "2026-12-23T15:48:02Z",
+      "updated": "2026-12-23T15:48:02Z",
+      "release_id": 494829645,
+      "tag": "m-la-g07ap-la-g07bp-la-g07cp-la-g07dp-la-g-f5181d",
+      "board": null,
+      "pdf": {
+        "name": "LA-G07AP_LA-G07BP_LA-G07CP_LA-G07DP_LA-G07EP_PDF.pdf",
+        "original_name": "LA-G07AP  LA-G07BP  LA-G07CP  LA-G07DP  LA-G07EP PDF .pdf",
+        "size": 2212215,
+        "sha256": "81df69734dc87f7c13293da87f6ea4994b61f35f15f040277c64c7ff6e2a0d50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-g07ap-la-g07bp-la-g07cp-la-g07dp-la-g-f5181d/LA-G07AP_LA-G07BP_LA-G07CP_LA-G07DP_LA-G07EP_PDF.pdf",
+        "asset_id": 928906253
+      }
+    },
     {
       "id": "la-e051p-r1-0-243212",
       "title": "LA-E051P r1.0",
