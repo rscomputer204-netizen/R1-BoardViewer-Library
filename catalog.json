@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:33:08Z",
+  "updated": "2026-12-23T13:33:17Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ip900-rev-1-01-5adb61",
+      "title": "GIGABYTE GA-8IP900 - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:33:13Z",
+      "updated": "2026-12-23T13:33:13Z",
+      "release_id": 494637420,
+      "tag": "m-gigabyte-ga-8ip900-rev-1-01-5adb61",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IP900_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8IP900 - REV 1.01.pdf",
+        "size": 973244,
+        "sha256": "02a4ebb831cb9a28fcecc12afba457830d3f18a148cffed8ff9857aeb40ec3ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ip900-rev-1-01-5adb61/GIGABYTE_GA-8IP900_-_REV_1.01.pdf",
+        "asset_id": 928220234
+      }
+    },
     {
       "id": "gigabyte-ga-8ip775-g-rev-1-01-e8ae84",
       "title": "GIGABYTE GA-8IP775-G - REV 1.01",
