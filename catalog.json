@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:44:40Z",
+  "updated": "2026-12-23T11:44:50Z",
   "models": [
+    {
+      "id": "dell-vostro-3700-wistron-winery-calpella-3dcf18",
+      "title": "Dell Vostro 3700 Wistron Winery Calpella 09297 Rev SA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:44:46Z",
+      "updated": "2026-12-23T11:44:46Z",
+      "release_id": 494494439,
+      "tag": "m-dell-vostro-3700-wistron-winery-calpella-3dcf18",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3700_Wistron_Winery_Calpella_09297_Rev_SA_Schematics.pdf",
+        "original_name": "Dell Vostro 3700 Wistron Winery Calpella 09297 Rev SA Schematics.pdf",
+        "size": 1384447,
+        "sha256": "8eaf1090c684cbb9f0c73a499725a2eefb378c505c4e24ae40faf4edd1865b5f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3700-wistron-winery-calpella-3dcf18/Dell_Vostro_3700_Wistron_Winery_Calpella_09297_Rev_SA_Schematics.pdf",
+        "asset_id": 927700446
+      }
+    },
     {
       "id": "dell-vostro-3583-compal-la-g711p-la-g712-320062",
       "title": "Dell Vostro 3583 - Compal LA-G711P LA-G712P r1.0 PDF",
