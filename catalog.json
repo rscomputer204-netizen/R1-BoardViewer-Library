@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:39Z",
+  "updated": "2026-12-23T14:48:49Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6130-inventec-huang-shan-si2-a028e4",
+      "title": "HP Compaq nx6130 Inventec Huang Shan SI2 Rev AX2 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:48:45Z",
+      "updated": "2026-12-23T14:48:45Z",
+      "release_id": 494744668,
+      "tag": "m-hp-compaq-nx6130-inventec-huang-shan-si2-a028e4",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx6130_Inventec_Huang_Shan_SI2_Rev_AX2_Schematic.pdf",
+        "original_name": "HP Compaq nx6130 Inventec Huang Shan SI2 Rev AX2 Schematic.pdf",
+        "size": 1137194,
+        "sha256": "51b7cc52b1fe06ec82843494962b1c4e72a94e1c5d39911ba9287ee489eb0622",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6130-inventec-huang-shan-si2-a028e4/HP_Compaq_nx6130_Inventec_Huang_Shan_SI2_Rev_AX2_Schematic.pdf",
+        "asset_id": 928602476
+      }
+    },
     {
       "id": "hp-compaq-nx6125-compal-la-2541-schemati-cef26e",
       "title": "HP Compaq nx6125 Compal LA-2541 Schematic",
