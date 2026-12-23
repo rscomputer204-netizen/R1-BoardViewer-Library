@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:46:06Z",
+  "updated": "2026-12-23T07:46:13Z",
   "models": [
+    {
+      "id": "asus-t12j-rev2-0-schematic-diagram-e01f28",
+      "title": "ASUS T12J Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:46:10Z",
+      "updated": "2026-12-23T07:46:10Z",
+      "release_id": 494200677,
+      "tag": "m-asus-t12j-rev2-0-schematic-diagram-e01f28",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T12J_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS T12J Rev2.0 Schematic Diagram.pdf",
+        "size": 873994,
+        "sha256": "6a41b9f213d805852397f3ae5f83f6a9e13aa06f89fdb84dd13690d04bc1ee3e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t12j-rev2-0-schematic-diagram-e01f28/ASUS_T12J_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926582034
+      }
+    },
     {
       "id": "asus-t12f-rev2-0-schematic-diagram-fcf319",
       "title": "ASUS T12F Rev2.0 Schematic diagram",
