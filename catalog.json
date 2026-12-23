@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:46:36Z",
+  "updated": "2026-12-23T10:46:46Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3521-compal-la-9104p-re-c71905",
+      "title": "Dell Inspiron 15 3521 Compal LA-9104P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:46:42Z",
+      "updated": "2026-12-23T10:46:42Z",
+      "release_id": 494422453,
+      "tag": "m-dell-inspiron-15-3521-compal-la-9104p-re-c71905",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3521_Compal_LA-9104P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 3521 Compal LA-9104P Rev 1.0 Schematics.pdf",
+        "size": 1494535,
+        "sha256": "39f2101d1dd18808503efaf38cb8afc03ddcca4d0bb043cc1ae344f8cc62c51c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3521-compal-la-9104p-re-c71905/Dell_Inspiron_15_3521_Compal_LA-9104P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927422171
+      }
+    },
     {
       "id": "dell-inspiron-15-3521-compal-la-9101p-re-366bd2",
       "title": "Dell Inspiron 15 3521 Compal LA-9101P Rev 0.4 Schematics",
