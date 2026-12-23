@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:13:27Z",
+  "updated": "2026-12-23T11:13:39Z",
   "models": [
+    {
+      "id": "dell-latitude-7280-la-e121p-bdv-cad-fbf978",
+      "title": "Dell Latitude 7280 - LA-E121P (BDV) (.CAD)",
+      "description": "",
+      "added": "2026-12-23T11:13:33Z",
+      "updated": "2026-12-23T11:13:33Z",
+      "release_id": 494456246,
+      "tag": "m-dell-latitude-7280-la-e121p-bdv-cad-fbf978",
+      "board": {
+        "name": "Dell_Latitude_7280_-_LA-E121P_BDV_.CAD.cad",
+        "original_name": "Dell Latitude 7280 - LA-E121P (BDV) (.CAD).cad",
+        "size": 2104148,
+        "sha256": "bbe91bcc87622d77cb576ce86413cb332b6991178f6e0e9d8dcd5ab0dbeb98ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7280-la-e121p-bdv-cad-fbf978/Dell_Latitude_7280_-_LA-E121P_BDV_.CAD.cad",
+        "asset_id": 927555451
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-5580-compal-cdp80-la-e151p-998947",
       "title": "Dell Latitude 5580 Compal CDP80 LA-E151P r0.2",
