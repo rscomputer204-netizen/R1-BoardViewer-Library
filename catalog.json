@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:57:33Z",
+  "updated": "2026-12-23T11:57:44Z",
   "models": [
+    {
+      "id": "la-g871p-r10-delll-atitude-7300-7400-mer-535dae",
+      "title": "LA-G871P R10 DELLL atitude 7300 7400 MERION 14ARMB A00",
+      "description": "",
+      "added": "2026-12-23T11:57:39Z",
+      "updated": "2026-12-23T11:57:39Z",
+      "release_id": 494510613,
+      "tag": "m-la-g871p-r10-delll-atitude-7300-7400-mer-535dae",
+      "board": null,
+      "pdf": {
+        "name": "LA-G871P_R10_DELLL_atitude_7300_7400_MERION_14ARMB_A00.pdf",
+        "original_name": "LA-G871P R10 DELLL atitude 7300 7400 MERION 14ARMB A00.pdf",
+        "size": 2567259,
+        "sha256": "53cff3a463078b7c00854795a0efce5a99ec9203f1c55fb2532748235a43ffc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-g871p-r10-delll-atitude-7300-7400-mer-535dae/LA-G871P_R10_DELLL_atitude_7300_7400_MERION_14ARMB_A00.pdf",
+        "asset_id": 927764016
+      }
+    },
     {
       "id": "la-f601p-pdf-549c79",
       "title": "LA-F601P pdf",
