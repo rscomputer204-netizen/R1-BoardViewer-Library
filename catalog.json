@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:32:16Z",
+  "updated": "2026-12-23T11:32:26Z",
   "models": [
+    {
+      "id": "dell-precision-m4700-la-7931p-rev-10-a00-5a6bdf",
+      "title": "Dell Precision M4700 LA-7931P Rev 10(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:32:22Z",
+      "updated": "2026-12-23T11:32:22Z",
+      "release_id": 494479315,
+      "tag": "m-dell-precision-m4700-la-7931p-rev-10-a00-5a6bdf",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M4700_LA-7931P_Rev_10_A00_Schematics.pdf",
+        "original_name": "Dell Precision M4700 LA-7931P Rev 10(A00) Schematics.pdf",
+        "size": 1343626,
+        "sha256": "5f1fbad2aa50bfdd76bca0bcf9e56ef5567908cc9689fb78cfa4267d8d6076fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m4700-la-7931p-rev-10-a00-5a6bdf/Dell_Precision_M4700_LA-7931P_Rev_10_A00_Schematics.pdf",
+        "asset_id": 927641334
+      }
+    },
     {
       "id": "dell-precision-m90-compal-la-2881p-rev-2-111af1",
       "title": "Dell Precision M90 Compal LA-2881P Rev 2.0 Schematics",
