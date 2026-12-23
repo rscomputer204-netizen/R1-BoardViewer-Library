@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:27:00Z",
+  "updated": "2026-12-23T14:27:11Z",
   "models": [
+    {
+      "id": "epw50-la-h323p-rev-1-0-pdf-b007b8",
+      "title": "EPW50 LA-H323P (REV 1.0) PDF",
+      "description": "",
+      "added": "2026-12-23T14:27:05Z",
+      "updated": "2026-12-23T14:27:05Z",
+      "release_id": 494713047,
+      "tag": "m-epw50-la-h323p-rev-1-0-pdf-b007b8",
+      "board": null,
+      "pdf": {
+        "name": "EPW50_LA-H323P_REV_1.0_PDF.pdf",
+        "original_name": "EPW50 LA-H323P (REV 1.0) PDF .pdf",
+        "size": 5476949,
+        "sha256": "7b42731d4fa582075bc9b0ad866bc7769135da39e5ca7fbfea53a0f0c76020e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-epw50-la-h323p-rev-1-0-pdf-b007b8/EPW50_LA-H323P_REV_1.0_PDF.pdf",
+        "asset_id": 928493696
+      }
+    },
     {
       "id": "epk50-la-g07dp-rev-1-0-f84334",
       "title": "EPK50 LA-G07DP (REV 1.0)",
