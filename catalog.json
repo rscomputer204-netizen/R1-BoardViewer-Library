@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:38:06Z",
+  "updated": "2026-12-23T15:38:20Z",
   "models": [
+    {
+      "id": "hp-slate-7-user-manual-download-089b17",
+      "title": "HP Slate 7 - User Manual Download",
+      "description": "",
+      "added": "2026-12-23T15:38:15Z",
+      "updated": "2026-12-23T15:38:15Z",
+      "release_id": 494816072,
+      "tag": "m-hp-slate-7-user-manual-download-089b17",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_7_-_User_Manual_Download.pdf",
+        "original_name": "HP Slate 7 - User Manual Download.pdf",
+        "size": 452138,
+        "sha256": "f2832d6bbadc2bcc4cba8a27348ad144b7bd028be2f5c46fb5488202f1d428c3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-7-user-manual-download-089b17/HP_Slate_7_-_User_Manual_Download.pdf",
+        "asset_id": 928855904
+      }
+    },
     {
       "id": "hp-slate-6-voice-tab-ii-6301ra-hp-slate-e7fc12",
       "title": "HP Slate 6 Voice Tab II 6301ra - HP Slate 6 Voice Tab II User Guide",
