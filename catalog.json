@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:28:25Z",
+  "updated": "2026-12-23T14:28:37Z",
   "models": [
+    {
+      "id": "hp-quanta-g34a-dag34amb6d0-pdf-c44764",
+      "title": "HP Quanta G34A DAG34AMB6D0 PDF",
+      "description": "",
+      "added": "2026-12-23T14:28:33Z",
+      "updated": "2026-12-23T14:28:33Z",
+      "release_id": 494715199,
+      "tag": "m-hp-quanta-g34a-dag34amb6d0-pdf-c44764",
+      "board": null,
+      "pdf": {
+        "name": "HP_Quanta_G34A_DAG34AMB6D0_PDF.pdf",
+        "original_name": "HP  Quanta G34A DAG34AMB6D0 PDF .pdf",
+        "size": 1858319,
+        "sha256": "3032752a71ec0040d2e8fe03fc267ab9c02933c50fea98884ad4d752be8e8b30",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-quanta-g34a-dag34amb6d0-pdf-c44764/HP_Quanta_G34A_DAG34AMB6D0_PDF.pdf",
+        "asset_id": 928501919
+      }
+    },
     {
       "id": "hp-brittle-mb-13-15256-1-pdf-abb17a",
       "title": "HP brittle mb 13 15256-1 PDF",
