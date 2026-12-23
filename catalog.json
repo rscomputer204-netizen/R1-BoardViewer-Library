@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:09:18Z",
+  "updated": "2026-12-23T13:09:29Z",
   "models": [
+    {
+      "id": "boardview-gigabyte-h510m-h-r1-01-c25fc5",
+      "title": "Boardview Gigabyte H510M H R1.01",
+      "description": "",
+      "added": "2026-12-23T13:09:23Z",
+      "updated": "2026-12-23T13:09:23Z",
+      "release_id": 494604027,
+      "tag": "m-boardview-gigabyte-h510m-h-r1-01-c25fc5",
+      "board": {
+        "name": "Boardview_Gigabyte_H510M_H_R1.01.tvw",
+        "original_name": "Boardview Gigabyte H510M H R1.01.tvw",
+        "size": 2895041,
+        "sha256": "80ccc1f71feb49c57f9c1cf0b3e264aa545b95eac9ecb541065758c6e5b54b98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-boardview-gigabyte-h510m-h-r1-01-c25fc5/Boardview_Gigabyte_H510M_H_R1.01.tvw",
+        "asset_id": 928104830
+      },
+      "pdf": null
+    },
     {
       "id": "b550m-ds3h-rev1-01-84839f",
       "title": "B550M DS3H REV1.01",
