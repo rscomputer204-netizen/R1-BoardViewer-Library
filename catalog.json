@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:02:12Z",
+  "updated": "2026-12-23T16:02:31Z",
   "models": [
+    {
+      "id": "quanta-fp7-rev-1a-hp-mini-311-dm1-6c606d",
+      "title": "QUANTA FP7 REV 1A (HP MINI 311 DM1)",
+      "description": "",
+      "added": "2026-12-23T16:02:24Z",
+      "updated": "2026-12-23T16:02:24Z",
+      "release_id": 494849911,
+      "tag": "m-quanta-fp7-rev-1a-hp-mini-311-dm1-6c606d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FP7_REV_1A_HP_MINI_311_DM1.pdf",
+        "original_name": "QUANTA FP7 REV 1A (HP MINI 311 DM1).pdf",
+        "size": 647040,
+        "sha256": "c559c306fc49c4306e9ddeaec523d33a9009b11d2e54b6910058966ce38a9cde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fp7-rev-1a-hp-mini-311-dm1-6c606d/QUANTA_FP7_REV_1A_HP_MINI_311_DM1.pdf",
+        "asset_id": 928979953
+      }
+    },
     {
       "id": "quanta-fp6-dafp6gmb8b0-rev-1b-hp-mini-31-9f412c",
       "title": "QUANTA FP6 DAFP6GMB8B0 REV 1B (HP MINI 311C-1110ER)",
