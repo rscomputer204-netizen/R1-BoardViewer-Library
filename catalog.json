@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:57:07Z",
+  "updated": "2026-12-23T07:57:15Z",
   "models": [
+    {
+      "id": "asus-z94t-rev1-1-schematic-diagram-e64189",
+      "title": "ASUS Z94T Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:57:11Z",
+      "updated": "2026-12-23T07:57:11Z",
+      "release_id": 494211753,
+      "tag": "m-asus-z94t-rev1-1-schematic-diagram-e64189",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z94T_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z94T Rev1.1 Schematic Diagram.pdf",
+        "size": 1011982,
+        "sha256": "17db4d0408a8b5a4297463391d4c1b5ffb87f7d81d0542de989b114d075ca216",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z94t-rev1-1-schematic-diagram-e64189/ASUS_Z94T_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926627273
+      }
+    },
     {
       "id": "asus-z94t-rev-1-1-089caf",
       "title": "ASUS Z94T REV 1.1",
