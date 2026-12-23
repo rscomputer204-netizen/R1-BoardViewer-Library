@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:35Z",
+  "updated": "2026-12-23T14:43:45Z",
   "models": [
+    {
+      "id": "hp-compaq-a900-la-3981p-jbl81-rev-0-2-sc-d6ee39",
+      "title": "HP COMPAQ A900 LA-3981P JBL81 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:43:41Z",
+      "updated": "2026-12-23T14:43:41Z",
+      "release_id": 494737416,
+      "tag": "m-hp-compaq-a900-la-3981p-jbl81-rev-0-2-sc-d6ee39",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_A900_LA-3981P_JBL81_Rev_0.2_Schematics.pdf",
+        "original_name": "HP COMPAQ A900 LA-3981P JBL81 Rev 0.2 Schematics.pdf",
+        "size": 680942,
+        "sha256": "dcf34462e54f394222f355d676c78f86665868cafda656121907017c5ac5f0b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-a900-la-3981p-jbl81-rev-0-2-sc-d6ee39/HP_COMPAQ_A900_LA-3981P_JBL81_Rev_0.2_Schematics.pdf",
+        "asset_id": 928579106
+      }
+    },
     {
       "id": "hp-compaq-8710w-compal-la-3331p-abita-ia-e57606",
       "title": "HP Compaq 8710w Compal LA-3331P ABITA IAL80 Rev 0.4 Shematics",
