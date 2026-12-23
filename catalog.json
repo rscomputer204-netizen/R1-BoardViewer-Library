@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:27:42Z",
+  "updated": "2026-12-23T10:27:54Z",
   "models": [
+    {
+      "id": "18827-1-bandon-nontbt-pdf-5e6a73",
+      "title": "18827-1_BANDON_NONTBT_PDF",
+      "description": "",
+      "added": "2026-12-23T10:27:48Z",
+      "updated": "2026-12-23T10:27:48Z",
+      "release_id": 494397682,
+      "tag": "m-18827-1-bandon-nontbt-pdf-5e6a73",
+      "board": null,
+      "pdf": {
+        "name": "18827-1_BANDON_NONTBT_PDF.pdf",
+        "original_name": "18827-1_BANDON_NONTBT_PDF.pdf",
+        "size": 5134837,
+        "sha256": "b9f29b464275cae8a6c52abaa56b596089b46c9fc4759fbf3dc70758b5845723",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-18827-1-bandon-nontbt-pdf-5e6a73/18827-1_BANDON_NONTBT_PDF.pdf",
+        "asset_id": 927327449
+      }
+    },
     {
       "id": "18717-1-bandon-tbt-whl-xb-mb-5535f6",
       "title": "18717-1_BANDON_TBT_WHL_XB_MB",
