@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:15Z",
+  "updated": "2026-12-23T11:18:26Z",
   "models": [
+    {
+      "id": "dell-latitude-e3340-dlr30-13229-1-a00-19d555",
+      "title": "DELL Latitude E3340 DLR30 13229-1 A00",
+      "description": "",
+      "added": "2026-12-23T11:18:20Z",
+      "updated": "2026-12-23T11:18:20Z",
+      "release_id": 494462242,
+      "tag": "m-dell-latitude-e3340-dlr30-13229-1-a00-19d555",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_E3340_DLR30_13229-1_A00.pdf",
+        "original_name": "DELL Latitude E3340 DLR30 13229-1 A00.pdf",
+        "size": 1298933,
+        "sha256": "c7fcff882bcb245a5d21e9796a85314ba57d99f0370af48b5bf0900c0a431e2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e3340-dlr30-13229-1-a00-19d555/DELL_Latitude_E3340_DLR30_13229-1_A00.pdf",
+        "asset_id": 927577338
+      }
+    },
     {
       "id": "dell-latitude-e520-e5470-e5570-and-preci-997c02",
       "title": "Dell Latitude E520,E5470,E5570 And Precision 3510 - LA-C621P - LA-C641P - LA-C642P LA-C631P PDF",
