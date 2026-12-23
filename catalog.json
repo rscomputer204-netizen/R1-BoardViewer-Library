@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:31:49Z",
+  "updated": "2026-12-23T10:31:59Z",
   "models": [
+    {
+      "id": "compal-fdi52-la-h872p-rev-1-0-pdf-2d6fae",
+      "title": "COMPAL FDI52 LA-H872P REV 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T10:31:56Z",
+      "updated": "2026-12-23T10:31:56Z",
+      "release_id": 494402858,
+      "tag": "m-compal-fdi52-la-h872p-rev-1-0-pdf-2d6fae",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_FDI52_LA-H872P_REV_1.0_PDF.pdf",
+        "original_name": "COMPAL FDI52 LA-H872P REV 1.0 PDF  .pdf",
+        "size": 1544247,
+        "sha256": "ff19f2947d95b89e429acb03f2f3eb35fcce60787f335146e8d3bdcfa3529ced",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-fdi52-la-h872p-rev-1-0-pdf-2d6fae/COMPAL_FDI52_LA-H872P_REV_1.0_PDF.pdf",
+        "asset_id": 927347727
+      }
+    },
     {
       "id": "compal-aal15-la-d071p-r1-0-diagramas-com-5cea76",
       "title": "COMPAL AAL15 LA-D071P R1.0 [DIAGRAMAS.COM.BR]",
