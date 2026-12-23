@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:20:40Z",
+  "updated": "2026-12-23T13:20:51Z",
   "models": [
+    {
+      "id": "gigabyte-945gcm-s2-rev-3-0-fed8cb",
+      "title": "GIGABYTE 945GCM-S2 - REV 3.0",
+      "description": "",
+      "added": "2026-12-23T13:20:46Z",
+      "updated": "2026-12-23T13:20:46Z",
+      "release_id": 494620366,
+      "tag": "m-gigabyte-945gcm-s2-rev-3-0-fed8cb",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_945GCM-S2_-_REV_3.0.pdf",
+        "original_name": "GIGABYTE 945GCM-S2 - REV 3.0.pdf",
+        "size": 1559347,
+        "sha256": "2db7b0925a97c624cbee89e441eb0ba2357693cde822e418d247a25f40662f23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-945gcm-s2-rev-3-0-fed8cb/GIGABYTE_945GCM-S2_-_REV_3.0.pdf",
+        "asset_id": 928158440
+      }
+    },
     {
       "id": "gigabyte-8vm800m-rev-1-01-61de34",
       "title": "GIGABYTE 8VM800M - REV 1.01",
