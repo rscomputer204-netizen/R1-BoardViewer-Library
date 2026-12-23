@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:49Z",
+  "updated": "2026-12-23T07:53:58Z",
   "models": [
+    {
+      "id": "asus-x542un-2-0-pdf-f37bac",
+      "title": "ASUS X542UN 2.0 PDF",
+      "description": "",
+      "added": "2026-12-23T07:53:53Z",
+      "updated": "2026-12-23T07:53:53Z",
+      "release_id": 494208515,
+      "tag": "m-asus-x542un-2-0-pdf-f37bac",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X542UN_2.0_PDF.pdf",
+        "original_name": "ASUS X542UN 2.0 PDF.pdf",
+        "size": 8880226,
+        "sha256": "68cb4103428b665521ea43bfd24cc7d8afcdea80536981e044073d70ff84703e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x542un-2-0-pdf-f37bac/ASUS_X542UN_2.0_PDF.pdf",
+        "asset_id": 926614040
+      }
+    },
     {
       "id": "asus-x541uv-repair-guide-488274",
       "title": "ASUS X541UV Repair Guide",
