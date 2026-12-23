@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:12:30Z",
+  "updated": "2026-12-23T12:12:40Z",
   "models": [
+    {
+      "id": "dell-n5010-wistron-berry-intel-crt-board-458c90",
+      "title": "DELL N5010 - WISTRON Berry INTEL CRT Board - REV A00 2010-02-04",
+      "description": "",
+      "added": "2026-12-23T12:12:37Z",
+      "updated": "2026-12-23T12:12:37Z",
+      "release_id": 494529065,
+      "tag": "m-dell-n5010-wistron-berry-intel-crt-board-458c90",
+      "board": null,
+      "pdf": {
+        "name": "DELL_N5010_-_WISTRON_Berry_INTEL_CRT_Board_-_REV_A00_2010-02-04.pdf",
+        "original_name": "DELL N5010 - WISTRON Berry INTEL CRT Board - REV A00 2010-02-04.pdf",
+        "size": 71497,
+        "sha256": "a5d4c119703d1f9c08dcf486c590ffb4741158048a03c8cba4257c1849315851",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5010-wistron-berry-intel-crt-board-458c90/DELL_N5010_-_WISTRON_Berry_INTEL_CRT_Board_-_REV_A00_2010-02-04.pdf",
+        "asset_id": 927834633
+      }
+    },
     {
       "id": "dell-m5010-n5010-wistron-dg15-berry-inte-10378d",
       "title": "DELL M5010 N5010 WISTRON DG15 Berry INTEL 09909-SA 48.4HH01.0SA Rev x00 2009-10-12",
