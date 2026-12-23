@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:51:56Z",
+  "updated": "2026-12-23T11:52:07Z",
   "models": [
+    {
+      "id": "dell-inspiron-1420-elsa-lanai-uma-laptop-942a48",
+      "title": "DELL_Inspiron_1420_ELSA_LANAI_UMA_Laptop_Schematics",
+      "description": "",
+      "added": "2026-12-23T11:52:02Z",
+      "updated": "2026-12-23T11:52:02Z",
+      "release_id": 494503535,
+      "tag": "m-dell-inspiron-1420-elsa-lanai-uma-laptop-942a48",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Inspiron_1420_ELSA_LANAI_UMA_Laptop_Schematics.pdf",
+        "original_name": "DELL_Inspiron_1420_ELSA_LANAI_UMA_Laptop_Schematics.pdf",
+        "size": 2379992,
+        "sha256": "a7ec4f4a86fb0dcbfe32c4135b77018951bb65611ace45c295fef9024c2564c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1420-elsa-lanai-uma-laptop-942a48/DELL_Inspiron_1420_ELSA_LANAI_UMA_Laptop_Schematics.pdf",
+        "asset_id": 927737927
+      }
+    },
     {
       "id": "dell-d410-laptop-schematics-db7f0b",
       "title": "DELL_D410_laptop_schematics",
