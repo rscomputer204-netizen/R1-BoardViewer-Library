@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:23:43Z",
+  "updated": "2026-12-23T17:23:54Z",
   "models": [
+    {
+      "id": "blade-v6-english-um-df899f",
+      "title": "Blade-V6-English_UM",
+      "description": "",
+      "added": "2026-12-23T17:23:50Z",
+      "updated": "2026-12-23T17:23:50Z",
+      "release_id": 494958818,
+      "tag": "m-blade-v6-english-um-df899f",
+      "board": null,
+      "pdf": {
+        "name": "Blade-V6-English_UM.pdf",
+        "original_name": "Blade-V6-English_UM.pdf",
+        "size": 600457,
+        "sha256": "5f9e973f96a600978b8401584cb5fce5ab6957294030ba173a041d69ede09c39",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-blade-v6-english-um-df899f/Blade-V6-English_UM.pdf",
+        "asset_id": 929398480
+      }
+    },
     {
       "id": "blade-v7-user-guide-en-df8ee1",
       "title": "Blade_V7_User_guide_EN",
