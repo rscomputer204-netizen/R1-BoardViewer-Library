@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:41:36Z",
+  "updated": "2026-12-23T17:41:49Z",
   "models": [
+    {
+      "id": "e860v-svc-manual-858d7d",
+      "title": "E860V SVC_Manual",
+      "description": "",
+      "added": "2026-12-23T17:41:44Z",
+      "updated": "2026-12-23T17:41:44Z",
+      "release_id": 494981834,
+      "tag": "m-e860v-svc-manual-858d7d",
+      "board": null,
+      "pdf": {
+        "name": "E860V_SVC_Manual.pdf",
+        "original_name": "E860V SVC_Manual.pdf",
+        "size": 2270601,
+        "sha256": "99e5a057408ff51d4679950b556a97517baed52faeaaf2b572221ec7482c6e72",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e860v-svc-manual-858d7d/E860V_SVC_Manual.pdf",
+        "asset_id": 929484370
+      }
+    },
     {
       "id": "e780-schematics-248ec3",
       "title": "E780_Schematics",
