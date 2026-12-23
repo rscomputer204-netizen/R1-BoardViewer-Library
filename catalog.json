@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:37Z",
+  "updated": "2026-12-23T14:41:48Z",
   "models": [
+    {
+      "id": "hp-compaq-6515b-6715b-inventec-tt1-0-rev-1ca81e",
+      "title": "HP Compaq 6515B 6715B INVENTEC TT1.0 REV A02 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:41:44Z",
+      "updated": "2026-12-23T14:41:44Z",
+      "release_id": 494734552,
+      "tag": "m-hp-compaq-6515b-6715b-inventec-tt1-0-rev-1ca81e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6515B_6715B_INVENTEC_TT1.0_REV_A02_Schematic.pdf",
+        "original_name": "HP Compaq 6515B 6715B INVENTEC TT1.0 REV A02 Schematic.pdf",
+        "size": 890881,
+        "sha256": "882edbd6f9702f0f25148dfa8536518431df9da215e7386759610b6ca93fc7cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6515b-6715b-inventec-tt1-0-rev-1ca81e/HP_Compaq_6515B_6715B_INVENTEC_TT1.0_REV_A02_Schematic.pdf",
+        "asset_id": 928569576
+      }
+    },
     {
       "id": "hp-compaq-6510b-inventec-rev-1-0-schemat-7788da",
       "title": "HP Compaq 6510B inventec Rev 1.0 schematics",
