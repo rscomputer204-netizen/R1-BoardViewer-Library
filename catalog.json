@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:48:30Z",
+  "updated": "2026-12-23T15:49:06Z",
   "models": [
+    {
+      "id": "la-h492p-la-f842p-la-f863p-la-g161p-sche-e3058f",
+      "title": "LA-H492P LA-F842P LA-F863P LA-G161P SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T15:48:45Z",
+      "updated": "2026-12-23T15:48:45Z",
+      "release_id": 494830729,
+      "tag": "m-la-h492p-la-f842p-la-f863p-la-g161p-sche-e3058f",
+      "board": null,
+      "pdf": {
+        "name": "LA-H492P_LA-F842P_LA-F863P_LA-G161P_SCHEMATICS.pdf",
+        "original_name": "LA-H492P LA-F842P LA-F863P LA-G161P SCHEMATICS.pdf",
+        "size": 13031459,
+        "sha256": "65610fb60585a16001820cec171e4bafb8a69333aed25290b8f31bfbaefb07d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-h492p-la-f842p-la-f863p-la-g161p-sche-e3058f/LA-H492P_LA-F842P_LA-F863P_LA-G161P_SCHEMATICS.pdf",
+        "asset_id": 928909843
+      }
+    },
     {
       "id": "la-g07ap-la-g07bp-la-g07cp-la-g07dp-la-g-f5181d",
       "title": "LA-G07AP LA-G07BP LA-G07CP LA-G07DP LA-G07EP PDF",
