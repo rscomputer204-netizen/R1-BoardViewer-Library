@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:20:41Z",
+  "updated": "2026-12-23T14:20:52Z",
   "models": [
+    {
+      "id": "compal-la-d101p-r1-0-d4c4ff",
+      "title": "COMPAL LA-D101P R1.0",
+      "description": "",
+      "added": "2026-12-23T14:20:47Z",
+      "updated": "2026-12-23T14:20:47Z",
+      "release_id": 494704174,
+      "tag": "m-compal-la-d101p-r1-0-d4c4ff",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-D101P_R1.0.pdf",
+        "original_name": "COMPAL LA-D101P  R1.0.pdf",
+        "size": 3308563,
+        "sha256": "937800a9899fc769a00d0533e5b7e6fdacf5b8889b9613d75c93c5e5dbb00605",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d101p-r1-0-d4c4ff/COMPAL_LA-D101P_R1.0.pdf",
+        "asset_id": 928462429
+      }
+    },
     {
       "id": "compal-la-c881p-dino2-mb-1-0-a00-dell-xp-a7b383",
       "title": "COMPAL LA-C881P DINO2_MB_1.0_A00 (DELL XPS 13 9350 AAZ80)",
