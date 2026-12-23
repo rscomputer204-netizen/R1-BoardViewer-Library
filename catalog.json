@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:09:19Z",
+  "updated": "2026-12-23T12:09:29Z",
   "models": [
+    {
+      "id": "aam00-lsc361pr10-20150718-ks-a7df4f",
+      "title": "aam00_lsc361pr10_20150718_KS",
+      "description": "",
+      "added": "2026-12-23T12:09:25Z",
+      "updated": "2026-12-23T12:09:25Z",
+      "release_id": 494525165,
+      "tag": "m-aam00-lsc361pr10-20150718-ks-a7df4f",
+      "board": null,
+      "pdf": {
+        "name": "aam00_lsc361pr10_20150718_KS.pdf",
+        "original_name": "aam00_lsc361pr10_20150718_KS.pdf",
+        "size": 186344,
+        "sha256": "9db5e50c1507f67809aadebe4db842a2d8b0d1573beb06b6a6d5b4f387229258",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aam00-lsc361pr10-20150718-ks-a7df4f/aam00_lsc361pr10_20150718_KS.pdf",
+        "asset_id": 927818831
+      }
+    },
     {
       "id": "aal12-la-c142p-rev-1-0-a00-bdv-d20dec",
       "title": "AAL12 LA-C142P (REV 1.0) (A00) (BDV)",
