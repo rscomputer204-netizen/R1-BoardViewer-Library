@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:02:59Z",
+  "updated": "2026-12-23T11:03:09Z",
   "models": [
+    {
+      "id": "dell-inspiron-9100-compal-la-1711-rev-x0-ff987c",
+      "title": "Dell Inspiron 9100 Compal LA-1711 Rev X03-H Schematics",
+      "description": "",
+      "added": "2026-12-23T11:03:06Z",
+      "updated": "2026-12-23T11:03:06Z",
+      "release_id": 494443208,
+      "tag": "m-dell-inspiron-9100-compal-la-1711-rev-x0-ff987c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_9100_Compal_LA-1711_Rev_X03-H_Schematics.pdf",
+        "original_name": "Dell Inspiron 9100 Compal LA-1711 Rev X03-H Schematics.pdf",
+        "size": 904682,
+        "sha256": "f768ab159735fd75d877c6a184f41d00103d8b5010e032daf33fdca95839d38f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-9100-compal-la-1711-rev-x0-ff987c/Dell_Inspiron_9100_Compal_LA-1711_Rev_X03-H_Schematics.pdf",
+        "asset_id": 927504110
+      }
+    },
     {
       "id": "dell-inspiron-9100-compal-la-1711-rev-x0-2a61c7",
       "title": "Dell Inspiron 9100 Compal LA-1711 Rev X02-D Schematics",
