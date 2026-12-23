@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:59:34Z",
+  "updated": "2026-12-23T15:59:48Z",
   "models": [
+    {
+      "id": "quanta-daam9amb8d0-dell-15-d8ce26",
+      "title": "QUANTA DAAM9AMB8D0 (DELL 15)",
+      "description": "",
+      "added": "2026-12-23T15:59:42Z",
+      "updated": "2026-12-23T15:59:42Z",
+      "release_id": 494846101,
+      "tag": "m-quanta-daam9amb8d0-dell-15-d8ce26",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_DAAM9AMB8D0_DELL_15.pdf",
+        "original_name": "QUANTA DAAM9AMB8D0 (DELL 15).pdf",
+        "size": 2957968,
+        "sha256": "19b5ee6caac4a82f5ef01c473606d5acb0a9a68e25b547d545733524c9a7e530",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-daam9amb8d0-dell-15-d8ce26/QUANTA_DAAM9AMB8D0_DELL_15.pdf",
+        "asset_id": 928964785
+      }
+    },
     {
       "id": "quanta-da0x8mmb6d0-x8m-revd-pdf-5fa533",
       "title": "Quanta DA0X8MMB6D0 X8M RevD PDF",
