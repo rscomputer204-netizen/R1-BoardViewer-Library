@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:00Z",
+  "updated": "2026-12-23T14:48:09Z",
   "models": [
+    {
+      "id": "hp-compaq-nx-6110-nx6120-inventec-davos-174c05",
+      "title": "HP Compaq nx 6110 nx6120 Inventec Davos-DF REV A01 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:48:05Z",
+      "updated": "2026-12-23T14:48:05Z",
+      "release_id": 494743717,
+      "tag": "m-hp-compaq-nx-6110-nx6120-inventec-davos-174c05",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx_6110_nx6120_Inventec_Davos-DF_REV_A01_Schematic.pdf",
+        "original_name": "HP Compaq nx 6110 nx6120 Inventec Davos-DF REV A01 Schematic.pdf",
+        "size": 864137,
+        "sha256": "f0d5d133701b64d6194d75bf2368ef45739a974d333efc77e977b2d812df5b33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx-6110-nx6120-inventec-davos-174c05/HP_Compaq_nx_6110_nx6120_Inventec_Davos-DF_REV_A01_Schematic.pdf",
+        "asset_id": 928599446
+      }
+    },
     {
       "id": "hp-compaq-nc8430-inventec-vail2-0-discre-e9f28b",
       "title": "HP Compaq nc8430 Inventec Vail2.0 Discrete MV1 Ver A02 Schematic",
