@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:17:03Z",
+  "updated": "2026-12-23T15:17:14Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-compaq-cq40-cq45-intel-d-ba13bb",
+      "title": "HP Pavilion DV4 Compaq CQ40 CQ45 INTEL DISCRETE LA-4102P Schematics",
+      "description": "",
+      "added": "2026-12-23T15:17:10Z",
+      "updated": "2026-12-23T15:17:10Z",
+      "release_id": 494786073,
+      "tag": "m-hp-pavilion-dv4-compaq-cq40-cq45-intel-d-ba13bb",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV4_Compaq_CQ40_CQ45_INTEL_DISCRETE_LA-4102P_Schematics.pdf",
+        "original_name": "HP Pavilion DV4 Compaq CQ40 CQ45 INTEL DISCRETE LA-4102P Schematics.pdf",
+        "size": 1459510,
+        "sha256": "3b5953b16a22e1e8d27631e6703d5323eea4b394c470e5676a9e9fe3d3b0548a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-compaq-cq40-cq45-intel-d-ba13bb/HP_Pavilion_DV4_Compaq_CQ40_CQ45_INTEL_DISCRETE_LA-4102P_Schematics.pdf",
+        "asset_id": 928748035
+      }
+    },
     {
       "id": "hp-pavilion-dv4-compaq-cq40-compal-la-41-a07a71",
       "title": "HP Pavilion DV4 Compaq CQ40 Compal LA-4112P AMD Discrete Schematics",
