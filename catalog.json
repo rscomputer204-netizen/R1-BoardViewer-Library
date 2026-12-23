@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:25:19Z",
+  "updated": "2026-12-23T16:25:31Z",
   "models": [
+    {
+      "id": "x61c-mb-c-3ddd57",
+      "title": "X61C-MB-C",
+      "description": "",
+      "added": "2026-12-23T16:25:27Z",
+      "updated": "2026-12-23T16:25:27Z",
+      "release_id": 494881419,
+      "tag": "m-x61c-mb-c-3ddd57",
+      "board": {
+        "name": "X61C-MB-C.bdv",
+        "original_name": "X61C-MB-C.bdv",
+        "size": 1084562,
+        "sha256": "d5111ca6b0bbc22e6296aba43b9164ccb252b65beb19bce81a525d91fe70c7f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x61c-mb-c-3ddd57/X61C-MB-C.bdv",
+        "asset_id": 929098257
+      },
+      "pdf": null
+    },
     {
       "id": "wistron-slinky-uma-mb-8l-203032-2-boardv-89d74b",
       "title": "Wistron_SLINKY_UMA_MB_8L_203032-2 BOARDVIEW(BDV)(.CAD)",
