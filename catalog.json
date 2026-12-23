@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:30:34Z",
+  "updated": "2026-12-23T18:30:52Z",
   "models": [
+    {
+      "id": "acer-aspire-s3-951-10267-4-wistron-hummi-f5d8ba",
+      "title": "Acer Aspire S3-951 10267-4 WISTRON Hummingbird1 HR",
+      "description": "",
+      "added": "2026-12-23T18:30:46Z",
+      "updated": "2026-12-23T18:30:46Z",
+      "release_id": 495045049,
+      "tag": "m-acer-aspire-s3-951-10267-4-wistron-hummi-f5d8ba",
+      "board": {
+        "name": "Acer_Aspire_S3-951_10267-4_WISTRON_Hummingbird1_HR.bdv",
+        "original_name": "Acer Aspire S3-951 10267-4 WISTRON Hummingbird1 HR.bdv",
+        "size": 1017337,
+        "sha256": "ff52367588ea3cf8c8f58d6f55043dfe9b2b7fc1bd62a0cf1dc21dd724946f41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-s3-951-10267-4-wistron-hummi-f5d8ba/Acer_Aspire_S3-951_10267-4_WISTRON_Hummingbird1_HR.bdv",
+        "asset_id": 929722933
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-one-725-zhg-mb-d-boardview-511171",
       "title": "Acer Aspire One 725 ZHG-MB-D BoardView",
