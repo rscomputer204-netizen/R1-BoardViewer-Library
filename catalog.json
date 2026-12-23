@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:00:26Z",
+  "updated": "2026-12-23T12:00:36Z",
   "models": [
+    {
+      "id": "la-l564pr10-boardview-ddcef8",
+      "title": "LA-L564PR10_BOARDVIEW",
+      "description": "",
+      "added": "2026-12-23T12:00:33Z",
+      "updated": "2026-12-23T12:00:33Z",
+      "release_id": 494514143,
+      "tag": "m-la-l564pr10-boardview-ddcef8",
+      "board": {
+        "name": "LA-L564PR10_BOARDVIEW.cad",
+        "original_name": "LA-L564PR10_BOARDVIEW.CAD",
+        "size": 546111,
+        "sha256": "1138bcf995debeed83dcc6ed9198082157fe3028a2abcf8eaa39ffc9ab4a3b22",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l564pr10-boardview-ddcef8/LA-L564PR10_BOARDVIEW.cad",
+        "asset_id": 927777588
+      },
+      "pdf": null
+    },
     {
       "id": "la-l564pr10-schematic-be6ec0",
       "title": "LA-L564PR10 SCHEMATIC",
