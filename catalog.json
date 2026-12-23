@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:29Z",
+  "updated": "2026-12-23T14:42:38Z",
   "models": [
+    {
+      "id": "hp-compaq-6531s-6820s-6830s-inventec-s-s-5606e5",
+      "title": "HP Compaq 6531s 6820s 6830s Inventec S-series Zygo(D)&Zodiac(D)&Jkon PV Rev A01 Shematic",
+      "description": "",
+      "added": "2026-12-23T14:42:34Z",
+      "updated": "2026-12-23T14:42:34Z",
+      "release_id": 494735815,
+      "tag": "m-hp-compaq-6531s-6820s-6830s-inventec-s-s-5606e5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6531s_6820s_6830s_Inventec_S-series_Zygo_D_Zodiac_D_Jkon_PV_Rev_A01_Shematic.pdf",
+        "original_name": "HP Compaq 6531s 6820s 6830s Inventec S-series Zygo(D)&Zodiac(D)&Jkon PV Rev A01 Shematic.pdf",
+        "size": 913119,
+        "sha256": "c36eb366d4408c440cfc20dbbed1d9f2a1f3656d8700b64283199b4a9518c1f9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6531s-6820s-6830s-inventec-s-s-5606e5/HP_Compaq_6531s_6820s_6830s_Inventec_S-series_Zygo_D_Zodiac_D_Jkon_PV_Rev_A01_Shematic.pdf",
+        "asset_id": 928573585
+      }
+    },
     {
       "id": "hp-compaq-6530s-6730s-inventec-s-class-z-3dbc0d",
       "title": "HP Compaq 6530s 6730s Inventec S-CLASS Zygo Zodiac MV2 Rev A01 Schematic",
