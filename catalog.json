@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:34:10Z",
+  "updated": "2026-12-23T10:34:21Z",
   "models": [
+    {
+      "id": "compal-la-b012p-zavc0-r10-dell-inspiron-a19439",
+      "title": "COMPAL LA-B012P ZAVC0 R10 (DELL INSPIRON 15 5000)",
+      "description": "",
+      "added": "2026-12-23T10:34:16Z",
+      "updated": "2026-12-23T10:34:16Z",
+      "release_id": 494406819,
+      "tag": "m-compal-la-b012p-zavc0-r10-dell-inspiron-a19439",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B012P_ZAVC0_R10_DELL_INSPIRON_15_5000.pdf",
+        "original_name": "COMPAL LA-B012P ZAVC0 R10 (DELL INSPIRON 15 5000).pdf",
+        "size": 1558975,
+        "sha256": "14e9871c520a9e0fbf982d8502635bafdc194ce40128d4435a65351a715d23f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b012p-zavc0-r10-dell-inspiron-a19439/COMPAL_LA-B012P_ZAVC0_R10_DELL_INSPIRON_15_5000.pdf",
+        "asset_id": 927360048
+      }
+    },
     {
       "id": "compal-la-9981p-r10-cad-bdv-5f71a2",
       "title": "COMPAL LA-9981P R10 (CAD) (BDV)",
