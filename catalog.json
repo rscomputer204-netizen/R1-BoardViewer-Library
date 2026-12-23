@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:00:10Z",
+  "updated": "2026-12-23T17:00:25Z",
   "models": [
+    {
+      "id": "7610-2-1-a271a4",
+      "title": "7610-2.1",
+      "description": "",
+      "added": "2026-12-23T17:00:18Z",
+      "updated": "2026-12-23T17:00:18Z",
+      "release_id": 494927722,
+      "tag": "m-7610-2-1-a271a4",
+      "board": {
+        "name": "7610-2.1.cad",
+        "original_name": "7610-2.1.cad",
+        "size": 3544001,
+        "sha256": "a8677ffd2fe4e960f0d9f166eeb3fafa415982c32d6ccc96ca632b39f58173f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-7610-2-1-a271a4/7610-2.1.cad",
+        "asset_id": 929275773
+      },
+      "pdf": null
+    },
     {
       "id": "7549v14-0e9e89",
       "title": "7549V14",
