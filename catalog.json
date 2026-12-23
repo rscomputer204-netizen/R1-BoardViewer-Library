@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:21Z",
+  "updated": "2026-12-23T07:16:30Z",
   "models": [
+    {
+      "id": "asus-a68hm-e-rg-0e71e4",
+      "title": "ASUS A68HM-E RG",
+      "description": "",
+      "added": "2026-12-23T07:16:26Z",
+      "updated": "2026-12-23T07:16:26Z",
+      "release_id": 494170211,
+      "tag": "m-asus-a68hm-e-rg-0e71e4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A68HM-E_RG.pdf",
+        "original_name": "ASUS A68HM-E RG.pdf",
+        "size": 885683,
+        "sha256": "051f7e101d1b9825628abb782c663912202056c43397a1dace95bd89bc78229a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a68hm-e-rg-0e71e4/ASUS_A68HM-E_RG.pdf",
+        "asset_id": 926450505
+      }
+    },
     {
       "id": "asus-a50-user-manual-6f7f6d",
       "title": "Asus A50 User Manual",
