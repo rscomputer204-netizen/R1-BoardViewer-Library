@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:56:00Z",
+  "updated": "2026-12-23T14:56:13Z",
   "models": [
+    {
+      "id": "hp-dv6-dv7-quanta-up6-7-da0up6mb6e0-disc-6fec30",
+      "title": "HP DV6 DV7 Quanta UP6_7 DA0UP6MB6E0 Discerte Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:56:09Z",
+      "updated": "2026-12-23T14:56:09Z",
+      "release_id": 494755286,
+      "tag": "m-hp-dv6-dv7-quanta-up6-7-da0up6mb6e0-disc-6fec30",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6_DV7_Quanta_UP6_7_DA0UP6MB6E0_Discerte_Rev_1A_Schematics.pdf",
+        "original_name": "HP DV6 DV7 Quanta UP6_7 DA0UP6MB6E0 Discerte Rev 1A Schematics.pdf",
+        "size": 1085278,
+        "sha256": "024e25b4be7ed39e8ec19a4104eae871547a9eb0a155d3f55e87be576aeeab00",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-dv7-quanta-up6-7-da0up6mb6e0-disc-6fec30/HP_DV6_DV7_Quanta_UP6_7_DA0UP6MB6E0_Discerte_Rev_1A_Schematics.pdf",
+        "asset_id": 928638771
+      }
+    },
     {
       "id": "hp-dv6-dv7-colossus-15-17-discrete-11254-39eb20",
       "title": "HP DV6 DV7 Colossus 15 17 Discrete 11254-1 Schematics",
