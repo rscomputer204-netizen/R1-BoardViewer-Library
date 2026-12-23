@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:06:34Z",
+  "updated": "2026-12-23T11:06:45Z",
   "models": [
+    {
+      "id": "dell-inspiron-mini-1210-compal-la-4501p-395573",
+      "title": "Dell Inspiron Mini 1210 Compal LA-4501P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:06:41Z",
+      "updated": "2026-12-23T11:06:41Z",
+      "release_id": 494447717,
+      "tag": "m-dell-inspiron-mini-1210-compal-la-4501p-395573",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_Mini_1210_Compal_LA-4501P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron Mini 1210 Compal LA-4501P Rev 1.0 Schematics.pdf",
+        "size": 273436,
+        "sha256": "da64e81006d4f4289180c2eab05dc1ce85ec9ccdc3fa23e55cca1b343725ebd2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-mini-1210-compal-la-4501p-395573/Dell_Inspiron_Mini_1210_Compal_LA-4501P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927522503
+      }
+    },
     {
       "id": "dell-inspiron-mini-1018-compal-la-6501p-679777",
       "title": "Dell Inspiron Mini 1018 Compal LA-6501P Rev 0.2 Schematics",
