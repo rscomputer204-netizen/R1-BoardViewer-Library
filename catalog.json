@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:23Z",
+  "updated": "2026-12-23T07:37:30Z",
   "models": [
+    {
+      "id": "asus-m3400qa-r2-0-schematic-4ed99a",
+      "title": "asus M3400QA r2.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:37:26Z",
+      "updated": "2026-12-23T07:37:26Z",
+      "release_id": 494191808,
+      "tag": "m-asus-m3400qa-r2-0-schematic-4ed99a",
+      "board": null,
+      "pdf": {
+        "name": "asus_M3400QA_r2.0_schematic.pdf",
+        "original_name": "asus M3400QA r2.0 schematic.pdf",
+        "size": 3438308,
+        "sha256": "a1d11e6c5eb83f6320a9a8800a2b89367cdb104f70fa168fbf4dd2bc079a2305",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m3400qa-r2-0-schematic-4ed99a/asus_M3400QA_r2.0_schematic.pdf",
+        "asset_id": 926545003
+      }
+    },
     {
       "id": "asus-m3400qa-r2-0-boardview-0c7dc8",
       "title": "asus M3400QA r2.0 boardview",
