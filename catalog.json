@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:53:25Z",
+  "updated": "2026-12-23T11:53:37Z",
   "models": [
+    {
+      "id": "fdi52-la-h872p-rev-1-0-bdv-cad-ccd217",
+      "title": "FDI52 LA-H872P REV 1.0 (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T11:53:33Z",
+      "updated": "2026-12-23T11:53:33Z",
+      "release_id": 494505397,
+      "tag": "m-fdi52-la-h872p-rev-1-0-bdv-cad-ccd217",
+      "board": {
+        "name": "FDI52_LA-H872P_REV_1.0_BDV_.CAD.cad",
+        "original_name": "FDI52 LA-H872P REV 1.0 (BDV)(.CAD).cad",
+        "size": 1470311,
+        "sha256": "852eaea66753bb64069150dd78670d8ec3e4d2ae44f65e2b1f175fedf7d7a3bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fdi52-la-h872p-rev-1-0-bdv-cad-ccd217/FDI52_LA-H872P_REV_1.0_BDV_.CAD.cad",
+        "asset_id": 927745165
+      },
+      "pdf": null
+    },
     {
       "id": "edi73-la-g711p-rev-1-0-a00-bdv-f8bad7",
       "title": "EDI73 LA-G711P (REV 1.0) (A00) (BDV)",
