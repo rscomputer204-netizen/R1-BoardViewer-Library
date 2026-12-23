@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:27:23Z",
+  "updated": "2026-12-23T08:31:38Z",
   "models": [
+    {
+      "id": "aspire-e5-491g-compal-a4wad-la-c871p-rev-f6d35b",
+      "title": "Aspire E5-491G Compal A4WAD LA-C871P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T08:31:32Z",
+      "updated": "2026-12-23T08:31:32Z",
+      "release_id": 494250578,
+      "tag": "m-aspire-e5-491g-compal-a4wad-la-c871p-rev-f6d35b",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_E5-491G_Compal_A4WAD_LA-C871P_Rev_1.0.pdf",
+        "original_name": "Aspire E5-491G Compal A4WAD LA-C871P Rev 1.0.pdf",
+        "size": 2365624,
+        "sha256": "24deef43bd802ca7fad40647dffba1ce1430c8ca4e761380bf5c6521c390beae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-e5-491g-compal-a4wad-la-c871p-rev-f6d35b/Aspire_E5-491G_Compal_A4WAD_LA-C871P_Rev_1.0.pdf",
+        "asset_id": 926780722
+      }
+    },
     {
       "id": "z96jm-rev-1-0-afe307",
       "title": "Z96Jm_REV_1.0",
