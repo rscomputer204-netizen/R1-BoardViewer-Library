@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:55:29Z",
+  "updated": "2026-12-23T15:55:41Z",
   "models": [
+    {
+      "id": "quanta-0p9-da0p9mb16d0-rev-1a-hp-stream-4a7024",
+      "title": "QUANTA 0P9 DA0P9MB16D0 REV 1A (HP STREAM 14-AX)",
+      "description": "",
+      "added": "2026-12-23T15:55:36Z",
+      "updated": "2026-12-23T15:55:36Z",
+      "release_id": 494840548,
+      "tag": "m-quanta-0p9-da0p9mb16d0-rev-1a-hp-stream-4a7024",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_0P9_DA0P9MB16D0_REV_1A_HP_STREAM_14-AX.pdf",
+        "original_name": "QUANTA 0P9 DA0P9MB16D0 REV 1A (HP STREAM 14-AX).pdf",
+        "size": 1072194,
+        "sha256": "5972b52fc055e004a8a0bdd11d371c27acf5bf8c6a608544fd779f662d8da77d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-0p9-da0p9mb16d0-rev-1a-hp-stream-4a7024/QUANTA_0P9_DA0P9MB16D0_REV_1A_HP_STREAM_14-AX.pdf",
+        "asset_id": 928944427
+      }
+    },
     {
       "id": "quanta-0p5h-da0p5hmb8j0-pdf-fb99c0",
       "title": "Quanta 0P5H DA0P5HMB8J0 PDF",
