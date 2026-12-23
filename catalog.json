@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:43:01Z",
+  "updated": "2026-12-23T18:43:12Z",
   "models": [
+    {
+      "id": "zh6-pb-fd4bb5",
+      "title": "ZH6-PB",
+      "description": "",
+      "added": "2026-12-23T18:43:08Z",
+      "updated": "2026-12-23T18:43:08Z",
+      "release_id": 495059932,
+      "tag": "m-zh6-pb-fd4bb5",
+      "board": {
+        "name": "ZH6-PB.bdv",
+        "original_name": "ZH6-PB.bdv",
+        "size": 90872,
+        "sha256": "93954cb8cf06851c51ff0b0acc9055079d1d5b40d024a613927602792926be05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zh6-pb-fd4bb5/ZH6-PB.bdv",
+        "asset_id": 929780777
+      },
+      "pdf": null
+    },
     {
       "id": "zh6-mb-d-c0310f",
       "title": "ZH6-MB-D",
