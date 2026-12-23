@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:03:53Z",
+  "updated": "2026-12-23T12:04:03Z",
   "models": [
+    {
+      "id": "pegatron-ipcfl-cg-ra00-pdf-e47252",
+      "title": "Pegatron IPCFL-CG rA00 PDF",
+      "description": "",
+      "added": "2026-12-23T12:03:59Z",
+      "updated": "2026-12-23T12:03:59Z",
+      "release_id": 494518392,
+      "tag": "m-pegatron-ipcfl-cg-ra00-pdf-e47252",
+      "board": null,
+      "pdf": {
+        "name": "Pegatron_IPCFL-CG_rA00_PDF.pdf",
+        "original_name": "Pegatron IPCFL-CG rA00 PDF .pdf",
+        "size": 1089793,
+        "sha256": "c2c9891b5c5a747d0614f4ece21712e8353be667ae3c0f12b9fb09f2bcb71626",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-ipcfl-cg-ra00-pdf-e47252/Pegatron_IPCFL-CG_rA00_PDF.pdf",
+        "asset_id": 927793548
+      }
+    },
     {
       "id": "odin-mx-14n-16-nv-odin-adl-p-203128-1-re-21d9f0",
       "title": "Odin MX 14N 16 NV Odin ADL-P 203128-1 REV X02 4DY5V$LA PDF",
