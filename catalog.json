@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:10:14Z",
+  "updated": "2026-12-23T14:10:26Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z270-gaming-k3-rev-1-01-boar-c6d624",
+      "title": "GIGABYTE GA-Z270 GAMING-K3 REV 1.01 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:10:21Z",
+      "updated": "2026-12-23T14:10:21Z",
+      "release_id": 494689443,
+      "tag": "m-gigabyte-ga-z270-gaming-k3-rev-1-01-boar-c6d624",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z270_GAMING-K3_REV_1.01_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z270 GAMING-K3 REV 1.01 (BOARDVIEW).pdf",
+        "size": 1666942,
+        "sha256": "a761e464ed13fc94f1a9a6fd940300af8d70529ae5acf0f7bf7ca083caaace48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z270-gaming-k3-rev-1-01-boar-c6d624/GIGABYTE_GA-Z270_GAMING-K3_REV_1.01_BOARDVIEW.pdf",
+        "asset_id": 928411281
+      }
+    },
     {
       "id": "gigabyte-ga-z170x-ud3-ultra-rev-1-0-pdf-d8a87e",
       "title": "GIGABYTE GA-Z170X-UD3 ULTRA REV. 1.0 (PDF BOARDVIEW)",
