@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:01Z",
+  "updated": "2026-12-23T11:18:15Z",
   "models": [
+    {
+      "id": "dell-latitude-e520-e5470-e5570-and-preci-997c02",
+      "title": "Dell Latitude E520,E5470,E5570 And Precision 3510 - LA-C621P - LA-C641P - LA-C642P LA-C631P PDF",
+      "description": "",
+      "added": "2026-12-23T11:18:08Z",
+      "updated": "2026-12-23T11:18:08Z",
+      "release_id": 494461975,
+      "tag": "m-dell-latitude-e520-e5470-e5570-and-preci-997c02",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E520_E5470_E5570_And_Precision_3510_-_LA-C621P_-_LA-C641P_-_LA-C642P_LA-C631.pdf",
+        "original_name": "Dell Latitude E520,E5470,E5570 And Precision 3510 - LA-C621P - LA-C641P - LA-C642P LA-C631P PDF.pdf",
+        "size": 11084632,
+        "sha256": "f5f45ace6d9d9946d52c999d0bd026002842667bb977d32b98e91f7d6f572db1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e520-e5470-e5570-and-preci-997c02/Dell_Latitude_E520_E5470_E5570_And_Precision_3510_-_LA-C621P_-_LA-C641P_-_LA-C642P_LA-C631.pdf",
+        "asset_id": 927576357
+      }
+    },
     {
       "id": "dell-latitude-d820-quanta-jm6-rev-2a-sch-cd1c8d",
       "title": "dell latitude d820 Quanta JM6 Rev 2A schematics",
