@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:06:27Z",
+  "updated": "2026-12-23T15:06:41Z",
   "models": [
+    {
+      "id": "hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-e97631",
+      "title": "Hp Envy x360 13-BD_13M-BD Compal GPT32 LA-K261P BoardView",
+      "description": "",
+      "added": "2026-12-23T15:06:35Z",
+      "updated": "2026-12-23T15:06:35Z",
+      "release_id": 494770682,
+      "tag": "m-hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-e97631",
+      "board": {
+        "name": "Hp_Envy_x360_13-BD_13M-BD_Compal_GPT32_LA-K261P_BoardView.cad",
+        "original_name": "Hp Envy x360 13-BD_13M-BD Compal GPT32 LA-K261P BoardView.cad",
+        "size": 4204333,
+        "sha256": "c8c342c0cf7797584e7e7538b5230058242d0c1cde6d8cb831d1459651d44e06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-e97631/Hp_Envy_x360_13-BD_13M-BD_Compal_GPT32_LA-K261P_BoardView.cad",
+        "asset_id": 928693608
+      },
+      "pdf": null
+    },
     {
       "id": "hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-d95b74",
       "title": "Hp Envy x360 13-BD 13M-BD Compal GPT32 LA-K261P r1.0",
