@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:31:01Z",
+  "updated": "2026-12-23T14:31:13Z",
   "models": [
+    {
+      "id": "hp-15-r-series-la-a994p-zso50-rev-1-0-sc-bb9188",
+      "title": "HP 15 R Series LA-A994p ZSO50 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:31:07Z",
+      "updated": "2026-12-23T14:31:07Z",
+      "release_id": 494718747,
+      "tag": "m-hp-15-r-series-la-a994p-zso50-rev-1-0-sc-bb9188",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_R_Series_LA-A994p_ZSO50_Rev_1.0_Schematics.pdf",
+        "original_name": "HP 15 R Series LA-A994p ZSO50 Rev 1.0 Schematics.pdf",
+        "size": 1146998,
+        "sha256": "f6d07fb52de1f1bfe37a4fdd46c2d624230c49ce81623e36dfc3f208c47887fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-r-series-la-a994p-zso50-rev-1-0-sc-bb9188/HP_15_R_Series_LA-A994p_ZSO50_Rev_1.0_Schematics.pdf",
+        "asset_id": 928515174
+      }
+    },
     {
       "id": "hp-15-r-series-hp-250-g3-compal-zso4050-752288",
       "title": "HP 15 R Series HP 250 G3 Compal ZSO4050 LA-A998P LA-A999p Ver 0.1 Schematics",
