@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:51Z",
+  "updated": "2026-12-23T14:46:01Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6000-inventec-schematics-438b9c",
+      "title": "HP Compaq NC6000 Inventec Schematics",
+      "description": "",
+      "added": "2026-12-23T14:45:57Z",
+      "updated": "2026-12-23T14:45:57Z",
+      "release_id": 494740646,
+      "tag": "m-hp-compaq-nc6000-inventec-schematics-438b9c",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_NC6000_Inventec_Schematics.pdf",
+        "original_name": "HP Compaq NC6000 Inventec Schematics.pdf",
+        "size": 1185185,
+        "sha256": "06cff3880fc5740cd96df3764fa06b7b81085f09cc41f65db76bebceeadcbd0d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6000-inventec-schematics-438b9c/HP_Compaq_NC6000_Inventec_Schematics.pdf",
+        "asset_id": 928589949
+      }
+    },
     {
       "id": "hp-compaq-nc4400-compal-la-3031p-shemati-bbea54",
       "title": "HP Compaq nc4400 Compal LA-3031P Shematic",
