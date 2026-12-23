@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:20:22Z",
+  "updated": "2026-12-23T15:20:34Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv7-compal-la-4042p-jal21-ja-30cdfa",
+      "title": "HP Pavilion DV7 Compal LA-4042P JAL21(JAL22) Discrete Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:20:29Z",
+      "updated": "2026-12-23T15:20:29Z",
+      "release_id": 494791008,
+      "tag": "m-hp-pavilion-dv7-compal-la-4042p-jal21-ja-30cdfa",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV7_Compal_LA-4042P_JAL21_JAL22_Discrete_Rev_0.1_Schematics.pdf",
+        "original_name": "HP Pavilion DV7 Compal LA-4042P JAL21(JAL22) Discrete Rev 0.1 Schematics.pdf",
+        "size": 1163390,
+        "sha256": "c0f443d29cafee47ed442e844c035a75b368e10c5ef32ab20f0dc70f92ae4b2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv7-compal-la-4042p-jal21-ja-30cdfa/HP_Pavilion_DV7_Compal_LA-4042P_JAL21_JAL22_Discrete_Rev_0.1_Schematics.pdf",
+        "asset_id": 928764659
+      }
+    },
     {
       "id": "hp-pavilion-dv7-amd-compal-la-4093p-jbk0-0ca7c8",
       "title": "HP Pavilion DV7 AMD Compal LA-4093P JBK00 Discrete 17 Schematics",
