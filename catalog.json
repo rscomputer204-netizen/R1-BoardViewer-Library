@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:03:36Z",
+  "updated": "2026-12-23T16:03:58Z",
   "models": [
+    {
+      "id": "quanta-g3hb-da0g3hmb8d0-cad-ef708e",
+      "title": "QUANTA G3HB DA0G3HMB8D0 (.CAD)",
+      "description": "",
+      "added": "2026-12-23T16:03:49Z",
+      "updated": "2026-12-23T16:03:49Z",
+      "release_id": 494851843,
+      "tag": "m-quanta-g3hb-da0g3hmb8d0-cad-ef708e",
+      "board": {
+        "name": "QUANTA_G3HB_DA0G3HMB8D0_.CAD.cad",
+        "original_name": "QUANTA G3HB DA0G3HMB8D0 (.CAD) .cad",
+        "size": 2986851,
+        "sha256": "67c4542d8713c4fe125ad465fc55424c4cb579ceaa565c211e6de11ea0c20636",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3hb-da0g3hmb8d0-cad-ef708e/QUANTA_G3HB_DA0G3HMB8D0_.CAD.cad",
+        "asset_id": 928987904
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g3ha-pdf-58174f",
       "title": "QUANTA G3HA PDF",
