@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:08:07Z",
+  "updated": "2026-12-23T13:08:21Z",
   "models": [
+    {
+      "id": "b460m-aorus-elite-102-02f0aa",
+      "title": "B460M AORUS ELITE_102",
+      "description": "",
+      "added": "2026-12-23T13:08:14Z",
+      "updated": "2026-12-23T13:08:14Z",
+      "release_id": 494602396,
+      "tag": "m-b460m-aorus-elite-102-02f0aa",
+      "board": {
+        "name": "B460M_AORUS_ELITE_102.tvw",
+        "original_name": "B460M AORUS ELITE_102.tvw",
+        "size": 5361202,
+        "sha256": "143598660bedbac66ac83e0e4de78dd2cac7ea223b1be712a5bd5e268c45a4f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b460m-aorus-elite-102-02f0aa/B460M_AORUS_ELITE_102.tvw",
+        "asset_id": 928099061
+      },
+      "pdf": null
+    },
     {
       "id": "b460-hd3-r101-854005",
       "title": "B460 HD3_R101",
