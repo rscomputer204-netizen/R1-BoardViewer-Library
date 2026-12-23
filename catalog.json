@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:31Z",
+  "updated": "2026-12-23T07:31:38Z",
   "models": [
+    {
+      "id": "asus-k43t-k43ta-k43tk-k43ty-qbl50-la-755-8a0630",
+      "title": "ASUS K43T K43TA K43TK K43TY QBL50 LA-7551P QBL50 AMD Sabina Rev1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:31:35Z",
+      "updated": "2026-12-23T07:31:35Z",
+      "release_id": 494185868,
+      "tag": "m-asus-k43t-k43ta-k43tk-k43ty-qbl50-la-755-8a0630",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K43T_K43TA_K43TK_K43TY_QBL50_LA-7551P_QBL50_AMD_Sabina_Rev1.0_schematic.pdf",
+        "original_name": "ASUS K43T K43TA K43TK K43TY QBL50 LA-7551P QBL50 AMD Sabina Rev1.0 schematic.pdf",
+        "size": 1397585,
+        "sha256": "5a4387b4aa9aaa98b6f89f1a131e2af294045c4c4f334d8934902e16c4cef50d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k43t-k43ta-k43tk-k43ty-qbl50-la-755-8a0630/ASUS_K43T_K43TA_K43TK_K43TY_QBL50_LA-7551P_QBL50_AMD_Sabina_Rev1.0_schematic.pdf",
+        "asset_id": 926517447
+      }
+    },
     {
       "id": "asus-k43sv-rev3-0-rg-1ce57a",
       "title": "asus K43SV rev3.0 RG",
