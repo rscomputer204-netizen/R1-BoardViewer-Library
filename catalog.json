@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:07:59Z",
+  "updated": "2026-12-23T14:08:12Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z97-hd3-rev-1-0-800a8d",
+      "title": "GIGABYTE GA-Z97-HD3 REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:08:07Z",
+      "updated": "2026-12-23T14:08:07Z",
+      "release_id": 494686206,
+      "tag": "m-gigabyte-ga-z97-hd3-rev-1-0-800a8d",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z97-HD3_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-Z97-HD3 REV 1.0.pdf",
+        "size": 2029083,
+        "sha256": "aef92e12a7cccd65aa5dbd189dca30fabc3c61d97e54423959053108c3592ffe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z97-hd3-rev-1-0-800a8d/GIGABYTE_GA-Z97-HD3_REV_1.0.pdf",
+        "asset_id": 928398433
+      }
+    },
     {
       "id": "gigabyte-ga-z77x-d3h-r103-18e57f",
       "title": "GIGABYTE GA-Z77X-D3H R103",
