@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:56:59Z",
+  "updated": "2026-12-23T13:57:11Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-hd3-rev-107-pdf-0356f7",
+      "title": "GIGABYTE GA-H81M-HD3 REV 107 PDF",
+      "description": "",
+      "added": "2026-12-23T13:57:06Z",
+      "updated": "2026-12-23T13:57:06Z",
+      "release_id": 494670612,
+      "tag": "m-gigabyte-ga-h81m-hd3-rev-107-pdf-0356f7",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H81M-HD3_REV_107_PDF.pdf",
+        "original_name": "GIGABYTE GA-H81M-HD3 REV 107 PDF .pdf",
+        "size": 725025,
+        "sha256": "495d9dba7fd089bed731169eca158c38dc1a0c4de8f75d0027bcb9c97469c73e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-hd3-rev-107-pdf-0356f7/GIGABYTE_GA-H81M-HD3_REV_107_PDF.pdf",
+        "asset_id": 928341038
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-hd3-rev-106-pdf-589bd2",
       "title": "GIGABYTE GA-H81M-HD3 REV 106 PDF",
