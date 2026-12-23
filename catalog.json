@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:13:40Z",
+  "updated": "2026-12-23T16:13:52Z",
   "models": [
+    {
+      "id": "quanta-sa1-rev-4a-3b4bee",
+      "title": "QUANTA SA1 REV 4A",
+      "description": "",
+      "added": "2026-12-23T16:13:48Z",
+      "updated": "2026-12-23T16:13:48Z",
+      "release_id": 494865403,
+      "tag": "m-quanta-sa1-rev-4a-3b4bee",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SA1_REV_4A.pdf",
+        "original_name": "QUANTA SA1 REV 4A.pdf",
+        "size": 637541,
+        "sha256": "7ed5da863b25d29e03631fe425bff831ed3b07feedb16576d3794a2e63787800",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sa1-rev-4a-3b4bee/QUANTA_SA1_REV_4A.pdf",
+        "asset_id": 929037487
+      }
+    },
     {
       "id": "quanta-rj9-rev-1a-7a36d1",
       "title": "QUANTA RJ9 REV 1A",
