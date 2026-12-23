@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:54Z",
+  "updated": "2026-12-23T07:49:03Z",
   "models": [
+    {
+      "id": "asus-ul50at-rev2-0-schematic-diagram-bc0acc",
+      "title": "ASUS UL50AT Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:48:59Z",
+      "updated": "2026-12-23T07:48:59Z",
+      "release_id": 494203716,
+      "tag": "m-asus-ul50at-rev2-0-schematic-diagram-bc0acc",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_UL50AT_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS UL50AT Rev2.0 Schematic Diagram.pdf",
+        "size": 938255,
+        "sha256": "ca148e4b26e43add59ef3d37d2a178ad942ab6bfb8531b1ff65bb53d7e91ffc5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ul50at-rev2-0-schematic-diagram-bc0acc/ASUS_UL50AT_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926594508
+      }
+    },
     {
       "id": "asus-ul20a-rev2-0-schematic-diagram-2598b3",
       "title": "ASUS UL20A Rev2.0 Schematic Diagram",
