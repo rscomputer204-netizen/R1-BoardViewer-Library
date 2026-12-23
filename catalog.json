@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:36Z",
+  "updated": "2026-12-23T10:38:46Z",
   "models": [
+    {
+      "id": "dell-14-hsw-la-b843p-schematic-88b2e0",
+      "title": "Dell 14 hsw LA-B843P Schematic",
+      "description": "",
+      "added": "2026-12-23T10:38:41Z",
+      "updated": "2026-12-23T10:38:41Z",
+      "release_id": 494412563,
+      "tag": "m-dell-14-hsw-la-b843p-schematic-88b2e0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_14_hsw_LA-B843P_Schematic.pdf",
+        "original_name": "Dell 14 hsw LA-B843P Schematic.pdf",
+        "size": 1840395,
+        "sha256": "80332a357e28c756aaf458eae77a237ea1d974e580b1df86f82c5a0a85fc5564",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-14-hsw-la-b843p-schematic-88b2e0/Dell_14_hsw_LA-B843P_Schematic.pdf",
+        "asset_id": 927382147
+      }
+    },
     {
       "id": "dell-15140-1-pdf-3d03cf",
       "title": "DELL _15140-1 PDF",
