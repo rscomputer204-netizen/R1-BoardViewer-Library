@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:07:47Z",
+  "updated": "2026-12-23T11:07:57Z",
   "models": [
+    {
+      "id": "dell-inspiron-n5520-n7520-compal-la-8241-8ebd2a",
+      "title": "Dell Inspiron N5520 - N7520 Compal LA-8241P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:07:53Z",
+      "updated": "2026-12-23T11:07:53Z",
+      "release_id": 494449226,
+      "tag": "m-dell-inspiron-n5520-n7520-compal-la-8241-8ebd2a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N5520_-_N7520_Compal_LA-8241P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron N5520 - N7520 Compal LA-8241P Rev 1.0 Schematics.pdf",
+        "size": 1655837,
+        "sha256": "1278bf87b07f9b8d7c990630c8d81e254d714da2462b116104721a31b298af17",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n5520-n7520-compal-la-8241-8ebd2a/Dell_Inspiron_N5520_-_N7520_Compal_LA-8241P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927528014
+      }
+    },
     {
       "id": "dell-inspiron-n4020-n4030-wistron-dj1-mo-3c17b9",
       "title": "Dell Inspiron N4020 N4030 Wistron DJ1 Montevina UMA 09275-SA Schematics",
