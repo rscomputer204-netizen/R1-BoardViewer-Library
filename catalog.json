@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:22:47Z",
+  "updated": "2026-12-23T11:22:58Z",
   "models": [
+    {
+      "id": "dell-latitude-e6400-hbl51-la-3081p-schem-d3a883",
+      "title": "Dell Latitude E6400 HBL51 LA-3081P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:22:54Z",
+      "updated": "2026-12-23T11:22:54Z",
+      "release_id": 494467832,
+      "tag": "m-dell-latitude-e6400-hbl51-la-3081p-schem-d3a883",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6400_HBL51_LA-3081P_Schematics.pdf",
+        "original_name": "Dell Latitude E6400 HBL51 LA-3081P Schematics.pdf",
+        "size": 878257,
+        "sha256": "f641437a777fae1afaad44ad4eb1c1713bd99b23b8067d94facb60bf617718d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6400-hbl51-la-3081p-schem-d3a883/Dell_Latitude_E6400_HBL51_LA-3081P_Schematics.pdf",
+        "asset_id": 927598053
+      }
+    },
     {
       "id": "dell-latitude-e6400-compal-la-3801p-jbl0-2aba98",
       "title": "Dell Latitude E6400 Compal LA-3801P JBL00 Rev 1.0 Schematics",
