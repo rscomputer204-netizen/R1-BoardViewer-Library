@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:39:22Z",
+  "updated": "2026-12-23T12:39:31Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-pi2530-uniwill-p75-p55im-fc13c8",
+      "title": "Fujitsu Siemens Pi2530 Uniwill P75_P55IMx RevC Schematic",
+      "description": "",
+      "added": "2026-12-23T12:39:28Z",
+      "updated": "2026-12-23T12:39:28Z",
+      "release_id": 494563998,
+      "tag": "m-fujitsu-siemens-pi2530-uniwill-p75-p55im-fc13c8",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Pi2530_Uniwill_P75_P55IMx_RevC_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Pi2530 Uniwill P75_P55IMx RevC Schematic.pdf",
+        "size": 836079,
+        "sha256": "9b0b0b81f05fc188e1921d65e0add7f9dde5bdc96b9c979fbb209b12330f54e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-pi2530-uniwill-p75-p55im-fc13c8/Fujitsu_Siemens_Pi2530_Uniwill_P75_P55IMx_RevC_Schematic.pdf",
+        "asset_id": 927962140
+      }
+    },
     {
       "id": "fujitsu-siemens-pi2515-uniwill-l53iix-re-f6d4f6",
       "title": "Fujitsu Siemens Pi2515 Uniwill L53IIX RevA1 Schematic",
