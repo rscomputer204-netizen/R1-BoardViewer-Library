@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:18:16Z",
+  "updated": "2026-12-23T16:18:31Z",
   "models": [
+    {
+      "id": "quanta-xw2-da0xw2mbag0-xw2-vortex-i-n-tl-e493c6",
+      "title": "QUANTA XW2 DA0XW2MBAG0 XW2 Vortex_I+N_TLD2_0413_Final BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T16:18:25Z",
+      "updated": "2026-12-23T16:18:25Z",
+      "release_id": 494871752,
+      "tag": "m-quanta-xw2-da0xw2mbag0-xw2-vortex-i-n-tl-e493c6",
+      "board": {
+        "name": "QUANTA_XW2_DA0XW2MBAG0_XW2_Vortex_I_N_TLD2_0413_Final_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "QUANTA XW2 DA0XW2MBAG0 XW2 Vortex_I+N_TLD2_0413_Final BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 4408233,
+        "sha256": "8b68fed9f3bc1570790b9b62f524ddac9153085abeeaec1fc7dffb74eebbd087",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-xw2-da0xw2mbag0-xw2-vortex-i-n-tl-e493c6/QUANTA_XW2_DA0XW2MBAG0_XW2_Vortex_I_N_TLD2_0413_Final_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 929062776
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-x73a-400-series-palazzo-rev-1a-hp-1a7ccc",
       "title": "QUANTA X73A 400 SERIES PALAZZO REV 1A (HP PROBOOK 455 G3)",
