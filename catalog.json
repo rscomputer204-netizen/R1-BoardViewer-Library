@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:40:13Z",
+  "updated": "2026-12-23T11:40:24Z",
   "models": [
+    {
+      "id": "dell-vostro-1088-vm8g-rev-f3b-schematics-13186b",
+      "title": "Dell Vostro 1088 VM8G Rev F3B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:40:20Z",
+      "updated": "2026-12-23T11:40:20Z",
+      "release_id": 494489073,
+      "tag": "m-dell-vostro-1088-vm8g-rev-f3b-schematics-13186b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1088_VM8G_Rev_F3B_Schematics.pdf",
+        "original_name": "Dell Vostro 1088 VM8G Rev F3B Schematics.pdf",
+        "size": 1290856,
+        "sha256": "5bc74cb6607d33dc6a50488289a5500b6c980907ebe67c64f8faba39a4cf38c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1088-vm8g-rev-f3b-schematics-13186b/Dell_Vostro_1088_VM8G_Rev_F3B_Schematics.pdf",
+        "asset_id": 927679627
+      }
+    },
     {
       "id": "dell-vostro-1015-quanta-vm9m-rev-f3b-sch-b07e87",
       "title": "Dell Vostro 1015 Quanta VM9M Rev F3B Schematics",
