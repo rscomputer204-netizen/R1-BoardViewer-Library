@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:48:59Z",
+  "updated": "2026-12-23T11:49:11Z",
   "models": [
+    {
+      "id": "dell-xps-15z-ss8-dass8bmbae1-discrete-sc-61acdf",
+      "title": "Dell XPS 15Z SS8 DASS8BMBAE1 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:49:06Z",
+      "updated": "2026-12-23T11:49:06Z",
+      "release_id": 494499811,
+      "tag": "m-dell-xps-15z-ss8-dass8bmbae1-discrete-sc-61acdf",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_15Z_SS8_DASS8BMBAE1_Discrete_Schematics.pdf",
+        "original_name": "Dell XPS 15Z SS8 DASS8BMBAE1 Discrete Schematics.pdf",
+        "size": 1113997,
+        "sha256": "45afbf4526d3e3f91f037257fd41c3229f5068ef4f69c50df027ceb163467b4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15z-ss8-dass8bmbae1-discrete-sc-61acdf/Dell_XPS_15Z_SS8_DASS8BMBAE1_Discrete_Schematics.pdf",
+        "asset_id": 927722413
+      }
+    },
     {
       "id": "dell-xps-15-quanta-gm6c-rev-1a-schematic-55837e",
       "title": "Dell XPS 15 Quanta GM6C Rev 1A Schematics",
