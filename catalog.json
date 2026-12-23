@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:22:01Z",
+  "updated": "2026-12-23T11:22:11Z",
   "models": [
+    {
+      "id": "dell-latitude-e6320-compal-la-6611p-lapt-e62eb8",
+      "title": "Dell Latitude E6320 (Compal LA-6611P) laptop schematics",
+      "description": "",
+      "added": "2026-12-23T11:22:06Z",
+      "updated": "2026-12-23T11:22:06Z",
+      "release_id": 494466908,
+      "tag": "m-dell-latitude-e6320-compal-la-6611p-lapt-e62eb8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6320_Compal_LA-6611P_laptop_schematics.pdf",
+        "original_name": "Dell Latitude E6320 (Compal LA-6611P) laptop schematics.pdf",
+        "size": 2531460,
+        "sha256": "c0d0bf9d40744c75a461587e2f055211ecdcfe8a8647a22f35a7af16c8322772",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6320-compal-la-6611p-lapt-e62eb8/Dell_Latitude_E6320_Compal_LA-6611P_laptop_schematics.pdf",
+        "asset_id": 927594630
+      }
+    },
     {
       "id": "dell-latitude-e6230-compal-la-7731p-rev-149329",
       "title": "Dell Latitude E6230 Compal LA-7731P Rev 0.3 Schematics",
