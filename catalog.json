@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:24:46Z",
+  "updated": "2026-12-23T14:24:56Z",
   "models": [
+    {
+      "id": "compaq-presario-cq40-amd-compal-la-4114p-a83ec3",
+      "title": "Compaq Presario CQ40 AMD Compal LA-4114P Schematics",
+      "description": "",
+      "added": "2026-12-23T14:24:51Z",
+      "updated": "2026-12-23T14:24:51Z",
+      "release_id": 494709949,
+      "tag": "m-compaq-presario-cq40-amd-compal-la-4114p-a83ec3",
+      "board": null,
+      "pdf": {
+        "name": "Compaq_Presario_CQ40_AMD_Compal_LA-4114P_Schematics.pdf",
+        "original_name": "Compaq Presario CQ40 AMD Compal LA-4114P Schematics.pdf",
+        "size": 820358,
+        "sha256": "bb2c6475c9f34b17fce9afd91091faaab1d11e7788a1d360424f35ae7332fbd1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-presario-cq40-amd-compal-la-4114p-a83ec3/Compaq_Presario_CQ40_AMD_Compal_LA-4114P_Schematics.pdf",
+        "asset_id": 928481974
+      }
+    },
     {
       "id": "compaq-evo-n610c-schematics-b65833",
       "title": "Compaq Evo N610C Schematics",
