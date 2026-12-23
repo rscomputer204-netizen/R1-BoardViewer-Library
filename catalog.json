@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:09:40Z",
+  "updated": "2026-12-23T11:09:52Z",
   "models": [
+    {
+      "id": "dell-latitude-2100-quanta-zm1-schematics-dac5b1",
+      "title": "Dell Latitude 2100 Quanta ZM1 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:09:47Z",
+      "updated": "2026-12-23T11:09:47Z",
+      "release_id": 494451690,
+      "tag": "m-dell-latitude-2100-quanta-zm1-schematics-dac5b1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_2100_Quanta_ZM1_Schematics.pdf",
+        "original_name": "Dell Latitude 2100 Quanta ZM1 Schematics.pdf",
+        "size": 990342,
+        "sha256": "06d5a3ca7fc598ba43b3d8abf6c4810cb994d4414c103a496f01e32259d2b453",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-2100-quanta-zm1-schematics-dac5b1/Dell_Latitude_2100_Quanta_ZM1_Schematics.pdf",
+        "asset_id": 927537286
+      }
+    },
     {
       "id": "dell-latitude-120l-wistron-key-west-kinn-598a59",
       "title": "Dell Latitude 120L WISTRON KEY WEST KINNEY Rev 2Sec",
