@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:42:01Z",
+  "updated": "2026-12-23T17:42:12Z",
   "models": [
+    {
+      "id": "e880-schematic-main-rev-1-4-97f232",
+      "title": "E880_Schematic_Main rev_1_4",
+      "description": "",
+      "added": "2026-12-23T17:42:08Z",
+      "updated": "2026-12-23T17:42:08Z",
+      "release_id": 494982318,
+      "tag": "m-e880-schematic-main-rev-1-4-97f232",
+      "board": null,
+      "pdf": {
+        "name": "E880_Schematic_Main_rev_1_4.pdf",
+        "original_name": "E880_Schematic_Main rev_1_4.pdf",
+        "size": 436200,
+        "sha256": "ad2ad1c029f37502289f1c2d0886afc959f53a451f65057621504c7c35d29219",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e880-schematic-main-rev-1-4-97f232/E880_Schematic_Main_rev_1_4.pdf",
+        "asset_id": 929486335
+      }
+    },
     {
       "id": "e860v-main-rev0-7a-5990db",
       "title": "E860V_Main_Rev0.7A",
