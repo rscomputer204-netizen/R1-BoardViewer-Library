@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:44:51Z",
+  "updated": "2026-12-23T07:44:58Z",
   "models": [
+    {
+      "id": "asus-sabertooth-z97-mark-s-rg-c4d67e",
+      "title": "ASUS SABERTOOTH Z97 MARK-S RG",
+      "description": "",
+      "added": "2026-12-23T07:44:55Z",
+      "updated": "2026-12-23T07:44:55Z",
+      "release_id": 494199438,
+      "tag": "m-asus-sabertooth-z97-mark-s-rg-c4d67e",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_SABERTOOTH_Z97_MARK-S_RG.pdf",
+        "original_name": "ASUS SABERTOOTH Z97 MARK-S RG.pdf",
+        "size": 956993,
+        "sha256": "acb59d563f8d6078528c1da0a0beff1d5df12f0b0bd1fe3635e5f36b58b439a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-sabertooth-z97-mark-s-rg-c4d67e/ASUS_SABERTOOTH_Z97_MARK-S_RG.pdf",
+        "asset_id": 926576571
+      }
+    },
     {
       "id": "asus-s300ca-repair-guide-03be97",
       "title": "Asus S300CA Repair Guide",
