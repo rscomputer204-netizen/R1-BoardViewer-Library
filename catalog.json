@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:13:14Z",
+  "updated": "2026-12-23T15:13:27Z",
   "models": [
+    {
+      "id": "hp-pavilion-14-15-quanta-u81-dis-uma-da0-4369bd",
+      "title": "HP Pavilion 14 15 Quanta U81 DIS_UMA DA0U81MB6C0 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:13:22Z",
+      "updated": "2026-12-23T15:13:22Z",
+      "release_id": 494780755,
+      "tag": "m-hp-pavilion-14-15-quanta-u81-dis-uma-da0-4369bd",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_14_15_Quanta_U81_DIS_UMA_DA0U81MB6C0_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion 14 15 Quanta U81 DIS_UMA DA0U81MB6C0 Rev 1A Schematics.pdf",
+        "size": 1607572,
+        "sha256": "75983d9cce33e8870626a2cd42f6e8007acafbd19753fb029f94411334d32fd4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-14-15-quanta-u81-dis-uma-da0-4369bd/HP_Pavilion_14_15_Quanta_U81_DIS_UMA_DA0U81MB6C0_Rev_1A_Schematics.pdf",
+        "asset_id": 928728968
+      }
+    },
     {
       "id": "hp-pavilion-14-15-n-series-quanta-u92-da-a1573d",
       "title": "HP Pavilion 14 15 N series Quanta U92 DAOU92MB6D0 Rev 1A Schematics",
