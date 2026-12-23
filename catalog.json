@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:20Z",
+  "updated": "2026-12-23T07:05:28Z",
   "models": [
+    {
+      "id": "1005ha-unlocked-d040d0",
+      "title": "1005ha-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:05:23Z",
+      "updated": "2026-12-23T07:05:23Z",
+      "release_id": 494155480,
+      "tag": "m-1005ha-unlocked-d040d0",
+      "board": null,
+      "pdf": {
+        "name": "1005ha-unlocked.pdf",
+        "original_name": "1005ha-unlocked.pdf",
+        "size": 696477,
+        "sha256": "b3ccf21cd8a3ca5f27a0d477566e7d5cdeeaf87833e02b251df01d75b13caa52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1005ha-unlocked-d040d0/1005ha-unlocked.pdf",
+        "asset_id": 926403515
+      }
+    },
     {
       "id": "1002-unlocked-2a8c61",
       "title": "1002-unlocked",
