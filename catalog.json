@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:12:03Z",
+  "updated": "2026-12-23T07:12:10Z",
   "models": [
+    {
+      "id": "asus-a3l-a3le-a3ne-a6ne-schematic-655c0e",
+      "title": "Asus A3L_A3Le_A3Ne_A6Ne schematic",
+      "description": "",
+      "added": "2026-12-23T07:12:07Z",
+      "updated": "2026-12-23T07:12:07Z",
+      "release_id": 494164585,
+      "tag": "m-asus-a3l-a3le-a3ne-a6ne-schematic-655c0e",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A3L_A3Le_A3Ne_A6Ne_schematic.pdf",
+        "original_name": "Asus A3L_A3Le_A3Ne_A6Ne schematic.pdf",
+        "size": 773945,
+        "sha256": "cf913c1ed658cff61b8c83b28eab2c712c17b1654eb404dd18646780befde550",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3l-a3le-a3ne-a6ne-schematic-655c0e/Asus_A3L_A3Le_A3Ne_A6Ne_schematic.pdf",
+        "asset_id": 926432552
+      }
+    },
     {
       "id": "asus-a3h-rev2-0-schematic-a1b9e8",
       "title": "Asus A3H Rev2.0 Schematic",
