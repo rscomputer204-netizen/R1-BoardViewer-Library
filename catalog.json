@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:45:55Z",
+  "updated": "2026-12-23T17:46:08Z",
   "models": [
+    {
+      "id": "e1210s-service-schematics-rev0-4-efrcom-965214",
+      "title": "E1210S Service Schematics rev0.4_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:46:03Z",
+      "updated": "2026-12-23T17:46:03Z",
+      "release_id": 494987243,
+      "tag": "m-e1210s-service-schematics-rev0-4-efrcom-965214",
+      "board": null,
+      "pdf": {
+        "name": "E1210S_Service_Schematics_rev0.4_efrcom.pdf",
+        "original_name": "E1210S Service Schematics rev0.4_efrcom.pdf",
+        "size": 222828,
+        "sha256": "b777457f4ec68b0622398d08d15db00ddc65ea9318936963e34d80bd8f205166",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1210s-service-schematics-rev0-4-efrcom-965214/E1210S_Service_Schematics_rev0.4_efrcom.pdf",
+        "asset_id": 929506526
+      }
+    },
     {
       "id": "e1175t-service-manual-c28ed2",
       "title": "E1175T Service Manual",
