@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:50:40Z",
+  "updated": "2026-12-23T10:50:50Z",
   "models": [
+    {
+      "id": "dell-inspiron-17-5455-5555-5755-la-c142p-e944ab",
+      "title": "Dell Inspiron 17 5455_5555_5755 LA-C142P r1.0 AMD PDF",
+      "description": "",
+      "added": "2026-12-23T10:50:46Z",
+      "updated": "2026-12-23T10:50:46Z",
+      "release_id": 494427489,
+      "tag": "m-dell-inspiron-17-5455-5555-5755-la-c142p-e944ab",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_17_5455_5555_5755_LA-C142P_r1.0_AMD_PDF.pdf",
+        "original_name": "Dell Inspiron 17 5455_5555_5755 LA-C142P r1.0 AMD PDF .pdf",
+        "size": 1623576,
+        "sha256": "3624dd1876e30b0c3af66a318aa4aa5ef3b91460392fcb8ffe70e28c7479c1b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-17-5455-5555-5755-la-c142p-e944ab/Dell_Inspiron_17_5455_5555_5755_LA-C142P_r1.0_AMD_PDF.pdf",
+        "asset_id": 927441631
+      }
+    },
     {
       "id": "dell-inspiron-15r-5537-compal-la-9982p-r-95adac",
       "title": "Dell Inspiron 15R 5537 Compal LA-9982P Rev 3.0 Schematics",
