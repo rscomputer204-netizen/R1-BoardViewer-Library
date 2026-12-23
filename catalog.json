@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:11:32Z",
+  "updated": "2026-12-23T07:11:39Z",
   "models": [
+    {
+      "id": "asus-a3f-rev2-0-schematic-8cebdd",
+      "title": "Asus A3F Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:11:36Z",
+      "updated": "2026-12-23T07:11:36Z",
+      "release_id": 494163568,
+      "tag": "m-asus-a3f-rev2-0-schematic-8cebdd",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A3F_Rev2.0_Schematic.pdf",
+        "original_name": "Asus A3F Rev2.0 Schematic.pdf",
+        "size": 850339,
+        "sha256": "7776b9360fb4c4010d30a9e9b9464a0d19434e6c404430f5057cbf9462a1c4b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3f-rev2-0-schematic-8cebdd/Asus_A3F_Rev2.0_Schematic.pdf",
+        "asset_id": 926430470
+      }
+    },
     {
       "id": "asus-a3f-rev-2-0-c58794",
       "title": "ASUS A3F REV 2.0",
