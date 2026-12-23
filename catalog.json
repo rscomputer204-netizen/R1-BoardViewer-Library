@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:49:20Z",
+  "updated": "2026-12-23T14:49:32Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6330-inventec-tian-shan-mv-r-ac1237",
+      "title": "HP Compaq nx6330 Inventec Tian Shan MV Rev A01 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:49:28Z",
+      "updated": "2026-12-23T14:49:28Z",
+      "release_id": 494745709,
+      "tag": "m-hp-compaq-nx6330-inventec-tian-shan-mv-r-ac1237",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx6330_Inventec_Tian_Shan_MV_Rev_A01_Schematic.pdf",
+        "original_name": "HP Compaq nx6330 Inventec Tian Shan MV Rev A01 Schematic.pdf",
+        "size": 1009425,
+        "sha256": "e7205d32280262358eb7c4e0196f05974f62665f560f123897ea9b3fc25aecb8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6330-inventec-tian-shan-mv-r-ac1237/HP_Compaq_nx6330_Inventec_Tian_Shan_MV_Rev_A01_Schematic.pdf",
+        "asset_id": 928605551
+      }
+    },
     {
       "id": "hp-compaq-nx6325-inventec-6050a2030501-t-550058",
       "title": "Hp compaq nx6325 inventec 6050A2030501 taos 2.0 Rev AX02 Schematics",
