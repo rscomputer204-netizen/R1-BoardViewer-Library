@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:20:29Z",
+  "updated": "2026-12-23T08:20:38Z",
   "models": [
+    {
+      "id": "t12j-unlocked-1be254",
+      "title": "t12j-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:20:33Z",
+      "updated": "2026-12-23T08:20:33Z",
+      "release_id": 494237095,
+      "tag": "m-t12j-unlocked-1be254",
+      "board": null,
+      "pdf": {
+        "name": "t12j-unlocked.pdf",
+        "original_name": "t12j-unlocked.pdf",
+        "size": 822684,
+        "sha256": "469bbd5977bc7dff3ce0a7d622868b6e2657daea5a2905572b41c3a692f9b2cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t12j-unlocked-1be254/t12j-unlocked.pdf",
+        "asset_id": 926730024
+      }
+    },
     {
       "id": "t12f-2d1ba5",
       "title": "T12F",
