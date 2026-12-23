@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:54:12Z",
+  "updated": "2026-12-23T17:54:25Z",
   "models": [
+    {
+      "id": "eng-tym762-401-100-d0002-1ff0fb",
+      "title": "ENG_TYM762_401_100_D0002维修指导书",
+      "description": "",
+      "added": "2026-12-23T17:54:20Z",
+      "updated": "2026-12-23T17:54:20Z",
+      "release_id": 494997700,
+      "tag": "m-eng-tym762-401-100-d0002-1ff0fb",
+      "board": null,
+      "pdf": {
+        "name": "ENG_TYM762_401_100_D0002.pdf",
+        "original_name": "ENG_TYM762_401_100_D0002维修指导书.pdf",
+        "size": 393619,
+        "sha256": "9142fe6d27d945994ba76e81085d5afdca9b48258c95cc8533a81f3e579d0ee1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-eng-tym762-401-100-d0002-1ff0fb/ENG_TYM762_401_100_D0002.pdf",
+        "asset_id": 929546712
+      }
+    },
     {
       "id": "en-lg-t385-svc-eng-120329-3f822c",
       "title": "EN_LG-T385_SVC_ENG_120329",
