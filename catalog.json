@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:17:29Z",
+  "updated": "2026-12-23T13:17:41Z",
   "models": [
+    {
+      "id": "gigabyte-8s650gxm-rev-1-0-23ce57",
+      "title": "GIGABYTE 8S650GXM - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:17:37Z",
+      "updated": "2026-12-23T13:17:37Z",
+      "release_id": 494615811,
+      "tag": "m-gigabyte-8s650gxm-rev-1-0-23ce57",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8S650GXM_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8S650GXM - REV 1.0.pdf",
+        "size": 724406,
+        "sha256": "b54fe428e373e44779b8e98d29d1ddcf81f54dc1f3c12f4bd101f1be8c80db21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8s650gxm-rev-1-0-23ce57/GIGABYTE_8S650GXM_-_REV_1.0.pdf",
+        "asset_id": 928142447
+      }
+    },
     {
       "id": "gigabyte-8n-sli-royal-rev-1-02-0c9226",
       "title": "GIGABYTE 8N-SLI ROYAL - REV 1.02",
