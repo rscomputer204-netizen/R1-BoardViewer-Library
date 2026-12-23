@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:55:40Z",
+  "updated": "2026-12-23T07:55:48Z",
   "models": [
+    {
+      "id": "asus-z62h-rev1-2-schematic-diagram-f576d4",
+      "title": "ASUS Z62H Rev1.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:55:44Z",
+      "updated": "2026-12-23T07:55:44Z",
+      "release_id": 494210326,
+      "tag": "m-asus-z62h-rev1-2-schematic-diagram-f576d4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z62H_Rev1.2_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z62H Rev1.2 Schematic Diagram.pdf",
+        "size": 811832,
+        "sha256": "c149abd9afa1c6c0b4325b722f3bd68693d336855a9f3b317235f8c8bc58839c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z62h-rev1-2-schematic-diagram-f576d4/ASUS_Z62H_Rev1.2_Schematic_Diagram.pdf",
+        "asset_id": 926621587
+      }
+    },
     {
       "id": "asus-z62fm-rev1-0-schematic-diagram-8cc216",
       "title": "ASUS Z62FM Rev1.0 Schematic Diagram",
