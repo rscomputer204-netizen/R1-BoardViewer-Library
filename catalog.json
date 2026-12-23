@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:28:11Z",
+  "updated": "2026-12-23T17:28:26Z",
   "models": [
+    {
+      "id": "c3200l-service-manual-08b442",
+      "title": "C3200L Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:28:21Z",
+      "updated": "2026-12-23T17:28:21Z",
+      "release_id": 494964405,
+      "tag": "m-c3200l-service-manual-08b442",
+      "board": null,
+      "pdf": {
+        "name": "C3200L_Service_Manual.pdf",
+        "original_name": "C3200L Service Manual.PDF",
+        "size": 2056045,
+        "sha256": "0886f56402739b25b6ba04a7fecce79c85548317654ef7a93af2eef2031c16b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3200l-service-manual-08b442/C3200L_Service_Manual.pdf",
+        "asset_id": 929421186
+      }
+    },
     {
       "id": "c3050-schematics-rev0-3-07d3d4",
       "title": "C3050_Schematics rev0.3",
