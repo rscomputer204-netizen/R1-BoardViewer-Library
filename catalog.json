@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:17Z",
+  "updated": "2026-12-23T06:53:24Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-pro-a1229-17-mb-sch-95228e",
+      "title": "scheme-apple-macbook-pro-a1229-17-mb-schemmantarom76",
+      "description": "",
+      "added": "2026-12-23T06:53:20Z",
+      "updated": "2026-12-23T06:53:20Z",
+      "release_id": 494144006,
+      "tag": "m-scheme-apple-macbook-pro-a1229-17-mb-sch-95228e",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-pro-a1229-17-mb-schemmantarom76.pdf",
+        "original_name": "scheme-apple-macbook-pro-a1229-17-mb-schemmantarom76.pdf",
+        "size": 2001677,
+        "sha256": "e19b452890099217394ab0a71192cafe0ac2baca5bff3eba0a30957bd292c438",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-pro-a1229-17-mb-sch-95228e/scheme-apple-macbook-pro-a1229-17-mb-schemmantarom76.pdf",
+        "asset_id": 926351464
+      }
+    },
     {
       "id": "scheme-apple-macbook-pg1pg3-m42cm42b-a39884",
       "title": "scheme-apple-macbook-pg1pg3(m42cm42b)",
