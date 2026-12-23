@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:38Z",
+  "updated": "2026-12-23T07:16:46Z",
   "models": [
+    {
+      "id": "asus-b80a-rev1-0-schematic-171feb",
+      "title": "ASUS B80A Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:16:42Z",
+      "updated": "2026-12-23T07:16:42Z",
+      "release_id": 494170484,
+      "tag": "m-asus-b80a-rev1-0-schematic-171feb",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_B80A_Rev1.0_Schematic.pdf",
+        "original_name": "ASUS B80A Rev1.0 Schematic.pdf",
+        "size": 1250337,
+        "sha256": "cbd407ea9521f93257ba8d115869649c1bf12e79344a175120c2b987a72afa7c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-b80a-rev1-0-schematic-171feb/ASUS_B80A_Rev1.0_Schematic.pdf",
+        "asset_id": 926451688
+      }
+    },
     {
       "id": "asus-aio-a4320-rev-1-00g-ac8ff2",
       "title": "ASUS AIO A4320 REV. 1.00G",
