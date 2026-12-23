@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:09:13Z",
+  "updated": "2026-12-23T08:09:22Z",
   "models": [
+    {
+      "id": "asuspro-p452sj-sa-repair-guide-1045ba",
+      "title": "ASUSPRO P452SJ SA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T08:09:17Z",
+      "updated": "2026-12-23T08:09:17Z",
+      "release_id": 494224659,
+      "tag": "m-asuspro-p452sj-sa-repair-guide-1045ba",
+      "board": null,
+      "pdf": {
+        "name": "ASUSPRO_P452SJ_SA_Repair_Guide.pdf",
+        "original_name": "ASUSPRO P452SJ SA Repair Guide.pdf",
+        "size": 1427612,
+        "sha256": "cbb82da9a95003b1dedf52719a5deee22e400181e5743e8075c4c054078eb727",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asuspro-p452sj-sa-repair-guide-1045ba/ASUSPRO_P452SJ_SA_Repair_Guide.pdf",
+        "asset_id": 926679191
+      }
+    },
     {
       "id": "asus-p901-r1-3g-unlocked-ee3afd",
       "title": "asus-p901_r1-3g-unlocked",
