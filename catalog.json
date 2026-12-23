@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:46:08Z",
+  "updated": "2026-12-23T15:46:19Z",
   "models": [
+    {
+      "id": "la-a621pr03-1f571a",
+      "title": "LA-A621PR03",
+      "description": "",
+      "added": "2026-12-23T15:46:14Z",
+      "updated": "2026-12-23T15:46:14Z",
+      "release_id": 494827109,
+      "tag": "m-la-a621pr03-1f571a",
+      "board": {
+        "name": "LA-A621PR03.bdv",
+        "original_name": "LA-A621PR03.bdv",
+        "size": 514463,
+        "sha256": "48d3fb6df650e9851fe536c8c664dbe4d621a13031679da11f5465bd579ba73a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-a621pr03-1f571a/LA-A621PR03.bdv",
+        "asset_id": 928895592
+      },
+      "pdf": null
+    },
     {
       "id": "hp-250-256-258-g7-la-g074p-rev0-1-pdf-63d808",
       "title": "hp-250-256-258-g7-la-g074p-rev0-1 PDF",
