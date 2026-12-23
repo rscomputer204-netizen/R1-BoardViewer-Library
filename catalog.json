@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:02:34Z",
+  "updated": "2026-12-23T17:02:45Z",
   "models": [
+    {
+      "id": "20071121192116890-sgh-l600-pdiag-9-12a6fd",
+      "title": "20071121192116890_SGH-L600-PDIAG-9",
+      "description": "",
+      "added": "2026-12-23T17:02:42Z",
+      "updated": "2026-12-23T17:02:42Z",
+      "release_id": 494930882,
+      "tag": "m-20071121192116890-sgh-l600-pdiag-9-12a6fd",
+      "board": null,
+      "pdf": {
+        "name": "20071121192116890_SGH-L600-PDIAG-9.pdf",
+        "original_name": "20071121192116890_SGH-L600-PDIAG-9.pdf",
+        "size": 748354,
+        "sha256": "d98bc07890fd537262a700d55c81bd91c0cc65bfa0832d4493cb3a682a51257f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-20071121192116890-sgh-l600-pdiag-9-12a6fd/20071121192116890_SGH-L600-PDIAG-9.pdf",
+        "asset_id": 929289043
+      }
+    },
     {
       "id": "20070406163237843-sgh-f300-tshoo-6-ce6ba1",
       "title": "20070406163237843_SGH-F300-TSHOO-6",
