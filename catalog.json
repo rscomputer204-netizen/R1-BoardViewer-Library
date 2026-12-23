@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:48:19Z",
+  "updated": "2026-12-23T17:48:30Z",
   "models": [
+    {
+      "id": "e2232-service-schematics-rev0-3-efrcom-587b75",
+      "title": "E2232 Service Schematics rev0.3_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:48:26Z",
+      "updated": "2026-12-23T17:48:26Z",
+      "release_id": 494990354,
+      "tag": "m-e2232-service-schematics-rev0-3-efrcom-587b75",
+      "board": null,
+      "pdf": {
+        "name": "E2232_Service_Schematics_rev0.3_efrcom.pdf",
+        "original_name": "E2232 Service Schematics rev0.3_efrcom.pdf",
+        "size": 232918,
+        "sha256": "4cfdb34dd9ce849d2e6e7da85304de43184bc8fd4d498e4c2d4a779eb3a6e18f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2232-service-schematics-rev0-3-efrcom-587b75/E2232_Service_Schematics_rev0.3_efrcom.pdf",
+        "asset_id": 929518581
+      }
+    },
     {
       "id": "e2210l-service-manual-763ef0",
       "title": "E2210L Service Manual",
