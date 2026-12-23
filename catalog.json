@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:54:09Z",
+  "updated": "2026-12-23T14:54:22Z",
   "models": [
+    {
+      "id": "hp-da0r75mb6c1-pdf-pdf-ef3187",
+      "title": "HP DA0R75MB6C1 PDF.PDF",
+      "description": "",
+      "added": "2026-12-23T14:54:17Z",
+      "updated": "2026-12-23T14:54:17Z",
+      "release_id": 494752719,
+      "tag": "m-hp-da0r75mb6c1-pdf-pdf-ef3187",
+      "board": null,
+      "pdf": {
+        "name": "HP_DA0R75MB6C1_PDF.PDF.pdf",
+        "original_name": "HP DA0R75MB6C1 PDF.PDF.pdf",
+        "size": 1024173,
+        "sha256": "b9c27837f59932f9eee143735462df45ce0ecc193686c7ae2c34604539beb2e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-da0r75mb6c1-pdf-pdf-ef3187/HP_DA0R75MB6C1_PDF.PDF.pdf",
+        "asset_id": 928629547
+      }
+    },
     {
       "id": "hp-cq60-cq70-g50-g60-g60t-wistron-warrio-18ae72",
       "title": "HP CQ60 CQ70 G50 G60 G60T WISTRON Warrior Intel UMA 07239 Rev SC Schematics",
