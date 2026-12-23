@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:25:49Z",
+  "updated": "2026-12-23T18:26:02Z",
   "models": [
+    {
+      "id": "15208-2-1790e1",
+      "title": "15208-2",
+      "description": "",
+      "added": "2026-12-23T18:25:57Z",
+      "updated": "2026-12-23T18:25:57Z",
+      "release_id": 495038632,
+      "tag": "m-15208-2-1790e1",
+      "board": {
+        "name": "15208-2.brd",
+        "original_name": "15208-2.brd",
+        "size": 207915,
+        "sha256": "c3976d89e73a7422067194d124205e23efa9b0a2fefe85bf7abb667175eb6831",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-15208-2-1790e1/15208-2.brd",
+        "asset_id": 929699737
+      },
+      "pdf": null
+    },
     {
       "id": "12201-2-84a84c",
       "title": "12201-2",
