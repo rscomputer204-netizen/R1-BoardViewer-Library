@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:42:55Z",
+  "updated": "2026-12-23T13:43:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-970a-ud3p-rev-1-01-7c734c",
+      "title": "GIGABYTE GA-970A-UD3P REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:43:02Z",
+      "updated": "2026-12-23T13:43:02Z",
+      "release_id": 494651266,
+      "tag": "m-gigabyte-ga-970a-ud3p-rev-1-01-7c734c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-970A-UD3P_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-970A-UD3P REV 1.01.pdf",
+        "size": 1208053,
+        "sha256": "fac43c8695a5ae80b7eadcf421204b7a52af98252f9a30b716d86e92e17da16f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-970a-ud3p-rev-1-01-7c734c/GIGABYTE_GA-970A-UD3P_REV_1.01.pdf",
+        "asset_id": 928270717
+      }
+    },
     {
       "id": "gigabyte-ga-970a-ds3p-r2-01-boardview-9116a3",
       "title": "Gigabyte GA-970A-DS3P r2.01 boardview",
