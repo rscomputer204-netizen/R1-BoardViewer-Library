@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:15Z",
+  "updated": "2026-12-23T07:14:25Z",
   "models": [
+    {
+      "id": "asus-a7v8x-0eb592",
+      "title": "ASUS A7V8X",
+      "description": "",
+      "added": "2026-12-23T07:14:20Z",
+      "updated": "2026-12-23T07:14:20Z",
+      "release_id": 494168151,
+      "tag": "m-asus-a7v8x-0eb592",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A7V8X.pdf",
+        "original_name": "ASUS A7V8X.pdf",
+        "size": 10160092,
+        "sha256": "d3aacfc6609d287d1ad04cd84bff69081f75818adfe543031337967cfd5e9ca7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a7v8x-0eb592/ASUS_A7V8X.pdf",
+        "asset_id": 926441768
+      }
+    },
     {
       "id": "asus-a7t-a7m-rev-1-2-schematic-821fdb",
       "title": "Asus A7T_ A7M Rev.1.2 Schematic",
