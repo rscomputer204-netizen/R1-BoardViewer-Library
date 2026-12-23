@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:46:54Z",
+  "updated": "2026-12-23T16:47:06Z",
   "models": [
+    {
+      "id": "02-gt-e3210-pspec-2-1-d6cfee",
+      "title": "02-GT-E3210-PSPEC-2[1]",
+      "description": "",
+      "added": "2026-12-23T16:47:01Z",
+      "updated": "2026-12-23T16:47:01Z",
+      "release_id": 494910283,
+      "tag": "m-02-gt-e3210-pspec-2-1-d6cfee",
+      "board": null,
+      "pdf": {
+        "name": "02-GT-E3210-PSPEC-2_1.pdf",
+        "original_name": "02-GT-E3210-PSPEC-2[1].pdf",
+        "size": 985643,
+        "sha256": "6fa4afa6890a9740924fe8492adb788f35ac835874d85d8e15a264367ec5f431",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-02-gt-e3210-pspec-2-1-d6cfee/02-GT-E3210-PSPEC-2_1.pdf",
+        "asset_id": 929206760
+      }
+    },
     {
       "id": "02-gt-e2530-pspec-2-1-dfca70",
       "title": "02-GT-E2530-PSPEC-2[1]",
