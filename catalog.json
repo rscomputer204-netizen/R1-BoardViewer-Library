@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:34Z",
+  "updated": "2026-12-23T10:30:43Z",
   "models": [
+    {
+      "id": "223032-1-d13982",
+      "title": "223032-1",
+      "description": "",
+      "added": "2026-12-23T10:30:38Z",
+      "updated": "2026-12-23T10:30:38Z",
+      "release_id": 494401147,
+      "tag": "m-223032-1-d13982",
+      "board": {
+        "name": "223032-1.cad",
+        "original_name": "223032-1.cad",
+        "size": 1522405,
+        "sha256": "701c6de2e88c84e6dc13c54d5e6dc732271dc77435a62802befd1192f021c6c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-223032-1-d13982/223032-1.cad",
+        "asset_id": 927340732
+      },
+      "pdf": null
+    },
     {
       "id": "213251-2-quake-n14-16-rpl-a01-pdf-50476d",
       "title": "213251-2 Quake_N14_16_RPL_A01_PDF",
