@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:24:35Z",
+  "updated": "2026-12-23T17:24:48Z",
   "models": [
+    {
+      "id": "bmwc1-c2-mb-nm-a471-rev-0-4-pdf-37b92a",
+      "title": "BMWC1 & C2 MB NM-A471 REV 0.4_PDF",
+      "description": "",
+      "added": "2026-12-23T17:24:43Z",
+      "updated": "2026-12-23T17:24:43Z",
+      "release_id": 494959877,
+      "tag": "m-bmwc1-c2-mb-nm-a471-rev-0-4-pdf-37b92a",
+      "board": null,
+      "pdf": {
+        "name": "BMWC1_C2_MB_NM-A471_REV_0.4_PDF.pdf",
+        "original_name": "BMWC1 & C2 MB NM-A471 REV 0.4_PDF .pdf",
+        "size": 2261864,
+        "sha256": "a93b006c149d2bfd04cb6d0a12d2a2b52ca16fc2fe32c98da696b437f159f597",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bmwc1-c2-mb-nm-a471-rev-0-4-pdf-37b92a/BMWC1_C2_MB_NM-A471_REV_0.4_PDF.pdf",
+        "asset_id": 929403175
+      }
+    },
     {
       "id": "bm5104-ver1-5-9d131a",
       "title": "bm5104 ver1.5原理图",
