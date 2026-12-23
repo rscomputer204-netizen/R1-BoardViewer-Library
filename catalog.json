@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:46:24Z",
+  "updated": "2026-12-23T19:46:37Z",
   "models": [
+    {
+      "id": "dell-inspiron-1440-09207-sa-boardview-803c3d",
+      "title": "Dell Inspiron 1440 09207-SA boardview",
+      "description": "",
+      "added": "2026-12-23T19:46:34Z",
+      "updated": "2026-12-23T19:46:34Z",
+      "release_id": 495140204,
+      "tag": "m-dell-inspiron-1440-09207-sa-boardview-803c3d",
+      "board": {
+        "name": "Dell_Inspiron_1440_09207-SA_boardview.brd",
+        "original_name": "Dell Inspiron 1440 09207-SA boardview.brd",
+        "size": 293307,
+        "sha256": "09998aadd6d82fdec5ef8001bf88e34c9f22daa63a81cb0be9dfee8c5279e1bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1440-09207-sa-boardview-803c3d/Dell_Inspiron_1440_09207-SA_boardview.brd",
+        "asset_id": 930084588
+      },
+      "pdf": null
+    },
     {
       "id": "dell-alienware-17-r4-bap10-la-d751p-e49ce7",
       "title": "Dell Alienware 17 R4 BAP10 LA-D751P",
