@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:27Z",
+  "updated": "2026-12-23T07:38:35Z",
   "models": [
+    {
+      "id": "asus-n50a-n51a-rev1-0-schematic-diagram-b37d44",
+      "title": "ASUS N50A N51A Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:38:31Z",
+      "updated": "2026-12-23T07:38:31Z",
+      "release_id": 494192916,
+      "tag": "m-asus-n50a-n51a-rev1-0-schematic-diagram-b37d44",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N50A_N51A_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS N50A N51A Rev1.0 Schematic Diagram.pdf",
+        "size": 1051835,
+        "sha256": "885f88436cc117791bba7c769a9b40742707cad56f8706e335565ea1b4a87ef6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n50a-n51a-rev1-0-schematic-diagram-b37d44/ASUS_N50A_N51A_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926549792
+      }
+    },
     {
       "id": "asus-n20a-mb-r1-2-f62a25",
       "title": "ASUS N20A_MB_R1.2",
