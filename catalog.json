@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:06:05Z",
+  "updated": "2026-12-23T16:06:18Z",
   "models": [
+    {
+      "id": "quanta-gd1-charger-board-rev-1a-0577b8",
+      "title": "QUANTA GD1 CHARGER BOARD REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:06:13Z",
+      "updated": "2026-12-23T16:06:13Z",
+      "release_id": 494855078,
+      "tag": "m-quanta-gd1-charger-board-rev-1a-0577b8",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_GD1_CHARGER_BOARD_REV_1A.pdf",
+        "original_name": "QUANTA GD1 CHARGER BOARD REV 1A.pdf",
+        "size": 184192,
+        "sha256": "35f06320992a6578399cfad1deb4ce7438421c1b8fb67d1bb97ba17ca480eaa8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-gd1-charger-board-rev-1a-0577b8/QUANTA_GD1_CHARGER_BOARD_REV_1A.pdf",
+        "asset_id": 929000054
+      }
+    },
     {
       "id": "quanta-g72e-kblu-r17m-m1-70-mv-0324-949fd6",
       "title": "QUANTA G72E KBLU R17M M1 70 MV 0324",
