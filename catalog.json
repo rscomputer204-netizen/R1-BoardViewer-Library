@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:54:51Z",
+  "updated": "2026-12-23T14:55:04Z",
   "models": [
+    {
+      "id": "hp-dv3-la-4732p-uma-schematics-95cf1d",
+      "title": "HP DV3 LA-4732P UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T14:54:59Z",
+      "updated": "2026-12-23T14:54:59Z",
+      "release_id": 494753666,
+      "tag": "m-hp-dv3-la-4732p-uma-schematics-95cf1d",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3_LA-4732P_UMA_Schematics.pdf",
+        "original_name": "HP DV3 LA-4732P UMA Schematics.pdf",
+        "size": 1066823,
+        "sha256": "e45cce6dd2ee0764117f5e8576e10ce88518d0e969bdfd0a5c1b5d536812d4cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3-la-4732p-uma-schematics-95cf1d/HP_DV3_LA-4732P_UMA_Schematics.pdf",
+        "asset_id": 928632667
+      }
+    },
     {
       "id": "hp-dm4-inventec-6050a2345401-mb-a03-zida-47973a",
       "title": "HP DM4 Inventec 6050A2345401-MB-A03 Zidane UMA schematics",
