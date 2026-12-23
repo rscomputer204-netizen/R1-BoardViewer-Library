@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:28:17Z",
+  "updated": "2026-12-23T13:28:28Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i945gmbx-r1-01-835904",
+      "title": "GIGABYTE GA-8I945GMBX R1.01",
+      "description": "",
+      "added": "2026-12-23T13:28:23Z",
+      "updated": "2026-12-23T13:28:23Z",
+      "release_id": 494630935,
+      "tag": "m-gigabyte-ga-8i945gmbx-r1-01-835904",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I945GMBX_R1.01.pdf",
+        "original_name": "GIGABYTE GA-8I945GMBX R1.01 .pdf",
+        "size": 860798,
+        "sha256": "e182e77c98f1508b22f6e884c818c642002ce005863d66e6b956cbda3a3d205c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i945gmbx-r1-01-835904/GIGABYTE_GA-8I945GMBX_R1.01.pdf",
+        "asset_id": 928195798
+      }
+    },
     {
       "id": "gigabyte-ga-8i945g-r1-1-2715d1",
       "title": "GIGABYTE GA-8I945G R1.1",
