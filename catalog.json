@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:13:49Z",
+  "updated": "2026-12-23T07:13:59Z",
   "models": [
+    {
+      "id": "asus-a7s-rev1-0-schematic-0d5b98",
+      "title": "Asus A7S Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:13:53Z",
+      "updated": "2026-12-23T07:13:53Z",
+      "release_id": 494167690,
+      "tag": "m-asus-a7s-rev1-0-schematic-0d5b98",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A7S_Rev1.0_Schematic.pdf",
+        "original_name": "Asus A7S Rev1.0 Schematic.pdf",
+        "size": 4307619,
+        "sha256": "b02d652046fd148e124aa2dc73347d69beab27062a3f4401e2e8a15b0f62002d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a7s-rev1-0-schematic-0d5b98/Asus_A7S_Rev1.0_Schematic.pdf",
+        "asset_id": 926440057
+      }
+    },
     {
       "id": "asus-a6vc-rev2-0-schematic-fd1af9",
       "title": "Asus A6VC Rev2.0 Schematic",
