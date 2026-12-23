@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:08:27Z",
+  "updated": "2026-12-23T11:08:41Z",
   "models": [
+    {
+      "id": "dell-la-f611p-rev-1-0-pdf-6467e2",
+      "title": "DELL LA-F611P REV 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T11:08:32Z",
+      "updated": "2026-12-23T11:08:32Z",
+      "release_id": 494450073,
+      "tag": "m-dell-la-f611p-rev-1-0-pdf-6467e2",
+      "board": null,
+      "pdf": {
+        "name": "DELL_LA-F611P_REV_1.0_PDF.pdf",
+        "original_name": "DELL LA-F611P REV 1.0 PDF.pdf",
+        "size": 4429195,
+        "sha256": "7a5b37603f0c5294759dd9c6b90de94f5fb0e45dc5478bfc908ecdd0249b93de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-la-f611p-rev-1-0-pdf-6467e2/DELL_LA-F611P_REV_1.0_PDF.pdf",
+        "asset_id": 927531206
+      }
+    },
     {
       "id": "dell-insprion-17r-n7010-quanta-um9b-c-di-b73232",
       "title": "Dell Insprion 17R N7010 Quanta UM9B-C Discrete Schematics",
