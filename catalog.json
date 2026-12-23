@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:11:07Z",
+  "updated": "2026-12-23T17:11:17Z",
   "models": [
+    {
+      "id": "amazfit-band-en-ccde66",
+      "title": "Amazfit Band-EN",
+      "description": "",
+      "added": "2026-12-23T17:11:12Z",
+      "updated": "2026-12-23T17:11:12Z",
+      "release_id": 494942137,
+      "tag": "m-amazfit-band-en-ccde66",
+      "board": null,
+      "pdf": {
+        "name": "Amazfit_Band-EN.pdf",
+        "original_name": "Amazfit Band-EN.pdf",
+        "size": 611314,
+        "sha256": "18bd99820f70255058174a2a36b39b4e488438f6fda0d77e24bc49a5e5c2cafc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-amazfit-band-en-ccde66/Amazfit_Band-EN.pdf",
+        "asset_id": 929333885
+      }
+    },
     {
       "id": "alto-schematic-a515e-mb-sch-v2-68b7cc",
       "title": "Alto Schematic A515E_MB_SCH_V2",
