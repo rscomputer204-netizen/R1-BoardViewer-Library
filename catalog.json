@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:28:40Z",
+  "updated": "2026-12-23T11:28:54Z",
   "models": [
+    {
+      "id": "dell-latitude-7390-la-f292p-bav-cad-de428a",
+      "title": "Dell Latitude_7390 - LA-F292P (BAV) (.CAD)",
+      "description": "",
+      "added": "2026-12-23T11:28:48Z",
+      "updated": "2026-12-23T11:28:48Z",
+      "release_id": 494475029,
+      "tag": "m-dell-latitude-7390-la-f292p-bav-cad-de428a",
+      "board": {
+        "name": "Dell_Latitude_7390_-_LA-F292P_BAV_.CAD.cad",
+        "original_name": "Dell Latitude_7390 - LA-F292P (BAV)  (.CAD).cad",
+        "size": 2779924,
+        "sha256": "69ca5971ab95d17cd19894fcbd08e6d14f66d1728f1fbe0111177b06dcc800b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7390-la-f292p-bav-cad-de428a/Dell_Latitude_7390_-_LA-F292P_BAV_.CAD.cad",
+        "asset_id": 927624904
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-5510-5511-precision-3550-3-0792c2",
       "title": "DELL Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P PDF",
