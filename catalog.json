@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:15:17Z",
+  "updated": "2026-12-23T13:15:27Z",
   "models": [
+    {
+      "id": "gigabyte-8i915p-duo-rev-1-1-431da2",
+      "title": "GIGABYTE 8I915P DUO - REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:15:23Z",
+      "updated": "2026-12-23T13:15:23Z",
+      "release_id": 494612789,
+      "tag": "m-gigabyte-8i915p-duo-rev-1-1-431da2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915P_DUO_-_REV_1.1.pdf",
+        "original_name": "GIGABYTE 8I915P DUO - REV 1.1.pdf",
+        "size": 1071147,
+        "sha256": "d4d9d5321fdfe67ad31cd28547bfcf59d4470ca6f233bce2a2191967260e3742",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915p-duo-rev-1-1-431da2/GIGABYTE_8I915P_DUO_-_REV_1.1.pdf",
+        "asset_id": 928132220
+      }
+    },
     {
       "id": "gigabyte-8i915p-dual-graphic-rev-1-02-592221",
       "title": "GIGABYTE 8I915P DUAL GRAPHIC - REV 1.02",
