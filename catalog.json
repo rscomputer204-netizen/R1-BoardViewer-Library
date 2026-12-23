@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:48:48Z",
+  "updated": "2026-12-23T16:49:00Z",
   "models": [
+    {
+      "id": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39-c44eb0",
+      "title": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39541fdb977b4bb2a4305f6d2f_optim",
+      "description": "",
+      "added": "2026-12-23T16:48:55Z",
+      "updated": "2026-12-23T16:48:55Z",
+      "release_id": 494912860,
+      "tag": "m-4f315f5b1ad02c6cfb08d0db86a4effedcae5f39-c44eb0",
+      "board": null,
+      "pdf": {
+        "name": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39541fdb977b4bb2a4305f6d2f_optim.pdf",
+        "original_name": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39541fdb977b4bb2a4305f6d2f_optim.pdf",
+        "size": 293153,
+        "sha256": "77aabf64713d3ed969c7b6c82fec72e88ec311c5a5d6630aff326c3f70094661",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-4f315f5b1ad02c6cfb08d0db86a4effedcae5f39-c44eb0/4f315f5b1ad02c6cfb08d0db86a4effedcae5f39541fdb977b4bb2a4305f6d2f_optim.pdf",
+        "asset_id": 929216521
+      }
+    },
     {
       "id": "04-gt-e3210-plist-4-1-0342bd",
       "title": "04-GT-E3210-PLIST-4[1]",
