@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:57Z",
+  "updated": "2026-12-23T08:22:08Z",
   "models": [
+    {
+      "id": "t76j-r2-0-haier-c40690",
+      "title": "T76J_R2.0(HAIER)",
+      "description": "",
+      "added": "2026-12-23T08:22:03Z",
+      "updated": "2026-12-23T08:22:03Z",
+      "release_id": 494238955,
+      "tag": "m-t76j-r2-0-haier-c40690",
+      "board": null,
+      "pdf": {
+        "name": "T76J_R2.0_HAIER.pdf",
+        "original_name": "T76J_R2.0(HAIER).pdf",
+        "size": 4468440,
+        "sha256": "77949e7a4ba316ceff904d765a547e8561b4d2428a571e6a162f80ac90ee761a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t76j-r2-0-haier-c40690/T76J_R2.0_HAIER.pdf",
+        "asset_id": 926737357
+      }
+    },
     {
       "id": "t76j-a6c060",
       "title": "T76J",
