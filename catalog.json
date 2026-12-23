@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:08:04Z",
+  "updated": "2026-12-23T16:08:16Z",
   "models": [
+    {
+      "id": "quanta-kt3a-rev-1a-74cb9b",
+      "title": "QUANTA KT3A REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:08:12Z",
+      "updated": "2026-12-23T16:08:12Z",
+      "release_id": 494857723,
+      "tag": "m-quanta-kt3a-rev-1a-74cb9b",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_KT3A_REV_1A.pdf",
+        "original_name": "QUANTA KT3A REV 1A.pdf",
+        "size": 998952,
+        "sha256": "550566b668966a986cce672ab142a67e1206d9420d761fd2b7adb521d5123aba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-kt3a-rev-1a-74cb9b/QUANTA_KT3A_REV_1A.pdf",
+        "asset_id": 929009980
+      }
+    },
     {
       "id": "quanta-kt2-rev-1a-4e19d1",
       "title": "QUANTA KT2 REV 1A",
