@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:24Z",
+  "updated": "2026-12-23T07:20:31Z",
   "models": [
+    {
+      "id": "asus-eeepc-1008ha-rev-1-3g-b72bfa",
+      "title": "Asus EEEPC 1008ha - Rev 1.3G",
+      "description": "",
+      "added": "2026-12-23T07:20:28Z",
+      "updated": "2026-12-23T07:20:28Z",
+      "release_id": 494174505,
+      "tag": "m-asus-eeepc-1008ha-rev-1-3g-b72bfa",
+      "board": null,
+      "pdf": {
+        "name": "Asus_EEEPC_1008ha_-_Rev_1.3G.pdf",
+        "original_name": "Asus EEEPC 1008ha - Rev 1.3G.pdf",
+        "size": 912528,
+        "sha256": "48c5e364af487bb88ee05a1c161db89c92f70e4fb67f362033c56b3c5b178ea5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eeepc-1008ha-rev-1-3g-b72bfa/Asus_EEEPC_1008ha_-_Rev_1.3G.pdf",
+        "asset_id": 926467645
+      }
+    },
     {
       "id": "asus-eeepc-1008ha-power-board-57c3c9",
       "title": "Asus EEEPC 1008ha - Power Board",
