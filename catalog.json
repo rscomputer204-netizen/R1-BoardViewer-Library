@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:56:59Z",
+  "updated": "2026-12-23T16:57:11Z",
   "models": [
+    {
+      "id": "309-8262f9",
+      "title": "309屏组件板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:57:07Z",
+      "updated": "2026-12-23T16:57:07Z",
+      "release_id": 494923510,
+      "tag": "m-309-8262f9",
+      "board": null,
+      "pdf": {
+        "name": "309.pdf",
+        "original_name": "309屏组件板元件位号图.pdf",
+        "size": 51983,
+        "sha256": "6432d37b66f3f06dff0fa4b785d3def4104c4769a50c1f5e52c7633074eadff9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-8262f9/309.pdf",
+        "asset_id": 929259593
+      }
+    },
     {
       "id": "309-5eb2b5",
       "title": "309主板维修手册",
