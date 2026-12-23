@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:13:51Z",
+  "updated": "2026-12-23T15:14:01Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-440-g1-quanta-u83-da0u83m-35d473",
+      "title": "HP Pavilion 15 440 G1 Quanta U83 DA0U83MB6E0 Rev_E Schematics",
+      "description": "",
+      "added": "2026-12-23T15:13:56Z",
+      "updated": "2026-12-23T15:13:56Z",
+      "release_id": 494781520,
+      "tag": "m-hp-pavilion-15-440-g1-quanta-u83-da0u83m-35d473",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15_440_G1_Quanta_U83_DA0U83MB6E0_Rev_E_Schematics.pdf",
+        "original_name": "HP Pavilion 15 440 G1 Quanta U83 DA0U83MB6E0 Rev_E Schematics.pdf",
+        "size": 969275,
+        "sha256": "a3baf5b9f866ae72a20490f809ade9bfb7d8287d6f0bce7f225c64908f5e58da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-440-g1-quanta-u83-da0u83m-35d473/HP_Pavilion_15_440_G1_Quanta_U83_DA0U83MB6E0_Rev_E_Schematics.pdf",
+        "asset_id": 928731395
+      }
+    },
     {
       "id": "hp-pavilion-15-17-quanta-r63-da0r63mb6f1-0740e2",
       "title": "HP Pavilion 15 17 Quanta R63 DA0R63MB6F1 Schematic",
