@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:52:31Z",
+  "updated": "2026-12-23T06:52:40Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m97-051-7537-a000-1-53e257",
+      "title": "scheme-apple-macbook-m97_051-7537_a000[1].schematic",
+      "description": "",
+      "added": "2026-12-23T06:52:35Z",
+      "updated": "2026-12-23T06:52:35Z",
+      "release_id": 494143275,
+      "tag": "m-scheme-apple-macbook-m97-051-7537-a000-1-53e257",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m97_051-7537_a000_1_.schematic.pdf",
+        "original_name": "scheme-apple-macbook-m97_051-7537_a000[1].schematic.pdf",
+        "size": 1442220,
+        "sha256": "36167847a9f0f075df5565adbfd5a0001e00322a494608cc3b8821c44ee2555c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m97-051-7537-a000-1-53e257/scheme-apple-macbook-m97_051-7537_a000_1_.schematic.pdf",
+        "asset_id": 926347644
+      }
+    },
     {
       "id": "scheme-apple-macbook-m88-051-7431-resolv-0c1d52",
       "title": "scheme-apple-macbook-m88-051-7431_resolved_mlb.bak",
