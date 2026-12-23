@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:42:07Z",
+  "updated": "2026-12-23T15:42:20Z",
   "models": [
+    {
+      "id": "hp-stream-14-ax010wm-da0p9mb16d0-schemat-1df931",
+      "title": "HP Stream 14-ax010wm DA0P9MB16D0 Schematic",
+      "description": "",
+      "added": "2026-12-23T15:42:15Z",
+      "updated": "2026-12-23T15:42:15Z",
+      "release_id": 494821770,
+      "tag": "m-hp-stream-14-ax010wm-da0p9mb16d0-schemat-1df931",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_14-ax010wm_DA0P9MB16D0_Schematic.pdf",
+        "original_name": "HP Stream 14-ax010wm DA0P9MB16D0 Schematic.pdf",
+        "size": 1008071,
+        "sha256": "eda25fd21ce9920f414a490b9e929f8f4e5ea118cad658d1fa779133f896d045",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-14-ax010wm-da0p9mb16d0-schemat-1df931/HP_Stream_14-ax010wm_DA0P9MB16D0_Schematic.pdf",
+        "asset_id": 928876510
+      }
+    },
     {
       "id": "hp-stream-13-quanta-y0bc-day0bcmb6d0-r1a-649491",
       "title": "HP Stream 13 Quanta Y0BC DAY0BCMB6D0 R1A",
