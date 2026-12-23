@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:07:38Z",
+  "updated": "2026-12-23T17:07:52Z",
   "models": [
+    {
+      "id": "acer-aspire-one-cloudbook-11-ao1-131-14-f4b0c3",
+      "title": "ACER Aspire One Cloudbook 11 AO1-131 14 AO1-431 INVENTEC Caltech Oxford MB-AX1 (BRASWELL)",
+      "description": "",
+      "added": "2026-12-23T17:07:47Z",
+      "updated": "2026-12-23T17:07:47Z",
+      "release_id": 494937695,
+      "tag": "m-acer-aspire-one-cloudbook-11-ao1-131-14-f4b0c3",
+      "board": null,
+      "pdf": {
+        "name": "ACER_Aspire_One_Cloudbook_11_AO1-131_14_AO1-431_INVENTEC_Caltech_Oxford_MB-AX1_BRASWELL.pdf",
+        "original_name": "ACER Aspire One Cloudbook 11 AO1-131 14 AO1-431 INVENTEC Caltech Oxford MB-AX1 (BRASWELL).pdf",
+        "size": 696578,
+        "sha256": "d3320e7c6b4089d4e187eb1ad8b742dd828fcbb0fefa8105f8e23e02dd1a4f7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-cloudbook-11-ao1-131-14-f4b0c3/ACER_Aspire_One_Cloudbook_11_AO1-131_14_AO1-431_INVENTEC_Caltech_Oxford_MB-AX1_BRASWELL.pdf",
+        "asset_id": 929316540
+      }
+    },
     {
       "id": "acer-aspire-e5-523g-quanta-zab-da0zabmb6-955deb",
       "title": "Acer Aspire E5-523G Quanta ZAB DA0ZABMB6E0 RevE",
