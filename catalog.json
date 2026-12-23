@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:59Z",
+  "updated": "2026-12-23T08:19:08Z",
   "models": [
+    {
+      "id": "p703-unlocked-4c7e24",
+      "title": "p703-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:19:05Z",
+      "updated": "2026-12-23T08:19:05Z",
+      "release_id": 494235517,
+      "tag": "m-p703-unlocked-4c7e24",
+      "board": null,
+      "pdf": {
+        "name": "p703-unlocked.pdf",
+        "original_name": "p703-unlocked.pdf",
+        "size": 771355,
+        "sha256": "4fa1664fcdac301036e85b8ac501f0c95ec7c47124cb1f58f1d309de608614ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-p703-unlocked-4c7e24/p703-unlocked.pdf",
+        "asset_id": 926722976
+      }
+    },
     {
       "id": "p80vc-a-q-unlocked-48ea3b",
       "title": "p80vc-a-q-unlocked",
