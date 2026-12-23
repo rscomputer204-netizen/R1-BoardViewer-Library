@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:34:22Z",
+  "updated": "2026-12-23T14:34:34Z",
   "models": [
+    {
+      "id": "hp-15-r157-compal-la-a992p-zs050-rev-1-0-8e4dd0",
+      "title": "HP 15-R157 COMPAL LA-A992P (ZS050) Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:34:30Z",
+      "updated": "2026-12-23T14:34:30Z",
+      "release_id": 494723744,
+      "tag": "m-hp-15-r157-compal-la-a992p-zs050-rev-1-0-8e4dd0",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-R157_COMPAL_LA-A992P_ZS050_Rev_1.0_Schematics.pdf",
+        "original_name": "HP 15-R157 COMPAL LA-A992P (ZS050) Rev 1.0 Schematics.pdf",
+        "size": 780589,
+        "sha256": "fc69d88fdf10054bae8c0cf6edb5fdfdf0f9b28f14855abf139c8d7ec68d2792",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-r157-compal-la-a992p-zs050-rev-1-0-8e4dd0/HP_15-R157_COMPAL_LA-A992P_ZS050_Rev_1.0_Schematics.pdf",
+        "asset_id": 928532713
+      }
+    },
     {
       "id": "hp-15-j-inventec-15cr-u-si-1022-15cr-605-3d1ed0",
       "title": "HP 15-J Inventec 15CR-U-SI-1022 15CR 6050A2548201 2012.10.22",
