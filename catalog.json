@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:16:06Z",
+  "updated": "2026-12-23T10:16:19Z",
   "models": [
+    {
+      "id": "yoga-370-compal-la-e291p-rev0-3-1e285a",
+      "title": "Yoga 370 Compal LA-E291P Rev0.3",
+      "description": "",
+      "added": "2026-12-23T10:16:13Z",
+      "updated": "2026-12-23T10:16:13Z",
+      "release_id": 494381863,
+      "tag": "m-yoga-370-compal-la-e291p-rev0-3-1e285a",
+      "board": null,
+      "pdf": {
+        "name": "Yoga_370_Compal_LA-E291P_Rev0.3.pdf",
+        "original_name": "Yoga 370 Compal LA-E291P Rev0.3.pdf",
+        "size": 4249650,
+        "sha256": "4ada5acc340772d2a5db1861f9e8eb24285803d8848ad2e96d9d75dbb4cac6ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-yoga-370-compal-la-e291p-rev0-3-1e285a/Yoga_370_Compal_LA-E291P_Rev0.3.pdf",
+        "asset_id": 927271201
+      }
+    },
     {
       "id": "nitro-an515-54-eh50f-eh51f-eh5vf-eh70f-c-7b78e2",
       "title": "Nitro AN515-54 EH50F,EH51F,EH5VF,EH70F) Compal LA-H501P Rev.1A",
