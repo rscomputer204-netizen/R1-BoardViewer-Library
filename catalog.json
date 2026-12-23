@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:47:38Z",
+  "updated": "2026-12-23T17:47:51Z",
   "models": [
+    {
+      "id": "e2120-service-schematics-rev0-4-efrcom-a4ba1f",
+      "title": "E2120 Service Schematics rev0.4_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:47:46Z",
+      "updated": "2026-12-23T17:47:46Z",
+      "release_id": 494989437,
+      "tag": "m-e2120-service-schematics-rev0-4-efrcom-a4ba1f",
+      "board": null,
+      "pdf": {
+        "name": "E2120_Service_Schematics_rev0.4_efrcom.pdf",
+        "original_name": "E2120 Service Schematics rev0.4_efrcom.pdf",
+        "size": 187577,
+        "sha256": "4402ce9deb08687d189d7afd9c8f44b9fb7e1caef04347d5871d4dc0fc729c61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2120-service-schematics-rev0-4-efrcom-a4ba1f/E2120_Service_Schematics_rev0.4_efrcom.pdf",
+        "asset_id": 929514845
+      }
+    },
     {
       "id": "e2100b-service-manual-f17aea",
       "title": "E2100B Service Manual",
