@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:20Z",
+  "updated": "2026-12-23T11:47:29Z",
   "models": [
+    {
+      "id": "dell-xps-13-9365-baz80-caz80-la-d781p-sc-5cb8be",
+      "title": "DELL XPS 13 9365 BAZ80 CAZ80 LA-D781P Schematic",
+      "description": "",
+      "added": "2026-12-23T11:47:25Z",
+      "updated": "2026-12-23T11:47:25Z",
+      "release_id": 494497658,
+      "tag": "m-dell-xps-13-9365-baz80-caz80-la-d781p-sc-5cb8be",
+      "board": null,
+      "pdf": {
+        "name": "DELL_XPS_13_9365_BAZ80_CAZ80_LA-D781P_Schematic.pdf",
+        "original_name": "DELL XPS 13 9365 BAZ80 CAZ80 LA-D781P Schematic.pdf",
+        "size": 2140150,
+        "sha256": "d67b8505f219969a5cdf0888f15459d28a456b365aae63c488e6a441bcc419af",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-9365-baz80-caz80-la-d781p-sc-5cb8be/DELL_XPS_13_9365_BAZ80_CAZ80_LA-D781P_Schematic.pdf",
+        "asset_id": 927713536
+      }
+    },
     {
       "id": "dell-xps-13-9365-la-d781p-boardview-cad-c0b66e",
       "title": "Dell XPS 13 9365 - LA-D781P Boardview (.CAD)",
