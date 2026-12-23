@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:35Z",
+  "updated": "2026-12-23T12:01:48Z",
   "models": [
+    {
+      "id": "la-m551p-rev-1-0-bv-71a069",
+      "title": "LA-M551P REV 1.0 BV",
+      "description": "",
+      "added": "2026-12-23T12:01:42Z",
+      "updated": "2026-12-23T12:01:42Z",
+      "release_id": 494515616,
+      "tag": "m-la-m551p-rev-1-0-bv-71a069",
+      "board": {
+        "name": "LA-M551P_REV_1.0_BV.cad",
+        "original_name": "LA-M551P REV 1.0 BV.cad",
+        "size": 3661491,
+        "sha256": "7bad40bacdf101afcc1c9cc6056190a832bbcff22fa903ec9e80047d3a60689b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-m551p-rev-1-0-bv-71a069/LA-M551P_REV_1.0_BV.cad",
+        "asset_id": 927782941
+      },
+      "pdf": null
+    },
     {
       "id": "la-m401p-r10-final-b6fc92",
       "title": "LA-M401P R10-_final",
