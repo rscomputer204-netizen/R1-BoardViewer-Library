@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:15:50Z",
+  "updated": "2026-12-23T15:16:02Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-p-quanta-y23-y23a-vine-am-2d4085",
+      "title": "HP Pavilion 15-P Quanta Y23 Y23A VINE AMD Richland DIS UMA (14'' 15.6'' 17.3'') REV 1A Sch",
+      "description": "",
+      "added": "2026-12-23T15:15:57Z",
+      "updated": "2026-12-23T15:15:57Z",
+      "release_id": 494784334,
+      "tag": "m-hp-pavilion-15-p-quanta-y23-y23a-vine-am-2d4085",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15-P_Quanta_Y23_Y23A_VINE_AMD_Richland_DIS_UMA_14_15.6_17.3_REV_1A_Sch.pdf",
+        "original_name": "HP Pavilion 15-P Quanta Y23 Y23A VINE AMD Richland DIS UMA (14'' 15.6'' 17.3'') REV 1A Sch.pdf",
+        "size": 1460979,
+        "sha256": "34d1cc557b9b95df5d51acc8aa5e8d7e63ea1718a9f6b4f328b3da040e90661c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-p-quanta-y23-y23a-vine-am-2d4085/HP_Pavilion_15-P_Quanta_Y23_Y23A_VINE_AMD_Richland_DIS_UMA_14_15.6_17.3_REV_1A_Sch.pdf",
+        "asset_id": 928741539
+      }
+    },
     {
       "id": "hp-pavilion-15-p-quanta-y23-day23amb6f0-c0ce1b",
       "title": "HP Pavilion 15-P Quanta Y23 DAY23AMB6F0 DAY23AMB6C0 Rev 1A",
