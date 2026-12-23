@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:39:39Z",
+  "updated": "2026-12-23T10:39:49Z",
   "models": [
+    {
+      "id": "dell-3590-la-g716p-9f5d15",
+      "title": "Dell 3590 la-g716p",
+      "description": "",
+      "added": "2026-12-23T10:39:45Z",
+      "updated": "2026-12-23T10:39:45Z",
+      "release_id": 494413787,
+      "tag": "m-dell-3590-la-g716p-9f5d15",
+      "board": null,
+      "pdf": {
+        "name": "Dell_3590_la-g716p.pdf",
+        "original_name": "Dell 3590 la-g716p.pdf",
+        "size": 2189879,
+        "sha256": "1ac86b0d05275cbef0c38b81c48a95c95c734c28a134a78ed305bcd361af269c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-3590-la-g716p-9f5d15/Dell_3590_la-g716p.pdf",
+        "asset_id": 927387351
+      }
+    },
     {
       "id": "dell-3521-la-9104p-8ac5d6",
       "title": "Dell 3521- LA-9104P",
