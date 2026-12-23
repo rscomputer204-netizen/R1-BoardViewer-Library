@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:31:19Z",
+  "updated": "2026-12-23T15:31:32Z",
   "models": [
+    {
+      "id": "hp-probook-450-g4-da0x83mb6h0-revh-quant-6aa2ba",
+      "title": "HP ProBook 450 G4 DA0X83MB6H0 RevH Quanta X83 Rev1A",
+      "description": "",
+      "added": "2026-12-23T15:31:27Z",
+      "updated": "2026-12-23T15:31:27Z",
+      "release_id": 494806452,
+      "tag": "m-hp-probook-450-g4-da0x83mb6h0-revh-quant-6aa2ba",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_450_G4_DA0X83MB6H0_RevH_Quanta_X83_Rev1A.pdf",
+        "original_name": "HP ProBook 450 G4 DA0X83MB6H0 RevH Quanta X83 Rev1A.pdf",
+        "size": 1658564,
+        "sha256": "0eadc0846307daadf0b96eb86aaa0293ce096970fd84ed9c56904046ed45aed4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g4-da0x83mb6h0-revh-quant-6aa2ba/HP_ProBook_450_G4_DA0X83MB6H0_RevH_Quanta_X83_Rev1A.pdf",
+        "asset_id": 928821948
+      }
+    },
     {
       "id": "hp-probook-450-g3-da0x63mb6h1-revh-quant-d7a72b",
       "title": "HP Probook 450 G3 DA0X63MB6H1 RevH Quanta X63 r1A",
