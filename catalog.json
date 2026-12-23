@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:42:50Z",
+  "updated": "2026-12-23T10:43:00Z",
   "models": [
+    {
+      "id": "dell-alienware-m18-r1-wistron-213259-1-b-16ed45",
+      "title": "Dell Alienware M18 R1 Wistron 213259-1 boardview",
+      "description": "",
+      "added": "2026-12-23T10:42:56Z",
+      "updated": "2026-12-23T10:42:56Z",
+      "release_id": 494417646,
+      "tag": "m-dell-alienware-m18-r1-wistron-213259-1-b-16ed45",
+      "board": {
+        "name": "Dell_Alienware_M18_R1_Wistron_213259-1_boardview.cad",
+        "original_name": "Dell Alienware M18 R1 Wistron 213259-1 boardview.CAD",
+        "size": 1167353,
+        "sha256": "cc9dd9a5423c082f2d96c69f4e27d76e9dd871d1b14b1be526292c4d834a0e68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m18-r1-wistron-213259-1-b-16ed45/Dell_Alienware_M18_R1_Wistron_213259-1_boardview.cad",
+        "asset_id": 927404056
+      },
+      "pdf": null
+    },
     {
       "id": "dell-alienware-m18-r1-wistron-213259-1-s-cf7e3b",
       "title": "Dell Alienware M18 R1 Wistron 213259-1 schematic",
