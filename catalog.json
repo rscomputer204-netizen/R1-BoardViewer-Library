@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:54Z",
+  "updated": "2026-12-23T08:05:03Z",
   "models": [
+    {
+      "id": "asus-f9s-8bee95",
+      "title": "ASUS_F9S",
+      "description": "",
+      "added": "2026-12-23T08:04:59Z",
+      "updated": "2026-12-23T08:04:59Z",
+      "release_id": 494220168,
+      "tag": "m-asus-f9s-8bee95",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F9S.pdf",
+        "original_name": "ASUS_F9S.pdf",
+        "size": 1916003,
+        "sha256": "13c9a23157348d0f6708759e9e741d7c3065b277627e85a2fc1aa54c05b595ab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f9s-8bee95/ASUS_F9S.pdf",
+        "asset_id": 926659955
+      }
+    },
     {
       "id": "asus-f9j-e81a68",
       "title": "ASUS_F9J",
