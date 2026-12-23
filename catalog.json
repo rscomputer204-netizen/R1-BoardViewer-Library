@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:00:36Z",
+  "updated": "2026-12-23T12:00:50Z",
   "models": [
+    {
+      "id": "la-l611p-5ae7b0",
+      "title": "la-l611p",
+      "description": "",
+      "added": "2026-12-23T12:00:45Z",
+      "updated": "2026-12-23T12:00:45Z",
+      "release_id": 494514373,
+      "tag": "m-la-l611p-5ae7b0",
+      "board": null,
+      "pdf": {
+        "name": "la-l611p.pdf",
+        "original_name": "la-l611p.pdf",
+        "size": 4290014,
+        "sha256": "9f0844bc0b756179cf4c41f778bd93deef9e2b7babfbc5d6ee77129e5d8b54ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l611p-5ae7b0/la-l611p.pdf",
+        "asset_id": 927778572
+      }
+    },
     {
       "id": "la-l564pr10-boardview-ddcef8",
       "title": "LA-L564PR10_BOARDVIEW",
