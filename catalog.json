@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:32:10Z",
+  "updated": "2026-12-23T10:32:19Z",
   "models": [
+    {
+      "id": "compal-hdl51-la-l947p-pdf-dc9754",
+      "title": "COMPAL HDL51 LA-L947P PDF",
+      "description": "",
+      "added": "2026-12-23T10:32:15Z",
+      "updated": "2026-12-23T10:32:15Z",
+      "release_id": 494403236,
+      "tag": "m-compal-hdl51-la-l947p-pdf-dc9754",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_HDL51_LA-L947P_PDF.pdf",
+        "original_name": "COMPAL HDL51 LA-L947P PDF .pdf",
+        "size": 4924681,
+        "sha256": "804b47d9f0f1a2f40f1bca64f3e2dd1ac5400f483dad5a9e2b583163a4a73b76",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-hdl51-la-l947p-pdf-dc9754/COMPAL_HDL51_LA-L947P_PDF.pdf",
+        "asset_id": 927349235
+      }
+    },
     {
       "id": "compal-gdl56-la-k453p-rev1-0-a00-amd-ryz-375352",
       "title": "Compal GDL56 LA-K453P REV1.0(A00) AMD Ryzen PDF",
