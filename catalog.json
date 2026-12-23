@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:53Z",
+  "updated": "2026-12-23T17:11:07Z",
   "models": [
+    {
+      "id": "alto-schematic-a515e-mb-sch-v2-68b7cc",
+      "title": "Alto Schematic A515E_MB_SCH_V2",
+      "description": "",
+      "added": "2026-12-23T17:11:02Z",
+      "updated": "2026-12-23T17:11:02Z",
+      "release_id": 494941893,
+      "tag": "m-alto-schematic-a515e-mb-sch-v2-68b7cc",
+      "board": null,
+      "pdf": {
+        "name": "Alto_Schematic_A515E_MB_SCH_V2.pdf",
+        "original_name": "Alto Schematic A515E_MB_SCH_V2.pdf",
+        "size": 1570000,
+        "sha256": "3fe5e5d881b30f5e1255e79485d3cdb79231369c69921158b51cd58c21a2b1e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-alto-schematic-a515e-mb-sch-v2-68b7cc/Alto_Schematic_A515E_MB_SCH_V2.pdf",
+        "asset_id": 929333004
+      }
+    },
     {
       "id": "alto-pcba-layout-a515e-mb-location-v2-02-48a9f2",
       "title": "Alto PCBA layout A515E_MB_LOCATION_v2.02_130913",
