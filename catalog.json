@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:39:22Z",
+  "updated": "2026-12-23T17:39:36Z",
   "models": [
+    {
+      "id": "e530-schematics-rev09b-050310-b32a96",
+      "title": "E530_Schematics_Rev09B_050310",
+      "description": "",
+      "added": "2026-12-23T17:39:32Z",
+      "updated": "2026-12-23T17:39:32Z",
+      "release_id": 494979074,
+      "tag": "m-e530-schematics-rev09b-050310-b32a96",
+      "board": null,
+      "pdf": {
+        "name": "E530_Schematics_Rev09B_050310.pdf",
+        "original_name": "E530_Schematics_Rev09B_050310.pdf",
+        "size": 327847,
+        "sha256": "e48a4aa80862b64df8db8d1df8c63150c51d2cb11489c91760cdb926f52c0a0c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e530-schematics-rev09b-050310-b32a96/E530_Schematics_Rev09B_050310.pdf",
+        "asset_id": 929473863
+      }
+    },
     {
       "id": "e500-schematics-3dd14f",
       "title": "E500_Schematics",
