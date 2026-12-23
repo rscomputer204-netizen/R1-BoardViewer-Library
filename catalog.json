@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:42:56Z",
+  "updated": "2026-12-23T15:43:10Z",
   "models": [
+    {
+      "id": "hp-touchsmart-310-quanta-zn2-5b37bc",
+      "title": "HP TOUCHSMART 310 QUANTA ZN2",
+      "description": "",
+      "added": "2026-12-23T15:43:02Z",
+      "updated": "2026-12-23T15:43:02Z",
+      "release_id": 494822806,
+      "tag": "m-hp-touchsmart-310-quanta-zn2-5b37bc",
+      "board": null,
+      "pdf": {
+        "name": "HP_TOUCHSMART_310_QUANTA_ZN2.pdf",
+        "original_name": "HP TOUCHSMART 310 QUANTA ZN2.pdf",
+        "size": 1334678,
+        "sha256": "75533db08189797eab45a83090eeb410bb61baf50e606e58a131190086101633",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-touchsmart-310-quanta-zn2-5b37bc/HP_TOUCHSMART_310_QUANTA_ZN2.pdf",
+        "asset_id": 928880279
+      }
+    },
     {
       "id": "hp-tablet-7-g2-1311nf-hp-7-g2-tablet-use-f79f45",
       "title": "HP Tablet 7 G2 1311nf - HP 7 G2 Tablet User Guide",
