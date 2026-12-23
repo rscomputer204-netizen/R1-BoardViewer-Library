@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:08:27Z",
+  "updated": "2026-12-23T15:08:38Z",
   "models": [
+    {
+      "id": "hp-g62-g72-compaq-presario-cq42-cq45-cq6-c67901",
+      "title": "HP G62 G72 Compaq Presario CQ42 CQ45 CQ62 wimbledon AX3_5 Rev 1A schematics",
+      "description": "",
+      "added": "2026-12-23T15:08:34Z",
+      "updated": "2026-12-23T15:08:34Z",
+      "release_id": 494773462,
+      "tag": "m-hp-g62-g72-compaq-presario-cq42-cq45-cq6-c67901",
+      "board": null,
+      "pdf": {
+        "name": "HP_G62_G72_Compaq_Presario_CQ42_CQ45_CQ62_wimbledon_AX3_5_Rev_1A_schematics.pdf",
+        "original_name": "HP G62 G72 Compaq Presario CQ42 CQ45 CQ62 wimbledon AX3_5 Rev 1A schematics.pdf",
+        "size": 777983,
+        "sha256": "0c0a8110eb2aa28626160b77d8bfd9d0894f2e7b2cc19ec3acd58dfcd206a991",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g62-g72-compaq-presario-cq42-cq45-cq6-c67901/HP_G62_G72_Compaq_Presario_CQ42_CQ45_CQ62_wimbledon_AX3_5_Rev_1A_schematics.pdf",
+        "asset_id": 928703815
+      }
+    },
     {
       "id": "hp-g62-compaq-cq62-star-hpc-s-db-a-x4-re-44d57a",
       "title": "HP G62 Compaq CQ62 STAR_hpc_s_db_a_x4 Rev 0.2 Schematics",
