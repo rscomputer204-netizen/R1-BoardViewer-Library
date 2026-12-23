@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:59:04Z",
+  "updated": "2026-12-23T10:59:13Z",
   "models": [
+    {
+      "id": "dell-inspiron-5100-compal-la-1452-rev-1c-09c4ca",
+      "title": "Dell Inspiron 5100 Compal LA-1452 Rev 1C Schematics",
+      "description": "",
+      "added": "2026-12-23T10:59:10Z",
+      "updated": "2026-12-23T10:59:10Z",
+      "release_id": 494438079,
+      "tag": "m-dell-inspiron-5100-compal-la-1452-rev-1c-09c4ca",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_5100_Compal_LA-1452_Rev_1C_Schematics.pdf",
+        "original_name": "Dell Inspiron 5100 Compal LA-1452 Rev 1C Schematics.pdf",
+        "size": 696323,
+        "sha256": "4fc3a745dfeaf2c2505fb6185158d4c8849b4a7c57b111bc62e6e249f3de3f39",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-5100-compal-la-1452-rev-1c-09c4ca/Dell_Inspiron_5100_Compal_LA-1452_Rev_1C_Schematics.pdf",
+        "asset_id": 927483443
+      }
+    },
     {
       "id": "dell-inspiron-3650-3250-wistron-tahoe-mt-aec4de",
       "title": "Dell Inspiron 3650_3250 Wistron Tahoe_MT 14088-1 Rev -1",
