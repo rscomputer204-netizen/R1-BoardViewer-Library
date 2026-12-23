@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:45:07Z",
+  "updated": "2026-12-23T07:45:15Z",
   "models": [
+    {
+      "id": "asus-sp4bgl-mx-rev-1-00-78e6ed",
+      "title": "ASUS SP4BGL-MX REV 1.00",
+      "description": "",
+      "added": "2026-12-23T07:45:11Z",
+      "updated": "2026-12-23T07:45:11Z",
+      "release_id": 494199712,
+      "tag": "m-asus-sp4bgl-mx-rev-1-00-78e6ed",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_SP4BGL-MX_REV_1.00.pdf",
+        "original_name": "ASUS SP4BGL-MX REV 1.00 .pdf",
+        "size": 407118,
+        "sha256": "721ddee8d130b2dcc7b1aebf729d6b96378f4d5beca08348f79cdd9b85b4e386",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-sp4bgl-mx-rev-1-00-78e6ed/ASUS_SP4BGL-MX_REV_1.00.pdf",
+        "asset_id": 926577676
+      }
+    },
     {
       "id": "asus-s-e37e-rev2-0-schematic-diagram-8dea32",
       "title": "ASUS S-E37E Rev2.0 Schematic Diagram",
