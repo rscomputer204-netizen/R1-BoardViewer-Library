@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:12:52Z",
+  "updated": "2026-12-23T17:13:04Z",
   "models": [
+    {
+      "id": "apc-back-ups-250-600-smart-ups-450-1500-64b88c",
+      "title": "APC BACK-UPS 250-600 SMART-UPS 450-1500",
+      "description": "",
+      "added": "2026-12-23T17:12:58Z",
+      "updated": "2026-12-23T17:12:58Z",
+      "release_id": 494944298,
+      "tag": "m-apc-back-ups-250-600-smart-ups-450-1500-64b88c",
+      "board": null,
+      "pdf": {
+        "name": "APC_BACK-UPS_250-600_SMART-UPS_450-1500.pdf",
+        "original_name": "APC BACK-UPS 250-600 SMART-UPS 450-1500.pdf",
+        "size": 1553994,
+        "sha256": "224014ddf21c4ad414a3f6d4cf3c848644f4945b0f6335e0c24ef88bc97ba777",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-back-ups-250-600-smart-ups-450-1500-64b88c/APC_BACK-UPS_250-600_SMART-UPS_450-1500.pdf",
+        "asset_id": 929342954
+      }
+    },
     {
       "id": "apc-ap2200-ap2200xl-ap2300-44552f",
       "title": "APC AP2200 AP2200XL AP2300",
