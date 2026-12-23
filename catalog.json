@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:47Z",
+  "updated": "2026-12-23T12:04:58Z",
   "models": [
+    {
+      "id": "schematic-dell-15-3537-la-9981p-f3fed1",
+      "title": "schematic dell 15-3537 LA-9981P",
+      "description": "",
+      "added": "2026-12-23T12:04:53Z",
+      "updated": "2026-12-23T12:04:53Z",
+      "release_id": 494519458,
+      "tag": "m-schematic-dell-15-3537-la-9981p-f3fed1",
+      "board": null,
+      "pdf": {
+        "name": "schematic_dell_15-3537_LA-9981P.pdf",
+        "original_name": "schematic dell 15-3537 LA-9981P.pdf",
+        "size": 2323432,
+        "sha256": "26da201293fb080d7bf7020a6b6bd6827ee8c1b67910e2c3425574dd7b4cf309",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-schematic-dell-15-3537-la-9981p-f3fed1/schematic_dell_15-3537_LA-9981P.pdf",
+        "asset_id": 927797263
+      }
+    },
     {
       "id": "rogue-one-13-8l-17925-1-e2d3c4",
       "title": "ROGUE ONE 13 8L 17925-1",
