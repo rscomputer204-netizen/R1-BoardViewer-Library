@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:01:49Z",
+  "updated": "2026-12-23T17:02:02Z",
   "models": [
+    {
+      "id": "502784445-y9-2018-hl1flam-schematic-diag-bc25a9",
+      "title": "502784445-Y9-2018-HL1FLAM-Schematic-Diagram",
+      "description": "",
+      "added": "2026-12-23T17:01:57Z",
+      "updated": "2026-12-23T17:01:57Z",
+      "release_id": 494929930,
+      "tag": "m-502784445-y9-2018-hl1flam-schematic-diag-bc25a9",
+      "board": null,
+      "pdf": {
+        "name": "502784445-Y9-2018-HL1FLAM-Schematic-Diagram.pdf",
+        "original_name": "502784445-Y9-2018-HL1FLAM-Schematic-Diagram.pdf",
+        "size": 1996393,
+        "sha256": "a91fc45d691af54d39f7edb8a1fed49b7e13e6424c635e2cc953550d6864c806",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-502784445-y9-2018-hl1flam-schematic-diag-bc25a9/502784445-Y9-2018-HL1FLAM-Schematic-Diagram.pdf",
+        "asset_id": 929285096
+      }
+    },
     {
       "id": "472670388-y9-prime-2019-schematic-diagra-0fa8d1",
       "title": "472670388-Y9-Prime-2019-Schematic-Diagram",
