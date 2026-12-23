@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:56:52Z",
+  "updated": "2026-12-23T14:57:06Z",
   "models": [
+    {
+      "id": "hp-dv1000-wistron-leopard3-schematics-314f32",
+      "title": "HP DV1000 Wistron Leopard3 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:57:00Z",
+      "updated": "2026-12-23T14:57:00Z",
+      "release_id": 494756559,
+      "tag": "m-hp-dv1000-wistron-leopard3-schematics-314f32",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV1000_Wistron_Leopard3_Schematics.pdf",
+        "original_name": "HP DV1000 Wistron Leopard3 Schematics.pdf",
+        "size": 915329,
+        "sha256": "5def640beb4db5d60f850621bcd8709103c198ad9039f035d9798258d5c06a3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv1000-wistron-leopard3-schematics-314f32/HP_DV1000_Wistron_Leopard3_Schematics.pdf",
+        "asset_id": 928642901
+      }
+    },
     {
       "id": "hp-dv7t-intel-compal-la-4082p-vader-disc-57553d",
       "title": "HP DV7t Intel COMPAL LA-4082P Vader discrete Rev 0.4 schematics",
