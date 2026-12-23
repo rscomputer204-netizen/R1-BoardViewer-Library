@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:38:16Z",
+  "updated": "2026-12-23T12:38:27Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-s7210-quanta-fj-520997",
+      "title": "Fujitsu Siemens LifeBook S7210 Quanta FJ1 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:38:23Z",
+      "updated": "2026-12-23T12:38:23Z",
+      "release_id": 494562446,
+      "tag": "m-fujitsu-siemens-lifebook-s7210-quanta-fj-520997",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_LifeBook_S7210_Quanta_FJ1_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu Siemens LifeBook S7210 Quanta FJ1 Rev1A Schematic.pdf",
+        "size": 858783,
+        "sha256": "ac8a03e053cf57b5fe54aafb62c67d9fc0942f107549ee69b7b46d66bb94fa93",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-s7210-quanta-fj-520997/Fujitsu_Siemens_LifeBook_S7210_Quanta_FJ1_Rev1A_Schematic.pdf",
+        "asset_id": 927957123
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-s710-quanta-fj6-a1bcf9",
       "title": "Fujitsu Siemens Lifebook S710 Quanta FJ6 schematic",
