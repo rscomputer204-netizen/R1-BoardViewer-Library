@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:10Z",
+  "updated": "2026-12-23T07:26:19Z",
   "models": [
+    {
+      "id": "asus-fx505gm-rev-2-0-boardview-bdv-fz-321c71",
+      "title": "ASUS FX505GM REV 2.0 Boardview(BDV)(FZ)",
+      "description": "",
+      "added": "2026-12-23T07:26:14Z",
+      "updated": "2026-12-23T07:26:14Z",
+      "release_id": 494180292,
+      "tag": "m-asus-fx505gm-rev-2-0-boardview-bdv-fz-321c71",
+      "board": {
+        "name": "ASUS_FX505GM_REV_2.0_Boardview_BDV_FZ.fz",
+        "original_name": "ASUS FX505GM REV 2.0 Boardview(BDV)(FZ).fz",
+        "size": 165461,
+        "sha256": "55d3c2582f5e2f8ee42569dddccbcf8e4a08104b6db94a0ef89497ea88f772b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-fx505gm-rev-2-0-boardview-bdv-fz-321c71/ASUS_FX505GM_REV_2.0_Boardview_BDV_FZ.fz",
+        "asset_id": 926493207
+      },
+      "pdf": null
+    },
     {
       "id": "asus-f83vf-mb-r11-872466",
       "title": "ASUS f83vf_mb_r11",
