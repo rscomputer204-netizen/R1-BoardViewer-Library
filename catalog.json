@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:56:47Z",
+  "updated": "2026-12-23T17:56:59Z",
   "models": [
+    {
+      "id": "f480l-service-schematics-rev0-1-efrcom-1ee867",
+      "title": "F480L Service Schematics rev0.1_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:56:55Z",
+      "updated": "2026-12-23T17:56:55Z",
+      "release_id": 495000723,
+      "tag": "m-f480l-service-schematics-rev0-1-efrcom-1ee867",
+      "board": null,
+      "pdf": {
+        "name": "F480L_Service_Schematics_rev0.1_efrcom.pdf",
+        "original_name": "F480L Service Schematics rev0.1_efrcom.pdf",
+        "size": 752052,
+        "sha256": "2d64ca7e109ec7e07b3d48b4210ac849f3879f19e5c0264843a836a880371668",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f480l-service-schematics-rev0-1-efrcom-1ee867/F480L_Service_Schematics_rev0.1_efrcom.pdf",
+        "asset_id": 929559726
+      }
+    },
     {
       "id": "f480i-service-manual-8e1af0",
       "title": "F480i Service Manual",
