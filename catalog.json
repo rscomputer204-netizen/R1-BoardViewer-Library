@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:04:44Z",
+  "updated": "2026-12-23T07:04:53Z",
   "models": [
+    {
+      "id": "904hd-unlocked-939d2a",
+      "title": "904hd-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:04:48Z",
+      "updated": "2026-12-23T07:04:48Z",
+      "release_id": 494154891,
+      "tag": "m-904hd-unlocked-939d2a",
+      "board": null,
+      "pdf": {
+        "name": "904hd-unlocked.pdf",
+        "original_name": "904hd-unlocked.pdf",
+        "size": 742419,
+        "sha256": "b36d396d6e2beb2e8f5f5200d96e75db6d165648e9ff6ecd74d98cdcade058e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-904hd-unlocked-939d2a/904hd-unlocked.pdf",
+        "asset_id": 926401028
+      }
+    },
     {
       "id": "900sd-mb-unlocked-635c0c",
       "title": "900sd_mb-unlocked",
