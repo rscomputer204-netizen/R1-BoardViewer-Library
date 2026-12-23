@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:07:05Z",
+  "updated": "2026-12-23T15:07:15Z",
   "models": [
+    {
+      "id": "hp-g6-quanta-r33h-dar33hmb6ao-rev-1a-sch-5aab33",
+      "title": "HP G6 Quanta R33H DAR33HMB6AO Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:07:11Z",
+      "updated": "2026-12-23T15:07:11Z",
+      "release_id": 494771542,
+      "tag": "m-hp-g6-quanta-r33h-dar33hmb6ao-rev-1a-sch-5aab33",
+      "board": null,
+      "pdf": {
+        "name": "HP_G6_Quanta_R33H_DAR33HMB6AO_Rev_1A_Schematics.pdf",
+        "original_name": "HP G6 Quanta R33H DAR33HMB6AO Rev 1A Schematics.pdf",
+        "size": 1022792,
+        "sha256": "cfba311338e1b31710eaf649eb1f3604fceec540c6b0dcf84ab7ab3cfe23a411",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g6-quanta-r33h-dar33hmb6ao-rev-1a-sch-5aab33/HP_G6_Quanta_R33H_DAR33HMB6AO_Rev_1A_Schematics.pdf",
+        "asset_id": 928696759
+      }
+    },
     {
       "id": "hp-g6-inventec-rky15dn-6050a2412601-mb-a-0393bf",
       "title": "HP G6 Inventec RKY15DN 6050A2412601-MB-A02",
