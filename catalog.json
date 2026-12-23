@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:23:47Z",
+  "updated": "2026-12-23T13:23:59Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8gem800-r1-0-651056",
+      "title": "GIGABYTE GA-8GEM800 R1.0",
+      "description": "",
+      "added": "2026-12-23T13:23:54Z",
+      "updated": "2026-12-23T13:23:54Z",
+      "release_id": 494624780,
+      "tag": "m-gigabyte-ga-8gem800-r1-0-651056",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8GEM800_R1.0.pdf",
+        "original_name": "GIGABYTE GA-8GEM800 R1.0 .pdf",
+        "size": 536030,
+        "sha256": "5522d3d38345286cfd97c670d76977633bec682dce9728e1e267d176db848ea6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8gem800-r1-0-651056/GIGABYTE_GA-8GEM800_R1.0.pdf",
+        "asset_id": 928173805
+      }
+    },
     {
       "id": "gigabyte-ga-8gem800-rev-1-0-0303f4",
       "title": "GIGABYTE GA-8GEM800 - REV 1.0",
