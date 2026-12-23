@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:32:19Z",
+  "updated": "2026-12-23T10:32:30Z",
   "models": [
+    {
+      "id": "compal-la-7811p-qla01-lenovo-b520e-aio-af7143",
+      "title": "COMPAL LA-7811P QLA01 (LENOVO B520E AIO)",
+      "description": "",
+      "added": "2026-12-23T10:32:25Z",
+      "updated": "2026-12-23T10:32:25Z",
+      "release_id": 494403425,
+      "tag": "m-compal-la-7811p-qla01-lenovo-b520e-aio-af7143",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7811P_QLA01_LENOVO_B520E_AIO.pdf",
+        "original_name": "COMPAL LA-7811P QLA01 (LENOVO B520E AIO).pdf",
+        "size": 996143,
+        "sha256": "6689e883d121e4f03c69ab3b8a376e8ecbc24acfd5c1167a85f8c537bd099d28",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7811p-qla01-lenovo-b520e-aio-af7143/COMPAL_LA-7811P_QLA01_LENOVO_B520E_AIO.pdf",
+        "asset_id": 927350333
+      }
+    },
     {
       "id": "compal-hdl51-la-l947p-pdf-dc9754",
       "title": "COMPAL HDL51 LA-L947P PDF",
