@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:40:38Z",
+  "updated": "2026-12-23T12:40:49Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-si2636-fic-mr030-r-2c58d7",
+      "title": "Fujitsu-Siemens Amilo Si2636 Fic MR030 Rev0.6 schematic",
+      "description": "",
+      "added": "2026-12-23T12:40:46Z",
+      "updated": "2026-12-23T12:40:46Z",
+      "release_id": 494565992,
+      "tag": "m-fujitsu-siemens-amilo-si2636-fic-mr030-r-2c58d7",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu-Siemens_Amilo_Si2636_Fic_MR030_Rev0.6_schematic.pdf",
+        "original_name": "Fujitsu-Siemens Amilo Si2636 Fic MR030 Rev0.6 schematic.pdf",
+        "size": 877940,
+        "sha256": "a39f06f107446c1914b2350698fb62bce7a3ab0a909e34438498daea64e4ae1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-si2636-fic-mr030-r-2c58d7/Fujitsu-Siemens_Amilo_Si2636_Fic_MR030_Rev0.6_schematic.pdf",
+        "asset_id": 927968029
+      }
+    },
     {
       "id": "fujitsu-siemens-xi1526-uniwill-p72ia0-re-31255f",
       "title": "Fujitsu Siemens Xi1526 Uniwill P72IA0 RevA Schematic",
