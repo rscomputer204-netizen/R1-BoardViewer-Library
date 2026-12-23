@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:43:10Z",
+  "updated": "2026-12-23T15:43:22Z",
   "models": [
+    {
+      "id": "hp-touchsmart-610-quanta-zn8-rev-a-schem-8f2468",
+      "title": "HP TouchSmart 610 QUANTA ZN8 Rev A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:43:18Z",
+      "updated": "2026-12-23T15:43:18Z",
+      "release_id": 494823170,
+      "tag": "m-hp-touchsmart-610-quanta-zn8-rev-a-schem-8f2468",
+      "board": null,
+      "pdf": {
+        "name": "HP_TouchSmart_610_QUANTA_ZN8_Rev_A_Schematics.pdf",
+        "original_name": "HP TouchSmart 610 QUANTA ZN8 Rev A Schematics.pdf",
+        "size": 1170861,
+        "sha256": "3bebfd3cc0ea673433dc81772cdceaa208695591a880cc1600d0cea56e3fefef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-touchsmart-610-quanta-zn8-rev-a-schem-8f2468/HP_TouchSmart_610_QUANTA_ZN8_Rev_A_Schematics.pdf",
+        "asset_id": 928881499
+      }
+    },
     {
       "id": "hp-touchsmart-310-quanta-zn2-5b37bc",
       "title": "HP TOUCHSMART 310 QUANTA ZN2",
