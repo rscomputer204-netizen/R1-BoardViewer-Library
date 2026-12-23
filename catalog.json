@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:58:45Z",
+  "updated": "2026-12-23T16:58:56Z",
   "models": [
+    {
+      "id": "907-2b0ae7",
+      "title": "907主板原理图",
+      "description": "",
+      "added": "2026-12-23T16:58:52Z",
+      "updated": "2026-12-23T16:58:52Z",
+      "release_id": 494925871,
+      "tag": "m-907-2b0ae7",
+      "board": null,
+      "pdf": {
+        "name": "907.pdf",
+        "original_name": "907主板原理图.pdf",
+        "size": 1042172,
+        "sha256": "f951a4f52e8d97f227ea8b922402b8b9659090915e3ede355783b7165403d872",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-907-2b0ae7/907.pdf",
+        "asset_id": 929268538
+      }
+    },
     {
       "id": "907-adf593",
       "title": "907主板元件位号图",
