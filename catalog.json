@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:33:22Z",
+  "updated": "2026-12-23T15:33:36Z",
   "models": [
+    {
+      "id": "hp-probook-4320s-4321s-quanta-sx6-discre-9c3e71",
+      "title": "HP ProBook 4320s 4321s Quanta SX6 Discrete Rev 2B Schematics",
+      "description": "",
+      "added": "2026-12-23T15:33:31Z",
+      "updated": "2026-12-23T15:33:31Z",
+      "release_id": 494809400,
+      "tag": "m-hp-probook-4320s-4321s-quanta-sx6-discre-9c3e71",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4320s_4321s_Quanta_SX6_Discrete_Rev_2B_Schematics.pdf",
+        "original_name": "HP ProBook 4320s 4321s Quanta SX6 Discrete Rev 2B Schematics.pdf",
+        "size": 1403102,
+        "sha256": "345ad23452b323a1f567a9bea1a6b4d97bf51cf33ca27f8225bfcb65dc67124f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4320s-4321s-quanta-sx6-discre-9c3e71/HP_ProBook_4320s_4321s_Quanta_SX6_Discrete_Rev_2B_Schematics.pdf",
+        "asset_id": 928832273
+      }
+    },
     {
       "id": "hp-probook-4311s-inventec-6050a2259301-r-2b1940",
       "title": "HP ProBook 4311s INVENTEC 6050A2259301 Rev A01 Schematics",
