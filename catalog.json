@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:08:18Z",
+  "updated": "2026-12-23T17:08:30Z",
   "models": [
+    {
+      "id": "agent-metro-pcs-8d1c32",
+      "title": "Agent_metro_PCS",
+      "description": "",
+      "added": "2026-12-23T17:08:26Z",
+      "updated": "2026-12-23T17:08:26Z",
+      "release_id": 494938555,
+      "tag": "m-agent-metro-pcs-8d1c32",
+      "board": null,
+      "pdf": {
+        "name": "Agent_metro_PCS.pdf",
+        "original_name": "Agent_metro_PCS.pdf",
+        "size": 792495,
+        "sha256": "09991d537bf1bdf12c4e5467657fc8876cdd8999c5d58bf38fad5f3121aeeabc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-agent-metro-pcs-8d1c32/Agent_metro_PCS.pdf",
+        "asset_id": 929319678
+      }
+    },
     {
       "id": "adamant-verizon-688cfe",
       "title": "Adamant_verizon",
