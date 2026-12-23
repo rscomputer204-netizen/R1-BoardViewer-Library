@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:04:36Z",
+  "updated": "2026-12-23T07:04:44Z",
   "models": [
+    {
+      "id": "900sd-mb-unlocked-635c0c",
+      "title": "900sd_mb-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:04:40Z",
+      "updated": "2026-12-23T07:04:40Z",
+      "release_id": 494154756,
+      "tag": "m-900sd-mb-unlocked-635c0c",
+      "board": null,
+      "pdf": {
+        "name": "900sd_mb-unlocked.pdf",
+        "original_name": "900sd_mb-unlocked.pdf",
+        "size": 721361,
+        "sha256": "6fec27cd394e68e3f4aa92d7da1523e53f71d885d9ebcf553b4c6414771507d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-900sd-mb-unlocked-635c0c/900sd_mb-unlocked.pdf",
+        "asset_id": 926400371
+      }
+    },
     {
       "id": "900hd-unlocked-de2bc7",
       "title": "900hd-unlocked",
