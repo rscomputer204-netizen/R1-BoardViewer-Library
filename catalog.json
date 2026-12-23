@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:01:37Z",
+  "updated": "2026-12-23T17:01:49Z",
   "models": [
+    {
+      "id": "472670388-y9-prime-2019-schematic-diagra-0fa8d1",
+      "title": "472670388-Y9-Prime-2019-Schematic-Diagram",
+      "description": "",
+      "added": "2026-12-23T17:01:45Z",
+      "updated": "2026-12-23T17:01:45Z",
+      "release_id": 494929640,
+      "tag": "m-472670388-y9-prime-2019-schematic-diagra-0fa8d1",
+      "board": null,
+      "pdf": {
+        "name": "472670388-Y9-Prime-2019-Schematic-Diagram.pdf",
+        "original_name": "472670388-Y9-Prime-2019-Schematic-Diagram.pdf",
+        "size": 5175213,
+        "sha256": "c097d78dcc194eb79e5023f06cb6d238fa50608fe0208d96750b905f26c0db14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-472670388-y9-prime-2019-schematic-diagra-0fa8d1/472670388-Y9-Prime-2019-Schematic-Diagram.pdf",
+        "asset_id": 929283860
+      }
+    },
     {
       "id": "203021-1-24abde",
       "title": "203021-1",
