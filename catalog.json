@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:21:52Z",
+  "updated": "2026-12-23T17:22:11Z",
   "models": [
+    {
+      "id": "b7300c-service-manual-ccbf2c",
+      "title": "B7300C_Service_Manual",
+      "description": "",
+      "added": "2026-12-23T17:21:59Z",
+      "updated": "2026-12-23T17:21:59Z",
+      "release_id": 494956393,
+      "tag": "m-b7300c-service-manual-ccbf2c",
+      "board": null,
+      "pdf": {
+        "name": "B7300C_Service_Manual.pdf",
+        "original_name": "B7300C_Service_Manual.PDF",
+        "size": 14436012,
+        "sha256": "23149ce37979c0dd0fd37e531ec8b63451d6d783700ce398edfc5556c99f748a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b7300c-service-manual-ccbf2c/B7300C_Service_Manual.pdf",
+        "asset_id": 929389101
+      }
+    },
     {
       "id": "b5712c-service-manual-f6acfd",
       "title": "B5712C Service Manual",
