@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:26:51Z",
+  "updated": "2026-12-23T14:27:00Z",
   "models": [
+    {
+      "id": "epk50-la-g07dp-rev-1-0-f84334",
+      "title": "EPK50 LA-G07DP (REV 1.0)",
+      "description": "",
+      "added": "2026-12-23T14:26:56Z",
+      "updated": "2026-12-23T14:26:56Z",
+      "release_id": 494712827,
+      "tag": "m-epk50-la-g07dp-rev-1-0-f84334",
+      "board": null,
+      "pdf": {
+        "name": "EPK50_LA-G07DP_REV_1.0.pdf",
+        "original_name": "EPK50 LA-G07DP (REV 1.0).pdf",
+        "size": 7734435,
+        "sha256": "2d1770a01c17ada67119c3da8298bb9bd61ab7b8988093abb2ab75ae07b8c232",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-epk50-la-g07dp-rev-1-0-f84334/EPK50_LA-G07DP_REV_1.0.pdf",
+        "asset_id": 928492835
+      }
+    },
     {
       "id": "epk50-la-g07dp-rev-1-0-bdv-cad-33f891",
       "title": "EPK50 LA-G07DP (REV 1.0) (BDV)(.CAD)",
