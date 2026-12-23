@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:21:25Z",
+  "updated": "2026-12-23T14:21:39Z",
   "models": [
+    {
+      "id": "compal-la-e903p-r1-a-4e384d",
+      "title": "COMPAL LA-E903P R1.A",
+      "description": "",
+      "added": "2026-12-23T14:21:34Z",
+      "updated": "2026-12-23T14:21:34Z",
+      "release_id": 494705255,
+      "tag": "m-compal-la-e903p-r1-a-4e384d",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-E903P_R1.A.pdf",
+        "original_name": "COMPAL LA-E903P R1.A.pdf",
+        "size": 3257484,
+        "sha256": "c6f0aef8522dee087cb265505bb3645371a40c14ab8d9a5f2d0823aba986b36e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-e903p-r1-a-4e384d/COMPAL_LA-E903P_R1.A.pdf",
+        "asset_id": 928466090
+      }
+    },
     {
       "id": "compal-la-e061p-la-e061p-1-0-la-d671p-5ff8de",
       "title": "COMPAL LA-E061P LA-E061P 1.0-LA-D671P",
