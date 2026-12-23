@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:56:46Z",
+  "updated": "2026-12-23T11:56:57Z",
   "models": [
+    {
+      "id": "la-f121p-boardview-702bc4",
+      "title": "LA-F121P Boardview",
+      "description": "",
+      "added": "2026-12-23T11:56:52Z",
+      "updated": "2026-12-23T11:56:52Z",
+      "release_id": 494509597,
+      "tag": "m-la-f121p-boardview-702bc4",
+      "board": {
+        "name": "LA-F121P_Boardview.cad",
+        "original_name": "LA-F121P Boardview.cad",
+        "size": 2294928,
+        "sha256": "3b626e92a320b62f95a3127b969aeecc233d36925adc1d54bb3d9a2472b1643b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f121p-boardview-702bc4/LA-F121P_Boardview.cad",
+        "asset_id": 927760552
+      },
+      "pdf": null
+    },
     {
       "id": "la-e441p-latitude-7285-boardview-pdf-a6339e",
       "title": "LA-E441P_Latitude 7285 Boardview PDF",
