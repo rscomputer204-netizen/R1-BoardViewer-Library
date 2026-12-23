@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:45:47Z",
+  "updated": "2026-12-23T11:45:56Z",
   "models": [
+    {
+      "id": "dell-vostro-a860-quanta-vm9m-uma-rev-f3b-a0e9e4",
+      "title": "Dell Vostro A860 Quanta VM9M UMA Rev F3B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:45:53Z",
+      "updated": "2026-12-23T11:45:53Z",
+      "release_id": 494495779,
+      "tag": "m-dell-vostro-a860-quanta-vm9m-uma-rev-f3b-a0e9e4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_A860_Quanta_VM9M_UMA_Rev_F3B_Schematics.pdf",
+        "original_name": "Dell Vostro A860 Quanta VM9M UMA Rev F3B Schematics.pdf",
+        "size": 885753,
+        "sha256": "7bcece6e0aff6ef1e881a805e97f6a7516507933623975b2bca42d575424d0db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-a860-quanta-vm9m-uma-rev-f3b-a0e9e4/Dell_Vostro_A860_Quanta_VM9M_UMA_Rev_F3B_Schematics.pdf",
+        "asset_id": 927705714
+      }
+    },
     {
       "id": "dell-vostro-a840-a860-a1088-quanta-vm9-v-b821c4",
       "title": "Dell Vostro A840 A860 A1088 QUANTA VM9 VM8 UMA REV 1A Schematics",
