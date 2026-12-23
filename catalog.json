@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:21:25Z",
+  "updated": "2026-12-23T16:21:36Z",
   "models": [
+    {
+      "id": "quanta-zl8-rev-1a-860bd9",
+      "title": "QUANTA ZL8 - REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:21:32Z",
+      "updated": "2026-12-23T16:21:32Z",
+      "release_id": 494876074,
+      "tag": "m-quanta-zl8-rev-1a-860bd9",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZL8_-_REV_1A.pdf",
+        "original_name": "QUANTA ZL8 - REV 1A.pdf",
+        "size": 942548,
+        "sha256": "537fba0d0664a930be00d74859c18167a852b0c1ae7df23f5aa2593b8b6429c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zl8-rev-1a-860bd9/QUANTA_ZL8_-_REV_1A.pdf",
+        "asset_id": 929078389
+      }
+    },
     {
       "id": "quanta-zhy-rev-3a-dd9d40",
       "title": "QUANTA ZHY REV 3A",
