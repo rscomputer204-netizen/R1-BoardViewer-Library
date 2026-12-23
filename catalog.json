@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:18Z",
+  "updated": "2026-12-23T07:09:26Z",
   "models": [
+    {
+      "id": "aspire-5542-5542g-2b37c5",
+      "title": "Aspire 5542 - 5542G",
+      "description": "",
+      "added": "2026-12-23T07:09:22Z",
+      "updated": "2026-12-23T07:09:22Z",
+      "release_id": 494159136,
+      "tag": "m-aspire-5542-5542g-2b37c5",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5542_-_5542G.pdf",
+        "original_name": "Aspire 5542 - 5542G.pdf",
+        "size": 1039010,
+        "sha256": "842a9a9179f52099a65832691cff4e97e1daefdc3e464e537db991f6dffe306f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5542-5542g-2b37c5/Aspire_5542_-_5542G.pdf",
+        "asset_id": 926420483
+      }
+    },
     {
       "id": "aspire-5034wxmi-eabcfb",
       "title": "Aspire 5034WXMi",
