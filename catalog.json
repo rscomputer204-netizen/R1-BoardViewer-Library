@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:31:35Z",
+  "updated": "2026-12-23T12:31:46Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-a532-dafh6cmb6d0-hm70-q-ca101f",
+      "title": "Fujitsu LifeBook A532 DAFH6CMB6D0 hm70 Quanta FH6C rB",
+      "description": "",
+      "added": "2026-12-23T12:31:42Z",
+      "updated": "2026-12-23T12:31:42Z",
+      "release_id": 494553710,
+      "tag": "m-fujitsu-lifebook-a532-dafh6cmb6d0-hm70-q-ca101f",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_A532_DAFH6CMB6D0_hm70_Quanta_FH6C_rB.pdf",
+        "original_name": "Fujitsu LifeBook A532 DAFH6CMB6D0 hm70 Quanta FH6C rB.pdf",
+        "size": 978482,
+        "sha256": "3a073dc0b184265c024e71f44a66ad0d12abc0d50936ec6b7c75d2f3c388273b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-a532-dafh6cmb6d0-hm70-q-ca101f/Fujitsu_LifeBook_A532_DAFH6CMB6D0_hm70_Quanta_FH6C_rB.pdf",
+        "asset_id": 927922996
+      }
+    },
     {
       "id": "fujitsu-esprimo-mobile-u9200-inventec-s1-287987",
       "title": "Fujitsu Esprimo Mobile U9200 Inventec S11D Santa Rosa Rev0.3 schematic",
