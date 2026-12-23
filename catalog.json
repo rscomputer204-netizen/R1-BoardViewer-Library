@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:11Z",
+  "updated": "2026-12-23T14:52:23Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq36-compal-la-4743p-aefab5",
+      "title": "HP Compaq Presario CQ36 Compal LA-4743P DIS UMA Schematic",
+      "description": "",
+      "added": "2026-12-23T14:52:18Z",
+      "updated": "2026-12-23T14:52:18Z",
+      "release_id": 494749910,
+      "tag": "m-hp-compaq-presario-cq36-compal-la-4743p-aefab5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ36_Compal_LA-4743P_DIS_UMA_Schematic.pdf",
+        "original_name": "HP Compaq Presario CQ36 Compal LA-4743P DIS UMA Schematic.pdf",
+        "size": 1132251,
+        "sha256": "d848bbe84e5d9c0baf28aa2577c6fe798130fde1336486b53d27235b09138a6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq36-compal-la-4743p-aefab5/HP_Compaq_Presario_CQ36_Compal_LA-4743P_DIS_UMA_Schematic.pdf",
+        "asset_id": 928620044
+      }
+    },
     {
       "id": "hp-compaq-presario-cq35-compal-la-4731p-f49754",
       "title": "HP Compaq Presario CQ35 Compal LA-4731P DIS REV 1.0 Schematic",
