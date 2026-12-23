@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:50:59Z",
+  "updated": "2026-12-23T15:51:27Z",
   "models": [
+    {
+      "id": "ms-7860-rev-0c-pdf-4300ca",
+      "title": "MS-7860 REV 0C PDF",
+      "description": "",
+      "added": "2026-12-23T15:51:15Z",
+      "updated": "2026-12-23T15:51:15Z",
+      "release_id": 494834503,
+      "tag": "m-ms-7860-rev-0c-pdf-4300ca",
+      "board": null,
+      "pdf": {
+        "name": "MS-7860_REV_0C_PDF.pdf",
+        "original_name": "MS-7860 REV 0C PDF .pdf",
+        "size": 3384371,
+        "sha256": "6b2cd89a0d5654d96a0e2082f04e41134d5dda1c1be30fb68c9580631e2c5626",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ms-7860-rev-0c-pdf-4300ca/MS-7860_REV_0C_PDF.pdf",
+        "asset_id": 928922376
+      }
+    },
     {
       "id": "lsb551p-r03-a57f3a",
       "title": "LSB551P_R03",
