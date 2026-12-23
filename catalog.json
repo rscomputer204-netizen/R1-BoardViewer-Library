@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:18:44Z",
+  "updated": "2026-12-23T16:18:56Z",
   "models": [
+    {
+      "id": "quanta-y09-rev-1a-hp-chromebook-14-x-ser-7c0d26",
+      "title": "QUANTA Y09 REV 1A (HP CHROMEBOOK 14-X SERIES)",
+      "description": "",
+      "added": "2026-12-23T16:18:52Z",
+      "updated": "2026-12-23T16:18:52Z",
+      "release_id": 494872410,
+      "tag": "m-quanta-y09-rev-1a-hp-chromebook-14-x-ser-7c0d26",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y09_REV_1A_HP_CHROMEBOOK_14-X_SERIES.pdf",
+        "original_name": "QUANTA Y09  REV 1A (HP CHROMEBOOK 14-X SERIES).pdf",
+        "size": 691738,
+        "sha256": "c109604914913766eae8db476ad12ea8dabb7ab530f450c3200c3211e8cc6953",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y09-rev-1a-hp-chromebook-14-x-ser-7c0d26/QUANTA_Y09_REV_1A_HP_CHROMEBOOK_14-X_SERIES.pdf",
+        "asset_id": 929064967
+      }
+    },
     {
       "id": "quanta-y0m-iris-hyn4g-nonvpro-skylake-bbb59d",
       "title": "QUANTA Y0M IRIS HYN4G NONVPRO SKYLAKE",
