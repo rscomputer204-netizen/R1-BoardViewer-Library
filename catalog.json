@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:41:01Z",
+  "updated": "2026-12-23T12:41:12Z",
   "models": [
+    {
+      "id": "strike-ms14-a02-93720a",
+      "title": "STRIKE MS14_A02",
+      "description": "",
+      "added": "2026-12-23T12:41:08Z",
+      "updated": "2026-12-23T12:41:08Z",
+      "release_id": 494566524,
+      "tag": "m-strike-ms14-a02-93720a",
+      "board": null,
+      "pdf": {
+        "name": "STRIKE_MS14_A02.pdf",
+        "original_name": "STRIKE MS14_A02.pdf",
+        "size": 3273418,
+        "sha256": "53cbca099536b31a7854c3ce4dc40a1cbfe844d96bf7bb45214735898e618817",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-strike-ms14-a02-93720a/STRIKE_MS14_A02.pdf",
+        "asset_id": 927969976
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-e8310-inventec-649878",
       "title": "Fujitsu-Siemens LifeBook E8310 Inventec J11 Eagle Rev0.4 schematic",
