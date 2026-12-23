@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:38:58Z",
+  "updated": "2026-12-23T17:39:10Z",
   "models": [
+    {
+      "id": "e420-schematics-509f8d",
+      "title": "E420_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:39:06Z",
+      "updated": "2026-12-23T17:39:06Z",
+      "release_id": 494978541,
+      "tag": "m-e420-schematics-509f8d",
+      "board": null,
+      "pdf": {
+        "name": "E420_Schematics.pdf",
+        "original_name": "E420_Schematics.pdf",
+        "size": 387856,
+        "sha256": "ab06e609cd91f781403edffcd28db03952ac36a66c302778ab6a844a2b14d9ed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e420-schematics-509f8d/E420_Schematics.pdf",
+        "asset_id": 929471791
+      }
+    },
     {
       "id": "e400-schematics-rev10-bc90a2",
       "title": "E400 Schematics rev10",
