@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:53Z",
+  "updated": "2026-12-23T12:38:04Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-p7230-inventec-49959e",
+      "title": "Fujitsu Siemens Lifebook P7230 Inventec PORTLAND10 10G MP RevA02 schematic",
+      "description": "",
+      "added": "2026-12-23T12:38:00Z",
+      "updated": "2026-12-23T12:38:00Z",
+      "release_id": 494561924,
+      "tag": "m-fujitsu-siemens-lifebook-p7230-inventec-49959e",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Lifebook_P7230_Inventec_PORTLAND10_10G_MP_RevA02_schematic.pdf",
+        "original_name": "Fujitsu Siemens Lifebook P7230 Inventec PORTLAND10 10G MP RevA02 schematic.pdf",
+        "size": 1067829,
+        "sha256": "878c5e0fe18206423b0f9be78653285d06af0d1cf2e09a07d2b6ed2ff27b70f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-p7230-inventec-49959e/Fujitsu_Siemens_Lifebook_P7230_Inventec_PORTLAND10_10G_MP_RevA02_schematic.pdf",
+        "asset_id": 927955255
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-e8310-inventec-2c5d63",
       "title": "Fujitsu Siemens Lifebook E8310 Inventec J11Eagle Rev04 Schematic",
