@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:31:44Z",
+  "updated": "2026-12-23T15:31:58Z",
   "models": [
+    {
+      "id": "hp-probook-450-g6-dax8jmb16e0-x8j-sumatr-74d362",
+      "title": "HP PROBOOK 450 G6 DAX8JMB16E0 X8J (SUMATRA PDF) PDF",
+      "description": "",
+      "added": "2026-12-23T15:31:51Z",
+      "updated": "2026-12-23T15:31:51Z",
+      "release_id": 494807017,
+      "tag": "m-hp-probook-450-g6-dax8jmb16e0-x8j-sumatr-74d362",
+      "board": null,
+      "pdf": {
+        "name": "HP_PROBOOK_450_G6_DAX8JMB16E0_X8J_SUMATRA_PDF_PDF.pdf",
+        "original_name": "HP PROBOOK 450 G6 DAX8JMB16E0  X8J (SUMATRA PDF) PDF .pdf",
+        "size": 3172689,
+        "sha256": "dec947e586d4334061753899d9b1f99462ab3a4839db0f757da72acf2f99353b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g6-dax8jmb16e0-x8j-sumatr-74d362/HP_PROBOOK_450_G6_DAX8JMB16E0_X8J_SUMATRA_PDF_PDF.pdf",
+        "asset_id": 928823848
+      }
+    },
     {
       "id": "hp-probook-450-g4-quanta-x63-da0x83mb6h1-b094ca",
       "title": "HP ProBook 450 G4 Quanta X63 DA0X83MB6H1 REV H Schematics",
