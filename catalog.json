@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:15Z",
+  "updated": "2026-12-23T07:37:23Z",
   "models": [
+    {
+      "id": "asus-m3400qa-r2-0-boardview-0c7dc8",
+      "title": "asus M3400QA r2.0 boardview",
+      "description": "",
+      "added": "2026-12-23T07:37:19Z",
+      "updated": "2026-12-23T07:37:19Z",
+      "release_id": 494191690,
+      "tag": "m-asus-m3400qa-r2-0-boardview-0c7dc8",
+      "board": null,
+      "pdf": {
+        "name": "asus_M3400QA_r2.0_boardview.pdf",
+        "original_name": "asus M3400QA r2.0 boardview.pdf",
+        "size": 1432396,
+        "sha256": "bb655f59d1cf42ae20c9c02526c7c8aa58c265aff59071ee8ab5e17028d13455",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m3400qa-r2-0-boardview-0c7dc8/asus_M3400QA_r2.0_boardview.pdf",
+        "asset_id": 926544436
+      }
+    },
     {
       "id": "asus-m90v-rev2-0g-schematic-diagram-c3604f",
       "title": "ASUS M90V Rev2.0G Schematic Diagram",
