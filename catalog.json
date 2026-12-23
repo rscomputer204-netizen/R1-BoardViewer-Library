@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:32:04Z",
+  "updated": "2026-12-23T18:32:19Z",
   "models": [
+    {
+      "id": "acer-es1-532g-compal-b5v1l-la-d921p-boar-55c652",
+      "title": "Acer ES1-532G Compal B5V1L LA-D921P BoardView",
+      "description": "",
+      "added": "2026-12-23T18:32:14Z",
+      "updated": "2026-12-23T18:32:14Z",
+      "release_id": 495046961,
+      "tag": "m-acer-es1-532g-compal-b5v1l-la-d921p-boar-55c652",
+      "board": {
+        "name": "Acer_ES1-532G_Compal_B5V1L_LA-D921P_BoardView.bdv",
+        "original_name": "Acer ES1-532G Compal B5V1L LA-D921P BoardView.bdv",
+        "size": 865851,
+        "sha256": "cc54ef4cc59913bb53b3d7c4b2f18d513b1657dfbea614c002e30e377e8d6efe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-es1-532g-compal-b5v1l-la-d921p-boar-55c652/Acer_ES1-532G_Compal_B5V1L_LA-D921P_BoardView.bdv",
+        "asset_id": 929730607
+      },
+      "pdf": null
+    },
     {
       "id": "acer-es1-532g-b5v1l-la-d921p-boardview-4bfa65",
       "title": "Acer ES1-532G B5V1L LA-D921P BoardView",
