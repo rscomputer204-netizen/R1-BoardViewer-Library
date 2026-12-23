@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:19:58Z",
+  "updated": "2026-12-23T08:20:07Z",
   "models": [
+    {
+      "id": "quanta-ed5-aa4c33",
+      "title": "QUANTA ED5",
+      "description": "",
+      "added": "2026-12-23T08:20:04Z",
+      "updated": "2026-12-23T08:20:04Z",
+      "release_id": 494236568,
+      "tag": "m-quanta-ed5-aa4c33",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ED5.pdf",
+        "original_name": "QUANTA ED5.pdf",
+        "size": 940967,
+        "sha256": "b0eb782f318c5fea94e09ab24497ca16c44f77229501b2b509af81d7bced9aa9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ed5-aa4c33/QUANTA_ED5.pdf",
+        "asset_id": 926727508
+      }
+    },
     {
       "id": "pins-31bb07",
       "title": "Pins",
