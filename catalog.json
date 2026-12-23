@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:38:08Z",
+  "updated": "2026-12-23T18:38:20Z",
   "models": [
+    {
+      "id": "hall-sensor-board-compal-ls-e911p-rev-1a-ec6633",
+      "title": "Hall sensor board Compal LS-E911P Rev 1A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:38:16Z",
+      "updated": "2026-12-23T18:38:16Z",
+      "release_id": 495054153,
+      "tag": "m-hall-sensor-board-compal-ls-e911p-rev-1a-ec6633",
+      "board": {
+        "name": "Hall_sensor_board_Compal_LS-E911P_Rev_1A_BoardView.brd",
+        "original_name": "Hall sensor board Compal LS-E911P Rev 1A BoardView.BRD",
+        "size": 1049,
+        "sha256": "4e1f6f2ce9e21c69a8aa2493f02921bd0f5aceef011a6150fcf494ea2effe8d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hall-sensor-board-compal-ls-e911p-rev-1a-ec6633/Hall_sensor_board_Compal_LS-E911P_Rev_1A_BoardView.brd",
+        "asset_id": 929759335
+      },
+      "pdf": null
+    },
     {
       "id": "fh5vq-la-j812p-rev-1a-io-bd-bdv-659a33",
       "title": "FH5VQ LA-J812P (REV 1A) (IO_BD) (BDV)",
