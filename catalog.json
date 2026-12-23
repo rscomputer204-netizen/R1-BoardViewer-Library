@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:40:55Z",
+  "updated": "2026-12-23T13:41:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-965gm-s2-r1-01-a15cb5",
+      "title": "GIGABYTE GA-965GM-S2 R1.01",
+      "description": "",
+      "added": "2026-12-23T13:41:02Z",
+      "updated": "2026-12-23T13:41:02Z",
+      "release_id": 494648455,
+      "tag": "m-gigabyte-ga-965gm-s2-r1-01-a15cb5",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-965GM-S2_R1.01.pdf",
+        "original_name": "GIGABYTE GA-965GM-S2 R1.01 .pdf",
+        "size": 984197,
+        "sha256": "c90c94fd8b9fda5323169a7dbc0eb21601325e073b15ad3b322d13636b244b6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-965gm-s2-r1-01-a15cb5/GIGABYTE_GA-965GM-S2_R1.01.pdf",
+        "asset_id": 928260583
+      }
+    },
     {
       "id": "gigabyte-ga-945gcmx-s2-r66-070307-5e4552",
       "title": "GIGABYTE GA-945GCMX-S2-R66-070307",
