@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:06:57Z",
+  "updated": "2026-12-23T16:07:10Z",
   "models": [
+    {
+      "id": "quanta-im3-uma-rev-3a-dell-studio-xps-13-73adf7",
+      "title": "QUANTA IM3 UMA REV 3A (DELL STUDIO XPS 1340)",
+      "description": "",
+      "added": "2026-12-23T16:07:05Z",
+      "updated": "2026-12-23T16:07:05Z",
+      "release_id": 494856196,
+      "tag": "m-quanta-im3-uma-rev-3a-dell-studio-xps-13-73adf7",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_IM3_UMA_REV_3A_DELL_STUDIO_XPS_1340.pdf",
+        "original_name": "QUANTA IM3 UMA REV 3A (DELL STUDIO XPS 1340).pdf",
+        "size": 1685314,
+        "sha256": "511ea8ddf9de379ca67bf42493933ae84b2b5b60131cd9ad6fcb41b504ea6959",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-im3-uma-rev-3a-dell-studio-xps-13-73adf7/QUANTA_IM3_UMA_REV_3A_DELL_STUDIO_XPS_1340.pdf",
+        "asset_id": 929004005
+      }
+    },
     {
       "id": "quanta-hkc-rev-1a-dahkcamb6a0-sony-svf15-537fea",
       "title": "QUANTA HKC REV 1A DAHKCAMB6A0 (SONY SVF15 SERIES)",
