@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:25Z",
+  "updated": "2026-12-23T07:50:34Z",
   "models": [
+    {
+      "id": "asus-vivobook-14-x415ma-rev-0-9-schemati-5c9894",
+      "title": "Asus Vivobook 14 X415MA Rev 0.9 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:50:30Z",
+      "updated": "2026-12-23T07:50:30Z",
+      "release_id": 494205171,
+      "tag": "m-asus-vivobook-14-x415ma-rev-0-9-schemati-5c9894",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Vivobook_14_X415MA_Rev_0.9_Schematic.pdf",
+        "original_name": "Asus Vivobook 14 X415MA Rev 0.9 Schematic.pdf",
+        "size": 3738376,
+        "sha256": "1662df4ed9154c615076c1f0a9f55c606b8a5bdccd621f0c718c26608bc34953",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-vivobook-14-x415ma-rev-0-9-schemati-5c9894/Asus_Vivobook_14_X415MA_Rev_0.9_Schematic.pdf",
+        "asset_id": 926600967
+      }
+    },
     {
       "id": "asus-v66-user-manual-b3a53a",
       "title": "Asus V66 User Manual",
