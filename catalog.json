@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:50:20Z",
+  "updated": "2026-12-23T08:50:29Z",
   "models": [
+    {
+      "id": "compal-la-2601-r0-1-schematics-f0d444",
+      "title": "COMPAL LA-2601 R0.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:50:25Z",
+      "updated": "2026-12-23T08:50:25Z",
+      "release_id": 494272575,
+      "tag": "m-compal-la-2601-r0-1-schematics-f0d444",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-2601_R0.1_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-2601 R0.1 SCHEMATICS.pdf",
+        "size": 1071408,
+        "sha256": "f0657b5d55516f58320ad75e308faa1d27d2923467102cfd10de4e0b437bbd18",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-2601-r0-1-schematics-f0d444/COMPAL_LA-2601_R0.1_SCHEMATICS.pdf",
+        "asset_id": 926866644
+      }
+    },
     {
       "id": "compal-la-2592-r0-3-schematics-70c58d",
       "title": "COMPAL LA-2592 R0.3 SCHEMATICS",
