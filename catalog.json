@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:10:07Z",
+  "updated": "2026-12-23T13:10:15Z",
   "models": [
+    {
+      "id": "ga-z170x-ud3-r10-38e7e7",
+      "title": "GA-Z170X-UD3_R10",
+      "description": "",
+      "added": "2026-12-23T13:10:11Z",
+      "updated": "2026-12-23T13:10:11Z",
+      "release_id": 494605138,
+      "tag": "m-ga-z170x-ud3-r10-38e7e7",
+      "board": null,
+      "pdf": {
+        "name": "GA-Z170X-UD3_R10.pdf",
+        "original_name": "GA-Z170X-UD3_R10.pdf",
+        "size": 1166731,
+        "sha256": "f7cca568c697267034ea7cbfe430565d409259658c8e258ad5eff9a74f846ada",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ga-z170x-ud3-r10-38e7e7/GA-Z170X-UD3_R10.pdf",
+        "asset_id": 928108012
+      }
+    },
     {
       "id": "ga-h61m-usb3h-r101-pdf-9924d0",
       "title": "GA-H61M-USB3H_R101 PDF",
