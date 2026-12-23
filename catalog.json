@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:24:16Z",
+  "updated": "2026-12-23T15:24:27Z",
   "models": [
+    {
+      "id": "hp-pavilion-g4-g6-g7-quanta-r13-da0r13mb-65fed4",
+      "title": "Hp Pavilion G4 G6 G7 Quanta R13 DA0R13MB6E0, DA0R13MB6E1 REV E UMA-DIS PDF",
+      "description": "",
+      "added": "2026-12-23T15:24:22Z",
+      "updated": "2026-12-23T15:24:22Z",
+      "release_id": 494796545,
+      "tag": "m-hp-pavilion-g4-g6-g7-quanta-r13-da0r13mb-65fed4",
+      "board": null,
+      "pdf": {
+        "name": "Hp_Pavilion_G4_G6_G7_Quanta_R13_DA0R13MB6E0_DA0R13MB6E1_REV_E_UMA-DIS_PDF.pdf",
+        "original_name": "Hp Pavilion G4 G6 G7 Quanta R13 DA0R13MB6E0, DA0R13MB6E1 REV E UMA-DIS PDF .pdf",
+        "size": 1114351,
+        "sha256": "0c4692bde80f217ae2e4aef0b524049e04fe62d772709f85bbf88d2182e09aa8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g4-g6-g7-quanta-r13-da0r13mb-65fed4/Hp_Pavilion_G4_G6_G7_Quanta_R13_DA0R13MB6E0_DA0R13MB6E1_REV_E_UMA-DIS_PDF.pdf",
+        "asset_id": 928783756
+      }
+    },
     {
       "id": "hp-pavilion-dx6600-quanta-at3u-rev-2a-sc-1b9973",
       "title": "HP Pavilion DX6600 QUANTA AT3U Rev 2A Schematics",
