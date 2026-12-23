@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:49:24Z",
+  "updated": "2026-12-23T17:49:38Z",
   "models": [
+    {
+      "id": "e2370part-list-526500",
+      "title": "E2370Part List",
+      "description": "",
+      "added": "2026-12-23T17:49:33Z",
+      "updated": "2026-12-23T17:49:33Z",
+      "release_id": 494991713,
+      "tag": "m-e2370part-list-526500",
+      "board": null,
+      "pdf": {
+        "name": "E2370Part_List.pdf",
+        "original_name": "E2370Part List.pdf",
+        "size": 71531,
+        "sha256": "91e65f2b59daf26b7a9cebe09d4666c5849eeb22c6829fbf1a4a5a34e70f04dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370part-list-526500/E2370Part_List.pdf",
+        "asset_id": 929523983
+      }
+    },
     {
       "id": "e2370exploded-view-0d01f1",
       "title": "E2370Exploded View",
