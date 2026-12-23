@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:44Z",
+  "updated": "2026-12-23T07:36:52Z",
   "models": [
+    {
+      "id": "asus-m52v-g60vx-rev1-2-schematic-diagram-697549",
+      "title": "ASUS M52V G60VX Rev1.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:36:48Z",
+      "updated": "2026-12-23T07:36:48Z",
+      "release_id": 494191223,
+      "tag": "m-asus-m52v-g60vx-rev1-2-schematic-diagram-697549",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M52V_G60VX_Rev1.2_Schematic_Diagram.pdf",
+        "original_name": "ASUS M52V G60VX Rev1.2 Schematic Diagram.pdf",
+        "size": 1189026,
+        "sha256": "13e517cf0553a26fb065c98035f475a5644dd581b9d5eb4381fa4be9ef18c5ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m52v-g60vx-rev1-2-schematic-diagram-697549/ASUS_M52V_G60VX_Rev1.2_Schematic_Diagram.pdf",
+        "asset_id": 926542300
+      }
+    },
     {
       "id": "asus-m50vm-rev1-0-schematic-diagram-b825ed",
       "title": "ASUS M50vm Rev1.0 schematic diagram",
