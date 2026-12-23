@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:17:15Z",
+  "updated": "2026-12-23T12:17:28Z",
   "models": [
+    {
+      "id": "lsg88bpr20-serenity-hdi-dgff-3b6505",
+      "title": "LSG88BPR20-Serenity HDI DGFF",
+      "description": "",
+      "added": "2026-12-23T12:17:22Z",
+      "updated": "2026-12-23T12:17:22Z",
+      "release_id": 494534816,
+      "tag": "m-lsg88bpr20-serenity-hdi-dgff-3b6505",
+      "board": null,
+      "pdf": {
+        "name": "LSG88BPR20-Serenity_HDI_DGFF.pdf",
+        "original_name": "LSG88BPR20-Serenity HDI DGFF.pdf",
+        "size": 2214510,
+        "sha256": "45bbfbd637ff03607db487c5cbaffd708692ca7a27e5635924a73ed289c25af5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsg88bpr20-serenity-hdi-dgff-3b6505/LSG88BPR20-Serenity_HDI_DGFF.pdf",
+        "asset_id": 927856501
+      }
+    },
     {
       "id": "lag711pr10-1109-047e64",
       "title": "LAG711PR10-1109",
