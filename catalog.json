@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:48:19Z",
+  "updated": "2026-12-23T19:48:33Z",
   "models": [
+    {
+      "id": "dell-latitude-e6540-la-9411p-a8855f",
+      "title": "Dell Latitude E6540 LA-9411P",
+      "description": "",
+      "added": "2026-12-23T19:48:26Z",
+      "updated": "2026-12-23T19:48:26Z",
+      "release_id": 495142401,
+      "tag": "m-dell-latitude-e6540-la-9411p-a8855f",
+      "board": {
+        "name": "Dell_Latitude_E6540_LA-9411P.cad",
+        "original_name": "Dell Latitude E6540 LA-9411P.cad",
+        "size": 3237719,
+        "sha256": "365cca199699377aad4d4aa936de2417813672400e2ea16ecde6e699c5e189ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6540-la-9411p-a8855f/Dell_Latitude_E6540_LA-9411P.cad",
+        "asset_id": 930093189
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e5450-zam70-la-a901p-d7daab",
       "title": "Dell Latitude E5450 ZAM70 LA-A901P",
