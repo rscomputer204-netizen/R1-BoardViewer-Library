@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:02:35Z",
+  "updated": "2026-12-23T12:02:54Z",
   "models": [
+    {
+      "id": "latitude-e5270-e5470-e5570-and-precision-a35502",
+      "title": "Latitude_E5270_E5470_E5570_and_Precision_3510_SMDPC15H_DSC_LA_C841P",
+      "description": "",
+      "added": "2026-12-23T12:02:42Z",
+      "updated": "2026-12-23T12:02:42Z",
+      "release_id": 494516849,
+      "tag": "m-latitude-e5270-e5470-e5570-and-precision-a35502",
+      "board": null,
+      "pdf": {
+        "name": "Latitude_E5270_E5470_E5570_and_Precision_3510_SMDPC15H_DSC_LA_C841P.pdf",
+        "original_name": "Latitude_E5270_E5470_E5570_and_Precision_3510_SMDPC15H_DSC_LA_C841P.pdf",
+        "size": 17037420,
+        "sha256": "77e9e156045c0a650300eba7344f0ecc631e64aaca5260cf4448ea5e3ea6f8d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-latitude-e5270-e5470-e5570-and-precision-a35502/Latitude_E5270_E5470_E5570_and_Precision_3510_SMDPC15H_DSC_LA_C841P.pdf",
+        "asset_id": 927787548
+      }
+    },
     {
       "id": "la-n411pr10-20231227100828-78c838",
       "title": "LA-N411PR10_20231227100828",
