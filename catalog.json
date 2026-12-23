@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:50:22Z",
+  "updated": "2026-12-23T17:50:36Z",
   "models": [
+    {
+      "id": "ecs-z490h6-la-v1-1-boardview-pdf-142d69",
+      "title": "ECS Z490H6-LA V1.1 BoardView PDF",
+      "description": "",
+      "added": "2026-12-23T17:50:32Z",
+      "updated": "2026-12-23T17:50:32Z",
+      "release_id": 494992916,
+      "tag": "m-ecs-z490h6-la-v1-1-boardview-pdf-142d69",
+      "board": null,
+      "pdf": {
+        "name": "ECS_Z490H6-LA_V1.1_BoardView_PDF.pdf",
+        "original_name": "ECS Z490H6-LA V1.1 BoardView PDF .pdf",
+        "size": 423993,
+        "sha256": "a79f8b729f6ffa8f443ee26bae4f44a19b3f93d610d17a3c3e6c59d99b423204",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ecs-z490h6-la-v1-1-boardview-pdf-142d69/ECS_Z490H6-LA_V1.1_BoardView_PDF.pdf",
+        "asset_id": 929528683
+      }
+    },
     {
       "id": "e2530-service-schematics-rev0-7-efrcom-003c20",
       "title": "E2530 Service Schematics rev0.7_efrcom",
