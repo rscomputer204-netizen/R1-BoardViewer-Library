@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:04:30Z",
+  "updated": "2026-12-23T15:04:43Z",
   "models": [
+    {
+      "id": "hp-envy-17-quanta-sp9-huron-river-rev-1a-6fa7c9",
+      "title": "HP ENVY 17 Quanta sp9 huron river Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:04:38Z",
+      "updated": "2026-12-23T15:04:38Z",
+      "release_id": 494767770,
+      "tag": "m-hp-envy-17-quanta-sp9-huron-river-rev-1a-6fa7c9",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_17_Quanta_sp9_huron_river_Rev_1A_Schematics.pdf",
+        "original_name": "HP ENVY 17 Quanta sp9 huron river Rev 1A Schematics.pdf",
+        "size": 1762043,
+        "sha256": "f0a44f75056e17fe255b99b1e7eb358ae40d1e577dd098859d01cc53cbab24fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-17-quanta-sp9-huron-river-rev-1a-6fa7c9/HP_ENVY_17_Quanta_sp9_huron_river_Rev_1A_Schematics.pdf",
+        "asset_id": 928683040
+      }
+    },
     {
       "id": "hp-envy-17-quanta-sp8-rev-3a-schematics-91c5da",
       "title": "HP Envy 17 Quanta SP8 Rev 3A Schematics",
