@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:58Z",
+  "updated": "2026-12-23T07:27:06Z",
   "models": [
+    {
+      "id": "asus-g751jt-rg-564767",
+      "title": "ASUS G751JT RG",
+      "description": "",
+      "added": "2026-12-23T07:27:03Z",
+      "updated": "2026-12-23T07:27:03Z",
+      "release_id": 494181093,
+      "tag": "m-asus-g751jt-rg-564767",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G751JT_RG.pdf",
+        "original_name": "ASUS G751JT RG.pdf",
+        "size": 1113657,
+        "sha256": "ebc142e6a2907064ec05e48c332db0d4d91acc50639e0ecf632d030b67d212d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g751jt-rg-564767/ASUS_G751JT_RG.pdf",
+        "asset_id": 926496741
+      }
+    },
     {
       "id": "asus-g751jm-rg-4d118f",
       "title": "ASUS G751JM RG",
