@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:53:08Z",
+  "updated": "2026-12-23T16:53:20Z",
   "models": [
+    {
+      "id": "08-gt-c3782-tshoo-7-4bd4ca",
+      "title": "08-GT-C3782-TSHOO-7",
+      "description": "",
+      "added": "2026-12-23T16:53:15Z",
+      "updated": "2026-12-23T16:53:15Z",
+      "release_id": 494918375,
+      "tag": "m-08-gt-c3782-tshoo-7-4bd4ca",
+      "board": null,
+      "pdf": {
+        "name": "08-GT-C3782-TSHOO-7.pdf",
+        "original_name": "08-GT-C3782-TSHOO-7.pdf",
+        "size": 534481,
+        "sha256": "ecb78068f8b70834454146729bbaf586a05fa55c51bc7d17f0a72c718ad5dfe2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-08-gt-c3782-tshoo-7-4bd4ca/08-GT-C3782-TSHOO-7.pdf",
+        "asset_id": 929239810
+      }
+    },
     {
       "id": "08-pcb-diagram-3737bd",
       "title": "08_PCB Diagram",
