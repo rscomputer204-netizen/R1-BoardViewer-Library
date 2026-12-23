@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:53:36Z",
+  "updated": "2026-12-23T12:53:45Z",
   "models": [
+    {
+      "id": "gateway-cx210x-2720-2724-2735m-2608-2610-6b1840",
+      "title": "Gateway CX210X_2720_2724_2735M_2608_2610 Quanta TA6 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:53:42Z",
+      "updated": "2026-12-23T12:53:42Z",
+      "release_id": 494582626,
+      "tag": "m-gateway-cx210x-2720-2724-2735m-2608-2610-6b1840",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_CX210X_2720_2724_2735M_2608_2610_Quanta_TA6_Rev1A_Schematic.pdf",
+        "original_name": "Gateway CX210X_2720_2724_2735M_2608_2610 Quanta TA6 Rev1A Schematic.pdf",
+        "size": 881821,
+        "sha256": "6a3e210cc80e42b66a34c52a266b54a11b2ea6df1df5d00cfdc85fa01ce7f7b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-cx210x-2720-2724-2735m-2608-2610-6b1840/Gateway_CX210X_2720_2724_2735M_2608_2610_Quanta_TA6_Rev1A_Schematic.pdf",
+        "asset_id": 928030359
+      }
+    },
     {
       "id": "gateway-arima-w350di-reve-schematic-diag-d24ab8",
       "title": "Gateway Arima W350DI RevE Schematic Diagram",
