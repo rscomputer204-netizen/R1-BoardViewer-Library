@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:13:11Z",
+  "updated": "2026-12-23T08:13:21Z",
   "models": [
+    {
+      "id": "f8tr-a8z-x80z-bf8fbf",
+      "title": "F8Tr-A8Z-X80Z",
+      "description": "",
+      "added": "2026-12-23T08:13:17Z",
+      "updated": "2026-12-23T08:13:17Z",
+      "release_id": 494229025,
+      "tag": "m-f8tr-a8z-x80z-bf8fbf",
+      "board": null,
+      "pdf": {
+        "name": "F8Tr-A8Z-X80Z.pdf",
+        "original_name": "F8Tr-A8Z-X80Z.pdf",
+        "size": 3062628,
+        "sha256": "a3affe9ae5fbbb22efab5a1196cebc629724154fbff36f2acac164a15d300d74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f8tr-a8z-x80z-bf8fbf/F8Tr-A8Z-X80Z.pdf",
+        "asset_id": 926696943
+      }
+    },
     {
       "id": "f7sr-839b5e",
       "title": "F7Sr",
