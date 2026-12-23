@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:54:38Z",
+  "updated": "2026-12-23T14:54:51Z",
   "models": [
+    {
+      "id": "hp-dm4-inventec-6050a2345401-mb-a03-zida-47973a",
+      "title": "HP DM4 Inventec 6050A2345401-MB-A03 Zidane UMA schematics",
+      "description": "",
+      "added": "2026-12-23T14:54:46Z",
+      "updated": "2026-12-23T14:54:46Z",
+      "release_id": 494753374,
+      "tag": "m-hp-dm4-inventec-6050a2345401-mb-a03-zida-47973a",
+      "board": null,
+      "pdf": {
+        "name": "HP_DM4_Inventec_6050A2345401-MB-A03_Zidane_UMA_schematics.pdf",
+        "original_name": "HP DM4 Inventec 6050A2345401-MB-A03 Zidane UMA schematics.pdf",
+        "size": 690792,
+        "sha256": "8aa912801801d374b2b87b5c2b6acc5d4d80113f6e10f93aeda68ce44f31ef3c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dm4-inventec-6050a2345401-mb-a03-zida-47973a/HP_DM4_Inventec_6050A2345401-MB-A03_Zidane_UMA_schematics.pdf",
+        "asset_id": 928631774
+      }
+    },
     {
       "id": "hp-da0xw3mbag0-rev-g-pdf-521b71",
       "title": "HP DA0XW3MBAG0 REV G PDF",
