@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:19:54Z",
+  "updated": "2026-12-23T17:20:06Z",
   "models": [
+    {
+      "id": "b242-replacement-137d45",
+      "title": "B242 replacement",
+      "description": "",
+      "added": "2026-12-23T17:20:02Z",
+      "updated": "2026-12-23T17:20:02Z",
+      "release_id": 494953777,
+      "tag": "m-b242-replacement-137d45",
+      "board": null,
+      "pdf": {
+        "name": "B242_replacement.pdf",
+        "original_name": "B242 replacement.pdf",
+        "size": 370334,
+        "sha256": "cf9a8d5dcc7ee9e005ee4fd1a9cf1cdae3f9a5a6cb6891def370ec3af7d5ba85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b242-replacement-137d45/B242_replacement.pdf",
+        "asset_id": 929378291
+      }
+    },
     {
       "id": "b242-explode-7b112e",
       "title": "B242 explode",
