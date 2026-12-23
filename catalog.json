@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:52:20Z",
+  "updated": "2026-12-23T10:52:32Z",
   "models": [
+    {
+      "id": "dell-inspiron-1000-quanta-vm5-rev-3a-sch-839f5f",
+      "title": "Dell Inspiron 1000 Quanta VM5 Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T10:52:27Z",
+      "updated": "2026-12-23T10:52:27Z",
+      "release_id": 494429612,
+      "tag": "m-dell-inspiron-1000-quanta-vm5-rev-3a-sch-839f5f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1000_Quanta_VM5_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Inspiron 1000 Quanta VM5 Rev 3A Schematics.pdf",
+        "size": 634881,
+        "sha256": "3b4aa491697b35b844a1fe9a30a947dd48843e2dc84bab938d3279e9df00e240",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1000-quanta-vm5-rev-3a-sch-839f5f/Dell_Inspiron_1000_Quanta_VM5_Rev_3A_Schematics.pdf",
+        "asset_id": 927450532
+      }
+    },
     {
       "id": "dell-inspiron-700m-710m-schematic-cab861",
       "title": "Dell Inspiron 700M 710M Schematic",
