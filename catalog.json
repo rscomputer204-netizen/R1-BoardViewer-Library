@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:54Z",
+  "updated": "2026-12-23T07:32:02Z",
   "models": [
+    {
+      "id": "asus-k45vd-qcl40-la-8224-rev0-2-schemati-a34d15",
+      "title": "Asus K45VD QCL40 LA-8224 Rev0.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:31:59Z",
+      "updated": "2026-12-23T07:31:59Z",
+      "release_id": 494186295,
+      "tag": "m-asus-k45vd-qcl40-la-8224-rev0-2-schemati-a34d15",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K45VD_QCL40_LA-8224_Rev0.2_schematic.pdf",
+        "original_name": "Asus K45VD QCL40 LA-8224 Rev0.2 schematic.pdf",
+        "size": 1223872,
+        "sha256": "63f56a0a7754c429415437a75884fb3f0022347851a63cb648482a3c8b24a902",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k45vd-qcl40-la-8224-rev0-2-schemati-a34d15/Asus_K45VD_QCL40_LA-8224_Rev0.2_schematic.pdf",
+        "asset_id": 926519302
+      }
+    },
     {
       "id": "asus-k45dr-xy1-da0xy1mb6e0-repair-guide-2b9e31",
       "title": "Asus K45DR_XY1 DA0XY1MB6E0_Repair Guide",
