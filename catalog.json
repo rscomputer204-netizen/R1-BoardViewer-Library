@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:19:58Z",
+  "updated": "2026-12-23T16:20:10Z",
   "models": [
+    {
+      "id": "quanta-yb3b-dayb3bmbad0-rev-1a-hp-pavili-4381bc",
+      "title": "QUANTA YB3B DAYB3BMBAD0 REV 1A (HP PAVILION X2 12-B)",
+      "description": "",
+      "added": "2026-12-23T16:20:05Z",
+      "updated": "2026-12-23T16:20:05Z",
+      "release_id": 494874099,
+      "tag": "m-quanta-yb3b-dayb3bmbad0-rev-1a-hp-pavili-4381bc",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_YB3B_DAYB3BMBAD0_REV_1A_HP_PAVILION_X2_12-B.pdf",
+        "original_name": "QUANTA YB3B DAYB3BMBAD0 REV 1A (HP PAVILION X2 12-B).pdf",
+        "size": 880769,
+        "sha256": "b42fe8cba9d51867da238fef7635c482adbdf5fd3f2302f71ad26ef52cf287da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-yb3b-dayb3bmbad0-rev-1a-hp-pavili-4381bc/QUANTA_YB3B_DAYB3BMBAD0_REV_1A_HP_PAVILION_X2_12-B.pdf",
+        "asset_id": 929071169
+      }
+    },
     {
       "id": "quanta-yb3a-dayb3ambad0-rev-1a-hp-pavili-06d591",
       "title": "QUANTA YB3A DAYB3AMBAD0 REV 1A (HP PAVILION X2 10)",
