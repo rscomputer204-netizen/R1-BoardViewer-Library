@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:05:35Z",
+  "updated": "2026-12-23T12:05:47Z",
   "models": [
+    {
+      "id": "vegas-turis-sklkbl-15341-1-91n85-9ff5f6",
+      "title": "Vegas turis SKLkbl 15341-1 91n85",
+      "description": "",
+      "added": "2026-12-23T12:05:40Z",
+      "updated": "2026-12-23T12:05:40Z",
+      "release_id": 494520537,
+      "tag": "m-vegas-turis-sklkbl-15341-1-91n85-9ff5f6",
+      "board": null,
+      "pdf": {
+        "name": "Vegas_turis_SKLkbl_15341-1_91n85.pdf",
+        "original_name": "Vegas turis SKLkbl 15341-1 91n85.pdf",
+        "size": 3711884,
+        "sha256": "ff42415f66b4a8769cce28741f86203c0ec6849ca148fd0d42c1501fdc511b8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vegas-turis-sklkbl-15341-1-91n85-9ff5f6/Vegas_turis_SKLkbl_15341-1_91n85.pdf",
+        "asset_id": 927801138
+      }
+    },
     {
       "id": "vegas-sklkbl-u-17841-1-rev-a00-f6078e",
       "title": "Vegas SKLKBL-U 17841-1 Rev A00",
