@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:59:12Z",
+  "updated": "2026-12-23T14:59:24Z",
   "models": [
+    {
+      "id": "hp-elitebook-2560p-inventec-6050a2400201-0bc43d",
+      "title": "HP EliteBook 2560P Inventec 6050A2400201 STYX MV Rev AX2 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:59:19Z",
+      "updated": "2026-12-23T14:59:19Z",
+      "release_id": 494759880,
+      "tag": "m-hp-elitebook-2560p-inventec-6050a2400201-0bc43d",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_2560P_Inventec_6050A2400201_STYX_MV_Rev_AX2_Schematics.pdf",
+        "original_name": "HP EliteBook 2560P Inventec 6050A2400201 STYX MV Rev AX2 Schematics.pdf",
+        "size": 910133,
+        "sha256": "cb78afa122deefd012f8f50a42a8c66f5ade8608c498c16a5e5ff195236cbfab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-2560p-inventec-6050a2400201-0bc43d/HP_EliteBook_2560P_Inventec_6050A2400201_STYX_MV_Rev_AX2_Schematics.pdf",
+        "asset_id": 928654088
+      }
+    },
     {
       "id": "hp-elitebook-2540p-compal-la-5251p-swatc-d4b31c",
       "title": "HP EliteBook 2540P Compal LA-5251P Swatch-UMA Rev 0.9 Schematics",
