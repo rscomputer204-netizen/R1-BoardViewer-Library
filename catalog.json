@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:15:50Z",
+  "updated": "2026-12-23T13:16:02Z",
   "models": [
+    {
+      "id": "gigabyte-8i915p-duo-pro-rev-1-2-34e171",
+      "title": "GIGABYTE 8I915P DUO PRO - REV 1.2",
+      "description": "",
+      "added": "2026-12-23T13:15:57Z",
+      "updated": "2026-12-23T13:15:57Z",
+      "release_id": 494613546,
+      "tag": "m-gigabyte-8i915p-duo-pro-rev-1-2-34e171",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I915P_DUO_PRO_-_REV_1.2.pdf",
+        "original_name": "GIGABYTE 8I915P DUO PRO - REV 1.2.pdf",
+        "size": 1083712,
+        "sha256": "1fd2528512e922dc7abed0f431d8e7169bcb9476a0410efb6001446af59ac6bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i915p-duo-pro-rev-1-2-34e171/GIGABYTE_8I915P_DUO_PRO_-_REV_1.2.pdf",
+        "asset_id": 928134944
+      }
+    },
     {
       "id": "gigabyte-8i915p-duo-pro-rev-1-2-ii-a40788",
       "title": "GIGABYTE 8I915P DUO PRO - REV 1.2 - II",
