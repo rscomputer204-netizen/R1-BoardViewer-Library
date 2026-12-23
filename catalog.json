@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:58Z",
+  "updated": "2026-12-23T07:20:07Z",
   "models": [
+    {
+      "id": "asus-eee-pc-t101mt-rev1-0g-schematic-f6e9c9",
+      "title": "Asus Eee PC T101MT Rev1.0G schematic",
+      "description": "",
+      "added": "2026-12-23T07:20:02Z",
+      "updated": "2026-12-23T07:20:02Z",
+      "release_id": 494173987,
+      "tag": "m-asus-eee-pc-t101mt-rev1-0g-schematic-f6e9c9",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Eee_PC_T101MT_Rev1.0G_schematic.pdf",
+        "original_name": "Asus Eee PC T101MT Rev1.0G schematic.pdf",
+        "size": 952743,
+        "sha256": "dd239f8537f59e45df5018e7221d0f155c6aaf052c2f589444254c608367eb08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-t101mt-rev1-0g-schematic-f6e9c9/Asus_Eee_PC_T101MT_Rev1.0G_schematic.pdf",
+        "asset_id": 926465799
+      }
+    },
     {
       "id": "asus-eee-pc-p703-rev1-2g-schematic-346bdd",
       "title": "ASUS Eee PC P703 Rev1.2G schematic",
