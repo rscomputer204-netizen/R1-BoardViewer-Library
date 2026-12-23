@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:15:10Z",
+  "updated": "2026-12-23T12:15:24Z",
   "models": [
+    {
+      "id": "la-d071p-r1-0-compal-aal15-schematic-del-99b435",
+      "title": "LA-D071P r1.0 Compal AAL15 Schematic Dell Inspiron 14-5468 BAL60",
+      "description": "",
+      "added": "2026-12-23T12:15:17Z",
+      "updated": "2026-12-23T12:15:17Z",
+      "release_id": 494532229,
+      "tag": "m-la-d071p-r1-0-compal-aal15-schematic-del-99b435",
+      "board": null,
+      "pdf": {
+        "name": "LA-D071P_r1.0_Compal_AAL15_Schematic_Dell_Inspiron_14-5468_BAL60.pdf",
+        "original_name": "LA-D071P r1.0 Compal AAL15 Schematic Dell Inspiron 14-5468 BAL60.pdf",
+        "size": 4296421,
+        "sha256": "e371fbfcfa407b065a7ed344ca809122c3c8967047b0ba6f89a07a17e12e13e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d071p-r1-0-compal-aal15-schematic-del-99b435/LA-D071P_r1.0_Compal_AAL15_Schematic_Dell_Inspiron_14-5468_BAL60.pdf",
+        "asset_id": 927846654
+      }
+    },
     {
       "id": "la-9934p-496e54",
       "title": "LA-9934P",
