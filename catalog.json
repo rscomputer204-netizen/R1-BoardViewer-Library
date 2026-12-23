@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:03:21Z",
+  "updated": "2026-12-23T17:03:33Z",
   "models": [
+    {
+      "id": "a1-ug-en-e4e5b2",
+      "title": "A1_UG_EN",
+      "description": "",
+      "added": "2026-12-23T17:03:29Z",
+      "updated": "2026-12-23T17:03:29Z",
+      "release_id": 494931911,
+      "tag": "m-a1-ug-en-e4e5b2",
+      "board": null,
+      "pdf": {
+        "name": "A1_UG_EN.pdf",
+        "original_name": "A1_UG_EN.pdf",
+        "size": 166748,
+        "sha256": "69ff207cb509a5051786c0235be966e0306b3723cfa1151b9de6871252326c07",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a1-ug-en-e4e5b2/A1_UG_EN.pdf",
+        "asset_id": 929292842
+      }
+    },
     {
       "id": "20080530115908937-sgh-j150-tshoo-6-3d13ce",
       "title": "20080530115908937_SGH-J150-TSHOO-6",
