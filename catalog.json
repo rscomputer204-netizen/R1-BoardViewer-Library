@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:21:15Z",
+  "updated": "2026-12-23T07:21:23Z",
   "models": [
+    {
+      "id": "asus-f3jr-rev2-0-schematic-ef30cc",
+      "title": "ASUS F3JR Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:21:19Z",
+      "updated": "2026-12-23T07:21:19Z",
+      "release_id": 494175350,
+      "tag": "m-asus-f3jr-rev2-0-schematic-ef30cc",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3JR_Rev2.0_Schematic.pdf",
+        "original_name": "ASUS F3JR Rev2.0 Schematic.pdf",
+        "size": 2148841,
+        "sha256": "17e109e12ecde1e4bd85b2bd9190946f2a4bb266d8d9b0ca606b555c6cc70601",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3jr-rev2-0-schematic-ef30cc/ASUS_F3JR_Rev2.0_Schematic.pdf",
+        "asset_id": 926471257
+      }
+    },
     {
       "id": "asus-f3jr-rev-2-0-e297dc",
       "title": "ASUS F3JR REV 2.0",
