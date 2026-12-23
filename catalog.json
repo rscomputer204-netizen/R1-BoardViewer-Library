@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:12:47Z",
+  "updated": "2026-12-23T14:12:58Z",
   "models": [
+    {
+      "id": "www-teknisi-indonesia-com-gigabyte-ga-h8-787b94",
+      "title": "www.teknisi-indonesia.com.Gigabyte GA-H81-D3P r1.01",
+      "description": "",
+      "added": "2026-12-23T14:12:54Z",
+      "updated": "2026-12-23T14:12:54Z",
+      "release_id": 494693148,
+      "tag": "m-www-teknisi-indonesia-com-gigabyte-ga-h8-787b94",
+      "board": null,
+      "pdf": {
+        "name": "www.teknisi-indonesia.com.Gigabyte_GA-H81-D3P_r1.01.pdf",
+        "original_name": "www.teknisi-indonesia.com.Gigabyte GA-H81-D3P r1.01.pdf",
+        "size": 1038990,
+        "sha256": "b338656171aaf4ff3801d0f8f4bb088866468abce9ebaba199aac293a6f09497",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-www-teknisi-indonesia-com-gigabyte-ga-h8-787b94/www.teknisi-indonesia.com.Gigabyte_GA-H81-D3P_r1.01.pdf",
+        "asset_id": 928423678
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-s-r10-42e0b5",
       "title": "GIGABYTE_GA-H81M-S_R10",
