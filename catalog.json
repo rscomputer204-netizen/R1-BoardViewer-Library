@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:08:07Z",
+  "updated": "2026-12-23T11:08:16Z",
   "models": [
+    {
+      "id": "dell-insprion-17r-n7010-quanta-um9-uma-s-644202",
+      "title": "Dell Insprion 17R N7010 Quanta UM9 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:08:12Z",
+      "updated": "2026-12-23T11:08:12Z",
+      "release_id": 494449621,
+      "tag": "m-dell-insprion-17r-n7010-quanta-um9-uma-s-644202",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Insprion_17R_N7010_Quanta_UM9_UMA_Schematics.pdf",
+        "original_name": "Dell Insprion 17R N7010 Quanta UM9 UMA Schematics.pdf",
+        "size": 749716,
+        "sha256": "e3621cb8caea2cb4ea737c759405d73d54403dbd589e24becaef636a742e6430",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-insprion-17r-n7010-quanta-um9-uma-s-644202/Dell_Insprion_17R_N7010_Quanta_UM9_UMA_Schematics.pdf",
+        "asset_id": 927529587
+      }
+    },
     {
       "id": "dell-inspiron-z-amd-inspiron-m301z-flex-9d4150",
       "title": "Dell Inspiron Z AMD Inspiron M301Z FLEX H320UA REV A00 Schematics",
