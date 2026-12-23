@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:05:18Z",
+  "updated": "2026-12-23T15:05:29Z",
   "models": [
+    {
+      "id": "hp-envy-m6-k010dx-sleekbook-vpu11-la-985-3b1621",
+      "title": "HP ENVY M6 k010dx Sleekbook vpu11 LA-9851P Schematics",
+      "description": "",
+      "added": "2026-12-23T15:05:25Z",
+      "updated": "2026-12-23T15:05:25Z",
+      "release_id": 494768983,
+      "tag": "m-hp-envy-m6-k010dx-sleekbook-vpu11-la-985-3b1621",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_M6_k010dx_Sleekbook_vpu11_LA-9851P_Schematics.pdf",
+        "original_name": "HP ENVY M6 k010dx Sleekbook vpu11 LA-9851P Schematics.pdf",
+        "size": 731230,
+        "sha256": "e0d92d56693f99eddef2b79b38a44a26cd8adcda3f5eddf0c60c439907b35526",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-m6-k010dx-sleekbook-vpu11-la-985-3b1621/HP_ENVY_M6_k010dx_Sleekbook_vpu11_LA-9851P_Schematics.pdf",
+        "asset_id": 928686981
+      }
+    },
     {
       "id": "hp-envy-m6-compal-la-9315p-rev-1-0-schem-0da2c6",
       "title": "HP Envy m6 Compal LA-9315P Rev 1.0 Schematics",
