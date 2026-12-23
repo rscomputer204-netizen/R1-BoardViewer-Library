@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:09:52Z",
+  "updated": "2026-12-23T11:10:02Z",
   "models": [
+    {
+      "id": "dell-latitude-2110-zm2-da0zm2mb6d0-schem-9157ea",
+      "title": "Dell Latitude 2110 ZM2 da0zm2mb6d0 schematics",
+      "description": "",
+      "added": "2026-12-23T11:09:58Z",
+      "updated": "2026-12-23T11:09:58Z",
+      "release_id": 494451908,
+      "tag": "m-dell-latitude-2110-zm2-da0zm2mb6d0-schem-9157ea",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_2110_ZM2_da0zm2mb6d0_schematics.pdf",
+        "original_name": "Dell Latitude 2110 ZM2 da0zm2mb6d0 schematics.pdf",
+        "size": 834981,
+        "sha256": "e3c1a7938cedce324e651e2cc8d8359005c050054a6a0fe52b9099a4de1cfdec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-2110-zm2-da0zm2mb6d0-schem-9157ea/Dell_Latitude_2110_ZM2_da0zm2mb6d0_schematics.pdf",
+        "asset_id": 927538261
+      }
+    },
     {
       "id": "dell-latitude-2100-quanta-zm1-schematics-dac5b1",
       "title": "Dell Latitude 2100 Quanta ZM1 Schematics",
