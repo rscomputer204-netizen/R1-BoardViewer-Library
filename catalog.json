@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:50:50Z",
+  "updated": "2026-12-23T17:51:04Z",
   "models": [
+    {
+      "id": "el5c3-el531-el431-la-h102p-la-h103p-r01-93f9dd",
+      "title": "EL5C3 EL531 EL431 LA-H102P LA-H103P R01 PDF",
+      "description": "",
+      "added": "2026-12-23T17:50:59Z",
+      "updated": "2026-12-23T17:50:59Z",
+      "release_id": 494993451,
+      "tag": "m-el5c3-el531-el431-la-h102p-la-h103p-r01-93f9dd",
+      "board": null,
+      "pdf": {
+        "name": "EL5C3_EL531_EL431_LA-H102P_LA-H103P_R01_PDF.pdf",
+        "original_name": "EL5C3 EL531 EL431 LA-H102P LA-H103P R01 PDF .PDF",
+        "size": 2343508,
+        "sha256": "206936ce902f36a74eb3cb35cad20c6a0501aeb5304e4a844df06a10e62d8a21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-el5c3-el531-el431-la-h102p-la-h103p-r01-93f9dd/EL5C3_EL531_EL431_LA-H102P_LA-H103P_R01_PDF.pdf",
+        "asset_id": 929530954
+      }
+    },
     {
       "id": "ecs-z490h6-la-v1-1-pdf-032faf",
       "title": "ECS Z490H6-LA V1.1 PDF",
