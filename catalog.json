@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:23:08Z",
+  "updated": "2026-12-23T11:23:19Z",
   "models": [
+    {
+      "id": "dell-latitude-e6410-compal-la-5471p-uma-7473be",
+      "title": "Dell Latitude E6410 Compal LA-5471P UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:23:14Z",
+      "updated": "2026-12-23T11:23:14Z",
+      "release_id": 494468228,
+      "tag": "m-dell-latitude-e6410-compal-la-5471p-uma-7473be",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6410_Compal_LA-5471P_UMA_Schematics.pdf",
+        "original_name": "Dell Latitude E6410 Compal LA-5471P UMA Schematics.pdf",
+        "size": 1309768,
+        "sha256": "1868e12e536382e8444805f8ae945c0fcb87c9874ecc7ea1c914463a9180dd3e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6410-compal-la-5471p-uma-7473be/Dell_Latitude_E6410_Compal_LA-5471P_UMA_Schematics.pdf",
+        "asset_id": 927599299
+      }
+    },
     {
       "id": "dell-latitude-e6400-la-3803p-rev-1-0-dis-949342",
       "title": "Dell Latitude E6400 LA-3803P Rev 1.0 Discrete Schematics",
