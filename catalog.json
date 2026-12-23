@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:41:28Z",
+  "updated": "2026-12-23T11:41:40Z",
   "models": [
+    {
+      "id": "dell-vostro-1400-quanta-fm5-uma-rev-2b-s-8aaf25",
+      "title": "Dell Vostro 1400 Quanta FM5 UMA Rev 2B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:41:35Z",
+      "updated": "2026-12-23T11:41:35Z",
+      "release_id": 494490554,
+      "tag": "m-dell-vostro-1400-quanta-fm5-uma-rev-2b-s-8aaf25",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1400_Quanta_FM5_UMA_Rev_2B_Schematics.pdf",
+        "original_name": "Dell Vostro 1400 Quanta FM5 UMA Rev 2B Schematics.pdf",
+        "size": 1313451,
+        "sha256": "73ba67d681c2fe8a602de7961c0d739fb99d128827629a9e4234d6f48a454f84",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1400-quanta-fm5-uma-rev-2b-s-8aaf25/Dell_Vostro_1400_Quanta_FM5_UMA_Rev_2B_Schematics.pdf",
+        "asset_id": 927686023
+      }
+    },
     {
       "id": "dell-vostro-1400-quanta-fm5-discrete-rev-44fb06",
       "title": "Dell Vostro 1400 Quanta FM5 Discrete Rev X02 Schematics",
