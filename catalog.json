@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:16:14Z",
+  "updated": "2026-12-23T15:16:27Z",
   "models": [
+    {
+      "id": "hp-pavilion-17-f000sr-quanta-y22a-day22a-3244e0",
+      "title": "HP Pavilion 17-f000sr Quanta Y22A DAY22AMB6E0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:16:22Z",
+      "updated": "2026-12-23T15:16:22Z",
+      "release_id": 494784945,
+      "tag": "m-hp-pavilion-17-f000sr-quanta-y22a-day22a-3244e0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_17-f000sr_Quanta_Y22A_DAY22AMB6E0_Schematics.pdf",
+        "original_name": "HP Pavilion 17-f000sr Quanta Y22A DAY22AMB6E0 Schematics.pdf",
+        "size": 977324,
+        "sha256": "8bcd4b064c2362855841c798060c3d9a935ff83849d9ceb7e4ad2417e57e756b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-17-f000sr-quanta-y22a-day22a-3244e0/HP_Pavilion_17-f000sr_Quanta_Y22A_DAY22AMB6E0_Schematics.pdf",
+        "asset_id": 928743973
+      }
+    },
     {
       "id": "hp-pavilion-17-quanta-r75-or-r7x-uma-da0-9a03d2",
       "title": "HP Pavilion 17 Quanta R75 or R7X UMA DA0R75MB6D0 Schematics",
