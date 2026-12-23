@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:28:53Z",
+  "updated": "2026-12-23T18:29:06Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-532-e1-532g-e1-532p-e1-53-412951",
+      "title": "Acer Aspire E1-532 E1-532G E1-532P E1-532PG E1-572 LA-9532P R1.0",
+      "description": "",
+      "added": "2026-12-23T18:29:02Z",
+      "updated": "2026-12-23T18:29:02Z",
+      "release_id": 495042757,
+      "tag": "m-acer-aspire-e1-532-e1-532g-e1-532p-e1-53-412951",
+      "board": {
+        "name": "Acer_Aspire_E1-532_E1-532G_E1-532P_E1-532PG_E1-572_LA-9532P_R1.0.bdv",
+        "original_name": "Acer Aspire E1-532 E1-532G E1-532P E1-532PG E1-572 LA-9532P R1.0.bdv",
+        "size": 634156,
+        "sha256": "fe8d19ceac353cb0e84bc081274f43c48e5a0a2096aa12e7b9e7fda304518a7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-532-e1-532g-e1-532p-e1-53-412951/Acer_Aspire_E1-532_E1-532G_E1-532P_E1-532PG_E1-572_LA-9532P_R1.0.bdv",
+        "asset_id": 929714115
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e1-530-e1-570-la-9535p-board-a7ebf5",
       "title": "Acer Aspire E1-530 E1-570 LA-9535P BoardView",
