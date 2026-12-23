@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:26:50Z",
+  "updated": "2026-12-23T18:27:02Z",
   "models": [
+    {
+      "id": "acer-a315-56-la-h801p-fh5li-rev1-0-10ad54",
+      "title": "Acer A315-56 LA-H801P FH5LI Rev1.0",
+      "description": "",
+      "added": "2026-12-23T18:26:57Z",
+      "updated": "2026-12-23T18:26:57Z",
+      "release_id": 495039952,
+      "tag": "m-acer-a315-56-la-h801p-fh5li-rev1-0-10ad54",
+      "board": {
+        "name": "Acer_A315-56_LA-H801P_FH5LI_Rev1.0.brd",
+        "original_name": "Acer A315-56 LA-H801P FH5LI Rev1.0.brd",
+        "size": 196887,
+        "sha256": "e5776f0d972c07dbbf38fbb4202364e8fab01f6875f8c979177b8e8287f35bc1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-a315-56-la-h801p-fh5li-rev1-0-10ad54/Acer_A315-56_LA-H801P_FH5LI_Rev1.0.brd",
+        "asset_id": 929704052
+      },
+      "pdf": null
+    },
     {
       "id": "acer-5750-5755-la-6901p-boardview-1f54ff",
       "title": "Acer 5750 5755 LA-6901P boardview",
