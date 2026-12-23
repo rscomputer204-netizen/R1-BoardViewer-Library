@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:13:25Z",
+  "updated": "2026-12-23T16:13:40Z",
   "models": [
+    {
+      "id": "quanta-rj9-rev-1a-7a36d1",
+      "title": "QUANTA RJ9 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:13:35Z",
+      "updated": "2026-12-23T16:13:35Z",
+      "release_id": 494865105,
+      "tag": "m-quanta-rj9-rev-1a-7a36d1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_RJ9_REV_1A.pdf",
+        "original_name": "QUANTA RJ9 REV 1A.pdf",
+        "size": 929114,
+        "sha256": "6c3429f550eed432526a6969bbeef6d7af00ff5611a014f9f415e7dffe8d1c34",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-rj9-rev-1a-7a36d1/QUANTA_RJ9_REV_1A.pdf",
+        "asset_id": 929036377
+      }
+    },
     {
       "id": "quanta-rd1-rev-1a-ae9700",
       "title": "QUANTA RD1 REV 1A",
