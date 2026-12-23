@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:37:18Z",
+  "updated": "2026-12-23T17:37:30Z",
   "models": [
+    {
+      "id": "dlmva-laf485pr10-7e7d21",
+      "title": "DLMVA_LAF485PR10",
+      "description": "",
+      "added": "2026-12-23T17:37:26Z",
+      "updated": "2026-12-23T17:37:26Z",
+      "release_id": 494976329,
+      "tag": "m-dlmva-laf485pr10-7e7d21",
+      "board": null,
+      "pdf": {
+        "name": "DLMVA_LAF485PR10.pdf",
+        "original_name": "DLMVA_LAF485PR10.pdf",
+        "size": 1503956,
+        "sha256": "0c56ec66f272daddc020e3f0ef34e20b280de82476c9302faa8fc1ec2ca5ceb1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dlmva-laf485pr10-7e7d21/DLMVA_LAF485PR10.pdf",
+        "asset_id": 929464125
+      }
+    },
     {
       "id": "disassembly-reassembly-b5b1df",
       "title": "Disassembly & Reassembly",
