@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:32:30Z",
+  "updated": "2026-12-23T10:32:39Z",
   "models": [
+    {
+      "id": "compal-la-7822p-r1-0-nec-lavie-ll750-f656fa",
+      "title": "COMPAL LA-7822P R1.0 (NEC LAVIE LL750)",
+      "description": "",
+      "added": "2026-12-23T10:32:36Z",
+      "updated": "2026-12-23T10:32:36Z",
+      "release_id": 494403644,
+      "tag": "m-compal-la-7822p-r1-0-nec-lavie-ll750-f656fa",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7822P_R1.0_NEC_LAVIE_LL750.pdf",
+        "original_name": "COMPAL LA-7822P R1.0 (NEC LAVIE LL750).pdf",
+        "size": 815295,
+        "sha256": "9a88412cfb7744a2c267175eb4a74e4a09847d2121060f493ed45c150911b6f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7822p-r1-0-nec-lavie-ll750-f656fa/COMPAL_LA-7822P_R1.0_NEC_LAVIE_LL750.pdf",
+        "asset_id": 927351313
+      }
+    },
     {
       "id": "compal-la-7811p-qla01-lenovo-b520e-aio-af7143",
       "title": "COMPAL LA-7811P QLA01 (LENOVO B520E AIO)",
