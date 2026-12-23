@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:15:45Z",
+  "updated": "2026-12-23T12:15:55Z",
   "models": [
+    {
+      "id": "la-e132p-2-2286a6",
+      "title": "LA-E132P (2)",
+      "description": "",
+      "added": "2026-12-23T12:15:51Z",
+      "updated": "2026-12-23T12:15:51Z",
+      "release_id": 494532946,
+      "tag": "m-la-e132p-2-2286a6",
+      "board": null,
+      "pdf": {
+        "name": "LA-E132P_2.pdf",
+        "original_name": "LA-E132P  (2).pdf",
+        "size": 975641,
+        "sha256": "4ee5186f6a6a91f607858afde1912c0646517ff49b74cf0d1e46e066c379af31",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e132p-2-2286a6/LA-E132P_2.pdf",
+        "asset_id": 927849531
+      }
+    },
     {
       "id": "la-d751p-top-78cc8c",
       "title": "LA-D751P TOP",
