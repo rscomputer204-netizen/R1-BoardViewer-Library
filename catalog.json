@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:27:52Z",
+  "updated": "2026-12-23T18:28:14Z",
   "models": [
+    {
+      "id": "acer-aspire-a715-71-c5mmh-la-e911p-board-a84940",
+      "title": "Acer Aspire A715-71 C5MMH LA-E911P Boardview",
+      "description": "",
+      "added": "2026-12-23T18:28:09Z",
+      "updated": "2026-12-23T18:28:09Z",
+      "release_id": 495041563,
+      "tag": "m-acer-aspire-a715-71-c5mmh-la-e911p-board-a84940",
+      "board": {
+        "name": "Acer_Aspire_A715-71_C5MMH_LA-E911P_Boardview.brd",
+        "original_name": "Acer Aspire A715-71 C5MMH LA-E911P Boardview.brd",
+        "size": 317470,
+        "sha256": "45f2f52ddc09c1a42abe19f53753fe1112b4dca5c96814bdfc5a621c1bc6699c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-a715-71-c5mmh-la-e911p-board-a84940/Acer_Aspire_A715-71_C5MMH_LA-E911P_Boardview.brd",
+        "asset_id": 929709734
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-5745-quanta-zr7-mb-c-boardvi-dee4fa",
       "title": "Acer Aspire 5745 Quanta ZR7-MB-C Boardview",
