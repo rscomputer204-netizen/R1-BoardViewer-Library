@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:52:07Z",
+  "updated": "2026-12-23T11:52:17Z",
   "models": [
+    {
+      "id": "dell-inspiron-2650-compal-la-1271-schema-25b972",
+      "title": "dell_inspiron_2650_-_COMPAL_LA-1271_schematics_",
+      "description": "",
+      "added": "2026-12-23T11:52:13Z",
+      "updated": "2026-12-23T11:52:13Z",
+      "release_id": 494503764,
+      "tag": "m-dell-inspiron-2650-compal-la-1271-schema-25b972",
+      "board": null,
+      "pdf": {
+        "name": "dell_inspiron_2650_-_COMPAL_LA-1271_schematics.pdf",
+        "original_name": "dell_inspiron_2650_-_COMPAL_LA-1271_schematics_.pdf",
+        "size": 900612,
+        "sha256": "8a162de4300319cc401f4c726e8941ed556049d47370dd3952cf992497e7fb6f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2650-compal-la-1271-schema-25b972/dell_inspiron_2650_-_COMPAL_LA-1271_schematics.pdf",
+        "asset_id": 927738777
+      }
+    },
     {
       "id": "dell-inspiron-1420-elsa-lanai-uma-laptop-942a48",
       "title": "DELL_Inspiron_1420_ELSA_LANAI_UMA_Laptop_Schematics",
