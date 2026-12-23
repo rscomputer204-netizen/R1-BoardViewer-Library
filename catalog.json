@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:10:06Z",
+  "updated": "2026-12-23T16:10:18Z",
   "models": [
+    {
+      "id": "quanta-n91-schematic-cb4829",
+      "title": "Quanta N91 schematic",
+      "description": "",
+      "added": "2026-12-23T16:10:13Z",
+      "updated": "2026-12-23T16:10:13Z",
+      "release_id": 494860520,
+      "tag": "m-quanta-n91-schematic-cb4829",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_N91_schematic.pdf",
+        "original_name": "Quanta N91 schematic.pdf",
+        "size": 1054378,
+        "sha256": "f6e021fe83bc14c72bc9632a14dfb847c8746ce203a33078bf6bead5105dbf8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-n91-schematic-cb4829/Quanta_N91_schematic.pdf",
+        "asset_id": 929019397
+      }
+    },
     {
       "id": "quanta-n91-mv-d3h-0322-6039a7",
       "title": "QUANTA N91 MV D3H 0322",
