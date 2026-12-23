@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:45:23Z",
+  "updated": "2026-12-23T11:45:35Z",
   "models": [
+    {
+      "id": "dell-vostro-5470-dajw8cmb8e1-rev-e-14021b",
+      "title": "Dell Vostro 5470 DAJW8CMB8E1 REV.E",
+      "description": "",
+      "added": "2026-12-23T11:45:30Z",
+      "updated": "2026-12-23T11:45:30Z",
+      "release_id": 494495330,
+      "tag": "m-dell-vostro-5470-dajw8cmb8e1-rev-e-14021b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_5470_DAJW8CMB8E1_REV.E.pdf",
+        "original_name": "Dell Vostro 5470 DAJW8CMB8E1 REV.E.pdf",
+        "size": 942973,
+        "sha256": "45fe7ab2f4073f851a4498c7fe66a67a57eb76f56b02cdd788e42c144f4c3275",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-5470-dajw8cmb8e1-rev-e-14021b/Dell_Vostro_5470_DAJW8CMB8E1_REV.E.pdf",
+        "asset_id": 927703960
+      }
+    },
     {
       "id": "dell-vostro-5460-quanta-jw8b-jw8c-rev-a-ea8d3a",
       "title": "Dell Vostro 5460 Quanta JW8B_JW8C Rev A Schematics",
