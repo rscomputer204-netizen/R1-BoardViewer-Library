@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:10:02Z",
+  "updated": "2026-12-23T11:10:13Z",
   "models": [
+    {
+      "id": "dell-latitude-3301-18769-1-wasp-13-cs-a0-df40bf",
+      "title": "Dell LATITUDE 3301 18769-1 WASP 13 CS A00",
+      "description": "",
+      "added": "2026-12-23T11:10:09Z",
+      "updated": "2026-12-23T11:10:09Z",
+      "release_id": 494452117,
+      "tag": "m-dell-latitude-3301-18769-1-wasp-13-cs-a0-df40bf",
+      "board": null,
+      "pdf": {
+        "name": "Dell_LATITUDE_3301_18769-1_WASP_13_CS_A00.pdf",
+        "original_name": "Dell LATITUDE 3301 18769-1 WASP 13 CS A00.pdf",
+        "size": 3629566,
+        "sha256": "ff03fd698a3823c7c6ab7e90d4477e5f463dce64d4029286bd290cb9f68b4611",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3301-18769-1-wasp-13-cs-a0-df40bf/Dell_LATITUDE_3301_18769-1_WASP_13_CS_A00.pdf",
+        "asset_id": 927539284
+      }
+    },
     {
       "id": "dell-latitude-2110-zm2-da0zm2mb6d0-schem-9157ea",
       "title": "Dell Latitude 2110 ZM2 da0zm2mb6d0 schematics",
