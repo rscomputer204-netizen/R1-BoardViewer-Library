@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:37:07Z",
+  "updated": "2026-12-23T15:37:24Z",
   "models": [
+    {
+      "id": "hp-probook-6550b-inventec-diesel-10-uma-94dc75",
+      "title": "HP Probook 6550B Inventec Diesel 10 UMA 6050A2326601 Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:37:17Z",
+      "updated": "2026-12-23T15:37:17Z",
+      "release_id": 494814670,
+      "tag": "m-hp-probook-6550b-inventec-diesel-10-uma-94dc75",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_6550B_Inventec_Diesel_10_UMA_6050A2326601_Rev_A01_Schematics.pdf",
+        "original_name": "HP Probook 6550B Inventec Diesel 10 UMA 6050A2326601 Rev A01 Schematics.pdf",
+        "size": 1038490,
+        "sha256": "9456cd84872457f4a7a42b80c16e77415035d3e39f1e5cd651d3d071061b2404",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-6550b-inventec-diesel-10-uma-94dc75/HP_Probook_6550B_Inventec_Diesel_10_UMA_6050A2326601_Rev_A01_Schematics.pdf",
+        "asset_id": 928851310
+      }
+    },
     {
       "id": "hp-probook-6550b-6050a2326701-mb-a02-die-73cf5b",
       "title": "HP Probook 6550b 6050A2326701-MB-A02 Diesel 10 DISCRETE Schematics",
