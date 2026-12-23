@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:17Z",
+  "updated": "2026-12-23T07:50:25Z",
   "models": [
+    {
+      "id": "asus-v66-user-manual-b3a53a",
+      "title": "Asus V66 User Manual",
+      "description": "",
+      "added": "2026-12-23T07:50:21Z",
+      "updated": "2026-12-23T07:50:21Z",
+      "release_id": 494205043,
+      "tag": "m-asus-v66-user-manual-b3a53a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_V66_User_Manual.pdf",
+        "original_name": "Asus V66 User Manual.pdf",
+        "size": 3078968,
+        "sha256": "a5e9f603a27cfd57072f5f484e1be634ae41fe3c6e3b60b34b26e5b182a96484",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-v66-user-manual-b3a53a/Asus_V66_User_Manual.pdf",
+        "asset_id": 926600377
+      }
+    },
     {
       "id": "asus-v6j-rev2-0-schematic-diagram-93399e",
       "title": "ASUS V6J Rev2.0 Schematic Diagram",
