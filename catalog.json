@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:22:56Z",
+  "updated": "2026-12-23T15:23:07Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6000-quanta-at6-intel-sche-1ab7eb",
+      "title": "HP Pavilion DV6000 Quanta AT6 Intel Schematics",
+      "description": "",
+      "added": "2026-12-23T15:23:03Z",
+      "updated": "2026-12-23T15:23:03Z",
+      "release_id": 494794754,
+      "tag": "m-hp-pavilion-dv6000-quanta-at6-intel-sche-1ab7eb",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV6000_Quanta_AT6_Intel_Schematics.pdf",
+        "original_name": "HP Pavilion DV6000 Quanta AT6 Intel Schematics.pdf",
+        "size": 1099152,
+        "sha256": "f0641eb0debebb00d359532ee9b8397c09969e71488cd1cc5da9fa11cdc0f39a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6000-quanta-at6-intel-sche-1ab7eb/HP_Pavilion_DV6000_Quanta_AT6_Intel_Schematics.pdf",
+        "asset_id": 928777539
+      }
+    },
     {
       "id": "hp-pavilion-dv6000-at8-amd-schematics-49638a",
       "title": "HP Pavilion DV6000 at8 AMD Schematics",
