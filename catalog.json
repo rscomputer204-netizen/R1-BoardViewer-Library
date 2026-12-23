@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:39:26Z",
+  "updated": "2026-12-23T11:39:36Z",
   "models": [
+    {
+      "id": "dell-vostro-1000-kirin-fx2-with-ns-ver-1-9f7b9c",
+      "title": "Dell Vostro 1000 Kirin (FX2 with NS) VER 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:39:31Z",
+      "updated": "2026-12-23T11:39:31Z",
+      "release_id": 494488081,
+      "tag": "m-dell-vostro-1000-kirin-fx2-with-ns-ver-1-9f7b9c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1000_Kirin_FX2_with_NS_VER_1A_Schematics.pdf",
+        "original_name": "Dell Vostro 1000 Kirin (FX2 with NS) VER 1A Schematics.pdf",
+        "size": 982460,
+        "sha256": "68660f8b375edf41045e2afb7d21f5b6472c7e5b92bc2f8935b3e108ad8c82c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1000-kirin-fx2-with-ns-ver-1-9f7b9c/Dell_Vostro_1000_Kirin_FX2_with_NS_VER_1A_Schematics.pdf",
+        "asset_id": 927675559
+      }
+    },
     {
       "id": "dell-vostro-1000-inspiron-1501-quanta-fx-f5ee98",
       "title": "Dell Vostro 1000 Inspiron 1501 Quanta FX2 REV D Schematics",
