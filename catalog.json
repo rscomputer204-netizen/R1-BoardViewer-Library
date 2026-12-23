@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:17:18Z",
+  "updated": "2026-12-23T08:17:29Z",
   "models": [
+    {
+      "id": "la-7092p-401a76",
+      "title": "LA-7092P",
+      "description": "",
+      "added": "2026-12-23T08:17:26Z",
+      "updated": "2026-12-23T08:17:26Z",
+      "release_id": 494233604,
+      "tag": "m-la-7092p-401a76",
+      "board": null,
+      "pdf": {
+        "name": "LA-7092P.pdf",
+        "original_name": "LA-7092P.pdf",
+        "size": 923552,
+        "sha256": "62de4cf88714ef74ed865ce0260039bb1ac49f4712592b0a6ef47592a61c275f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-7092p-401a76/LA-7092P.pdf",
+        "asset_id": 926714917
+      }
+    },
     {
       "id": "k72jk-unlocked-45ee89",
       "title": "k72jk-unlocked",
