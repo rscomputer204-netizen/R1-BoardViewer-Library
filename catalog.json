@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:00Z",
+  "updated": "2026-12-23T14:52:11Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq35-compal-la-4731p-f49754",
+      "title": "HP Compaq Presario CQ35 Compal LA-4731P DIS REV 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:52:07Z",
+      "updated": "2026-12-23T14:52:07Z",
+      "release_id": 494749642,
+      "tag": "m-hp-compaq-presario-cq35-compal-la-4731p-f49754",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ35_Compal_LA-4731P_DIS_REV_1.0_Schematic.pdf",
+        "original_name": "HP Compaq Presario CQ35 Compal LA-4731P DIS REV 1.0 Schematic.pdf",
+        "size": 1519590,
+        "sha256": "8613fc5556630639752ba7b846e6dc570334f8c6e8a94525eb44604257bf2859",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq35-compal-la-4731p-f49754/HP_Compaq_Presario_CQ35_Compal_LA-4731P_DIS_REV_1.0_Schematic.pdf",
+        "asset_id": 928619197
+      }
+    },
     {
       "id": "hp-compaq-presario-cq32-g32-pavilion-dm4-b859ec",
       "title": "HP Compaq Presario CQ32 G32 Pavilion DM4 DV3 Inventec 6050A2314301 ST133i Rev X01 Schemati",
