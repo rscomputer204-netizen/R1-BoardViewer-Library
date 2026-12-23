@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:09:55Z",
+  "updated": "2026-12-23T16:10:06Z",
   "models": [
+    {
+      "id": "quanta-n91-mv-d3h-0322-6039a7",
+      "title": "QUANTA N91 MV D3H 0322",
+      "description": "",
+      "added": "2026-12-23T16:10:01Z",
+      "updated": "2026-12-23T16:10:01Z",
+      "release_id": 494860254,
+      "tag": "m-quanta-n91-mv-d3h-0322-6039a7",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_N91_MV_D3H_0322.pdf",
+        "original_name": "QUANTA N91 MV D3H 0322.pdf",
+        "size": 1583160,
+        "sha256": "5dd4df08607673bcf9252a84900e48a2a19f528fa2b046211625453a2be1865a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-n91-mv-d3h-0322-6039a7/QUANTA_N91_MV_D3H_0322.pdf",
+        "asset_id": 929018428
+      }
+    },
     {
       "id": "quanta-n83-da0n83mb6f0-saipan-c-sky-1217-1bfef5",
       "title": "Quanta N83 DA0N83MB6F0 saipan-c-sky_1217",
