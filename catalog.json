@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:38:27Z",
+  "updated": "2026-12-23T12:38:38Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-pa2510-uniwill-l53ri0-re-76ee94",
+      "title": "Fujitsu Siemens Pa2510 Uniwill L53RI0 RevB0.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:38:34Z",
+      "updated": "2026-12-23T12:38:34Z",
+      "release_id": 494562688,
+      "tag": "m-fujitsu-siemens-pa2510-uniwill-l53ri0-re-76ee94",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Pa2510_Uniwill_L53RI0_RevB0.0_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Pa2510 Uniwill L53RI0 RevB0.0 Schematic.pdf",
+        "size": 613478,
+        "sha256": "fde68b936124c09497f41b936ceeff91c4757acfc612b08875bf87b5e202dbe1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-pa2510-uniwill-l53ri0-re-76ee94/Fujitsu_Siemens_Pa2510_Uniwill_L53RI0_RevB0.0_Schematic.pdf",
+        "asset_id": 927958168
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-s7210-quanta-fj-520997",
       "title": "Fujitsu Siemens LifeBook S7210 Quanta FJ1 Rev1A Schematic",
