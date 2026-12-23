@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:14:39Z",
+  "updated": "2026-12-23T15:14:50Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-n-series-quanta-u82-r1a-d-9abdef",
+      "title": "HP Pavilion 15 N Series Quanta U82 R1A DA0U82MB6D0 REV D Schematics",
+      "description": "",
+      "added": "2026-12-23T15:14:46Z",
+      "updated": "2026-12-23T15:14:46Z",
+      "release_id": 494782698,
+      "tag": "m-hp-pavilion-15-n-series-quanta-u82-r1a-d-9abdef",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15_N_Series_Quanta_U82_R1A_DA0U82MB6D0_REV_D_Schematics.pdf",
+        "original_name": "HP Pavilion 15 N Series Quanta U82 R1A DA0U82MB6D0 REV D Schematics.pdf",
+        "size": 941308,
+        "sha256": "ee1ab2ba3c7459b17c256e4d9ac5d35fbfcc85a09e6934a866a3ca2539b7b314",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-n-series-quanta-u82-r1a-d-9abdef/HP_Pavilion_15_N_Series_Quanta_U82_R1A_DA0U82MB6D0_REV_D_Schematics.pdf",
+        "asset_id": 928735613
+      }
+    },
     {
       "id": "hp-pavilion-15-f-series-amd-quanta-u99-l-62b8d9",
       "title": "HP Pavilion 15 F Series (AMD) Quanta U99 Lean G_AMD Beema DIS UMA (14' 15.6') Ultra Slim R",
