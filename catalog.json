@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:43Z",
+  "updated": "2026-12-23T07:38:51Z",
   "models": [
+    {
+      "id": "asus-n61jv-rev-2-0-35209b",
+      "title": "ASUS N61JV REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:38:48Z",
+      "updated": "2026-12-23T07:38:48Z",
+      "release_id": 494193230,
+      "tag": "m-asus-n61jv-rev-2-0-35209b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N61JV_REV_2.0.pdf",
+        "original_name": "ASUS N61JV REV 2.0 .pdf",
+        "size": 1954945,
+        "sha256": "32a83a015acc001d341634fb11474fe9d449ae0c3d720db0803ba5fe4398c044",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n61jv-rev-2-0-35209b/ASUS_N61JV_REV_2.0.pdf",
+        "asset_id": 926551097
+      }
+    },
     {
       "id": "asus-n50tr-n50ta-rev1-00-schematic-diagr-e899bd",
       "title": "ASUS N50Tr N50Ta Rev1.00 Schematic Diagram",
