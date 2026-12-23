@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:11:45Z",
+  "updated": "2026-12-23T12:11:56Z",
   "models": [
+    {
+      "id": "dell-latitude-e5540-la-a101p-boardview-c-940e83",
+      "title": "Dell Latitude E5540 - LA-A101P Boardview (.CAD)",
+      "description": "",
+      "added": "2026-12-23T12:11:51Z",
+      "updated": "2026-12-23T12:11:51Z",
+      "release_id": 494528120,
+      "tag": "m-dell-latitude-e5540-la-a101p-boardview-c-940e83",
+      "board": {
+        "name": "Dell_Latitude_E5540_-_LA-A101P_Boardview_.CAD.cad",
+        "original_name": "Dell Latitude E5540 - LA-A101P Boardview (.CAD).cad",
+        "size": 2681303,
+        "sha256": "b88566962f93874bfc61a783e8371c2f4a87965f0e3dcecaf11aac174583c511",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5540-la-a101p-boardview-c-940e83/Dell_Latitude_E5540_-_LA-A101P_Boardview_.CAD.cad",
+        "asset_id": 927830762
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e3320-moonknight-nvl-tgl-1-182fef",
       "title": "Dell Latitude E3320 MOONKNIGHT NVL TGL 19880-1 Schematic Diagram",
