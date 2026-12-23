@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:50:09Z",
+  "updated": "2026-12-23T17:50:22Z",
   "models": [
+    {
+      "id": "e2530-service-schematics-rev0-7-efrcom-003c20",
+      "title": "E2530 Service Schematics rev0.7_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:50:17Z",
+      "updated": "2026-12-23T17:50:17Z",
+      "release_id": 494992643,
+      "tag": "m-e2530-service-schematics-rev0-7-efrcom-003c20",
+      "board": null,
+      "pdf": {
+        "name": "E2530_Service_Schematics_rev0.7_efrcom.pdf",
+        "original_name": "E2530 Service Schematics rev0.7_efrcom.pdf",
+        "size": 228590,
+        "sha256": "3ce3a3ff724826c92f281f6fee374d5963a02583fffcb4b0ec27530b960cce5a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2530-service-schematics-rev0-7-efrcom-003c20/E2530_Service_Schematics_rev0.7_efrcom.pdf",
+        "asset_id": 929527491
+      }
+    },
     {
       "id": "e2370troubleshooting-0e2298",
       "title": "E2370Troubleshooting",
