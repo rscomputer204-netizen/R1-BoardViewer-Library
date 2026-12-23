@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:43:18Z",
+  "updated": "2026-12-23T11:43:29Z",
   "models": [
+    {
+      "id": "dell-vostro-3300-wistron-09288-winery13-2194dd",
+      "title": "Dell Vostro 3300 Wistron 09288 Winery13 Calpella DIS Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:43:24Z",
+      "updated": "2026-12-23T11:43:24Z",
+      "release_id": 494492771,
+      "tag": "m-dell-vostro-3300-wistron-09288-winery13-2194dd",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3300_Wistron_09288_Winery13_Calpella_DIS_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Vostro 3300 Wistron 09288 Winery13 Calpella DIS Rev A00 Schematics.pdf",
+        "size": 1392371,
+        "sha256": "6a5074f65bdc1bf73de1ba5e63da3b977084ec1dc1c315205fa8365a84ed8c33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3300-wistron-09288-winery13-2194dd/Dell_Vostro_3300_Wistron_09288_Winery13_Calpella_DIS_Rev_A00_Schematics.pdf",
+        "asset_id": 927694100
+      }
+    },
     {
       "id": "dell-vostro-1720-kml60-la-4671p-rev-02x-15da4c",
       "title": "Dell Vostro 1720 KML60 LA-4671P Rev 02X Schematics",
