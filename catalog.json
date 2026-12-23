@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:49:34Z",
+  "updated": "2026-12-23T15:50:01Z",
   "models": [
+    {
+      "id": "llarga-6050a3044101-mb-a01-a1-boardview-5b4691",
+      "title": "LLARGA 6050A3044101-MB-A01 (A1) BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T15:49:49Z",
+      "updated": "2026-12-23T15:49:49Z",
+      "release_id": 494832431,
+      "tag": "m-llarga-6050a3044101-mb-a01-a1-boardview-5b4691",
+      "board": {
+        "name": "LLARGA_6050A3044101-MB-A01_A1_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "LLARGA 6050A3044101-MB-A01 (A1) BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 2146248,
+        "sha256": "5dff795d8504171cc1905678803950c979dc747c419f9967e28aea1ab621da23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-llarga-6050a3044101-mb-a01-a1-boardview-5b4691/LLARGA_6050A3044101-MB-A01_A1_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 928915437
+      },
+      "pdf": null
+    },
     {
       "id": "lenovo-thinkpad-13-quanta-ps9-bell2-kbl-99210c",
       "title": "Lenovo ThinkPad 13 Quanta PS9 Bell2 KBL-U UMA Rev 1A DA0PS9MB8E0",
