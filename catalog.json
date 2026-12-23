@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:54Z",
+  "updated": "2026-12-23T11:06:04Z",
   "models": [
+    {
+      "id": "dell-inspiron-mini-10-compal-la-5162p-re-59a095",
+      "title": "Dell Inspiron Mini 10 Compal LA-5162P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:06:00Z",
+      "updated": "2026-12-23T11:06:00Z",
+      "release_id": 494446799,
+      "tag": "m-dell-inspiron-mini-10-compal-la-5162p-re-59a095",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_Mini_10_Compal_LA-5162P_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron Mini 10 Compal LA-5162P Rev 0.2 Schematics.pdf",
+        "size": 999584,
+        "sha256": "c28f1414de00dfa70155438bacdbc2113a2723769b0c76d5930db2a51ce9ae86",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-mini-10-compal-la-5162p-re-59a095/Dell_Inspiron_Mini_10_Compal_LA-5162P_Rev_0.2_Schematics.pdf",
+        "asset_id": 927519095
+      }
+    },
     {
       "id": "dell-inspiron-mini-10-compal-la-5091p-re-0c443f",
       "title": "Dell Inspiron Mini 10 Compal LA-5091P Rev 1.0 Schematics",
