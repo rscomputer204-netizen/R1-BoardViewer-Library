@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:44:16Z",
+  "updated": "2026-12-23T11:44:27Z",
   "models": [
+    {
+      "id": "dell-vostro-3560-compal-la-8241p-rev-1-0-5f5560",
+      "title": "Dell Vostro 3560 Compal LA-8241P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:44:23Z",
+      "updated": "2026-12-23T11:44:23Z",
+      "release_id": 494493949,
+      "tag": "m-dell-vostro-3560-compal-la-8241p-rev-1-0-5f5560",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3560_Compal_LA-8241P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Vostro 3560 Compal LA-8241P Rev 1.0 Schematics.pdf",
+        "size": 1655837,
+        "sha256": "1278bf87b07f9b8d7c990630c8d81e254d714da2462b116104721a31b298af17",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3560-compal-la-8241p-rev-1-0-5f5560/Dell_Vostro_3560_Compal_LA-8241P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927698835
+      }
+    },
     {
       "id": "dell-vostro-3500-wistron-dw50-winery15-0-3cb1d0",
       "title": "Dell Vostro 3500 Wistron DW50 Winery15 09289 Rev SA Schematics",
