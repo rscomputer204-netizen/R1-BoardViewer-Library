@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:59Z",
+  "updated": "2026-12-23T14:42:09Z",
   "models": [
+    {
+      "id": "hp-compaq-6530b-6730b-inventec-6050a2219-f90b4d",
+      "title": "HP Compaq 6530B 6730B Inventec 6050A2219901-MB-A03 Rev AX1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:42:05Z",
+      "updated": "2026-12-23T14:42:05Z",
+      "release_id": 494735141,
+      "tag": "m-hp-compaq-6530b-6730b-inventec-6050a2219-f90b4d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6530B_6730B_Inventec_6050A2219901-MB-A03_Rev_AX1_Schematics.pdf",
+        "original_name": "HP Compaq 6530B 6730B Inventec 6050A2219901-MB-A03 Rev AX1 Schematics.pdf",
+        "size": 1092717,
+        "sha256": "24a248cb52ede4845e27617843cad321e6835aba0e3d071096b8d6f13d0cad55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6530b-6730b-inventec-6050a2219-f90b4d/HP_Compaq_6530B_6730B_Inventec_6050A2219901-MB-A03_Rev_AX1_Schematics.pdf",
+        "asset_id": 928571192
+      }
+    },
     {
       "id": "hp-compaq-6520s-6525s-6720s-540-541-inve-2a0624",
       "title": "HP Compaq 6520s 6525s 6720s 540 541 Inventec DDD Discrete GDDR1 Schematics",
