@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:21:39Z",
+  "updated": "2026-12-23T14:21:54Z",
   "models": [
+    {
+      "id": "compal-la-j481p-rev-1-0-schematic-92b901",
+      "title": "Compal LA-J481P Rev 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:21:50Z",
+      "updated": "2026-12-23T14:21:50Z",
+      "release_id": 494705627,
+      "tag": "m-compal-la-j481p-rev-1-0-schematic-92b901",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-J481P_Rev_1.0_Schematic.pdf",
+        "original_name": "Compal LA-J481P Rev 1.0 Schematic.pdf",
+        "size": 4533930,
+        "sha256": "287bdb7d23ec2efa71c147e183122c47153790905b59a5b756591627552ea442",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-j481p-rev-1-0-schematic-92b901/Compal_LA-J481P_Rev_1.0_Schematic.pdf",
+        "asset_id": 928467226
+      }
+    },
     {
       "id": "compal-la-e903p-r1-a-4e384d",
       "title": "COMPAL LA-E903P R1.A",
