@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:19:39Z",
+  "updated": "2026-12-23T14:19:53Z",
   "models": [
+    {
+      "id": "compal-la-c461p-1-0-4a4cac",
+      "title": "COMPAL LA-C461P 1.0",
+      "description": "",
+      "added": "2026-12-23T14:19:47Z",
+      "updated": "2026-12-23T14:19:47Z",
+      "release_id": 494702825,
+      "tag": "m-compal-la-c461p-1-0-4a4cac",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-C461P_1.0.pdf",
+        "original_name": "COMPAL LA-C461P 1.0.pdf",
+        "size": 3332683,
+        "sha256": "00d73334ca49efadbb610c355faed84e425256679d6a8f4bdc03140af2eef88c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c461p-1-0-4a4cac/COMPAL_LA-C461P_1.0.pdf",
+        "asset_id": 928457049
+      }
+    },
     {
       "id": "compal-la-b412p-rev-02-46e7df",
       "title": "COMPAL LA-B412P REV 02",
