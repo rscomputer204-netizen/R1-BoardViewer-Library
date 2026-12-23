@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:54:36Z",
+  "updated": "2026-12-23T17:54:49Z",
   "models": [
+    {
+      "id": "exploded-view-part-list-758a87",
+      "title": "Exploded View & Part List",
+      "description": "",
+      "added": "2026-12-23T17:54:45Z",
+      "updated": "2026-12-23T17:54:45Z",
+      "release_id": 494998191,
+      "tag": "m-exploded-view-part-list-758a87",
+      "board": null,
+      "pdf": {
+        "name": "Exploded_View_Part_List.pdf",
+        "original_name": "Exploded View & Part List.pdf",
+        "size": 249654,
+        "sha256": "fbc7416bdb431ec5000fc9554d2e9bd6ae561623a3725c9df951c6c8db8c4e46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-exploded-view-part-list-758a87/Exploded_View_Part_List.pdf",
+        "asset_id": 929548799
+      }
+    },
     {
       "id": "eng-tym762-401-100-d0011-0ece1e",
       "title": "ENG_TYM762_401_100_D0011原理图_次渠",
