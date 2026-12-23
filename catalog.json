@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:18Z",
+  "updated": "2026-12-23T14:42:29Z",
   "models": [
+    {
+      "id": "hp-compaq-6530s-6730s-inventec-s-class-z-3dbc0d",
+      "title": "HP Compaq 6530s 6730s Inventec S-CLASS Zygo Zodiac MV2 Rev A01 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:42:24Z",
+      "updated": "2026-12-23T14:42:24Z",
+      "release_id": 494735590,
+      "tag": "m-hp-compaq-6530s-6730s-inventec-s-class-z-3dbc0d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6530s_6730s_Inventec_S-CLASS_Zygo_Zodiac_MV2_Rev_A01_Schematic.pdf",
+        "original_name": "HP Compaq 6530s 6730s Inventec S-CLASS Zygo Zodiac MV2 Rev A01 Schematic.pdf",
+        "size": 787577,
+        "sha256": "cff1aca98478c6924204e8686d8751e2c627a2407e62d1a470730acd7c4fb00f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6530s-6730s-inventec-s-class-z-3dbc0d/HP_Compaq_6530s_6730s_Inventec_S-CLASS_Zygo_Zodiac_MV2_Rev_A01_Schematic.pdf",
+        "asset_id": 928572691
+      }
+    },
     {
       "id": "hp-compaq-6530s-6531s-6730s-6820s-6830s-5a422a",
       "title": "HP Compaq 6530s 6531s 6730S 6820s 6830s S-SERIES Discrete Rev A03 Schematics",
