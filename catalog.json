@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:37:28Z",
+  "updated": "2026-12-23T18:37:41Z",
   "models": [
+    {
+      "id": "eh7lw-la-h792p-rev-1a-eh7lw-eh5lw-fh5tw-414603",
+      "title": "EH7LW LA-H792P Rev 1A EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0",
+      "description": "",
+      "added": "2026-12-23T18:37:37Z",
+      "updated": "2026-12-23T18:37:37Z",
+      "release_id": 495053378,
+      "tag": "m-eh7lw-la-h792p-rev-1a-eh7lw-eh5lw-fh5tw-414603",
+      "board": {
+        "name": "EH7LW_LA-H792P_Rev_1A_EH7LW_EH5LW_FH5TW_EH7LC_EH5LC_UMA_REV_2.0.bdv",
+        "original_name": "EH7LW LA-H792P Rev 1A  EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0.bdv",
+        "size": 711773,
+        "sha256": "da334c549e27dae29b3e2562b0fd023b495a2f7b53442202c742442fecb9219e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-eh7lw-la-h792p-rev-1a-eh7lw-eh5lw-fh5tw-414603/EH7LW_LA-H792P_Rev_1A_EH7LW_EH5LW_FH5TW_EH7LC_EH5LC_UMA_REV_2.0.bdv",
+        "asset_id": 929755892
+      },
+      "pdf": null
+    },
     {
       "id": "dazhkdmb6e0-584b11",
       "title": "Dazhkdmb6e0",
