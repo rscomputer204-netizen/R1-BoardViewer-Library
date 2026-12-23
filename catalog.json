@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:49:00Z",
+  "updated": "2026-12-23T13:49:12Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ep31-ds3l-23815c",
+      "title": "GIGABYTE GA-EP31 DS3L",
+      "description": "",
+      "added": "2026-12-23T13:49:08Z",
+      "updated": "2026-12-23T13:49:08Z",
+      "release_id": 494659699,
+      "tag": "m-gigabyte-ga-ep31-ds3l-23815c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-EP31_DS3L.pdf",
+        "original_name": "GIGABYTE GA-EP31 DS3L.pdf",
+        "size": 1204591,
+        "sha256": "ea7450f8a8de88cc0dfb1a958a4066e7d7be9dff78bdca1e943fb2ccdad35080",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ep31-ds3l-23815c/GIGABYTE_GA-EP31_DS3L.pdf",
+        "asset_id": 928301244
+      }
+    },
     {
       "id": "gigabyte-ga-eg31m-s2-53fcc5",
       "title": "GIGABYTE GA-EG31M S2",
