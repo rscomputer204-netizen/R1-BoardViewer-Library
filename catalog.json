@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:15Z",
+  "updated": "2026-12-23T10:45:24Z",
   "models": [
+    {
+      "id": "dell-inspiron-13z-5323-schematics-2f2272",
+      "title": "Dell Inspiron 13z 5323 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:45:21Z",
+      "updated": "2026-12-23T10:45:21Z",
+      "release_id": 494420780,
+      "tag": "m-dell-inspiron-13z-5323-schematics-2f2272",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_13z_5323_Schematics.pdf",
+        "original_name": "Dell Inspiron 13z 5323 Schematics.pdf",
+        "size": 1029490,
+        "sha256": "12b751e78efe620aac84e8b1fdf3227453480f637a454c09493b7172f6e0ff37",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-13z-5323-schematics-2f2272/Dell_Inspiron_13z_5323_Schematics.pdf",
+        "asset_id": 927415880
+      }
+    },
     {
       "id": "dell-inspirion-15-5551-compal-la-b912p-r-07d2c6",
       "title": "Dell Inspirion 15 5551 Compal LA-B912P r1.0",
