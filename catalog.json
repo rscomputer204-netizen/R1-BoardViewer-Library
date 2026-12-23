@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:39:52Z",
+  "updated": "2026-12-23T15:40:03Z",
   "models": [
+    {
+      "id": "hp-slate-8-pro-slate8prouserguide-11de9f",
+      "title": "HP Slate 8 Pro - Slate8ProUserGuide",
+      "description": "",
+      "added": "2026-12-23T15:39:59Z",
+      "updated": "2026-12-23T15:39:59Z",
+      "release_id": 494818584,
+      "tag": "m-hp-slate-8-pro-slate8prouserguide-11de9f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_8_Pro_-_Slate8ProUserGuide.pdf",
+        "original_name": "HP Slate 8 Pro - Slate8ProUserGuide.pdf",
+        "size": 491907,
+        "sha256": "521cfa02cbedb0faef8c5ce70a56e23bbcb3f668b62746678dfd590848d6d598",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-8-pro-slate8prouserguide-11de9f/HP_Slate_8_Pro_-_Slate8ProUserGuide.pdf",
+        "asset_id": 928864828
+      }
+    },
     {
       "id": "hp-slate-8-plus-hp-slate-8-plus-user-gui-07d23f",
       "title": "HP Slate 8 Plus - HP Slate 8 Plus User Guide",
