@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:07:15Z",
+  "updated": "2026-12-23T15:07:25Z",
   "models": [
+    {
+      "id": "hp-g42-g62-compaq-presario-cq42-quanta-a-1edb36",
+      "title": "HP G42 G62 Compaq Presario CQ42 QUANTA AX1 REV 1A Intel UMA Discrete schematic",
+      "description": "",
+      "added": "2026-12-23T15:07:21Z",
+      "updated": "2026-12-23T15:07:21Z",
+      "release_id": 494771795,
+      "tag": "m-hp-g42-g62-compaq-presario-cq42-quanta-a-1edb36",
+      "board": null,
+      "pdf": {
+        "name": "HP_G42_G62_Compaq_Presario_CQ42_QUANTA_AX1_REV_1A_Intel_UMA_Discrete_schematic.pdf",
+        "original_name": "HP G42 G62 Compaq Presario CQ42 QUANTA AX1 REV 1A Intel UMA Discrete schematic.pdf",
+        "size": 1185992,
+        "sha256": "4b2a9bab8637fa7fd31ff5e3f46250c40d651269cbca740e311b8e4c3211d66e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g42-g62-compaq-presario-cq42-quanta-a-1edb36/HP_G42_G62_Compaq_Presario_CQ42_QUANTA_AX1_REV_1A_Intel_UMA_Discrete_schematic.pdf",
+        "asset_id": 928697495
+      }
+    },
     {
       "id": "hp-g6-quanta-r33h-dar33hmb6ao-rev-1a-sch-5aab33",
       "title": "HP G6 Quanta R33H DAR33HMB6AO Rev 1A Schematics",
