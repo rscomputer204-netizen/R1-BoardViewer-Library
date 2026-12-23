@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:50:36Z",
+  "updated": "2026-12-23T17:50:50Z",
   "models": [
+    {
+      "id": "ecs-z490h6-la-v1-1-pdf-032faf",
+      "title": "ECS Z490H6-LA V1.1 PDF",
+      "description": "",
+      "added": "2026-12-23T17:50:45Z",
+      "updated": "2026-12-23T17:50:45Z",
+      "release_id": 494993183,
+      "tag": "m-ecs-z490h6-la-v1-1-pdf-032faf",
+      "board": null,
+      "pdf": {
+        "name": "ECS_Z490H6-LA_V1.1_PDF.pdf",
+        "original_name": "ECS Z490H6-LA V1.1 PDF .pdf",
+        "size": 4679512,
+        "sha256": "882b6b4bb328f303c4e79e6cad81f33175fe90623954b6d59e5ab915a3f70fb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ecs-z490h6-la-v1-1-pdf-032faf/ECS_Z490H6-LA_V1.1_PDF.pdf",
+        "asset_id": 929529901
+      }
+    },
     {
       "id": "ecs-z490h6-la-v1-1-boardview-pdf-142d69",
       "title": "ECS Z490H6-LA V1.1 BoardView PDF",
