@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:22:17Z",
+  "updated": "2026-12-23T13:22:29Z",
   "models": [
+    {
+      "id": "gigabyte-ga-6ieml-rev-1-1b-50fbc2",
+      "title": "GIGABYTE GA-6IEML - REV 1.1B",
+      "description": "",
+      "added": "2026-12-23T13:22:24Z",
+      "updated": "2026-12-23T13:22:24Z",
+      "release_id": 494622674,
+      "tag": "m-gigabyte-ga-6ieml-rev-1-1b-50fbc2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-6IEML_-_REV_1.1B.pdf",
+        "original_name": "GIGABYTE GA-6IEML - REV 1.1B.pdf",
+        "size": 886687,
+        "sha256": "93249582b93183ffc152c94a88c41abef6478022cc32c82cd3233e9eb41fadeb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-6ieml-rev-1-1b-50fbc2/GIGABYTE_GA-6IEML_-_REV_1.1B.pdf",
+        "asset_id": 928166007
+      }
+    },
     {
       "id": "gigabyte-ga-6iem-rev-1-1a-20cdb3",
       "title": "GIGABYTE GA-6IEM - REV 1.1A",
