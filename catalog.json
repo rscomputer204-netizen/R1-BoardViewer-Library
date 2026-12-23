@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:38:58Z",
+  "updated": "2026-12-23T11:39:15Z",
   "models": [
+    {
+      "id": "dell-vostro-16-5630-213230-2-pdf-0bea97",
+      "title": "Dell Vostro 16 5630 213230 -2 PDF",
+      "description": "",
+      "added": "2026-12-23T11:39:06Z",
+      "updated": "2026-12-23T11:39:06Z",
+      "release_id": 494487603,
+      "tag": "m-dell-vostro-16-5630-213230-2-pdf-0bea97",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_16_5630_213230_-2_PDF.pdf",
+        "original_name": "Dell Vostro 16 5630 213230 -2 PDF.pdf",
+        "size": 7941471,
+        "sha256": "af47e1782a59f828c6d911acc794706a60844cc5277054098d877d7e372ec53d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-16-5630-213230-2-pdf-0bea97/Dell_Vostro_16_5630_213230_-2_PDF.pdf",
+        "asset_id": 927673323
+      }
+    },
     {
       "id": "dell-vostro-16-5630-213230-2-bv-cad-cac48e",
       "title": "dELL Vostro 16 5630 213230 -2 BV CAD",
