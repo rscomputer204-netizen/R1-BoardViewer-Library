@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:55Z",
+  "updated": "2026-12-23T11:48:04Z",
   "models": [
+    {
+      "id": "dell-xps-14z-compal-la-7451p-rev-1-0-sch-caa8be",
+      "title": "Dell XPS 14z Compal LA-7451P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:48:00Z",
+      "updated": "2026-12-23T11:48:00Z",
+      "release_id": 494498385,
+      "tag": "m-dell-xps-14z-compal-la-7451p-rev-1-0-sch-caa8be",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_14z_Compal_LA-7451P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell XPS 14z Compal LA-7451P Rev 1.0 Schematics.pdf",
+        "size": 1239834,
+        "sha256": "f552630924f0eed226a898f2299d17362ae76c6543f6dd74a90cefffff0b156f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-14z-compal-la-7451p-rev-1-0-sch-caa8be/Dell_XPS_14z_Compal_LA-7451P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927716145
+      }
+    },
     {
       "id": "dell-xps-14-compal-qlm00-la-7841p-rev-1-761281",
       "title": "Dell XPS 14 Compal QLM00 LA-7841P Rev 1.0(X04) Schematics",
