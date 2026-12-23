@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:50:57Z",
+  "updated": "2026-12-23T16:51:09Z",
   "models": [
+    {
+      "id": "06-electrical-part-list-b4b0c6",
+      "title": "06_Electrical Part List",
+      "description": "",
+      "added": "2026-12-23T16:51:06Z",
+      "updated": "2026-12-23T16:51:06Z",
+      "release_id": 494915733,
+      "tag": "m-06-electrical-part-list-b4b0c6",
+      "board": null,
+      "pdf": {
+        "name": "06_Electrical_Part_List.pdf",
+        "original_name": "06_Electrical Part List.pdf",
+        "size": 46836,
+        "sha256": "4c7f737df5140ac6b52515c99e7555b1ea18a1a4dc1e70dac8b7625e2f3b7a37",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-06-electrical-part-list-b4b0c6/06_Electrical_Part_List.pdf",
+        "asset_id": 929228188
+      }
+    },
     {
       "id": "06-alignment-adjustment-f37e01",
       "title": "06_Alignment & Adjustment",
