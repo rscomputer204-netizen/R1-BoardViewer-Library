@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:33:31Z",
+  "updated": "2026-12-23T12:33:43Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-li37-li39-quanta-e-1191e9",
+      "title": "Fujitsu Siemens Amilo Li37_Li39 Quanta EF7 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:33:39Z",
+      "updated": "2026-12-23T12:33:39Z",
+      "release_id": 494556269,
+      "tag": "m-fujitsu-siemens-amilo-li37-li39-quanta-e-1191e9",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Li37_Li39_Quanta_EF7_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Li37_Li39 Quanta EF7 Rev1A Schematic.pdf",
+        "size": 749979,
+        "sha256": "3e754c6cbe092f1f2d99e4c396bc794442dd649bcbcbbfd0c8a5159f248064bd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-li37-li39-quanta-e-1191e9/Fujitsu_Siemens_Amilo_Li37_Li39_Quanta_EF7_Rev1A_Schematic.pdf",
+        "asset_id": 927933876
+      }
+    },
     {
       "id": "fujitsu-lifebook-s7220-quanta-fj3-rev1a-aebeaa",
       "title": "Fujitsu LifeBook S7220 Quanta FJ3 Rev1A schematic",
