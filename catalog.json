@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:56:39Z",
+  "updated": "2026-12-23T14:56:52Z",
   "models": [
+    {
+      "id": "hp-dv7t-intel-compal-la-4082p-vader-disc-57553d",
+      "title": "HP DV7t Intel COMPAL LA-4082P Vader discrete Rev 0.4 schematics",
+      "description": "",
+      "added": "2026-12-23T14:56:47Z",
+      "updated": "2026-12-23T14:56:47Z",
+      "release_id": 494756251,
+      "tag": "m-hp-dv7t-intel-compal-la-4082p-vader-disc-57553d",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV7t_Intel_COMPAL_LA-4082P_Vader_discrete_Rev_0.4_schematics.pdf",
+        "original_name": "HP DV7t Intel COMPAL LA-4082P Vader discrete Rev 0.4 schematics.pdf",
+        "size": 1011098,
+        "sha256": "8675544e606e93e6f8988725bccf3fbfa85b201b59650e0b935a9e4cd3f43186",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv7t-intel-compal-la-4082p-vader-disc-57553d/HP_DV7t_Intel_COMPAL_LA-4082P_Vader_discrete_Rev_0.4_schematics.pdf",
+        "asset_id": 928641850
+      }
+    },
     {
       "id": "hp-dv6-dv7-quanta-lx6-7-liverpool-daolx6-a872d8",
       "title": "HP DV6-DV7 Quanta LX6_7 (Liverpool) DAOLX6MB6F2 Rev 1A Schematics",
