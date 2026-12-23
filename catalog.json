@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:06:48Z",
+  "updated": "2026-12-23T12:07:01Z",
   "models": [
+    {
+      "id": "wistron-pinehill-13-3-kbl-r-17910-17910-08f480",
+      "title": "Wistron Pinehill 13.3 KBL-R 17910 17910-1 PDF",
+      "description": "",
+      "added": "2026-12-23T12:06:55Z",
+      "updated": "2026-12-23T12:06:55Z",
+      "release_id": 494522048,
+      "tag": "m-wistron-pinehill-13-3-kbl-r-17910-17910-08f480",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_Pinehill_13.3_KBL-R_17910_17910-1_PDF.pdf",
+        "original_name": "Wistron Pinehill 13.3 KBL-R 17910  17910-1 PDF  .pdf",
+        "size": 3671852,
+        "sha256": "ce0a1b7b48d2dca5ced72ee357905c23838fe0e003d601ccabbc4a6a1a0273d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-pinehill-13-3-kbl-r-17910-17910-08f480/Wistron_Pinehill_13.3_KBL-R_17910_17910-1_PDF.pdf",
+        "asset_id": 927807407
+      }
+    },
     {
       "id": "wistron-mocha-3-lenovo-thinkpad-x201-a0e422",
       "title": "WISTRON MOCHA-3 (LENOVO THINKPAD X201)",
