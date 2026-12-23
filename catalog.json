@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:03:43Z",
+  "updated": "2026-12-23T11:03:55Z",
   "models": [
+    {
+      "id": "dell-inspiron-b120-b130-1300-wistron-key-915a48",
+      "title": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SCSec",
+      "description": "",
+      "added": "2026-12-23T11:03:49Z",
+      "updated": "2026-12-23T11:03:49Z",
+      "release_id": 494444106,
+      "tag": "m-dell-inspiron-b120-b130-1300-wistron-key-915a48",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_B120_B130_1300_WISTRON_KEY_WEST_DK1_REV_SCSec.pdf",
+        "original_name": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SCSec.pdf",
+        "size": 753892,
+        "sha256": "260a2f55aac6869a7d1770e3873ef49f739bab9cbcf76a07cf6de4df6492d4a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-b120-b130-1300-wistron-key-915a48/Dell_Inspiron_B120_B130_1300_WISTRON_KEY_WEST_DK1_REV_SCSec.pdf",
+        "asset_id": 927508292
+      }
+    },
     {
       "id": "dell-inspiron-9400-compal-la-2881p-rev-2-1f6f4f",
       "title": "Dell Inspiron 9400 Compal LA-2881P Rev 2.0 Schematics",
