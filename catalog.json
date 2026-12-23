@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:57:45Z",
+  "updated": "2026-12-23T12:57:55Z",
   "models": [
+    {
+      "id": "gateway-nv44-nv48-quanta-z06-rev1a-schem-1e2223",
+      "title": "Gateway NV44_NV48 Quanta Z06 Rev1A Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:57:51Z",
+      "updated": "2026-12-23T12:57:51Z",
+      "release_id": 494588290,
+      "tag": "m-gateway-nv44-nv48-quanta-z06-rev1a-schem-1e2223",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV44_NV48_Quanta_Z06_Rev1A_Schematic_Diagram.pdf",
+        "original_name": "Gateway NV44_NV48 Quanta Z06 Rev1A Schematic Diagram.pdf",
+        "size": 1162662,
+        "sha256": "2ee613d23b68ed6afa4f1b09871c8263ba868a11dd51fa8306b4b3acc72fb0d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv44-nv48-quanta-z06-rev1a-schem-1e2223/Gateway_NV44_NV48_Quanta_Z06_Rev1A_Schematic_Diagram.pdf",
+        "asset_id": 928051199
+      }
+    },
     {
       "id": "gateway-no51-inventec-bad50-bxd50-reva02-210088",
       "title": "Gateway NO51 Inventec BAD50_BXD50 RevA02 Schematic",
