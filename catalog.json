@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:18:14Z",
+  "updated": "2026-12-23T14:18:44Z",
   "models": [
+    {
+      "id": "compal-la-8441p-qau20-rev-0-1-c83617",
+      "title": "COMPAL LA-8441P QAU20 REV 0.1",
+      "description": "",
+      "added": "2026-12-23T14:18:21Z",
+      "updated": "2026-12-23T14:18:21Z",
+      "release_id": 494700829,
+      "tag": "m-compal-la-8441p-qau20-rev-0-1-c83617",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-8441P_QAU20_REV_0.1.pdf",
+        "original_name": "COMPAL LA-8441P QAU20 REV 0.1.pdf",
+        "size": 935593,
+        "sha256": "955b2ef484d045ab0412b732dc8d22d359fe1a696f5cb65b0dc460bfd288a7a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8441p-qau20-rev-0-1-c83617/COMPAL_LA-8441P_QAU20_REV_0.1.pdf",
+        "asset_id": 928449859
+      }
+    },
     {
       "id": "compal-la-8262p-r10-thinkpad-edge-s430-fe7eca",
       "title": "COMPAL LA-8262P R10 (THINKPAD EDGE S430)",
