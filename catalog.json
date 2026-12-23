@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:52:51Z",
+  "updated": "2026-12-23T11:53:02Z",
   "models": [
+    {
+      "id": "dell-inspiro-15r-3537-la9982p-r30-laptop-b3f427",
+      "title": "dell-inspiro-15r-3537-la9982p-r30-laptop-schematics",
+      "description": "",
+      "added": "2026-12-23T11:52:57Z",
+      "updated": "2026-12-23T11:52:57Z",
+      "release_id": 494504690,
+      "tag": "m-dell-inspiro-15r-3537-la9982p-r30-laptop-b3f427",
+      "board": null,
+      "pdf": {
+        "name": "dell-inspiro-15r-3537-la9982p-r30-laptop-schematics.pdf",
+        "original_name": "dell-inspiro-15r-3537-la9982p-r30-laptop-schematics.pdf",
+        "size": 2204973,
+        "sha256": "b9a052433deae0c4ab4eb087b44382ddf8e35d065175b508b4d0b5679ec0a980",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiro-15r-3537-la9982p-r30-laptop-b3f427/dell-inspiro-15r-3537-la9982p-r30-laptop-schematics.pdf",
+        "asset_id": 927742250
+      }
+    },
     {
       "id": "dell-latitude-3550-zal50-zal60-la-b072p-680fb8",
       "title": "Dell_Latitude_3550_ZAL50,_ZAL60_LA_B072P_LA_B071P_r0_1_1_1 PDF",
