@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:54:26Z",
+  "updated": "2026-12-23T16:54:37Z",
   "models": [
+    {
+      "id": "09-gt-c3510l-tshoo-6-a8e58b",
+      "title": "09-GT-C3510L-TSHOO-6",
+      "description": "",
+      "added": "2026-12-23T16:54:33Z",
+      "updated": "2026-12-23T16:54:33Z",
+      "release_id": 494920021,
+      "tag": "m-09-gt-c3510l-tshoo-6-a8e58b",
+      "board": null,
+      "pdf": {
+        "name": "09-GT-C3510L-TSHOO-6.pdf",
+        "original_name": "09-GT-C3510L-TSHOO-6.pdf",
+        "size": 1709731,
+        "sha256": "888f49e312fa626d607bfa4b38b06dff8a8bd013e8e90ffe39e65002173ecd46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-09-gt-c3510l-tshoo-6-a8e58b/09-GT-C3510L-TSHOO-6.pdf",
+        "asset_id": 929246180
+      }
+    },
     {
       "id": "09-electrical-part-list-b6b573",
       "title": "09_Electrical Part List",
