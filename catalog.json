@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:49:56Z",
+  "updated": "2026-12-23T14:50:07Z",
   "models": [
+    {
+      "id": "hp-compaq-nx7400-inventec-gallo1-0-rev-a-be5af5",
+      "title": "HP Compaq nx7400 Inventec Gallo1.0 Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:50:03Z",
+      "updated": "2026-12-23T14:50:03Z",
+      "release_id": 494746588,
+      "tag": "m-hp-compaq-nx7400-inventec-gallo1-0-rev-a-be5af5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx7400_Inventec_Gallo1.0_Rev_A01_Schematics.pdf",
+        "original_name": "HP Compaq nx7400 Inventec Gallo1.0 Rev A01 Schematics.pdf",
+        "size": 877329,
+        "sha256": "0085e86674d7bba475e4c685776fbcaeedda893de720a2a9a82969779b58debb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx7400-inventec-gallo1-0-rev-a-be5af5/HP_Compaq_nx7400_Inventec_Gallo1.0_Rev_A01_Schematics.pdf",
+        "asset_id": 928608221
+      }
+    },
     {
       "id": "hp-compaq-nx7010-compal-la-1701-rev-2-0-4d858d",
       "title": "HP Compaq nx7010 COMPAL LA-1701 Rev 2.0 Schemitcs",
