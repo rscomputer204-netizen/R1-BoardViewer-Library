@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:33:17Z",
+  "updated": "2026-12-23T13:33:26Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ip900-l-rev-1-01-f2ca74",
+      "title": "GIGABYTE GA-8IP900-L - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:33:21Z",
+      "updated": "2026-12-23T13:33:21Z",
+      "release_id": 494637586,
+      "tag": "m-gigabyte-ga-8ip900-l-rev-1-01-f2ca74",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IP900-L_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8IP900-L - REV 1.01.pdf",
+        "size": 973800,
+        "sha256": "7671b2095f5ceae4ee5567a276a62221930cad930fc78ba573e5fd37248d9749",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ip900-l-rev-1-01-f2ca74/GIGABYTE_GA-8IP900-L_-_REV_1.01.pdf",
+        "asset_id": 928220867
+      }
+    },
     {
       "id": "gigabyte-ga-8ip900-rev-1-01-5adb61",
       "title": "GIGABYTE GA-8IP900 - REV 1.01",
