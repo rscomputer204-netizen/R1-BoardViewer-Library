@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:56:34Z",
+  "updated": "2026-12-23T17:56:47Z",
   "models": [
+    {
+      "id": "f480i-service-manual-8e1af0",
+      "title": "F480i Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:56:42Z",
+      "updated": "2026-12-23T17:56:42Z",
+      "release_id": 495000476,
+      "tag": "m-f480i-service-manual-8e1af0",
+      "board": null,
+      "pdf": {
+        "name": "F480i_Service_Manual.pdf",
+        "original_name": "F480i Service Manual.PDF",
+        "size": 3647282,
+        "sha256": "b3bed1d7a7962bf6ad2ab610922738d9a5dcf2cb61cc491454a80958eed4a65a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f480i-service-manual-8e1af0/F480i_Service_Manual.pdf",
+        "asset_id": 929558642
+      }
+    },
     {
       "id": "f250l-service-schematics-rev0-1-efrcom-b8892d",
       "title": "F250L Service Schematics rev0.1_efrcom",
