@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:19:09Z",
+  "updated": "2026-12-23T17:19:26Z",
   "models": [
+    {
+      "id": "axon-pro-user-manual-english-a9f25d",
+      "title": "Axon_Pro_User_Manual_English",
+      "description": "",
+      "added": "2026-12-23T17:19:18Z",
+      "updated": "2026-12-23T17:19:18Z",
+      "release_id": 494952829,
+      "tag": "m-axon-pro-user-manual-english-a9f25d",
+      "board": null,
+      "pdf": {
+        "name": "Axon_Pro_User_Manual_English.pdf",
+        "original_name": "Axon_Pro_User_Manual_English.pdf",
+        "size": 6708110,
+        "sha256": "43036907b5bd68282aba69e3eb52aea2c89174566b75bc960a21a52cf679fb7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-axon-pro-user-manual-english-a9f25d/Axon_Pro_User_Manual_English.pdf",
+        "asset_id": 929374348
+      }
+    },
     {
       "id": "axon-10-pro-english-6c72a3",
       "title": "Axon_10_Pro_English",
