@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:32:11Z",
+  "updated": "2026-12-23T12:32:23Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-ce55m7-wistron-j361y-sb-ecf2e3",
+      "title": "Fujitsu LifeBook CE55M7 Wistron J361Y-SB RevV3.06 schematic",
+      "description": "",
+      "added": "2026-12-23T12:32:18Z",
+      "updated": "2026-12-23T12:32:18Z",
+      "release_id": 494554506,
+      "tag": "m-fujitsu-lifebook-ce55m7-wistron-j361y-sb-ecf2e3",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_CE55M7_Wistron_J361Y-SB_RevV3.06_schematic.pdf",
+        "original_name": "Fujitsu LifeBook CE55M7 Wistron J361Y-SB RevV3.06 schematic.pdf",
+        "size": 1233772,
+        "sha256": "a2941a60b50658ce5c91e7eb9be77e6dd761657c5070a3a528b1999c1740ba0d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-ce55m7-wistron-j361y-sb-ecf2e3/Fujitsu_LifeBook_CE55M7_Wistron_J361Y-SB_RevV3.06_schematic.pdf",
+        "asset_id": 927926222
+      }
+    },
     {
       "id": "fujitsu-lifebook-ah530-ah531-quanta-fh5-59ea8a",
       "title": "Fujitsu LifeBook AH530_AH531 Quanta FH5 Rev1A Schematic",
