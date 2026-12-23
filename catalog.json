@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:41:01Z",
+  "updated": "2026-12-23T10:41:12Z",
   "models": [
+    {
+      "id": "dell-alienware-m14x-compal-la-6801p-rev0-13ae5a",
+      "title": "Dell Alienware M14x Compal LA-6801P Rev0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:41:07Z",
+      "updated": "2026-12-23T10:41:07Z",
+      "release_id": 494415377,
+      "tag": "m-dell-alienware-m14x-compal-la-6801p-rev0-13ae5a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M14x_Compal_LA-6801P_Rev0.3_Schematics.pdf",
+        "original_name": "Dell Alienware M14x Compal LA-6801P Rev0.3 Schematics.pdf",
+        "size": 1562512,
+        "sha256": "dcd5da0528f97771d8f0629a8c9efb278a1b17b53de72f6589bcefcbd61835cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m14x-compal-la-6801p-rev0-13ae5a/Dell_Alienware_M14x_Compal_LA-6801P_Rev0.3_Schematics.pdf",
+        "asset_id": 927394449
+      }
+    },
     {
       "id": "dell-alienware-m11x-r3-compal-la-6961p-r-9e389e",
       "title": "Dell Alienware M11x R3 Compal LA-6961P Rev0.4 Schematics",
