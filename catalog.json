@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:49:43Z",
+  "updated": "2026-12-23T11:49:54Z",
   "models": [
+    {
+      "id": "dell-xps-m140-wistron-04242-db1-schemati-08b776",
+      "title": "Dell XPS M140 Wistron 04242 DB1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:49:50Z",
+      "updated": "2026-12-23T11:49:50Z",
+      "release_id": 494500737,
+      "tag": "m-dell-xps-m140-wistron-04242-db1-schemati-08b776",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M140_Wistron_04242_DB1_Schematic.pdf",
+        "original_name": "Dell XPS M140 Wistron 04242 DB1 Schematic.pdf",
+        "size": 774652,
+        "sha256": "0b627842e92d4721e55f69f05c871f2313894d27aee1671a5702e535a46ac332",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m140-wistron-04242-db1-schemati-08b776/Dell_XPS_M140_Wistron_04242_DB1_Schematic.pdf",
+        "asset_id": 927726261
+      }
+    },
     {
       "id": "dell-xps-l501-l502-l502x-gm6c-discrete-u-7b4777",
       "title": "Dell XPS L501 L502 L502X GM6C Discrete & UMA Schematics",
