@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:35Z",
+  "updated": "2026-12-23T12:04:47Z",
   "models": [
+    {
+      "id": "rogue-one-13-8l-17925-1-e2d3c4",
+      "title": "ROGUE ONE 13 8L 17925-1",
+      "description": "",
+      "added": "2026-12-23T12:04:42Z",
+      "updated": "2026-12-23T12:04:42Z",
+      "release_id": 494519255,
+      "tag": "m-rogue-one-13-8l-17925-1-e2d3c4",
+      "board": {
+        "name": "ROGUE_ONE_13_8L_17925-1.cad",
+        "original_name": "ROGUE ONE 13 8L 17925-1.cad",
+        "size": 1103535,
+        "sha256": "8066ec8fe4931bc40d2d6880f6deead606c19ae14afbb20c347874127577927c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-rogue-one-13-8l-17925-1-e2d3c4/ROGUE_ONE_13_8L_17925-1.cad",
+        "asset_id": 927796402
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-v07-da0v07mbad1-rev-1a-dell-a15bdb",
       "title": "Quanta_V07_DA0V07MBAD1_Rev_1A_Dell",
