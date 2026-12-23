@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:17Z",
+  "updated": "2026-12-23T17:10:29Z",
   "models": [
+    {
+      "id": "altair-z433-eng-681d61",
+      "title": "Altair_Z433_Eng",
+      "description": "",
+      "added": "2026-12-23T17:10:25Z",
+      "updated": "2026-12-23T17:10:25Z",
+      "release_id": 494941109,
+      "tag": "m-altair-z433-eng-681d61",
+      "board": null,
+      "pdf": {
+        "name": "Altair_Z433_Eng.pdf",
+        "original_name": "Altair_Z433_Eng.pdf",
+        "size": 1484381,
+        "sha256": "334e516f322f20a25986c10f209ab41ba89997560bc9e2ec66b00b748dd33b37",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-altair-z433-eng-681d61/Altair_Z433_Eng.pdf",
+        "asset_id": 929330129
+      }
+    },
     {
       "id": "all-in-one-lenovo-ideacentre-c560-compal-36f0a7",
       "title": "All-in-One Lenovo IdeaCentre C560 compal LA-A061p Rev1.0 schematic",
