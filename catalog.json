@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:35:26Z",
+  "updated": "2026-12-23T17:35:38Z",
   "models": [
+    {
+      "id": "d520-pcb-gh68-10734a-pdiag-14-085060",
+      "title": "D520_PCB_GH68-10734A-PDIAG-14",
+      "description": "",
+      "added": "2026-12-23T17:35:34Z",
+      "updated": "2026-12-23T17:35:34Z",
+      "release_id": 494973750,
+      "tag": "m-d520-pcb-gh68-10734a-pdiag-14-085060",
+      "board": null,
+      "pdf": {
+        "name": "D520_PCB_GH68-10734A-PDIAG-14.pdf",
+        "original_name": "D520_PCB_GH68-10734A-PDIAG-14.pdf",
+        "size": 120071,
+        "sha256": "8690ed201c4427a2ad94d34b12f61a9a650f34cdb7284d47f1c300be88c1a0b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d520-pcb-gh68-10734a-pdiag-14-085060/D520_PCB_GH68-10734A-PDIAG-14.pdf",
+        "asset_id": 929455578
+      }
+    },
     {
       "id": "1461-xb-atlinks-es26920ge2-r-7ae025",
       "title": "ÐÐ¥-Ð¢Ð¡1461ÐXB_Atlinks es26920ge2-r",
