@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:45Z",
+  "updated": "2026-12-23T12:14:55Z",
   "models": [
+    {
+      "id": "la-9104p-la-9101p-top-aa32cd",
+      "title": "LA-9104P LA-9101P TOP",
+      "description": "",
+      "added": "2026-12-23T12:14:51Z",
+      "updated": "2026-12-23T12:14:51Z",
+      "release_id": 494531684,
+      "tag": "m-la-9104p-la-9101p-top-aa32cd",
+      "board": null,
+      "pdf": {
+        "name": "LA-9104P_LA-9101P_TOP.pdf",
+        "original_name": "LA-9104P LA-9101P TOP.pdf",
+        "size": 182996,
+        "sha256": "ad0e8caf98019ee74dee47cad31e58a84fe928bfa47707bd94c347e0f0675b71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-9104p-la-9101p-top-aa32cd/LA-9104P_LA-9101P_TOP.pdf",
+        "asset_id": 927844582
+      }
+    },
     {
       "id": "la-9104p-la-9101p-bot-0a1248",
       "title": "LA-9104P LA-9101P BOT",
