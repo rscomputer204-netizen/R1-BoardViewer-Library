@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:29:12Z",
+  "updated": "2026-12-23T14:29:22Z",
   "models": [
+    {
+      "id": "hp-11-da0y0emb6c0-rocher-y0e-6l-c37ca5",
+      "title": "HP 11 DA0Y0EMB6C0 Rocher Y0E 6L",
+      "description": "",
+      "added": "2026-12-23T14:29:18Z",
+      "updated": "2026-12-23T14:29:18Z",
+      "release_id": 494716203,
+      "tag": "m-hp-11-da0y0emb6c0-rocher-y0e-6l-c37ca5",
+      "board": null,
+      "pdf": {
+        "name": "HP_11_DA0Y0EMB6C0_Rocher_Y0E_6L.pdf",
+        "original_name": "HP 11 DA0Y0EMB6C0 Rocher Y0E 6L.pdf",
+        "size": 907789,
+        "sha256": "f056534b6e8533bfaf41d7da7eb73dd191dce70de102e7ab411bf46ad7bbc0b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-11-da0y0emb6c0-rocher-y0e-6l-c37ca5/HP_11_DA0Y0EMB6C0_Rocher_Y0E_6L.pdf",
+        "asset_id": 928505976
+      }
+    },
     {
       "id": "hp-8-1401-tablet-hp-8-1401-tablet-user-g-d23ca2",
       "title": "HP 8 1401 Tablet - HP 8 1401 Tablet User Guide",
