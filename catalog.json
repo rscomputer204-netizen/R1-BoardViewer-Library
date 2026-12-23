@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:08:16Z",
+  "updated": "2026-12-23T11:08:27Z",
   "models": [
+    {
+      "id": "dell-insprion-17r-n7010-quanta-um9b-c-di-b73232",
+      "title": "Dell Insprion 17R N7010 Quanta UM9B-C Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:08:22Z",
+      "updated": "2026-12-23T11:08:22Z",
+      "release_id": 494449826,
+      "tag": "m-dell-insprion-17r-n7010-quanta-um9b-c-di-b73232",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Insprion_17R_N7010_Quanta_UM9B-C_Discrete_Schematics.pdf",
+        "original_name": "Dell Insprion 17R N7010 Quanta UM9B-C Discrete Schematics.pdf",
+        "size": 975667,
+        "sha256": "452b7d88a9dd1dc0e23221ff7342e4c7450aa32978586f7c2cee55204e19f34d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-insprion-17r-n7010-quanta-um9b-c-di-b73232/Dell_Insprion_17R_N7010_Quanta_UM9B-C_Discrete_Schematics.pdf",
+        "asset_id": 927530367
+      }
+    },
     {
       "id": "dell-insprion-17r-n7010-quanta-um9-uma-s-644202",
       "title": "Dell Insprion 17R N7010 Quanta UM9 UMA Schematics",
