@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:22:43Z",
+  "updated": "2026-12-23T17:22:55Z",
   "models": [
+    {
+      "id": "ba92-05109a-85d11b",
+      "title": "BA92-05109A",
+      "description": "",
+      "added": "2026-12-23T17:22:51Z",
+      "updated": "2026-12-23T17:22:51Z",
+      "release_id": 494957488,
+      "tag": "m-ba92-05109a-85d11b",
+      "board": {
+        "name": "BA92-05109A.cad",
+        "original_name": "BA92-05109A.cad",
+        "size": 2236995,
+        "sha256": "92b4ceabeadc463a40a8c8d52ea0e17c81be4a48a41a3222e791953a46aca226",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ba92-05109a-85d11b/BA92-05109A.cad",
+        "asset_id": 929393446
+      },
+      "pdf": null
+    },
     {
       "id": "b7722i-service-manual-e71007",
       "title": "B7722i Service Manual",
