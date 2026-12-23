@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:46:20Z",
+  "updated": "2026-12-23T07:46:28Z",
   "models": [
+    {
+      "id": "asus-t12r-t12rg-rev2-0-schematic-diagram-b09f96",
+      "title": "ASUS T12R T12RG Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:46:24Z",
+      "updated": "2026-12-23T07:46:24Z",
+      "release_id": 494200927,
+      "tag": "m-asus-t12r-t12rg-rev2-0-schematic-diagram-b09f96",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T12R_T12RG_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS T12R T12RG Rev2.0 Schematic Diagram.pdf",
+        "size": 949205,
+        "sha256": "e2276ad6d6f3b5aababd1fc3414cc7ccca103c74b0d1ee54738e8de86753c205",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t12r-t12rg-rev2-0-schematic-diagram-b09f96/ASUS_T12R_T12RG_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926583277
+      }
+    },
     {
       "id": "asus-t12m-rev1-1-schematic-diagram-bba364",
       "title": "ASUS T12M Rev1.1 Schematic Diagram",
