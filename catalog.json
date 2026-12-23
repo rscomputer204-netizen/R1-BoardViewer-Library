@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:26Z",
+  "updated": "2026-12-23T11:18:37Z",
   "models": [
+    {
+      "id": "dell-latitude-e4200-compal-la-4291p-rev-02c495",
+      "title": "Dell Latitude E4200 Compal LA-4291P Rev 0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:18:33Z",
+      "updated": "2026-12-23T11:18:33Z",
+      "release_id": 494462491,
+      "tag": "m-dell-latitude-e4200-compal-la-4291p-rev-02c495",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E4200_Compal_LA-4291P_Rev_0.1_Schematic.pdf",
+        "original_name": "Dell Latitude E4200 Compal LA-4291P Rev 0.1 Schematic.pdf",
+        "size": 945420,
+        "sha256": "26a6479732eb5303dd6312e88d5aad2fe832948b7c2e34c37b7a837307b68ed5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e4200-compal-la-4291p-rev-02c495/Dell_Latitude_E4200_Compal_LA-4291P_Rev_0.1_Schematic.pdf",
+        "asset_id": 927578285
+      }
+    },
     {
       "id": "dell-latitude-e3340-dlr30-13229-1-a00-19d555",
       "title": "DELL Latitude E3340 DLR30 13229-1 A00",
