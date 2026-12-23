@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:51:48Z",
+  "updated": "2026-12-23T16:52:03Z",
   "models": [
+    {
+      "id": "07-gt-c3782-direy-7-a05c24",
+      "title": "07-GT-C3782-Direy-7",
+      "description": "",
+      "added": "2026-12-23T16:51:56Z",
+      "updated": "2026-12-23T16:51:56Z",
+      "release_id": 494916804,
+      "tag": "m-07-gt-c3782-direy-7-a05c24",
+      "board": null,
+      "pdf": {
+        "name": "07-GT-C3782-Direy-7.pdf",
+        "original_name": "07-GT-C3782-Direy-7.pdf",
+        "size": 2356514,
+        "sha256": "37da81377ecf52ee48ca1560f096ef21b91abbbc6e0be4ecc04d99b1379e11f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-07-gt-c3782-direy-7-a05c24/07-GT-C3782-Direy-7.pdf",
+        "asset_id": 929232788
+      }
+    },
     {
       "id": "07-block-diagram-69921f",
       "title": "07_Block Diagram",
