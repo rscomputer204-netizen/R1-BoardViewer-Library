@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:42:24Z",
+  "updated": "2026-12-23T17:42:36Z",
   "models": [
+    {
+      "id": "e910-schematics-rev2-9-1005-ea2408",
+      "title": "E910_Schematics_REV2_9_1005",
+      "description": "",
+      "added": "2026-12-23T17:42:32Z",
+      "updated": "2026-12-23T17:42:32Z",
+      "release_id": 494982811,
+      "tag": "m-e910-schematics-rev2-9-1005-ea2408",
+      "board": null,
+      "pdf": {
+        "name": "E910_Schematics_REV2_9_1005.pdf",
+        "original_name": "E910_Schematics_REV2_9_1005.pdf",
+        "size": 290352,
+        "sha256": "48de5cd503d9e4de72b9b90ebdb34daa75afff3360e2eb83cfc4b533ec4af53d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e910-schematics-rev2-9-1005-ea2408/E910_Schematics_REV2_9_1005.pdf",
+        "asset_id": 929488328
+      }
+    },
     {
       "id": "e900-schematics-f7288e",
       "title": "E900_Schematics",
