@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:46:51Z",
+  "updated": "2026-12-23T07:46:59Z",
   "models": [
+    {
+      "id": "asus-t13m-rev1-1-schematic-diagram-286dbe",
+      "title": "ASUS T13M Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:46:56Z",
+      "updated": "2026-12-23T07:46:56Z",
+      "release_id": 494201503,
+      "tag": "m-asus-t13m-rev1-1-schematic-diagram-286dbe",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T13M_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS T13M Rev1.1 Schematic Diagram.pdf",
+        "size": 741426,
+        "sha256": "0af462b918015120612114a6d60072a0b0badd4a85f3f7f99f7040088fd65693",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t13m-rev1-1-schematic-diagram-286dbe/ASUS_T13M_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926585543
+      }
+    },
     {
       "id": "asus-t13fv-rev1-11-schematic-diagram-0171b4",
       "title": "ASUS T13Fv Rev1.11 Schematic Diagram",
