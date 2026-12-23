@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:31Z",
+  "updated": "2026-12-23T14:47:40Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6400-compal-la-2952p-uma-rev-7123b3",
+      "title": "HP Compaq nc6400 Compal LA-2952P UMA Rev 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:47:36Z",
+      "updated": "2026-12-23T14:47:36Z",
+      "release_id": 494743016,
+      "tag": "m-hp-compaq-nc6400-compal-la-2952p-uma-rev-7123b3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc6400_Compal_LA-2952P_UMA_Rev_1.0_Schematic.pdf",
+        "original_name": "HP Compaq nc6400 Compal LA-2952P UMA Rev 1.0 Schematic.pdf",
+        "size": 848877,
+        "sha256": "c0e4e6d465c3f7456defdabf5ca8c670971a280f71139a071f2c955aee5aa056",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6400-compal-la-2952p-uma-rev-7123b3/HP_Compaq_nc6400_Compal_LA-2952P_UMA_Rev_1.0_Schematic.pdf",
+        "asset_id": 928597141
+      }
+    },
     {
       "id": "hp-compaq-nc6400-compal-la-2951p-discret-bf480c",
       "title": "HP Compaq nc6400 Compal LA-2951P Discrete Rev 1.0 Schematic",
