@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:27:47Z",
+  "updated": "2026-12-23T17:27:59Z",
   "models": [
+    {
+      "id": "c3050-service-schematics-rev0-3-efrcom-9b2359",
+      "title": "C3050 Service Schematics rev0.3_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:27:56Z",
+      "updated": "2026-12-23T17:27:56Z",
+      "release_id": 494963876,
+      "tag": "m-c3050-service-schematics-rev0-3-efrcom-9b2359",
+      "board": null,
+      "pdf": {
+        "name": "C3050_Service_Schematics_rev0.3_efrcom.pdf",
+        "original_name": "C3050 Service Schematics rev0.3_efrcom.pdf",
+        "size": 477908,
+        "sha256": "fe11b7cbe0934421583e5b9dddb694e233c2823b5f11620d7707825aff5000af",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3050-service-schematics-rev0-3-efrcom-9b2359/C3050_Service_Schematics_rev0.3_efrcom.pdf",
+        "asset_id": 929419496
+      }
+    },
     {
       "id": "c450-sm-2521ae",
       "title": "C450_sm",
