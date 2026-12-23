@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:28Z",
+  "updated": "2026-12-23T08:04:37Z",
   "models": [
+    {
+      "id": "asus-f3sc-f3sv-r2-0-schematics-872305",
+      "title": "asus_f3sc,_f3sv_r2.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:04:32Z",
+      "updated": "2026-12-23T08:04:32Z",
+      "release_id": 494219701,
+      "tag": "m-asus-f3sc-f3sv-r2-0-schematics-872305",
+      "board": null,
+      "pdf": {
+        "name": "asus_f3sc_f3sv_r2.0_schematics.pdf",
+        "original_name": "asus_f3sc,_f3sv_r2.0_schematics.pdf",
+        "size": 3255648,
+        "sha256": "8433abe113b1656936c3209289fe43e5e66190a1cbffafdcd660ceba2b5b4e8a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3sc-f3sv-r2-0-schematics-872305/asus_f3sc_f3sv_r2.0_schematics.pdf",
+        "asset_id": 926657854
+      }
+    },
     {
       "id": "asus-eee-pc-t91-r12g-c675c5",
       "title": "ASUS_eee_pc_T91_R12G",
