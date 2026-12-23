@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:10:56Z",
+  "updated": "2026-12-23T15:11:07Z",
   "models": [
+    {
+      "id": "hp-omen-15-ax-dag35amb8e0-rev-e-pdf-7917a6",
+      "title": "HP OMEN 15-AX DAG35AMB8E0 REV E PDF",
+      "description": "",
+      "added": "2026-12-23T15:11:03Z",
+      "updated": "2026-12-23T15:11:03Z",
+      "release_id": 494777291,
+      "tag": "m-hp-omen-15-ax-dag35amb8e0-rev-e-pdf-7917a6",
+      "board": null,
+      "pdf": {
+        "name": "HP_OMEN_15-AX_DAG35AMB8E0_REV_E_PDF.pdf",
+        "original_name": "HP OMEN 15-AX DAG35AMB8E0 REV E PDF .pdf",
+        "size": 1215606,
+        "sha256": "81cb245eb416b53b472ef1260bced2541e8ab34c2de6100a724cae9d415a017f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omen-15-ax-dag35amb8e0-rev-e-pdf-7917a6/HP_OMEN_15-AX_DAG35AMB8E0_REV_E_PDF.pdf",
+        "asset_id": 928717224
+      }
+    },
     {
       "id": "hp-mini-5101-inventec-gucci-1-0-rev-a01-d05ee1",
       "title": "HP MINI 5101 INVENTEC GUCCI 1.0. Rev A01 Schematics",
