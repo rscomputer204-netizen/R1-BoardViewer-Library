@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:58Z",
+  "updated": "2026-12-23T15:10:10Z",
   "models": [
+    {
+      "id": "hp-mini-210-ddr3-quanta-annika1-1-rev-1a-e5565f",
+      "title": "HP Mini 210 DDR3 Quanta Annika1.1 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:10:05Z",
+      "updated": "2026-12-23T15:10:05Z",
+      "release_id": 494775855,
+      "tag": "m-hp-mini-210-ddr3-quanta-annika1-1-rev-1a-e5565f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_210_DDR3_Quanta_Annika1.1_Rev_1A_Schematics.pdf",
+        "original_name": "HP Mini 210 DDR3 Quanta Annika1.1 Rev 1A Schematics.pdf",
+        "size": 744884,
+        "sha256": "7e269748e2efbe6682a5643e14afc8d011778b6bda0dcbd8312a32e496920bba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-210-ddr3-quanta-annika1-1-rev-1a-e5565f/HP_Mini_210_DDR3_Quanta_Annika1.1_Rev_1A_Schematics.pdf",
+        "asset_id": 928712179
+      }
+    },
     {
       "id": "hp-mini-210-ddr2-quanta-annika-rev-1a-sc-694523",
       "title": "HP Mini 210 DDR2 Quanta Annika Rev 1A Schematics",
