@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:48:25Z",
+  "updated": "2026-12-23T11:48:36Z",
   "models": [
+    {
+      "id": "dell-xps-15-9570-la-g341p-cad-bdv-014b42",
+      "title": "Dell XPS 15 9570 LA-G341p (CAD) (BDV)",
+      "description": "",
+      "added": "2026-12-23T11:48:30Z",
+      "updated": "2026-12-23T11:48:30Z",
+      "release_id": 494499030,
+      "tag": "m-dell-xps-15-9570-la-g341p-cad-bdv-014b42",
+      "board": {
+        "name": "Dell_XPS_15_9570_LA-G341p_CAD_BDV.cad",
+        "original_name": "Dell XPS 15 9570 LA-G341p (CAD) (BDV).cad",
+        "size": 3410490,
+        "sha256": "d6a520c278cd18737812f9d23f405678c64ccdc9166b8985ee2e3855e160cda6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15-9570-la-g341p-cad-bdv-014b42/Dell_XPS_15_9570_LA-G341p_CAD_BDV.cad",
+        "asset_id": 927718777
+      },
+      "pdf": null
+    },
     {
       "id": "dell-xps-15-9550-la-c361p-rev-0-0-m00-sc-94daf0",
       "title": "Dell XPS 15 9550 LA-C361P Rev 0.0 (M00) Schematics",
