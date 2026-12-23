@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:18:44Z",
+  "updated": "2026-12-23T14:18:56Z",
   "models": [
+    {
+      "id": "compal-la-9104p-r1-0-759bb3",
+      "title": "COMPAL LA-9104P R1.0",
+      "description": "",
+      "added": "2026-12-23T14:18:49Z",
+      "updated": "2026-12-23T14:18:49Z",
+      "release_id": 494701505,
+      "tag": "m-compal-la-9104p-r1-0-759bb3",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-9104P_R1.0.pdf",
+        "original_name": "COMPAL LA-9104P R1.0.pdf",
+        "size": 4251871,
+        "sha256": "2bebe0cd63cdcd2ecc6441a86be7b802fb64e9e662b25f2794e19699e7a30ea4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-9104p-r1-0-759bb3/COMPAL_LA-9104P_R1.0.pdf",
+        "asset_id": 928452138
+      }
+    },
     {
       "id": "compal-la-8441p-qau20-rev-0-1-c83617",
       "title": "COMPAL LA-8441P QAU20 REV 0.1",
