@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:55:29Z",
+  "updated": "2026-12-23T16:55:46Z",
   "models": [
+    {
+      "id": "11-gt-c3510l-direy-5-0a5d22",
+      "title": "11-GT-C3510L-Direy-5",
+      "description": "",
+      "added": "2026-12-23T16:55:37Z",
+      "updated": "2026-12-23T16:55:37Z",
+      "release_id": 494921450,
+      "tag": "m-11-gt-c3510l-direy-5-0a5d22",
+      "board": null,
+      "pdf": {
+        "name": "11-GT-C3510L-Direy-5.pdf",
+        "original_name": "11-GT-C3510L-Direy-5.pdf",
+        "size": 3037833,
+        "sha256": "170a5a3f9620a3d24c31a83e45dd5739e4446874904a342b710685e561c40bf0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-11-gt-c3510l-direy-5-0a5d22/11-GT-C3510L-Direy-5.pdf",
+        "asset_id": 929251417
+      }
+    },
     {
       "id": "11-reference-information-d433d0",
       "title": "11_Reference Information",
