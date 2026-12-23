@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:00:19Z",
+  "updated": "2026-12-23T15:00:30Z",
   "models": [
+    {
+      "id": "hp-elitebook-6440b-6540b-compal-la-4892p-717639",
+      "title": "HP Elitebook 6440b 6540b Compal LA-4892P Dior UMA Rev 0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:00:26Z",
+      "updated": "2026-12-23T15:00:26Z",
+      "release_id": 494761534,
+      "tag": "m-hp-elitebook-6440b-6540b-compal-la-4892p-717639",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_6440b_6540b_Compal_LA-4892P_Dior_UMA_Rev_0.3_Schematics.pdf",
+        "original_name": "HP Elitebook 6440b 6540b Compal LA-4892P Dior UMA Rev 0.3 Schematics.pdf",
+        "size": 853336,
+        "sha256": "b00309cccc9db8a4b1bb3d73252de21f0f551342e1c86805080aa1bd6a39ccf2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6440b-6540b-compal-la-4892p-717639/HP_Elitebook_6440b_6540b_Compal_LA-4892P_Dior_UMA_Rev_0.3_Schematics.pdf",
+        "asset_id": 928660217
+      }
+    },
     {
       "id": "hp-elitebook-6440b-6540b-compal-la-4891p-6ab7f8",
       "title": "HP EliteBook 6440b 6540b COMPAL LA-4891P KELL00 DIOR Discrete REV 0.1 Schematics",
