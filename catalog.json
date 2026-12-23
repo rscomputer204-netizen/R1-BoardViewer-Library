@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:55:28Z",
+  "updated": "2026-12-23T17:55:40Z",
   "models": [
+    {
+      "id": "f200-service-schematics-rev0-4-efrcom-e80bc8",
+      "title": "F200 Service Schematics rev0.4_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:55:36Z",
+      "updated": "2026-12-23T17:55:36Z",
+      "release_id": 494999189,
+      "tag": "m-f200-service-schematics-rev0-4-efrcom-e80bc8",
+      "board": null,
+      "pdf": {
+        "name": "F200_Service_Schematics_rev0.4_efrcom.pdf",
+        "original_name": "F200 Service Schematics rev0.4_efrcom.pdf",
+        "size": 329154,
+        "sha256": "b9b5a26b781bd6b15946ef377a2d993ee70306acfa03327cd7222807c3a5a16a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f200-service-schematics-rev0-4-efrcom-e80bc8/F200_Service_Schematics_rev0.4_efrcom.pdf",
+        "asset_id": 929552790
+      }
+    },
     {
       "id": "ezp2019-user-manual-9bb742",
       "title": "EZP2019 - User Manual",
