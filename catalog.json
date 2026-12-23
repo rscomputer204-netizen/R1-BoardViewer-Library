@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:16:16Z",
+  "updated": "2026-12-23T08:16:23Z",
   "models": [
+    {
+      "id": "k40-b-1fcdcf",
+      "title": "K40_B",
+      "description": "",
+      "added": "2026-12-23T08:16:20Z",
+      "updated": "2026-12-23T08:16:20Z",
+      "release_id": 494232335,
+      "tag": "m-k40-b-1fcdcf",
+      "board": null,
+      "pdf": {
+        "name": "K40_B.pdf",
+        "original_name": "K40_B.pdf",
+        "size": 140643,
+        "sha256": "ba20fb125c32db1a045896b27814aab76ba2ae7fa0a1ef8b447efe1a85ef8508",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k40-b-1fcdcf/K40_B.pdf",
+        "asset_id": 926710002
+      }
+    },
     {
       "id": "h110m-d-d3-1-01-schematic-90d6d3",
       "title": "H110M-D D3 1.01 schematic",
