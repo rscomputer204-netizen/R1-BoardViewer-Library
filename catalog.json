@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:34:51Z",
+  "updated": "2026-12-23T17:35:03Z",
   "models": [
+    {
+      "id": "cover-ec0f64",
+      "title": "Cover",
+      "description": "",
+      "added": "2026-12-23T17:34:59Z",
+      "updated": "2026-12-23T17:34:59Z",
+      "release_id": 494973045,
+      "tag": "m-cover-ec0f64",
+      "board": null,
+      "pdf": {
+        "name": "Cover.pdf",
+        "original_name": "Cover.pdf",
+        "size": 73675,
+        "sha256": "37331b75dea7224eb7529c68e5312a8b15148038c5199ca8e3787a73f361caff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cover-ec0f64/Cover.pdf",
+        "asset_id": 929453090
+      }
+    },
     {
       "id": "couverture-en-222dbf",
       "title": "Couverture_EN",
