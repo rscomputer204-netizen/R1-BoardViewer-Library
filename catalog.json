@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:42:22Z",
+  "updated": "2026-12-23T11:42:33Z",
   "models": [
+    {
+      "id": "dell-vostro-1510-1520-compal-la-4592p-re-5f8ceb",
+      "title": "Dell Vostro 1510-1520 Compal LA-4592p Rev 1.0(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:42:28Z",
+      "updated": "2026-12-23T11:42:28Z",
+      "release_id": 494491637,
+      "tag": "m-dell-vostro-1510-1520-compal-la-4592p-re-5f8ceb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1510-1520_Compal_LA-4592p_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "Dell Vostro 1510-1520 Compal LA-4592p Rev 1.0(A00) Schematics.pdf",
+        "size": 755997,
+        "sha256": "65063335ef87aa825f8c1f86ae2a364008cf0cc8f5eae697eec6e0532a91a79e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1510-1520-compal-la-4592p-re-5f8ceb/Dell_Vostro_1510-1520_Compal_LA-4592p_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927689944
+      }
+    },
     {
       "id": "dell-vostro-1510-compal-la-4121p-jal30-r-1cf7e7",
       "title": "Dell Vostro 1510 COMPAL LA-4121P JAL30 Rev 0.4 Schematics",
