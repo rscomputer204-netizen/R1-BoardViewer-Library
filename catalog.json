@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:36:06Z",
+  "updated": "2026-12-23T15:36:21Z",
   "models": [
+    {
+      "id": "hp-probook-4540s-s-series-richie-13-3-um-398eb0",
+      "title": "HP ProBook 4540s S-Series Richie 13.3 UMA_DIS Muxless schematics",
+      "description": "",
+      "added": "2026-12-23T15:36:15Z",
+      "updated": "2026-12-23T15:36:15Z",
+      "release_id": 494813242,
+      "tag": "m-hp-probook-4540s-s-series-richie-13-3-um-398eb0",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4540s_S-Series_Richie_13.3_UMA_DIS_Muxless_schematics.pdf",
+        "original_name": "HP ProBook 4540s S-Series Richie 13.3 UMA_DIS Muxless schematics.pdf",
+        "size": 2066719,
+        "sha256": "8a744bb2dcb835647493a1c108bca22e6706976329f9d1597ee59f972e1fa1ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4540s-s-series-richie-13-3-um-398eb0/HP_ProBook_4540s_S-Series_Richie_13.3_UMA_DIS_Muxless_schematics.pdf",
+        "asset_id": 928845967
+      }
+    },
     {
       "id": "hp-probook-4530s-4730s-hm65-ddr3-6050a24-06ae4f",
       "title": "HP Probook 4530s 4730s HM65 DDR3 6050A2465501 Rev X01 Schematics",
