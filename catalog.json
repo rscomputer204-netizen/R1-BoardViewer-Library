@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:20:10Z",
+  "updated": "2026-12-23T16:20:29Z",
   "models": [
+    {
+      "id": "quanta-zaa-x16-ironman-sk-zaa-captain-sk-4628d4",
+      "title": "QUANTA ZAA X16 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA)",
+      "description": "",
+      "added": "2026-12-23T16:20:22Z",
+      "updated": "2026-12-23T16:20:22Z",
+      "release_id": 494874476,
+      "tag": "m-quanta-zaa-x16-ironman-sk-zaa-captain-sk-4628d4",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZAA_X16_IRONMAN_SK_ZAA_CAPTAIN_SK_ZAAA.pdf",
+        "original_name": "QUANTA ZAA X16 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA).pdf",
+        "size": 3707685,
+        "sha256": "f9497171470ce4be2f76a89da8357540f9572ed319e9038a4a418ae8b9000498",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zaa-x16-ironman-sk-zaa-captain-sk-4628d4/QUANTA_ZAA_X16_IRONMAN_SK_ZAA_CAPTAIN_SK_ZAAA.pdf",
+        "asset_id": 929072572
+      }
+    },
     {
       "id": "quanta-yb3b-dayb3bmbad0-rev-1a-hp-pavili-4381bc",
       "title": "QUANTA YB3B DAYB3BMBAD0 REV 1A (HP PAVILION X2 12-B)",
