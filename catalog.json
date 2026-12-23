@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:41:07Z",
+  "updated": "2026-12-23T13:41:19Z",
   "models": [
+    {
+      "id": "gigabyte-ga-965p-dq6-r1-01f-254ef5",
+      "title": "GIGABYTE GA-965P-DQ6 R1.01F",
+      "description": "",
+      "added": "2026-12-23T13:41:15Z",
+      "updated": "2026-12-23T13:41:15Z",
+      "release_id": 494648740,
+      "tag": "m-gigabyte-ga-965p-dq6-r1-01f-254ef5",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-965P-DQ6_R1.01F.pdf",
+        "original_name": "GIGABYTE GA-965P-DQ6 R1.01F .pdf",
+        "size": 1156082,
+        "sha256": "de1c6023a47c5307e1fa2dc38c92786be5fd13cc39b6333bbd8aa51955b1d373",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-965p-dq6-r1-01f-254ef5/GIGABYTE_GA-965P-DQ6_R1.01F.pdf",
+        "asset_id": 928261567
+      }
+    },
     {
       "id": "gigabyte-ga-965gm-s2-r1-01-a15cb5",
       "title": "GIGABYTE GA-965GM-S2 R1.01",
