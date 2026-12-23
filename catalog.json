@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:33:20Z",
+  "updated": "2026-12-23T14:33:31Z",
   "models": [
+    {
+      "id": "hp-15-j-15cru-6050a2548201-mb-a01-pv-201-c606e7",
+      "title": "HP 15-J 15CRU 6050A2548201-MB-A01 PV 2012-12-06",
+      "description": "",
+      "added": "2026-12-23T14:33:27Z",
+      "updated": "2026-12-23T14:33:27Z",
+      "release_id": 494722167,
+      "tag": "m-hp-15-j-15cru-6050a2548201-mb-a01-pv-201-c606e7",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-J_15CRU_6050A2548201-MB-A01_PV_2012-12-06.pdf",
+        "original_name": "HP 15-J 15CRU 6050A2548201-MB-A01 PV 2012-12-06.pdf",
+        "size": 1144257,
+        "sha256": "e42a3dc9bcb6d709c40d06b6f813669d89d47e3f97efdc6fb3ebd06f791cddb7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-j-15cru-6050a2548201-mb-a01-pv-201-c606e7/HP_15-J_15CRU_6050A2548201-MB-A01_PV_2012-12-06.pdf",
+        "asset_id": 928527117
+      }
+    },
     {
       "id": "hp-15-g-series-amd-compal-la-a996p-zso51-718b79",
       "title": "HP 15-G Series AMD Compal LA-A996P ZSO51 ULC DIS Beema Kabini REV 4.0 Schematics",
