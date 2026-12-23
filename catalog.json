@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:27:41Z",
+  "updated": "2026-12-23T11:27:55Z",
   "models": [
+    {
+      "id": "dell-latitude-e7470-compal-la-c461p-rev1-7103e6",
+      "title": "Dell Latitude E7470 Compal LA-C461P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T11:27:49Z",
+      "updated": "2026-12-23T11:27:49Z",
+      "release_id": 494473859,
+      "tag": "m-dell-latitude-e7470-compal-la-c461p-rev1-7103e6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E7470_Compal_LA-C461P_Rev1.0.pdf",
+        "original_name": "Dell Latitude E7470 Compal LA-C461P Rev1.0.pdf",
+        "size": 1701486,
+        "sha256": "36090b85fb2058a3e91bece6b7630f3498101ed9183255247a7a54e7e8260101",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7470-compal-la-c461p-rev1-7103e6/Dell_Latitude_E7470_Compal_LA-C461P_Rev1.0.pdf",
+        "asset_id": 927620344
+      }
+    },
     {
       "id": "dell-latitude-e7440-compal-la-9591p-rev-e77880",
       "title": "Dell Latitude E7440 Compal LA-9591P Rev 0.4 Schematics",
