@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:35:46Z",
+  "updated": "2026-12-23T10:35:56Z",
   "models": [
+    {
+      "id": "compal-la-e921p-acer-g3-571-boardview-018671",
+      "title": "COMPAL LA-E921P ACER G3-571 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T10:35:52Z",
+      "updated": "2026-12-23T10:35:52Z",
+      "release_id": 494409180,
+      "tag": "m-compal-la-e921p-acer-g3-571-boardview-018671",
+      "board": {
+        "name": "COMPAL_LA-E921P_ACER_G3-571_BOARDVIEW.brd",
+        "original_name": "COMPAL LA-E921P ACER G3-571 (BOARDVIEW).brd",
+        "size": 381904,
+        "sha256": "a77896c4e5b681a08a0ce6486bb52cff11220865d6231781437ac32303ec3910",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-e921p-acer-g3-571-boardview-018671/COMPAL_LA-E921P_ACER_G3-571_BOARDVIEW.brd",
+        "asset_id": 927368938
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-e361p-r10-boardview-e24738",
       "title": "COMPAL LA-E361P R10 (BOARDVIEW)",
