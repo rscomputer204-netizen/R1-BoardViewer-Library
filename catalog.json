@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:46:18Z",
+  "updated": "2026-12-23T11:46:29Z",
   "models": [
+    {
+      "id": "dell-vostro-13040-1-mih81r-pdf-75bdba",
+      "title": "DELL Vostro_ 13040-1 MIH81R PDF",
+      "description": "",
+      "added": "2026-12-23T11:46:25Z",
+      "updated": "2026-12-23T11:46:25Z",
+      "release_id": 494496418,
+      "tag": "m-dell-vostro-13040-1-mih81r-pdf-75bdba",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Vostro_13040-1_MIH81R_PDF.pdf",
+        "original_name": "DELL Vostro_ 13040-1 MIH81R PDF .pdf",
+        "size": 1174549,
+        "sha256": "07d67f928ff1c9c967635c6934eebfd6e7d58b985fc09374d72f67fa7cc0e276",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-13040-1-mih81r-pdf-75bdba/DELL_Vostro_13040-1_MIH81R_PDF.pdf",
+        "asset_id": 927708465
+      }
+    },
     {
       "id": "dell-vostro-v3700-wistron-winery-dw70-09-a15a94",
       "title": "Dell Vostro V3700 Wistron Winery DW70 09290 Rev SA Schematics",
