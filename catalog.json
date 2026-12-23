@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:13:02Z",
+  "updated": "2026-12-23T13:13:14Z",
   "models": [
+    {
+      "id": "gigabyte-8i865gvme-rev-1-0-08cc30",
+      "title": "GIGABYTE 8I865GVME - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:13:09Z",
+      "updated": "2026-12-23T13:13:09Z",
+      "release_id": 494609553,
+      "tag": "m-gigabyte-8i865gvme-rev-1-0-08cc30",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I865GVME_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8I865GVME - REV 1.0.pdf",
+        "size": 1306351,
+        "sha256": "278fc416befda4d3e10820cfa4729b371fbb2d9ab8860c38c6fe63cf3f0e4949",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i865gvme-rev-1-0-08cc30/GIGABYTE_8I865GVME_-_REV_1.0.pdf",
+        "asset_id": 928122235
+      }
+    },
     {
       "id": "gigabyte-8i865gmf-775-rev-1-0-838be1",
       "title": "GIGABYTE 8I865GMF-775 - REV 1.0",
