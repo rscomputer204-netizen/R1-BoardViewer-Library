@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:26Z",
+  "updated": "2026-12-23T07:41:33Z",
   "models": [
+    {
+      "id": "asus-p700-rev2-00g-schematic-diagram-7b7402",
+      "title": "ASUS P700 Rev2.00G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:41:30Z",
+      "updated": "2026-12-23T07:41:30Z",
+      "release_id": 494196024,
+      "tag": "m-asus-p700-rev2-00g-schematic-diagram-7b7402",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P700_Rev2.00G_Schematic_Diagram.pdf",
+        "original_name": "ASUS P700 Rev2.00G Schematic Diagram.pdf",
+        "size": 874287,
+        "sha256": "629fc09a3a29abb38e5610f730c9b3591d09f72012a18dbd3c4a4a8f39095716",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p700-rev2-00g-schematic-diagram-7b7402/ASUS_P700_Rev2.00G_Schematic_Diagram.pdf",
+        "asset_id": 926562011
+      }
+    },
     {
       "id": "asus-p80vc-p80va-p80vq-rev1-1-gerber-sch-568ab4",
       "title": "ASUS P80VC P80VA P80VQ Rev1.1 GERBER Schematic Diagram",
