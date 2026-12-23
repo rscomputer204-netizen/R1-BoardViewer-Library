@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:59:56Z",
+  "updated": "2026-12-23T17:00:10Z",
   "models": [
+    {
+      "id": "7549v14-0e9e89",
+      "title": "7549V14",
+      "description": "",
+      "added": "2026-12-23T17:00:05Z",
+      "updated": "2026-12-23T17:00:05Z",
+      "release_id": 494927453,
+      "tag": "m-7549v14-0e9e89",
+      "board": {
+        "name": "7549V14.cad",
+        "original_name": "7549V14.cad",
+        "size": 4564338,
+        "sha256": "5cc5eb795164c6691cac0da048a7248f10e46eb41b75220984f1cc08305adae2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-7549v14-0e9e89/7549V14.cad",
+        "asset_id": 929274458
+      },
+      "pdf": null
+    },
     {
       "id": "5702-disassembly-instruction-2f4789",
       "title": "5702 Disassembly Instruction",
