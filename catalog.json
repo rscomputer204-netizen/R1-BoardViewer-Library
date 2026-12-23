@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:32:06Z",
+  "updated": "2026-12-23T17:32:18Z",
   "models": [
+    {
+      "id": "cat-s40-cat-s40-user-guide-a96d53",
+      "title": "Cat S40 - Cat S40 User Guide",
+      "description": "",
+      "added": "2026-12-23T17:32:14Z",
+      "updated": "2026-12-23T17:32:14Z",
+      "release_id": 494969590,
+      "tag": "m-cat-s40-cat-s40-user-guide-a96d53",
+      "board": null,
+      "pdf": {
+        "name": "Cat_S40_-_Cat_S40_User_Guide.pdf",
+        "original_name": "Cat S40 - Cat S40 User Guide.pdf",
+        "size": 1433049,
+        "sha256": "f7435e2a9df5c9ebea459704ab6ac42ef67d1174ac1bd16c9b8af80a0562b6e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-s40-cat-s40-user-guide-a96d53/Cat_S40_-_Cat_S40_User_Guide.pdf",
+        "asset_id": 929439542
+      }
+    },
     {
       "id": "cat-s31-cat-s31-user-guide-a7fe95",
       "title": "Cat S31 - Cat S31 User Guide",
