@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:34:06Z",
+  "updated": "2026-12-23T12:34:18Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pa1510-uniwill-l50-8587e6",
+      "title": "Fujitsu Siemens Amilo Pa1510 Uniwill L50RI0 RevA Schematic",
+      "description": "",
+      "added": "2026-12-23T12:34:13Z",
+      "updated": "2026-12-23T12:34:13Z",
+      "release_id": 494556999,
+      "tag": "m-fujitsu-siemens-amilo-pa1510-uniwill-l50-8587e6",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pa1510_Uniwill_L50RI0_RevA_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pa1510 Uniwill L50RI0 RevA Schematic.pdf",
+        "size": 529276,
+        "sha256": "a4c77fe68e51e669e86a131ff31d45a3ef483c0f3f654ec1ba72a6bbdab49197",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pa1510-uniwill-l50-8587e6/Fujitsu_Siemens_Amilo_Pa1510_Uniwill_L50RI0_RevA_Schematic.pdf",
+        "asset_id": 927936909
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-li2727-2732-2735-w-abf66d",
       "title": "Fujitsu Siemens Amilo Li2727_2732_2735 Wistron LV1_LV2 Rev-1 schematic",
