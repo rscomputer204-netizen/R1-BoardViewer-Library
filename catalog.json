@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:16:02Z",
+  "updated": "2026-12-23T15:16:14Z",
   "models": [
+    {
+      "id": "hp-pavilion-17-quanta-r75-or-r7x-uma-da0-9a03d2",
+      "title": "HP Pavilion 17 Quanta R75 or R7X UMA DA0R75MB6D0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:16:10Z",
+      "updated": "2026-12-23T15:16:10Z",
+      "release_id": 494784640,
+      "tag": "m-hp-pavilion-17-quanta-r75-or-r7x-uma-da0-9a03d2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_17_Quanta_R75_or_R7X_UMA_DA0R75MB6D0_Schematics.pdf",
+        "original_name": "HP Pavilion 17 Quanta R75 or R7X UMA DA0R75MB6D0 Schematics.pdf",
+        "size": 1089508,
+        "sha256": "63fe91f3ed386220956df90a8f4d93aa825009b53ccb70a9959c8c091b95dcac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-17-quanta-r75-or-r7x-uma-da0-9a03d2/HP_Pavilion_17_Quanta_R75_or_R7X_UMA_DA0R75MB6D0_Schematics.pdf",
+        "asset_id": 928742642
+      }
+    },
     {
       "id": "hp-pavilion-15-p-quanta-y23-y23a-vine-am-2d4085",
       "title": "HP Pavilion 15-P Quanta Y23 Y23A VINE AMD Richland DIS UMA (14'' 15.6'' 17.3'') REV 1A Sch",
