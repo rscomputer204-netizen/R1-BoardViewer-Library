@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:49:31Z",
+  "updated": "2026-12-23T10:49:41Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5548-zavc1-la-b016p-r10-a63180",
+      "title": "Dell Inspiron 15-5548 ZAVC1 LA-B016P R10(3D)_1024_for KS_DFB",
+      "description": "",
+      "added": "2026-12-23T10:49:37Z",
+      "updated": "2026-12-23T10:49:37Z",
+      "release_id": 494426082,
+      "tag": "m-dell-inspiron-15-5548-zavc1-la-b016p-r10-a63180",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15-5548_ZAVC1_LA-B016P_R10_3D_1024_for_KS_DFB.pdf",
+        "original_name": "Dell Inspiron 15-5548 ZAVC1 LA-B016P R10(3D)_1024_for KS_DFB.pdf",
+        "size": 1670025,
+        "sha256": "525788817646e43899cbe61d61bfa7305c56ef7977227a15fec14e1aa35b5a29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5548-zavc1-la-b016p-r10-a63180/Dell_Inspiron_15-5548_ZAVC1_LA-B016P_R10_3D_1024_for_KS_DFB.pdf",
+        "asset_id": 927436071
+      }
+    },
     {
       "id": "dell-inspiron-15-5548-zavc1-la-b015p-r10-c27c93",
       "title": "Dell Inspiron 15-5548 ZAVC1 LA-B015P-R10(4G)-1020_FINAL_For DFB",
