@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:22:51Z",
+  "updated": "2026-12-23T13:23:02Z",
   "models": [
+    {
+      "id": "gigabyte-ga-6vem-rev-1-0-b53e3f",
+      "title": "GIGABYTE GA-6VEM - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:22:58Z",
+      "updated": "2026-12-23T13:22:58Z",
+      "release_id": 494623426,
+      "tag": "m-gigabyte-ga-6vem-rev-1-0-b53e3f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-6VEM_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-6VEM - REV 1.0.pdf",
+        "size": 996935,
+        "sha256": "4c82dfb1a6fbd6e3978979df16593d6bb8fc7cc8b3176f8a08b11acf518f1a94",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-6vem-rev-1-0-b53e3f/GIGABYTE_GA-6VEM_-_REV_1.0.pdf",
+        "asset_id": 928168475
+      }
+    },
     {
       "id": "gigabyte-ga-6oxt-rev-1-0-59483f",
       "title": "GIGABYTE GA-6OXT - REV 1.0",
