@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:51:10Z",
+  "updated": "2026-12-23T06:51:20Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m23-c98a37",
+      "title": "scheme-apple-macbook-m23",
+      "description": "",
+      "added": "2026-12-23T06:51:14Z",
+      "updated": "2026-12-23T06:51:14Z",
+      "release_id": 494142016,
+      "tag": "m-scheme-apple-macbook-m23-c98a37",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m23.pdf",
+        "original_name": "scheme-apple-macbook-m23.pdf",
+        "size": 2035431,
+        "sha256": "7059012505dc6ba90c9f27220f6fe0849ef3c7d16b6fd0d4c7a8eb8d03af2838",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m23-c98a37/scheme-apple-macbook-m23.pdf",
+        "asset_id": 926341092
+      }
+    },
     {
       "id": "scheme-apple-macbook-k36-schematic-b3c4b8",
       "title": "scheme-apple-macbook-k36 schematic",
