@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:07Z",
+  "updated": "2026-12-23T07:31:15Z",
   "models": [
+    {
+      "id": "asus-k42n-fbc5d0",
+      "title": "ASUS K42N",
+      "description": "",
+      "added": "2026-12-23T07:31:12Z",
+      "updated": "2026-12-23T07:31:12Z",
+      "release_id": 494185397,
+      "tag": "m-asus-k42n-fbc5d0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K42N.pdf",
+        "original_name": "ASUS K42N.pdf",
+        "size": 274738,
+        "sha256": "f264da2dd9fe3a588513c5cc06ae0701a0d8a9167ab0f5c85de810098b4c41d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k42n-fbc5d0/ASUS_K42N.pdf",
+        "asset_id": 926515522
+      }
+    },
     {
       "id": "asus-k42jv-rev2-0-shematic-diagram-523309",
       "title": "ASUS K42Jv Rev2.0 Shematic Diagram",
