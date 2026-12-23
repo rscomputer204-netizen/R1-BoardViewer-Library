@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:36:41Z",
+  "updated": "2026-12-23T12:36:51Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-ui3520-fic-cw0a0-s-8fd414",
+      "title": "Fujitsu Siemens Amilo Ui3520 FIC CW0A0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:36:47Z",
+      "updated": "2026-12-23T12:36:47Z",
+      "release_id": 494560324,
+      "tag": "m-fujitsu-siemens-amilo-ui3520-fic-cw0a0-s-8fd414",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Ui3520_FIC_CW0A0_Schematic_Diagram.pdf",
+        "original_name": "Fujitsu Siemens Amilo Ui3520 FIC CW0A0 Schematic Diagram.pdf",
+        "size": 1097684,
+        "sha256": "2531c2aa579c0dc9a8ff13f35b65e13b5209583231b258f4f9d1ba775453f339",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-ui3520-fic-cw0a0-s-8fd414/Fujitsu_Siemens_Amilo_Ui3520_FIC_CW0A0_Schematic_Diagram.pdf",
+        "asset_id": 927948910
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-si2654-fic-my031-r-188349",
       "title": "Fujitsu Siemens Amilo Si2654 FIC MY031 Rev0.5 Schematic",
