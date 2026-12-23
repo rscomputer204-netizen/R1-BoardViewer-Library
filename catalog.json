@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:49:06Z",
+  "updated": "2026-12-23T15:49:34Z",
   "models": [
+    {
+      "id": "lenovo-thinkpad-13-quanta-ps9-bell2-kbl-99210c",
+      "title": "Lenovo ThinkPad 13 Quanta PS9 Bell2 KBL-U UMA Rev 1A DA0PS9MB8E0",
+      "description": "",
+      "added": "2026-12-23T15:49:23Z",
+      "updated": "2026-12-23T15:49:23Z",
+      "release_id": 494831764,
+      "tag": "m-lenovo-thinkpad-13-quanta-ps9-bell2-kbl-99210c",
+      "board": null,
+      "pdf": {
+        "name": "Lenovo_ThinkPad_13_Quanta_PS9_Bell2_KBL-U_UMA_Rev_1A_DA0PS9MB8E0.pdf",
+        "original_name": "Lenovo ThinkPad 13 Quanta PS9 Bell2 KBL-U UMA Rev 1A DA0PS9MB8E0.pdf",
+        "size": 1549149,
+        "sha256": "b674ed94c5c2b04bd197e8d736410ec8d22468e458ef4a811a19a764c6991749",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lenovo-thinkpad-13-quanta-ps9-bell2-kbl-99210c/Lenovo_ThinkPad_13_Quanta_PS9_Bell2_KBL-U_UMA_Rev_1A_DA0PS9MB8E0.pdf",
+        "asset_id": 928913130
+      }
+    },
     {
       "id": "la-h492p-la-f842p-la-f863p-la-g161p-sche-e3058f",
       "title": "LA-H492P LA-F842P LA-F863P LA-G161P SCHEMATICS",
