@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:11:33Z",
+  "updated": "2026-12-23T12:11:45Z",
   "models": [
+    {
+      "id": "dell-latitude-e3320-moonknight-nvl-tgl-1-182fef",
+      "title": "Dell Latitude E3320 MOONKNIGHT NVL TGL 19880-1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:11:38Z",
+      "updated": "2026-12-23T12:11:38Z",
+      "release_id": 494527813,
+      "tag": "m-dell-latitude-e3320-moonknight-nvl-tgl-1-182fef",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E3320_MOONKNIGHT_NVL_TGL_19880-1_Schematic_Diagram.pdf",
+        "original_name": "Dell Latitude E3320 MOONKNIGHT NVL TGL 19880-1 Schematic Diagram.pdf",
+        "size": 4322642,
+        "sha256": "e7b4eae750e122c2c055705d1e4e4916554803fc8363b08ca307aa8d8abec97c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e3320-moonknight-nvl-tgl-1-182fef/Dell_Latitude_E3320_MOONKNIGHT_NVL_TGL_19880-1_Schematic_Diagram.pdf",
+        "asset_id": 927829623
+      }
+    },
     {
       "id": "dell-latitude-5510-5511-precision-3550-3-a87c16",
       "title": "Dell Latitude 5510 5511 _Precision 3550 3551 Compal FDV50_FDV51 LA-J282P Rev 1.0 BoardView",
