@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:52:59Z",
+  "updated": "2026-12-23T07:53:06Z",
   "models": [
+    {
+      "id": "asus-x510unr-rev-3-0-60nb0gs0-mb4030-0a2570",
+      "title": "Asus X510UNR Rev 3.0 60NB0GS0-MB4030",
+      "description": "",
+      "added": "2026-12-23T07:53:03Z",
+      "updated": "2026-12-23T07:53:03Z",
+      "release_id": 494207687,
+      "tag": "m-asus-x510unr-rev-3-0-60nb0gs0-mb4030-0a2570",
+      "board": {
+        "name": "Asus_X510UNR_Rev_3.0_60NB0GS0-MB4030.fz",
+        "original_name": "Asus X510UNR Rev 3.0 60NB0GS0-MB4030.fz",
+        "size": 112306,
+        "sha256": "94583ea305544d4b0eab705275c4f0dcf5991ff718ae41470aeb34f6526d43e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x510unr-rev-3-0-60nb0gs0-mb4030-0a2570/Asus_X510UNR_Rev_3.0_60NB0GS0-MB4030.fz",
+        "asset_id": 926611140
+      },
+      "pdf": null
+    },
     {
       "id": "asus-x456uqk-repair-guide-91add6",
       "title": "ASUS X456UQK Repair Guide",
