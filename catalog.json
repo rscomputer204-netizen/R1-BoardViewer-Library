@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:07:25Z",
+  "updated": "2026-12-23T10:07:35Z",
   "models": [
+    {
+      "id": "compal-ls-3582p-rc-schematics-a2beb3",
+      "title": "COMPAL LS-3582P RC SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:07:30Z",
+      "updated": "2026-12-23T10:07:30Z",
+      "release_id": 494369763,
+      "tag": "m-compal-ls-3582p-rc-schematics-a2beb3",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-3582P_RC_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-3582P RC SCHEMATICS.pdf",
+        "size": 408875,
+        "sha256": "adda87de04118df77a3e9eea2ff433844ec0f62b64660eb0571ce782a18c10c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-3582p-rc-schematics-a2beb3/COMPAL_LS-3582P_RC_SCHEMATICS.pdf",
+        "asset_id": 927229153
+      }
+    },
     {
       "id": "compal-ls-3242p-r1-0-schematics-5e99df",
       "title": "COMPAL LS-3242P R1.0 SCHEMATICS",
