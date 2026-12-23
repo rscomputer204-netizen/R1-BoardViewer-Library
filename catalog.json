@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:29:35Z",
+  "updated": "2026-12-23T11:29:46Z",
   "models": [
+    {
+      "id": "dell-mini-10-compal-la-4761p-rev-1-0-sch-77867e",
+      "title": "Dell Mini 10 compal LA-4761P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:29:42Z",
+      "updated": "2026-12-23T11:29:42Z",
+      "release_id": 494476100,
+      "tag": "m-dell-mini-10-compal-la-4761p-rev-1-0-sch-77867e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Mini_10_compal_LA-4761P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Mini 10 compal LA-4761P Rev 1.0 Schematics.pdf",
+        "size": 652163,
+        "sha256": "b9702c2a4413102d8d34f57bffb8955afcab8f4443a69c0fcff5e04f55c6f42f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-mini-10-compal-la-4761p-rev-1-0-sch-77867e/Dell_Mini_10_compal_LA-4761P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927628506
+      }
+    },
     {
       "id": "dell-mini-9-compal-la-4421p-schematics-252090",
       "title": "DELL Mini 9 Compal LA-4421P Schematics",
