@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:19:28Z",
+  "updated": "2026-12-23T08:19:38Z",
   "models": [
+    {
+      "id": "pegatron-fx505gm-rev-1-0-pdf-c6351d",
+      "title": "PEGATRON _ FX505GM REV 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T08:19:33Z",
+      "updated": "2026-12-23T08:19:33Z",
+      "release_id": 494236022,
+      "tag": "m-pegatron-fx505gm-rev-1-0-pdf-c6351d",
+      "board": null,
+      "pdf": {
+        "name": "PEGATRON_FX505GM_REV_1.0_PDF.pdf",
+        "original_name": "PEGATRON _ FX505GM REV 1.0 PDF .pdf",
+        "size": 5192374,
+        "sha256": "51eab1686144433bb6d264abf8a031dc40715887b78b09135c07b08b648bfb0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-fx505gm-rev-1-0-pdf-c6351d/PEGATRON_FX505GM_REV_1.0_PDF.pdf",
+        "asset_id": 926725147
+      }
+    },
     {
       "id": "parts-25dc1d",
       "title": "Parts",
