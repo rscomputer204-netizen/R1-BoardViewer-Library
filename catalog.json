@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:17:19Z",
+  "updated": "2026-12-23T11:17:31Z",
   "models": [
+    {
+      "id": "dell-latitude-d800-compal-la-1901-rev-1-d35f12",
+      "title": "Dell Latitude D800 Compal LA-1901 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:17:25Z",
+      "updated": "2026-12-23T11:17:25Z",
+      "release_id": 494461054,
+      "tag": "m-dell-latitude-d800-compal-la-1901-rev-1-d35f12",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D800_Compal_LA-1901_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude D800 Compal LA-1901 Rev 1.0 Schematics.pdf",
+        "size": 997110,
+        "sha256": "cc08421b346ed6422560eb0fb45aeaa16a615021edbad56f19ca74f7ca846339",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d800-compal-la-1901-rev-1-d35f12/Dell_Latitude_D800_Compal_LA-1901_Rev_1.0_Schematics.pdf",
+        "asset_id": 927573039
+      }
+    },
     {
       "id": "dell-latitude-d800-compal-la-1901-rev-0-53dc7e",
       "title": "Dell Latitude D800 Compal LA-1901 Rev 0.5 Schematics",
