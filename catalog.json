@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:36:59Z",
+  "updated": "2026-12-23T18:37:14Z",
   "models": [
+    {
+      "id": "d525-d725-0a7c7e",
+      "title": "D525, D725",
+      "description": "",
+      "added": "2026-12-23T18:37:08Z",
+      "updated": "2026-12-23T18:37:08Z",
+      "release_id": 495052783,
+      "tag": "m-d525-d725-0a7c7e",
+      "board": null,
+      "pdf": {
+        "name": "D525_D725.pdf",
+        "original_name": "D525, D725.pdf",
+        "size": 773230,
+        "sha256": "555000512864fa8ec87c8f059d760d24a8020b47012d253b8cca6b6ccfe1deae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d525-d725-0a7c7e/D525_D725.pdf",
+        "asset_id": 929753371
+      }
+    },
     {
       "id": "compal-la-4493-0904-e31df5",
       "title": "Compal LA-4493_0904",
