@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:37:42Z",
+  "updated": "2026-12-23T17:37:54Z",
   "models": [
+    {
+      "id": "e100-schematics-3853c4",
+      "title": "E100_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:37:50Z",
+      "updated": "2026-12-23T17:37:50Z",
+      "release_id": 494976852,
+      "tag": "m-e100-schematics-3853c4",
+      "board": null,
+      "pdf": {
+        "name": "E100_Schematics.pdf",
+        "original_name": "E100_Schematics.pdf",
+        "size": 309997,
+        "sha256": "dcb0ed7ed3231e22c785c9a6b422f657a847e5244d2e3b3b2a59b7046b4497f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e100-schematics-3853c4/E100_Schematics.pdf",
+        "asset_id": 929465630
+      }
+    },
     {
       "id": "download-2b82d9",
       "title": "Download",
