@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:12:40Z",
+  "updated": "2026-12-23T12:12:50Z",
   "models": [
+    {
+      "id": "dell-n5010-wistron-berry-intel-io-board-966dbd",
+      "title": "DELL N5010 - WISTRON Berry INTEL IO Board - REV A00 (09909-1 48.4HH01.0SA)",
+      "description": "",
+      "added": "2026-12-23T12:12:47Z",
+      "updated": "2026-12-23T12:12:47Z",
+      "release_id": 494529264,
+      "tag": "m-dell-n5010-wistron-berry-intel-io-board-966dbd",
+      "board": null,
+      "pdf": {
+        "name": "DELL_N5010_-_WISTRON_Berry_INTEL_IO_Board_-_REV_A00_09909-1_48.4HH01.0SA.pdf",
+        "original_name": "DELL N5010 - WISTRON Berry INTEL IO Board - REV A00 (09909-1 48.4HH01.0SA).pdf",
+        "size": 163418,
+        "sha256": "871287858de6eeda45a6238d5edfbbd38c42da5051e627683da210cfc1e29af5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5010-wistron-berry-intel-io-board-966dbd/DELL_N5010_-_WISTRON_Berry_INTEL_IO_Board_-_REV_A00_09909-1_48.4HH01.0SA.pdf",
+        "asset_id": 927835358
+      }
+    },
     {
       "id": "dell-n5010-wistron-berry-intel-crt-board-458c90",
       "title": "DELL N5010 - WISTRON Berry INTEL CRT Board - REV A00 2010-02-04",
