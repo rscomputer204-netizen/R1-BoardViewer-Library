@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:58:42Z",
+  "updated": "2026-12-23T10:58:54Z",
   "models": [
+    {
+      "id": "dell-inspiron-3520-10316-1-dv15-hr-48-4i-a25d83",
+      "title": "Dell Inspiron 3520 10316-1 DV15 HR 48.4IP16.011 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:58:49Z",
+      "updated": "2026-12-23T10:58:49Z",
+      "release_id": 494437596,
+      "tag": "m-dell-inspiron-3520-10316-1-dv15-hr-48-4i-a25d83",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3520_10316-1_DV15_HR_48.4IP16.011_Schematics.pdf",
+        "original_name": "Dell Inspiron 3520 10316-1 DV15 HR 48.4IP16.011 Schematics.pdf",
+        "size": 1414192,
+        "sha256": "4cbec1cf28a5622b392c82fa64b83033172766ae1de70241aaa1a342beb66352",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3520-10316-1-dv15-hr-48-4i-a25d83/Dell_Inspiron_3520_10316-1_DV15_HR_48.4IP16.011_Schematics.pdf",
+        "asset_id": 927482025
+      }
+    },
     {
       "id": "dell-inspiron-3493-3593-compal-fdi55-la-eef4e6",
       "title": "Dell Inspiron 3493 3593 Compal FDI55 LA-J081P FDI45 LA-J091P 1.0 PDF",
