@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:06:48Z",
+  "updated": "2026-12-23T14:06:59Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z77m-d3h-rev1-0-774533",
+      "title": "Gigabyte GA-Z77M-D3H Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:06:55Z",
+      "updated": "2026-12-23T14:06:55Z",
+      "release_id": 494684516,
+      "tag": "m-gigabyte-ga-z77m-d3h-rev1-0-774533",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-Z77M-D3H_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-Z77M-D3H  Rev1.0.pdf",
+        "size": 728961,
+        "sha256": "55be1f8e7b7cada32850418421b5cf22d0de844dab27bd338e69fcdf8395d4be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z77m-d3h-rev1-0-774533/Gigabyte_GA-Z77M-D3H_Rev1.0.pdf",
+        "asset_id": 928391366
+      }
+    },
     {
       "id": "gigabyte-ga-z68x-ud3-b3-r102-cacc29",
       "title": "GIGABYTE GA-Z68X-UD3-B3-R102",
