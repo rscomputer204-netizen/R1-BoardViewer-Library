@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:04:39Z",
+  "updated": "2026-12-23T14:04:49Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-soc-force-ln2-rev1-02-17661f",
+      "title": "Gigabyte GA-X99-SOC Force-LN2 Rev1.02",
+      "description": "",
+      "added": "2026-12-23T14:04:45Z",
+      "updated": "2026-12-23T14:04:45Z",
+      "release_id": 494681408,
+      "tag": "m-gigabyte-ga-x99-soc-force-ln2-rev1-02-17661f",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-SOC_Force-LN2_Rev1.02.pdf",
+        "original_name": "Gigabyte GA-X99-SOC Force-LN2 Rev1.02.pdf",
+        "size": 2240523,
+        "sha256": "c59e7142618984016dcfda24666724896905e38a01ec053369023dd981ba2943",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-soc-force-ln2-rev1-02-17661f/Gigabyte_GA-X99-SOC_Force-LN2_Rev1.02.pdf",
+        "asset_id": 928380139
+      }
+    },
     {
       "id": "gigabyte-ga-x99-soc-force-ln2-rev1-0-3c5e82",
       "title": "Gigabyte GA-X99-SOC Force-LN2 Rev1.0",
