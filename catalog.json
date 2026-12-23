@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:29Z",
+  "updated": "2026-12-23T07:33:38Z",
   "models": [
+    {
+      "id": "asus-k54hr-repair-guide-44ff84",
+      "title": "Asus K54HR Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:33:34Z",
+      "updated": "2026-12-23T07:33:34Z",
+      "release_id": 494188043,
+      "tag": "m-asus-k54hr-repair-guide-44ff84",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K54HR_Repair_Guide.pdf",
+        "original_name": "Asus K54HR Repair Guide.pdf",
+        "size": 325744,
+        "sha256": "2c7251b682ae06707a0d0ba89857cb994a87c653143c4de6cc80a5cf8836c526",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k54hr-repair-guide-44ff84/Asus_K54HR_Repair_Guide.pdf",
+        "asset_id": 926526634
+      }
+    },
     {
       "id": "asus-k53u-pbl60-la-7322p-amd-rev1-0-sche-82787b",
       "title": "Asus K53U PBL60 LA-7322P AMD Rev1.0 Schematic",
