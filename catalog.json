@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:55:52Z",
+  "updated": "2026-12-23T17:56:09Z",
   "models": [
+    {
+      "id": "f210-sm-dc52ef",
+      "title": "F210_sm",
+      "description": "",
+      "added": "2026-12-23T17:56:00Z",
+      "updated": "2026-12-23T17:56:00Z",
+      "release_id": 494999682,
+      "tag": "m-f210-sm-dc52ef",
+      "board": null,
+      "pdf": {
+        "name": "F210_sm.pdf",
+        "original_name": "F210_sm.pdf",
+        "size": 5518796,
+        "sha256": "16bdb756082e48ab01858cb0df2696d9b136f2b1ea7462dcb4fe721f2763579f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f210-sm-dc52ef/F210_sm.pdf",
+        "asset_id": 929554806
+      }
+    },
     {
       "id": "f200-service-schematics-rev1-4-efrcom-adf622",
       "title": "F200 Service Schematics rev1.4_efrcom",
