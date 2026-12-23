@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:22:40Z",
+  "updated": "2026-12-23T16:22:54Z",
   "models": [
+    {
+      "id": "quanta-x1p-y19c-boardview-e6cf99",
+      "title": "Quanta_X1P_(Y19C)_boardview",
+      "description": "",
+      "added": "2026-12-23T16:22:50Z",
+      "updated": "2026-12-23T16:22:50Z",
+      "release_id": 494877861,
+      "tag": "m-quanta-x1p-y19c-boardview-e6cf99",
+      "board": {
+        "name": "Quanta_X1P_Y19C_boardview.brd",
+        "original_name": "Quanta_X1P_(Y19C)_boardview.brd",
+        "size": 341887,
+        "sha256": "6bebb9ed92a175318196210293f0132b6bc89826f670a095baf24758e760a625",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x1p-y19c-boardview-e6cf99/Quanta_X1P_Y19C_boardview.brd",
+        "asset_id": 929084523
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-zsa-rev-1a-dfb903",
       "title": "QUANTA ZSA REV 1A",
