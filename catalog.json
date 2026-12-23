@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:39Z",
+  "updated": "2026-12-23T08:05:48Z",
   "models": [
+    {
+      "id": "asus-k52n-r1-0-schematics-447bc0",
+      "title": "asus_k52n_r1.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:05:44Z",
+      "updated": "2026-12-23T08:05:44Z",
+      "release_id": 494221002,
+      "tag": "m-asus-k52n-r1-0-schematics-447bc0",
+      "board": null,
+      "pdf": {
+        "name": "asus_k52n_r1.0_schematics.pdf",
+        "original_name": "asus_k52n_r1.0_schematics.pdf",
+        "size": 1020493,
+        "sha256": "41ef3ffcc5ee446a7fcff5c06d011866f96349559e66f205e9cabc8e1fcab68d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k52n-r1-0-schematics-447bc0/asus_k52n_r1.0_schematics.pdf",
+        "asset_id": 926663538
+      }
+    },
     {
       "id": "asus-k42jr-rev-2-0-sch-22954d",
       "title": "asus_k42jr_rev_2-0_sch",
