@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:33:49Z",
+  "updated": "2026-12-23T10:34:00Z",
   "models": [
+    {
+      "id": "compal-la-9411p-bpardview-bdv-cad-0a5b3d",
+      "title": "COMPAL LA-9411P BPARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T10:33:55Z",
+      "updated": "2026-12-23T10:33:55Z",
+      "release_id": 494406173,
+      "tag": "m-compal-la-9411p-bpardview-bdv-cad-0a5b3d",
+      "board": {
+        "name": "COMPAL_LA-9411P_BPARDVIEW_BDV_.CAD.cad",
+        "original_name": "COMPAL LA-9411P BPARDVIEW(BDV)(.CAD) .cad",
+        "size": 3241229,
+        "sha256": "7d74b4fd7e7a80728db962fb1185b7b2c9dce2a5d1b29b37e8fceeb6d055d636",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-9411p-bpardview-bdv-cad-0a5b3d/COMPAL_LA-9411P_BPARDVIEW_BDV_.CAD.cad",
+        "asset_id": 927358033
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-8481p-r10-boardview-71b6f9",
       "title": "COMPAL LA-8481P-R10 (BOARDVIEW)",
