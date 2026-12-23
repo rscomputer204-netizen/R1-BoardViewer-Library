@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:54:48Z",
+  "updated": "2026-12-23T07:54:57Z",
   "models": [
+    {
+      "id": "asus-x556uj-repair-guide-2e6224",
+      "title": "Asus X556UJ Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:54:53Z",
+      "updated": "2026-12-23T07:54:53Z",
+      "release_id": 494209500,
+      "tag": "m-asus-x556uj-repair-guide-2e6224",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X556UJ_Repair_Guide.pdf",
+        "original_name": "Asus X556UJ Repair Guide.pdf",
+        "size": 743597,
+        "sha256": "df439477bee012cf1561934ad0a80c632375db4363e83abde4c85ef8b58bde5c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x556uj-repair-guide-2e6224/Asus_X556UJ_Repair_Guide.pdf",
+        "asset_id": 926618428
+      }
+    },
     {
       "id": "asus-x556uj-repair-guide-597648",
       "title": "ASUS X556UJ (REPAIR GUIDE)",
