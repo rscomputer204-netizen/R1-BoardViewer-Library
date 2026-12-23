@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:44Z",
+  "updated": "2026-12-23T07:43:52Z",
   "models": [
+    {
+      "id": "asus-s6f-rev-2-0-7ac91b",
+      "title": "ASUS S6F REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:43:49Z",
+      "updated": "2026-12-23T07:43:49Z",
+      "release_id": 494198330,
+      "tag": "m-asus-s6f-rev-2-0-7ac91b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_S6F_REV_2.0.pdf",
+        "original_name": "ASUS S6F REV 2.0 .pdf",
+        "size": 1179682,
+        "sha256": "60095ab9647956a576ccaf9040f65945e526ae215ffe8283bc36bf57c8f0741e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s6f-rev-2-0-7ac91b/ASUS_S6F_REV_2.0.pdf",
+        "asset_id": 926571910
+      }
+    },
     {
       "id": "asus-rx570-rx580-rog-strix-4gb-gddr5-oc-556a4f",
       "title": "Asus RX570 - RX580 ROG Strix 4GB GDDR5 OC C940PI",
