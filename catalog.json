@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:38:19Z",
+  "updated": "2026-12-23T11:38:33Z",
   "models": [
+    {
+      "id": "dell-studio-xps-1644-quanta-rm5-rev-d3a-725c66",
+      "title": "Dell Studio XPS 1644 Quanta RM5 Rev D3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:38:27Z",
+      "updated": "2026-12-23T11:38:27Z",
+      "release_id": 494486810,
+      "tag": "m-dell-studio-xps-1644-quanta-rm5-rev-d3a-725c66",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_XPS_1644_Quanta_RM5_Rev_D3A_Schematics.pdf",
+        "original_name": "Dell Studio XPS 1644 Quanta RM5 Rev D3A Schematics.pdf",
+        "size": 1294918,
+        "sha256": "108de4de860ea270a102e80a2d27d16b2247cc24a16d44743826dfc427fdffc5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-xps-1644-quanta-rm5-rev-d3a-725c66/Dell_Studio_XPS_1644_Quanta_RM5_Rev_D3A_Schematics.pdf",
+        "asset_id": 927670301
+      }
+    },
     {
       "id": "dell-studio-xps-1640-quanta-rm3-rev-3a-s-9e1122",
       "title": "Dell Studio XPS 1640 Quanta RM3 Rev 3A Schematics",
