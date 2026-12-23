@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:11:16Z",
+  "updated": "2026-12-23T16:11:27Z",
   "models": [
+    {
+      "id": "quanta-ql5-4893ca",
+      "title": "QUANTA QL5",
+      "description": "",
+      "added": "2026-12-23T16:11:22Z",
+      "updated": "2026-12-23T16:11:22Z",
+      "release_id": 494862080,
+      "tag": "m-quanta-ql5-4893ca",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_QL5.pdf",
+        "original_name": "QUANTA QL5.pdf",
+        "size": 976685,
+        "sha256": "e87dee1516dc10006d1d114332ff9508affdc12dc12682de8e6ac682b5604882",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ql5-4893ca/QUANTA_QL5.pdf",
+        "asset_id": 929024929
+      }
+    },
     {
       "id": "quanta-ql2-da0ql2mb8f0-rev-1a-lg-r490-6c1f8b",
       "title": "QUANTA QL2 DA0QL2MB8F0 REV 1A (LG R490)",
