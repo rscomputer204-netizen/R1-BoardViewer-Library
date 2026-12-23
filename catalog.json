@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:52:54Z",
+  "updated": "2026-12-23T13:53:04Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h61m-s1-ph-rev-2-2-a7c742",
+      "title": "GIGABYTE GA-H61M-S1 PH REV 2.2",
+      "description": "",
+      "added": "2026-12-23T13:53:00Z",
+      "updated": "2026-12-23T13:53:00Z",
+      "release_id": 494665035,
+      "tag": "m-gigabyte-ga-h61m-s1-ph-rev-2-2-a7c742",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H61M-S1_PH_REV_2.2.pdf",
+        "original_name": "GIGABYTE GA-H61M-S1 PH REV 2.2.pdf",
+        "size": 693105,
+        "sha256": "5a3a244826403e60e792d905b1c789d1fd2d2c7827106db48c0ef283e1266557",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h61m-s1-ph-rev-2-2-a7c742/GIGABYTE_GA-H61M-S1_PH_REV_2.2.pdf",
+        "asset_id": 928322311
+      }
+    },
     {
       "id": "gigabyte-ga-h61m-ds2-rev-4-01-a7c218",
       "title": "GIGABYTE GA-H61M-DS2 REV. 4.01",
