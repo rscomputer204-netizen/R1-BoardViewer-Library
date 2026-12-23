@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:41:18Z",
+  "updated": "2026-12-23T08:41:27Z",
   "models": [
+    {
+      "id": "compal-la-1711-ra00-b-schematics-ae726f",
+      "title": "COMPAL LA-1711 RA00-B SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:41:22Z",
+      "updated": "2026-12-23T08:41:22Z",
+      "release_id": 494261886,
+      "tag": "m-compal-la-1711-ra00-b-schematics-ae726f",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1711_RA00-B_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1711 RA00-B SCHEMATICS.pdf",
+        "size": 1788234,
+        "sha256": "442cbadcfa823080e2cf9a1eab1657951f64b4cd71db53b7557f50adfb9ce3bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1711-ra00-b-schematics-ae726f/COMPAL_LA-1711_RA00-B_SCHEMATICS.pdf",
+        "asset_id": 926824861
+      }
+    },
     {
       "id": "compal-la-1691-r0-4-schematics-815b47",
       "title": "COMPAL LA-1691 R0.4 SCHEMATICS",
