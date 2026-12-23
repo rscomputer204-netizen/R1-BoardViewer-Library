@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:54:49Z",
+  "updated": "2026-12-23T15:55:04Z",
   "models": [
+    {
+      "id": "quanta-0p5d-sch-6a3e69",
+      "title": "QUANTA 0P5D_sch",
+      "description": "",
+      "added": "2026-12-23T15:54:58Z",
+      "updated": "2026-12-23T15:54:58Z",
+      "release_id": 494839682,
+      "tag": "m-quanta-0p5d-sch-6a3e69",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_0P5D_sch.pdf",
+        "original_name": "QUANTA 0P5D_sch.pdf",
+        "size": 1455370,
+        "sha256": "cab5c0442c70905c412be2b6fc69a83912895b05aadeaa6f82eb3bf8405d1fc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-0p5d-sch-6a3e69/QUANTA_0P5D_sch.pdf",
+        "asset_id": 928941366
+      }
+    },
     {
       "id": "quanta-0p5d-bdv-4949e3",
       "title": "QUANTA 0P5D (BDV)",
