@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:28:26Z",
+  "updated": "2026-12-23T17:28:41Z",
   "models": [
+    {
+      "id": "c3300k-c3303k-service-manual-1430c7",
+      "title": "C3300K C3303K Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:28:33Z",
+      "updated": "2026-12-23T17:28:33Z",
+      "release_id": 494964697,
+      "tag": "m-c3300k-c3303k-service-manual-1430c7",
+      "board": null,
+      "pdf": {
+        "name": "C3300K_C3303K_Service_Manual.pdf",
+        "original_name": "C3300K C3303K Service Manual.pdf",
+        "size": 2993621,
+        "sha256": "e75864c56f3b8a5da223a06c3836c8f4562f58c3894c3c2f5b5d02cb9db8b7fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3300k-c3303k-service-manual-1430c7/C3300K_C3303K_Service_Manual.pdf",
+        "asset_id": 929422334
+      }
+    },
     {
       "id": "c3200l-service-manual-08b442",
       "title": "C3200L Service Manual",
