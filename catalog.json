@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:44:33Z",
+  "updated": "2026-12-23T14:44:44Z",
   "models": [
+    {
+      "id": "hp-compaq-cq320-cq321-inventec-villemont-a5704c",
+      "title": "HP Compaq CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL DIS 6050A2327701 REV A01 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:44:40Z",
+      "updated": "2026-12-23T14:44:40Z",
+      "release_id": 494738858,
+      "tag": "m-hp-compaq-cq320-cq321-inventec-villemont-a5704c",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ320_CQ321_INVENTEC_VILLEMONT_VV10_INTEL_DIS_6050A2327701_REV_A01_Schematic.pdf",
+        "original_name": "HP Compaq CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL DIS 6050A2327701 REV A01 Schematic.pdf",
+        "size": 920977,
+        "sha256": "573052423bacf144acb9297f22f95c4f0ad3e107897bdbaad8c58cba36ce849d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq320-cq321-inventec-villemont-a5704c/HP_Compaq_CQ320_CQ321_INVENTEC_VILLEMONT_VV10_INTEL_DIS_6050A2327701_REV_A01_Schematic.pdf",
+        "asset_id": 928583552
+      }
+    },
     {
       "id": "hp-compaq-cq61-quanta-op6-op7-uma-dis-da-a1c377",
       "title": "HP Compaq CQ61 QUANTA OP6_OP7 UMA DIS DA00P6MB6D0 Schematics",
