@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:01:56Z",
+  "updated": "2026-12-23T11:02:07Z",
   "models": [
+    {
+      "id": "dell-inspiron-8500-compal-la-1351-rev-x0-e983a3",
+      "title": "Dell Inspiron 8500 Compal LA-1351 Rev X04 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:02:02Z",
+      "updated": "2026-12-23T11:02:02Z",
+      "release_id": 494441812,
+      "tag": "m-dell-inspiron-8500-compal-la-1351-rev-x0-e983a3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_8500_Compal_LA-1351_Rev_X04_Schematics.pdf",
+        "original_name": "Dell Inspiron 8500 Compal LA-1351 Rev X04 Schematics.pdf",
+        "size": 823479,
+        "sha256": "e197b458b3b69fc40111d2faaa288705ca122c442a7936a84c09b77b84aebb84",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-8500-compal-la-1351-rev-x0-e983a3/Dell_Inspiron_8500_Compal_LA-1351_Rev_X04_Schematics.pdf",
+        "asset_id": 927498465
+      }
+    },
     {
       "id": "dell-inspiron-8500-compal-la-1351-rev-x0-15f583",
       "title": "Dell Inspiron 8500 Compal LA-1351 Rev X00 Schematics",
