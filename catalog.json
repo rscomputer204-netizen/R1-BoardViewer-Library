@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:17:38Z",
+  "updated": "2026-12-23T12:17:49Z",
   "models": [
+    {
+      "id": "lsg883pr10-c9a881",
+      "title": "LSG883PR10",
+      "description": "",
+      "added": "2026-12-23T12:17:45Z",
+      "updated": "2026-12-23T12:17:45Z",
+      "release_id": 494535329,
+      "tag": "m-lsg883pr10-c9a881",
+      "board": null,
+      "pdf": {
+        "name": "LSG883PR10.pdf",
+        "original_name": "LSG883PR10.pdf",
+        "size": 493979,
+        "sha256": "a7a224c76c05f831f932f6c74d05c5ae2b32df135de918129032a3c6c5b2bb11",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsg883pr10-c9a881/LSG883PR10.pdf",
+        "asset_id": 927858470
+      }
+    },
     {
       "id": "lsg882pr10-63a053",
       "title": "LSG882PR10",
