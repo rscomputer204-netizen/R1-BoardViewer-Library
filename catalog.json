@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:23:32Z",
+  "updated": "2026-12-23T14:23:43Z",
   "models": [
+    {
+      "id": "compal-u3cr-la-8291-r0-3-756d11",
+      "title": "COMPAL U3CR LA-8291 R0.3",
+      "description": "",
+      "added": "2026-12-23T14:23:39Z",
+      "updated": "2026-12-23T14:23:39Z",
+      "release_id": 494708201,
+      "tag": "m-compal-u3cr-la-8291-r0-3-756d11",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_U3CR_LA-8291_R0.3.pdf",
+        "original_name": "COMPAL U3CR LA-8291 R0.3.pdf",
+        "size": 1444368,
+        "sha256": "d52060e7646c11e5b8d830eb9a4ab0b3bb94bca5d687fe3690ca8dcc8326b01e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-u3cr-la-8291-r0-3-756d11/COMPAL_U3CR_LA-8291_R0.3.pdf",
+        "asset_id": 928476189
+      }
+    },
     {
       "id": "compal-selene-3c-la-8351p-r0-1-nec-value-e4482b",
       "title": "COMPAL SELENE 3C LA-8351P R0.1 (NEC VALUESTAR)",
