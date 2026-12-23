@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:45:40Z",
+  "updated": "2026-12-23T16:45:52Z",
   "models": [
+    {
+      "id": "1-7cbf59",
+      "title": "1",
+      "description": "",
+      "added": "2026-12-23T16:45:47Z",
+      "updated": "2026-12-23T16:45:47Z",
+      "release_id": 494908523,
+      "tag": "m-1-7cbf59",
+      "board": null,
+      "pdf": {
+        "name": "1.pdf",
+        "original_name": "1.pdf",
+        "size": 57652,
+        "sha256": "9a2c7a086422036a717cdb3e77ab0afc67b79db9287484d9b3297d18e81179ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1-7cbf59/1.pdf",
+        "asset_id": 929200358
+      }
+    },
     {
       "id": "01-cover-84d8a1",
       "title": "01_Cover",
