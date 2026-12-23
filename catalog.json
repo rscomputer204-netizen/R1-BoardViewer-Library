@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:49Z",
+  "updated": "2026-12-23T14:48:00Z",
   "models": [
+    {
+      "id": "hp-compaq-nc8430-inventec-vail2-0-discre-e9f28b",
+      "title": "HP Compaq nc8430 Inventec Vail2.0 Discrete MV1 Ver A02 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:47:55Z",
+      "updated": "2026-12-23T14:47:55Z",
+      "release_id": 494743474,
+      "tag": "m-hp-compaq-nc8430-inventec-vail2-0-discre-e9f28b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc8430_Inventec_Vail2.0_Discrete_MV1_Ver_A02_Schematic.pdf",
+        "original_name": "HP Compaq nc8430 Inventec Vail2.0 Discrete MV1 Ver A02 Schematic.pdf",
+        "size": 1245808,
+        "sha256": "74ad15c17444e95ba417e2358451f977dd6bffab3b97bdfdb2b7512f662df048",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc8430-inventec-vail2-0-discre-e9f28b/HP_Compaq_nc8430_Inventec_Vail2.0_Discrete_MV1_Ver_A02_Schematic.pdf",
+        "asset_id": 928598636
+      }
+    },
     {
       "id": "hp-compaq-nc8000-inventec-ruby1-0-rev-d-0df4d5",
       "title": "HP Compaq NC8000 INVENTEC RUBY1.0 REV D Schematic",
