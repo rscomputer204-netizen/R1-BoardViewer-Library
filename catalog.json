@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:24:04Z",
+  "updated": "2026-12-23T11:24:16Z",
   "models": [
+    {
+      "id": "dell-latitude-e6430-compal-la-7781p-sche-6603cb",
+      "title": "Dell Latitude E6430 Compal LA-7781P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:24:10Z",
+      "updated": "2026-12-23T11:24:10Z",
+      "release_id": 494469416,
+      "tag": "m-dell-latitude-e6430-compal-la-7781p-sche-6603cb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6430_Compal_LA-7781P_Schematics.pdf",
+        "original_name": "Dell Latitude E6430 Compal LA-7781P Schematics.pdf",
+        "size": 1824176,
+        "sha256": "de85c11fb4d0ab5ad6474c64c23c25b010304a6b020dca20fb7ea61afcd61ea2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6430-compal-la-7781p-sche-6603cb/Dell_Latitude_E6430_Compal_LA-7781P_Schematics.pdf",
+        "asset_id": 927603461
+      }
+    },
     {
       "id": "dell-latitude-e6420-compal-la-6592p-rev-98b83b",
       "title": "Dell Latitude E6420 Compal LA-6592P Rev 1.0 Schematics",
