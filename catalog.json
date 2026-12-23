@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:40:31Z",
+  "updated": "2026-12-23T14:40:40Z",
   "models": [
+    {
+      "id": "hp-compaq-2133-inventec-galileo-mv-schem-3c8c92",
+      "title": "HP COMPAQ 2133 INVENTEC Galileo MV Schematics",
+      "description": "",
+      "added": "2026-12-23T14:40:37Z",
+      "updated": "2026-12-23T14:40:37Z",
+      "release_id": 494732849,
+      "tag": "m-hp-compaq-2133-inventec-galileo-mv-schem-3c8c92",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_2133_INVENTEC_Galileo_MV_Schematics.pdf",
+        "original_name": "HP COMPAQ 2133 INVENTEC Galileo MV Schematics.pdf",
+        "size": 747704,
+        "sha256": "96954744545b8ccd44079451a44e30a80c9664519ed52bc6941668347e08490e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2133-inventec-galileo-mv-schem-3c8c92/HP_COMPAQ_2133_INVENTEC_Galileo_MV_Schematics.pdf",
+        "asset_id": 928563416
+      }
+    },
     {
       "id": "hp-compaq-625-325-inventec-6050a2346901-5a32f2",
       "title": "HP Compaq 625 325 Inventec 6050a2346901 Valima AMD C2 UMA Rev A01 Schematics",
