@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:04:45Z",
+  "updated": "2026-12-23T16:04:58Z",
   "models": [
+    {
+      "id": "quanta-g35d-r1a-5d8df8",
+      "title": "Quanta G35D r1A",
+      "description": "",
+      "added": "2026-12-23T16:04:53Z",
+      "updated": "2026-12-23T16:04:53Z",
+      "release_id": 494853283,
+      "tag": "m-quanta-g35d-r1a-5d8df8",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_G35D_r1A.pdf",
+        "original_name": "Quanta G35D r1A.pdf",
+        "size": 1622324,
+        "sha256": "f207e61458229e016d89c4e31003e163e0ec391595ca7d23a49d620c0ec238f5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g35d-r1a-5d8df8/Quanta_G35D_r1A.pdf",
+        "asset_id": 928993728
+      }
+    },
     {
       "id": "quanta-g34a-skl-u-n16s-2603c8",
       "title": "QUANTA G34A SKL U N16S",
