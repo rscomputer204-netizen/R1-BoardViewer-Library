@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:08:18Z",
+  "updated": "2026-12-23T08:08:26Z",
   "models": [
+    {
+      "id": "asus-p700-unlocked-adc7a9",
+      "title": "asus-p700-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:08:22Z",
+      "updated": "2026-12-23T08:08:22Z",
+      "release_id": 494223718,
+      "tag": "m-asus-p700-unlocked-adc7a9",
+      "board": null,
+      "pdf": {
+        "name": "asus-p700-unlocked.pdf",
+        "original_name": "asus-p700-unlocked.pdf",
+        "size": 689224,
+        "sha256": "600d170af17ccb5e96aadbba51a569072b2c32dfce0764430a9ecaa8827df948",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p700-unlocked-adc7a9/asus-p700-unlocked.pdf",
+        "asset_id": 926675336
+      }
+    },
     {
       "id": "asus-k43t-la-7551p-2041f8",
       "title": "ASUS-K43T(la-7551p)",
