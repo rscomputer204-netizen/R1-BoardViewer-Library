@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:59:45Z",
+  "updated": "2026-12-23T08:59:53Z",
   "models": [
+    {
+      "id": "compal-la-4111p-r0-4-schematics-d1540c",
+      "title": "COMPAL LA-4111P R0.4 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:59:50Z",
+      "updated": "2026-12-23T08:59:50Z",
+      "release_id": 494284601,
+      "tag": "m-compal-la-4111p-r0-4-schematics-d1540c",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-4111P_R0.4_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-4111P R0.4 SCHEMATICS.pdf",
+        "size": 1034773,
+        "sha256": "cfa3d809ec4ed68c9ae44bb4c13e894bc6d83b67d8dfaa70f1ee410f7770ead7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-4111p-r0-4-schematics-d1540c/COMPAL_LA-4111P_R0.4_SCHEMATICS.pdf",
+        "asset_id": 926910305
+      }
+    },
     {
       "id": "compal-la-4102p-r0-4-schematics-bbcafd",
       "title": "COMPAL LA-4102P R0.4 SCHEMATICS",
