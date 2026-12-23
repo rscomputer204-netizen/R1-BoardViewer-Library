@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:33:06Z",
+  "updated": "2026-12-23T12:33:17Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-s7110-s7111-rev03-schem-9c042b",
+      "title": "Fujitsu LifeBook S7110_S7111 Rev03 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:33:12Z",
+      "updated": "2026-12-23T12:33:12Z",
+      "release_id": 494555678,
+      "tag": "m-fujitsu-lifebook-s7110-s7111-rev03-schem-9c042b",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_S7110_S7111_Rev03_Schematic_Diagram.pdf",
+        "original_name": "Fujitsu LifeBook S7110_S7111 Rev03 Schematic Diagram.pdf",
+        "size": 1299225,
+        "sha256": "de087e5080f2894d99f374c7af0d61bc12909c77648f1b26c61acb1cfd5fcd0f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-s7110-s7111-rev03-schem-9c042b/Fujitsu_LifeBook_S7110_S7111_Rev03_Schematic_Diagram.pdf",
+        "asset_id": 927931429
+      }
+    },
     {
       "id": "fujitsu-lifebook-n6010-quanta-aw1-m-b-sc-bef7c8",
       "title": "Fujitsu LifeBook N6010 QUANTA AW1 M_B Schematic Diagram",
