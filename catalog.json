@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:25:39Z",
+  "updated": "2026-12-23T15:25:51Z",
   "models": [
+    {
+      "id": "hp-pavilion-g7-quanta-r53-amd-comal-uma-849ee8",
+      "title": "HP Pavilion G7 Quanta R53 AMD Comal UMA_Muxless Schematics",
+      "description": "",
+      "added": "2026-12-23T15:25:47Z",
+      "updated": "2026-12-23T15:25:47Z",
+      "release_id": 494798568,
+      "tag": "m-hp-pavilion-g7-quanta-r53-amd-comal-uma-849ee8",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_G7_Quanta_R53_AMD_Comal_UMA_Muxless_Schematics.pdf",
+        "original_name": "HP Pavilion G7 Quanta R53 AMD Comal UMA_Muxless Schematics.pdf",
+        "size": 1578976,
+        "sha256": "80d240ae54df0f25985d3dd3ad573827a41de701a8bb233d65d7cc2cd59b56e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g7-quanta-r53-amd-comal-uma-849ee8/HP_Pavilion_G7_Quanta_R53_AMD_Comal_UMA_Muxless_Schematics.pdf",
+        "asset_id": 928790915
+      }
+    },
     {
       "id": "hp-pavilion-g6-iinventec-rocky-amd-15-re-23d98b",
       "title": "HP Pavilion G6 Iinventec Rocky AMD 15 Rev X01 Schematics",
