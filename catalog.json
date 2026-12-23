@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:35:17Z",
+  "updated": "2026-12-23T12:35:29Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pi3625-fic-my070-r-aa0545",
+      "title": "Fujitsu Siemens Amilo Pi3625 FIC MY070 Rev0.5 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:35:24Z",
+      "updated": "2026-12-23T12:35:24Z",
+      "release_id": 494558538,
+      "tag": "m-fujitsu-siemens-amilo-pi3625-fic-my070-r-aa0545",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pi3625_FIC_MY070_Rev0.5_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pi3625 FIC MY070 Rev0.5 Schematic.pdf",
+        "size": 1240140,
+        "sha256": "0115e4eeca75cf08ed743ecf7ddcc0a015921c6808fafb06c25d5ebe3635dad1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pi3625-fic-my070-r-aa0545/Fujitsu_Siemens_Amilo_Pi3625_FIC_MY070_Rev0.5_Schematic.pdf",
+        "asset_id": 927942291
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pa3515-pa3553-wist-c3f0aa",
       "title": "Fujitsu Siemens Amilo Pa3515_Pa3553 Wistron P1_P15 Rev-1 Schematic",
