@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:57:43Z",
+  "updated": "2026-12-23T09:57:55Z",
   "models": [
+    {
+      "id": "compal-la-a321p-r0-2-schematics-fd8fa5",
+      "title": "COMPAL LA-A321P R0.2 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:57:49Z",
+      "updated": "2026-12-23T09:57:49Z",
+      "release_id": 494356543,
+      "tag": "m-compal-la-a321p-r0-2-schematics-fd8fa5",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-A321P_R0.2_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-A321P R0.2 SCHEMATICS.pdf",
+        "size": 1404829,
+        "sha256": "103a881f5290a6455682f861c34eed8fe2b8d12727bd689f2d54db4564e8b2cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-a321p-r0-2-schematics-fd8fa5/COMPAL_LA-A321P_R0.2_SCHEMATICS.pdf",
+        "asset_id": 927181237
+      }
+    },
     {
       "id": "compal-la-a141p-r0-3-schematics-52095f",
       "title": "COMPAL LA-A141P R0.3 SCHEMATICS",
