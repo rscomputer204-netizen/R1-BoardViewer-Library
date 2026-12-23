@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:40:35Z",
+  "updated": "2026-12-23T18:40:49Z",
   "models": [
+    {
+      "id": "packard-bell-easynote-tj75-wistron-sjv50-4e0b6b",
+      "title": "Packard_Bell_EasyNote_TJ75_-_WISTRON_SJV50-CP_-_REV_SB",
+      "description": "",
+      "added": "2026-12-23T18:40:44Z",
+      "updated": "2026-12-23T18:40:44Z",
+      "release_id": 495057117,
+      "tag": "m-packard-bell-easynote-tj75-wistron-sjv50-4e0b6b",
+      "board": null,
+      "pdf": {
+        "name": "Packard_Bell_EasyNote_TJ75_-_WISTRON_SJV50-CP_-_REV_SB.pdf",
+        "original_name": "Packard_Bell_EasyNote_TJ75_-_WISTRON_SJV50-CP_-_REV_SB.pdf",
+        "size": 1810909,
+        "sha256": "b1770e1c946390f144f713200150d6412d4758e38f4dec19549faa6cdb1e6beb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-packard-bell-easynote-tj75-wistron-sjv50-4e0b6b/Packard_Bell_EasyNote_TJ75_-_WISTRON_SJV50-CP_-_REV_SB.pdf",
+        "asset_id": 929770251
+      }
+    },
     {
       "id": "msi-ms-7b01-rev-0b-bdv-cad-7a010f",
       "title": "MSI MS-7B01 Rev.0B - (BDV)(.CAD)",
