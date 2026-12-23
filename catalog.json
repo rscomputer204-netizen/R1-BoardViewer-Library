@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:56:47Z",
+  "updated": "2026-12-23T16:56:59Z",
   "models": [
+    {
+      "id": "309-5eb2b5",
+      "title": "309主板维修手册",
+      "description": "",
+      "added": "2026-12-23T16:56:55Z",
+      "updated": "2026-12-23T16:56:55Z",
+      "release_id": 494923232,
+      "tag": "m-309-5eb2b5",
+      "board": null,
+      "pdf": {
+        "name": "309.pdf",
+        "original_name": "309主板维修手册.pdf",
+        "size": 132483,
+        "sha256": "b59f151d0046deabd5c0d0a1a3f38f7c3c101b259cd7b736e7713449e7b8abea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-5eb2b5/309.pdf",
+        "asset_id": 929258342
+      }
+    },
     {
       "id": "309-p3-6cb816",
       "title": "309主板原理图（P3）",
