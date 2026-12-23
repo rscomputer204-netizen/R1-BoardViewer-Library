@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:06:15Z",
+  "updated": "2026-12-23T15:06:27Z",
   "models": [
+    {
+      "id": "hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-d95b74",
+      "title": "Hp Envy x360 13-BD 13M-BD Compal GPT32 LA-K261P r1.0",
+      "description": "",
+      "added": "2026-12-23T15:06:21Z",
+      "updated": "2026-12-23T15:06:21Z",
+      "release_id": 494770347,
+      "tag": "m-hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-d95b74",
+      "board": null,
+      "pdf": {
+        "name": "Hp_Envy_x360_13-BD_13M-BD_Compal_GPT32_LA-K261P_r1.0.pdf",
+        "original_name": "Hp Envy x360 13-BD 13M-BD Compal GPT32 LA-K261P r1.0.pdf",
+        "size": 6052029,
+        "sha256": "c564460f4b7341391cb8ab2596ef00516577d53760adb8219bebda2be547b3b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-d95b74/Hp_Envy_x360_13-BD_13M-BD_Compal_GPT32_LA-K261P_r1.0.pdf",
+        "asset_id": 928692278
+      }
+    },
     {
       "id": "hp-envy-touchsmart-15-u-quanta-y62p-y63p-b2cd0d",
       "title": "HP Envy TouchSmart 15-u Quanta Y62P_Y63P DAY62PMB8E0 SKL_PV Rev 1A",
