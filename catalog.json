@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:32:16Z",
+  "updated": "2026-12-23T08:32:24Z",
   "models": [
+    {
+      "id": "compal-la-733-r4c-schematics-9181e0",
+      "title": "COMPAL LA-733 R4C SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:32:21Z",
+      "updated": "2026-12-23T08:32:21Z",
+      "release_id": 494251506,
+      "tag": "m-compal-la-733-r4c-schematics-9181e0",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-733_R4C_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-733 R4C SCHEMATICS.pdf",
+        "size": 906103,
+        "sha256": "173a557c39bfa781146a159d679a4ac337966c43fdd1cd78582a92a615666156",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-733-r4c-schematics-9181e0/COMPAL_LA-733_R4C_SCHEMATICS.pdf",
+        "asset_id": 926784400
+      }
+    },
     {
       "id": "compal-la-b291p-r1-0-schematics-59cc7c",
       "title": "COMPAL LA B291P R1 0 SCHEMATICS",
