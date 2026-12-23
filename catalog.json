@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:53:25Z",
+  "updated": "2026-12-23T17:53:46Z",
   "models": [
+    {
+      "id": "en-lg-p999dw-svc-eng-t-mobile-efb9e4",
+      "title": "EN_LG-P999DW_SVC ENG_t-mobile",
+      "description": "",
+      "added": "2026-12-23T17:53:34Z",
+      "updated": "2026-12-23T17:53:34Z",
+      "release_id": 494996774,
+      "tag": "m-en-lg-p999dw-svc-eng-t-mobile-efb9e4",
+      "board": null,
+      "pdf": {
+        "name": "EN_LG-P999DW_SVC_ENG_t-mobile.pdf",
+        "original_name": "EN_LG-P999DW_SVC ENG_t-mobile.pdf",
+        "size": 47819792,
+        "sha256": "74679dc670d5a7066f028847a3b0ea32c52ed2ae9070b53822e9642b55664e95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-lg-p999dw-svc-eng-t-mobile-efb9e4/EN_LG-P999DW_SVC_ENG_t-mobile.pdf",
+        "asset_id": 929542690
+      }
+    },
     {
       "id": "en-lg-p715-svc-eng-130308-501f18",
       "title": "EN_LG-P715_SVC_ENG_130308",
