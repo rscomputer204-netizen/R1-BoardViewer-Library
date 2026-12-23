@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:00:54Z",
+  "updated": "2026-12-23T15:01:07Z",
   "models": [
+    {
+      "id": "hp-elitebook-6930p-wistron-karia-uma-sch-7187b2",
+      "title": "HP Elitebook 6930p Wistron Karia UMA schematic",
+      "description": "",
+      "added": "2026-12-23T15:01:02Z",
+      "updated": "2026-12-23T15:01:02Z",
+      "release_id": 494762495,
+      "tag": "m-hp-elitebook-6930p-wistron-karia-uma-sch-7187b2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_6930p_Wistron_Karia_UMA_schematic.pdf",
+        "original_name": "HP Elitebook 6930p Wistron Karia UMA schematic.pdf",
+        "size": 1063130,
+        "sha256": "d46f2b90c31ccd3ee9b06d34052fde639c75e9699b9d41beda4d355b34aae333",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6930p-wistron-karia-uma-sch-7187b2/HP_Elitebook_6930p_Wistron_Karia_UMA_schematic.pdf",
+        "asset_id": 928663284
+      }
+    },
     {
       "id": "hp-elitebook-6930p-wistron-karia-discret-4cf212",
       "title": "hp elitebook 6930p wistron karia Discrete schematic",
