@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:17Z",
+  "updated": "2026-12-23T07:58:25Z",
   "models": [
+    {
+      "id": "asus-z97v-rev2-0g-schematic-diagram-226c1c",
+      "title": "ASUS Z97V Rev2.0G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:58:21Z",
+      "updated": "2026-12-23T07:58:21Z",
+      "release_id": 494212932,
+      "tag": "m-asus-z97v-rev2-0g-schematic-diagram-226c1c",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z97V_Rev2.0G_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z97V Rev2.0G Schematic Diagram.pdf",
+        "size": 970399,
+        "sha256": "951df26ef4ad75fa5d9da417fc80562e6fae3da4683ac41edceaad20ecf8c919",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z97v-rev2-0g-schematic-diagram-226c1c/ASUS_Z97V_Rev2.0G_Schematic_Diagram.pdf",
+        "asset_id": 926631644
+      }
+    },
     {
       "id": "asus-z96s-rev2-0-schematic-diagram-d53340",
       "title": "ASUS Z96S Rev2.0 Schematic Diagram",
