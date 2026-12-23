@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:00:30Z",
+  "updated": "2026-12-23T15:00:43Z",
   "models": [
+    {
+      "id": "hp-elitebook-6555b-inventec-6050a2356601-ec0163",
+      "title": "HP EliteBook 6555b Inventec 6050a2356601 Timex MV Rev A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:00:38Z",
+      "updated": "2026-12-23T15:00:38Z",
+      "release_id": 494761859,
+      "tag": "m-hp-elitebook-6555b-inventec-6050a2356601-ec0163",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_6555b_Inventec_6050a2356601_Timex_MV_Rev_A02_Schematics.pdf",
+        "original_name": "HP EliteBook 6555b Inventec 6050a2356601 Timex MV Rev A02 Schematics.pdf",
+        "size": 905624,
+        "sha256": "dab67323959534d19993846234e6c89390630c6c8094873e5406f1b7eb97eccf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6555b-inventec-6050a2356601-ec0163/HP_EliteBook_6555b_Inventec_6050a2356601_Timex_MV_Rev_A02_Schematics.pdf",
+        "asset_id": 928661125
+      }
+    },
     {
       "id": "hp-elitebook-6440b-6540b-compal-la-4892p-717639",
       "title": "HP Elitebook 6440b 6540b Compal LA-4892P Dior UMA Rev 0.3 Schematics",
