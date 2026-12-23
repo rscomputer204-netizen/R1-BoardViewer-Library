@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:39:43Z",
+  "updated": "2026-12-23T12:39:54Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-pi3625-fic-my070-rev0-11-013267",
+      "title": "Fujitsu Siemens Pi3625 FIC MY070 Rev0.11 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:39:50Z",
+      "updated": "2026-12-23T12:39:50Z",
+      "release_id": 494564480,
+      "tag": "m-fujitsu-siemens-pi3625-fic-my070-rev0-11-013267",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Pi3625_FIC_MY070_Rev0.11_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Pi3625 FIC MY070 Rev0.11 Schematic.pdf",
+        "size": 900885,
+        "sha256": "5feff9fd430b34c3d8d830172214b1af9a798a6a6df096036ff59d577c786a49",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-pi3625-fic-my070-rev0-11-013267/Fujitsu_Siemens_Pi3625_FIC_MY070_Rev0.11_Schematic.pdf",
+        "asset_id": 927963786
+      }
+    },
     {
       "id": "fujitsu-siemens-pi3525-pi3540-ecs-f50ixx-b69b6f",
       "title": "Fujitsu Siemens Pi3525_Pi3540 ECS F50IXX RevC Schematic",
