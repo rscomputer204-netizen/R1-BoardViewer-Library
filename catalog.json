@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:30Z",
+  "updated": "2026-12-23T07:16:38Z",
   "models": [
+    {
+      "id": "asus-aio-a4320-rev-1-00g-ac8ff2",
+      "title": "ASUS AIO A4320 REV. 1.00G",
+      "description": "",
+      "added": "2026-12-23T07:16:35Z",
+      "updated": "2026-12-23T07:16:35Z",
+      "release_id": 494170347,
+      "tag": "m-asus-aio-a4320-rev-1-00g-ac8ff2",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_AIO_A4320_REV._1.00G.pdf",
+        "original_name": "ASUS AIO A4320 REV. 1.00G.pdf",
+        "size": 737506,
+        "sha256": "388fc35e2a3eaa17c1d45f832b8c4ca457009d6f85580f9a2a92cbc2dc01ae8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-aio-a4320-rev-1-00g-ac8ff2/ASUS_AIO_A4320_REV._1.00G.pdf",
+        "asset_id": 926451188
+      }
+    },
     {
       "id": "asus-a68hm-e-rg-0e71e4",
       "title": "ASUS A68HM-E RG",
