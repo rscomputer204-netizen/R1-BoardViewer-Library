@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:09:40Z",
+  "updated": "2026-12-23T13:09:49Z",
   "models": [
+    {
+      "id": "ga-g41mt-s2-1-3-5522d8",
+      "title": "GA-G41MT-S2-1.3",
+      "description": "",
+      "added": "2026-12-23T13:09:45Z",
+      "updated": "2026-12-23T13:09:45Z",
+      "release_id": 494604523,
+      "tag": "m-ga-g41mt-s2-1-3-5522d8",
+      "board": null,
+      "pdf": {
+        "name": "GA-G41MT-S2-1.3.pdf",
+        "original_name": "GA-G41MT-S2-1.3.pdf",
+        "size": 469017,
+        "sha256": "01a97973ed190aa42b1f3859022938e79ab5fcedc80de525289c880967b84877",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ga-g41mt-s2-1-3-5522d8/GA-G41MT-S2-1.3.pdf",
+        "asset_id": 928106305
+      }
+    },
     {
       "id": "ga-b75m-s-83150d",
       "title": "GA-B75M-S",
