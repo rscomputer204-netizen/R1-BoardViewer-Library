@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:50:12Z",
+  "updated": "2026-12-23T16:50:23Z",
   "models": [
+    {
+      "id": "05-gt-e2530-eplis-11-1-25daf7",
+      "title": "05-GT-E2530-EPLIS-11[1]",
+      "description": "",
+      "added": "2026-12-23T16:50:19Z",
+      "updated": "2026-12-23T16:50:19Z",
+      "release_id": 494914711,
+      "tag": "m-05-gt-e2530-eplis-11-1-25daf7",
+      "board": null,
+      "pdf": {
+        "name": "05-GT-E2530-EPLIS-11_1.pdf",
+        "original_name": "05-GT-E2530-EPLIS-11[1].pdf",
+        "size": 86772,
+        "sha256": "12a34215a9d5271f3e05b0a5a1c473374be6440d981c1b99a417a18f9f566202",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-05-gt-e2530-eplis-11-1-25daf7/05-GT-E2530-EPLIS-11_1.pdf",
+        "asset_id": 929224013
+      }
+    },
     {
       "id": "05-gt-e2121b-evapl-3-1-6b6c9f",
       "title": "05-GT-E2121B-EVAPL-3[1]",
