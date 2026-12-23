@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:36:21Z",
+  "updated": "2026-12-23T11:36:47Z",
   "models": [
+    {
+      "id": "dell-studio-1749-compal-la-5154p-rev-1-0-c16245",
+      "title": "Dell Studio 1749 Compal LA-5154P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:36:32Z",
+      "updated": "2026-12-23T11:36:32Z",
+      "release_id": 494484493,
+      "tag": "m-dell-studio-1749-compal-la-5154p-rev-1-0-c16245",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1749_Compal_LA-5154P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Studio 1749 Compal LA-5154P Rev 1.0 Schematics.pdf",
+        "size": 1181001,
+        "sha256": "c23bdd3ac83131236c62cd4a0c5560f64d969c9483c3392a06583d1c963901d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1749-compal-la-5154p-rev-1-0-c16245/Dell_Studio_1749_Compal_LA-5154P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927661162
+      }
+    },
     {
       "id": "dell-studio-1745-compal-la-5151p-kat00-d-7cd594",
       "title": "Dell Studio 1745 Compal LA-5151P KAT00 Discrete Schematics",
