@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:36:53Z",
+  "updated": "2026-12-23T15:37:07Z",
   "models": [
+    {
+      "id": "hp-probook-6550b-6050a2326701-mb-a02-die-73cf5b",
+      "title": "HP Probook 6550b 6050A2326701-MB-A02 Diesel 10 DISCRETE Schematics",
+      "description": "",
+      "added": "2026-12-23T15:37:01Z",
+      "updated": "2026-12-23T15:37:01Z",
+      "release_id": 494814304,
+      "tag": "m-hp-probook-6550b-6050a2326701-mb-a02-die-73cf5b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_6550b_6050A2326701-MB-A02_Diesel_10_DISCRETE_Schematics.pdf",
+        "original_name": "HP Probook 6550b 6050A2326701-MB-A02 Diesel 10 DISCRETE Schematics.pdf",
+        "size": 1121070,
+        "sha256": "78ae3cd9ce525b2512857d50339a229f07f09dcb63c7db618b07670c8d22f88e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-6550b-6050a2326701-mb-a02-die-73cf5b/HP_Probook_6550b_6050A2326701-MB-A02_Diesel_10_DISCRETE_Schematics.pdf",
+        "asset_id": 928849834
+      }
+    },
     {
       "id": "hp-probook-5320-5320m-compal-la-6161p-fo-940ef6",
       "title": "HP ProBook 5320-5320M Compal LA-6161P Fossil2.0 UMA Schematics",
