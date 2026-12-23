@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:44Z",
+  "updated": "2026-12-23T07:58:53Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-5-5-ze552kl-asus-zenfone-36e57b",
+      "title": "Asus ZenFone 3 5.5 ZE552KL - Asus ZenFone 3 5.5 ZE552KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:58:48Z",
+      "updated": "2026-12-23T07:58:48Z",
+      "release_id": 494213436,
+      "tag": "m-asus-zenfone-3-5-5-ze552kl-asus-zenfone-36e57b",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_5.5_ZE552KL_-_Asus_ZenFone_3_5.5_ZE552KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 5.5 ZE552KL - Asus ZenFone 3 5.5 ZE552KL User Guide.pdf",
+        "size": 4391813,
+        "sha256": "cbe716f4e389a615080c75da8c9768153809ea3097acbb42cdf907036bf90c00",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-5-5-ze552kl-asus-zenfone-36e57b/Asus_ZenFone_3_5.5_ZE552KL_-_Asus_ZenFone_3_5.5_ZE552KL_User_Guide.pdf",
+        "asset_id": 926633828
+      }
+    },
     {
       "id": "asus-zenfone-3-5-2-ze520kl-asus-zenfone-db9857",
       "title": "Asus ZenFone 3 5.2 ZE520KL - Asus ZenFone 3 5.2 ZE520KL User Guide",
