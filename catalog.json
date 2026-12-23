@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:53:45Z",
+  "updated": "2026-12-23T12:53:53Z",
   "models": [
+    {
+      "id": "gateway-cx2755-e-295-s-7235r-quanta-ta7-398f4a",
+      "title": "Gateway CX2755_E-295_S-7235R Quanta TA7 Rev2A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:53:49Z",
+      "updated": "2026-12-23T12:53:49Z",
+      "release_id": 494582810,
+      "tag": "m-gateway-cx2755-e-295-s-7235r-quanta-ta7-398f4a",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_CX2755_E-295_S-7235R_Quanta_TA7_Rev2A_Schematic.pdf",
+        "original_name": "Gateway CX2755_E-295_S-7235R Quanta TA7 Rev2A Schematic.pdf",
+        "size": 1073206,
+        "sha256": "b9ecc19e0ecbd09f364f0bca4eb38944d5ba4d296a7729f8b218f9c6bd006161",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-cx2755-e-295-s-7235r-quanta-ta7-398f4a/Gateway_CX2755_E-295_S-7235R_Quanta_TA7_Rev2A_Schematic.pdf",
+        "asset_id": 928031042
+      }
+    },
     {
       "id": "gateway-cx210x-2720-2724-2735m-2608-2610-6b1840",
       "title": "Gateway CX210X_2720_2724_2735M_2608_2610 Quanta TA6 Rev1A Schematic",
