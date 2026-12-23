@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:50Z",
+  "updated": "2026-12-23T07:56:59Z",
   "models": [
+    {
+      "id": "asus-z94rp-rev1-1-schematic-diagram-c809a5",
+      "title": "ASUS Z94Rp Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:56:55Z",
+      "updated": "2026-12-23T07:56:55Z",
+      "release_id": 494211489,
+      "tag": "m-asus-z94rp-rev1-1-schematic-diagram-c809a5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z94Rp_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z94Rp Rev1.1 Schematic Diagram.pdf",
+        "size": 678935,
+        "sha256": "155a377e5ec367e223caae4fffe10e74264153217fd61b7e4f19d9721013450f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z94rp-rev1-1-schematic-diagram-c809a5/ASUS_Z94Rp_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926626391
+      }
+    },
     {
       "id": "asus-z87-a-repair-guide-68f488",
       "title": "ASUS Z87-A (REPAIR GUIDE)",
