@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:24:26Z",
+  "updated": "2026-12-23T11:24:37Z",
   "models": [
+    {
+      "id": "dell-latitude-e6440-salado-14-hsw-dsc-co-19ff13",
+      "title": "DELL Latitude E6440 salado_14_hsw_dsc Compal VAL91 LA-9932P r1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T11:24:33Z",
+      "updated": "2026-12-23T11:24:33Z",
+      "release_id": 494469848,
+      "tag": "m-dell-latitude-e6440-salado-14-hsw-dsc-co-19ff13",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_E6440_salado_14_hsw_dsc_Compal_VAL91_LA-9932P_r1.0_PDF.pdf",
+        "original_name": "DELL Latitude E6440 salado_14_hsw_dsc Compal VAL91 LA-9932P r1.0 PDF .pdf",
+        "size": 2124882,
+        "sha256": "7eaf7141a2b2b29a546421f9da25d2de01f76634bf1d1d0cb0dfbdd312a86b8d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6440-salado-14-hsw-dsc-co-19ff13/DELL_Latitude_E6440_salado_14_hsw_dsc_Compal_VAL91_LA-9932P_r1.0_PDF.pdf",
+        "asset_id": 927605164
+      }
+    },
     {
       "id": "dell-latitude-e6430-compal-la-7782p-sche-0cbe29",
       "title": "Dell Latitude E6430 Compal LA-7782P Schematics",
