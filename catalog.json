@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:41Z",
+  "updated": "2026-12-23T08:18:52Z",
   "models": [
+    {
+      "id": "p80vc-a-q-e2cb6b",
+      "title": "P80VC.A.Q",
+      "description": "",
+      "added": "2026-12-23T08:18:46Z",
+      "updated": "2026-12-23T08:18:46Z",
+      "release_id": 494235171,
+      "tag": "m-p80vc-a-q-e2cb6b",
+      "board": null,
+      "pdf": {
+        "name": "P80VC.A.Q.pdf",
+        "original_name": "P80VC.A.Q.pdf",
+        "size": 830983,
+        "sha256": "7b49c8e00b842c0c16a240c52b0784be4ad0ac6e678517e096e133bc2ceba18c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-p80vc-a-q-e2cb6b/P80VC.A.Q.pdf",
+        "asset_id": 926721556
+      }
+    },
     {
       "id": "p5kpl-am-se-141ff0",
       "title": "P5KPL-AM_SE",
