@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:31:39Z",
+  "updated": "2026-12-23T11:31:53Z",
   "models": [
+    {
+      "id": "dell-precision-3520-compal-cdp81-la-e153-17c5ab",
+      "title": "Dell Precision 3520 Compal CDP81 LA-E153P",
+      "description": "",
+      "added": "2026-12-23T11:31:46Z",
+      "updated": "2026-12-23T11:31:46Z",
+      "release_id": 494478593,
+      "tag": "m-dell-precision-3520-compal-cdp81-la-e153-17c5ab",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_3520_Compal_CDP81_LA-E153P.pdf",
+        "original_name": "Dell Precision 3520 Compal CDP81 LA-E153P.pdf",
+        "size": 2862393,
+        "sha256": "5c7db2d0a0ed87084cb7a0af8d1d7e535d5b9292dc3fff56320aac3dfe0bcc50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-3520-compal-cdp81-la-e153-17c5ab/Dell_Precision_3520_Compal_CDP81_LA-E153P.pdf",
+        "asset_id": 927638599
+      }
+    },
     {
       "id": "dell-p10s-adamo-montevina-sff-rev-a00-sc-73a3a8",
       "title": "Dell P10s Adamo Montevina SFF Rev A00 Schematics",
