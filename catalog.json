@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:08:41Z",
+  "updated": "2026-12-23T11:08:54Z",
   "models": [
+    {
+      "id": "dell-la-j522p-rev1-0-schematic-23c0fe",
+      "title": "Dell LA-J522P REV1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:08:48Z",
+      "updated": "2026-12-23T11:08:48Z",
+      "release_id": 494450417,
+      "tag": "m-dell-la-j522p-rev1-0-schematic-23c0fe",
+      "board": null,
+      "pdf": {
+        "name": "Dell_LA-J522P_REV1.0_Schematic.pdf",
+        "original_name": "Dell LA-J522P REV1.0 Schematic.pdf",
+        "size": 4667459,
+        "sha256": "bf3904f64aefed5278da733afed5bf5f80e3fccf1076e0c9ce2401fad154d98b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-la-j522p-rev1-0-schematic-23c0fe/Dell_LA-J522P_REV1.0_Schematic.pdf",
+        "asset_id": 927532476
+      }
+    },
     {
       "id": "dell-la-f611p-rev-1-0-pdf-6467e2",
       "title": "DELL LA-F611P REV 1.0 PDF",
