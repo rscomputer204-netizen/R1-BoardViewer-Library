@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:02:14Z",
+  "updated": "2026-12-23T18:02:29Z",
   "models": [
+    {
+      "id": "gt-b3210-svcm-final-anyservice-090911-a61745",
+      "title": "GT-B3210_SVCM_final_Anyservice_090911",
+      "description": "",
+      "added": "2026-12-23T18:02:22Z",
+      "updated": "2026-12-23T18:02:22Z",
+      "release_id": 495007776,
+      "tag": "m-gt-b3210-svcm-final-anyservice-090911-a61745",
+      "board": null,
+      "pdf": {
+        "name": "GT-B3210_SVCM_final_Anyservice_090911.pdf",
+        "original_name": "GT-B3210_SVCM_final_Anyservice_090911.pdf",
+        "size": 14195516,
+        "sha256": "3fef62ae497bb19942ec25c7953f12998bfce3432e59fec4993bac054255e7f1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gt-b3210-svcm-final-anyservice-090911-a61745/GT-B3210_SVCM_final_Anyservice_090911.pdf",
+        "asset_id": 929587717
+      }
+    },
     {
       "id": "gt-b2710-svcm-final-anyservice-101104-0574e5",
       "title": "GT-B2710_SVCM_final_Anyservice_101104",
