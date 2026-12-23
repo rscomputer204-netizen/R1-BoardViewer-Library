@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:16Z",
+  "updated": "2026-12-23T07:19:23Z",
   "models": [
+    {
+      "id": "asus-eee-pc-1015pe-rev1-2g-schematic-eb539d",
+      "title": "Asus Eee PC 1015PE Rev1.2G schematic",
+      "description": "",
+      "added": "2026-12-23T07:19:20Z",
+      "updated": "2026-12-23T07:19:20Z",
+      "release_id": 494173212,
+      "tag": "m-asus-eee-pc-1015pe-rev1-2g-schematic-eb539d",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Eee_PC_1015PE_Rev1.2G_schematic.pdf",
+        "original_name": "Asus Eee PC 1015PE Rev1.2G schematic.pdf",
+        "size": 592908,
+        "sha256": "18dff7c16fc212e355ea0718574bd2e32cd8d1eba38c7f134fdbdb92225f799d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-1015pe-rev1-2g-schematic-eb539d/Asus_Eee_PC_1015PE_Rev1.2G_schematic.pdf",
+        "asset_id": 926463200
+      }
+    },
     {
       "id": "asus-eee-pc-1015p-rev1-0g-schematic-cff797",
       "title": "Asus Eee PC 1015P Rev1.0G schematic",
