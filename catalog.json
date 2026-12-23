@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:41:35Z",
+  "updated": "2026-12-23T10:41:45Z",
   "models": [
+    {
+      "id": "dell-alienware-m15x-defiant-design-reva0-817692",
+      "title": "Dell Alienware M15X Defiant Design RevA00 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:41:41Z",
+      "updated": "2026-12-23T10:41:41Z",
+      "release_id": 494416091,
+      "tag": "m-dell-alienware-m15x-defiant-design-reva0-817692",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M15X_Defiant_Design_RevA00_Schematics.pdf",
+        "original_name": "Dell Alienware M15X Defiant Design RevA00 Schematics.pdf",
+        "size": 1274170,
+        "sha256": "785abbcbd0bc7b375c0791bca33c49d1eab85e6d3a5fda212da49097ccd292ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m15x-defiant-design-reva0-817692/Dell_Alienware_M15X_Defiant_Design_RevA00_Schematics.pdf",
+        "asset_id": 927397410
+      }
+    },
     {
       "id": "dell-alienware-m14x-r2-compal-la-8381p-r-24ff47",
       "title": "Dell Alienware M14x R2 Compal LA-8381P RevX01 Schematics",
