@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:11:16Z",
+  "updated": "2026-12-23T07:11:23Z",
   "models": [
+    {
+      "id": "asus-a3e-rev2-2-schematic-889bd1",
+      "title": "Asus A3E Rev2.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:11:20Z",
+      "updated": "2026-12-23T07:11:20Z",
+      "release_id": 494162747,
+      "tag": "m-asus-a3e-rev2-2-schematic-889bd1",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A3E_Rev2.2_schematic.pdf",
+        "original_name": "Asus A3E Rev2.2 schematic.pdf",
+        "size": 815304,
+        "sha256": "82eda419f95ad2b828ad55aa3eb6bd8b5cfe69bbc2ad76dc76fc695f27c74b78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3e-rev2-2-schematic-889bd1/Asus_A3E_Rev2.2_schematic.pdf",
+        "asset_id": 926429085
+      }
+    },
     {
       "id": "asus-a3e-rev1-1-schematic-f7a921",
       "title": "Asus A3E Rev1.1 Schematic",
