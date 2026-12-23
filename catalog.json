@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:03Z",
+  "updated": "2026-12-23T12:54:14Z",
   "models": [
+    {
+      "id": "gateway-ec14-ec14d-compal-la-5631p-rev0-796258",
+      "title": "Gateway EC14_EC14D Compal LA-5631P Rev0.4 Schemmatic",
+      "description": "",
+      "added": "2026-12-23T12:54:09Z",
+      "updated": "2026-12-23T12:54:09Z",
+      "release_id": 494583215,
+      "tag": "m-gateway-ec14-ec14d-compal-la-5631p-rev0-796258",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_EC14_EC14D_Compal_LA-5631P_Rev0.4_Schemmatic.pdf",
+        "original_name": "Gateway EC14_EC14D Compal LA-5631P Rev0.4 Schemmatic.pdf",
+        "size": 646228,
+        "sha256": "7ec413701a7b78579fb34b8b89bcea3a7be3d8a3fe0cb456c37b53668b503441",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-ec14-ec14d-compal-la-5631p-rev0-796258/Gateway_EC14_EC14D_Compal_LA-5631P_Rev0.4_Schemmatic.pdf",
+        "asset_id": 928032561
+      }
+    },
     {
       "id": "gateway-e-265m-475m-quanta-na1-rev2a-sch-798906",
       "title": "Gateway E-265M_475M Quanta NA1 Rev2A Schematic",
