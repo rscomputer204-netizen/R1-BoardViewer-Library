@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:14:01Z",
+  "updated": "2026-12-23T17:14:14Z",
   "models": [
+    {
+      "id": "apc-smart-ups-900-1250-2000-os-0702-a-e7-3f938e",
+      "title": "APC Smart-UPS 900 1250 2000 os 0702 a e701a rev10",
+      "description": "",
+      "added": "2026-12-23T17:14:09Z",
+      "updated": "2026-12-23T17:14:09Z",
+      "release_id": 494945881,
+      "tag": "m-apc-smart-ups-900-1250-2000-os-0702-a-e7-3f938e",
+      "board": null,
+      "pdf": {
+        "name": "APC_Smart-UPS_900_1250_2000_os_0702_a_e701a_rev10.pdf",
+        "original_name": "APC Smart-UPS 900 1250 2000 os 0702 a e701a rev10.pdf",
+        "size": 1083131,
+        "sha256": "88b1be90f996f47e6b52d3536f4cd2f82904871ff31589bb060076326d3b1eec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-smart-ups-900-1250-2000-os-0702-a-e7-3f938e/APC_Smart-UPS_900_1250_2000_os_0702_a_e701a_rev10.pdf",
+        "asset_id": 929348669
+      }
+    },
     {
       "id": "apc-smart-ups-600-chassis-640-0911-a-d44e5a",
       "title": "APC Smart-UPS 600 chassis 640 0911 a",
