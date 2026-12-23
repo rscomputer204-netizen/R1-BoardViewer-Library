@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:19:23Z",
+  "updated": "2026-12-23T11:19:32Z",
   "models": [
+    {
+      "id": "dell-latitude-e5410-e5510-df3-14d-fonsec-1c7c03",
+      "title": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 0928-1 Rev 1 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:19:28Z",
+      "updated": "2026-12-23T11:19:28Z",
+      "release_id": 494463694,
+      "tag": "m-dell-latitude-e5410-e5510-df3-14d-fonsec-1c7c03",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5410_E5510_DF3_14D_FONSECA14_0928-1_Rev_1_Schematics.pdf",
+        "original_name": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 0928-1 Rev 1 Schematics.pdf",
+        "size": 1858400,
+        "sha256": "7cc1a154aa4b9abbd4f54d587b35f8dd6d15611e076cf5fb60ab31bc3d7e5113",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5410-e5510-df3-14d-fonsec-1c7c03/Dell_Latitude_E5410_E5510_DF3_14D_FONSECA14_0928-1_Rev_1_Schematics.pdf",
+        "asset_id": 927582936
+      }
+    },
     {
       "id": "dell-latitude-e5400-foose-15-uma-schemat-38dba0",
       "title": "Dell Latitude E5400 FOOSE 15 UMA Schematics",
