@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:04:08Z",
+  "updated": "2026-12-23T14:04:18Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-gaming-7-wifi-rev1-01-29778d",
+      "title": "Gigabyte GA-X99-Gaming 7 WiFi Rev1.01",
+      "description": "",
+      "added": "2026-12-23T14:04:13Z",
+      "updated": "2026-12-23T14:04:13Z",
+      "release_id": 494680686,
+      "tag": "m-gigabyte-ga-x99-gaming-7-wifi-rev1-01-29778d",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-Gaming_7_WiFi_Rev1.01.pdf",
+        "original_name": "Gigabyte GA-X99-Gaming 7 WiFi Rev1.01.pdf",
+        "size": 1460114,
+        "sha256": "0f33d2f2cdf4a206c2a61399396157606b8718a05fd26c91f25691f481f0bc28",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-gaming-7-wifi-rev1-01-29778d/Gigabyte_GA-X99-Gaming_7_WiFi_Rev1.01.pdf",
+        "asset_id": 928377357
+      }
+    },
     {
       "id": "gigabyte-ga-x99-gaming-5p-rev1-0-d42b94",
       "title": "Gigabyte GA-X99-Gaming 5P Rev1.0",
