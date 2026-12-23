@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:45:14Z",
+  "updated": "2026-12-23T17:45:29Z",
   "models": [
+    {
+      "id": "e1160-service-manual-e1b124",
+      "title": "E1160 Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:45:23Z",
+      "updated": "2026-12-23T17:45:23Z",
+      "release_id": 494986428,
+      "tag": "m-e1160-service-manual-e1b124",
+      "board": null,
+      "pdf": {
+        "name": "E1160_Service_Manual.pdf",
+        "original_name": "E1160 Service Manual.pdf",
+        "size": 2008097,
+        "sha256": "4d69d61dc21122d7f007c7df2e99803c408040102947ccb4dc62e54b224b94a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1160-service-manual-e1b124/E1160_Service_Manual.pdf",
+        "asset_id": 929503307
+      }
+    },
     {
       "id": "e1150-service-manual-8a1b02",
       "title": "E1150_Service_Manual",
