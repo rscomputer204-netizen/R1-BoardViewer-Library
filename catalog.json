@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:30:27Z",
+  "updated": "2026-12-23T17:30:40Z",
   "models": [
+    {
+      "id": "cat-b15-05c4c9",
+      "title": "CAT B15",
+      "description": "",
+      "added": "2026-12-23T17:30:34Z",
+      "updated": "2026-12-23T17:30:34Z",
+      "release_id": 494967413,
+      "tag": "m-cat-b15-05c4c9",
+      "board": null,
+      "pdf": {
+        "name": "CAT_B15.pdf",
+        "original_name": "CAT B15.pdf",
+        "size": 600005,
+        "sha256": "b3d482d2f0b9f7242ed58743386066141f678e5db3a4c53e1143386460e10b8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-b15-05c4c9/CAT_B15.pdf",
+        "asset_id": 929432138
+      }
+    },
     {
       "id": "c6112-schematic-49644e",
       "title": "C6112_schematic",
