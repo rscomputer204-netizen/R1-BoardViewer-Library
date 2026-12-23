@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:25:04Z",
+  "updated": "2026-12-23T11:25:26Z",
   "models": [
+    {
+      "id": "dell-latitude-e6510-compal-la-5571p-uma-15c210",
+      "title": "Dell Latitude E6510 Compal LA-5571P UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:25:15Z",
+      "updated": "2026-12-23T11:25:15Z",
+      "release_id": 494470727,
+      "tag": "m-dell-latitude-e6510-compal-la-5571p-uma-15c210",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6510_Compal_LA-5571P_UMA_Schematics.pdf",
+        "original_name": "Dell Latitude E6510 Compal LA-5571P UMA Schematics.pdf",
+        "size": 1362484,
+        "sha256": "79d3ef95445b28f2ae371e1e154db7ef7eab749d54759010b2383ea34cf4ba72",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6510-compal-la-5571p-uma-15c210/Dell_Latitude_E6510_Compal_LA-5571P_UMA_Schematics.pdf",
+        "asset_id": 927608429
+      }
+    },
     {
       "id": "dell-latitude-e6500-la-4043-schematics-2befaa",
       "title": "Dell Latitude E6500 LA-4043 Schematics",
