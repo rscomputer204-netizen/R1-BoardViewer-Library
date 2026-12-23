@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:15:33Z",
+  "updated": "2026-12-23T16:15:49Z",
   "models": [
+    {
+      "id": "quanta-te7-rev-b2a-samsung-e300-7cc0fa",
+      "title": "QUANTA TE7 REV B2A (SAMSUNG E300)",
+      "description": "",
+      "added": "2026-12-23T16:15:43Z",
+      "updated": "2026-12-23T16:15:43Z",
+      "release_id": 494868083,
+      "tag": "m-quanta-te7-rev-b2a-samsung-e300-7cc0fa",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_TE7_REV_B2A_SAMSUNG_E300.pdf",
+        "original_name": "QUANTA TE7 REV B2A (SAMSUNG E300).pdf",
+        "size": 739731,
+        "sha256": "e483dd2978d0ee2c87b9340b2a2b9fee9634faeab6746a6857e6eb1ac91068b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-te7-rev-b2a-samsung-e300-7cc0fa/QUANTA_TE7_REV_B2A_SAMSUNG_E300.pdf",
+        "asset_id": 929047933
+      }
+    },
     {
       "id": "quanta-sy3-rev-1g-0c2491",
       "title": "QUANTA SY3 REV 1G",
