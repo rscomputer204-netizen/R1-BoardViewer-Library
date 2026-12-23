@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:08:05Z",
+  "updated": "2026-12-23T17:08:18Z",
   "models": [
+    {
+      "id": "adamant-verizon-688cfe",
+      "title": "Adamant_verizon",
+      "description": "",
+      "added": "2026-12-23T17:08:14Z",
+      "updated": "2026-12-23T17:08:14Z",
+      "release_id": 494938274,
+      "tag": "m-adamant-verizon-688cfe",
+      "board": null,
+      "pdf": {
+        "name": "Adamant_verizon.pdf",
+        "original_name": "Adamant_verizon.pdf",
+        "size": 831952,
+        "sha256": "d9b65c6202028b44153c6cc418f0a64bc20a80b6772401fd4ed79d30f809a018",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-adamant-verizon-688cfe/Adamant_verizon.pdf",
+        "asset_id": 929318667
+      }
+    },
     {
       "id": "acqua-04aece",
       "title": "Acqua",
