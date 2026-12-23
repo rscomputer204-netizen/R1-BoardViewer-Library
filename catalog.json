@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:30:18Z",
+  "updated": "2026-12-23T14:30:30Z",
   "models": [
+    {
+      "id": "hp-15-dag74amb8d0-quanta-g74a-8b9b5d",
+      "title": "HP 15 DAG74AMB8D0 Quanta G74A",
+      "description": "",
+      "added": "2026-12-23T14:30:25Z",
+      "updated": "2026-12-23T14:30:25Z",
+      "release_id": 494717740,
+      "tag": "m-hp-15-dag74amb8d0-quanta-g74a-8b9b5d",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_DAG74AMB8D0_Quanta_G74A.pdf",
+        "original_name": "HP 15 DAG74AMB8D0 Quanta G74A.pdf",
+        "size": 2515605,
+        "sha256": "bd05d942d02c6f3b58fd767c4b684a926943cc219803f20f6edce62093ef6fbd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-dag74amb8d0-quanta-g74a-8b9b5d/HP_15_DAG74AMB8D0_Quanta_G74A.pdf",
+        "asset_id": 928511835
+      }
+    },
     {
       "id": "hp-15-ax-quanta-g35-dag35amb8e0-boardvie-a4ab79",
       "title": "HP 15 AX Quanta G35 DAG35AMB8E0 BOARDVIEW(.BDV)",
