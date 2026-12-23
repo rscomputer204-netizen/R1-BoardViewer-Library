@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:44:25Z",
+  "updated": "2026-12-23T10:44:36Z",
   "models": [
+    {
+      "id": "dell-e6230-la-7731p-dalmore-12-uma-0830-2d693f",
+      "title": "Dell E6230 LA-7731P DALMORE_12_UMA_0830_GERBER",
+      "description": "",
+      "added": "2026-12-23T10:44:31Z",
+      "updated": "2026-12-23T10:44:31Z",
+      "release_id": 494419733,
+      "tag": "m-dell-e6230-la-7731p-dalmore-12-uma-0830-2d693f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_E6230_LA-7731P_DALMORE_12_UMA_0830_GERBER.pdf",
+        "original_name": "Dell E6230 LA-7731P DALMORE_12_UMA_0830_GERBER.pdf",
+        "size": 1758487,
+        "sha256": "990abb226c806b5b5a57e279c4efa167e9688b38df3c155350380dcf85f8e51e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-e6230-la-7731p-dalmore-12-uma-0830-2d693f/Dell_E6230_LA-7731P_DALMORE_12_UMA_0830_GERBER.pdf",
+        "asset_id": 927411871
+      }
+    },
     {
       "id": "dell-e5540-alpine-15btx-la-a101p-r1-0-pd-bc891f",
       "title": "DELL E5540 Alpine 15BTX LA-A101P R1.0 PDF",
