@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:41Z",
+  "updated": "2026-12-23T07:53:49Z",
   "models": [
+    {
+      "id": "asus-x541uv-repair-guide-488274",
+      "title": "ASUS X541UV Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:53:46Z",
+      "updated": "2026-12-23T07:53:46Z",
+      "release_id": 494208398,
+      "tag": "m-asus-x541uv-repair-guide-488274",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X541UV_Repair_Guide.pdf",
+        "original_name": "ASUS X541UV Repair Guide.pdf",
+        "size": 793877,
+        "sha256": "4b960ac906222543c97e548921d00b55c1f0099239183dd3d834ace85b5bae89",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x541uv-repair-guide-488274/ASUS_X541UV_Repair_Guide.pdf",
+        "asset_id": 926613627
+      }
+    },
     {
       "id": "asus-x540sc-repair-guide-537b0c",
       "title": "Asus X540SC Repair Guide",
