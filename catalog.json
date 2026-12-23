@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:28:12Z",
+  "updated": "2026-12-23T15:28:23Z",
   "models": [
+    {
+      "id": "hp-pavillon-15-quanta-r62-daor62mb6e0-re-a8163b",
+      "title": "HP Pavillon 15 Quanta R62 DAOR62MB6E0 REV E Schematics",
+      "description": "",
+      "added": "2026-12-23T15:28:18Z",
+      "updated": "2026-12-23T15:28:18Z",
+      "release_id": 494801975,
+      "tag": "m-hp-pavillon-15-quanta-r62-daor62mb6e0-re-a8163b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavillon_15_Quanta_R62_DAOR62MB6E0_REV_E_Schematics.pdf",
+        "original_name": "HP Pavillon 15 Quanta R62 DAOR62MB6E0 REV E Schematics.pdf",
+        "size": 2509830,
+        "sha256": "7aa1fc3af8445c8c47d8467ab9634783d832a85c2706945341ea3304a40864ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavillon-15-quanta-r62-daor62mb6e0-re-a8163b/HP_Pavillon_15_Quanta_R62_DAOR62MB6E0_REV_E_Schematics.pdf",
+        "asset_id": 928804725
+      }
+    },
     {
       "id": "hp-pavillion-ms21-ms200-quanta-zn1-da0zn-a355fd",
       "title": "HP Pavillion MS21_MS200 Quanta ZN1 DA0ZN1MB6C0 Rev B Schematics",
