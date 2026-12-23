@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:03:20Z",
+  "updated": "2026-12-23T08:03:30Z",
   "models": [
+    {
+      "id": "asus-a6j-a3fe2d",
+      "title": "ASUS_A6J",
+      "description": "",
+      "added": "2026-12-23T08:03:25Z",
+      "updated": "2026-12-23T08:03:25Z",
+      "release_id": 494218454,
+      "tag": "m-asus-a6j-a3fe2d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A6J.pdf",
+        "original_name": "ASUS_A6J.pdf",
+        "size": 1416743,
+        "sha256": "fe37a816ecb798f140b5f45518fa503f1bc35016a8f5ee85e323bf5d6b249958",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6j-a3fe2d/ASUS_A6J.pdf",
+        "asset_id": 926653312
+      }
+    },
     {
       "id": "asus-a6f-r1-1-schematics-f7c3a3",
       "title": "asus_a6f_r1.1_schematics",
