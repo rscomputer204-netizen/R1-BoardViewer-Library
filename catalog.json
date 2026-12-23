@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:40:27Z",
+  "updated": "2026-12-23T12:40:38Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-xi1526-uniwill-p72ia0-re-31255f",
+      "title": "Fujitsu Siemens Xi1526 Uniwill P72IA0 RevA Schematic",
+      "description": "",
+      "added": "2026-12-23T12:40:34Z",
+      "updated": "2026-12-23T12:40:34Z",
+      "release_id": 494565632,
+      "tag": "m-fujitsu-siemens-xi1526-uniwill-p72ia0-re-31255f",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Xi1526_Uniwill_P72IA0_RevA_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Xi1526 Uniwill P72IA0 RevA Schematic.pdf",
+        "size": 609622,
+        "sha256": "be7699d969f3e8c7973b28ad3537836060463fccb25f7b3d0a7a7bc938f01df1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-xi1526-uniwill-p72ia0-re-31255f/Fujitsu_Siemens_Xi1526_Uniwill_P72IA0_RevA_Schematic.pdf",
+        "asset_id": 927967196
+      }
+    },
     {
       "id": "fujitsu-siemens-si3655-ecs-f30ii0-reva-s-bec919",
       "title": "Fujitsu Siemens Si3655 ECS F30II0 RevA Schematic",
