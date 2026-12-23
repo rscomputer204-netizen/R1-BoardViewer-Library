@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:41:49Z",
+  "updated": "2026-12-23T17:42:01Z",
   "models": [
+    {
+      "id": "e860v-main-rev0-7a-5990db",
+      "title": "E860V_Main_Rev0.7A",
+      "description": "",
+      "added": "2026-12-23T17:41:57Z",
+      "updated": "2026-12-23T17:41:57Z",
+      "release_id": 494982102,
+      "tag": "m-e860v-main-rev0-7a-5990db",
+      "board": null,
+      "pdf": {
+        "name": "E860V_Main_Rev0.7A.pdf",
+        "original_name": "E860V_Main_Rev0.7A.pdf",
+        "size": 198920,
+        "sha256": "9dc71d532c4b093927517eb6fd9e5bb38c5632328b83c5d7b000350df4c925f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e860v-main-rev0-7a-5990db/E860V_Main_Rev0.7A.pdf",
+        "asset_id": 929485456
+      }
+    },
     {
       "id": "e860v-svc-manual-858d7d",
       "title": "E860V SVC_Manual",
