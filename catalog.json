@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:39:15Z",
+  "updated": "2026-12-23T11:39:26Z",
   "models": [
+    {
+      "id": "dell-vostro-1000-inspiron-1501-quanta-fx-f5ee98",
+      "title": "Dell Vostro 1000 Inspiron 1501 Quanta FX2 REV D Schematics",
+      "description": "",
+      "added": "2026-12-23T11:39:21Z",
+      "updated": "2026-12-23T11:39:21Z",
+      "release_id": 494487913,
+      "tag": "m-dell-vostro-1000-inspiron-1501-quanta-fx-f5ee98",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1000_Inspiron_1501_Quanta_FX2_REV_D_Schematics.pdf",
+        "original_name": "Dell Vostro 1000 Inspiron 1501 Quanta FX2 REV D Schematics.pdf",
+        "size": 1083090,
+        "sha256": "538bb7bbdb550216ddcb923e2fbee885279f7090a4ece1f9bd814daa4a8715b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1000-inspiron-1501-quanta-fx-f5ee98/Dell_Vostro_1000_Inspiron_1501_Quanta_FX2_REV_D_Schematics.pdf",
+        "asset_id": 927674729
+      }
+    },
     {
       "id": "dell-vostro-16-5630-213230-2-pdf-0bea97",
       "title": "Dell Vostro 16 5630 213230 -2 PDF",
