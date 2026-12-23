@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:46:19Z",
+  "updated": "2026-12-23T14:46:30Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6220-inventec-aspen-discrete-bec381",
+      "title": "HP Compaq nc6220 Inventec Aspen Discrete Si2 Shematic Rev X02",
+      "description": "",
+      "added": "2026-12-23T14:46:25Z",
+      "updated": "2026-12-23T14:46:25Z",
+      "release_id": 494741330,
+      "tag": "m-hp-compaq-nc6220-inventec-aspen-discrete-bec381",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc6220_Inventec_Aspen_Discrete_Si2_Shematic_Rev_X02.pdf",
+        "original_name": "HP Compaq nc6220 Inventec Aspen Discrete Si2 Shematic Rev X02.pdf",
+        "size": 1098467,
+        "sha256": "0ecc87fc1fc72f2a7160265df1026779318942df4c818797d31dbb3f41a6a2fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6220-inventec-aspen-discrete-bec381/HP_Compaq_nc6220_Inventec_Aspen_Discrete_Si2_Shematic_Rev_X02.pdf",
+        "asset_id": 928592103
+      }
+    },
     {
       "id": "hp-compaq-nc6220-inventec-aspen-dis-pv-r-6c10ee",
       "title": "HP COMPAQ NC6220 INVENTEC ASPEN DIS PV REV A01 Schematic",
