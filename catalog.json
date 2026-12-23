@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:57:33Z",
+  "updated": "2026-12-23T12:57:45Z",
   "models": [
+    {
+      "id": "gateway-no51-inventec-bad50-bxd50-reva02-210088",
+      "title": "Gateway NO51 Inventec BAD50_BXD50 RevA02 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:57:40Z",
+      "updated": "2026-12-23T12:57:40Z",
+      "release_id": 494588027,
+      "tag": "m-gateway-no51-inventec-bad50-bxd50-reva02-210088",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NO51_Inventec_BAD50_BXD50_RevA02_Schematic.pdf",
+        "original_name": "Gateway NO51 Inventec BAD50_BXD50 RevA02 Schematic.pdf",
+        "size": 1170218,
+        "sha256": "f7138569d5227da0bb29722333519545f1430731d4fdeec6445053193cb4b188",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-no51-inventec-bad50-bxd50-reva02-210088/Gateway_NO51_Inventec_BAD50_BXD50_RevA02_Schematic.pdf",
+        "asset_id": 928050259
+      }
+    },
     {
       "id": "gateway-mx8738-8711-8708-mp8708-quanta-p-ecd01f",
       "title": "Gateway MX8738_8711_8708 MP8708 Quanta PA6A Rev2A Schematic",
