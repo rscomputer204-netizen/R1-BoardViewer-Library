@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:12Z",
+  "updated": "2026-12-23T14:41:20Z",
   "models": [
+    {
+      "id": "hp-compaq-6230-8230-evo-n410c-inventec-v-28c4f2",
+      "title": "HP Compaq 6230 8230 EVO N410c Inventec Vail schematics",
+      "description": "",
+      "added": "2026-12-23T14:41:16Z",
+      "updated": "2026-12-23T14:41:16Z",
+      "release_id": 494733836,
+      "tag": "m-hp-compaq-6230-8230-evo-n410c-inventec-v-28c4f2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6230_8230_EVO_N410c_Inventec_Vail_schematics.pdf",
+        "original_name": "HP Compaq 6230 8230 EVO N410c Inventec Vail schematics.pdf",
+        "size": 1169530,
+        "sha256": "87ce1883874f37fd6947f5b45b7f15f6f19b56de15b476bef43d6b367f2e76d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6230-8230-evo-n410c-inventec-v-28c4f2/HP_Compaq_6230_8230_EVO_N410c_Inventec_Vail_schematics.pdf",
+        "asset_id": 928566494
+      }
+    },
     {
       "id": "hp-compaq-2510p-quanta-ot2-sapporo1-0-sc-453e6c",
       "title": "HP Compaq 2510p Quanta OT2 Sapporo1.0 Schematics",
