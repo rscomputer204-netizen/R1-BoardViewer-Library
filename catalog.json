@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:12:41Z",
+  "updated": "2026-12-23T11:12:52Z",
   "models": [
+    {
+      "id": "dell-latitude-5480-cdp70-la-e141p-r0-2-899e48",
+      "title": "Dell Latitude 5480 CDP70 LA-E141P r0.2",
+      "description": "",
+      "added": "2026-12-23T11:12:47Z",
+      "updated": "2026-12-23T11:12:47Z",
+      "release_id": 494455204,
+      "tag": "m-dell-latitude-5480-cdp70-la-e141p-r0-2-899e48",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5480_CDP70_LA-E141P_r0.2.pdf",
+        "original_name": "Dell Latitude 5480 CDP70 LA-E141P r0.2.pdf",
+        "size": 4076341,
+        "sha256": "27a4ffe831c2bebba216487cce9d62ea7e2e8fe2600071c740056af0f33794d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5480-cdp70-la-e141p-r0-2-899e48/Dell_Latitude_5480_CDP70_LA-E141P_r0.2.pdf",
+        "asset_id": 927551851
+      }
+    },
     {
       "id": "dell-latitude-5480-5488-cdm70-la-e082p-r-d45837",
       "title": "Dell Latitude 5480 5488 CDM70 LA-E082P Rev1.0",
