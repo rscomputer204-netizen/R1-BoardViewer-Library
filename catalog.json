@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:21Z",
+  "updated": "2026-12-23T07:17:31Z",
   "models": [
+    {
+      "id": "asus-chromebook-c423na-rev-1-2-pdf-41db27",
+      "title": "ASUS Chromebook C423NA_Rev_1.2 PDF",
+      "description": "",
+      "added": "2026-12-23T07:17:27Z",
+      "updated": "2026-12-23T07:17:27Z",
+      "release_id": 494171211,
+      "tag": "m-asus-chromebook-c423na-rev-1-2-pdf-41db27",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Chromebook_C423NA_Rev_1.2_PDF.pdf",
+        "original_name": "ASUS Chromebook C423NA_Rev_1.2 PDF .pdf",
+        "size": 1347236,
+        "sha256": "d5b31de4c86d2bb47bd68e0af3d10809dbbddd1161af505839d46bf55ef3aa46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-chromebook-c423na-rev-1-2-pdf-41db27/ASUS_Chromebook_C423NA_Rev_1.2_PDF.pdf",
+        "asset_id": 926454475
+      }
+    },
     {
       "id": "asus-chromebook-c423na-rev-1-2-ce9b97",
       "title": "ASUS Chromebook C423NA Rev.1.2",
