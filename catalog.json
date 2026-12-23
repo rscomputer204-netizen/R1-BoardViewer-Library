@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:17:16Z",
+  "updated": "2026-12-23T14:17:30Z",
   "models": [
+    {
+      "id": "compal-a740-a540-la-b031p-r0-1-5d5360",
+      "title": "COMPAL A740 A540 LA-B031P R0.1",
+      "description": "",
+      "added": "2026-12-23T14:17:23Z",
+      "updated": "2026-12-23T14:17:23Z",
+      "release_id": 494699484,
+      "tag": "m-compal-a740-a540-la-b031p-r0-1-5d5360",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_A740_A540_LA-B031P_R0.1.pdf",
+        "original_name": "COMPAL A740 A540 LA-B031P R0.1.pdf",
+        "size": 3579010,
+        "sha256": "219ebd502a543b5878eeb65564b0fb41b07ec2f4cebe633f4d759279c0c7c4d2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-a740-a540-la-b031p-r0-1-5d5360/COMPAL_A740_A540_LA-B031P_R0.1.pdf",
+        "asset_id": 928444939
+      }
+    },
     {
       "id": "catalonia-6050a3022401-mb-a01-243c97",
       "title": "CATALONIA 6050A3022401 MB A01",
