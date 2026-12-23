@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:45:29Z",
+  "updated": "2026-12-23T17:45:42Z",
   "models": [
+    {
+      "id": "e1160-service-schematics-rev0-5-efrcom-f33f04",
+      "title": "E1160 Service Schematics rev0.5_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:45:37Z",
+      "updated": "2026-12-23T17:45:37Z",
+      "release_id": 494986700,
+      "tag": "m-e1160-service-schematics-rev0-5-efrcom-f33f04",
+      "board": null,
+      "pdf": {
+        "name": "E1160_Service_Schematics_rev0.5_efrcom.pdf",
+        "original_name": "E1160 Service Schematics rev0.5_efrcom.pdf",
+        "size": 220718,
+        "sha256": "f70fc3ac767a7ade4b009b303099a7a839606fea9df1678e3865c878fe5f1fba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1160-service-schematics-rev0-5-efrcom-f33f04/E1160_Service_Schematics_rev0.5_efrcom.pdf",
+        "asset_id": 929504474
+      }
+    },
     {
       "id": "e1160-service-manual-e1b124",
       "title": "E1160 Service Manual",
