@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:04:53Z",
+  "updated": "2026-12-23T07:05:03Z",
   "models": [
+    {
+      "id": "904h-unlocked-c2072d",
+      "title": "904h-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:04:58Z",
+      "updated": "2026-12-23T07:04:58Z",
+      "release_id": 494155065,
+      "tag": "m-904h-unlocked-c2072d",
+      "board": null,
+      "pdf": {
+        "name": "904h-unlocked.pdf",
+        "original_name": "904h-unlocked.pdf",
+        "size": 652938,
+        "sha256": "a79e546043973588d80bbb890a8ab0c46b0aac24298644f75e3fbdcd7fd99cea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-904h-unlocked-c2072d/904h-unlocked.pdf",
+        "asset_id": 926401731
+      }
+    },
     {
       "id": "904hd-unlocked-939d2a",
       "title": "904hd-unlocked",
