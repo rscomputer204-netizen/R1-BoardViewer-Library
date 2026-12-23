@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:25Z",
+  "updated": "2026-12-23T07:40:32Z",
   "models": [
+    {
+      "id": "asus-p4sd-la-stringray-rev-1-04-5e77cb",
+      "title": "ASUS P4SD-LA STRINGRAY REV 1.04",
+      "description": "",
+      "added": "2026-12-23T07:40:29Z",
+      "updated": "2026-12-23T07:40:29Z",
+      "release_id": 494194996,
+      "tag": "m-asus-p4sd-la-stringray-rev-1-04-5e77cb",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P4SD-LA_STRINGRAY_REV_1.04.pdf",
+        "original_name": "ASUS P4SD-LA STRINGRAY REV 1.04 .pdf",
+        "size": 868889,
+        "sha256": "e7b41d615fe9100406824e2967b63f4c12be5343a98d8233e84141356c9fc3b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p4sd-la-stringray-rev-1-04-5e77cb/ASUS_P4SD-LA_STRINGRAY_REV_1.04.pdf",
+        "asset_id": 926557957
+      }
+    },
     {
       "id": "asus-p4i45pe-rev-1-01-fafe77",
       "title": "ASUS P4I45PE REV 1.01",
