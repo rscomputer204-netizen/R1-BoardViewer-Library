@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:53:20Z",
+  "updated": "2026-12-23T16:53:33Z",
   "models": [
+    {
+      "id": "08-gt-e1200m-tshoo-7-ce1e8c",
+      "title": "08-GT-E1200M-TSHOO-7",
+      "description": "",
+      "added": "2026-12-23T16:53:28Z",
+      "updated": "2026-12-23T16:53:28Z",
+      "release_id": 494918638,
+      "tag": "m-08-gt-e1200m-tshoo-7-ce1e8c",
+      "board": null,
+      "pdf": {
+        "name": "08-GT-E1200M-TSHOO-7.pdf",
+        "original_name": "08-GT-E1200M-TSHOO-7.pdf",
+        "size": 1888677,
+        "sha256": "4483c26829ae3b9f99d9ad7858afaee8c003054d8a4304fecf5649467beb6a92",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-08-gt-e1200m-tshoo-7-ce1e8c/08-GT-E1200M-TSHOO-7.pdf",
+        "asset_id": 929240841
+      }
+    },
     {
       "id": "08-gt-c3782-tshoo-7-4bd4ca",
       "title": "08-GT-C3782-TSHOO-7",
