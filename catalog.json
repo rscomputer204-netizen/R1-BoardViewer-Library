@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:52Z",
+  "updated": "2026-12-23T08:18:59Z",
   "models": [
+    {
+      "id": "p80vc-a-q-unlocked-48ea3b",
+      "title": "p80vc-a-q-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:18:56Z",
+      "updated": "2026-12-23T08:18:56Z",
+      "release_id": 494235348,
+      "tag": "m-p80vc-a-q-unlocked-48ea3b",
+      "board": null,
+      "pdf": {
+        "name": "p80vc-a-q-unlocked.pdf",
+        "original_name": "p80vc-a-q-unlocked.pdf",
+        "size": 821256,
+        "sha256": "1d0f50f5dc638637375dae63e347d0ca0e3d2a1942aee475546f23384bfefd43",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-p80vc-a-q-unlocked-48ea3b/p80vc-a-q-unlocked.pdf",
+        "asset_id": 926722348
+      }
+    },
     {
       "id": "p80vc-a-q-e2cb6b",
       "title": "P80VC.A.Q",
