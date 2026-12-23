@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:54:58Z",
+  "updated": "2026-12-23T18:55:10Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-a1278-i5-2-5ghz-820-3d5bc4",
+      "title": "Apple MacBook Pro 13 A1278 i5 2.5GHz 820-3115-B Boardview",
+      "description": "",
+      "added": "2026-12-23T18:55:06Z",
+      "updated": "2026-12-23T18:55:06Z",
+      "release_id": 495076991,
+      "tag": "m-apple-macbook-pro-13-a1278-i5-2-5ghz-820-3d5bc4",
+      "board": {
+        "name": "Apple_MacBook_Pro_13_A1278_i5_2.5GHz_820-3115-B_Boardview.brd",
+        "original_name": "Apple MacBook Pro 13 A1278 i5 2.5GHz 820-3115-B Boardview.brd",
+        "size": 626617,
+        "sha256": "f3d5586109b645ae77fff85aa69fd37902a9fd39c5756287af67705b1874c85a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-a1278-i5-2-5ghz-820-3d5bc4/Apple_MacBook_Pro_13_A1278_i5_2.5GHz_820-3115-B_Boardview.brd",
+        "asset_id": 929836593
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-13-a1278-820-2530-boar-256360",
       "title": "Apple Macbook Pro 13 A1278 820-2530 BoardView",
