@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:07:51Z",
+  "updated": "2026-12-23T16:08:04Z",
   "models": [
+    {
+      "id": "quanta-kt2-rev-1a-4e19d1",
+      "title": "QUANTA KT2 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:08:00Z",
+      "updated": "2026-12-23T16:08:00Z",
+      "release_id": 494857464,
+      "tag": "m-quanta-kt2-rev-1a-4e19d1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_KT2_REV_1A.pdf",
+        "original_name": "QUANTA KT2 REV 1A.pdf",
+        "size": 1009745,
+        "sha256": "b37e9c0edbcbcd7033c6355630647bf443c3a26ba127c3b2440a38ed8ce0fc4f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-kt2-rev-1a-4e19d1/QUANTA_KT2_REV_1A.pdf",
+        "asset_id": 929008906
+      }
+    },
     {
       "id": "quanta-jm7c-256mb-rev-a2a-71ad51",
       "title": "QUANTA JM7C (256MB) REV A2A",
