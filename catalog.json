@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:47Z",
+  "updated": "2026-12-23T08:24:59Z",
   "models": [
+    {
+      "id": "x51c-t12c-6e402f",
+      "title": "X51C_T12C",
+      "description": "",
+      "added": "2026-12-23T08:24:54Z",
+      "updated": "2026-12-23T08:24:54Z",
+      "release_id": 494242333,
+      "tag": "m-x51c-t12c-6e402f",
+      "board": null,
+      "pdf": {
+        "name": "X51C_T12C.pdf",
+        "original_name": "X51C_T12C.pdf",
+        "size": 1660638,
+        "sha256": "271df874516e4810fb893d2545b92ae08bc6ee4b30cfbe9d652f45a0cb810506",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x51c-t12c-6e402f/X51C_T12C.pdf",
+        "asset_id": 926750617
+      }
+    },
     {
       "id": "w7j-f3e1ec",
       "title": "W7J",
