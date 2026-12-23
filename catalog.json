@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:57:12Z",
+  "updated": "2026-12-23T17:57:25Z",
   "models": [
+    {
+      "id": "fisio-120-121-level2-377277",
+      "title": "Fisio_120_121_LEVEL2",
+      "description": "",
+      "added": "2026-12-23T17:57:20Z",
+      "updated": "2026-12-23T17:57:20Z",
+      "release_id": 495001219,
+      "tag": "m-fisio-120-121-level2-377277",
+      "board": null,
+      "pdf": {
+        "name": "Fisio_120_121_LEVEL2.pdf",
+        "original_name": "Fisio_120_121_LEVEL2.pdf",
+        "size": 1649052,
+        "sha256": "0b26fc3310c5a1ac836de5b49a2475708fa39129ecbbbca84d2c416580623399",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fisio-120-121-level2-377277/Fisio_120_121_LEVEL2.pdf",
+        "asset_id": 929561652
+      }
+    },
     {
       "id": "f700v-sm-c4becd",
       "title": "F700V_sm",
