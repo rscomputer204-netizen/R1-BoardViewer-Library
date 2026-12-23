@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:38Z",
+  "updated": "2026-12-23T08:22:46Z",
   "models": [
+    {
+      "id": "tm2420-13075c",
+      "title": "TM2420",
+      "description": "",
+      "added": "2026-12-23T08:22:43Z",
+      "updated": "2026-12-23T08:22:43Z",
+      "release_id": 494239740,
+      "tag": "m-tm2420-13075c",
+      "board": null,
+      "pdf": {
+        "name": "TM2420.pdf",
+        "original_name": "TM2420.pdf",
+        "size": 981085,
+        "sha256": "bd8e61579d24cf0ccf0ef04a8f909be27191847ec29237e93db29749ce71d8b0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-tm2420-13075c/TM2420.pdf",
+        "asset_id": 926740717
+      }
+    },
     {
       "id": "teresa20-cc53ef",
       "title": "TERESA20",
