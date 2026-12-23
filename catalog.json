@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:04:04Z",
+  "updated": "2026-12-23T11:04:14Z",
   "models": [
+    {
+      "id": "dell-inspiron-m101z-compal-la-6132p-rev-c26177",
+      "title": "Dell Inspiron M101z Compal LA-6132P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:04:10Z",
+      "updated": "2026-12-23T11:04:10Z",
+      "release_id": 494444527,
+      "tag": "m-dell-inspiron-m101z-compal-la-6132p-rev-c26177",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M101z_Compal_LA-6132P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron M101z Compal LA-6132P Rev 1.0 Schematics.pdf",
+        "size": 769513,
+        "sha256": "8244b9af24ab1ce3c3b6760ccf374425ad1e2a272c30db3fd4f638393d72420f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m101z-compal-la-6132p-rev-c26177/Dell_Inspiron_M101z_Compal_LA-6132P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927510016
+      }
+    },
     {
       "id": "dell-inspiron-b120-b130-1300-wistron-key-84980c",
       "title": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SDSec",
