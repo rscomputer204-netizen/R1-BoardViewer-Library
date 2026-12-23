@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:00:45Z",
+  "updated": "2026-12-23T13:06:05Z",
   "models": [
+    {
+      "id": "b460-aorus-pro-ac-r11-1d9e12",
+      "title": "B460 AORUS PRO AC_R11",
+      "description": "",
+      "added": "2026-12-23T13:06:00Z",
+      "updated": "2026-12-23T13:06:00Z",
+      "release_id": 494599322,
+      "tag": "m-b460-aorus-pro-ac-r11-1d9e12",
+      "board": null,
+      "pdf": {
+        "name": "B460_AORUS_PRO_AC_R11.pdf",
+        "original_name": "B460 AORUS PRO AC_R11.pdf",
+        "size": 1304373,
+        "sha256": "4b802d42aab9bfe91c59b133999f8f302357769ab2206b43e7ebded8ee7634b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b460-aorus-pro-ac-r11-1d9e12/B460_AORUS_PRO_AC_R11.pdf",
+        "asset_id": 928088196
+      }
+    },
     {
       "id": "quanta-oa2-r1a-schematics-179cc1",
       "title": "quanta_oa2_r1a_schematics",
