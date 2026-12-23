@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:36:42Z",
+  "updated": "2026-12-23T14:36:57Z",
   "models": [
+    {
+      "id": "hp-2000-2301tu-hp-650-compaq-cq68-newton-06a636",
+      "title": "HP 2000-2301TU HP 650 COMPAQ CQ68 NEWTON_CR&HR_HPC MV_MB_V1 Rev MV Schematics",
+      "description": "",
+      "added": "2026-12-23T14:36:49Z",
+      "updated": "2026-12-23T14:36:49Z",
+      "release_id": 494727176,
+      "tag": "m-hp-2000-2301tu-hp-650-compaq-cq68-newton-06a636",
+      "board": null,
+      "pdf": {
+        "name": "HP_2000-2301TU_HP_650_COMPAQ_CQ68_NEWTON_CR_HR_HPC_MV_MB_V1_Rev_MV_Schematics.pdf",
+        "original_name": "HP 2000-2301TU HP 650 COMPAQ CQ68 NEWTON_CR&HR_HPC MV_MB_V1 Rev MV Schematics.pdf",
+        "size": 1214563,
+        "sha256": "ab1243c5e5c74b3565d327e699398c2553351a59c9088a849921777123ff6c4f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-2000-2301tu-hp-650-compaq-cq68-newton-06a636/HP_2000-2301TU_HP_650_COMPAQ_CQ68_NEWTON_CR_HR_HPC_MV_MB_V1_Rev_MV_Schematics.pdf",
+        "asset_id": 928545149
+      }
+    },
     {
       "id": "hp-2000-inventec-6050a2498701-mb-a02-amd-800aba",
       "title": "HP 2000 Inventec 6050A2498701-MB-A02 AMD Schematics",
