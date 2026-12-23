@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:47Z",
+  "updated": "2026-12-23T07:27:55Z",
   "models": [
+    {
+      "id": "asus-gl503ge-rev1-0-5c87ce",
+      "title": "Asus GL503GE REV1.0",
+      "description": "",
+      "added": "2026-12-23T07:27:51Z",
+      "updated": "2026-12-23T07:27:51Z",
+      "release_id": 494181899,
+      "tag": "m-asus-gl503ge-rev1-0-5c87ce",
+      "board": null,
+      "pdf": {
+        "name": "Asus_GL503GE_REV1.0.pdf",
+        "original_name": "Asus GL503GE REV1.0.pdf",
+        "size": 2450245,
+        "sha256": "359962122548dc0d8a743537b626b0a4cf902e6fb281c585171cef03eb2a6e20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl503ge-rev1-0-5c87ce/Asus_GL503GE_REV1.0.pdf",
+        "asset_id": 926499977
+      }
+    },
     {
       "id": "asus-gl502vm-ver2-1-schematic-123b9f",
       "title": "Asus GL502VM Ver2.1 Schematic",
