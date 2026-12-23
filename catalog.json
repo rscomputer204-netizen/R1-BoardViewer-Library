@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:48:45Z",
+  "updated": "2026-12-23T19:49:00Z",
   "models": [
+    {
+      "id": "dell-studio-1557-1558-quanta-fm9-boardvi-b94e8c",
+      "title": "Dell Studio 1557 1558 Quanta FM9 boardview",
+      "description": "",
+      "added": "2026-12-23T19:48:55Z",
+      "updated": "2026-12-23T19:48:55Z",
+      "release_id": 495142929,
+      "tag": "m-dell-studio-1557-1558-quanta-fm9-boardvi-b94e8c",
+      "board": {
+        "name": "Dell_Studio_1557_1558_Quanta_FM9_boardview.brd",
+        "original_name": "Dell Studio 1557 1558 Quanta FM9 boardview.brd",
+        "size": 505434,
+        "sha256": "f04cf925341bdb724f271ee588df632406be4d20b6667caa9079ee1a447d407c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1557-1558-quanta-fm9-boardvi-b94e8c/Dell_Studio_1557_1558_Quanta_FM9_boardview.brd",
+        "asset_id": 930094864
+      },
+      "pdf": null
+    },
     {
       "id": "dell-studio-1555-1557-1558-fm9b-mb-c-boa-44787f",
       "title": "Dell Studio 1555 1557 1558 FM9B-MB-C boardview",
