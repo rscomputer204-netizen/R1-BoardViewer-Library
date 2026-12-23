@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:14:25Z",
+  "updated": "2026-12-23T10:14:35Z",
   "models": [
+    {
+      "id": "compal-nm-a181-r1-1-schematics-a157d2",
+      "title": "COMPAL NM-A181 R1.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:14:31Z",
+      "updated": "2026-12-23T10:14:31Z",
+      "release_id": 494379659,
+      "tag": "m-compal-nm-a181-r1-1-schematics-a157d2",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_NM-A181_R1.1_SCHEMATICS.pdf",
+        "original_name": "COMPAL NM-A181 R1.1 SCHEMATICS.pdf",
+        "size": 1039888,
+        "sha256": "5467ce1f3dd458418b421ddc904a897587068d198f79b20274a2ba2ecdf985d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-a181-r1-1-schematics-a157d2/COMPAL_NM-A181_R1.1_SCHEMATICS.pdf",
+        "asset_id": 927263083
+      }
+    },
     {
       "id": "compal-nm-a032-r1-0-schematics-b72210",
       "title": "COMPAL NM-A032 R1.0 SCHEMATICS",
