@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:43:36Z",
+  "updated": "2026-12-23T16:43:48Z",
   "models": [
+    {
+      "id": "10-56-gt-e2370-water-ingress-warranty-gu-45e0df",
+      "title": "(10-56) GT-E2370 Water ingress warranty guide_rev1.0",
+      "description": "",
+      "added": "2026-12-23T16:43:44Z",
+      "updated": "2026-12-23T16:43:44Z",
+      "release_id": 494905844,
+      "tag": "m-10-56-gt-e2370-water-ingress-warranty-gu-45e0df",
+      "board": null,
+      "pdf": {
+        "name": "10-56_GT-E2370_Water_ingress_warranty_guide_rev1.0.pdf",
+        "original_name": "(10-56) GT-E2370 Water ingress warranty guide_rev1.0.pdf",
+        "size": 143375,
+        "sha256": "cf80bb3371b1959a3687ede598fe54be072e4c81d7a93432275c2999891257b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-10-56-gt-e2370-water-ingress-warranty-gu-45e0df/10-56_GT-E2370_Water_ingress_warranty_guide_rev1.0.pdf",
+        "asset_id": 929189966
+      }
+    },
     {
       "id": "10-24-emp-imei-writing-guide-booster-rev-5b69aa",
       "title": "(10-24)EMP IMEI writing Guide (Booster)_rev1.1",
