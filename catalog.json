@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:51:21Z",
+  "updated": "2026-12-23T16:51:35Z",
   "models": [
+    {
+      "id": "6-f1b9e1",
+      "title": "6",
+      "description": "",
+      "added": "2026-12-23T16:51:27Z",
+      "updated": "2026-12-23T16:51:27Z",
+      "release_id": 494916182,
+      "tag": "m-6-f1b9e1",
+      "board": null,
+      "pdf": {
+        "name": "6.pdf",
+        "original_name": "6.pdf",
+        "size": 7843389,
+        "sha256": "6fe4e64d61b7eca9abd8f2a5f13c5395634ed4fac295bd7dbb5637b7b9de766f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-6-f1b9e1/6.pdf",
+        "asset_id": 929230083
+      }
+    },
     {
       "id": "06-gt-e1070-eplis-11-625536",
       "title": "06-GT-E1070-EPLIS-11",
