@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:48Z",
+  "updated": "2026-12-23T07:15:56Z",
   "models": [
+    {
+      "id": "asus-a8n-dc-mb-r11-77c008",
+      "title": "ASUS A8N-DC_MB_R11",
+      "description": "",
+      "added": "2026-12-23T07:15:53Z",
+      "updated": "2026-12-23T07:15:53Z",
+      "release_id": 494169668,
+      "tag": "m-asus-a8n-dc-mb-r11-77c008",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A8N-DC_MB_R11.pdf",
+        "original_name": "ASUS A8N-DC_MB_R11.pdf",
+        "size": 2696252,
+        "sha256": "0db6269d664c7eb2c2c0a5f8754b4b8ca6a73055bbe5ecacb2d8ee138e74cd0f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8n-dc-mb-r11-77c008/ASUS_A8N-DC_MB_R11.pdf",
+        "asset_id": 926448282
+      }
+    },
     {
       "id": "asus-a8n-a8dc-amd-rev1-0-schematic-dad3b7",
       "title": "ASUS A8N, A8Dc AMD Rev1.0 Schematic",
