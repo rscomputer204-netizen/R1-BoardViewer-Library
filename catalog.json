@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:25:53Z",
+  "updated": "2026-12-23T17:26:05Z",
   "models": [
+    {
+      "id": "c130-schematics-89c6c4",
+      "title": "C130_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:26:01Z",
+      "updated": "2026-12-23T17:26:01Z",
+      "release_id": 494961524,
+      "tag": "m-c130-schematics-89c6c4",
+      "board": null,
+      "pdf": {
+        "name": "C130_Schematics.pdf",
+        "original_name": "C130_Schematics.pdf",
+        "size": 158826,
+        "sha256": "6212be22d2a4bc0f880a7cae2916c3fafa3f00be05f8bbbf6e9598d3430284c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c130-schematics-89c6c4/C130_Schematics.pdf",
+        "asset_id": 929409873
+      }
+    },
     {
       "id": "c120-schematics-rev09a-1-b811b3",
       "title": "C120_Schematics_REV09A_1",
