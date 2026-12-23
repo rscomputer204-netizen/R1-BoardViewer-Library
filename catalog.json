@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:13Z",
+  "updated": "2026-12-23T07:15:22Z",
   "models": [
+    {
+      "id": "asus-a8m-rev-2-1-sc-0e8c8b",
+      "title": "ASUS A8M - REV 2.1 - SC",
+      "description": "",
+      "added": "2026-12-23T07:15:17Z",
+      "updated": "2026-12-23T07:15:17Z",
+      "release_id": 494169064,
+      "tag": "m-asus-a8m-rev-2-1-sc-0e8c8b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A8M_-_REV_2.1_-_SC.pdf",
+        "original_name": "ASUS A8M - REV 2.1 - SC.pdf",
+        "size": 2431824,
+        "sha256": "b18ac210956a00337b6fe0036c95b70f172d6dd916b54e429c8c8ed09cfc3034",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8m-rev-2-1-sc-0e8c8b/ASUS_A8M_-_REV_2.1_-_SC.pdf",
+        "asset_id": 926445805
+      }
+    },
     {
       "id": "asus-a8jr-troubleshooting-guide-6bae67",
       "title": "Asus A8Jr Troubleshooting Guide",
