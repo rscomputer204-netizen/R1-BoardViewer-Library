@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:29Z",
+  "updated": "2026-12-23T14:41:37Z",
   "models": [
+    {
+      "id": "hp-compaq-6510b-inventec-rev-1-0-schemat-7788da",
+      "title": "HP Compaq 6510B inventec Rev 1.0 schematics",
+      "description": "",
+      "added": "2026-12-23T14:41:33Z",
+      "updated": "2026-12-23T14:41:33Z",
+      "release_id": 494734280,
+      "tag": "m-hp-compaq-6510b-inventec-rev-1-0-schemat-7788da",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6510B_inventec_Rev_1.0_schematics.pdf",
+        "original_name": "HP Compaq 6510B inventec Rev 1.0 schematics.pdf",
+        "size": 1029099,
+        "sha256": "e20ed4dae836f0d8e916101b33b48228ba8c6c9f3e7e1cc6f32076038cdbcb0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6510b-inventec-rev-1-0-schemat-7788da/HP_Compaq_6510B_inventec_Rev_1.0_schematics.pdf",
+        "asset_id": 928568815
+      }
+    },
     {
       "id": "hp-compaq-6320-quanta-ot1-schematics-514b51",
       "title": "HP Compaq 6320 (Quanta OT1) schematics",
