@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:23:43Z",
+  "updated": "2026-12-23T14:23:56Z",
   "models": [
+    {
+      "id": "compal-vaqya-la-8642p-r01-lenovo-y485p-c2c4e9",
+      "title": "COMPAL VAQYA LA-8642P R01 (LENOVO Y485P)",
+      "description": "",
+      "added": "2026-12-23T14:23:50Z",
+      "updated": "2026-12-23T14:23:50Z",
+      "release_id": 494708430,
+      "tag": "m-compal-vaqya-la-8642p-r01-lenovo-y485p-c2c4e9",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_VAQYA_LA-8642P_R01_LENOVO_Y485P.pdf",
+        "original_name": "COMPAL VAQYA LA-8642P R01 (LENOVO Y485P).pdf",
+        "size": 1510286,
+        "sha256": "9b4bfe809b0bf802ac9e23476fe9d26de71ebd7ce046b9cc01ae5624017b5711",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-vaqya-la-8642p-r01-lenovo-y485p-c2c4e9/COMPAL_VAQYA_LA-8642P_R01_LENOVO_Y485P.pdf",
+        "asset_id": 928477010
+      }
+    },
     {
       "id": "compal-u3cr-la-8291-r0-3-756d11",
       "title": "COMPAL U3CR LA-8291 R0.3",
