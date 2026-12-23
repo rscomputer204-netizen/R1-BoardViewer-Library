@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:10:43Z",
+  "updated": "2026-12-23T13:10:52Z",
   "models": [
+    {
+      "id": "gigabyte-7vm400amf-rev-1-0-5aacfb",
+      "title": "GIGABYTE 7VM400AMF - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:10:48Z",
+      "updated": "2026-12-23T13:10:48Z",
+      "release_id": 494606005,
+      "tag": "m-gigabyte-7vm400amf-rev-1-0-5aacfb",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_7VM400AMF_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 7VM400AMF - REV 1.0.pdf",
+        "size": 1081482,
+        "sha256": "b9df677c8d67e36ef2e10784771042f9b914513534926d9b44f666ea8f128c16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-7vm400amf-rev-1-0-5aacfb/GIGABYTE_7VM400AMF_-_REV_1.0.pdf",
+        "asset_id": 928110957
+      }
+    },
     {
       "id": "gigabyte-h510m-h-rev1-0-pdf-276fcc",
       "title": "Gigabyte H510M H REV1.0 PDF",
