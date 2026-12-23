@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:46:09Z",
+  "updated": "2026-12-23T19:46:24Z",
   "models": [
+    {
+      "id": "dell-alienware-17-r4-bap10-la-d751p-e49ce7",
+      "title": "Dell Alienware 17 R4 BAP10 LA-D751P",
+      "description": "",
+      "added": "2026-12-23T19:46:18Z",
+      "updated": "2026-12-23T19:46:18Z",
+      "release_id": 495139818,
+      "tag": "m-dell-alienware-17-r4-bap10-la-d751p-e49ce7",
+      "board": {
+        "name": "Dell_Alienware_17_R4_BAP10_LA-D751P.cad",
+        "original_name": "Dell Alienware 17 R4 BAP10 LA-D751P.cad",
+        "size": 3949138,
+        "sha256": "58ebc20304c88193f1727d4540c6f3e8103300526501365d5c2e932f09ec5de9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-17-r4-bap10-la-d751p-e49ce7/Dell_Alienware_17_R4_BAP10_LA-D751P.cad",
+        "asset_id": 930083202
+      },
+      "pdf": null
+    },
     {
       "id": "dell-1555-1557-1558-quanta-fm9-da0fm9mb8-268a2c",
       "title": "Dell 1555 1557 1558 Quanta FM9 DA0FM9MB8D1 boardview",
