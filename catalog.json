@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:59:49Z",
+  "updated": "2026-12-23T11:59:59Z",
   "models": [
+    {
+      "id": "la-l562pr10-boardview-4b906d",
+      "title": "LA-L562PR10 BOARDVIEW",
+      "description": "",
+      "added": "2026-12-23T11:59:55Z",
+      "updated": "2026-12-23T11:59:55Z",
+      "release_id": 494513323,
+      "tag": "m-la-l562pr10-boardview-4b906d",
+      "board": {
+        "name": "LA-L562PR10_BOARDVIEW.cad",
+        "original_name": "LA-L562PR10 BOARDVIEW.CAD",
+        "size": 765121,
+        "sha256": "fd273cad73dfd37b444e799ec6d99ea1b8b5c867731e5594742500358bb91eb4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l562pr10-boardview-4b906d/LA-L562PR10_BOARDVIEW.cad",
+        "asset_id": 927774453
+      },
+      "pdf": null
+    },
     {
       "id": "la-l402p-schematic-pdf-ff562a",
       "title": "LA-L402p schematic pdf",
