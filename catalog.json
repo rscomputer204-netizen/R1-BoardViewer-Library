@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:12:58Z",
+  "updated": "2026-12-23T14:13:10Z",
   "models": [
+    {
+      "id": "www-teknisi-indonesia-com-gigabyte-ga-m6-8b27d0",
+      "title": "www.teknisi-indonesia.com.Gigabyte GA-M68MT-S2 r1.35",
+      "description": "",
+      "added": "2026-12-23T14:13:05Z",
+      "updated": "2026-12-23T14:13:05Z",
+      "release_id": 494693419,
+      "tag": "m-www-teknisi-indonesia-com-gigabyte-ga-m6-8b27d0",
+      "board": null,
+      "pdf": {
+        "name": "www.teknisi-indonesia.com.Gigabyte_GA-M68MT-S2_r1.35.pdf",
+        "original_name": "www.teknisi-indonesia.com.Gigabyte GA-M68MT-S2 r1.35.pdf",
+        "size": 830852,
+        "sha256": "0ad2e793d9f6840e1202064cddda2bd588f3964bc0b636af0dd18620164aa216",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-www-teknisi-indonesia-com-gigabyte-ga-m6-8b27d0/www.teknisi-indonesia.com.Gigabyte_GA-M68MT-S2_r1.35.pdf",
+        "asset_id": 928424413
+      }
+    },
     {
       "id": "www-teknisi-indonesia-com-gigabyte-ga-h8-787b94",
       "title": "www.teknisi-indonesia.com.Gigabyte GA-H81-D3P r1.01",
