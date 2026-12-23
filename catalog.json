@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:58:40Z",
+  "updated": "2026-12-23T17:58:54Z",
   "models": [
+    {
+      "id": "g600-sm-4c0735",
+      "title": "G600_sm",
+      "description": "",
+      "added": "2026-12-23T17:58:49Z",
+      "updated": "2026-12-23T17:58:49Z",
+      "release_id": 495003121,
+      "tag": "m-g600-sm-4c0735",
+      "board": null,
+      "pdf": {
+        "name": "G600_sm.pdf",
+        "original_name": "G600_sm.pdf",
+        "size": 2835869,
+        "sha256": "b5f3f66c374a1ec94a82724cb55c86c029ba86d769f0597b515c2db651c5ecc7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g600-sm-4c0735/G600_sm.pdf",
+        "asset_id": 929568757
+      }
+    },
     {
       "id": "g400l-service-schematics-rev0-1-efrcom-2f2d2f",
       "title": "G400L Service Schematics rev0.1_efrcom",
