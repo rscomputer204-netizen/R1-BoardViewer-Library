@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:41Z",
+  "updated": "2026-12-23T07:26:50Z",
   "models": [
+    {
+      "id": "asus-g73sw-repair-guide-984ef7",
+      "title": "ASUS G73SW (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:26:46Z",
+      "updated": "2026-12-23T07:26:46Z",
+      "release_id": 494180843,
+      "tag": "m-asus-g73sw-repair-guide-984ef7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G73SW_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS G73SW (REPAIR GUIDE).pdf",
+        "size": 228766,
+        "sha256": "7acda04d89a434441186ad8360b59b010f7d8b062685b30bcbbc63c94e4cc930",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g73sw-repair-guide-984ef7/ASUS_G73SW_REPAIR_GUIDE.pdf",
+        "asset_id": 926495525
+      }
+    },
     {
       "id": "asus-g60j-rev1-5-schematic-diagram-244ad4",
       "title": "ASUS G60J Rev1.5 Schematic Diagram",
