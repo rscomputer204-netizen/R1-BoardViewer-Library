@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:42Z",
+  "updated": "2026-12-23T07:51:50Z",
   "models": [
+    {
+      "id": "asus-x101ch-3-rev1-3g-schematic-diagram-ae44fe",
+      "title": "Asus x101ch_3 Rev1.3G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:51:46Z",
+      "updated": "2026-12-23T07:51:46Z",
+      "release_id": 494206500,
+      "tag": "m-asus-x101ch-3-rev1-3g-schematic-diagram-ae44fe",
+      "board": null,
+      "pdf": {
+        "name": "Asus_x101ch_3_Rev1.3G_Schematic_Diagram.pdf",
+        "original_name": "Asus x101ch_3 Rev1.3G Schematic Diagram.pdf",
+        "size": 851774,
+        "sha256": "9272a749e3dc8e20f8770bb212d41f72e9f6aa61e0c27a9c29a68b6fcf67a0be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x101ch-3-rev1-3g-schematic-diagram-ae44fe/Asus_x101ch_3_Rev1.3G_Schematic_Diagram.pdf",
+        "asset_id": 926605971
+      }
+    },
     {
       "id": "asus-x99-a-repair-guide-6f2a03",
       "title": "Asus X99-A repair guide",
