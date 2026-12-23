@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:01:31Z",
+  "updated": "2026-12-23T18:01:48Z",
   "models": [
+    {
+      "id": "gt-b2100-svcm-final-anyservice-090320-219784",
+      "title": "GT-B2100_SVCM_final_Anyservice_090320",
+      "description": "",
+      "added": "2026-12-23T18:01:40Z",
+      "updated": "2026-12-23T18:01:40Z",
+      "release_id": 495006906,
+      "tag": "m-gt-b2100-svcm-final-anyservice-090320-219784",
+      "board": null,
+      "pdf": {
+        "name": "GT-B2100_SVCM_final_Anyservice_090320.pdf",
+        "original_name": "GT-B2100_SVCM_final_Anyservice_090320.pdf",
+        "size": 18852782,
+        "sha256": "8ac75bf43e2cfab85a73a0481568021544b4bf31e74494837f4222327ab24e5a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gt-b2100-svcm-final-anyservice-090320-219784/GT-B2100_SVCM_final_Anyservice_090320.pdf",
+        "asset_id": 929584382
+      }
+    },
     {
       "id": "gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-6-b377b9",
       "title": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 6.0 PDF",
