@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:59Z",
+  "updated": "2026-12-23T07:57:07Z",
   "models": [
+    {
+      "id": "asus-z94t-rev-1-1-089caf",
+      "title": "ASUS Z94T REV 1.1",
+      "description": "",
+      "added": "2026-12-23T07:57:03Z",
+      "updated": "2026-12-23T07:57:03Z",
+      "release_id": 494211618,
+      "tag": "m-asus-z94t-rev-1-1-089caf",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z94T_REV_1.1.pdf",
+        "original_name": "ASUS Z94T REV 1.1.pdf",
+        "size": 989519,
+        "sha256": "bd49d580741cdd555473d61065a587f37d2657115aeb7ca2781224a69f623179",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z94t-rev-1-1-089caf/ASUS_Z94T_REV_1.1.pdf",
+        "asset_id": 926626821
+      }
+    },
     {
       "id": "asus-z94rp-rev1-1-schematic-diagram-c809a5",
       "title": "ASUS Z94Rp Rev1.1 Schematic Diagram",
