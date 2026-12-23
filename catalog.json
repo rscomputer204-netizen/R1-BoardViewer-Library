@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:27:10Z",
+  "updated": "2026-12-23T17:27:30Z",
   "models": [
+    {
+      "id": "c270-svcm-final-anyservice-090209-c73778",
+      "title": "C270_SVCM_final_Anyservice_090209",
+      "description": "",
+      "added": "2026-12-23T17:27:18Z",
+      "updated": "2026-12-23T17:27:18Z",
+      "release_id": 494963138,
+      "tag": "m-c270-svcm-final-anyservice-090209-c73778",
+      "board": null,
+      "pdf": {
+        "name": "C270_SVCM_final_Anyservice_090209.pdf",
+        "original_name": "C270_SVCM_final_Anyservice_090209.pdf",
+        "size": 10591916,
+        "sha256": "8856935a2d9b70f7a24e655fe61c4c456448a0f4dcb1f4c99384b5bc949cac4a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c270-svcm-final-anyservice-090209-c73778/C270_SVCM_final_Anyservice_090209.pdf",
+        "asset_id": 929416461
+      }
+    },
     {
       "id": "c210-schematics-rev1-8-0960b6",
       "title": "C210_Schematics_rev1_8",
