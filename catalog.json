@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:13:14Z",
+  "updated": "2026-12-23T11:13:27Z",
   "models": [
+    {
+      "id": "dell-latitude-5580-compal-cdp80-la-e151p-998947",
+      "title": "Dell Latitude 5580 Compal CDP80 LA-E151P r0.2",
+      "description": "",
+      "added": "2026-12-23T11:13:22Z",
+      "updated": "2026-12-23T11:13:22Z",
+      "release_id": 494456006,
+      "tag": "m-dell-latitude-5580-compal-cdp80-la-e151p-998947",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5580_Compal_CDP80_LA-E151P_r0.2.pdf",
+        "original_name": "Dell Latitude 5580 Compal CDP80 LA-E151P r0.2.pdf",
+        "size": 2024816,
+        "sha256": "bed34a6eb9c21f39f8ed8a67ada01e647adb3cb3933b7c417398c23ad8972ad9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5580-compal-cdp80-la-e151p-998947/Dell_Latitude_5580_Compal_CDP80_LA-E151P_r0.2.pdf",
+        "asset_id": 927554608
+      }
+    },
     {
       "id": "dell-latitude-5500-edc50-la-g901p-schema-e21a1f",
       "title": "Dell Latitude 5500 EDC50 LA-G901P Schematic",
