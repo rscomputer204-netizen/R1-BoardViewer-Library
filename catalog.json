@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:16:07Z",
+  "updated": "2026-12-23T12:16:18Z",
   "models": [
+    {
+      "id": "la-f391p-bottom-9f7e66",
+      "title": "LA-F391P BOTTOM",
+      "description": "",
+      "added": "2026-12-23T12:16:14Z",
+      "updated": "2026-12-23T12:16:14Z",
+      "release_id": 494533436,
+      "tag": "m-la-f391p-bottom-9f7e66",
+      "board": null,
+      "pdf": {
+        "name": "LA-F391P_BOTTOM.pdf",
+        "original_name": "LA-F391P BOTTOM.pdf",
+        "size": 108272,
+        "sha256": "ae9e9954db73a1026688d03759149f0e912baebf369b5096a03b1a38c16147a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f391p-bottom-9f7e66/LA-F391P_BOTTOM.pdf",
+        "asset_id": 927851334
+      }
+    },
     {
       "id": "la-e132p-909b6f",
       "title": "LA-E132P",
