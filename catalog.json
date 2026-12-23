@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:58:15Z",
+  "updated": "2026-12-23T15:58:28Z",
   "models": [
+    {
+      "id": "quanta-casper-nl8k-danl8kmbaf0-rev-f-0b5c37",
+      "title": "QUANTA CASPER NL8K DANL8KMBAF0 REV F",
+      "description": "",
+      "added": "2026-12-23T15:58:23Z",
+      "updated": "2026-12-23T15:58:23Z",
+      "release_id": 494844305,
+      "tag": "m-quanta-casper-nl8k-danl8kmbaf0-rev-f-0b5c37",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_CASPER_NL8K_DANL8KMBAF0_REV_F.pdf",
+        "original_name": "QUANTA CASPER NL8K DANL8KMBAF0 REV F.pdf",
+        "size": 1304774,
+        "sha256": "9d7dab0dff787d7cd501cab8c76d567eee2690c76ef2a6050e4f5ed8ed5238b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-casper-nl8k-danl8kmbaf0-rev-f-0b5c37/QUANTA_CASPER_NL8K_DANL8KMBAF0_REV_F.pdf",
+        "asset_id": 928958478
+      }
+    },
     {
       "id": "quanta-bu5-rev-3a-eda4e3",
       "title": "QUANTA BU5 REV 3A",
