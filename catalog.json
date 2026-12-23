@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:28:23Z",
+  "updated": "2026-12-23T15:28:34Z",
   "models": [
+    {
+      "id": "hp-pro-slate-8-tablet-hp-pro-slate-8-tab-4ddf41",
+      "title": "HP Pro Slate 8 Tablet - HP Pro Slate 8 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:28:30Z",
+      "updated": "2026-12-23T15:28:30Z",
+      "release_id": 494802231,
+      "tag": "m-hp-pro-slate-8-tablet-hp-pro-slate-8-tab-4ddf41",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pro_Slate_8_Tablet_-_HP_Pro_Slate_8_Tablet_User_Guide.pdf",
+        "original_name": "HP Pro Slate 8 Tablet - HP Pro Slate 8 Tablet User Guide.pdf",
+        "size": 677260,
+        "sha256": "99b9665f2b8962ca62598eb9016cd456c2d367f341a8010a067fc406e59e4a90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pro-slate-8-tablet-hp-pro-slate-8-tab-4ddf41/HP_Pro_Slate_8_Tablet_-_HP_Pro_Slate_8_Tablet_User_Guide.pdf",
+        "asset_id": 928805906
+      }
+    },
     {
       "id": "hp-pavillon-15-quanta-r62-daor62mb6e0-re-a8163b",
       "title": "HP Pavillon 15 Quanta R62 DAOR62MB6E0 REV E Schematics",
