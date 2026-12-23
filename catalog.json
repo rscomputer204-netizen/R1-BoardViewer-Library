@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:59:44Z",
+  "updated": "2026-12-23T13:59:56Z",
   "models": [
+    {
+      "id": "gigabyte-ga-m61vme-s2-r1-02-d3fdf6",
+      "title": "GIGABYTE GA-M61VME-S2 R1.02",
+      "description": "",
+      "added": "2026-12-23T13:59:51Z",
+      "updated": "2026-12-23T13:59:51Z",
+      "release_id": 494674426,
+      "tag": "m-gigabyte-ga-m61vme-s2-r1-02-d3fdf6",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-M61VME-S2_R1.02.pdf",
+        "original_name": "GIGABYTE GA-M61VME-S2 R1.02 .pdf",
+        "size": 1220587,
+        "sha256": "fa3726886203628564b19b8e659977d10b0a9d8ce4af7eb044c1e05b495854d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-m61vme-s2-r1-02-d3fdf6/GIGABYTE_GA-M61VME-S2_R1.02.pdf",
+        "asset_id": 928354186
+      }
+    },
     {
       "id": "gigabyte-ga-m55plus-s3g-rev-1-2-34c22c",
       "title": "GIGABYTE GA-M55PLUS-S3G - REV 1.2",
