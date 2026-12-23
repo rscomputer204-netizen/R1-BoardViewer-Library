@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:25:38Z",
+  "updated": "2026-12-23T11:25:52Z",
   "models": [
+    {
+      "id": "dell-latitude-e6520-compal-la-6561p-rev-593cf3",
+      "title": "Dell Latitude E6520 Compal LA-6561P Rev 1.0 (A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:25:46Z",
+      "updated": "2026-12-23T11:25:46Z",
+      "release_id": 494471328,
+      "tag": "m-dell-latitude-e6520-compal-la-6561p-rev-593cf3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6520_Compal_LA-6561P_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "Dell Latitude E6520 Compal LA-6561P Rev 1.0 (A00) Schematics.pdf",
+        "size": 1903257,
+        "sha256": "44fe475ba7d7735b90da49180ff02a20e0065a04281909d3dc53720e3cb4b009",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6520-compal-la-6561p-rev-593cf3/Dell_Latitude_E6520_Compal_LA-6561P_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927610561
+      }
+    },
     {
       "id": "dell-latitude-e6510-compal-la-5573p-disc-71c454",
       "title": "Dell Latitude E6510 Compal LA-5573P Discrete Schematics",
