@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:41:45Z",
+  "updated": "2026-12-23T10:41:57Z",
   "models": [
+    {
+      "id": "dell-alienware-m15x-quanta-mx3-maddog2-5-3b1889",
+      "title": "Dell Alienware M15x Quanta MX3 Maddog2.5 Rev3A Schematics",
+      "description": "",
+      "added": "2026-12-23T10:41:52Z",
+      "updated": "2026-12-23T10:41:52Z",
+      "release_id": 494416324,
+      "tag": "m-dell-alienware-m15x-quanta-mx3-maddog2-5-3b1889",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M15x_Quanta_MX3_Maddog2.5_Rev3A_Schematics.pdf",
+        "original_name": "Dell Alienware M15x Quanta MX3 Maddog2.5 Rev3A Schematics.pdf",
+        "size": 1189646,
+        "sha256": "ebd476b08185e3019b9c60212851a91fc25a303b78bce1b65cd68a75d5363c74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m15x-quanta-mx3-maddog2-5-3b1889/Dell_Alienware_M15x_Quanta_MX3_Maddog2.5_Rev3A_Schematics.pdf",
+        "asset_id": 927398389
+      }
+    },
     {
       "id": "dell-alienware-m15x-defiant-design-reva0-817692",
       "title": "Dell Alienware M15X Defiant Design RevA00 Schematics",
