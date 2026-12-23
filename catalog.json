@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:40:31Z",
+  "updated": "2026-12-23T10:40:42Z",
   "models": [
+    {
+      "id": "dell-alienware-m11x-compal-la-5811p-rev1-2ac237",
+      "title": "Dell Alienware M11x Compal LA-5811P Rev1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:40:37Z",
+      "updated": "2026-12-23T10:40:37Z",
+      "release_id": 494414803,
+      "tag": "m-dell-alienware-m11x-compal-la-5811p-rev1-2ac237",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M11x_Compal_LA-5811P_Rev1.0_Schematics.pdf",
+        "original_name": "Dell Alienware M11x Compal LA-5811P Rev1.0 Schematics.pdf",
+        "size": 1567865,
+        "sha256": "869a244c6353a1072117ec9660de5496baa3d80235cd4ec81ce06b6729dcefc7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m11x-compal-la-5811p-rev1-2ac237/Dell_Alienware_M11x_Compal_LA-5811P_Rev1.0_Schematics.pdf",
+        "asset_id": 927392054
+      }
+    },
     {
       "id": "dell-alienware-17-r4-bap10-la-d751p-rev1-977a6d",
       "title": "Dell Alienware 17 R4 BAP10 LA-D751P Rev1.0 Schematic",
