@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:41:25Z",
+  "updated": "2026-12-23T12:53:36Z",
   "models": [
+    {
+      "id": "gateway-arima-w350di-reve-schematic-diag-d24ab8",
+      "title": "Gateway Arima W350DI RevE Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:53:32Z",
+      "updated": "2026-12-23T12:53:32Z",
+      "release_id": 494582431,
+      "tag": "m-gateway-arima-w350di-reve-schematic-diag-d24ab8",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_Arima_W350DI_RevE_Schematic_Diagram.pdf",
+        "original_name": "Gateway Arima W350DI RevE Schematic Diagram.pdf",
+        "size": 986943,
+        "sha256": "f986e46a7b25ee80dbdd3367a757dc2144205ceec4e6eea17f9ec0ae2cd9e3d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-arima-w350di-reve-schematic-diag-d24ab8/Gateway_Arima_W350DI_RevE_Schematic_Diagram.pdf",
+        "asset_id": 928029516
+      }
+    },
     {
       "id": "strike-ms14-ax01-6dfc44",
       "title": "STRIKE MS14_AX01",
