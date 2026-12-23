@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:02Z",
+  "updated": "2026-12-23T12:10:13Z",
   "models": [
+    {
+      "id": "boardview-dell-v5460-daojw8mb6e0-jw8-mb-559951",
+      "title": "BoardView Dell V5460 DAOJW8MB6E0 JW8-MB-C",
+      "description": "",
+      "added": "2026-12-23T12:10:08Z",
+      "updated": "2026-12-23T12:10:08Z",
+      "release_id": 494525971,
+      "tag": "m-boardview-dell-v5460-daojw8mb6e0-jw8-mb-559951",
+      "board": {
+        "name": "BoardView_Dell_V5460_DAOJW8MB6E0_JW8-MB-C.bdv",
+        "original_name": "BoardView Dell V5460 DAOJW8MB6E0 JW8-MB-C.bdv",
+        "size": 932281,
+        "sha256": "a8cdce6884f3893586f40e99e01c739dc8e074b834847bab9e4fe8d6bc15b1ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-boardview-dell-v5460-daojw8mb6e0-jw8-mb-559951/BoardView_Dell_V5460_DAOJW8MB6E0_JW8-MB-C.bdv",
+        "asset_id": 927822138
+      },
+      "pdf": null
+    },
     {
       "id": "bal60-la-d871p-rev-1-0-a00-bdv-6fcfd7",
       "title": "BAL60 LA-D871P (REV 1.0) (A00) (BDV)",
