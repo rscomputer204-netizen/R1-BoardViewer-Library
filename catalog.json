@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:44Z",
+  "updated": "2026-12-23T08:23:53Z",
   "models": [
+    {
+      "id": "ul50at-unlocked-52bf29",
+      "title": "ul50at-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:23:49Z",
+      "updated": "2026-12-23T08:23:49Z",
+      "release_id": 494241014,
+      "tag": "m-ul50at-unlocked-52bf29",
+      "board": null,
+      "pdf": {
+        "name": "ul50at-unlocked.pdf",
+        "original_name": "ul50at-unlocked.pdf",
+        "size": 832050,
+        "sha256": "c4a0944181204f9519e1374e06fc4bf079492f8096c5f47b240fe1f4d59750b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ul50at-unlocked-52bf29/ul50at-unlocked.pdf",
+        "asset_id": 926745854
+      }
+    },
     {
       "id": "ul50at-53b51f",
       "title": "UL50AT",
