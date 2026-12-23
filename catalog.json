@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:26:11Z",
+  "updated": "2026-12-23T10:26:19Z",
   "models": [
+    {
+      "id": "13048-1-inspiron-3048-boardview-bf8ebb",
+      "title": "13048-1_Inspiron 3048 Boardview",
+      "description": "",
+      "added": "2026-12-23T10:26:16Z",
+      "updated": "2026-12-23T10:26:16Z",
+      "release_id": 494395614,
+      "tag": "m-13048-1-inspiron-3048-boardview-bf8ebb",
+      "board": null,
+      "pdf": {
+        "name": "13048-1_Inspiron_3048_Boardview.pdf",
+        "original_name": "13048-1_Inspiron 3048 Boardview.pdf",
+        "size": 199272,
+        "sha256": "f117d4c54aef9c6d7e8721f8704df3262732bafefd62434d23312a6fa2be3453",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-13048-1-inspiron-3048-boardview-bf8ebb/13048-1_Inspiron_3048_Boardview.pdf",
+        "asset_id": 927320573
+      }
+    },
     {
       "id": "13-5379-17810-starlord-ror-l-a00-pdf-4204f2",
       "title": "13-5379 17810 Starlord ROR-L A00.pdf",
