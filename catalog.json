@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:32:23Z",
+  "updated": "2026-12-23T15:32:35Z",
   "models": [
+    {
+      "id": "hp-probook-650-g1-inventec-6050a2566401-516118",
+      "title": "HP ProBook 650 G1 Inventec 6050A2566401-MB-A03 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:32:30Z",
+      "updated": "2026-12-23T15:32:30Z",
+      "release_id": 494807919,
+      "tag": "m-hp-probook-650-g1-inventec-6050a2566401-516118",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_650_G1_Inventec_6050A2566401-MB-A03_Schematics.pdf",
+        "original_name": "HP ProBook 650 G1 Inventec 6050A2566401-MB-A03 Schematics.pdf",
+        "size": 1710505,
+        "sha256": "06050a67a8d04bb6fadd1801b13c5f01ca197e7fc68b32d8805c123d6b19bcf3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-650-g1-inventec-6050a2566401-516118/HP_ProBook_650_G1_Inventec_6050A2566401-MB-A03_Schematics.pdf",
+        "asset_id": 928827100
+      }
+    },
     {
       "id": "hp-probook-455-g3-quanta-x73a-dax73amb6e-bcb0da",
       "title": "HP Probook 455 G3 Quanta X73A DAX73AMB6E1 Schematics",
