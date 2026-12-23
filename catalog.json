@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:42Z",
+  "updated": "2026-12-23T07:28:49Z",
   "models": [
+    {
+      "id": "asus-h61m-repair-guide-4f80c7",
+      "title": "ASUS H61M (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:28:46Z",
+      "updated": "2026-12-23T07:28:46Z",
+      "release_id": 494182822,
+      "tag": "m-asus-h61m-repair-guide-4f80c7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_H61M_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS H61M (REPAIR GUIDE).pdf",
+        "size": 779382,
+        "sha256": "cb1aef2b9eda57cc4b596c57b0296b80efa799f9d5a472fbc44925ab7a305412",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-h61m-repair-guide-4f80c7/ASUS_H61M_REPAIR_GUIDE.pdf",
+        "asset_id": 926504211
+      }
+    },
     {
       "id": "asus-gx701lxs-rev1-3-pdf-a6cdd4",
       "title": "ASUS GX701LXS REV1.3 PDF",
