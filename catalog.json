@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:17Z",
+  "updated": "2026-12-23T07:32:26Z",
   "models": [
+    {
+      "id": "asus-k52n-rev1-0-schematic-diagram-4485a6",
+      "title": "Asus K52N Rev1.0 schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:32:22Z",
+      "updated": "2026-12-23T07:32:22Z",
+      "release_id": 494186714,
+      "tag": "m-asus-k52n-rev1-0-schematic-diagram-4485a6",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K52N_Rev1.0_schematic_Diagram.pdf",
+        "original_name": "Asus K52N Rev1.0 schematic Diagram.pdf",
+        "size": 765538,
+        "sha256": "db08dff2905fa04423e2f034c9ffdfd57797d098d791b76f82defc35f674704c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k52n-rev1-0-schematic-diagram-4485a6/Asus_K52N_Rev1.0_schematic_Diagram.pdf",
+        "asset_id": 926521088
+      }
+    },
     {
       "id": "asus-k50c-9c062a",
       "title": "ASUS K50C",
