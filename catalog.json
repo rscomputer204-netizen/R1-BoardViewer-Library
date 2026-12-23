@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:16:40Z",
+  "updated": "2026-12-23T17:16:55Z",
   "models": [
+    {
+      "id": "asus-g752vsk-rev2-0-schematic-1-1c2b3a",
+      "title": "Asus G752VSK Rev2.0 Schematic (1)",
+      "description": "",
+      "added": "2026-12-23T17:16:47Z",
+      "updated": "2026-12-23T17:16:47Z",
+      "release_id": 494949388,
+      "tag": "m-asus-g752vsk-rev2-0-schematic-1-1c2b3a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_G752VSK_Rev2.0_Schematic_1.pdf",
+        "original_name": "Asus G752VSK Rev2.0 Schematic (1).pdf",
+        "size": 3688411,
+        "sha256": "a60b75140c0f2f4c97d4f4dec0b76fca4a7679c5394d81b86d0aaee7a8fb83c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g752vsk-rev2-0-schematic-1-1c2b3a/Asus_G752VSK_Rev2.0_Schematic_1.pdf",
+        "asset_id": 929361573
+      }
+    },
     {
       "id": "astrsb2-ba8h26-db-20170925-pm1-lenovo-id-1b0481",
       "title": "ASTRSB2_BA8H26_DB_20170925_PM1 Lenovo IdeaPad 330-20IGM IGMLSB",
