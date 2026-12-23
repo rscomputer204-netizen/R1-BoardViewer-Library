@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:08:07Z",
+  "updated": "2026-12-23T12:09:19Z",
   "models": [
+    {
+      "id": "aal12-la-c142p-rev-1-0-a00-bdv-d20dec",
+      "title": "AAL12 LA-C142P (REV 1.0) (A00) (BDV)",
+      "description": "",
+      "added": "2026-12-23T12:09:13Z",
+      "updated": "2026-12-23T12:09:13Z",
+      "release_id": 494524918,
+      "tag": "m-aal12-la-c142p-rev-1-0-a00-bdv-d20dec",
+      "board": {
+        "name": "AAL12_LA-C142P_REV_1.0_A00_BDV.cad",
+        "original_name": "AAL12 LA-C142P (REV 1.0) (A00) (BDV).cad",
+        "size": 2090066,
+        "sha256": "b83e3f700ad8cbe79ac5c16011ef9156db65043ef4643deafb8421b320676b85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aal12-la-c142p-rev-1-0-a00-bdv-d20dec/AAL12_LA-C142P_REV_1.0_A00_BDV.cad",
+        "asset_id": 927818060
+      },
+      "pdf": null
+    },
     {
       "id": "xps-15-9570-la-g341p-mb-4phase-schematic-215b38",
       "title": "XPS 15 9570 LA-G341P MB_4PHASE_Schematic",
