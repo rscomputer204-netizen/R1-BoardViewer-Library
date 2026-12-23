@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:41:39Z",
+  "updated": "2026-12-23T18:41:54Z",
   "models": [
+    {
+      "id": "utf-8-compal-la3481p-965g-kb926-3d10d5",
+      "title": "utf-8__Compal_LA3481P_965G_KB926",
+      "description": "",
+      "added": "2026-12-23T18:41:48Z",
+      "updated": "2026-12-23T18:41:48Z",
+      "release_id": 495058391,
+      "tag": "m-utf-8-compal-la3481p-965g-kb926-3d10d5",
+      "board": null,
+      "pdf": {
+        "name": "utf-8_Compal_LA3481P_965G_KB926.pdf",
+        "original_name": "utf-8__Compal_LA3481P_965G_KB926.pdf",
+        "size": 1309791,
+        "sha256": "9b8feb90f7a2b335d8cfc7086dd83ab5b43f76c609f1672a98916ec44c6bded7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-utf-8-compal-la3481p-965g-kb926-3d10d5/utf-8_Compal_LA3481P_965G_KB926.pdf",
+        "asset_id": 929775065
+      }
+    },
     {
       "id": "usb2-0-board-compal-ls-f953p-rev-1-0-boa-ff3f23",
       "title": "USB2.0 board Compal LS-F953P Rev 1.0 BoardView",
