@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:00:49Z",
+  "updated": "2026-12-23T17:01:01Z",
   "models": [
+    {
+      "id": "17821-1-pdf-0d3aae",
+      "title": "17821-1.pdf",
+      "description": "",
+      "added": "2026-12-23T17:00:56Z",
+      "updated": "2026-12-23T17:00:56Z",
+      "release_id": 494928561,
+      "tag": "m-17821-1-pdf-0d3aae",
+      "board": null,
+      "pdf": {
+        "name": "17821-1.pdf",
+        "original_name": "17821-1.pdf",
+        "size": 1540801,
+        "sha256": "c181280e34ed8fa1c1e3791ed2e079f717028dcc8147d641c1917fcbdff00a25",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-17821-1-pdf-0d3aae/17821-1.pdf",
+        "asset_id": 929279348
+      }
+    },
     {
       "id": "17821-1-7507c3",
       "title": "17821-1",
