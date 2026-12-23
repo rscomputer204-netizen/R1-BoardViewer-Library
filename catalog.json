@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:33:56Z",
+  "updated": "2026-12-23T13:34:08Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ipe1000-pro-g-rev-3-1-a9dc65",
+      "title": "GIGABYTE GA-8IPE1000 PRO-G - REV 3.1",
+      "description": "",
+      "added": "2026-12-23T13:34:03Z",
+      "updated": "2026-12-23T13:34:03Z",
+      "release_id": 494638468,
+      "tag": "m-gigabyte-ga-8ipe1000-pro-g-rev-3-1-a9dc65",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IPE1000_PRO-G_-_REV_3.1.pdf",
+        "original_name": "GIGABYTE GA-8IPE1000 PRO-G - REV 3.1.pdf",
+        "size": 983744,
+        "sha256": "4f33169e5c1d242f6314baa7cee369d94ace3c719b022a56502f21881e61b585",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ipe1000-pro-g-rev-3-1-a9dc65/GIGABYTE_GA-8IPE1000_PRO-G_-_REV_3.1.pdf",
+        "asset_id": 928224467
+      }
+    },
     {
       "id": "gigabyte-ga-8ipe1000-pro2-rev-2-03-13d0b8",
       "title": "GIGABYTE GA-8IPE1000 PRO2 - REV 2.03",
