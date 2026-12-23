@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:44:25Z",
+  "updated": "2026-12-23T15:44:37Z",
   "models": [
+    {
+      "id": "hp-zbook-17-compal-la-9371p-rev-0-3-sche-a7675c",
+      "title": "HP ZBook 17 Compal LA-9371P Rev 0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:44:32Z",
+      "updated": "2026-12-23T15:44:32Z",
+      "release_id": 494824863,
+      "tag": "m-hp-zbook-17-compal-la-9371p-rev-0-3-sche-a7675c",
+      "board": null,
+      "pdf": {
+        "name": "HP_ZBook_17_Compal_LA-9371P_Rev_0.3_Schematics.pdf",
+        "original_name": "HP ZBook 17 Compal LA-9371P Rev 0.3 Schematics.pdf",
+        "size": 1409811,
+        "sha256": "2b2f69aa6324e4b34c1cffadd9936d219917d4c3e66becd7ccfe88ff72a7ff1f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-zbook-17-compal-la-9371p-rev-0-3-sche-a7675c/HP_ZBook_17_Compal_LA-9371P_Rev_0.3_Schematics.pdf",
+        "asset_id": 928887147
+      }
+    },
     {
       "id": "hp-zbook-17-compal-la-9371p-rev-0-2-sche-99ab08",
       "title": "HP ZBook 17 Compal LA-9371P Rev 0.2 Schematics",
