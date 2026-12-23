@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:45:33Z",
+  "updated": "2026-12-23T19:45:45Z",
   "models": [
+    {
+      "id": "dell-1464-1564-um3-mb-dis-e-txt-boardvie-2867b5",
+      "title": "Dell 1464 1564 UM3-MB-DIS-E-TXT boardview",
+      "description": "",
+      "added": "2026-12-23T19:45:41Z",
+      "updated": "2026-12-23T19:45:41Z",
+      "release_id": 495139084,
+      "tag": "m-dell-1464-1564-um3-mb-dis-e-txt-boardvie-2867b5",
+      "board": {
+        "name": "Dell_1464_1564_UM3-MB-DIS-E-TXT_boardview.brd",
+        "original_name": "Dell 1464 1564 UM3-MB-DIS-E-TXT boardview.brd",
+        "size": 508779,
+        "sha256": "c26180734c172e2cd226556c1314154ce2c54e63d83096f611962542c7f488e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1464-1564-um3-mb-dis-e-txt-boardvie-2867b5/Dell_1464_1564_UM3-MB-DIS-E-TXT_boardview.brd",
+        "asset_id": 930080234
+      },
+      "pdf": null
+    },
     {
       "id": "dell-1440-wistron-alba-uma-148-4bk04-osa-67fd5c",
       "title": "Dell 1440 Wistron ALBA UMA 148.4BK04.OSA 08243-SA Boardview",
