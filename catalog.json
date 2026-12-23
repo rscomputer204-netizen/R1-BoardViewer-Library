@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:03:56Z",
+  "updated": "2026-12-23T14:04:08Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-gaming-5p-rev1-0-d42b94",
+      "title": "Gigabyte GA-X99-Gaming 5P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:04:03Z",
+      "updated": "2026-12-23T14:04:03Z",
+      "release_id": 494680424,
+      "tag": "m-gigabyte-ga-x99-gaming-5p-rev1-0-d42b94",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-Gaming_5P_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-X99-Gaming 5P Rev1.0.pdf",
+        "size": 1742226,
+        "sha256": "fa735b04bfef73a0d5c055d854784833bf6910c59079c9375f5766551e549070",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-gaming-5p-rev1-0-d42b94/Gigabyte_GA-X99-Gaming_5P_Rev1.0.pdf",
+        "asset_id": 928376290
+      }
+    },
     {
       "id": "gigabyte-ga-x99-gaming-5p-rev1-0-boardvi-04e760",
       "title": "Gigabyte GA-X99-Gaming 5P Rev1.0 BoardView PDF",
