@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:59:08Z",
+  "updated": "2026-12-23T15:59:21Z",
   "models": [
+    {
+      "id": "quanta-d91a-dad91amb6e0-rev-1a-hp-pavili-b5e239",
+      "title": "QUANTA D91A DAD91AMB6E0 REV 1A (HP PAVILION X2 10-P)",
+      "description": "",
+      "added": "2026-12-23T15:59:16Z",
+      "updated": "2026-12-23T15:59:16Z",
+      "release_id": 494845536,
+      "tag": "m-quanta-d91a-dad91amb6e0-rev-1a-hp-pavili-b5e239",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_D91A_DAD91AMB6E0_REV_1A_HP_PAVILION_X2_10-P.pdf",
+        "original_name": "QUANTA D91A DAD91AMB6E0 REV 1A (HP PAVILION X2 10-P).pdf",
+        "size": 935176,
+        "sha256": "d1c3285dbc3d00e726b03d333ea832bdc76ebe131c099d3cf710bc7fdfb03a4d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-d91a-dad91amb6e0-rev-1a-hp-pavili-b5e239/QUANTA_D91A_DAD91AMB6E0_REV_1A_HP_PAVILION_X2_10-P.pdf",
+        "asset_id": 928963008
+      }
+    },
     {
       "id": "quanta-d13-dell-xps-13-l321x-da0d13mbcd1-bdd5f6",
       "title": "QUANTA D13 (DELL XPS 13 L321X DA0D13MBCD1)",
