@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:28:07Z",
+  "updated": "2026-12-23T10:28:17Z",
   "models": [
+    {
+      "id": "19481-3-iindiafix-bv-2c3313",
+      "title": "19481-3 iindiafix BV",
+      "description": "",
+      "added": "2026-12-23T10:28:13Z",
+      "updated": "2026-12-23T10:28:13Z",
+      "release_id": 494398190,
+      "tag": "m-19481-3-iindiafix-bv-2c3313",
+      "board": {
+        "name": "19481-3_iindiafix_BV.cad",
+        "original_name": "19481-3 iindiafix BV.cad",
+        "size": 967118,
+        "sha256": "c863c1e0bbf9b7b720cf67fb7a18fd285916aa0356dce88dbba2a070241e9893",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-19481-3-iindiafix-bv-2c3313/19481-3_iindiafix_BV.cad",
+        "asset_id": 927329408
+      },
+      "pdf": null
+    },
     {
       "id": "19481-3-d11-beaver-seal-mte-rkl-a00-pdf-9f31c0",
       "title": "19481-3 D11_Beaver Seal MTE_RKL_A00_PDF",
