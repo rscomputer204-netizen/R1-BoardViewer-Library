@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:31:29Z",
+  "updated": "2026-12-23T11:31:39Z",
   "models": [
+    {
+      "id": "dell-p10s-adamo-montevina-sff-rev-a00-sc-73a3a8",
+      "title": "Dell P10s Adamo Montevina SFF Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:31:35Z",
+      "updated": "2026-12-23T11:31:35Z",
+      "release_id": 494478351,
+      "tag": "m-dell-p10s-adamo-montevina-sff-rev-a00-sc-73a3a8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_P10s_Adamo_Montevina_SFF_Rev_A00_Schematics.pdf",
+        "original_name": "Dell P10s Adamo Montevina SFF Rev A00 Schematics.pdf",
+        "size": 1061445,
+        "sha256": "575e4b07de2cfb3f05031ff1c176e383ba9d4ae87028d60dff8bc49f7d76cadf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-p10s-adamo-montevina-sff-rev-a00-sc-73a3a8/Dell_P10s_Adamo_Montevina_SFF_Rev_A00_Schematics.pdf",
+        "asset_id": 927637675
+      }
+    },
     {
       "id": "dell-optiplex-7440-ippsl-bf-boardview-e0888c",
       "title": "Dell OptiPlex 7440 (IPPSL-BF) boardview",
