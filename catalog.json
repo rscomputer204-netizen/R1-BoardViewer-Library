@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:36:21Z",
+  "updated": "2026-12-23T15:36:35Z",
   "models": [
+    {
+      "id": "hp-probook-5310m-compal-la-5221-fossil-r-03c2fc",
+      "title": "HP ProBook 5310M Compal LA-5221 Fossil Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:36:30Z",
+      "updated": "2026-12-23T15:36:30Z",
+      "release_id": 494813567,
+      "tag": "m-hp-probook-5310m-compal-la-5221-fossil-r-03c2fc",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_5310M_Compal_LA-5221_Fossil_Rev_0.1_Schematics.pdf",
+        "original_name": "HP ProBook 5310M Compal LA-5221 Fossil Rev 0.1 Schematics.pdf",
+        "size": 778177,
+        "sha256": "0955cc52cef5c0683b99c646f3c94142d51554b0161a8d640aea6a1bd28c1a0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-5310m-compal-la-5221-fossil-r-03c2fc/HP_ProBook_5310M_Compal_LA-5221_Fossil_Rev_0.1_Schematics.pdf",
+        "asset_id": 928847139
+      }
+    },
     {
       "id": "hp-probook-4540s-s-series-richie-13-3-um-398eb0",
       "title": "HP ProBook 4540s S-Series Richie 13.3 UMA_DIS Muxless schematics",
