@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:31:38Z",
+  "updated": "2026-12-23T07:31:46Z",
   "models": [
+    {
+      "id": "asus-k45a-qcl40-la-8221p-rev0-2-schemati-1b7a25",
+      "title": "Asus K45A QCL40 LA-8221P Rev0.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:31:43Z",
+      "updated": "2026-12-23T07:31:43Z",
+      "release_id": 494186016,
+      "tag": "m-asus-k45a-qcl40-la-8221p-rev0-2-schemati-1b7a25",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K45A_QCL40_LA-8221P_Rev0.2_schematic.pdf",
+        "original_name": "Asus K45A QCL40 LA-8221P Rev0.2 schematic.pdf",
+        "size": 1197027,
+        "sha256": "b7926c1ddb43cafde47aa21fea327f0cb8b028544628c1b2b970609be47383fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k45a-qcl40-la-8221p-rev0-2-schemati-1b7a25/Asus_K45A_QCL40_LA-8221P_Rev0.2_schematic.pdf",
+        "asset_id": 926518094
+      }
+    },
     {
       "id": "asus-k43t-k43ta-k43tk-k43ty-qbl50-la-755-8a0630",
       "title": "ASUS K43T K43TA K43TK K43TY QBL50 LA-7551P QBL50 AMD Sabina Rev1.0 schematic",
