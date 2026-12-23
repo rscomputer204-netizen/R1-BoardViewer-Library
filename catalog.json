@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:07:10Z",
+  "updated": "2026-12-23T16:07:24Z",
   "models": [
+    {
+      "id": "quanta-jm3-rev-0-2-power-sequence-1c9489",
+      "title": "QUANTA JM3 REV 0.2 (POWER SEQUENCE)",
+      "description": "",
+      "added": "2026-12-23T16:07:19Z",
+      "updated": "2026-12-23T16:07:19Z",
+      "release_id": 494856554,
+      "tag": "m-quanta-jm3-rev-0-2-power-sequence-1c9489",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_JM3_REV_0.2_POWER_SEQUENCE.pdf",
+        "original_name": "QUANTA JM3 REV 0.2 (POWER SEQUENCE).pdf",
+        "size": 792333,
+        "sha256": "bca9cbfa5ba007fbb4bb675f41b834bc94b367e9ec231fd2776b184710773ae9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-jm3-rev-0-2-power-sequence-1c9489/QUANTA_JM3_REV_0.2_POWER_SEQUENCE.pdf",
+        "asset_id": 929005252
+      }
+    },
     {
       "id": "quanta-im3-uma-rev-3a-dell-studio-xps-13-73adf7",
       "title": "QUANTA IM3 UMA REV 3A (DELL STUDIO XPS 1340)",
