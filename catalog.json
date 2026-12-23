@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:53:42Z",
+  "updated": "2026-12-23T10:53:52Z",
   "models": [
+    {
+      "id": "dell-inspiron-1420-elsa-lanai-discrete-s-fe5634",
+      "title": "Dell Inspiron 1420 ELSA LANAI DISCRETE Schematics",
+      "description": "",
+      "added": "2026-12-23T10:53:48Z",
+      "updated": "2026-12-23T10:53:48Z",
+      "release_id": 494431335,
+      "tag": "m-dell-inspiron-1420-elsa-lanai-discrete-s-fe5634",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1420_ELSA_LANAI_DISCRETE_Schematics.pdf",
+        "original_name": "Dell Inspiron 1420 ELSA LANAI DISCRETE Schematics.pdf",
+        "size": 1070240,
+        "sha256": "11837fd4614e64f0c1eea64b3eabb72f773adeef9f6f0ed8746d493d527fff9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1420-elsa-lanai-discrete-s-fe5634/Dell_Inspiron_1420_ELSA_LANAI_DISCRETE_Schematics.pdf",
+        "asset_id": 927457310
+      }
+    },
     {
       "id": "dell-inspiron-1420-elsa-lanai-discrete-l-02524a",
       "title": "Dell Inspiron 1420 (ELSA LANAI DISCRETE) Laptop Schematics",
