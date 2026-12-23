@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:03:49Z",
+  "updated": "2026-12-23T15:04:01Z",
   "models": [
+    {
+      "id": "hp-envy-14-quanta-spj-rev-1a-schematics-c5b8e3",
+      "title": "HP ENVY 14 Quanta SPJ Rev 1A schematics",
+      "description": "",
+      "added": "2026-12-23T15:03:57Z",
+      "updated": "2026-12-23T15:03:57Z",
+      "release_id": 494766774,
+      "tag": "m-hp-envy-14-quanta-spj-rev-1a-schematics-c5b8e3",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_14_Quanta_SPJ_Rev_1A_schematics.pdf",
+        "original_name": "HP ENVY 14 Quanta SPJ Rev 1A schematics.pdf",
+        "size": 1288893,
+        "sha256": "5e1eacce4510bc65fcba40acab464489d6a3601885ea26e18485a4ca137cba8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-14-quanta-spj-rev-1a-schematics-c5b8e3/HP_ENVY_14_Quanta_SPJ_Rev_1A_schematics.pdf",
+        "asset_id": 928679182
+      }
+    },
     {
       "id": "hp-envy-13-quanta-sp6-bond-rev-1a-schema-86afbb",
       "title": "HP ENVY 13 Quanta SP6 Bond Rev 1A Schematics",
