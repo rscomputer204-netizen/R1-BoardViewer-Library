@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:17:46Z",
+  "updated": "2026-12-23T08:17:54Z",
   "models": [
+    {
+      "id": "m9v-272a28",
+      "title": "M9V",
+      "description": "",
+      "added": "2026-12-23T08:17:51Z",
+      "updated": "2026-12-23T08:17:51Z",
+      "release_id": 494234071,
+      "tag": "m-m9v-272a28",
+      "board": null,
+      "pdf": {
+        "name": "M9V.pdf",
+        "original_name": "M9V.pdf",
+        "size": 1333726,
+        "sha256": "5bf374621ff682c5f5aa466ebca00bb2668fc916e42b19e7ba7055cddb1d32c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m9v-272a28/M9V.pdf",
+        "asset_id": 926717028
+      }
+    },
     {
       "id": "m9f-m9j-85eb90",
       "title": "M9F_M9J",
