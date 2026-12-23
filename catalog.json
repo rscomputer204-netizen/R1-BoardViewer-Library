@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:02Z",
+  "updated": "2026-12-23T07:28:09Z",
   "models": [
+    {
+      "id": "asus-gl752vw-repair-guide-4e81c2",
+      "title": "Asus GL752VW Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:28:06Z",
+      "updated": "2026-12-23T07:28:06Z",
+      "release_id": 494182155,
+      "tag": "m-asus-gl752vw-repair-guide-4e81c2",
+      "board": null,
+      "pdf": {
+        "name": "Asus_GL752VW_Repair_Guide.pdf",
+        "original_name": "Asus GL752VW Repair Guide.pdf",
+        "size": 1567358,
+        "sha256": "45593fb730ad4628ed77aa47d6ae73edc026d9c7acd0c8346ccf1a94a515a118",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl752vw-repair-guide-4e81c2/Asus_GL752VW_Repair_Guide.pdf",
+        "asset_id": 926501134
+      }
+    },
     {
       "id": "asus-gl553vd-rev-2-0-pdf-cf851b",
       "title": "ASUS GL553VD (REV 2.0)-PDF",
