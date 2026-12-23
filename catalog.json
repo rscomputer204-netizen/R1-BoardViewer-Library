@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:38:48Z",
+  "updated": "2026-12-23T13:38:59Z",
   "models": [
+    {
+      "id": "gigabyte-ga-78lmt-s2-rev-1-11-7a6476",
+      "title": "GIGABYTE GA-78LMT-S2 REV. 1.11",
+      "description": "",
+      "added": "2026-12-23T13:38:55Z",
+      "updated": "2026-12-23T13:38:55Z",
+      "release_id": 494645483,
+      "tag": "m-gigabyte-ga-78lmt-s2-rev-1-11-7a6476",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-78LMT-S2_REV._1.11.pdf",
+        "original_name": "GIGABYTE GA-78LMT-S2 REV. 1.11.pdf",
+        "size": 844034,
+        "sha256": "275c6aacb946df48e8883bb7f499aa367a540893149a8db05d42b5d37430e440",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-78lmt-s2-rev-1-11-7a6476/GIGABYTE_GA-78LMT-S2_REV._1.11.pdf",
+        "asset_id": 928249323
+      }
+    },
     {
       "id": "gigabyte-ga-78lmt-s2-rev-1-0-c812d2",
       "title": "GIGABYTE GA-78LMT-S2 REV. 1.0",
