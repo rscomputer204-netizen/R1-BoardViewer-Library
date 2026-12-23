@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:09:40Z",
+  "updated": "2026-12-23T14:09:52Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z170x-ultra-gaming-rev-1-0-b-b1327b",
+      "title": "GIGABYTE GA-Z170X ULTRA GAMING REV 1.0 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:09:47Z",
+      "updated": "2026-12-23T14:09:47Z",
+      "release_id": 494688617,
+      "tag": "m-gigabyte-ga-z170x-ultra-gaming-rev-1-0-b-b1327b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z170X_ULTRA_GAMING_REV_1.0_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z170X ULTRA GAMING REV 1.0 (BOARDVIEW).pdf",
+        "size": 1963974,
+        "sha256": "0383d65ba241b0937baeaa901d0f182bacc0f466b76a98dfa1655cf77f532bac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z170x-ultra-gaming-rev-1-0-b-b1327b/GIGABYTE_GA-Z170X_ULTRA_GAMING_REV_1.0_BOARDVIEW.pdf",
+        "asset_id": 928408030
+      }
+    },
     {
       "id": "gigabyte-ga-z170x-gaming-gt-rev-1-01-92862e",
       "title": "GIGABYTE GA-Z170X GAMING GT REV 1.01",
