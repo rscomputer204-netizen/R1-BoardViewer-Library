@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:43:46Z",
+  "updated": "2026-12-23T15:43:59Z",
   "models": [
+    {
+      "id": "hp-touchsmart-tx2-quanta-tt3-soyuz3-0-sc-e15c2d",
+      "title": "HP TouchSmart tx2 Quanta TT3 Soyuz3.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:43:54Z",
+      "updated": "2026-12-23T15:43:54Z",
+      "release_id": 494823986,
+      "tag": "m-hp-touchsmart-tx2-quanta-tt3-soyuz3-0-sc-e15c2d",
+      "board": null,
+      "pdf": {
+        "name": "HP_TouchSmart_tx2_Quanta_TT3_Soyuz3.0_Schematics.pdf",
+        "original_name": "HP TouchSmart tx2 Quanta TT3 Soyuz3.0 Schematics.pdf",
+        "size": 1151097,
+        "sha256": "d39a179cc55ee5129932fe1ea1e78a642208bd81388f3e0a59b3cae64713c630",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-touchsmart-tx2-quanta-tt3-soyuz3-0-sc-e15c2d/HP_TouchSmart_tx2_Quanta_TT3_Soyuz3.0_Schematics.pdf",
+        "asset_id": 928884304
+      }
+    },
     {
       "id": "hp-touchsmart-tm2-inventec-jixi-db-intel-505a74",
       "title": "HP TouchSmart TM2 Inventec JIXI DB Intel M93 Rev X01 Schematics",
