@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:27:19Z",
+  "updated": "2026-12-23T18:27:28Z",
   "models": [
+    {
+      "id": "acer-aspire-5551g-5552g-la-5911p-boardvi-b044bf",
+      "title": "Acer Aspire 5551G 5552G la-5911p boardview",
+      "description": "",
+      "added": "2026-12-23T18:27:24Z",
+      "updated": "2026-12-23T18:27:24Z",
+      "release_id": 495040638,
+      "tag": "m-acer-aspire-5551g-5552g-la-5911p-boardvi-b044bf",
+      "board": {
+        "name": "Acer_Aspire_5551G_5552G_la-5911p_boardview.bdv",
+        "original_name": "Acer Aspire 5551G 5552G la-5911p boardview.bdv",
+        "size": 823284,
+        "sha256": "50b0ef87031ffaca660459c91d21f56133e66d1d72350e31ff343feae42daddc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5551g-5552g-la-5911p-boardvi-b044bf/Acer_Aspire_5551G_5552G_la-5911p_boardview.bdv",
+        "asset_id": 929706226
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-5534-5538-5538g-acer-emachin-a8e534",
       "title": "Acer Aspire 5534, 5538, 5538G Acer eMachines E628 LA-5401P",
