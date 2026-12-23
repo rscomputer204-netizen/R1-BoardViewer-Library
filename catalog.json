@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:26:41Z",
+  "updated": "2026-12-23T17:26:57Z",
   "models": [
+    {
+      "id": "c180-service-manuals-ba1e41",
+      "title": "C180_Service Manuals",
+      "description": "",
+      "added": "2026-12-23T17:26:51Z",
+      "updated": "2026-12-23T17:26:51Z",
+      "release_id": 494962557,
+      "tag": "m-c180-service-manuals-ba1e41",
+      "board": null,
+      "pdf": {
+        "name": "C180_Service_Manuals.pdf",
+        "original_name": "C180_Service Manuals.pdf",
+        "size": 2623299,
+        "sha256": "4fbd3064d4e48bbb76c75f09074ebdc9659461fc8d357ee74182e5b3d92d6613",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c180-service-manuals-ba1e41/C180_Service_Manuals.pdf",
+        "asset_id": 929414141
+      }
+    },
     {
       "id": "c139-schematics-a2-c-l3-1-0-ab98bb",
       "title": "C139_Schematics_A2_C_L3_1.0",
