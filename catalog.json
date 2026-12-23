@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:12:16Z",
+  "updated": "2026-12-23T13:12:27Z",
   "models": [
+    {
+      "id": "gigabyte-8i865gme-rev-1-01-03fcc3",
+      "title": "GIGABYTE 8I865GME - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:12:23Z",
+      "updated": "2026-12-23T13:12:23Z",
+      "release_id": 494608210,
+      "tag": "m-gigabyte-8i865gme-rev-1-01-03fcc3",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I865GME_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE 8I865GME - REV 1.01.pdf",
+        "size": 1146601,
+        "sha256": "55c361dbc56f67176a5d5535aa3abee298f9c07f8b9ac643ee9faeca9d146e24",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i865gme-rev-1-01-03fcc3/GIGABYTE_8I865GME_-_REV_1.01.pdf",
+        "asset_id": 928118464
+      }
+    },
     {
       "id": "gigabyte-8i845pe-rz-rev-1-0-65ddb7",
       "title": "GIGABYTE 8I845PE-RZ - REV 1.0",
