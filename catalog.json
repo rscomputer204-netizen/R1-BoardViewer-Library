@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:07:26Z",
+  "updated": "2026-12-23T11:07:38Z",
   "models": [
+    {
+      "id": "dell-inspiron-n4010-wistron-arsenal-dj1-da006b",
+      "title": "Dell Inspiron N4010 Wistron Arsenal DJ1 AMD Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:07:33Z",
+      "updated": "2026-12-23T11:07:33Z",
+      "release_id": 494448862,
+      "tag": "m-dell-inspiron-n4010-wistron-arsenal-dj1-da006b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N4010_Wistron_Arsenal_DJ1_AMD_Discrete_Schematics.pdf",
+        "original_name": "Dell Inspiron N4010 Wistron Arsenal DJ1 AMD Discrete Schematics.pdf",
+        "size": 1283595,
+        "sha256": "2454d84b48f57e7136a1286afdcb8c329dbf0d88359a733ca3a58c3f7c575fdd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n4010-wistron-arsenal-dj1-da006b/Dell_Inspiron_N4010_Wistron_Arsenal_DJ1_AMD_Discrete_Schematics.pdf",
+        "asset_id": 927526622
+      }
+    },
     {
       "id": "dell-inspiron-n4010-quanta-um8b-discrete-db0c78",
       "title": "Dell Inspiron N4010 QUANTA UM8B DISCRETE REV 1A Schematics",
