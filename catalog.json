@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:32:52Z",
+  "updated": "2026-12-23T11:33:04Z",
   "models": [
+    {
+      "id": "dell-precision-m6400-xm1-daxm1mb1ae0-rev-fce833",
+      "title": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev E(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:32:59Z",
+      "updated": "2026-12-23T11:32:59Z",
+      "release_id": 494480063,
+      "tag": "m-dell-precision-m6400-xm1-daxm1mb1ae0-rev-fce833",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M6400_XM1_DAXM1MB1AE0_Rev_E_A00_Schematics.pdf",
+        "original_name": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev E(A00) Schematics.pdf",
+        "size": 1041876,
+        "sha256": "310ca03986556c40650e0b173abd948e6a93c3e3f2aea622e3241f14c834529d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m6400-xm1-daxm1mb1ae0-rev-fce833/Dell_Precision_M6400_XM1_DAXM1MB1AE0_Rev_E_A00_Schematics.pdf",
+        "asset_id": 927643877
+      }
+    },
     {
       "id": "dell-precision-m6400-xm1-daxm1mb1ae0-rev-c5e0d5",
       "title": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev A1A Schematics",
