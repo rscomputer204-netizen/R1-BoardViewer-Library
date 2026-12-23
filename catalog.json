@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:08:15Z",
+  "updated": "2026-12-23T15:08:27Z",
   "models": [
+    {
+      "id": "hp-g62-compaq-cq62-star-hpc-s-db-a-x4-re-44d57a",
+      "title": "HP G62 Compaq CQ62 STAR_hpc_s_db_a_x4 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:08:23Z",
+      "updated": "2026-12-23T15:08:23Z",
+      "release_id": 494773205,
+      "tag": "m-hp-g62-compaq-cq62-star-hpc-s-db-a-x4-re-44d57a",
+      "board": null,
+      "pdf": {
+        "name": "HP_G62_Compaq_CQ62_STAR_hpc_s_db_a_x4_Rev_0.2_Schematics.pdf",
+        "original_name": "HP G62 Compaq CQ62 STAR_hpc_s_db_a_x4 Rev 0.2 Schematics.pdf",
+        "size": 945085,
+        "sha256": "acd431c4847c5d0e4633da185a23e87ca2d796acc860bcd3e8fbda0c47b7ce48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g62-compaq-cq62-star-hpc-s-db-a-x4-re-44d57a/HP_G62_Compaq_CQ62_STAR_hpc_s_db_a_x4_Rev_0.2_Schematics.pdf",
+        "asset_id": 928702742
+      }
+    },
     {
       "id": "hp-g62-compaq-cq62-foxconn-star-federer-a60ee3",
       "title": "HP G62 Compaq CQ62 FOXCONN STAR(Federer) PM_I_HPC_S_PV_A_X4 Rev 0.4 Schematics",
