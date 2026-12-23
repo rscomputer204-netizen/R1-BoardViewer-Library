@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:33:09Z",
+  "updated": "2026-12-23T14:33:20Z",
   "models": [
+    {
+      "id": "hp-15-g-series-amd-compal-la-a996p-zso51-718b79",
+      "title": "HP 15-G Series AMD Compal LA-A996P ZSO51 ULC DIS Beema Kabini REV 4.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:33:15Z",
+      "updated": "2026-12-23T14:33:15Z",
+      "release_id": 494721883,
+      "tag": "m-hp-15-g-series-amd-compal-la-a996p-zso51-718b79",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-G_Series_AMD_Compal_LA-A996P_ZSO51_ULC_DIS_Beema_Kabini_REV_4.0_Schematics.pdf",
+        "original_name": "HP 15-G Series AMD Compal LA-A996P ZSO51 ULC DIS Beema Kabini REV 4.0 Schematics.pdf",
+        "size": 824063,
+        "sha256": "34b18612af51a9f35e9ca6052279dd23313b6b8c9fe520f4cf253c9bf4cc04e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-g-series-amd-compal-la-a996p-zso51-718b79/HP_15-G_Series_AMD_Compal_LA-A996P_ZSO51_ULC_DIS_Beema_Kabini_REV_4.0_Schematics.pdf",
+        "asset_id": 928526206
+      }
+    },
     {
       "id": "hp-15-da-series-compal-epk50-la-g07dp-la-995c42",
       "title": "HP 15-DA Series- Compal EPK50 LA-G07DP LA-G07EP",
