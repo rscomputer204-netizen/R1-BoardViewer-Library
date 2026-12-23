@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:39Z",
+  "updated": "2026-12-23T07:59:48Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-ultra-zu680kl-asus-zenfon-8be9ec",
+      "title": "Asus ZenFone 3 Ultra ZU680KL - Asus ZenFone 3 Ultra ZU680KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:59:44Z",
+      "updated": "2026-12-23T07:59:44Z",
+      "release_id": 494214403,
+      "tag": "m-asus-zenfone-3-ultra-zu680kl-asus-zenfon-8be9ec",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Ultra_ZU680KL_-_Asus_ZenFone_3_Ultra_ZU680KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Ultra ZU680KL - Asus ZenFone 3 Ultra ZU680KL User Guide.pdf",
+        "size": 3985758,
+        "sha256": "d0fc69c510187dec7860f78f850c03c5e35d48a5a7f68a0f85bf2da7d0c39b65",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-ultra-zu680kl-asus-zenfon-8be9ec/Asus_ZenFone_3_Ultra_ZU680KL_-_Asus_ZenFone_3_Ultra_ZU680KL_User_Guide.pdf",
+        "asset_id": 926637478
+      }
+    },
     {
       "id": "asus-zenfone-3-max-zc520tl-asus-zenfone-77fb9a",
       "title": "Asus ZenFone 3 Max ZC520TL - Asus ZenFone 3 Max ZC520TL User Guide",
