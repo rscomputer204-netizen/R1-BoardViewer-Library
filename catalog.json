@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:54:57Z",
+  "updated": "2026-12-23T07:55:07Z",
   "models": [
+    {
+      "id": "asus-x556uv-x556uj-x556ua-x556ub-x556uf-1ed9e3",
+      "title": "ASUS X556UV_X556UJ_X556UA_X556UB_X556UF_X556UQ_X556UQK_X556UR_REV3_1 PDF",
+      "description": "",
+      "added": "2026-12-23T07:55:01Z",
+      "updated": "2026-12-23T07:55:01Z",
+      "release_id": 494209617,
+      "tag": "m-asus-x556uv-x556uj-x556ua-x556ub-x556uf-1ed9e3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X556UV_X556UJ_X556UA_X556UB_X556UF_X556UQ_X556UQK_X556UR_REV3_1_PDF.pdf",
+        "original_name": "ASUS X556UV_X556UJ_X556UA_X556UB_X556UF_X556UQ_X556UQK_X556UR_REV3_1 PDF .pdf",
+        "size": 8312897,
+        "sha256": "c7889af920ea3e58439f17b488e4d372f20ace51fa1187f3742e05343f64d4e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x556uv-x556uj-x556ua-x556ub-x556uf-1ed9e3/ASUS_X556UV_X556UJ_X556UA_X556UB_X556UF_X556UQ_X556UQK_X556UR_REV3_1_PDF.pdf",
+        "asset_id": 926618884
+      }
+    },
     {
       "id": "asus-x556uj-repair-guide-2e6224",
       "title": "Asus X556UJ Repair Guide",
