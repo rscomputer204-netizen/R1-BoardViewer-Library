@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:58:22Z",
+  "updated": "2026-12-23T13:58:34Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h110m-h-ddr3-rev-1-0-b39d05",
+      "title": "GIGABYTE GA-H110M-H DDR3 REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:58:28Z",
+      "updated": "2026-12-23T13:58:28Z",
+      "release_id": 494672456,
+      "tag": "m-gigabyte-ga-h110m-h-ddr3-rev-1-0-b39d05",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H110M-H_DDR3_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-H110M-H DDR3 REV. 1.0.pdf",
+        "size": 2143670,
+        "sha256": "6e151c421be768af873b4f24ca4a85ed252feda989fb42ef92a7aea790086efa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h110m-h-ddr3-rev-1-0-b39d05/GIGABYTE_GA-H110M-H_DDR3_REV._1.0.pdf",
+        "asset_id": 928347409
+      }
+    },
     {
       "id": "gigabyte-ga-h97n-wifi-r101-pdf-3ad739",
       "title": "GIGABYTE GA-H97N-WIFI_R101 PDF",
