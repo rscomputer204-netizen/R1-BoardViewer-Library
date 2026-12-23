@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:20:09Z",
+  "updated": "2026-12-23T11:20:18Z",
   "models": [
+    {
+      "id": "dell-latitude-e5420-inventec-krug-14-15-6f48ec",
+      "title": "Dell Latitude E5420 INVENTEC KRUG 14,15 UMA WS BUILD 6050A2296601 Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:20:13Z",
+      "updated": "2026-12-23T11:20:13Z",
+      "release_id": 494464756,
+      "tag": "m-dell-latitude-e5420-inventec-krug-14-15-6f48ec",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5420_INVENTEC_KRUG_14_15_UMA_WS_BUILD_6050A2296601_Rev_X01_Schematics.pdf",
+        "original_name": "Dell Latitude E5420 INVENTEC KRUG 14,15 UMA WS BUILD 6050A2296601 Rev X01 Schematics.pdf",
+        "size": 1353032,
+        "sha256": "7c95ab73511ddf884ecc71c49cc705251f15e27ef324701d28cd7b26a4bb4edb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5420-inventec-krug-14-15-6f48ec/Dell_Latitude_E5420_INVENTEC_KRUG_14_15_UMA_WS_BUILD_6050A2296601_Rev_X01_Schematics.pdf",
+        "asset_id": 927586224
+      }
+    },
     {
       "id": "dell-latitude-e5420-inventec-krug-14-dis-b60cb6",
       "title": "Dell Latitude E5420 Inventec KRUG 14 Discrete WS BUILD Rev X01 Schematics",
