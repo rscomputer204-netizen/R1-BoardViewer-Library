@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:59:34Z",
+  "updated": "2026-12-23T12:59:45Z",
   "models": [
+    {
+      "id": "gateway-nv59c-compal-la-5892p-revc-schem-ddf759",
+      "title": "Gateway NV59C Compal LA-5892P RevC Schematic",
+      "description": "",
+      "added": "2026-12-23T12:59:41Z",
+      "updated": "2026-12-23T12:59:41Z",
+      "release_id": 494590714,
+      "tag": "m-gateway-nv59c-compal-la-5892p-revc-schem-ddf759",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV59C_Compal_LA-5892P_RevC_Schematic.pdf",
+        "original_name": "Gateway NV59C Compal LA-5892P RevC Schematic.pdf",
+        "size": 640506,
+        "sha256": "1370f16e2762011aec162d05ddc46836b1e2aa8975d89541f0404fbb82daf0b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv59c-compal-la-5892p-revc-schem-ddf759/Gateway_NV59C_Compal_LA-5892P_RevC_Schematic.pdf",
+        "asset_id": 928059034
+      }
+    },
     {
       "id": "gateway-nv59c-compal-la-5891p-rev1-0-sch-2c54c8",
       "title": "Gateway NV59C Compal LA-5891P Rev1.0 Schematic",
