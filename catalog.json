@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:33:43Z",
+  "updated": "2026-12-23T12:33:55Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-li1720-wistron-y4a-d79039",
+      "title": "Fujitsu Siemens Amilo Li1720 Wistron Y4A RevSB Schematic",
+      "description": "",
+      "added": "2026-12-23T12:33:49Z",
+      "updated": "2026-12-23T12:33:49Z",
+      "release_id": 494556487,
+      "tag": "m-fujitsu-siemens-amilo-li1720-wistron-y4a-d79039",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Li1720_Wistron_Y4A_RevSB_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Li1720 Wistron Y4A RevSB Schematic.pdf",
+        "size": 686186,
+        "sha256": "051a097cfa7fc0d356fccc94c01d948527f1429b7968d0c18c4378129e84fe77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-li1720-wistron-y4a-d79039/Fujitsu_Siemens_Amilo_Li1720_Wistron_Y4A_RevSB_Schematic.pdf",
+        "asset_id": 927934717
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-li37-li39-quanta-e-1191e9",
       "title": "Fujitsu Siemens Amilo Li37_Li39 Quanta EF7 Rev1A Schematic",
