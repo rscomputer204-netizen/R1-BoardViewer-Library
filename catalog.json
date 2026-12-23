@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:02:31Z",
+  "updated": "2026-12-23T16:02:48Z",
   "models": [
+    {
+      "id": "quanta-g3ec-d-60354e",
+      "title": "QUANTA G3EC-D",
+      "description": "",
+      "added": "2026-12-23T16:02:41Z",
+      "updated": "2026-12-23T16:02:41Z",
+      "release_id": 494850372,
+      "tag": "m-quanta-g3ec-d-60354e",
+      "board": {
+        "name": "QUANTA_G3EC-D.cad",
+        "original_name": "QUANTA G3EC-D.cad",
+        "size": 3481880,
+        "sha256": "0a1779a8c9f3da5a9fcc25335f92f4be29f068e69b25ba6ee7ab87ec159982a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3ec-d-60354e/QUANTA_G3EC-D.cad",
+        "asset_id": 928981454
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-fp7-rev-1a-hp-mini-311-dm1-6c606d",
       "title": "QUANTA FP7 REV 1A (HP MINI 311 DM1)",
