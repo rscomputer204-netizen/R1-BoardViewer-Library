@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:05Z",
+  "updated": "2026-12-23T07:33:12Z",
   "models": [
+    {
+      "id": "asus-k53t-x53t-qbl60-la-7552p-amd-rev0-1-630170",
+      "title": "Asus K53T X53T QBL60 LA-7552P AMD Rev0.1 schematic",
+      "description": "",
+      "added": "2026-12-23T07:33:09Z",
+      "updated": "2026-12-23T07:33:09Z",
+      "release_id": 494187600,
+      "tag": "m-asus-k53t-x53t-qbl60-la-7552p-amd-rev0-1-630170",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53T_X53T_QBL60_LA-7552P_AMD_Rev0.1_schematic.pdf",
+        "original_name": "Asus K53T X53T QBL60 LA-7552P AMD Rev0.1 schematic.pdf",
+        "size": 1257615,
+        "sha256": "fa70dda003c119d0bf7be745b4f2f2503053cb8ab33ced48086568da6efb22e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53t-x53t-qbl60-la-7552p-amd-rev0-1-630170/Asus_K53T_X53T_QBL60_LA-7552P_AMD_Rev0.1_schematic.pdf",
+        "asset_id": 926524696
+      }
+    },
     {
       "id": "asus-k53t-x53t-qbl60-la-7552-amd-sabina-c56ca3",
       "title": "Asus K53T X53T QBL60 LA-7552 AMD Sabina Rev1.0 schematic",
