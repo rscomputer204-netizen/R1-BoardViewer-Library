@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:23:55Z",
+  "updated": "2026-12-23T15:24:05Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv9260-intel-quanta-at5-rev-de64cc",
+      "title": "HP Pavilion DV9260 Intel Quanta AT5 REV 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:24:02Z",
+      "updated": "2026-12-23T15:24:02Z",
+      "release_id": 494796098,
+      "tag": "m-hp-pavilion-dv9260-intel-quanta-at5-rev-de64cc",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV9260_Intel_Quanta_AT5_REV_1A_Schematics.pdf",
+        "original_name": "HP Pavilion DV9260 Intel Quanta AT5 REV 1A Schematics.pdf",
+        "size": 955587,
+        "sha256": "10b255785d2ab129f225ff7b8524e27c8222f5111f4ef216e5ddea41639788ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv9260-intel-quanta-at5-rev-de64cc/HP_Pavilion_DV9260_Intel_Quanta_AT5_REV_1A_Schematics.pdf",
+        "asset_id": 928781873
+      }
+    },
     {
       "id": "hp-pavilion-dv9000-amd-quanta-at1-mv-pha-ffe624",
       "title": "HP Pavilion dv9000 AMD Quanta AT1 MV-PHASE Schematics",
