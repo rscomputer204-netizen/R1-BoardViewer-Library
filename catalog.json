@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:17:37Z",
+  "updated": "2026-12-23T16:17:52Z",
   "models": [
+    {
+      "id": "quanta-x63-boardview-1d963d",
+      "title": "Quanta X63 boardview",
+      "description": "",
+      "added": "2026-12-23T16:17:47Z",
+      "updated": "2026-12-23T16:17:47Z",
+      "release_id": 494870881,
+      "tag": "m-quanta-x63-boardview-1d963d",
+      "board": {
+        "name": "Quanta_X63_boardview.brd",
+        "original_name": "Quanta X63 boardview.brd",
+        "size": 322696,
+        "sha256": "85bcc1a5792d5a1605fedb093af57819562f2d84026da4781e8b683d2822e8ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x63-boardview-1d963d/Quanta_X63_boardview.brd",
+        "asset_id": 929059786
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-x31-dax31mb1aa0-pdf-21ea0a",
       "title": "QUANTA X31 DAX31MB1AA0 PDF",
