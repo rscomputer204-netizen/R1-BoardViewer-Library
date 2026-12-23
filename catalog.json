@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:02Z",
+  "updated": "2026-12-23T08:15:11Z",
   "models": [
+    {
+      "id": "g1s-unlocked-d36e10",
+      "title": "g1s-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:15:08Z",
+      "updated": "2026-12-23T08:15:08Z",
+      "release_id": 494231084,
+      "tag": "m-g1s-unlocked-d36e10",
+      "board": null,
+      "pdf": {
+        "name": "g1s-unlocked.pdf",
+        "original_name": "g1s-unlocked.pdf",
+        "size": 692699,
+        "sha256": "9f1e33f307504109782f547666636475da3e795d2bfdbec1ae0b7c186a6af8da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g1s-unlocked-d36e10/g1s-unlocked.pdf",
+        "asset_id": 926704582
+      }
+    },
     {
       "id": "fx516-rev1-0-b747f3",
       "title": "FX516 REV1.0",
