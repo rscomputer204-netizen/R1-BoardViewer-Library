@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:31Z",
+  "updated": "2026-12-23T07:17:38Z",
   "models": [
+    {
+      "id": "asus-dual-gtx1060-06g-cg410plm-1-01-67ec38",
+      "title": "ASUS DUAL-GTX1060-06G - CG410PLM 1.01",
+      "description": "",
+      "added": "2026-12-23T07:17:35Z",
+      "updated": "2026-12-23T07:17:35Z",
+      "release_id": 494171374,
+      "tag": "m-asus-dual-gtx1060-06g-cg410plm-1-01-67ec38",
+      "board": {
+        "name": "ASUS_DUAL-GTX1060-06G_-_CG410PLM_1.01.fz",
+        "original_name": "ASUS DUAL-GTX1060-06G - CG410PLM 1.01.fz",
+        "size": 86177,
+        "sha256": "f4b1dc1da55745c9a78cdeabeaaa4b6d57c7f19913c0d8a3097498135ce651d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-dual-gtx1060-06g-cg410plm-1-01-67ec38/ASUS_DUAL-GTX1060-06G_-_CG410PLM_1.01.fz",
+        "asset_id": 926455189
+      },
+      "pdf": null
+    },
     {
       "id": "asus-chromebook-c423na-rev-1-2-pdf-41db27",
       "title": "ASUS Chromebook C423NA_Rev_1.2 PDF",
