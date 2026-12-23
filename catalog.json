@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:19:38Z",
+  "updated": "2026-12-23T08:19:48Z",
   "models": [
+    {
+      "id": "pegatron-m52v-g60vx-unlocked-49866b",
+      "title": "pegatron-m52v-g60vx-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:19:44Z",
+      "updated": "2026-12-23T08:19:44Z",
+      "release_id": 494236211,
+      "tag": "m-pegatron-m52v-g60vx-unlocked-49866b",
+      "board": null,
+      "pdf": {
+        "name": "pegatron-m52v-g60vx-unlocked.pdf",
+        "original_name": "pegatron-m52v-g60vx-unlocked.pdf",
+        "size": 976949,
+        "sha256": "c8b64f21e5278c05a3cb8d5723cac0e8383e21cdabfd35961a5ad41bc2f7dd67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pegatron-m52v-g60vx-unlocked-49866b/pegatron-m52v-g60vx-unlocked.pdf",
+        "asset_id": 926725912
+      }
+    },
     {
       "id": "pegatron-fx505gm-rev-1-0-pdf-c6351d",
       "title": "PEGATRON _ FX505GM REV 1.0 PDF",
