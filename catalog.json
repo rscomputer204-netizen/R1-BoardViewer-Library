@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:04:16Z",
+  "updated": "2026-12-23T15:04:30Z",
   "models": [
+    {
+      "id": "hp-envy-17-quanta-sp8-rev-3a-schematics-91c5da",
+      "title": "HP Envy 17 Quanta SP8 Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:04:25Z",
+      "updated": "2026-12-23T15:04:25Z",
+      "release_id": 494767451,
+      "tag": "m-hp-envy-17-quanta-sp8-rev-3a-schematics-91c5da",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_17_Quanta_SP8_Rev_3A_Schematics.pdf",
+        "original_name": "HP Envy 17 Quanta SP8 Rev 3A Schematics.pdf",
+        "size": 1341650,
+        "sha256": "c9e8c7f72a4c340e9a932aa05150484fe5ac3c3568de9c1c32de9cafe2596ad5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-17-quanta-sp8-rev-3a-schematics-91c5da/HP_Envy_17_Quanta_SP8_Rev_3A_Schematics.pdf",
+        "asset_id": 928681910
+      }
+    },
     {
       "id": "hp-envy-15-quanta-sp7-nikita-rev-1a-sche-fc2d63",
       "title": "HP ENVY 15 Quanta SP7 Nikita Rev 1A Schematics",
