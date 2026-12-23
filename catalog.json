@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:20:06Z",
+  "updated": "2026-12-23T17:20:18Z",
   "models": [
+    {
+      "id": "b242-schematic-ddf313",
+      "title": "B242 schematic",
+      "description": "",
+      "added": "2026-12-23T17:20:14Z",
+      "updated": "2026-12-23T17:20:14Z",
+      "release_id": 494954032,
+      "tag": "m-b242-schematic-ddf313",
+      "board": null,
+      "pdf": {
+        "name": "B242_schematic.pdf",
+        "original_name": "B242 schematic.pdf",
+        "size": 154746,
+        "sha256": "01b82b2d3e9f8345f0d5b86c927f56525971eb321e4a1e6629916f4110c7a1d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b242-schematic-ddf313/B242_schematic.pdf",
+        "asset_id": 929379687
+      }
+    },
     {
       "id": "b242-replacement-137d45",
       "title": "B242 replacement",
