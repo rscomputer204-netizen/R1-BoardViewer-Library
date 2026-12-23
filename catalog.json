@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:53:47Z",
+  "updated": "2026-12-23T16:54:00Z",
   "models": [
+    {
+      "id": "08-gt-e3210-tshoo-7-1-8b2c46",
+      "title": "08-GT-E3210-TSHOO-7[1]",
+      "description": "",
+      "added": "2026-12-23T16:53:56Z",
+      "updated": "2026-12-23T16:53:56Z",
+      "release_id": 494919230,
+      "tag": "m-08-gt-e3210-tshoo-7-1-8b2c46",
+      "board": null,
+      "pdf": {
+        "name": "08-GT-E3210-TSHOO-7_1.pdf",
+        "original_name": "08-GT-E3210-TSHOO-7[1].pdf",
+        "size": 708804,
+        "sha256": "96114c65348fc625092decaf0177725dbe08b9226feab4e48e6be2dbdea375cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-08-gt-e3210-tshoo-7-1-8b2c46/08-GT-E3210-TSHOO-7_1.pdf",
+        "asset_id": 929243180
+      }
+    },
     {
       "id": "08-gt-e2530-tshoo-7-1-7b22d8",
       "title": "08-GT-E2530-TSHOO-7[1]",
