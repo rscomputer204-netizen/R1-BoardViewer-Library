@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:47Z",
+  "updated": "2026-12-23T12:29:58Z",
   "models": [
+    {
+      "id": "h55m01-h55mxv-pdf-4fc2f4",
+      "title": "H55M01 H55MXV PDF",
+      "description": "",
+      "added": "2026-12-23T12:29:54Z",
+      "updated": "2026-12-23T12:29:54Z",
+      "release_id": 494551305,
+      "tag": "m-h55m01-h55mxv-pdf-4fc2f4",
+      "board": null,
+      "pdf": {
+        "name": "H55M01_H55MXV_PDF.pdf",
+        "original_name": "H55M01 H55MXV PDF.pdf",
+        "size": 1176853,
+        "sha256": "44ca09ac3cad366f823f5ba092f356dc391dba14bff28f4655f6859ee30578e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-h55m01-h55mxv-pdf-4fc2f4/H55M01_H55MXV_PDF.pdf",
+        "asset_id": 927914034
+      }
+    },
     {
       "id": "foxconn-tpn-f101-tpn-f102-r0-1-schematic-a53553",
       "title": "FOXCONN TPN-F101, TPN-F102 R0.1 SCHEMATICS",
