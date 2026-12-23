@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:36:17Z",
+  "updated": "2026-12-23T12:36:30Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-si2636-fic-mr030-r-a29d52",
+      "title": "Fujitsu Siemens Amilo Si2636 FIC MR030 Rev0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:36:25Z",
+      "updated": "2026-12-23T12:36:25Z",
+      "release_id": 494559843,
+      "tag": "m-fujitsu-siemens-amilo-si2636-fic-mr030-r-a29d52",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Si2636_FIC_MR030_Rev0.1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Si2636 FIC MR030 Rev0.1 Schematic.pdf",
+        "size": 934764,
+        "sha256": "f5d0f1d45d18cbd194b05d6ca3a1172f96d12b7c9fe520b989774dcec7d534e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-si2636-fic-mr030-r-a29d52/Fujitsu_Siemens_Amilo_Si2636_FIC_MR030_Rev0.1_Schematic.pdf",
+        "asset_id": 927947258
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-sa3650-wistron-s13-0482c4",
       "title": "Fujitsu Siemens Amilo Sa3650 Wistron S13 RevSC Schematic",
