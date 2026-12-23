@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:51:45Z",
+  "updated": "2026-12-23T18:51:57Z",
   "models": [
+    {
+      "id": "apple-macbook-a1534-820-00244-0e6c12",
+      "title": "Apple MacBook A1534 820-00244",
+      "description": "",
+      "added": "2026-12-23T18:51:53Z",
+      "updated": "2026-12-23T18:51:53Z",
+      "release_id": 495072884,
+      "tag": "m-apple-macbook-a1534-820-00244-0e6c12",
+      "board": {
+        "name": "Apple_MacBook_A1534_820-00244.brd",
+        "original_name": "Apple MacBook A1534 820-00244.brd",
+        "size": 420832,
+        "sha256": "5dd28843ab958ede0e3eccc6314dce96dd5f4ed0f1f763384268397e48ceee5d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-a1534-820-00244-0e6c12/Apple_MacBook_A1534_820-00244.brd",
+        "asset_id": 929821217
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-a1342-820-2877-b-boardview-e44725",
       "title": "Apple MacBook A1342 820-2877-B boardView",
