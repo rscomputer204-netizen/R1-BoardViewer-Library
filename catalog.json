@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:24:18Z",
+  "updated": "2026-12-23T14:24:26Z",
   "models": [
+    {
+      "id": "compaq-evo-620-schematics-b86ef7",
+      "title": "Compaq Evo 620 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:24:23Z",
+      "updated": "2026-12-23T14:24:23Z",
+      "release_id": 494709276,
+      "tag": "m-compaq-evo-620-schematics-b86ef7",
+      "board": null,
+      "pdf": {
+        "name": "Compaq_Evo_620_Schematics.pdf",
+        "original_name": "Compaq Evo 620 Schematics.pdf",
+        "size": 1318099,
+        "sha256": "821cfbe5c72111da54adaa2b4ae541a8a17be147beee2d8e97f54775b9344abb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-evo-620-schematics-b86ef7/Compaq_Evo_620_Schematics.pdf",
+        "asset_id": 928479652
+      }
+    },
     {
       "id": "compaq-cq62-hp-g62-amd-pm-a-hpc-s-mv-mb-408784",
       "title": "Compaq CQ62 HP G62 (AMD ) PM_A_HPC_S MV_MB_V1 SAFINA Schematics",
