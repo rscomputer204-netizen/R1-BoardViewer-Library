@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:29:01Z",
+  "updated": "2026-12-23T10:29:13Z",
   "models": [
+    {
+      "id": "203101-southpeak-13-mlk-schematic-73b0d0",
+      "title": "203101 southpeak_13_mlk SCHEMATIC",
+      "description": "",
+      "added": "2026-12-23T10:29:07Z",
+      "updated": "2026-12-23T10:29:07Z",
+      "release_id": 494399314,
+      "tag": "m-203101-southpeak-13-mlk-schematic-73b0d0",
+      "board": null,
+      "pdf": {
+        "name": "203101_southpeak_13_mlk_SCHEMATIC.pdf",
+        "original_name": "203101 southpeak_13_mlk SCHEMATIC.pdf",
+        "size": 5079874,
+        "sha256": "cc24def4654c85d6b71efb5792e3c5de2565fb90dfb062be4df77243d2a54e31",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-203101-southpeak-13-mlk-schematic-73b0d0/203101_southpeak_13_mlk_SCHEMATIC.pdf",
+        "asset_id": 927333593
+      }
+    },
     {
       "id": "203076-1-0118wzs0829-ec59b5",
       "title": "203076-1.0118WZS0829",
