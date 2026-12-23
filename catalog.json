@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:21:45Z",
+  "updated": "2026-12-23T15:21:56Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv2000-intel-945-akita-05232-659fec",
+      "title": "hp pavilion dv2000 intel 945 akita 05232 Rev SD schematics",
+      "description": "",
+      "added": "2026-12-23T15:21:52Z",
+      "updated": "2026-12-23T15:21:52Z",
+      "release_id": 494793086,
+      "tag": "m-hp-pavilion-dv2000-intel-945-akita-05232-659fec",
+      "board": null,
+      "pdf": {
+        "name": "hp_pavilion_dv2000_intel_945_akita_05232_Rev_SD_schematics.pdf",
+        "original_name": "hp pavilion dv2000 intel 945 akita 05232 Rev SD schematics.pdf",
+        "size": 757366,
+        "sha256": "8571f14127d50ffc2ecb7e509fe5c426f05687e84d9195b582e2f5e6e76b92b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv2000-intel-945-akita-05232-659fec/hp_pavilion_dv2000_intel_945_akita_05232_Rev_SD_schematics.pdf",
+        "asset_id": 928771181
+      }
+    },
     {
       "id": "hp-pavilion-dv2000-965pm-compaq-v3000-96-69d1b6",
       "title": "HP Pavilion dv2000 (965PM) Compaq V3000 (965PM) Discrete 06230 REV SC Schematics",
