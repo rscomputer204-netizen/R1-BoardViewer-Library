@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:50:25Z",
+  "updated": "2026-12-23T11:50:35Z",
   "models": [
+    {
+      "id": "dell-xps-m1530-wistron-hawke-07212-1-int-7e13db",
+      "title": "Dell XPS M1530 Wistron Hawke 07212-1 Intel Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:31Z",
+      "updated": "2026-12-23T11:50:31Z",
+      "release_id": 494501642,
+      "tag": "m-dell-xps-m1530-wistron-hawke-07212-1-int-7e13db",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1530_Wistron_Hawke_07212-1_Intel_Discrete_Schematics.pdf",
+        "original_name": "Dell XPS M1530 Wistron Hawke 07212-1 Intel Discrete Schematics.pdf",
+        "size": 1153911,
+        "sha256": "df7b5e80d0995ad8de8e824d384c6b4d86b3966be082d0a4e3a6a639a5abf8e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1530-wistron-hawke-07212-1-int-7e13db/Dell_XPS_M1530_Wistron_Hawke_07212-1_Intel_Discrete_Schematics.pdf",
+        "asset_id": 927729634
+      }
+    },
     {
       "id": "dell-xps-m1330-06247-1-thurman-discrete-ab0bd3",
       "title": "Dell XPS M1330 06247-1 Thurman Discrete VGA nVidia G86 Schematics",
