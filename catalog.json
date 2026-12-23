@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:44:33Z",
+  "updated": "2026-12-23T17:44:47Z",
   "models": [
+    {
+      "id": "e1100t-schematics-rev0-1-7c7fac",
+      "title": "E1100T_Schematics rev0.1",
+      "description": "",
+      "added": "2026-12-23T17:44:42Z",
+      "updated": "2026-12-23T17:44:42Z",
+      "release_id": 494985510,
+      "tag": "m-e1100t-schematics-rev0-1-7c7fac",
+      "board": null,
+      "pdf": {
+        "name": "E1100T_Schematics_rev0.1.pdf",
+        "original_name": "E1100T_Schematics rev0.1.PDF",
+        "size": 320164,
+        "sha256": "24d6d04859145793a07e8b1506cdac6160eae22dcdb357efe159bf208ade7f0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1100t-schematics-rev0-1-7c7fac/E1100T_Schematics_rev0.1.pdf",
+        "asset_id": 929499567
+      }
+    },
     {
       "id": "e1100t-service-schematics-rev0-1-efrcom-fec332",
       "title": "E1100T Service Schematics rev0.1_efrcom",
