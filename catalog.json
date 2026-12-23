@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:07:35Z",
+  "updated": "2026-12-23T10:07:43Z",
   "models": [
+    {
+      "id": "compal-ls-4681p-r1-0-schematics-393e0c",
+      "title": "COMPAL LS-4681P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:07:40Z",
+      "updated": "2026-12-23T10:07:40Z",
+      "release_id": 494369959,
+      "tag": "m-compal-ls-4681p-r1-0-schematics-393e0c",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-4681P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-4681P R1.0 SCHEMATICS.pdf",
+        "size": 61954,
+        "sha256": "7b4e4d4f6e0b9a5aa3fe7e45509f68dc0e873f66e5c39cf42fff1b418c041ddd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-4681p-r1-0-schematics-393e0c/COMPAL_LS-4681P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927229878
+      }
+    },
     {
       "id": "compal-ls-3582p-rc-schematics-a2beb3",
       "title": "COMPAL LS-3582P RC SCHEMATICS",
