@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:57Z",
+  "updated": "2026-12-23T15:46:08Z",
   "models": [
+    {
+      "id": "hp-250-256-258-g7-la-g074p-rev0-1-pdf-63d808",
+      "title": "hp-250-256-258-g7-la-g074p-rev0-1 PDF",
+      "description": "",
+      "added": "2026-12-23T15:46:03Z",
+      "updated": "2026-12-23T15:46:03Z",
+      "release_id": 494826880,
+      "tag": "m-hp-250-256-258-g7-la-g074p-rev0-1-pdf-63d808",
+      "board": null,
+      "pdf": {
+        "name": "hp-250-256-258-g7-la-g074p-rev0-1_PDF.pdf",
+        "original_name": "hp-250-256-258-g7-la-g074p-rev0-1 PDF.pdf",
+        "size": 1851480,
+        "sha256": "202a52a7a6ae99ba994236f1849eb67fea26b56b8073c72b3d78fca07e666907",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-250-256-258-g7-la-g074p-rev0-1-pdf-63d808/hp-250-256-258-g7-la-g074p-rev0-1_PDF.pdf",
+        "asset_id": 928894467
+      }
+    },
     {
       "id": "hp-elitbook-840-g1-6050a2559101-pdf-e5301e",
       "title": "HP_ElitBook_840_G1_6050A2559101 PDF",
