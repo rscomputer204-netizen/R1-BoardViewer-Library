@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:10:44Z",
+  "updated": "2026-12-23T15:10:56Z",
   "models": [
+    {
+      "id": "hp-mini-5101-inventec-gucci-1-0-rev-a01-d05ee1",
+      "title": "HP MINI 5101 INVENTEC GUCCI 1.0. Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:10:52Z",
+      "updated": "2026-12-23T15:10:52Z",
+      "release_id": 494777001,
+      "tag": "m-hp-mini-5101-inventec-gucci-1-0-rev-a01-d05ee1",
+      "board": null,
+      "pdf": {
+        "name": "HP_MINI_5101_INVENTEC_GUCCI_1.0._Rev_A01_Schematics.pdf",
+        "original_name": "HP MINI 5101 INVENTEC GUCCI 1.0. Rev A01 Schematics.pdf",
+        "size": 745040,
+        "sha256": "7ff32fe6de7b7abf3f35549b7efbfec43d074c3bff42b3b24156780e6c02572b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-5101-inventec-gucci-1-0-rev-a01-d05ee1/HP_MINI_5101_INVENTEC_GUCCI_1.0._Rev_A01_Schematics.pdf",
+        "asset_id": 928716292
+      }
+    },
     {
       "id": "hp-mini-2140-inventec-galileo1-6-si-2-re-717088",
       "title": "HP Mini 2140 Inventec Galileo1.6 SI-2 Rev AX2 Schematics",
