@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:29:08Z",
+  "updated": "2026-12-23T17:29:21Z",
   "models": [
+    {
+      "id": "c5130-service-schematics-rev0-7u-efrcom-fb1290",
+      "title": "C5130 Service Schematics rev0.7u_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:29:17Z",
+      "updated": "2026-12-23T17:29:17Z",
+      "release_id": 494965670,
+      "tag": "m-c5130-service-schematics-rev0-7u-efrcom-fb1290",
+      "board": null,
+      "pdf": {
+        "name": "C5130_Service_Schematics_rev0.7u_efrcom.pdf",
+        "original_name": "C5130 Service Schematics rev0.7u_efrcom.pdf",
+        "size": 315363,
+        "sha256": "37d6c8884487e44b1d3bbe3ce9bd1fe9bababb6a6e9a7ed8141dcc2a2fa308fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5130-service-schematics-rev0-7u-efrcom-fb1290/C5130_Service_Schematics_rev0.7u_efrcom.pdf",
+        "asset_id": 929425564
+      }
+    },
     {
       "id": "c3630c-service-manual-ec172c",
       "title": "C3630C Service Manual",
