@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:58:06Z",
+  "updated": "2026-12-23T12:58:17Z",
   "models": [
+    {
+      "id": "gateway-nv51b-compal-la-7092p-rev1-0-sch-6d68bb",
+      "title": "Gateway NV51B Compal LA-7092P Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T12:58:12Z",
+      "updated": "2026-12-23T12:58:12Z",
+      "release_id": 494588741,
+      "tag": "m-gateway-nv51b-compal-la-7092p-rev1-0-sch-6d68bb",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV51B_Compal_LA-7092P_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "Gateway NV51B Compal LA-7092P Rev1.0 Schematic Diagram.pdf",
+        "size": 1101792,
+        "sha256": "85676600bb917da12e93cc873494c04c3b89f34ada4578f3c368aa94e8033430",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv51b-compal-la-7092p-rev1-0-sch-6d68bb/Gateway_NV51B_Compal_LA-7092P_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 928052809
+      }
+    },
     {
       "id": "gateway-nv50a-compal-la-6552p-rev1-0-sch-3f5cf2",
       "title": "Gateway NV50A Compal LA-6552P Rev1.0 Schematic Diagram",
