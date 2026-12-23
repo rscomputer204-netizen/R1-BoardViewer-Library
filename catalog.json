@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:21Z",
+  "updated": "2026-12-23T12:37:31Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-li1818-1820-uniwill-l70i-3cce17",
+      "title": "Fujitsu Siemens Li1818_1820 Uniwill L70II0 RevC schematic",
+      "description": "",
+      "added": "2026-12-23T12:37:26Z",
+      "updated": "2026-12-23T12:37:26Z",
+      "release_id": 494561181,
+      "tag": "m-fujitsu-siemens-li1818-1820-uniwill-l70i-3cce17",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Li1818_1820_Uniwill_L70II0_RevC_schematic.pdf",
+        "original_name": "Fujitsu Siemens Li1818_1820 Uniwill L70II0 RevC schematic.pdf",
+        "size": 800686,
+        "sha256": "6440ecb7ab8e6994df5206e7096b481876ebeaf11969aeee1f07b0900ed90cd4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-li1818-1820-uniwill-l70i-3cce17/Fujitsu_Siemens_Li1818_1820_Uniwill_L70II0_RevC_schematic.pdf",
+        "asset_id": 927952317
+      }
+    },
     {
       "id": "fujitsu-siemens-esprimo-mobile-v6535-wis-af7583",
       "title": "Fujitsu Siemens Esprimo Mobile V6535 Wistron D45_D46 RevSA Schematic",
