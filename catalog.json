@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:18Z",
+  "updated": "2026-12-23T07:38:27Z",
   "models": [
+    {
+      "id": "asus-n20a-mb-r1-2-f62a25",
+      "title": "ASUS N20A_MB_R1.2",
+      "description": "",
+      "added": "2026-12-23T07:38:24Z",
+      "updated": "2026-12-23T07:38:24Z",
+      "release_id": 494192777,
+      "tag": "m-asus-n20a-mb-r1-2-f62a25",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N20A_MB_R1.2.pdf",
+        "original_name": "ASUS N20A_MB_R1.2.pdf",
+        "size": 898378,
+        "sha256": "3c1f8a4236fcec4ee6c1a7e1c82e91f6ca62c24fb7f76fcb470262b2c5d79840",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n20a-mb-r1-2-f62a25/ASUS_N20A_MB_R1.2.pdf",
+        "asset_id": 926549157
+      }
+    },
     {
       "id": "asus-n10i-rev-1-0-5152a7",
       "title": "ASUS N10I REV 1.0",
