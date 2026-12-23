@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:00:28Z",
+  "updated": "2026-12-23T16:00:42Z",
   "models": [
+    {
+      "id": "quanta-ed2l-rev-e3a-d5c895",
+      "title": "QUANTA ED2L - REV E3A",
+      "description": "",
+      "added": "2026-12-23T16:00:37Z",
+      "updated": "2026-12-23T16:00:37Z",
+      "release_id": 494847450,
+      "tag": "m-quanta-ed2l-rev-e3a-d5c895",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ED2L_-_REV_E3A.pdf",
+        "original_name": "QUANTA ED2L - REV E3A.pdf",
+        "size": 1006257,
+        "sha256": "c97c02a2ca3818df725bbc87ae4d6f50959c0ed79bf03d41bb4c028a63af9cb8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ed2l-rev-e3a-d5c895/QUANTA_ED2L_-_REV_E3A.pdf",
+        "asset_id": 928970087
+      }
+    },
     {
       "id": "quanta-dw1-rev-1a-sti-is1253-gigabyte-w2-de7cdd",
       "title": "QUANTA DW1 REV 1A - STI IS1253 GIGABYTE W251U",
