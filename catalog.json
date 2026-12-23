@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:44:00Z",
+  "updated": "2026-12-23T16:44:12Z",
   "models": [
+    {
+      "id": "lava-a51-f6bb2f",
+      "title": "(Lava A51)",
+      "description": "",
+      "added": "2026-12-23T16:44:08Z",
+      "updated": "2026-12-23T16:44:08Z",
+      "release_id": 494906383,
+      "tag": "m-lava-a51-f6bb2f",
+      "board": null,
+      "pdf": {
+        "name": "Lava_A51.pdf",
+        "original_name": "(Lava A51).pdf",
+        "size": 220899,
+        "sha256": "a348cdd162d0436b816a3a5d330e096fdf469767bb4e4ab53bf56787e3e6716c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lava-a51-f6bb2f/Lava_A51.pdf",
+        "asset_id": 929191819
+      }
+    },
     {
       "id": "11-05-gt-e2210-sound-problem-repair-guid-3e6e39",
       "title": "(11-05)_GT-E2210_Sound_Problem_Repair_Guide_rev1.0",
