@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:41:47Z",
+  "updated": "2026-12-23T08:41:57Z",
   "models": [
+    {
+      "id": "compal-la-1711-rx03-h-schematics-6f4779",
+      "title": "COMPAL LA-1711 RX03-H SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:41:52Z",
+      "updated": "2026-12-23T08:41:52Z",
+      "release_id": 494262500,
+      "tag": "m-compal-la-1711-rx03-h-schematics-6f4779",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1711_RX03-H_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1711 RX03-H SCHEMATICS.pdf",
+        "size": 1369213,
+        "sha256": "c688703eeb1f82438fcbafaee5c3852357c3c0a0bf722dcab36e6762e11a1967",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1711-rx03-h-schematics-6f4779/COMPAL_LA-1711_RX03-H_SCHEMATICS.pdf",
+        "asset_id": 926827390
+      }
+    },
     {
       "id": "compal-la-1711-rx02-d-schematics-a16c55",
       "title": "COMPAL LA-1711 RX02-D SCHEMATICS",
