@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:29:58Z",
+  "updated": "2026-12-23T13:30:08Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8idml-rev-2-0-1-d5ab7c",
+      "title": "GIGABYTE GA-8IDML - REV 2.0 1",
+      "description": "",
+      "added": "2026-12-23T13:30:05Z",
+      "updated": "2026-12-23T13:30:05Z",
+      "release_id": 494633250,
+      "tag": "m-gigabyte-ga-8idml-rev-2-0-1-d5ab7c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IDML_-_REV_2.0_1.pdf",
+        "original_name": "GIGABYTE GA-8IDML - REV 2.0 1.pdf",
+        "size": 626246,
+        "sha256": "f074006be8985fb6b590b2a93dda1b91b77c76ec4555abeaf3702531bf7f359d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8idml-rev-2-0-1-d5ab7c/GIGABYTE_GA-8IDML_-_REV_2.0_1.pdf",
+        "asset_id": 928204116
+      }
+    },
     {
       "id": "gigabyte-ga-8id2003-rev-2-0-f32d0c",
       "title": "GIGABYTE GA-8ID2003 - REV 2.0",
