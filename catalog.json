@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:11:47Z",
+  "updated": "2026-12-23T11:11:58Z",
   "models": [
+    {
+      "id": "dell-latitude-5290-2-in-1-la-f371p-schem-ba7a53",
+      "title": "Dell Latitude 5290 2-IN-1 LA-F371P Schematic",
+      "description": "",
+      "added": "2026-12-23T11:11:53Z",
+      "updated": "2026-12-23T11:11:53Z",
+      "release_id": 494454153,
+      "tag": "m-dell-latitude-5290-2-in-1-la-f371p-schem-ba7a53",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5290_2-IN-1_LA-F371P_Schematic.pdf",
+        "original_name": "Dell Latitude 5290 2-IN-1 LA-F371P Schematic.pdf",
+        "size": 1809705,
+        "sha256": "d689f8ecf11edeb580465932a01252dd0c18f987999fe4c0a77a37a75956db08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5290-2-in-1-la-f371p-schem-ba7a53/Dell_Latitude_5290_2-IN-1_LA-F371P_Schematic.pdf",
+        "asset_id": 927547845
+      }
+    },
     {
       "id": "dell-latitude-5289-caz30-caz40-la-e112p-c7acdb",
       "title": "Dell Latitude 5289 - CAZ30 CAZ40 LA-E112P Rev 0.1(X00) SKCLAPPY.IN",
