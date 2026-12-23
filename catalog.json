@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:56:02Z",
+  "updated": "2026-12-23T11:56:12Z",
   "models": [
+    {
+      "id": "la-e131p-top-c15fc4",
+      "title": "LA-E131P TOP",
+      "description": "",
+      "added": "2026-12-23T11:56:09Z",
+      "updated": "2026-12-23T11:56:09Z",
+      "release_id": 494508738,
+      "tag": "m-la-e131p-top-c15fc4",
+      "board": null,
+      "pdf": {
+        "name": "LA-E131P_TOP.pdf",
+        "original_name": "LA-E131P TOP.pdf",
+        "size": 686955,
+        "sha256": "96018de7fce3ee3b3e41fed5d2f52116135fe978486ac4c7f491e57a46fbba4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e131p-top-c15fc4/LA-E131P_TOP.pdf",
+        "asset_id": 927757360
+      }
+    },
     {
       "id": "la-e131p-bottom-2e51e5",
       "title": "LA-E131P BOTTOM",
