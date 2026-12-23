@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:07:01Z",
+  "updated": "2026-12-23T07:07:10Z",
   "models": [
+    {
+      "id": "a8n-a8dc-2c5fcf",
+      "title": "A8N_A8Dc",
+      "description": "",
+      "added": "2026-12-23T07:07:07Z",
+      "updated": "2026-12-23T07:07:07Z",
+      "release_id": 494157024,
+      "tag": "m-a8n-a8dc-2c5fcf",
+      "board": null,
+      "pdf": {
+        "name": "A8N_A8Dc.pdf",
+        "original_name": "A8N_A8Dc.pdf",
+        "size": 2697183,
+        "sha256": "ab0308cdb80aa0950f886627b06b600706754db6ac510cf8c3246948e06230b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a8n-a8dc-2c5fcf/A8N_A8Dc.pdf",
+        "asset_id": 926410700
+      }
+    },
     {
       "id": "a8j-9ee4dc",
       "title": "a8j",
