@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:41:23Z",
+  "updated": "2026-12-23T10:41:35Z",
   "models": [
+    {
+      "id": "dell-alienware-m14x-r2-compal-la-8381p-r-24ff47",
+      "title": "Dell Alienware M14x R2 Compal LA-8381P RevX01 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:41:30Z",
+      "updated": "2026-12-23T10:41:30Z",
+      "release_id": 494415844,
+      "tag": "m-dell-alienware-m14x-r2-compal-la-8381p-r-24ff47",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M14x_R2_Compal_LA-8381P_RevX01_Schematics.pdf",
+        "original_name": "Dell Alienware M14x R2 Compal LA-8381P RevX01 Schematics.pdf",
+        "size": 1870110,
+        "sha256": "a98a9d07d50d9688f1f62f53ef5cb185484cc4fe934d15e0d96d3c13871d6bde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m14x-r2-compal-la-8381p-r-24ff47/Dell_Alienware_M14x_R2_Compal_LA-8381P_RevX01_Schematics.pdf",
+        "asset_id": 927396456
+      }
+    },
     {
       "id": "dell-alienware-m14x-compal-la-6801p-rev1-c84136",
       "title": "Dell Alienware M14x Compal LA-6801P Rev1.0 Schematics",
