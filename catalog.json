@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:44Z",
+  "updated": "2026-12-23T11:05:54Z",
   "models": [
+    {
+      "id": "dell-inspiron-mini-10-compal-la-5091p-re-0c443f",
+      "title": "Dell Inspiron Mini 10 Compal LA-5091P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:05:49Z",
+      "updated": "2026-12-23T11:05:49Z",
+      "release_id": 494446602,
+      "tag": "m-dell-inspiron-mini-10-compal-la-5091p-re-0c443f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_Mini_10_Compal_LA-5091P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron Mini 10 Compal LA-5091P Rev 1.0 Schematics.pdf",
+        "size": 1176221,
+        "sha256": "d07ab6c9f63aa2c4e07fe16b21f490abd326b51aa2e97c179cbba4d4c788489c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-mini-10-compal-la-5091p-re-0c443f/Dell_Inspiron_Mini_10_Compal_LA-5091P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927518312
+      }
+    },
     {
       "id": "dell-inspiron-m5030-m5020-n5020-wistron-70b30b",
       "title": "Dell Inspiron M5030_M5020_N5020 Wistron Chelsea DJ2 AMD UMA Rev A00 Schematics",
