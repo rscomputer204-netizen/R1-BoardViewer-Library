@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:55:06Z",
+  "updated": "2026-12-23T16:55:18Z",
   "models": [
+    {
+      "id": "10-operation-instruction-installation-30913a",
+      "title": "10_Operation Instruction & Installation",
+      "description": "",
+      "added": "2026-12-23T16:55:14Z",
+      "updated": "2026-12-23T16:55:14Z",
+      "release_id": 494920928,
+      "tag": "m-10-operation-instruction-installation-30913a",
+      "board": null,
+      "pdf": {
+        "name": "10_Operation_Instruction_Installation.pdf",
+        "original_name": "10_Operation Instruction & Installation.pdf",
+        "size": 43241,
+        "sha256": "4c3b6622c3006431b18b600747d90ade109583de65b71ef843ca601b4cec0b18",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-10-operation-instruction-installation-30913a/10_Operation_Instruction_Installation.pdf",
+        "asset_id": 929249460
+      }
+    },
     {
       "id": "09-gt-e2121b-tshoo-6-1-92ff35",
       "title": "09-GT-E2121B-TSHOO-6[1]",
