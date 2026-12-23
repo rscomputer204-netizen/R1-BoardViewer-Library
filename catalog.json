@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:51:17Z",
+  "updated": "2026-12-23T18:51:30Z",
   "models": [
+    {
+      "id": "apple-macbook-a1278-820-2327-boardview-bdb201",
+      "title": "Apple MacBook A1278 820-2327 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:51:24Z",
+      "updated": "2026-12-23T18:51:24Z",
+      "release_id": 495072384,
+      "tag": "m-apple-macbook-a1278-820-2327-boardview-bdb201",
+      "board": {
+        "name": "Apple_MacBook_A1278_820-2327_BoardView.brd",
+        "original_name": "Apple MacBook A1278 820-2327 BoardView.brd",
+        "size": 446530,
+        "sha256": "09bb10884282a9560e02444acd6cf6b57cedf53b510dfea0368f7b766a34c364",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-a1278-820-2327-boardview-bdb201/Apple_MacBook_A1278_820-2327_BoardView.brd",
+        "asset_id": 929818889
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-a1181-820-2279-a-boardview-408c5b",
       "title": "Apple MacBook A1181 820-2279-A BoardView",
