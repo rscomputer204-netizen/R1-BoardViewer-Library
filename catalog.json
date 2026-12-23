@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:15:24Z",
+  "updated": "2026-12-23T12:15:34Z",
   "models": [
+    {
+      "id": "la-d751p-bottom-ac47f2",
+      "title": "LA-D751P BOTTOM",
+      "description": "",
+      "added": "2026-12-23T12:15:30Z",
+      "updated": "2026-12-23T12:15:30Z",
+      "release_id": 494532499,
+      "tag": "m-la-d751p-bottom-ac47f2",
+      "board": null,
+      "pdf": {
+        "name": "LA-D751P_BOTTOM.pdf",
+        "original_name": "LA-D751P BOTTOM.pdf",
+        "size": 563554,
+        "sha256": "584bb48fbb4fd12a857aeff7640203940adfa6368dcba8bba96044556f91a5a0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d751p-bottom-ac47f2/LA-D751P_BOTTOM.pdf",
+        "asset_id": 927847895
+      }
+    },
     {
       "id": "la-d071p-r1-0-compal-aal15-schematic-del-99b435",
       "title": "LA-D071P r1.0 Compal AAL15 Schematic Dell Inspiron 14-5468 BAL60",
