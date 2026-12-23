@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:58:31Z",
+  "updated": "2026-12-23T16:58:45Z",
   "models": [
+    {
+      "id": "907-adf593",
+      "title": "907主板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:58:40Z",
+      "updated": "2026-12-23T16:58:40Z",
+      "release_id": 494925599,
+      "tag": "m-907-adf593",
+      "board": null,
+      "pdf": {
+        "name": "907.pdf",
+        "original_name": "907主板元件位号图.pdf",
+        "size": 150977,
+        "sha256": "c1d0d98d9c32f07ab31ff53852ea87c5b2670e1114f24489c43db359d131e868",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-907-adf593/907.pdf",
+        "asset_id": 929267560
+      }
+    },
     {
       "id": "901-4c4adb",
       "title": "901按键板原理图",
