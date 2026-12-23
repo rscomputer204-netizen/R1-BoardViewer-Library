@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:53:45Z",
+  "updated": "2026-12-23T14:53:57Z",
   "models": [
+    {
+      "id": "hp-cq40-vitas-07263-sc-schematics-2a1945",
+      "title": "HP CQ40 VITAS 07263-SC Schematics",
+      "description": "",
+      "added": "2026-12-23T14:53:52Z",
+      "updated": "2026-12-23T14:53:52Z",
+      "release_id": 494752108,
+      "tag": "m-hp-cq40-vitas-07263-sc-schematics-2a1945",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ40_VITAS_07263-SC_Schematics.pdf",
+        "original_name": "HP CQ40 VITAS 07263-SC Schematics.pdf",
+        "size": 927217,
+        "sha256": "6be9aeddc3a2d148001648f2dfe29b0cf0681727bdb0e627b0803654a7274f69",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq40-vitas-07263-sc-schematics-2a1945/HP_CQ40_VITAS_07263-SC_Schematics.pdf",
+        "asset_id": 928627746
+      }
+    },
     {
       "id": "hp-cq40-alone-significant-la-4103p-schem-a34168",
       "title": "HP CQ40 alone significant LA-4103p Schematics",
