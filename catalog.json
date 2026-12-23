@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:23:41Z",
+  "updated": "2026-12-23T07:23:50Z",
   "models": [
+    {
+      "id": "asus-f7se-rev2-0-schematic-diagram-e34c12",
+      "title": "ASUS F7Se Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:23:45Z",
+      "updated": "2026-12-23T07:23:45Z",
+      "release_id": 494177754,
+      "tag": "m-asus-f7se-rev2-0-schematic-diagram-e34c12",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F7Se_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS F7Se Rev2.0 Schematic Diagram.pdf",
+        "size": 3787528,
+        "sha256": "98e1f4e0357fd284820ef3b0ceec695f6810e52e27c7822b01c58f0807d7b979",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f7se-rev2-0-schematic-diagram-e34c12/ASUS_F7Se_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926482118
+      }
+    },
     {
       "id": "asus-f7kr-rev1-0-schematic-diagram-a43057",
       "title": "ASUS F7KR Rev1.0 Schematic Diagram",
