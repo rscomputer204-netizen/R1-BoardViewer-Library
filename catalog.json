@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:26Z",
+  "updated": "2026-12-23T10:55:37Z",
   "models": [
+    {
+      "id": "dell-inspiron-1525-wistron-07211-schemat-53fb73",
+      "title": "Dell Inspiron 1525 Wistron 07211 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:55:33Z",
+      "updated": "2026-12-23T10:55:33Z",
+      "release_id": 494433489,
+      "tag": "m-dell-inspiron-1525-wistron-07211-schemat-53fb73",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1525_Wistron_07211_Schematics.pdf",
+        "original_name": "Dell Inspiron 1525 Wistron 07211 Schematics.pdf",
+        "size": 878080,
+        "sha256": "f007e4746b9103131d8ffa6fc4e29c5225019473fda3d635734e6d2853c981d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1525-wistron-07211-schemat-53fb73/Dell_Inspiron_1525_Wistron_07211_Schematics.pdf",
+        "asset_id": 927465319
+      }
+    },
     {
       "id": "dell-inspiron-1520-quanta-m08-discrete-s-2f7de3",
       "title": "Dell Inspiron 1520 Quanta M08 Discrete Schematics",
