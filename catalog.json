@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:50:29Z",
+  "updated": "2026-12-23T14:50:40Z",
   "models": [
+    {
+      "id": "hp-compaq-nx9010-pavilion-ze5300-ze5400-691511",
+      "title": "HP Compaq nx9010 Pavilion Ze5300 Ze5400 Presario 2500 Quanta KT9D Schematics",
+      "description": "",
+      "added": "2026-12-23T14:50:36Z",
+      "updated": "2026-12-23T14:50:36Z",
+      "release_id": 494747374,
+      "tag": "m-hp-compaq-nx9010-pavilion-ze5300-ze5400-691511",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx9010_Pavilion_Ze5300_Ze5400_Presario_2500_Quanta_KT9D_Schematics.pdf",
+        "original_name": "HP Compaq nx9010 Pavilion Ze5300 Ze5400 Presario 2500 Quanta KT9D Schematics.pdf",
+        "size": 859274,
+        "sha256": "5a3e5cd7be8fd4d09fc562444a1e6f8daef283a806711e9ba2a71c4aa47ac9c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx9010-pavilion-ze5300-ze5400-691511/HP_Compaq_nx9010_Pavilion_Ze5300_Ze5400_Presario_2500_Quanta_KT9D_Schematics.pdf",
+        "asset_id": 928611072
+      }
+    },
     {
       "id": "hp-compaq-nx9000-nx9030-nx9040-presario-faf656",
       "title": "HP Compaq nx9000 nx9030 nx9040 Presario 2200 Pavilion ez4900 Quanta KT2 Rev C Schematics",
