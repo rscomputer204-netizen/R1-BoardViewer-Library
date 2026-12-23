@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:19:34Z",
+  "updated": "2026-12-23T16:19:46Z",
   "models": [
+    {
+      "id": "quanta-y73-rev-2a-hp-napa-amd-kaveri-c93c86",
+      "title": "QUANTA Y73 REV 2A (HP NAPA AMD KAVERI)",
+      "description": "",
+      "added": "2026-12-23T16:19:42Z",
+      "updated": "2026-12-23T16:19:42Z",
+      "release_id": 494873572,
+      "tag": "m-quanta-y73-rev-2a-hp-napa-amd-kaveri-c93c86",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y73_REV_2A_HP_NAPA_AMD_KAVERI.pdf",
+        "original_name": "QUANTA Y73 REV 2A (HP NAPA AMD KAVERI).pdf",
+        "size": 799102,
+        "sha256": "15588392abe19c8186e57fc444edc4af30f0f2d3a430b415360fa7beb12b8559",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y73-rev-2a-hp-napa-amd-kaveri-c93c86/QUANTA_Y73_REV_2A_HP_NAPA_AMD_KAVERI.pdf",
+        "asset_id": 929069316
+      }
+    },
     {
       "id": "quanta-y19c-y33-day33amb6c0-rev-2a-it898-06b473",
       "title": "QUANTA Y19C Y33 DAY33AMB6C0 REV 2A IT8987E (HP 15)",
