@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:10:39Z",
+  "updated": "2026-12-23T08:10:48Z",
   "models": [
+    {
+      "id": "asus-z96s-unlocked-20e70b",
+      "title": "asus-z96s-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:10:44Z",
+      "updated": "2026-12-23T08:10:44Z",
+      "release_id": 494226186,
+      "tag": "m-asus-z96s-unlocked-20e70b",
+      "board": null,
+      "pdf": {
+        "name": "asus-z96s-unlocked.pdf",
+        "original_name": "asus-z96s-unlocked.pdf",
+        "size": 2055463,
+        "sha256": "17dc142ae3778bac36cce8a813aaec579fb601bdd28c1e29961f812dcd43002c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z96s-unlocked-20e70b/asus-z96s-unlocked.pdf",
+        "asset_id": 926685478
+      }
+    },
     {
       "id": "asus-z96j-unlocked-6d5e6f",
       "title": "asus-z96j-unlocked",
