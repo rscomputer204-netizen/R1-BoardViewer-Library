@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:32:07Z",
+  "updated": "2026-12-23T08:32:16Z",
   "models": [
+    {
+      "id": "compal-la-b291p-r1-0-schematics-59cc7c",
+      "title": "COMPAL LA B291P R1 0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:32:12Z",
+      "updated": "2026-12-23T08:32:12Z",
+      "release_id": 494251353,
+      "tag": "m-compal-la-b291p-r1-0-schematics-59cc7c",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA_B291P_R1_0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA B291P R1 0 SCHEMATICS.pdf",
+        "size": 1317888,
+        "sha256": "3ded91868566c67c01daeab406f2801f70d0985712c6fe61d936402733d97940",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b291p-r1-0-schematics-59cc7c/COMPAL_LA_B291P_R1_0_SCHEMATICS.pdf",
+        "asset_id": 926783764
+      }
+    },
     {
       "id": "compal-ga-316-schematics-rbd-ce9383",
       "title": "COMPAL GA-316 SCHEMATICS RBD",
