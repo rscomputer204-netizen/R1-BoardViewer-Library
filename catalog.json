@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:44Z",
+  "updated": "2026-12-23T08:07:52Z",
   "models": [
+    {
+      "id": "asus-1101hag-unlocked-adf1ab",
+      "title": "asus-1101hag-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:07:48Z",
+      "updated": "2026-12-23T08:07:48Z",
+      "release_id": 494223127,
+      "tag": "m-asus-1101hag-unlocked-adf1ab",
+      "board": null,
+      "pdf": {
+        "name": "asus-1101hag-unlocked.pdf",
+        "original_name": "asus-1101hag-unlocked.pdf",
+        "size": 705327,
+        "sha256": "2afbde01c21f7c548a98bb05ed4fa6db1ead71092f74db9a8af8ff6d23ed8e07",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1101hag-unlocked-adf1ab/asus-1101hag-unlocked.pdf",
+        "asset_id": 926672884
+      }
+    },
     {
       "id": "asus-1015p-unlocked-57c708",
       "title": "asus-1015p-unlocked",
