@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:35:47Z",
+  "updated": "2026-12-23T07:35:56Z",
   "models": [
+    {
+      "id": "asus-m9f-m9j-rev1-1-schematic-diagram-625c8f",
+      "title": "ASUS M9F M9J Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:35:52Z",
+      "updated": "2026-12-23T07:35:52Z",
+      "release_id": 494190321,
+      "tag": "m-asus-m9f-m9j-rev1-1-schematic-diagram-625c8f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M9F_M9J_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS M9F M9J Rev1.1 Schematic Diagram.pdf",
+        "size": 1158477,
+        "sha256": "021e30e3944843ddb87fa723ac0485d25b65927fc249933b7282285407c57e04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m9f-m9j-rev1-1-schematic-diagram-625c8f/ASUS_M9F_M9J_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926538145
+      }
+    },
     {
       "id": "asus-m7v-rev1-1schematic-diagram-e5c9bc",
       "title": "ASUS M7V Rev1.1Schematic Diagram",
