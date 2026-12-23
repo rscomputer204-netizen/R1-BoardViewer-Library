@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:04:43Z",
+  "updated": "2026-12-23T15:04:55Z",
   "models": [
+    {
+      "id": "hp-envy-17-k-series-quanta-y33-day33amb6-0dd006",
+      "title": "HP ENVY 17-K Series Quanta Y33 DAY33AMB6E0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:04:51Z",
+      "updated": "2026-12-23T15:04:51Z",
+      "release_id": 494768157,
+      "tag": "m-hp-envy-17-k-series-quanta-y33-day33amb6-0dd006",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_17-K_Series_Quanta_Y33_DAY33AMB6E0_Schematics.pdf",
+        "original_name": "HP ENVY 17-K Series Quanta Y33 DAY33AMB6E0 Schematics.pdf",
+        "size": 1241044,
+        "sha256": "67736ec5c2ee78147ec4cd7a2dfdeeed3451e3cc84ef229065f735aa307308e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-17-k-series-quanta-y33-day33amb6-0dd006/HP_ENVY_17-K_Series_Quanta_Y33_DAY33AMB6E0_Schematics.pdf",
+        "asset_id": 928684216
+      }
+    },
     {
       "id": "hp-envy-17-quanta-sp9-huron-river-rev-1a-6fa7c9",
       "title": "HP ENVY 17 Quanta sp9 huron river Rev 1A Schematics",
