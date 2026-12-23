@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:33:39Z",
+  "updated": "2026-12-23T18:34:05Z",
   "models": [
+    {
+      "id": "acer-v7-581-compal-la-a001p-r1-0-6f4e46",
+      "title": "Acer V7-581 Compal LA-A001P R1.0",
+      "description": "",
+      "added": "2026-12-23T18:34:00Z",
+      "updated": "2026-12-23T18:34:00Z",
+      "release_id": 495049035,
+      "tag": "m-acer-v7-581-compal-la-a001p-r1-0-6f4e46",
+      "board": {
+        "name": "Acer_V7-581_Compal_LA-A001P_R1.0.bdv",
+        "original_name": "Acer V7-581 Compal LA-A001P R1.0.bdv",
+        "size": 1061609,
+        "sha256": "e61fea4caefdfc8c6904b23440b5b61c40de899b94db2cc387b7481581f6de4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-v7-581-compal-la-a001p-r1-0-6f4e46/Acer_V7-581_Compal_LA-A001P_R1.0.bdv",
+        "asset_id": 929738280
+      },
+      "pdf": null
+    },
     {
       "id": "acer-swift-go-14-sfg14-71-compal-ih4st-l-59506e",
       "title": "Acer Swift Go 14 SFG14-71 Compal IH4ST LA-M721P Rev 1.0 BoardView",
