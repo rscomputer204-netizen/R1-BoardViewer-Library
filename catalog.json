@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:05:10Z",
+  "updated": "2026-12-23T12:05:22Z",
   "models": [
+    {
+      "id": "tahoe-sff-14087-1-df9dh-14087-1-pdf-b79b36",
+      "title": "TAHOE SFF (14087-1 DF9DH) 14087-1 PDF",
+      "description": "",
+      "added": "2026-12-23T12:05:17Z",
+      "updated": "2026-12-23T12:05:17Z",
+      "release_id": 494519936,
+      "tag": "m-tahoe-sff-14087-1-df9dh-14087-1-pdf-b79b36",
+      "board": null,
+      "pdf": {
+        "name": "TAHOE_SFF_14087-1_DF9DH_14087-1_PDF.pdf",
+        "original_name": "TAHOE SFF (14087-1 DF9DH) 14087-1 PDF .pdf",
+        "size": 1680689,
+        "sha256": "c8204acbb8c48576cc00b66f6a9286be75f3fcaa739a07d85c4f07f01ea973c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-tahoe-sff-14087-1-df9dh-14087-1-pdf-b79b36/TAHOE_SFF_14087-1_DF9DH_14087-1_PDF.pdf",
+        "asset_id": 927799222
+      }
+    },
     {
       "id": "schematic-dell-vostro-5480-dajw8gmb8c1-r-060967",
       "title": "SCHEMATIC Dell Vostro 5480 DAJW8GMB8C1 REVC1",
