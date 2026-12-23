@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:30:39Z",
+  "updated": "2026-12-23T14:30:50Z",
   "models": [
+    {
+      "id": "hp-15-quanta-y19c-y11a-vine-y33-pv-day11-20ea1b",
+      "title": "HP 15 Quanta Y19C Y11A VINE Y33 PV DAY11AMB6E0 IT8987E Schematics",
+      "description": "",
+      "added": "2026-12-23T14:30:46Z",
+      "updated": "2026-12-23T14:30:46Z",
+      "release_id": 494718220,
+      "tag": "m-hp-15-quanta-y19c-y11a-vine-y33-pv-day11-20ea1b",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_Quanta_Y19C_Y11A_VINE_Y33_PV_DAY11AMB6E0_IT8987E_Schematics.pdf",
+        "original_name": "HP 15 Quanta Y19C Y11A VINE Y33 PV DAY11AMB6E0 IT8987E Schematics.pdf",
+        "size": 1241044,
+        "sha256": "67736ec5c2ee78147ec4cd7a2dfdeeed3451e3cc84ef229065f735aa307308e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-quanta-y19c-y11a-vine-y33-pv-day11-20ea1b/HP_15_Quanta_Y19C_Y11A_VINE_Y33_PV_DAY11AMB6E0_IT8987E_Schematics.pdf",
+        "asset_id": 928513365
+      }
+    },
     {
       "id": "hp-15-n-series-quanta-u87-u88-da0u87mb6c-aab595",
       "title": "HP 15 N series Quanta U87_U88 DA0U87MB6C2 UMA Rev 1A Schematics",
