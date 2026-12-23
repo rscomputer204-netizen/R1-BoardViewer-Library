@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:09:39Z",
+  "updated": "2026-12-23T08:09:47Z",
   "models": [
+    {
+      "id": "asus-t11s-unlocked-40cf91",
+      "title": "asus-t11s-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:09:43Z",
+      "updated": "2026-12-23T08:09:43Z",
+      "release_id": 494225081,
+      "tag": "m-asus-t11s-unlocked-40cf91",
+      "board": null,
+      "pdf": {
+        "name": "asus-t11s-unlocked.pdf",
+        "original_name": "asus-t11s-unlocked.pdf",
+        "size": 2405099,
+        "sha256": "c2918d8d710381ee28b250bea2c1b441f0c802aeef55fb93ba3f55809212369e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t11s-unlocked-40cf91/asus-t11s-unlocked.pdf",
+        "asset_id": 926680979
+      }
+    },
     {
       "id": "asus-s101-r1-1g-unlocked-cb1e67",
       "title": "asus-s101-r1-1g-unlocked",
