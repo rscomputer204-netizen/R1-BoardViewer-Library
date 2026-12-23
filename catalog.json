@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:58Z",
+  "updated": "2026-12-23T12:31:35Z",
   "models": [
+    {
+      "id": "fujitsu-esprimo-mobile-u9200-inventec-s1-287987",
+      "title": "Fujitsu Esprimo Mobile U9200 Inventec S11D Santa Rosa Rev0.3 schematic",
+      "description": "",
+      "added": "2026-12-23T12:31:30Z",
+      "updated": "2026-12-23T12:31:30Z",
+      "release_id": 494553446,
+      "tag": "m-fujitsu-esprimo-mobile-u9200-inventec-s1-287987",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Esprimo_Mobile_U9200_Inventec_S11D_Santa_Rosa_Rev0.3_schematic.pdf",
+        "original_name": "Fujitsu Esprimo Mobile U9200 Inventec S11D Santa Rosa Rev0.3 schematic.pdf",
+        "size": 815741,
+        "sha256": "843c506f675cac34e5bf1042d091ff184c889b056fba2a4d273c65b4a6e633e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-esprimo-mobile-u9200-inventec-s1-287987/Fujitsu_Esprimo_Mobile_U9200_Inventec_S11D_Santa_Rosa_Rev0.3_schematic.pdf",
+        "asset_id": 927921914
+      }
+    },
     {
       "id": "h55m01-h55mxv-pdf-4fc2f4",
       "title": "H55M01 H55MXV PDF",
