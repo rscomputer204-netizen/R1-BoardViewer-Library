@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:30:42Z",
+  "updated": "2026-12-23T13:30:54Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ie800-rev-1-1-604918",
+      "title": "GIGABYTE GA-8IE800 - REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:30:50Z",
+      "updated": "2026-12-23T13:30:50Z",
+      "release_id": 494634228,
+      "tag": "m-gigabyte-ga-8ie800-rev-1-1-604918",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IE800_-_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-8IE800 - REV 1.1.pdf",
+        "size": 765871,
+        "sha256": "4120076914300a999723030aa43400f9a4bb10200894790b9ce2e51bc15a4e95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ie800-rev-1-1-604918/GIGABYTE_GA-8IE800_-_REV_1.1.pdf",
+        "asset_id": 928207991
+      }
+    },
     {
       "id": "gigabyte-ga-8ie533-rev-2-0-d4cb68",
       "title": "GIGABYTE GA-8IE533 - REV 2.0",
