@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:09:58Z",
+  "updated": "2026-12-23T13:10:07Z",
   "models": [
+    {
+      "id": "ga-h61m-usb3h-r101-pdf-9924d0",
+      "title": "GA-H61M-USB3H_R101 PDF",
+      "description": "",
+      "added": "2026-12-23T13:10:04Z",
+      "updated": "2026-12-23T13:10:04Z",
+      "release_id": 494604961,
+      "tag": "m-ga-h61m-usb3h-r101-pdf-9924d0",
+      "board": null,
+      "pdf": {
+        "name": "GA-H61M-USB3H_R101_PDF.pdf",
+        "original_name": "GA-H61M-USB3H_R101 PDF .pdf",
+        "size": 819916,
+        "sha256": "6fe952c4757fecbfcd53dd19b4c17d9825a94a1cf890e3c2e1bc490872824a35",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ga-h61m-usb3h-r101-pdf-9924d0/GA-H61M-USB3H_R101_PDF.pdf",
+        "asset_id": 928107462
+      }
+    },
     {
       "id": "ga-h55m-s2v-r141-pdf-3551b0",
       "title": "GA-H55M-S2V_R141 PDF",
