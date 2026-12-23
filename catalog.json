@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:46:18Z",
+  "updated": "2026-12-23T13:46:29Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b75m-s-r10-pdf-e3af1a",
+      "title": "GIGABYTE GA-B75M-S_R10 PDF",
+      "description": "",
+      "added": "2026-12-23T13:46:25Z",
+      "updated": "2026-12-23T13:46:25Z",
+      "release_id": 494655941,
+      "tag": "m-gigabyte-ga-b75m-s-r10-pdf-e3af1a",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B75M-S_R10_PDF.pdf",
+        "original_name": "GIGABYTE GA-B75M-S_R10 PDF.pdf",
+        "size": 494205,
+        "sha256": "d70e99fdb3758dc0a74255f2dbde1eb38cca309514bd6f9b2ea69eb085ee72f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b75m-s-r10-pdf-e3af1a/GIGABYTE_GA-B75M-S_R10_PDF.pdf",
+        "asset_id": 928287074
+      }
+    },
     {
       "id": "gigabyte-ga-b75m-hd3-rev-1-0-pdf-boardvi-f4d23e",
       "title": "GIGABYTE GA-B75M-HD3 REV 1.0 (PDF BOARDVIEW)",
