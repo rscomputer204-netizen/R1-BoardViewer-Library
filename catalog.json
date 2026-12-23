@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:03Z",
+  "updated": "2026-12-23T08:18:13Z",
   "models": [
+    {
+      "id": "n50an51a-unlocked-1c4956",
+      "title": "n50an51a-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:18:09Z",
+      "updated": "2026-12-23T08:18:09Z",
+      "release_id": 494234429,
+      "tag": "m-n50an51a-unlocked-1c4956",
+      "board": null,
+      "pdf": {
+        "name": "n50an51a-unlocked.pdf",
+        "original_name": "n50an51a-unlocked.pdf",
+        "size": 1012419,
+        "sha256": "0f3c4235d6c9e1e84e7a28f853cb609fc21dc47204fd7c132881b4969d459123",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-n50an51a-unlocked-1c4956/n50an51a-unlocked.pdf",
+        "asset_id": 926718376
+      }
+    },
     {
       "id": "m60j-a19bb0",
       "title": "M60J",
