@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:47:40Z",
+  "updated": "2026-12-23T16:47:51Z",
   "models": [
+    {
+      "id": "3-2d231e",
+      "title": "3",
+      "description": "",
+      "added": "2026-12-23T16:47:46Z",
+      "updated": "2026-12-23T16:47:46Z",
+      "release_id": 494911232,
+      "tag": "m-3-2d231e",
+      "board": null,
+      "pdf": {
+        "name": "3.pdf",
+        "original_name": "3.pdf",
+        "size": 808825,
+        "sha256": "8252133c8d4e7a12db1d00050e7f255063059b100fa84c16838bf0524fae0909",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-3-2d231e/3.pdf",
+        "asset_id": 929210370
+      }
+    },
     {
       "id": "03-exploded-view-part-list-8f21e7",
       "title": "03_Exploded View & Part List",
