@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:56:13Z",
+  "updated": "2026-12-23T16:56:25Z",
   "models": [
+    {
+      "id": "309-p2-afaf7a",
+      "title": "309主板元件位号图（P2）",
+      "description": "",
+      "added": "2026-12-23T16:56:21Z",
+      "updated": "2026-12-23T16:56:21Z",
+      "release_id": 494922477,
+      "tag": "m-309-p2-afaf7a",
+      "board": null,
+      "pdf": {
+        "name": "309_P2.pdf",
+        "original_name": "309主板元件位号图（P2）.pdf",
+        "size": 116355,
+        "sha256": "cf2359abe654f72c071449aa212650280e3854e486c1482c4d307c8fa041c767",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-p2-afaf7a/309_P2.pdf",
+        "asset_id": 929255350
+      }
+    },
     {
       "id": "71r-h14bt4-t830-h14bt01-4l-pdf-01b795",
       "title": "71R-H14BT4-T830-H14BT01-4l PDF",
