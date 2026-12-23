@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:46:07Z",
+  "updated": "2026-12-23T11:46:18Z",
   "models": [
+    {
+      "id": "dell-vostro-v3700-wistron-winery-dw70-09-a15a94",
+      "title": "Dell Vostro V3700 Wistron Winery DW70 09290 Rev SA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:46:13Z",
+      "updated": "2026-12-23T11:46:13Z",
+      "release_id": 494496184,
+      "tag": "m-dell-vostro-v3700-wistron-winery-dw70-09-a15a94",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_V3700_Wistron_Winery_DW70_09290_Rev_SA_Schematics.pdf",
+        "original_name": "Dell Vostro V3700 Wistron Winery DW70 09290 Rev SA Schematics.pdf",
+        "size": 1626762,
+        "sha256": "842c3ee187c9b98afc5a45dabd3b20ec05a576002623ff9033e67b055b1e8dde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-v3700-wistron-winery-dw70-09-a15a94/Dell_Vostro_V3700_Wistron_Winery_DW70_09290_Rev_SA_Schematics.pdf",
+        "asset_id": 927707641
+      }
+    },
     {
       "id": "dell-vostro-v13-v13tl-6050a2296601-mb-a0-ad9fcf",
       "title": "Dell Vostro V13 V13TL 6050A2296601-MB-A02 Schematic",
