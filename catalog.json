@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:05:40Z",
+  "updated": "2026-12-23T15:05:52Z",
   "models": [
+    {
+      "id": "hp-envy-touchsmart-15-15sbgv2d-6050a2548-41c333",
+      "title": "HP Envy TouchSmart 15 15SBGV2D 6050A2548101 MB-A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:05:48Z",
+      "updated": "2026-12-23T15:05:48Z",
+      "release_id": 494769521,
+      "tag": "m-hp-envy-touchsmart-15-15sbgv2d-6050a2548-41c333",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_TouchSmart_15_15SBGV2D_6050A2548101_MB-A02_Schematics.pdf",
+        "original_name": "HP Envy TouchSmart 15 15SBGV2D 6050A2548101 MB-A02 Schematics.pdf",
+        "size": 1702033,
+        "sha256": "c06152d746bddc8f5c22d7caa1616cb38e704f0201f1a20d724441f44a9e0db1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-touchsmart-15-15sbgv2d-6050a2548-41c333/HP_Envy_TouchSmart_15_15SBGV2D_6050A2548101_MB-A02_Schematics.pdf",
+        "asset_id": 928689311
+      }
+    },
     {
       "id": "hp-envy-note-8-hp-envy-note-8-tablet-use-248695",
       "title": "HP Envy Note 8 - HP Envy Note 8 Tablet User Guide",
