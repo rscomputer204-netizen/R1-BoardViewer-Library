@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:25Z",
+  "updated": "2026-12-23T07:14:33Z",
   "models": [
+    {
+      "id": "asus-a8e-troubleshooting-guide-ebefb8",
+      "title": "Asus A8E Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:14:28Z",
+      "updated": "2026-12-23T07:14:28Z",
+      "release_id": 494168277,
+      "tag": "m-asus-a8e-troubleshooting-guide-ebefb8",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8E_Troubleshooting_Guide.pdf",
+        "original_name": "Asus A8E Troubleshooting Guide.pdf",
+        "size": 605326,
+        "sha256": "6ea337e02113e642a3a9c8b147a57c42e848587d141186aeb4c6b630fb7bff2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8e-troubleshooting-guide-ebefb8/Asus_A8E_Troubleshooting_Guide.pdf",
+        "asset_id": 926442414
+      }
+    },
     {
       "id": "asus-a7v8x-0eb592",
       "title": "ASUS A7V8X",
