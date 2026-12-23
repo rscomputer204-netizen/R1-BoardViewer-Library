@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:00Z",
+  "updated": "2026-12-23T12:13:12Z",
   "models": [
+    {
+      "id": "dell-precision-7730-dap20-la-f601p-rev1-eb9895",
+      "title": "DELL PRECISION 7730 - DAP20 LA-F601P REV1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T12:13:07Z",
+      "updated": "2026-12-23T12:13:07Z",
+      "release_id": 494529666,
+      "tag": "m-dell-precision-7730-dap20-la-f601p-rev1-eb9895",
+      "board": {
+        "name": "DELL_PRECISION_7730_-_DAP20_LA-F601P_REV1.0_BoardView.cad",
+        "original_name": "DELL PRECISION 7730 - DAP20 LA-F601P REV1.0 BoardView.cad",
+        "size": 3409730,
+        "sha256": "641a86aa417fb649a4cd469ae1d228d456c576fd9d572e467b598a40c38eef38",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-7730-dap20-la-f601p-rev1-eb9895/DELL_PRECISION_7730_-_DAP20_LA-F601P_REV1.0_BoardView.cad",
+        "asset_id": 927836888
+      },
+      "pdf": null
+    },
     {
       "id": "dell-n5010-wistron-berry-intel-discrete-b36dad",
       "title": "Dell N5010 WISTRON Berry INTEL Discrete UMA REV A00 (09909-1 48.4HH01.0SA) Schematics",
