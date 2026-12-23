@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:18Z",
+  "updated": "2026-12-23T08:21:28Z",
   "models": [
+    {
+      "id": "t13fv-1f7594",
+      "title": "T13Fv",
+      "description": "",
+      "added": "2026-12-23T08:21:25Z",
+      "updated": "2026-12-23T08:21:25Z",
+      "release_id": 494238160,
+      "tag": "m-t13fv-1f7594",
+      "board": null,
+      "pdf": {
+        "name": "T13Fv.pdf",
+        "original_name": "T13Fv.pdf",
+        "size": 1072909,
+        "sha256": "988f1fa2d6a397303b8b0cf877d9dbbd3d7026bee02fdee808eb81ba49eebb48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t13fv-1f7594/T13Fv.pdf",
+        "asset_id": 926734236
+      }
+    },
     {
       "id": "t13f-unlocked-67fa6b",
       "title": "t13f-unlocked",
