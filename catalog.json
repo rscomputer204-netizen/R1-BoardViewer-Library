@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:20:18Z",
+  "updated": "2026-12-23T11:20:26Z",
   "models": [
+    {
+      "id": "dell-latitude-e5430-korbel-14-uma-compal-394df2",
+      "title": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7901P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:20:22Z",
+      "updated": "2026-12-23T11:20:22Z",
+      "release_id": 494464954,
+      "tag": "m-dell-latitude-e5430-korbel-14-uma-compal-394df2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5430_Korbel_14_UMA_Compal_LA-7901P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7901P Rev 1.0 Schematics.pdf",
+        "size": 1232729,
+        "sha256": "3ca34524670859a3a19924ebbb495ccb4831ca6eb448f66ea9bb1462bc0f570c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5430-korbel-14-uma-compal-394df2/Dell_Latitude_E5430_Korbel_14_UMA_Compal_LA-7901P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927586896
+      }
+    },
     {
       "id": "dell-latitude-e5420-inventec-krug-14-15-6f48ec",
       "title": "Dell Latitude E5420 INVENTEC KRUG 14,15 UMA WS BUILD 6050A2296601 Rev X01 Schematics",
