@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:30:09Z",
+  "updated": "2026-12-23T11:30:20Z",
   "models": [
+    {
+      "id": "dell-n4030-dj1-uma-10212-48-4ek19-0sb-sc-5ed4eb",
+      "title": "Dell N4030 DJ1 UMA 10212 48.4EK19.0SB Schematics",
+      "description": "",
+      "added": "2026-12-23T11:30:15Z",
+      "updated": "2026-12-23T11:30:15Z",
+      "release_id": 494476823,
+      "tag": "m-dell-n4030-dj1-uma-10212-48-4ek19-0sb-sc-5ed4eb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N4030_DJ1_UMA_10212_48.4EK19.0SB_Schematics.pdf",
+        "original_name": "Dell N4030 DJ1 UMA 10212 48.4EK19.0SB Schematics.pdf",
+        "size": 1013260,
+        "sha256": "b5370c4743e99cc715a8620acbb06a6915cd2ebec7da4180d38fb08e4388dbb9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n4030-dj1-uma-10212-48-4ek19-0sb-sc-5ed4eb/Dell_N4030_DJ1_UMA_10212_48.4EK19.0SB_Schematics.pdf",
+        "asset_id": 927631143
+      }
+    },
     {
       "id": "dell-mini-1011-compal-la-5051-rev-0-3-sc-1971ad",
       "title": "Dell Mini 1011 Compal LA-5051 Rev 0.3 Schematics",
