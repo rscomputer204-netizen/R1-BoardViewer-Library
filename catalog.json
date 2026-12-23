@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:39:49Z",
+  "updated": "2026-12-23T10:40:01Z",
   "models": [
+    {
+      "id": "dell-5400-edc41-la-g891p-3dc4d2",
+      "title": "Dell 5400 EDC41 LA-G891P",
+      "description": "",
+      "added": "2026-12-23T10:39:55Z",
+      "updated": "2026-12-23T10:39:55Z",
+      "release_id": 494413967,
+      "tag": "m-dell-5400-edc41-la-g891p-3dc4d2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_5400_EDC41_LA-G891P.pdf",
+        "original_name": "Dell 5400 EDC41 LA-G891P.pdf",
+        "size": 2791988,
+        "sha256": "29f606c50ee8c9bf0c3c3eadef258246695470ccce7ab7e482f370ea2f0d2cea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-5400-edc41-la-g891p-3dc4d2/Dell_5400_EDC41_LA-G891P.pdf",
+        "asset_id": 927388223
+      }
+    },
     {
       "id": "dell-3590-la-g716p-9f5d15",
       "title": "Dell 3590 la-g716p",
