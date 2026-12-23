@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:57:00Z",
+  "updated": "2026-12-23T15:57:13Z",
   "models": [
+    {
+      "id": "quanta-bd5-rev-1a-e9c62b",
+      "title": "QUANTA BD5 REV 1A",
+      "description": "",
+      "added": "2026-12-23T15:57:09Z",
+      "updated": "2026-12-23T15:57:09Z",
+      "release_id": 494842603,
+      "tag": "m-quanta-bd5-rev-1a-e9c62b",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_BD5_REV_1A.pdf",
+        "original_name": "QUANTA BD5 REV 1A.pdf",
+        "size": 1648784,
+        "sha256": "d8a7974497b4a1b7fe573088870be8b8bea0fdbfd00bf8579f2ecd47b22984ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-bd5-rev-1a-e9c62b/QUANTA_BD5_REV_1A.pdf",
+        "asset_id": 928952195
+      }
+    },
     {
       "id": "quanta-ax3-winbledon-ax3-5-da0ax3mb6c2-d-3a769d",
       "title": "QUANTA AX3 WINBLEDON AX3.5 - DA0AX3MB6C2 DDR3 - REV 1A",
