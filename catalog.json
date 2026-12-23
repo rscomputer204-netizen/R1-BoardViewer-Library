@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:03:01Z",
+  "updated": "2026-12-23T16:03:19Z",
   "models": [
+    {
+      "id": "quanta-g3ed-dag3edmb8d0-53ae67",
+      "title": "Quanta G3ED DAG3EDMB8D0",
+      "description": "",
+      "added": "2026-12-23T16:03:10Z",
+      "updated": "2026-12-23T16:03:10Z",
+      "release_id": 494850997,
+      "tag": "m-quanta-g3ed-dag3edmb8d0-53ae67",
+      "board": {
+        "name": "Quanta_G3ED_DAG3EDMB8D0.cad",
+        "original_name": "Quanta G3ED DAG3EDMB8D0.cad",
+        "size": 6374159,
+        "sha256": "6de3a4252f48a8f9de9b400d00cf47f2c4f6e3d3c7c2e756432247c5c6fcecbe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3ed-dag3edmb8d0-53ae67/Quanta_G3ED_DAG3EDMB8D0.cad",
+        "asset_id": 928984277
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g3ed-dag3edmb8d0-pdf-4967d7",
       "title": "Quanta G3ED DAG3EDMB8D0 PDF",
