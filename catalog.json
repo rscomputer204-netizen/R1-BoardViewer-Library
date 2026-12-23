@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:40:51Z",
+  "updated": "2026-12-23T14:41:02Z",
   "models": [
+    {
+      "id": "hp-compaq-2230s-inventec-hangzhou1-0-mv-1465e0",
+      "title": "HP Compaq 2230s Inventec HANGZHOU1.0 MV Rev A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:40:58Z",
+      "updated": "2026-12-23T14:40:58Z",
+      "release_id": 494733394,
+      "tag": "m-hp-compaq-2230s-inventec-hangzhou1-0-mv-1465e0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_2230s_Inventec_HANGZHOU1.0_MV_Rev_A02_Schematics.pdf",
+        "original_name": "HP Compaq 2230s Inventec HANGZHOU1.0 MV Rev A02 Schematics.pdf",
+        "size": 751325,
+        "sha256": "2516785368605bf9d33665b47f47c838aa03626f9873d57576da0df0f77ff69a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2230s-inventec-hangzhou1-0-mv-1465e0/HP_Compaq_2230s_Inventec_HANGZHOU1.0_MV_Rev_A02_Schematics.pdf",
+        "asset_id": 928565259
+      }
+    },
     {
       "id": "hp-compaq-2210b-inventec-suzhou-1-0-rev-ddc495",
       "title": "HP COMPAQ 2210B INVENTEC SUZHOU 1.0 Rev X01 Schematics",
