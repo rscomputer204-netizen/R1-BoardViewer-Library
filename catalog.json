@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:09:10Z",
+  "updated": "2026-12-23T16:09:25Z",
   "models": [
+    {
+      "id": "quanta-lx89-rev-1a-1631f0",
+      "title": "QUANTA LX89 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:09:18Z",
+      "updated": "2026-12-23T16:09:18Z",
+      "release_id": 494859263,
+      "tag": "m-quanta-lx89-rev-1a-1631f0",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_LX89_REV_1A.pdf",
+        "original_name": "QUANTA LX89 REV 1A.pdf",
+        "size": 3041304,
+        "sha256": "068ee03ea39355b38593281840f148d2e70e28e5c0ce7e285f1a9df3b78beb41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-lx89-rev-1a-1631f0/QUANTA_LX89_REV_1A.pdf",
+        "asset_id": 929015208
+      }
+    },
     {
       "id": "quanta-li2k-amd-kabini-uma-20130329-c33d7c",
       "title": "Quanta li2k amd kabini uma 20130329",
