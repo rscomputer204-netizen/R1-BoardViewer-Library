@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:58:29Z",
+  "updated": "2026-12-23T10:58:42Z",
   "models": [
+    {
+      "id": "dell-inspiron-3493-3593-compal-fdi55-la-eef4e6",
+      "title": "Dell Inspiron 3493 3593 Compal FDI55 LA-J081P FDI45 LA-J091P 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T10:58:35Z",
+      "updated": "2026-12-23T10:58:35Z",
+      "release_id": 494437310,
+      "tag": "m-dell-inspiron-3493-3593-compal-fdi55-la-eef4e6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3493_3593_Compal_FDI55_LA-J081P_FDI45_LA-J091P_1.0_PDF.pdf",
+        "original_name": "Dell Inspiron 3493 3593 Compal FDI55 LA-J081P FDI45 LA-J091P 1.0 PDF .pdf",
+        "size": 5324589,
+        "sha256": "c0191aa8341cb223b85bb67a0837c096985ec3540d4e3e86273f6a8212e559e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3493-3593-compal-fdi55-la-eef4e6/Dell_Inspiron_3493_3593_Compal_FDI55_LA-J081P_FDI45_LA-J091P_1.0_PDF.pdf",
+        "asset_id": 927480871
+      }
+    },
     {
       "id": "dell-inspiron-3480-3580-3583-3780-compal-a11667",
       "title": "Dell Inspiron 3480 3580 3583 3780 Compal LA-G711P EDI73 r1.0",
