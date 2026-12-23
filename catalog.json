@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:24Z",
+  "updated": "2026-12-23T15:45:36Z",
   "models": [
+    {
+      "id": "hp-compaq-2510p-quanta-ot2-schematic-b4d25a",
+      "title": "hp_compaq_2510P-Quanta-OT2-schematic",
+      "description": "",
+      "added": "2026-12-23T15:45:31Z",
+      "updated": "2026-12-23T15:45:31Z",
+      "release_id": 494826231,
+      "tag": "m-hp-compaq-2510p-quanta-ot2-schematic-b4d25a",
+      "board": null,
+      "pdf": {
+        "name": "hp_compaq_2510P-Quanta-OT2-schematic.pdf",
+        "original_name": "hp_compaq_2510P-Quanta-OT2-schematic.pdf",
+        "size": 1000826,
+        "sha256": "f14a577103115145092bc8cdcd5a71e1315d681bb3f3961690d944f35885b472",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2510p-quanta-ot2-schematic-b4d25a/hp_compaq_2510P-Quanta-OT2-schematic.pdf",
+        "asset_id": 928891696
+      }
+    },
     {
       "id": "hp-440-g4-x81-da0x81mb6e0-x8b-da0x8bmb6f-31b957",
       "title": "HP_440_G4_X81_DA0X81MB6E0_X8B_DA0X8BMB6F0_DA0X8BMB6G0_X8C_DA0X8CMB6E0 BOARDVIEW(BDV)(.BRD)",
