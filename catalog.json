@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:36:14Z",
+  "updated": "2026-12-23T18:36:27Z",
   "models": [
+    {
+      "id": "caltech-6050a2767601-mb-a01-modify01-bv-b707ae",
+      "title": "CALTECH-6050A2767601-MB-A01-MODIFY01 BV",
+      "description": "",
+      "added": "2026-12-23T18:36:23Z",
+      "updated": "2026-12-23T18:36:23Z",
+      "release_id": 495051858,
+      "tag": "m-caltech-6050a2767601-mb-a01-modify01-bv-b707ae",
+      "board": null,
+      "pdf": {
+        "name": "CALTECH-6050A2767601-MB-A01-MODIFY01_BV.pdf",
+        "original_name": "CALTECH-6050A2767601-MB-A01-MODIFY01 BV.pdf",
+        "size": 982423,
+        "sha256": "cf33ee9cef9c49054048066a31385cf7db70026bf274843b1d54b72da8504535",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-caltech-6050a2767601-mb-a01-modify01-bv-b707ae/CALTECH-6050A2767601-MB-A01-MODIFY01_BV.pdf",
+        "asset_id": 929749368
+      }
+    },
     {
       "id": "aspire-es1-42x-a4w1e-lac801p-r1a-board-v-4ab2c0",
       "title": "Aspire ES1-42X A4W1E LAC801P R1A Board View",
