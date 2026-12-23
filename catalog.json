@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:36:30Z",
+  "updated": "2026-12-23T14:36:42Z",
   "models": [
+    {
+      "id": "hp-2000-inventec-6050a2498701-mb-a02-amd-800aba",
+      "title": "HP 2000 Inventec 6050A2498701-MB-A02 AMD Schematics",
+      "description": "",
+      "added": "2026-12-23T14:36:37Z",
+      "updated": "2026-12-23T14:36:37Z",
+      "release_id": 494726868,
+      "tag": "m-hp-2000-inventec-6050a2498701-mb-a02-amd-800aba",
+      "board": null,
+      "pdf": {
+        "name": "HP_2000_Inventec_6050A2498701-MB-A02_AMD_Schematics.pdf",
+        "original_name": "HP 2000 Inventec 6050A2498701-MB-A02 AMD Schematics.pdf",
+        "size": 606637,
+        "sha256": "62dafcf02dfeab007c7bad14d1e6c95a10f58be56275fc2092d7390dad52026a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-2000-inventec-6050a2498701-mb-a02-amd-800aba/HP_2000_Inventec_6050A2498701-MB-A02_AMD_Schematics.pdf",
+        "asset_id": 928544266
+      }
+    },
     {
       "id": "hp-1000-inventec-6050a2493101-mb-a02-uma-a12541",
       "title": "HP 1000 Inventec 6050A2493101-MB-A02 UMA DIS Rev X01 Pavilion G4-2000 Presario CQ35-701tu",
