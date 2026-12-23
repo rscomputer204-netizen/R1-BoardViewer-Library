@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:09Z",
+  "updated": "2026-12-23T07:58:17Z",
   "models": [
+    {
+      "id": "asus-z96s-rev2-0-schematic-diagram-d53340",
+      "title": "ASUS Z96S Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:58:13Z",
+      "updated": "2026-12-23T07:58:13Z",
+      "release_id": 494212816,
+      "tag": "m-asus-z96s-rev2-0-schematic-diagram-d53340",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z96S_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z96S Rev2.0 Schematic Diagram.pdf",
+        "size": 2104408,
+        "sha256": "20ef54d1b73f4254b689cf5811a0a791f3437b5d20789f47c7e788841af14834",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z96s-rev2-0-schematic-diagram-d53340/ASUS_Z96S_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926631198
+      }
+    },
     {
       "id": "asus-z96jm-ae646e",
       "title": "asus Z96Jm",
