@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:15:30Z",
+  "updated": "2026-12-23T10:15:42Z",
   "models": [
+    {
+      "id": "lenovo-ideapad-320-15iap-compal-dg424-dg-b8aa70",
+      "title": "Lenovo IdeaPad 320-15iap Compal DG424_DG524 NM-B301 Rev1.0",
+      "description": "",
+      "added": "2026-12-23T10:15:35Z",
+      "updated": "2026-12-23T10:15:35Z",
+      "release_id": 494381079,
+      "tag": "m-lenovo-ideapad-320-15iap-compal-dg424-dg-b8aa70",
+      "board": null,
+      "pdf": {
+        "name": "Lenovo_IdeaPad_320-15iap_Compal_DG424_DG524_NM-B301_Rev1.0.pdf",
+        "original_name": "Lenovo IdeaPad 320-15iap Compal DG424_DG524 NM-B301 Rev1.0.pdf",
+        "size": 5569007,
+        "sha256": "373987d59fb876858d4a703a536400be247b4561181b48f7d15f7ac507111db7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lenovo-ideapad-320-15iap-compal-dg424-dg-b8aa70/Lenovo_IdeaPad_320-15iap_Compal_DG424_DG524_NM-B301_Rev1.0.pdf",
+        "asset_id": 927268321
+      }
+    },
     {
       "id": "compal-la-7092p-r1-schematics-420487",
       "title": "COMPAL-LA-7092P-R1-SCHEMATICS",
