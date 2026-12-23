@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:09Z",
+  "updated": "2026-12-23T14:48:18Z",
   "models": [
+    {
+      "id": "hp-compaq-nx5000-crystal-1-0-schematic-0f7b46",
+      "title": "HP Compaq nx5000 CRYSTAL 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:48:14Z",
+      "updated": "2026-12-23T14:48:14Z",
+      "release_id": 494743915,
+      "tag": "m-hp-compaq-nx5000-crystal-1-0-schematic-0f7b46",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx5000_CRYSTAL_1.0_Schematic.pdf",
+        "original_name": "HP Compaq nx5000 CRYSTAL 1.0 Schematic.pdf",
+        "size": 968092,
+        "sha256": "0306f61a5f18866b12ac5f2f6445a2a9b5613b3188fb0ef7c369622451fb3fce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx5000-crystal-1-0-schematic-0f7b46/HP_Compaq_nx5000_CRYSTAL_1.0_Schematic.pdf",
+        "asset_id": 928600079
+      }
+    },
     {
       "id": "hp-compaq-nx-6110-nx6120-inventec-davos-174c05",
       "title": "HP Compaq nx 6110 nx6120 Inventec Davos-DF REV A01 Schematic",
