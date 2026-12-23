@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:03:55Z",
+  "updated": "2026-12-23T11:04:04Z",
   "models": [
+    {
+      "id": "dell-inspiron-b120-b130-1300-wistron-key-84980c",
+      "title": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SDSec",
+      "description": "",
+      "added": "2026-12-23T11:03:59Z",
+      "updated": "2026-12-23T11:03:59Z",
+      "release_id": 494444300,
+      "tag": "m-dell-inspiron-b120-b130-1300-wistron-key-84980c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_B120_B130_1300_WISTRON_KEY_WEST_DK1_REV_SDSec.pdf",
+        "original_name": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SDSec.pdf",
+        "size": 792052,
+        "sha256": "d4f36abaaea6e17a012ea850eb88267a89c50ae61325ed96369cb40387dc3244",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-b120-b130-1300-wistron-key-84980c/Dell_Inspiron_B120_B130_1300_WISTRON_KEY_WEST_DK1_REV_SDSec.pdf",
+        "asset_id": 927509029
+      }
+    },
     {
       "id": "dell-inspiron-b120-b130-1300-wistron-key-915a48",
       "title": "Dell Inspiron B120 B130 1300 WISTRON KEY WEST DK1 REV SCSec",
