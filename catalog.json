@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:32:46Z",
+  "updated": "2026-12-23T15:32:59Z",
   "models": [
+    {
+      "id": "hp-probook-650-g1-6050a2647201-mb-a02-ce7eb0",
+      "title": "HP Probook 650_G1 6050A2647201-MB-A02",
+      "description": "",
+      "added": "2026-12-23T15:32:54Z",
+      "updated": "2026-12-23T15:32:54Z",
+      "release_id": 494808480,
+      "tag": "m-hp-probook-650-g1-6050a2647201-mb-a02-ce7eb0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_650_G1_6050A2647201-MB-A02.pdf",
+        "original_name": "HP Probook 650_G1 6050A2647201-MB-A02.pdf",
+        "size": 1721960,
+        "sha256": "164efa8be18d3a50b2f973687bc453b5dcb37c01a36d45398ece8c6b20afb031",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-650-g1-6050a2647201-mb-a02-ce7eb0/HP_Probook_650_G1_6050A2647201-MB-A02.pdf",
+        "asset_id": 928829161
+      }
+    },
     {
       "id": "hp-probook-650-g1-inventec-6050a2566402-613f15",
       "title": "HP ProBook 650 G1 Inventec 6050A2566402-MB-A04 PDF",
