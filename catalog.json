@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:19:05Z",
+  "updated": "2026-12-23T14:19:14Z",
   "models": [
+    {
+      "id": "compal-la-b101p-intel-baytrail-m-platfor-1e9133",
+      "title": "COMPAL LA-B101P Intel BayTrail-M Platform 0.1",
+      "description": "",
+      "added": "2026-12-23T14:19:11Z",
+      "updated": "2026-12-23T14:19:11Z",
+      "release_id": 494701969,
+      "tag": "m-compal-la-b101p-intel-baytrail-m-platfor-1e9133",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B101P_Intel_BayTrail-M_Platform_0.1.pdf",
+        "original_name": "COMPAL LA-B101P Intel BayTrail-M Platform 0.1.pdf",
+        "size": 2565679,
+        "sha256": "85c7373f6d7899df35b8da7a52e6516d928f7872c7adbd5a8725a31427adbc3b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b101p-intel-baytrail-m-platfor-1e9133/COMPAL_LA-B101P_Intel_BayTrail-M_Platform_0.1.pdf",
+        "asset_id": 928453893
+      }
+    },
     {
       "id": "compal-la-b092p-rev-1-0-57def2",
       "title": "COMPAL LA-B092P REV. 1.0",
