@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:40:43Z",
+  "updated": "2026-12-23T13:40:55Z",
   "models": [
+    {
+      "id": "gigabyte-ga-945gcmx-s2-r66-070307-5e4552",
+      "title": "GIGABYTE GA-945GCMX-S2-R66-070307",
+      "description": "",
+      "added": "2026-12-23T13:40:50Z",
+      "updated": "2026-12-23T13:40:50Z",
+      "release_id": 494648166,
+      "tag": "m-gigabyte-ga-945gcmx-s2-r66-070307-5e4552",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-945GCMX-S2-R66-070307.pdf",
+        "original_name": "GIGABYTE GA-945GCMX-S2-R66-070307.pdf",
+        "size": 1014028,
+        "sha256": "21a46e337eec087e7a387063b95065b209556fe7e80fe41dab226b1987a651c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-945gcmx-s2-r66-070307-5e4552/GIGABYTE_GA-945GCMX-S2-R66-070307.pdf",
+        "asset_id": 928259621
+      }
+    },
     {
       "id": "gigabyte-ga-945gcm-s2l-rev-1-03-pdf-boar-d3f614",
       "title": "GIGABYTE GA-945GCM-S2L REV 1.03 (PDF BOARDVIEW)",
