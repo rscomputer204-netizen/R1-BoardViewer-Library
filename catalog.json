@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:22:35Z",
+  "updated": "2026-12-23T11:22:47Z",
   "models": [
+    {
+      "id": "dell-latitude-e6400-compal-la-3801p-jbl0-2aba98",
+      "title": "Dell Latitude E6400 Compal LA-3801P JBL00 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:22:42Z",
+      "updated": "2026-12-23T11:22:42Z",
+      "release_id": 494467551,
+      "tag": "m-dell-latitude-e6400-compal-la-3801p-jbl0-2aba98",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6400_Compal_LA-3801P_JBL00_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E6400 Compal LA-3801P JBL00 Rev 1.0 Schematics.pdf",
+        "size": 1177071,
+        "sha256": "a84633689938aaec3cdaefb1748b322908a65fb56c93b28b66fe011bccdbdd52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6400-compal-la-3801p-jbl0-2aba98/Dell_Latitude_E6400_Compal_LA-3801P_JBL00_Rev_1.0_Schematics.pdf",
+        "asset_id": 927597161
+      }
+    },
     {
       "id": "dell-latitude-e6330-compal-la-7741p-rev-1da167",
       "title": "Dell Latitude E6330 Compal LA-7741P Rev 1.0 Schematics",
