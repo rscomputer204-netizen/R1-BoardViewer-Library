@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:35:15Z",
+  "updated": "2026-12-23T17:35:26Z",
   "models": [
+    {
+      "id": "1461-xb-atlinks-es26920ge2-r-7ae025",
+      "title": "ÐÐ¥-Ð¢Ð¡1461ÐXB_Atlinks es26920ge2-r",
+      "description": "",
+      "added": "2026-12-23T17:35:22Z",
+      "updated": "2026-12-23T17:35:22Z",
+      "release_id": 494973537,
+      "tag": "m-1461-xb-atlinks-es26920ge2-r-7ae025",
+      "board": null,
+      "pdf": {
+        "name": "-_1461_XB_Atlinks_es26920ge2-r.pdf",
+        "original_name": "ÐÐ¥-Ð¢Ð¡1461ÐXB_Atlinks es26920ge2-r.pdf",
+        "size": 551477,
+        "sha256": "b5e178aeab95cc8e6ee9d828a0741a93be9ac3462e3282c33b903da946d9aa4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1461-xb-atlinks-es26920ge2-r-7ae025/-_1461_XB_Atlinks_es26920ge2-r.pdf",
+        "asset_id": 929454737
+      }
+    },
     {
       "id": "ct10r-6050a2423901-mb-a01-cs-20101216-7d3308",
       "title": "CT10R 6050A2423901-MB-A01 CS 20101216",
