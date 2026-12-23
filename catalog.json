@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:52:40Z",
+  "updated": "2026-12-23T11:52:51Z",
   "models": [
+    {
+      "id": "dell-latitude-3550-zal50-zal60-la-b072p-680fb8",
+      "title": "Dell_Latitude_3550_ZAL50,_ZAL60_LA_B072P_LA_B071P_r0_1_1_1 PDF",
+      "description": "",
+      "added": "2026-12-23T11:52:46Z",
+      "updated": "2026-12-23T11:52:46Z",
+      "release_id": 494504465,
+      "tag": "m-dell-latitude-3550-zal50-zal60-la-b072p-680fb8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3550_ZAL50_ZAL60_LA_B072P_LA_B071P_r0_1_1_1_PDF.pdf",
+        "original_name": "Dell_Latitude_3550_ZAL50,_ZAL60_LA_B072P_LA_B071P_r0_1_1_1 PDF.pdf",
+        "size": 1279582,
+        "sha256": "2f627223b48910efa12265960cfbf18bf23778aa411c5de2071b2c190b7cec8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3550-zal50-zal60-la-b072p-680fb8/Dell_Latitude_3550_ZAL50_ZAL60_LA_B072P_LA_B071P_r0_1_1_1_PDF.pdf",
+        "asset_id": 927741320
+      }
+    },
     {
       "id": "dell-latitude-3550-la-b072p-la-b071p-boa-3c0cc9",
       "title": "Dell_Latitude_3550_LA_B072P_LA_B071P_Boardview_CAD_BDV",
