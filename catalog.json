@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:20:07Z",
+  "updated": "2026-12-23T08:20:21Z",
   "models": [
+    {
+      "id": "t12eg-e3e6c7",
+      "title": "T12EG",
+      "description": "",
+      "added": "2026-12-23T08:20:16Z",
+      "updated": "2026-12-23T08:20:16Z",
+      "release_id": 494236801,
+      "tag": "m-t12eg-e3e6c7",
+      "board": null,
+      "pdf": {
+        "name": "T12EG.pdf",
+        "original_name": "T12EG.pdf",
+        "size": 3011677,
+        "sha256": "a255f5c57bdb63a0025cea3d82d38fc9b202ef79c669510b85d5995c2f0c32dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t12eg-e3e6c7/T12EG.pdf",
+        "asset_id": 926728620
+      }
+    },
     {
       "id": "quanta-ed5-aa4c33",
       "title": "QUANTA ED5",
