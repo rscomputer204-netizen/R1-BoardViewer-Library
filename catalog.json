@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:54:39Z",
+  "updated": "2026-12-23T11:54:50Z",
   "models": [
+    {
+      "id": "ippsl-bf-schematic-1f4e1b",
+      "title": "IPPSL-BF schematic",
+      "description": "",
+      "added": "2026-12-23T11:54:45Z",
+      "updated": "2026-12-23T11:54:45Z",
+      "release_id": 494506883,
+      "tag": "m-ippsl-bf-schematic-1f4e1b",
+      "board": null,
+      "pdf": {
+        "name": "IPPSL-BF_schematic.pdf",
+        "original_name": "IPPSL-BF schematic.pdf",
+        "size": 2807716,
+        "sha256": "10ae7efbe80fd06bd8c784de221869cf2a6866133062524b3d159f96515660a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ippsl-bf-schematic-1f4e1b/IPPSL-BF_schematic.pdf",
+        "asset_id": 927751103
+      }
+    },
     {
       "id": "ipkbl-sc-alienware-aurora-r6-119556",
       "title": "IPKBL-SC_Alienware Aurora R6",
