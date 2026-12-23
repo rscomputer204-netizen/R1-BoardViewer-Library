@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:28:25Z",
+  "updated": "2026-12-23T11:28:40Z",
   "models": [
+    {
+      "id": "dell-latitude-5510-5511-precision-3550-3-0792c2",
+      "title": "DELL Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P PDF",
+      "description": "",
+      "added": "2026-12-23T11:28:33Z",
+      "updated": "2026-12-23T11:28:33Z",
+      "release_id": 494474729,
+      "tag": "m-dell-latitude-5510-5511-precision-3550-3-0792c2",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P_PDF.pdf",
+        "original_name": "DELL Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P PDF .pdf",
+        "size": 4257622,
+        "sha256": "4bda2e0bad833548ba2211e394cc41a9edf59096992207b5aef5bf396b3f8eb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5510-5511-precision-3550-3-0792c2/DELL_Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P_PDF.pdf",
+        "asset_id": 927623571
+      }
+    },
     {
       "id": "dell-latitude-xt-tablet-06240-1-48-4s701-41fc3e",
       "title": "Dell Latitude XT Tablet 06240-1 48.4S701.001 Schematics",
