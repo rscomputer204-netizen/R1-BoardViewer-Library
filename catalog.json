@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:06:26Z",
+  "updated": "2026-12-23T12:06:37Z",
   "models": [
+    {
+      "id": "wistron-ls20-via-lenovo-ideadpad-s12-f0bc4f",
+      "title": "WISTRON LS20-VIA (LENOVO IDEADPAD S12)",
+      "description": "",
+      "added": "2026-12-23T12:06:32Z",
+      "updated": "2026-12-23T12:06:32Z",
+      "release_id": 494521606,
+      "tag": "m-wistron-ls20-via-lenovo-ideadpad-s12-f0bc4f",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_LS20-VIA_LENOVO_IDEADPAD_S12.pdf",
+        "original_name": "WISTRON LS20-VIA (LENOVO IDEADPAD S12).pdf",
+        "size": 2008278,
+        "sha256": "52831105b6d06ede62a6344b639492bb2aff85c6796341d225a5d2e541f75f04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-ls20-via-lenovo-ideadpad-s12-f0bc4f/WISTRON_LS20-VIA_LENOVO_IDEADPAD_S12.pdf",
+        "asset_id": 927805577
+      }
+    },
     {
       "id": "wistron-kendo-4-ws-lenovo-thinkpad-t530-404a76",
       "title": "WISTRON KENDO-4 WS (LENOVO THINKPAD T530)",
