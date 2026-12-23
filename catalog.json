@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:26:02Z",
+  "updated": "2026-12-23T18:26:14Z",
   "models": [
+    {
+      "id": "acer-h81-m1-rev-1-02a-bdv-b90406",
+      "title": "ACER H81-M1 (REV 1.02A) (BDV)",
+      "description": "",
+      "added": "2026-12-23T18:26:10Z",
+      "updated": "2026-12-23T18:26:10Z",
+      "release_id": 495038894,
+      "tag": "m-acer-h81-m1-rev-1-02a-bdv-b90406",
+      "board": {
+        "name": "ACER_H81-M1_REV_1.02A_BDV.fz",
+        "original_name": "ACER  H81-M1 (REV 1.02A) (BDV).fz",
+        "size": 344401,
+        "sha256": "bc8cbd12106348c8287e53d21aea364ef8a69da2b3c427fa418c3b141c6fa46d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-h81-m1-rev-1-02a-bdv-b90406/ACER_H81-M1_REV_1.02A_BDV.fz",
+        "asset_id": 929700506
+      },
+      "pdf": null
+    },
     {
       "id": "15208-2-1790e1",
       "title": "15208-2",
