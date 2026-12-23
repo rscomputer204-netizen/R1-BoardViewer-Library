@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:00:28Z",
+  "updated": "2026-12-23T11:00:38Z",
   "models": [
+    {
+      "id": "dell-inspiron-6400-fm1-rev-1a-schematics-46a10b",
+      "title": "Dell Inspiron 6400 FM1 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:00:34Z",
+      "updated": "2026-12-23T11:00:34Z",
+      "release_id": 494439901,
+      "tag": "m-dell-inspiron-6400-fm1-rev-1a-schematics-46a10b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_6400_FM1_Rev_1A_Schematics.pdf",
+        "original_name": "Dell Inspiron 6400 FM1 Rev 1A Schematics.pdf",
+        "size": 777176,
+        "sha256": "b1ed4d69c320c049ffd3aeaaab73fdffe5b74679d4f7f3ca72047a95fe21463c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-6400-fm1-rev-1a-schematics-46a10b/Dell_Inspiron_6400_FM1_Rev_1A_Schematics.pdf",
+        "asset_id": 927490531
+      }
+    },
     {
       "id": "dell-inspiron-6000-comlap-la-2151-rev-1-079325",
       "title": "Dell Inspiron 6000 Comlap LA-2151 Rev 1.0 Schematics",
