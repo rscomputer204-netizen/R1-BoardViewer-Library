@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:59:34Z",
+  "updated": "2026-12-23T17:59:49Z",
   "models": [
+    {
+      "id": "generic-user-guide-for-miui-14-ea72e0",
+      "title": "Generic User Guide for MIUI 14",
+      "description": "",
+      "added": "2026-12-23T17:59:42Z",
+      "updated": "2026-12-23T17:59:42Z",
+      "release_id": 495004298,
+      "tag": "m-generic-user-guide-for-miui-14-ea72e0",
+      "board": null,
+      "pdf": {
+        "name": "Generic_User_Guide_for_MIUI_14.pdf",
+        "original_name": "Generic User Guide for MIUI 14.pdf",
+        "size": 9301951,
+        "sha256": "978948cea4023f1e122c308cb84f0d75777547ecc4448ae3bc92cf166ed75d21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-generic-user-guide-for-miui-14-ea72e0/Generic_User_Guide_for_MIUI_14.pdf",
+        "asset_id": 929573687
+      }
+    },
     {
       "id": "gb-300-all-map-e628f6",
       "title": "GB-300_All Map",
