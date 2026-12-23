@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:48Z",
+  "updated": "2026-12-23T08:05:56Z",
   "models": [
+    {
+      "id": "asus-m50vm-r1-0-schematics-4f33b9",
+      "title": "asus_m50vm_r1.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:05:52Z",
+      "updated": "2026-12-23T08:05:52Z",
+      "release_id": 494221114,
+      "tag": "m-asus-m50vm-r1-0-schematics-4f33b9",
+      "board": null,
+      "pdf": {
+        "name": "asus_m50vm_r1.0_schematics.pdf",
+        "original_name": "asus_m50vm_r1.0_schematics.pdf",
+        "size": 883165,
+        "sha256": "c02933010919aafa8d43d11a1c334883e4b2044d9c6e0dc165acaf1f5158f74c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m50vm-r1-0-schematics-4f33b9/asus_m50vm_r1.0_schematics.pdf",
+        "asset_id": 926664004
+      }
+    },
     {
       "id": "asus-k52n-r1-0-schematics-447bc0",
       "title": "asus_k52n_r1.0_schematics",
