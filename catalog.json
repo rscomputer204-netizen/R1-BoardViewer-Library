@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:01Z",
+  "updated": "2026-12-23T17:40:13Z",
   "models": [
+    {
+      "id": "e700-schematic-diagram-d43fb2",
+      "title": "E700_Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T17:40:09Z",
+      "updated": "2026-12-23T17:40:09Z",
+      "release_id": 494979796,
+      "tag": "m-e700-schematic-diagram-d43fb2",
+      "board": null,
+      "pdf": {
+        "name": "E700_Schematic_Diagram.pdf",
+        "original_name": "E700_Schematic Diagram.pdf",
+        "size": 300982,
+        "sha256": "e3054e18735c9f6a5b2d4196fc729203dfe81da1afea41059b0c67b5f515ee4d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e700-schematic-diagram-d43fb2/E700_Schematic_Diagram.pdf",
+        "asset_id": 929476976
+      }
+    },
     {
       "id": "e620-schematics-571fae",
       "title": "E620_Schematics",
