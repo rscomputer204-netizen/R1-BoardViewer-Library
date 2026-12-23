@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:06:24Z",
+  "updated": "2026-12-23T08:06:35Z",
   "models": [
+    {
+      "id": "asus-t76s-eb733a",
+      "title": "ASUS_T76S",
+      "description": "",
+      "added": "2026-12-23T08:06:29Z",
+      "updated": "2026-12-23T08:06:29Z",
+      "release_id": 494221764,
+      "tag": "m-asus-t76s-eb733a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T76S.pdf",
+        "original_name": "ASUS_T76S.pdf",
+        "size": 2108007,
+        "sha256": "b5c9493e660b40183eb1fae28120d15d936b50e3218a2d985c8d05cbb90f074a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t76s-eb733a/ASUS_T76S.pdf",
+        "asset_id": 926666867
+      }
+    },
     {
       "id": "asus-p5kpl-vm-7553d6",
       "title": "ASUS_P5KPL-VM",
