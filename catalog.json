@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:37:46Z",
+  "updated": "2026-12-23T19:37:56Z",
   "models": [
+    {
+      "id": "asus-fx506l-fx706l-dabkxdmb8e0-boardview-58c9fe",
+      "title": "ASUS FX506L-FX706L DABKXDMB8E0 BoardView PDF",
+      "description": "",
+      "added": "2026-12-23T19:37:51Z",
+      "updated": "2026-12-23T19:37:51Z",
+      "release_id": 495129517,
+      "tag": "m-asus-fx506l-fx706l-dabkxdmb8e0-boardview-58c9fe",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_FX506L-FX706L_DABKXDMB8E0_BoardView_PDF.pdf",
+        "original_name": "ASUS FX506L-FX706L DABKXDMB8E0 BoardView PDF.pdf",
+        "size": 853069,
+        "sha256": "1b50d65572eacf2842deaca662d2144526bce9ece5a973d19e80e2f0931f1496",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-fx506l-fx706l-dabkxdmb8e0-boardview-58c9fe/ASUS_FX506L-FX706L_DABKXDMB8E0_BoardView_PDF.pdf",
+        "asset_id": 930043992
+      }
+    },
     {
       "id": "asus-fx63v-dabklmb28a0-59646e",
       "title": "ASUS FX63V DABKLMB28A0",
