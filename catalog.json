@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:32:59Z",
+  "updated": "2026-12-23T15:33:11Z",
   "models": [
+    {
+      "id": "hp-probook-4310s-inventec-hublot-uma-pv-847a0d",
+      "title": "HP ProBook 4310s Inventec Hublot UMA PV Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:33:07Z",
+      "updated": "2026-12-23T15:33:07Z",
+      "release_id": 494808787,
+      "tag": "m-hp-probook-4310s-inventec-hublot-uma-pv-847a0d",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4310s_Inventec_Hublot_UMA_PV_Rev_A01_Schematics.pdf",
+        "original_name": "HP ProBook 4310s Inventec Hublot UMA PV Rev A01 Schematics.pdf",
+        "size": 925316,
+        "sha256": "9c04c63bab2fcc88d40728c0a0ee1735e9e4ac1e3f3c984bc314d719954d24e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4310s-inventec-hublot-uma-pv-847a0d/HP_ProBook_4310s_Inventec_Hublot_UMA_PV_Rev_A01_Schematics.pdf",
+        "asset_id": 928830394
+      }
+    },
     {
       "id": "hp-probook-650-g1-6050a2647201-mb-a02-ce7eb0",
       "title": "HP Probook 650_G1 6050A2647201-MB-A02",
