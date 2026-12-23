@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:02:14Z",
+  "updated": "2026-12-23T08:02:23Z",
   "models": [
+    {
+      "id": "asus-zenpad-z10-zt500kl-asus-zenpad-z10-7956d1",
+      "title": "Asus ZenPad Z10 ZT500KL - Asus ZenPad Z10 User Guide",
+      "description": "",
+      "added": "2026-12-23T08:02:19Z",
+      "updated": "2026-12-23T08:02:19Z",
+      "release_id": 494217206,
+      "tag": "m-asus-zenpad-z10-zt500kl-asus-zenpad-z10-7956d1",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenPad_Z10_ZT500KL_-_Asus_ZenPad_Z10_User_Guide.pdf",
+        "original_name": "Asus ZenPad Z10 ZT500KL - Asus ZenPad Z10 User Guide.pdf",
+        "size": 1136299,
+        "sha256": "b2b5824eef41649e99554d21a9c59d05a3ac7427f1d4f2198cb10257dc75c7b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenpad-z10-zt500kl-asus-zenpad-z10-7956d1/Asus_ZenPad_Z10_ZT500KL_-_Asus_ZenPad_Z10_User_Guide.pdf",
+        "asset_id": 926648491
+      }
+    },
     {
       "id": "asus-zenpad-10-z301ml-hd-4g-asus-zenpad-fd36ac",
       "title": "Asus ZenPad 10 Z301ML HD 4G - Asus ZenPad 10 Z301ML HD 4G User Guide",
