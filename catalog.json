@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:57:56Z",
+  "updated": "2026-12-23T11:58:08Z",
   "models": [
+    {
+      "id": "la-j371p-dell-latitude-5410-fdz41-rev-1-32b81a",
+      "title": "LA-J371P-Dell_Latitude_5410-FDZ41_Rev_1.0",
+      "description": "",
+      "added": "2026-12-23T11:58:04Z",
+      "updated": "2026-12-23T11:58:04Z",
+      "release_id": 494511096,
+      "tag": "m-la-j371p-dell-latitude-5410-fdz41-rev-1-32b81a",
+      "board": null,
+      "pdf": {
+        "name": "LA-J371P-Dell_Latitude_5410-FDZ41_Rev_1.0.pdf",
+        "original_name": "LA-J371P-Dell_Latitude_5410-FDZ41_Rev_1.0.pdf",
+        "size": 2076639,
+        "sha256": "543a7689d354e79dcfb1ab677093452925bcb9d8879bd9526fc61b6e01defc4a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-j371p-dell-latitude-5410-fdz41-rev-1-32b81a/LA-J371P-Dell_Latitude_5410-FDZ41_Rev_1.0.pdf",
+        "asset_id": 927765779
+      }
+    },
     {
       "id": "la-j321p-72a908",
       "title": "LA-J321P",
