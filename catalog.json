@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:31:35Z",
+  "updated": "2026-12-23T18:31:48Z",
   "models": [
+    {
+      "id": "acer-es1-131-dazhkdmb6e0-586c16",
+      "title": "Acer ES1-131 DAZHKDMB6E0",
+      "description": "",
+      "added": "2026-12-23T18:31:44Z",
+      "updated": "2026-12-23T18:31:44Z",
+      "release_id": 495046350,
+      "tag": "m-acer-es1-131-dazhkdmb6e0-586c16",
+      "board": {
+        "name": "Acer_ES1-131_DAZHKDMB6E0.cad",
+        "original_name": "Acer ES1-131 DAZHKDMB6E0.cad",
+        "size": 1481712,
+        "sha256": "2a0c79e977e3e6c59b45e7b9404b67e9194e57d406a439be4a0348b536d59586",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-es1-131-dazhkdmb6e0-586c16/Acer_ES1-131_DAZHKDMB6E0.cad",
+        "asset_id": 929728533
+      },
+      "pdf": null
+    },
     {
       "id": "acer-emachines-e520-e720-kawe0-la-4431p-f1e3b8",
       "title": "Acer eMachines E520 E720 KAWE0 LA-4431P",
