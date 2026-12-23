@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:36:09Z",
+  "updated": "2026-12-23T10:36:21Z",
   "models": [
+    {
+      "id": "compal-la-j171p-pdf-73fcfb",
+      "title": "COMPAL LA-J171P PDF",
+      "description": "",
+      "added": "2026-12-23T10:36:15Z",
+      "updated": "2026-12-23T10:36:15Z",
+      "release_id": 494409625,
+      "tag": "m-compal-la-j171p-pdf-73fcfb",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-J171P_PDF.pdf",
+        "original_name": "COMPAL LA-J171P PDF .pdf",
+        "size": 3279415,
+        "sha256": "191e4e13a684d52a53658d81ee6a63506b1d4c7e0f5fc4d81b66c03f74c16f3a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-j171p-pdf-73fcfb/COMPAL_LA-J171P_PDF.pdf",
+        "asset_id": 927370851
+      }
+    },
     {
       "id": "compal-la-j171p-boardview-bdv-cad-45c03f",
       "title": "COMPAL LA-J171P BOARDVIEW (BDV)(.CAD)",
