@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:55:39Z",
+  "updated": "2026-12-23T11:55:51Z",
   "models": [
+    {
+      "id": "la-d891p-rev-1-0-a8ff8e",
+      "title": "LA-D891P_Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T11:55:46Z",
+      "updated": "2026-12-23T11:55:46Z",
+      "release_id": 494508270,
+      "tag": "m-la-d891p-rev-1-0-a8ff8e",
+      "board": null,
+      "pdf": {
+        "name": "LA-D891P_Rev_1.0.pdf",
+        "original_name": "LA-D891P_Rev 1.0.pdf",
+        "size": 1860184,
+        "sha256": "4c1cf2d6aa675f36aefd8646d531ebd30acef4f4a5c9ce118e894b8a59bc71df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d891p-rev-1-0-a8ff8e/LA-D891P_Rev_1.0.pdf",
+        "asset_id": 927755596
+      }
+    },
     {
       "id": "la-d891p-latitude-5285-boardview-002-87b546",
       "title": "LA-D891P_Latitude 5285 Boardview(002)",
