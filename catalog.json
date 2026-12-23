@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:20:45Z",
+  "updated": "2026-12-23T11:20:53Z",
   "models": [
+    {
+      "id": "dell-latitude-e5450-compal-la-a971p-la-a-384ab7",
+      "title": "Dell Latitude E5450 Compal LA-A971P LA-A961P r0.3",
+      "description": "",
+      "added": "2026-12-23T11:20:50Z",
+      "updated": "2026-12-23T11:20:50Z",
+      "release_id": 494465481,
+      "tag": "m-dell-latitude-e5450-compal-la-a971p-la-a-384ab7",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5450_Compal_LA-A971P_LA-A961P_r0.3.pdf",
+        "original_name": "Dell Latitude E5450 Compal LA-A971P LA-A961P r0.3.pdf",
+        "size": 1027570,
+        "sha256": "f92d8587f4729a6106f519c9c502cb1fce398c016fe659b5b8b141bf0ae1c328",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5450-compal-la-a971p-la-a-384ab7/Dell_Latitude_E5450_Compal_LA-A971P_LA-A961P_r0.3.pdf",
+        "asset_id": 927588900
+      }
+    },
     {
       "id": "dell-latitude-e5440-compal-la-9832p-sche-b6eb04",
       "title": "Dell Latitude E5440 Compal LA-9832p Schematics",
