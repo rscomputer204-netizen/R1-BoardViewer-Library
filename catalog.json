@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:17Z",
+  "updated": "2026-12-23T07:28:29Z",
   "models": [
+    {
+      "id": "asus-gl753vd-repair-guide-c12990",
+      "title": "ASUS GL753VD (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:28:22Z",
+      "updated": "2026-12-23T07:28:22Z",
+      "release_id": 494182433,
+      "tag": "m-asus-gl753vd-repair-guide-c12990",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GL753VD_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS GL753VD (REPAIR GUIDE).pdf",
+        "size": 39920689,
+        "sha256": "79e1e917ab97381e9ac7f77ccf71e1d3ff0e5a8327404fa57346d34d9d54782b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl753vd-repair-guide-c12990/ASUS_GL753VD_REPAIR_GUIDE.pdf",
+        "asset_id": 926502375
+      }
+    },
     {
       "id": "asus-gl752vw-rg-06852d",
       "title": "ASUS GL752VW RG",
