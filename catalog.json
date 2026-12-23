@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:01Z",
+  "updated": "2026-12-23T13:11:10Z",
   "models": [
+    {
+      "id": "gigabyte-7vt600p-rz-rev-1-0-4ce269",
+      "title": "GIGABYTE 7VT600P-RZ - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:11:06Z",
+      "updated": "2026-12-23T13:11:06Z",
+      "release_id": 494606379,
+      "tag": "m-gigabyte-7vt600p-rz-rev-1-0-4ce269",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_7VT600P-RZ_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 7VT600P-RZ - REV 1.0.pdf",
+        "size": 2011842,
+        "sha256": "0d6a703815889fc56c8fac4820eb1cdddd3f11d5b8c39412028da4ea05578c4e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-7vt600p-rz-rev-1-0-4ce269/GIGABYTE_7VT600P-RZ_-_REV_1.0.pdf",
+        "asset_id": 928112334
+      }
+    },
     {
       "id": "gigabyte-7vm400m-rz-rev-1-0-699adc",
       "title": "GIGABYTE 7VM400M-RZ - REV 1.0",
