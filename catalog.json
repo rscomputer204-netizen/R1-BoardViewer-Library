@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:52:29Z",
+  "updated": "2026-12-23T13:52:41Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h61m-d2h-usb3-rev-1-0-f75a9f",
+      "title": "GIGABYTE GA-H61M-D2H-USB3 REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:52:36Z",
+      "updated": "2026-12-23T13:52:36Z",
+      "release_id": 494664492,
+      "tag": "m-gigabyte-ga-h61m-d2h-usb3-rev-1-0-f75a9f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H61M-D2H-USB3_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-H61M-D2H-USB3 REV. 1.0.pdf",
+        "size": 901155,
+        "sha256": "102553f16855e2235e20605a6685ec570c380571a6fa53719caaa7e49cf44994",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h61m-d2h-usb3-rev-1-0-f75a9f/GIGABYTE_GA-H61M-D2H-USB3_REV._1.0.pdf",
+        "asset_id": 928320537
+      }
+    },
     {
       "id": "gigabyte-ga-h61m-d2h-usb3-rev-1-11-916d51",
       "title": "GIGABYTE GA-H61M-D2H -USB3 REV. 1.11",
