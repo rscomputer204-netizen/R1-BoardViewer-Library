@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:51:21Z",
+  "updated": "2026-12-23T11:51:33Z",
   "models": [
+    {
+      "id": "dell-xps-m1730-wistron-siberia-06248-1-r-b52c36",
+      "title": "Dell XPS M1730 Wistron Siberia 06248-1 Rev-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:51:28Z",
+      "updated": "2026-12-23T11:51:28Z",
+      "release_id": 494502827,
+      "tag": "m-dell-xps-m1730-wistron-siberia-06248-1-r-b52c36",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1730_Wistron_Siberia_06248-1_Rev-1_Schematics.pdf",
+        "original_name": "Dell XPS M1730 Wistron Siberia 06248-1 Rev-1 Schematics.pdf",
+        "size": 1079552,
+        "sha256": "8015a71425dc52a93808dfcdcb5f52d6aed06f4cbb378a8dbea369faed1b1841",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1730-wistron-siberia-06248-1-r-b52c36/Dell_XPS_M1730_Wistron_Siberia_06248-1_Rev-1_Schematics.pdf",
+        "asset_id": 927734629
+      }
+    },
     {
       "id": "dell-xps-m1730-wistron-siberia-06226-sa-afaf8b",
       "title": "Dell XPS M1730 Wistron Siberia 06226-SA Rev SA Schematics",
