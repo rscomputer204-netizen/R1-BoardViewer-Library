@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:39:29Z",
+  "updated": "2026-12-23T10:39:39Z",
   "models": [
+    {
+      "id": "dell-3521-la-9104p-8ac5d6",
+      "title": "Dell 3521- LA-9104P",
+      "description": "",
+      "added": "2026-12-23T10:39:35Z",
+      "updated": "2026-12-23T10:39:35Z",
+      "release_id": 494413613,
+      "tag": "m-dell-3521-la-9104p-8ac5d6",
+      "board": {
+        "name": "Dell_3521-_LA-9104P.cad",
+        "original_name": "Dell 3521- LA-9104P .cad",
+        "size": 2433589,
+        "sha256": "309fe1796e652ca4c43d9f049409730037a8503c53369d6449629f966dbf67f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-3521-la-9104p-8ac5d6/Dell_3521-_LA-9104P.cad",
+        "asset_id": 927386495
+      },
+      "pdf": null
+    },
     {
       "id": "dell-3020-wistron-dih81r-tigris-sff-1212-be0d43",
       "title": "DELL 3020 Wistron DIH81R_Tigris SFF 12125-1M",
