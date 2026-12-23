@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:59Z",
+  "updated": "2026-12-23T17:41:12Z",
   "models": [
+    {
+      "id": "e740s-sm-15a242",
+      "title": "E740S_sm",
+      "description": "",
+      "added": "2026-12-23T17:41:06Z",
+      "updated": "2026-12-23T17:41:06Z",
+      "release_id": 494981026,
+      "tag": "m-e740s-sm-15a242",
+      "board": null,
+      "pdf": {
+        "name": "E740S_sm.pdf",
+        "original_name": "E740S_sm.pdf",
+        "size": 3607936,
+        "sha256": "0f67b264689db36b354a358a8680915ee41fc7d23bee927d73611912543ca057",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e740s-sm-15a242/E740S_sm.pdf",
+        "asset_id": 929481565
+      }
+    },
     {
       "id": "e730-schematics-rev20-d07304",
       "title": "E730_Schematics Rev20",
