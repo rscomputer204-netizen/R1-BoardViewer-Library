@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:15:49Z",
+  "updated": "2026-12-23T16:16:08Z",
   "models": [
+    {
+      "id": "quanta-tw7-rev-3a-aristo-prestige-1800-cee065",
+      "title": "QUANTA TW7 - REV 3A (ARISTO PRESTIGE 1800)",
+      "description": "",
+      "added": "2026-12-23T16:15:58Z",
+      "updated": "2026-12-23T16:15:58Z",
+      "release_id": 494868452,
+      "tag": "m-quanta-tw7-rev-3a-aristo-prestige-1800-cee065",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_TW7_-_REV_3A_ARISTO_PRESTIGE_1800.pdf",
+        "original_name": "QUANTA TW7 - REV 3A (ARISTO PRESTIGE 1800).pdf",
+        "size": 1281157,
+        "sha256": "09710d4a99f59b3446017c1d649b10f49938cd394c84d54f66f56b73564b62c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-tw7-rev-3a-aristo-prestige-1800-cee065/QUANTA_TW7_-_REV_3A_ARISTO_PRESTIGE_1800.pdf",
+        "asset_id": 929049450
+      }
+    },
     {
       "id": "quanta-te7-rev-b2a-samsung-e300-7cc0fa",
       "title": "QUANTA TE7 REV B2A (SAMSUNG E300)",
