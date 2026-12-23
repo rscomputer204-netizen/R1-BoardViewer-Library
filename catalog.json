@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:28:54Z",
+  "updated": "2026-12-23T17:29:08Z",
   "models": [
+    {
+      "id": "c3630c-service-manual-ec172c",
+      "title": "C3630C Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:29:02Z",
+      "updated": "2026-12-23T17:29:02Z",
+      "release_id": 494965371,
+      "tag": "m-c3630c-service-manual-ec172c",
+      "board": null,
+      "pdf": {
+        "name": "C3630C_Service_Manual.pdf",
+        "original_name": "C3630C Service Manual.pdf",
+        "size": 1682469,
+        "sha256": "aa1473bd21d31565ecb1095f8658fd6aaa2775693e64c5f12ce92a290e8a2536",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3630c-service-manual-ec172c/C3630C_Service_Manual.pdf",
+        "asset_id": 929424488
+      }
+    },
     {
       "id": "c3530-service-schematics-rev0-8-efrcom-159c04",
       "title": "C3530 Service Schematics rev0.8_efrcom",
