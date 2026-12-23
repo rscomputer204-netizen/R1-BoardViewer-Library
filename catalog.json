@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:31Z",
+  "updated": "2026-12-23T10:51:40Z",
   "models": [
+    {
+      "id": "dell-inspiron-500m-510m-quanta-dm1-schem-4c2b55",
+      "title": "Dell Inspiron 500M 510M Quanta DM1 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:37Z",
+      "updated": "2026-12-23T10:51:37Z",
+      "release_id": 494428568,
+      "tag": "m-dell-inspiron-500m-510m-quanta-dm1-schem-4c2b55",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_500M_510M_Quanta_DM1_Schematics.pdf",
+        "original_name": "Dell Inspiron 500M 510M Quanta DM1 Schematics.pdf",
+        "size": 798197,
+        "sha256": "4a91979ffff75d6ac0bf48169e5c22d1dbe6da010c03eedaed658f2c8d8a94a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-500m-510m-quanta-dm1-schem-4c2b55/Dell_Inspiron_500M_510M_Quanta_DM1_Schematics.pdf",
+        "asset_id": 927445762
+      }
+    },
     {
       "id": "dell-inspiron-17r-n7110-quanta-v03a-dis-c84b93",
       "title": "Dell Inspiron 17R N7110 Quanta V03A DIS_UMA Schematics",
