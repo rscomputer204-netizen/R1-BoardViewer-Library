@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:22:18Z",
+  "updated": "2026-12-23T16:22:40Z",
   "models": [
+    {
+      "id": "quanta-zsa-rev-1a-dfb903",
+      "title": "QUANTA ZSA REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:22:34Z",
+      "updated": "2026-12-23T16:22:34Z",
+      "release_id": 494877500,
+      "tag": "m-quanta-zsa-rev-1a-dfb903",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZSA_REV_1A.pdf",
+        "original_name": "QUANTA ZSA REV 1A.pdf",
+        "size": 1172189,
+        "sha256": "fcff25ccaac9cc189d6f108bf0d6ff0808585ee7fa86d337e740758aa0b03d12",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zsa-rev-1a-dfb903/QUANTA_ZSA_REV_1A.pdf",
+        "asset_id": 929083467
+      }
+    },
     {
       "id": "quanta-zs-hk5-mb-pvt-0202a-chief-river-e6cdbc",
       "title": "QUANTA ZS HK5 MB-PVT-0202A CHIEF RIVER",
