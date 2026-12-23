@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:46Z",
+  "updated": "2026-12-23T08:00:54Z",
   "models": [
+    {
+      "id": "asus-zenfone-go-6-9-zb690kg-asus-zenfone-05a0ea",
+      "title": "Asus ZenFone Go 6.9 ZB690KG - Asus ZenFone Go 6.9 ZB690KG User Guide",
+      "description": "",
+      "added": "2026-12-23T08:00:51Z",
+      "updated": "2026-12-23T08:00:51Z",
+      "release_id": 494215665,
+      "tag": "m-asus-zenfone-go-6-9-zb690kg-asus-zenfone-05a0ea",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_Go_6.9_ZB690KG_-_Asus_ZenFone_Go_6.9_ZB690KG_User_Guide.pdf",
+        "original_name": "Asus ZenFone Go 6.9 ZB690KG - Asus ZenFone Go 6.9 ZB690KG User Guide.pdf",
+        "size": 1825356,
+        "sha256": "a478a160611b16e1b100cd4996f9953bed9d52defef73e785dcaf37d1cec03d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-go-6-9-zb690kg-asus-zenfone-05a0ea/Asus_ZenFone_Go_6.9_ZB690KG_-_Asus_ZenFone_Go_6.9_ZB690KG_User_Guide.pdf",
+        "asset_id": 926642096
+      }
+    },
     {
       "id": "asus-zenfone-go-4-5-lte-zb450kl-asus-zen-07cff9",
       "title": "Asus ZenFone Go 4.5 LTE ZB450KL - Asus ZenFone Go ZB450KL User Guide",
