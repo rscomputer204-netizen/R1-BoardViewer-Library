@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:59:34Z",
+  "updated": "2026-12-23T10:59:48Z",
   "models": [
+    {
+      "id": "dell-inspiron-5379-5579-7773-16888-1-sta-2e74a5",
+      "title": "Dell Inspiron 5379 5579 7773 16888-1 Starlord ROR-L A00",
+      "description": "",
+      "added": "2026-12-23T10:59:41Z",
+      "updated": "2026-12-23T10:59:41Z",
+      "release_id": 494438794,
+      "tag": "m-dell-inspiron-5379-5579-7773-16888-1-sta-2e74a5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_5379_5579_7773_16888-1_Starlord_ROR-L_A00.pdf",
+        "original_name": "Dell Inspiron 5379 5579 7773 16888-1 Starlord ROR-L A00.pdf",
+        "size": 3257270,
+        "sha256": "b94630f061608a3a22a4603be89d574026d954c39bf97027413085ab27a279e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-5379-5579-7773-16888-1-sta-2e74a5/Dell_Inspiron_5379_5579_7773_16888-1_Starlord_ROR-L_A00.pdf",
+        "asset_id": 927486021
+      }
+    },
     {
       "id": "dell-inspiron-5160-compal-la-1682-rev-0-7fae02",
       "title": "Dell Inspiron 5160 Compal LA-1682 Rev 0.2 Schematics",
