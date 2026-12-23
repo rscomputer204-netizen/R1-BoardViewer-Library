@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:29:53Z",
+  "updated": "2026-12-23T15:30:04Z",
   "models": [
+    {
+      "id": "hp-probook-440-g3-quanta-x61c-dax61cmb6c-94d636",
+      "title": "HP Probook 440 G3 Quanta X61C DAX61CMB6C0 RevC",
+      "description": "",
+      "added": "2026-12-23T15:30:00Z",
+      "updated": "2026-12-23T15:30:00Z",
+      "release_id": 494804332,
+      "tag": "m-hp-probook-440-g3-quanta-x61c-dax61cmb6c-94d636",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_440_G3_Quanta_X61C_DAX61CMB6C0_RevC.pdf",
+        "original_name": "HP Probook 440 G3 Quanta X61C DAX61CMB6C0 RevC.pdf",
+        "size": 1357808,
+        "sha256": "cdb2512686febb9945faf56e803d71654d00c36149588c13d2d3b72cbdd52a0a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g3-quanta-x61c-dax61cmb6c-94d636/HP_Probook_440_G3_Quanta_X61C_DAX61CMB6C0_RevC.pdf",
+        "asset_id": 928813891
+      }
+    },
     {
       "id": "hp-probook-440-g3-quanta-x61c-dax61cmb6c-6dc67d",
       "title": "HP Probook 440 G3 Quanta X61C DAX61CMB6C0 REV C PDF",
