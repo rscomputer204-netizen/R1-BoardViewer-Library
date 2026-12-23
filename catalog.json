@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:58:04Z",
+  "updated": "2026-12-23T17:58:16Z",
   "models": [
+    {
+      "id": "fx490-nm-b861-rev-1-0-87bbde",
+      "title": "FX490 NM-B861 REV 1.0",
+      "description": "",
+      "added": "2026-12-23T17:58:12Z",
+      "updated": "2026-12-23T17:58:12Z",
+      "release_id": 495002302,
+      "tag": "m-fx490-nm-b861-rev-1-0-87bbde",
+      "board": null,
+      "pdf": {
+        "name": "FX490_NM-B861_REV_1.0.pdf",
+        "original_name": "FX490 NM-B861 REV 1.0.pdf",
+        "size": 2234684,
+        "sha256": "ee41412b544f5cbb521cb4cd812332f44ea71cef9fefeee235238d0862b8da49",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fx490-nm-b861-rev-1-0-87bbde/FX490_NM-B861_REV_1.0.pdf",
+        "asset_id": 929565510
+      }
+    },
     {
       "id": "fx490-nm-b861-rev-1-0-bdv-939a7e",
       "title": "FX490 NM-B861 (REV 1.0) (BDV)",
