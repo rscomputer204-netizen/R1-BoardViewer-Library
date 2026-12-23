@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:52:17Z",
+  "updated": "2026-12-23T11:52:29Z",
   "models": [
+    {
+      "id": "dell-inspiron-3048-tigris-aio-mb-13048-1-d7ba09",
+      "title": "Dell_Inspiron_3048_Tigris_AIO_MB_13048_1_Schematic_Dell_Inspiron",
+      "description": "",
+      "added": "2026-12-23T11:52:22Z",
+      "updated": "2026-12-23T11:52:22Z",
+      "release_id": 494503960,
+      "tag": "m-dell-inspiron-3048-tigris-aio-mb-13048-1-d7ba09",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3048_Tigris_AIO_MB_13048_1_Schematic_Dell_Inspiron.pdf",
+        "original_name": "Dell_Inspiron_3048_Tigris_AIO_MB_13048_1_Schematic_Dell_Inspiron.pdf",
+        "size": 3503414,
+        "sha256": "ea7bc130604afc018cae66c1ddc5ba13a7c2cf2b7fbf696a3e7e8eced87e955f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3048-tigris-aio-mb-13048-1-d7ba09/Dell_Inspiron_3048_Tigris_AIO_MB_13048_1_Schematic_Dell_Inspiron.pdf",
+        "asset_id": 927739513
+      }
+    },
     {
       "id": "dell-inspiron-2650-compal-la-1271-schema-25b972",
       "title": "dell_inspiron_2650_-_COMPAL_LA-1271_schematics_",
