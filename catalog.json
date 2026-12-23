@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:00:19Z",
+  "updated": "2026-12-23T14:00:31Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ma78gm-s2h-rev-1-0-adb641",
+      "title": "GIGABYTE GA-MA78GM-S2H REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T14:00:26Z",
+      "updated": "2026-12-23T14:00:26Z",
+      "release_id": 494675236,
+      "tag": "m-gigabyte-ga-ma78gm-s2h-rev-1-0-adb641",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-MA78GM-S2H_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-MA78GM-S2H REV. 1.0.pdf",
+        "size": 1071657,
+        "sha256": "232633029fedafa65611ac8c5c649fe8511beefe149dbcf6e6bb5a4aa99ba3c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ma78gm-s2h-rev-1-0-adb641/GIGABYTE_GA-MA78GM-S2H_REV._1.0.pdf",
+        "asset_id": 928357351
+      }
+    },
     {
       "id": "gigabyte-ga-ma74gm-s2h-rs740-customer-re-6681b7",
       "title": "GIGABYTE GA-MA74GM-S2H RS740 CUSTOMER REV 1.0",
