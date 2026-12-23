@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:12Z",
+  "updated": "2026-12-23T07:59:22Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-laser-5-5-zc551kl-asus-ze-187cff",
+      "title": "Asus ZenFone 3 Laser 5.5 ZC551KL - Asus ZenFone 3 Laser 5.5 ZC551KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:59:17Z",
+      "updated": "2026-12-23T07:59:17Z",
+      "release_id": 494213953,
+      "tag": "m-asus-zenfone-3-laser-5-5-zc551kl-asus-ze-187cff",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Laser_5.5_ZC551KL_-_Asus_ZenFone_3_Laser_5.5_ZC551KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Laser 5.5 ZC551KL - Asus ZenFone 3 Laser 5.5 ZC551KL User Guide.pdf",
+        "size": 4117027,
+        "sha256": "3526b3708eb5c5cb472867dd1cc24819870770c48563daee9ac672a7eebed0a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-laser-5-5-zc551kl-asus-ze-187cff/Asus_ZenFone_3_Laser_5.5_ZC551KL_-_Asus_ZenFone_3_Laser_5.5_ZC551KL_User_Guide.pdf",
+        "asset_id": 926635794
+      }
+    },
     {
       "id": "asus-zenfone-3-deluxe-zs570kl-asus-zenfo-644020",
       "title": "Asus ZenFone 3 Deluxe ZS570KL - Asus ZenFone 3 Deluxe ZS570KL Quick User Guide",
