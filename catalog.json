@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:11:22Z",
+  "updated": "2026-12-23T12:11:33Z",
   "models": [
+    {
+      "id": "dell-latitude-5510-5511-precision-3550-3-a87c16",
+      "title": "Dell Latitude 5510 5511 _Precision 3550 3551 Compal FDV50_FDV51 LA-J282P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T12:11:28Z",
+      "updated": "2026-12-23T12:11:28Z",
+      "release_id": 494527618,
+      "tag": "m-dell-latitude-5510-5511-precision-3550-3-a87c16",
+      "board": {
+        "name": "Dell_Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P_Rev_1.0_BoardView.cad",
+        "original_name": "Dell Latitude 5510 5511 _Precision 3550 3551 Compal FDV50_FDV51 LA-J282P Rev 1.0 BoardView.cad",
+        "size": 3869117,
+        "sha256": "ed91a31597b54469220c1a9159b4627e9b96b1ad031b64861dda5737e592585e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5510-5511-precision-3550-3-a87c16/Dell_Latitude_5510_5511_Precision_3550_3551_Compal_FDV50_FDV51_LA-J282P_Rev_1.0_BoardView.cad",
+        "asset_id": 927828909
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-5431-compal-hdb45-la-l871p-bc0e7f",
       "title": "Dell Latitude 5431 Compal HDB45 LA-L871P Rev 1.0 (A00)",
