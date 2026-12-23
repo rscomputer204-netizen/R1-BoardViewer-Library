@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:43Z",
+  "updated": "2026-12-23T08:11:51Z",
   "models": [
+    {
+      "id": "e725-kawf0-kawh0-la-4851p-7aeec6",
+      "title": "E725 KAWF0 KAWH0 LA-4851P",
+      "description": "",
+      "added": "2026-12-23T08:11:47Z",
+      "updated": "2026-12-23T08:11:47Z",
+      "release_id": 494227372,
+      "tag": "m-e725-kawf0-kawh0-la-4851p-7aeec6",
+      "board": null,
+      "pdf": {
+        "name": "E725_KAWF0_KAWH0_LA-4851P.pdf",
+        "original_name": "E725 KAWF0 KAWH0 LA-4851P.pdf",
+        "size": 1112022,
+        "sha256": "0cf47f457167e147df85ccddb4ddd6a8d9ac6fb7a84a3bfa672efe329c3ff28d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e725-kawf0-kawh0-la-4851p-7aeec6/E725_KAWF0_KAWH0_LA-4851P.pdf",
+        "asset_id": 926690399
+      }
+    },
     {
       "id": "e520-e720-2dd507",
       "title": "E520, E720",
