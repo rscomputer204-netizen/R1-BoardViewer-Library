@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:53:13Z",
+  "updated": "2026-12-23T11:53:25Z",
   "models": [
+    {
+      "id": "edi73-la-g711p-rev-1-0-a00-bdv-f8bad7",
+      "title": "EDI73 LA-G711P (REV 1.0) (A00) (BDV)",
+      "description": "",
+      "added": "2026-12-23T11:53:21Z",
+      "updated": "2026-12-23T11:53:21Z",
+      "release_id": 494505157,
+      "tag": "m-edi73-la-g711p-rev-1-0-a00-bdv-f8bad7",
+      "board": {
+        "name": "EDI73_LA-G711P_REV_1.0_A00_BDV.cad",
+        "original_name": "EDI73 LA-G711P (REV 1.0) (A00) (BDV).cad",
+        "size": 2298934,
+        "sha256": "0e80343d41d99322f4986add2d29334db145ec89f406f874c747349382f6b2c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-edi73-la-g711p-rev-1-0-a00-bdv-f8bad7/EDI73_LA-G711P_REV_1.0_A00_BDV.cad",
+        "asset_id": 927744249
+      },
+      "pdf": null
+    },
     {
       "id": "e4b5a-compal-la-b016p-r1-0-2014-b19bd2",
       "title": "e4b5a_Compal_LA-B016P_r1.0_2014",
