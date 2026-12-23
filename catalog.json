@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:06:45Z",
+  "updated": "2026-12-23T11:06:54Z",
   "models": [
+    {
+      "id": "dell-inspiron-n3010-um7-uma-schematics-6fc0d2",
+      "title": "Dell Inspiron N3010 UM7 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:06:50Z",
+      "updated": "2026-12-23T11:06:50Z",
+      "release_id": 494447949,
+      "tag": "m-dell-inspiron-n3010-um7-uma-schematics-6fc0d2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N3010_UM7_UMA_Schematics.pdf",
+        "original_name": "Dell Inspiron N3010 UM7 UMA Schematics.pdf",
+        "size": 763021,
+        "sha256": "4b5b70e568f579e0c9c2ccd65ea61240513284ef3d20bbcc098aed7d150696ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n3010-um7-uma-schematics-6fc0d2/Dell_Inspiron_N3010_UM7_UMA_Schematics.pdf",
+        "asset_id": 927523213
+      }
+    },
     {
       "id": "dell-inspiron-mini-1210-compal-la-4501p-395573",
       "title": "Dell Inspiron Mini 1210 Compal LA-4501P Rev 1.0 Schematics",
