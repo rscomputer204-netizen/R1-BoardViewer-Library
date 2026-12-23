@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:05:18Z",
+  "updated": "2026-12-23T17:05:30Z",
   "models": [
+    {
+      "id": "a500-exploded-view-361124",
+      "title": "A500-Exploded View",
+      "description": "",
+      "added": "2026-12-23T17:05:25Z",
+      "updated": "2026-12-23T17:05:25Z",
+      "release_id": 494934549,
+      "tag": "m-a500-exploded-view-361124",
+      "board": null,
+      "pdf": {
+        "name": "A500-Exploded_View.pdf",
+        "original_name": "A500-Exploded View.pdf",
+        "size": 447500,
+        "sha256": "9fd034c55e27b0a5facaa2bd7b1e81b993ccf4cbf6a6349fda6cc93aa312bf98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a500-exploded-view-361124/A500-Exploded_View.pdf",
+        "asset_id": 929303843
+      }
+    },
     {
       "id": "a500ae-v1-0-sch-20130914-884db6",
       "title": "A500AE_V1.0_SCH_20130914",
