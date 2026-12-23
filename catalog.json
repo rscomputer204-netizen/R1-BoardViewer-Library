@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:44:37Z",
+  "updated": "2026-12-23T15:44:49Z",
   "models": [
+    {
+      "id": "hp-zbook-17-g5-da0xw3mbag0-rev-g-boardvi-9c244d",
+      "title": "HP ZBOOK 17 G5 DA0XW3MBAG0 REV G BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T15:44:44Z",
+      "updated": "2026-12-23T15:44:44Z",
+      "release_id": 494825140,
+      "tag": "m-hp-zbook-17-g5-da0xw3mbag0-rev-g-boardvi-9c244d",
+      "board": {
+        "name": "HP_ZBOOK_17_G5_DA0XW3MBAG0_REV_G_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "HP ZBOOK 17 G5 DA0XW3MBAG0 REV G BOARDVIEW(BDV)(.CAD)  .cad",
+        "size": 4257139,
+        "sha256": "9c08879bf90fa1153331c452de0937f98e0beac9a52861643121d72a8dcbc849",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-zbook-17-g5-da0xw3mbag0-rev-g-boardvi-9c244d/HP_ZBOOK_17_G5_DA0XW3MBAG0_REV_G_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 928887990
+      },
+      "pdf": null
+    },
     {
       "id": "hp-zbook-17-compal-la-9371p-rev-0-3-sche-a7675c",
       "title": "HP ZBook 17 Compal LA-9371P Rev 0.3 Schematics",
