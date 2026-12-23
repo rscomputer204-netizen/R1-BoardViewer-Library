@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:37:54Z",
+  "updated": "2026-12-23T17:38:08Z",
   "models": [
+    {
+      "id": "e300-schematics-rev1-2a-3ba764",
+      "title": "E300_Schematics_rev1_2A",
+      "description": "",
+      "added": "2026-12-23T17:38:03Z",
+      "updated": "2026-12-23T17:38:03Z",
+      "release_id": 494977136,
+      "tag": "m-e300-schematics-rev1-2a-3ba764",
+      "board": null,
+      "pdf": {
+        "name": "E300_Schematics_rev1_2A.pdf",
+        "original_name": "E300_Schematics_rev1_2A.pdf",
+        "size": 585115,
+        "sha256": "d01603902bff3562a9cfd13c3548cfd73fd073abee42751e0a3ef923be07ceca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e300-schematics-rev1-2a-3ba764/E300_Schematics_rev1_2A.pdf",
+        "asset_id": 929466664
+      }
+    },
     {
       "id": "e100-schematics-3853c4",
       "title": "E100_Schematics",
