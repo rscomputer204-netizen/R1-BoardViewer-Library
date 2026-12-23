@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:56Z",
+  "updated": "2026-12-23T08:00:04Z",
   "models": [
+    {
+      "id": "asus-zenfone-3s-max-zc521tl-asus-zenfone-627beb",
+      "title": "Asus Zenfone 3s Max ZC521TL - Asus Zenfone 3s Max ZC521TL User Guide",
+      "description": "",
+      "added": "2026-12-23T08:00:01Z",
+      "updated": "2026-12-23T08:00:01Z",
+      "release_id": 494214716,
+      "tag": "m-asus-zenfone-3s-max-zc521tl-asus-zenfone-627beb",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Zenfone_3s_Max_ZC521TL_-_Asus_Zenfone_3s_Max_ZC521TL_User_Guide.pdf",
+        "original_name": "Asus Zenfone 3s Max ZC521TL - Asus Zenfone 3s Max ZC521TL User Guide.pdf",
+        "size": 394891,
+        "sha256": "ea83f1e2e3a876d835ea10d752ef686041b7464b31f291439b241ffa9001bf43",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3s-max-zc521tl-asus-zenfone-627beb/Asus_Zenfone_3s_Max_ZC521TL_-_Asus_Zenfone_3s_Max_ZC521TL_User_Guide.pdf",
+        "asset_id": 926638448
+      }
+    },
     {
       "id": "asus-zenfone-3-zoom-asus-zenfone-3-zoom-5ada0a",
       "title": "Asus ZenFone 3 Zoom - Asus ZenFone 3 Zoom User Guide",
