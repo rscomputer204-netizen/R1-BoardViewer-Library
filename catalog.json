@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:56Z",
+  "updated": "2026-12-23T06:54:03Z",
   "models": [
+    {
+      "id": "x1190-mlb-820-01041-a-051-02643-rev4-0-0-2facae",
+      "title": "X1190 MLB 820-01041-A 051-02643 REV4.0.0",
+      "description": "",
+      "added": "2026-12-23T06:53:59Z",
+      "updated": "2026-12-23T06:53:59Z",
+      "release_id": 494144635,
+      "tag": "m-x1190-mlb-820-01041-a-051-02643-rev4-0-0-2facae",
+      "board": {
+        "name": "X1190_MLB_820-01041-A_051-02643_REV4.0.0.brd",
+        "original_name": "X1190 MLB 820-01041-A 051-02643 REV4.0.0.brd",
+        "size": 1199598,
+        "sha256": "8643e125cb77cbbf809a940d21046a5086e4f9018b409cc6dbcee4870e816c9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x1190-mlb-820-01041-a-051-02643-rev4-0-0-2facae/X1190_MLB_820-01041-A_051-02643_REV4.0.0.brd",
+        "asset_id": 926354211
+      },
+      "pdf": null
+    },
     {
       "id": "toshiba-satellite-a100-a105-inventec-san-66a8f1",
       "title": "Toshiba Satellite A100_A105 Inventec San Antonio VP RevA03",
