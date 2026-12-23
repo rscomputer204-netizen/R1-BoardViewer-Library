@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:12:58Z",
+  "updated": "2026-12-23T16:13:13Z",
   "models": [
+    {
+      "id": "quanta-r62-r1a-ee5a7f",
+      "title": "QUANTA R62 R1A",
+      "description": "",
+      "added": "2026-12-23T16:13:07Z",
+      "updated": "2026-12-23T16:13:07Z",
+      "release_id": 494864507,
+      "tag": "m-quanta-r62-r1a-ee5a7f",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R62_R1A.pdf",
+        "original_name": "QUANTA R62 R1A.pdf",
+        "size": 2510297,
+        "sha256": "88d48fa66d03b131783ff925c01c1165de1879ac8c01a9cee88115bf5b7ab01c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r62-r1a-ee5a7f/QUANTA_R62_R1A.pdf",
+        "asset_id": 929033734
+      }
+    },
     {
       "id": "quanta-r53-rev-1a-da0r53mb6e1-8adc1a",
       "title": "QUANTA R53 REV. 1A (DA0R53MB6E1)",
