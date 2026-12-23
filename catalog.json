@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:25:30Z",
+  "updated": "2026-12-23T07:25:39Z",
   "models": [
+    {
+      "id": "asus-f80s-rev1-1-schematic-diagram-f7c21f",
+      "title": "ASUS F80S Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:25:34Z",
+      "updated": "2026-12-23T07:25:34Z",
+      "release_id": 494179568,
+      "tag": "m-asus-f80s-rev1-1-schematic-diagram-f7c21f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F80S_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS F80S Rev1.1 Schematic Diagram.pdf",
+        "size": 2442190,
+        "sha256": "a1558a8e5ab8c1c936fa1acce70fb3ff0111a9f81ea964d59b55a19da2a3dfd3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f80s-rev1-1-schematic-diagram-f7c21f/ASUS_F80S_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926490086
+      }
+    },
     {
       "id": "asus-f80q-rev2-0-schematic-diagram-b4802b",
       "title": "ASUS F80Q Rev2.0 Schematic Diagram",
