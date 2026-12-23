@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:58:08Z",
+  "updated": "2026-12-23T11:58:22Z",
   "models": [
+    {
+      "id": "la-k037p-rev10-a00-2b43b9",
+      "title": "LA-K037P Rev10(A00)",
+      "description": "",
+      "added": "2026-12-23T11:58:15Z",
+      "updated": "2026-12-23T11:58:15Z",
+      "release_id": 494511299,
+      "tag": "m-la-k037p-rev10-a00-2b43b9",
+      "board": null,
+      "pdf": {
+        "name": "LA-K037P_Rev10_A00.pdf",
+        "original_name": "LA-K037P Rev10(A00).pdf",
+        "size": 7384199,
+        "sha256": "082e421563f8199b02d20e1036078edac879fdc02120e6b3965c7d4f3dc2253e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-k037p-rev10-a00-2b43b9/LA-K037P_Rev10_A00.pdf",
+        "asset_id": 927766437
+      }
+    },
     {
       "id": "la-j371p-dell-latitude-5410-fdz41-rev-1-32b81a",
       "title": "LA-J371P-Dell_Latitude_5410-FDZ41_Rev_1.0",
