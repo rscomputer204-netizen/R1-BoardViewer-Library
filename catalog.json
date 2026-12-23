@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:29:28Z",
+  "updated": "2026-12-23T07:29:38Z",
   "models": [
+    {
+      "id": "asus-k8ae-la-754-rev-1-0-f8856c",
+      "title": "ASUS K8AE-LA 754 REV 1.0",
+      "description": "",
+      "added": "2026-12-23T07:29:33Z",
+      "updated": "2026-12-23T07:29:33Z",
+      "release_id": 494183639,
+      "tag": "m-asus-k8ae-la-754-rev-1-0-f8856c",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K8AE-LA_754_REV_1.0.pdf",
+        "original_name": "ASUS K8AE-LA 754 REV 1.0.pdf",
+        "size": 5885237,
+        "sha256": "6683bbf3278f53c631b6680f4df74e0a7083960d15e87993373875b5e4caff2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k8ae-la-754-rev-1-0-f8856c/ASUS_K8AE-LA_754_REV_1.0.pdf",
+        "asset_id": 926507722
+      }
+    },
     {
       "id": "asus-k7s8x-rev-1-02-2e6add",
       "title": "ASUS K7S8X REV 1.02",
