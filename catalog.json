@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:13Z",
+  "updated": "2026-12-23T17:40:24Z",
   "models": [
+    {
+      "id": "e715-block-diagram-997728",
+      "title": "E715_Block Diagram",
+      "description": "",
+      "added": "2026-12-23T17:40:20Z",
+      "updated": "2026-12-23T17:40:20Z",
+      "release_id": 494980028,
+      "tag": "m-e715-block-diagram-997728",
+      "board": null,
+      "pdf": {
+        "name": "E715_Block_Diagram.pdf",
+        "original_name": "E715_Block Diagram.pdf",
+        "size": 99293,
+        "sha256": "cde128b9668a8b18e7e94bdd72e23ff8f14b3e2cca2ef5780a273e572962f095",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e715-block-diagram-997728/E715_Block_Diagram.pdf",
+        "asset_id": 929477872
+      }
+    },
     {
       "id": "e700-schematic-diagram-d43fb2",
       "title": "E700_Schematic Diagram",
