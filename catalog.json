@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:31:36Z",
+  "updated": "2026-12-23T14:31:47Z",
   "models": [
+    {
+      "id": "hp-15-ab027tx-quanta-x11-dax11amb6d0-rev-3364ad",
+      "title": "HP 15-Ab027tx Quanta X11 DAX11AMB6D0 Rev1a 01052015",
+      "description": "",
+      "added": "2026-12-23T14:31:43Z",
+      "updated": "2026-12-23T14:31:43Z",
+      "release_id": 494719593,
+      "tag": "m-hp-15-ab027tx-quanta-x11-dax11amb6d0-rev-3364ad",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-Ab027tx_Quanta_X11_DAX11AMB6D0_Rev1a_01052015.pdf",
+        "original_name": "HP 15-Ab027tx Quanta X11 DAX11AMB6D0 Rev1a 01052015.pdf",
+        "size": 880665,
+        "sha256": "807c9e9a1956b1baf6e79d804188b0c685d2299c21483a171f5cfe1471b39c52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ab027tx-quanta-x11-dax11amb6d0-rev-3364ad/HP_15-Ab027tx_Quanta_X11_DAX11AMB6D0_Rev1a_01052015.pdf",
+        "asset_id": 928518192
+      }
+    },
     {
       "id": "hp-15-ab-dax12amb6d0-quanta-x12-x12a-mb-7fbc6f",
       "title": "HP 15-ab DAX12AMB6D0 Quanta X12 X12A-MB-6L-D",
