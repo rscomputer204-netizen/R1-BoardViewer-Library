@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:49:44Z",
+  "updated": "2026-12-23T14:49:56Z",
   "models": [
+    {
+      "id": "hp-compaq-nx7010-compal-la-1701-rev-2-0-4d858d",
+      "title": "HP Compaq nx7010 COMPAL LA-1701 Rev 2.0 Schemitcs",
+      "description": "",
+      "added": "2026-12-23T14:49:52Z",
+      "updated": "2026-12-23T14:49:52Z",
+      "release_id": 494746336,
+      "tag": "m-hp-compaq-nx7010-compal-la-1701-rev-2-0-4d858d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx7010_COMPAL_LA-1701_Rev_2.0_Schemitcs.pdf",
+        "original_name": "HP Compaq nx7010 COMPAL LA-1701 Rev 2.0 Schemitcs.pdf",
+        "size": 784675,
+        "sha256": "da1787c5b397cfe14e484842e8a27f1589609a455efb2d71fe56f661a4b13a7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx7010-compal-la-1701-rev-2-0-4d858d/HP_Compaq_nx7010_COMPAL_LA-1701_Rev_2.0_Schemitcs.pdf",
+        "asset_id": 928607359
+      }
+    },
     {
       "id": "hp-compaq-nx7000-compal-la-1701-rev-1-0-0008ec",
       "title": "HP COMPAQ NX7000 COMPAL LA-1701 REV 1.0 Schematic",
