@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:01:45Z",
+  "updated": "2026-12-23T08:01:56Z",
   "models": [
+    {
+      "id": "asus-zenpad-3s-10-z500m-asus-zenpad-3s-1-f1e63c",
+      "title": "Asus ZenPad 3S 10 Z500M - Asus ZenPad 3S 10 User Guide",
+      "description": "",
+      "added": "2026-12-23T08:01:51Z",
+      "updated": "2026-12-23T08:01:51Z",
+      "release_id": 494216747,
+      "tag": "m-asus-zenpad-3s-10-z500m-asus-zenpad-3s-1-f1e63c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenPad_3S_10_Z500M_-_Asus_ZenPad_3S_10_User_Guide.pdf",
+        "original_name": "Asus ZenPad 3S 10 Z500M - Asus ZenPad 3S 10 User Guide.pdf",
+        "size": 1371048,
+        "sha256": "34321a66a532faf7b848b45990b921199d88a2ea07c09ca6b87e58b61f1400ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenpad-3s-10-z500m-asus-zenpad-3s-1-f1e63c/Asus_ZenPad_3S_10_Z500M_-_Asus_ZenPad_3S_10_User_Guide.pdf",
+        "asset_id": 926646427
+      }
+    },
     {
       "id": "asus-zenpad-3s-10-lte-z500kl-asus-zenpad-69d528",
       "title": "Asus ZenPad 3S 10 LTE Z500KL - Asus ZenPad 3S 10 LTE Z500KL",
