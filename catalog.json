@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:00:31Z",
+  "updated": "2026-12-23T14:00:41Z",
   "models": [
+    {
+      "id": "gigabyte-ga-p41t-d3p-rev-1-4-4e3f31",
+      "title": "GIGABYTE GA-P41T-D3P REV 1.4",
+      "description": "",
+      "added": "2026-12-23T14:00:38Z",
+      "updated": "2026-12-23T14:00:38Z",
+      "release_id": 494675523,
+      "tag": "m-gigabyte-ga-p41t-d3p-rev-1-4-4e3f31",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-P41T-D3P_REV_1.4.pdf",
+        "original_name": "GIGABYTE GA-P41T-D3P REV 1.4.pdf",
+        "size": 845287,
+        "sha256": "b820f10fe3158efdebf6c8d02da53f0dcb700424edaed7d79afe0a47b7a13f7c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-p41t-d3p-rev-1-4-4e3f31/GIGABYTE_GA-P41T-D3P_REV_1.4.pdf",
+        "asset_id": 928358452
+      }
+    },
     {
       "id": "gigabyte-ga-ma78gm-s2h-rev-1-0-adb641",
       "title": "GIGABYTE GA-MA78GM-S2H REV. 1.0",
