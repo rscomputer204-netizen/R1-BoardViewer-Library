@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:42:20Z",
+  "updated": "2026-12-23T15:42:32Z",
   "models": [
+    {
+      "id": "hp-stream-notebook-11-da0y0hmb6f0-quanta-bfd38e",
+      "title": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H Schematic Diagram PDF",
+      "description": "",
+      "added": "2026-12-23T15:42:27Z",
+      "updated": "2026-12-23T15:42:27Z",
+      "release_id": 494822023,
+      "tag": "m-hp-stream-notebook-11-da0y0hmb6f0-quanta-bfd38e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_NoteBook_11_DA0Y0HMB6F0_Quanta_Y0H_Schematic_Diagram_PDF.pdf",
+        "original_name": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H Schematic Diagram PDF .pdf",
+        "size": 1370656,
+        "sha256": "72bf828893dcc14e3d492daca1e044230c80d3b76fe58b05fa8b65c02e6bc267",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-notebook-11-da0y0hmb6f0-quanta-bfd38e/HP_Stream_NoteBook_11_DA0Y0HMB6F0_Quanta_Y0H_Schematic_Diagram_PDF.pdf",
+        "asset_id": 928877426
+      }
+    },
     {
       "id": "hp-stream-14-ax010wm-da0p9mb16d0-schemat-1df931",
       "title": "HP Stream 14-ax010wm DA0P9MB16D0 Schematic",
