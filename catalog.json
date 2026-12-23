@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:27:58Z",
+  "updated": "2026-12-23T15:28:12Z",
   "models": [
+    {
+      "id": "hp-pavillion-ms21-ms200-quanta-zn1-da0zn-a355fd",
+      "title": "HP Pavillion MS21_MS200 Quanta ZN1 DA0ZN1MB6C0 Rev B Schematics",
+      "description": "",
+      "added": "2026-12-23T15:28:07Z",
+      "updated": "2026-12-23T15:28:07Z",
+      "release_id": 494801726,
+      "tag": "m-hp-pavillion-ms21-ms200-quanta-zn1-da0zn-a355fd",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavillion_MS21_MS200_Quanta_ZN1_DA0ZN1MB6C0_Rev_B_Schematics.pdf",
+        "original_name": "HP Pavillion MS21_MS200 Quanta ZN1 DA0ZN1MB6C0 Rev B Schematics.pdf",
+        "size": 952604,
+        "sha256": "a692d9f0ecdb3b1090972bdc840cdd58add8e665492c7fb65499fddc57cec8c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavillion-ms21-ms200-quanta-zn1-da0zn-a355fd/HP_Pavillion_MS21_MS200_Quanta_ZN1_DA0ZN1MB6C0_Rev_B_Schematics.pdf",
+        "asset_id": 928803783
+      }
+    },
     {
       "id": "hp-pavilion-zv5200-compaq-nx9105-compal-551e42",
       "title": "HP Pavilion zv5200 Compaq nx9105 Compal ASSY LA-2392 Rev 1.0 Schematics",
