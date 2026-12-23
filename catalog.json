@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:38:25Z",
+  "updated": "2026-12-23T14:38:34Z",
   "models": [
+    {
+      "id": "hp-8710w-8710p-compal-ial80-la-3331p-ver-f34ee3",
+      "title": "HP 8710W 8710P Compal IAL80 LA-3331P Ver 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:38:31Z",
+      "updated": "2026-12-23T14:38:31Z",
+      "release_id": 494729625,
+      "tag": "m-hp-8710w-8710p-compal-ial80-la-3331p-ver-f34ee3",
+      "board": null,
+      "pdf": {
+        "name": "HP_8710W_8710P_Compal_IAL80_LA-3331P_Ver_1.0_Schematics.pdf",
+        "original_name": "HP 8710W 8710P Compal IAL80 LA-3331P Ver 1.0 Schematics.pdf",
+        "size": 978807,
+        "sha256": "ebfb21f10c6020529b3e2f5e668db96a25c23f89640f6968a3f4cec0884f7417",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-8710w-8710p-compal-ial80-la-3331p-ver-f34ee3/HP_8710W_8710P_Compal_IAL80_LA-3331P_Ver_1.0_Schematics.pdf",
+        "asset_id": 928553424
+      }
+    },
     {
       "id": "hp-8470p-calvin-uma-6050a2466401-mb-x01-e4966a",
       "title": "HP 8470P Calvin UMA 6050A2466401-MB-X01 DB 2012-04-17 Schematics",
