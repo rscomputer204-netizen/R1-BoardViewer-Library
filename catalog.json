@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:40Z",
+  "updated": "2026-12-23T07:14:47Z",
   "models": [
+    {
+      "id": "asus-a8f-sc-6ba3e4",
+      "title": "ASUS A8F - SC",
+      "description": "",
+      "added": "2026-12-23T07:14:44Z",
+      "updated": "2026-12-23T07:14:44Z",
+      "release_id": 494168519,
+      "tag": "m-asus-a8f-sc-6ba3e4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A8F_-_SC.pdf",
+        "original_name": "ASUS A8F - SC.pdf",
+        "size": 2240512,
+        "sha256": "3471cbfbea9450748cc64848b3a4574100477a2f08409d368402d6286d390a58",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8f-sc-6ba3e4/ASUS_A8F_-_SC.pdf",
+        "asset_id": 926443386
+      }
+    },
     {
       "id": "asus-a8e-a8s-rev2-0-schematic-188f46",
       "title": "Asus A8E_A8S Rev2.0 Schematic",
