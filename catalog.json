@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:45:31Z",
+  "updated": "2026-12-23T13:45:42Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b75-d3v-rev-1-1-02e2c1",
+      "title": "GIGABYTE GA-B75-D3V REV. 1.1",
+      "description": "",
+      "added": "2026-12-23T13:45:38Z",
+      "updated": "2026-12-23T13:45:38Z",
+      "release_id": 494654814,
+      "tag": "m-gigabyte-ga-b75-d3v-rev-1-1-02e2c1",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B75-D3V_REV._1.1.pdf",
+        "original_name": "GIGABYTE GA-B75-D3V REV. 1.1.pdf",
+        "size": 967660,
+        "sha256": "5c7ff3aaa7cfdb2ba31aead6178e6ae43f6ac088ef2ddbf5d326cacf64623328",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b75-d3v-rev-1-1-02e2c1/GIGABYTE_GA-B75-D3V_REV._1.1.pdf",
+        "asset_id": 928283219
+      }
+    },
     {
       "id": "gigabyte-ga-ax370-gaming-k3-rev-1-0-boar-be9694",
       "title": "GIGABYTE GA-AX370 GAMING K3 REV 1.0 (BOARDVIEW)",
