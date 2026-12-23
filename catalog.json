@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:17:26Z",
+  "updated": "2026-12-23T15:17:38Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-compaq-presario-cq41-com-aa9c37",
+      "title": "HP Pavilion DV4 Compaq Presario CQ41 Compal LA-4106P UMA Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:17:34Z",
+      "updated": "2026-12-23T15:17:34Z",
+      "release_id": 494786600,
+      "tag": "m-hp-pavilion-dv4-compaq-presario-cq41-com-aa9c37",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV4_Compaq_Presario_CQ41_Compal_LA-4106P_UMA_Rev_1.0_Schematics.pdf",
+        "original_name": "HP Pavilion DV4 Compaq Presario CQ41 Compal LA-4106P UMA Rev 1.0 Schematics.pdf",
+        "size": 1231445,
+        "sha256": "8245b6b09e8ce7e0caaeba4adc30a83ad9d8fb9defda312858a72876b6969963",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-compaq-presario-cq41-com-aa9c37/HP_Pavilion_DV4_Compaq_Presario_CQ41_Compal_LA-4106P_UMA_Rev_1.0_Schematics.pdf",
+        "asset_id": 928749709
+      }
+    },
     {
       "id": "hp-pavilion-dv4-compaq-presario-cq40-cq4-b4a235",
       "title": "HP Pavilion DV4 Compaq Presario CQ40 CQ45 Compal LA-4101P Intel (UMA) Schematic",
