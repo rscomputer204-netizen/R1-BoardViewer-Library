@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:37:58Z",
+  "updated": "2026-12-23T11:38:19Z",
   "models": [
+    {
+      "id": "dell-studio-xps-1640-quanta-rm3-rev-3a-s-9e1122",
+      "title": "Dell Studio XPS 1640 Quanta RM3 Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:38:10Z",
+      "updated": "2026-12-23T11:38:10Z",
+      "release_id": 494486459,
+      "tag": "m-dell-studio-xps-1640-quanta-rm3-rev-3a-s-9e1122",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_XPS_1640_Quanta_RM3_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Studio XPS 1640 Quanta RM3 Rev 3A Schematics.pdf",
+        "size": 1400066,
+        "sha256": "bfcc7071d1304133613e55b451f05a473234ce0d1247ac3d51098dc390618097",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-xps-1640-quanta-rm3-rev-3a-s-9e1122/Dell_Studio_XPS_1640_Quanta_RM3_Rev_3A_Schematics.pdf",
+        "asset_id": 927668903
+      }
+    },
     {
       "id": "dell-studio-xps-1340-quanta-im3-rev-3a-s-326412",
       "title": "Dell Studio XPS 1340 Quanta IM3 Rev 3A Schematics",
