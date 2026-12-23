@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:00:31Z",
+  "updated": "2026-12-23T13:00:45Z",
   "models": [
+    {
+      "id": "quanta-oa2-r1a-schematics-179cc1",
+      "title": "quanta_oa2_r1a_schematics",
+      "description": "",
+      "added": "2026-12-23T13:00:39Z",
+      "updated": "2026-12-23T13:00:39Z",
+      "release_id": 494591997,
+      "tag": "m-quanta-oa2-r1a-schematics-179cc1",
+      "board": null,
+      "pdf": {
+        "name": "quanta_oa2_r1a_schematics.pdf",
+        "original_name": "quanta_oa2_r1a_schematics.pdf",
+        "size": 1098714,
+        "sha256": "08feb4d34ac601e6fd0e8341c929fab48bb2f6da758ea83c605de39a1cba3fcb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-oa2-r1a-schematics-179cc1/quanta_oa2_r1a_schematics.pdf",
+        "asset_id": 928063524
+      }
+    },
     {
       "id": "quanta-ma6-r1a-20050916-schematics-e570f8",
       "title": "quanta_ma6_r1a_20050916_schematics",
