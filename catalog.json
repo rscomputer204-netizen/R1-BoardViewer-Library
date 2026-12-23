@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:39:43Z",
+  "updated": "2026-12-23T07:39:52Z",
   "models": [
+    {
+      "id": "asus-n750jv-repair-guide-76183e",
+      "title": "ASUS N750JV (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:39:48Z",
+      "updated": "2026-12-23T07:39:48Z",
+      "release_id": 494194255,
+      "tag": "m-asus-n750jv-repair-guide-76183e",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N750JV_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS N750JV (REPAIR GUIDE).pdf",
+        "size": 490194,
+        "sha256": "50bbdcdc049123dbb14229528625c2a4fb518aa7bf21be54d4cc3bb7fefe34d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n750jv-repair-guide-76183e/ASUS_N750JV_REPAIR_GUIDE.pdf",
+        "asset_id": 926554822
+      }
+    },
     {
       "id": "asus-n551jm-rev2-0-repair-guide-04f03f",
       "title": "Asus N551JM REV2.0 Repair Guide",
