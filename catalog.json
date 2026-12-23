@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:33:17Z",
+  "updated": "2026-12-23T12:33:31Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-s7220-quanta-fj3-rev1a-aebeaa",
+      "title": "Fujitsu LifeBook S7220 Quanta FJ3 Rev1A schematic",
+      "description": "",
+      "added": "2026-12-23T12:33:25Z",
+      "updated": "2026-12-23T12:33:25Z",
+      "release_id": 494555948,
+      "tag": "m-fujitsu-lifebook-s7220-quanta-fj3-rev1a-aebeaa",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_S7220_Quanta_FJ3_Rev1A_schematic.pdf",
+        "original_name": "Fujitsu LifeBook S7220 Quanta FJ3 Rev1A schematic.pdf",
+        "size": 1669833,
+        "sha256": "1bca00508e8617283d4e91839c5e444fc7affcf56ff25d632d54a4c887f97485",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-s7220-quanta-fj3-rev1a-aebeaa/Fujitsu_LifeBook_S7220_Quanta_FJ3_Rev1A_schematic.pdf",
+        "asset_id": 927932518
+      }
+    },
     {
       "id": "fujitsu-lifebook-s7110-s7111-rev03-schem-9c042b",
       "title": "Fujitsu LifeBook S7110_S7111 Rev03 Schematic Diagram",
