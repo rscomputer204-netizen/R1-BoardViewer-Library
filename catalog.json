@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:55Z",
+  "updated": "2026-12-23T08:26:02Z",
   "models": [
+    {
+      "id": "z62h-unlocked-2a8fb6",
+      "title": "z62h-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:25:59Z",
+      "updated": "2026-12-23T08:25:59Z",
+      "release_id": 494243759,
+      "tag": "m-z62h-unlocked-2a8fb6",
+      "board": null,
+      "pdf": {
+        "name": "z62h-unlocked.pdf",
+        "original_name": "z62h-unlocked.pdf",
+        "size": 702827,
+        "sha256": "48815bcdf3e3f3d727ef92e12d4a457ff816cff2ec64bf9add7a3946de719905",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z62h-unlocked-2a8fb6/z62h-unlocked.pdf",
+        "asset_id": 926755616
+      }
+    },
     {
       "id": "z62ha-f4d54e",
       "title": "Z62HA",
