@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:22:40Z",
+  "updated": "2026-12-23T07:22:47Z",
   "models": [
+    {
+      "id": "asus-f5vl-rev-1-0-536e08",
+      "title": "ASUS F5VL REV 1.0",
+      "description": "",
+      "added": "2026-12-23T07:22:44Z",
+      "updated": "2026-12-23T07:22:44Z",
+      "release_id": 494176703,
+      "tag": "m-asus-f5vl-rev-1-0-536e08",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F5VL_REV_1.0.pdf",
+        "original_name": "ASUS F5VL REV 1.0.pdf",
+        "size": 3570929,
+        "sha256": "5df626e9aae8752cda4b9949b6f083221f3f7fef82363a423fb93d85660c3b1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f5vl-rev-1-0-536e08/ASUS_F5VL_REV_1.0.pdf",
+        "asset_id": 926477292
+      }
+    },
     {
       "id": "asus-f5v-rev1-0-schematic-edfd7b",
       "title": "ASUS F5V Rev1.0 Schematic",
