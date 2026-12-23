@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:10:46Z",
+  "updated": "2026-12-23T16:11:02Z",
   "models": [
+    {
+      "id": "quanta-ql1-rev-1a-ef4f96",
+      "title": "QUANTA QL1 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:10:53Z",
+      "updated": "2026-12-23T16:10:53Z",
+      "release_id": 494861442,
+      "tag": "m-quanta-ql1-rev-1a-ef4f96",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_QL1_REV_1A.pdf",
+        "original_name": "QUANTA QL1 REV 1A.pdf",
+        "size": 726766,
+        "sha256": "4a854c57ee133a25e249e316bebc86c0bab75fcdc5d48a4f39433d6ac5ff77e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ql1-rev-1a-ef4f96/QUANTA_QL1_REV_1A.pdf",
+        "asset_id": 929022531
+      }
+    },
     {
       "id": "quanta-pl3-rev-a-b224cb",
       "title": "QUANTA PL3 REV A",
