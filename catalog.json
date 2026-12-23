@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:35:20Z",
+  "updated": "2026-12-23T18:35:34Z",
   "models": [
+    {
+      "id": "aspire-8730-8730z-cb3805",
+      "title": "Aspire 8730,8730Z",
+      "description": "",
+      "added": "2026-12-23T18:35:29Z",
+      "updated": "2026-12-23T18:35:29Z",
+      "release_id": 495050832,
+      "tag": "m-aspire-8730-8730z-cb3805",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_8730_8730Z.pdf",
+        "original_name": "Aspire 8730,8730Z.pdf",
+        "size": 810210,
+        "sha256": "fb01f1adbda9ca01c8b4fb80d4d7f77546cb072922b6a1b51471ed3ded9b20ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-8730-8730z-cb3805/Aspire_8730_8730Z.pdf",
+        "asset_id": 929745234
+      }
+    },
     {
       "id": "aspire-6930-6930g-6930z-6930zg-b127e9",
       "title": "Aspire 6930,6930G,6930Z,6930ZG",
