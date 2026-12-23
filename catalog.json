@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:57:01Z",
+  "updated": "2026-12-23T10:57:13Z",
   "models": [
+    {
+      "id": "dell-inspiron-2420-3420-wistron-dv14-mlk-ff7520",
+      "title": "Dell Inspiron 2420 3420 Wistron DV14 MLK DIS 11282-SC Schematics",
+      "description": "",
+      "added": "2026-12-23T10:57:07Z",
+      "updated": "2026-12-23T10:57:07Z",
+      "release_id": 494435458,
+      "tag": "m-dell-inspiron-2420-3420-wistron-dv14-mlk-ff7520",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_2420_3420_Wistron_DV14_MLK_DIS_11282-SC_Schematics.pdf",
+        "original_name": "Dell Inspiron 2420 3420 Wistron DV14 MLK DIS 11282-SC Schematics.pdf",
+        "size": 1528443,
+        "sha256": "9a07dc5276cd48cdc928625e5afcd6068f57b8f429e95540a735279458689fc6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2420-3420-wistron-dv14-mlk-ff7520/Dell_Inspiron_2420_3420_Wistron_DV14_MLK_DIS_11282-SC_Schematics.pdf",
+        "asset_id": 927472753
+      }
+    },
     {
       "id": "dell-inspiron-2410-schematics-e1c4c9",
       "title": "Dell Inspiron 2410 Schematics",
