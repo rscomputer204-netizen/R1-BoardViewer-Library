@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:55:15Z",
+  "updated": "2026-12-23T07:55:23Z",
   "models": [
+    {
+      "id": "asus-z61ae-rev2-0-schematic-diagram-8197e7",
+      "title": "ASUS Z61Ae Rev2.0 Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:55:20Z",
+      "updated": "2026-12-23T07:55:20Z",
+      "release_id": 494209932,
+      "tag": "m-asus-z61ae-rev2-0-schematic-diagram-8197e7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z61Ae_Rev2.0_Schematic_diagram.pdf",
+        "original_name": "ASUS Z61Ae Rev2.0 Schematic diagram.pdf",
+        "size": 927302,
+        "sha256": "f20441939002d92721ed308488a162d2323b26d47abb90c4b7c0d7f57503e995",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z61ae-rev2-0-schematic-diagram-8197e7/ASUS_Z61Ae_Rev2.0_Schematic_diagram.pdf",
+        "asset_id": 926620032
+      }
+    },
     {
       "id": "asus-x750la-x750lb-pegatron-x750lb-la-re-be2822",
       "title": "ASUS X750LA X750LB (PEGATRON X750LB LA REV 1.1)",
