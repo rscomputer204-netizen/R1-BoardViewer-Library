@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:39:45Z",
+  "updated": "2026-12-23T18:39:58Z",
   "models": [
+    {
+      "id": "la-h791p-rev20-d8ebdf",
+      "title": "LA-H791P Rev20",
+      "description": "",
+      "added": "2026-12-23T18:39:53Z",
+      "updated": "2026-12-23T18:39:53Z",
+      "release_id": 495056093,
+      "tag": "m-la-h791p-rev20-d8ebdf",
+      "board": {
+        "name": "LA-H791P_Rev20.bdv",
+        "original_name": "LA-H791P Rev20.bdv",
+        "size": 919755,
+        "sha256": "77fbd7e0b53f4eafee055ed21492ed59aacbec9f3fa23f49e7cf30c1a2133074",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-h791p-rev20-d8ebdf/LA-H791P_Rev20.bdv",
+        "asset_id": 929766616
+      },
+      "pdf": null
+    },
     {
       "id": "la-d641p-r10-b1bebd",
       "title": "LA-D641P R10",
