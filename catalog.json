@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:26Z",
+  "updated": "2026-12-23T15:09:36Z",
   "models": [
+    {
+      "id": "hp-hdx9000-inventec-orion-vcc-peg-rev-x0-626bcf",
+      "title": "HP HDX9000 Inventec ORION VCC_PEG Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:09:32Z",
+      "updated": "2026-12-23T15:09:32Z",
+      "release_id": 494775007,
+      "tag": "m-hp-hdx9000-inventec-orion-vcc-peg-rev-x0-626bcf",
+      "board": null,
+      "pdf": {
+        "name": "HP_HDX9000_Inventec_ORION_VCC_PEG_Rev_X01_Schematics.pdf",
+        "original_name": "HP HDX9000 Inventec ORION VCC_PEG Rev X01 Schematics.pdf",
+        "size": 1038894,
+        "sha256": "67888eace680e288b764959620ca6877760584353c2daf4913187ea59b113448",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-hdx9000-inventec-orion-vcc-peg-rev-x0-626bcf/HP_HDX9000_Inventec_ORION_VCC_PEG_Rev_X01_Schematics.pdf",
+        "asset_id": 928709242
+      }
+    },
     {
       "id": "hp-hdx16-quanta-ut6-da0ut6mb8e0-discrete-8a589a",
       "title": "HP HDX16 Quanta UT6 DA0UT6MB8E0 Discrete Rev E3A Schematics",
