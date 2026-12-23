@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:32:32Z",
+  "updated": "2026-12-23T17:32:43Z",
   "models": [
+    {
+      "id": "cat-s50-c00c5c",
+      "title": "CAT S50",
+      "description": "",
+      "added": "2026-12-23T17:32:39Z",
+      "updated": "2026-12-23T17:32:39Z",
+      "release_id": 494970105,
+      "tag": "m-cat-s50-c00c5c",
+      "board": null,
+      "pdf": {
+        "name": "CAT_S50.pdf",
+        "original_name": "CAT S50.pdf",
+        "size": 1705567,
+        "sha256": "d4da8c18229de7bc61b79d62b10a6337ed9d9ea8d41820a989064a408b5aeec5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-s50-c00c5c/CAT_S50.pdf",
+        "asset_id": 929441579
+      }
+    },
     {
       "id": "cat-s41-cat-s41-user-guide-d5b06c",
       "title": "Cat S41 - Cat S41 User Guide",
