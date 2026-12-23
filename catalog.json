@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:26Z",
+  "updated": "2026-12-23T07:47:35Z",
   "models": [
+    {
+      "id": "asus-t75al2-rev-6-0-bb638a",
+      "title": "ASUS T75AL2 REV 6.0",
+      "description": "",
+      "added": "2026-12-23T07:47:30Z",
+      "updated": "2026-12-23T07:47:30Z",
+      "release_id": 494202074,
+      "tag": "m-asus-t75al2-rev-6-0-bb638a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T75AL2_REV_6.0.pdf",
+        "original_name": "ASUS T75AL2 REV 6.0 .pdf",
+        "size": 924839,
+        "sha256": "a8e9edf23464566abc9e1c2ebf7adf44fc200ddb4698b41c4c99fe0420a1c295",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t75al2-rev-6-0-bb638a/ASUS_T75AL2_REV_6.0.pdf",
+        "asset_id": 926587667
+      }
+    },
     {
       "id": "asus-t53s-rev1-2-schematic-diagram-27c893",
       "title": "ASUS T53S Rev1.2 Schematic Diagram",
