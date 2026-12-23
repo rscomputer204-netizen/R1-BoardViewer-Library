@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:32:50Z",
+  "updated": "2026-12-23T13:32:58Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8inxp-rev-1-01-8ea530",
+      "title": "GIGABYTE GA-8INXP - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:32:55Z",
+      "updated": "2026-12-23T13:32:55Z",
+      "release_id": 494637002,
+      "tag": "m-gigabyte-ga-8inxp-rev-1-01-8ea530",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8INXP_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8INXP - REV 1.01.pdf",
+        "size": 1001833,
+        "sha256": "896bbcb1d1423c306fa88900d549545de7a0ca77168e5a78320e7cbeedaa1091",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8inxp-rev-1-01-8ea530/GIGABYTE_GA-8INXP_-_REV_1.01.pdf",
+        "asset_id": 928218805
+      }
+    },
     {
       "id": "gigabyte-ga-8ilmt4-rev-1-0-2f8df3",
       "title": "GIGABYTE GA-8ILMT4 - REV 1.0",
