@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:47Z",
+  "updated": "2026-12-23T07:37:55Z",
   "models": [
+    {
+      "id": "asus-maximus-vii-hero-rev-1-01a-repair-g-e91850",
+      "title": "Asus Maximus VII Hero Rev 1.01A Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:37:52Z",
+      "updated": "2026-12-23T07:37:52Z",
+      "release_id": 494192202,
+      "tag": "m-asus-maximus-vii-hero-rev-1-01a-repair-g-e91850",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Maximus_VII_Hero_Rev_1.01A_Repair_Guide.pdf",
+        "original_name": "Asus Maximus VII Hero Rev 1.01A Repair Guide.pdf",
+        "size": 723720,
+        "sha256": "85ccccd52dadb9fa17e6ffe37ce5a12c7929f4dcf2be27bdbd6d87c5cb2100fe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-maximus-vii-hero-rev-1-01a-repair-g-e91850/Asus_Maximus_VII_Hero_Rev_1.01A_Repair_Guide.pdf",
+        "asset_id": 926546883
+      }
+    },
     {
       "id": "asus-maximus-vi-formula-rev-1-01a-repair-f86b38",
       "title": "Asus Maximus VI Formula Rev 1.01A Repair Guide",
