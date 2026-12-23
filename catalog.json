@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:13:24Z",
+  "updated": "2026-12-23T17:13:34Z",
   "models": [
+    {
+      "id": "apc-back-ups-rs500-br500i-rev-5-0-4d0970",
+      "title": "APC BACK-UPS RS500 BR500I REV.5.0",
+      "description": "",
+      "added": "2026-12-23T17:13:29Z",
+      "updated": "2026-12-23T17:13:29Z",
+      "release_id": 494944990,
+      "tag": "m-apc-back-ups-rs500-br500i-rev-5-0-4d0970",
+      "board": null,
+      "pdf": {
+        "name": "APC_BACK-UPS_RS500_BR500I_REV.5.0.pdf",
+        "original_name": "APC BACK-UPS RS500 BR500I REV.5.0.pdf",
+        "size": 271139,
+        "sha256": "e86894dbb79887d4946397ffcf2f1219cef9b85372c39dc05438ac9bc28fb3a9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-back-ups-rs500-br500i-rev-5-0-4d0970/APC_BACK-UPS_RS500_BR500I_REV.5.0.pdf",
+        "asset_id": 929345443
+      }
+    },
     {
       "id": "apc-back-ups-pro-500va-bp500i-b98c5d",
       "title": "APC BACK-UPS PRO 500VA BP500I",
