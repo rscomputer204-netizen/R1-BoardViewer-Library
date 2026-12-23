@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:08:43Z",
+  "updated": "2026-12-23T08:08:50Z",
   "models": [
+    {
+      "id": "asus-p704-unlocked-c9d7ba",
+      "title": "asus-p704-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:08:47Z",
+      "updated": "2026-12-23T08:08:47Z",
+      "release_id": 494224164,
+      "tag": "m-asus-p704-unlocked-c9d7ba",
+      "board": null,
+      "pdf": {
+        "name": "asus-p704-unlocked.pdf",
+        "original_name": "asus-p704-unlocked.pdf",
+        "size": 675502,
+        "sha256": "4b19564ee48e15e311ddf096b094e9ef17d7984ecfa97bcdc43779e51cf7469d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p704-unlocked-c9d7ba/asus-p704-unlocked.pdf",
+        "asset_id": 926677208
+      }
+    },
     {
       "id": "asus-p701-unlocked-c9a7d9",
       "title": "asus-p701-unlocked",
