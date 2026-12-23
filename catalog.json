@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:53:10Z",
+  "updated": "2026-12-23T14:53:22Z",
   "models": [
+    {
+      "id": "hp-compaq-v3000-v3500-amd-dv2000-amd-wis-898412",
+      "title": "HP Compaq V3000 V3500 (AMD) Dv2000 (AMD) WISTRON TIBET Rev SA Schematics",
+      "description": "",
+      "added": "2026-12-23T14:53:17Z",
+      "updated": "2026-12-23T14:53:17Z",
+      "release_id": 494751299,
+      "tag": "m-hp-compaq-v3000-v3500-amd-dv2000-amd-wis-898412",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_V3000_V3500_AMD_Dv2000_AMD_WISTRON_TIBET_Rev_SA_Schematics.pdf",
+        "original_name": "HP Compaq V3000 V3500 (AMD) Dv2000 (AMD) WISTRON TIBET Rev SA Schematics.pdf",
+        "size": 783396,
+        "sha256": "cbc4a159a35d5989831e99066b5c4980ed0df3bbaf23a1a0b6804b6f0bae82f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-v3000-v3500-amd-dv2000-amd-wis-898412/HP_Compaq_V3000_V3500_AMD_Dv2000_AMD_WISTRON_TIBET_Rev_SA_Schematics.pdf",
+        "asset_id": 928624998
+      }
+    },
     {
       "id": "hp-compaq-v3000-amd-winstrom-shiba-05234-ef6628",
       "title": "HP COMPAQ V3000 AMD WINSTROM SHIBA 05234 Rev SC Schematics",
