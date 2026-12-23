@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:01:37Z",
+  "updated": "2026-12-23T08:01:45Z",
   "models": [
+    {
+      "id": "asus-zenpad-3s-10-lte-z500kl-asus-zenpad-69d528",
+      "title": "Asus ZenPad 3S 10 LTE Z500KL - Asus ZenPad 3S 10 LTE Z500KL",
+      "description": "",
+      "added": "2026-12-23T08:01:42Z",
+      "updated": "2026-12-23T08:01:42Z",
+      "release_id": 494216594,
+      "tag": "m-asus-zenpad-3s-10-lte-z500kl-asus-zenpad-69d528",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenPad_3S_10_LTE_Z500KL_-_Asus_ZenPad_3S_10_LTE_Z500KL.pdf",
+        "original_name": "Asus ZenPad 3S 10 LTE Z500KL - Asus ZenPad 3S 10 LTE Z500KL.pdf",
+        "size": 1365699,
+        "sha256": "8068f37cac27bbc4cee0cdfc336e9287d48cdc2203e8909cd7a47b6b1fb91562",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenpad-3s-10-lte-z500kl-asus-zenpad-69d528/Asus_ZenPad_3S_10_LTE_Z500KL_-_Asus_ZenPad_3S_10_LTE_Z500KL.pdf",
+        "asset_id": 926645941
+      }
+    },
     {
       "id": "asus-zenpad-3-8-0-z581kl-asus-zenpad-3-8-d6c3d7",
       "title": "Asus ZenPad 3 8.0 Z581KL - Asus ZenPad 3 8.0 Z581KL User Guide",
