@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:26:18Z",
+  "updated": "2026-12-23T13:26:32Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i865gvmk-775-rev-1-0-3aca91",
+      "title": "GIGABYTE GA-8I865GVMK-775 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:26:25Z",
+      "updated": "2026-12-23T13:26:25Z",
+      "release_id": 494628122,
+      "tag": "m-gigabyte-ga-8i865gvmk-775-rev-1-0-3aca91",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I865GVMK-775_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8I865GVMK-775 - REV 1.0.pdf",
+        "size": 1579369,
+        "sha256": "502c818f46f4406b3db64cf20ea0eb54820126a0cd38593e7b9ae7254ee8c22b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i865gvmk-775-rev-1-0-3aca91/GIGABYTE_GA-8I865GVMK-775_-_REV_1.0.pdf",
+        "asset_id": 928186318
+      }
+    },
     {
       "id": "gigabyte-ga-8i865gvmk-rev-1-0-faf38d",
       "title": "GIGABYTE GA-8I865GVMK - REV 1.0",
