@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:22:03Z",
+  "updated": "2026-12-23T07:22:10Z",
   "models": [
+    {
+      "id": "asus-f3t-mb-r2-0-4587e2",
+      "title": "ASUS F3T_MB_R2.0",
+      "description": "",
+      "added": "2026-12-23T07:22:06Z",
+      "updated": "2026-12-23T07:22:06Z",
+      "release_id": 494176100,
+      "tag": "m-asus-f3t-mb-r2-0-4587e2",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3T_MB_R2.0.pdf",
+        "original_name": "ASUS F3T_MB_R2.0.pdf",
+        "size": 1408608,
+        "sha256": "672c8ded1c300760719f0b9ca30a43b7fc7b8cd67eb44edc4b20c4e96a511a33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3t-mb-r2-0-4587e2/ASUS_F3T_MB_R2.0.pdf",
+        "asset_id": 926474613
+      }
+    },
     {
       "id": "asus-f3sv-f3sc-rev2-0-schematic-5deed3",
       "title": "ASUS F3Sv F3Sc Rev2.0 Schematic",
