@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:47:14Z",
+  "updated": "2026-12-23T15:47:30Z",
   "models": [
+    {
+      "id": "la-d707p-la-d704p-la-e811p-pdf-920e68",
+      "title": "LA-D707P _ LA-D704P_La-e811p PDF",
+      "description": "",
+      "added": "2026-12-23T15:47:21Z",
+      "updated": "2026-12-23T15:47:21Z",
+      "release_id": 494828673,
+      "tag": "m-la-d707p-la-d704p-la-e811p-pdf-920e68",
+      "board": null,
+      "pdf": {
+        "name": "LA-D707P_LA-D704P_La-e811p_PDF.pdf",
+        "original_name": "LA-D707P _ LA-D704P_La-e811p PDF .pdf",
+        "size": 2577233,
+        "sha256": "a2bb4017a94758a01cab34c0779ad7c597599d85f58f4de43d5d82f729d17016",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d707p-la-d704p-la-e811p-pdf-920e68/LA-D707P_LA-D704P_La-e811p_PDF.pdf",
+        "asset_id": 928902388
+      }
+    },
     {
       "id": "la-c482p-schematic-b4f55e",
       "title": "LA-C482P Schematic",
