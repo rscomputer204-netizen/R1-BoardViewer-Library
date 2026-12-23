@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:39:16Z",
+  "updated": "2026-12-23T10:39:29Z",
   "models": [
+    {
+      "id": "dell-3020-wistron-dih81r-tigris-sff-1212-be0d43",
+      "title": "DELL 3020 Wistron DIH81R_Tigris SFF 12125-1M",
+      "description": "",
+      "added": "2026-12-23T10:39:23Z",
+      "updated": "2026-12-23T10:39:23Z",
+      "release_id": 494413364,
+      "tag": "m-dell-3020-wistron-dih81r-tigris-sff-1212-be0d43",
+      "board": null,
+      "pdf": {
+        "name": "DELL_3020_Wistron_DIH81R_Tigris_SFF_12125-1M.pdf",
+        "original_name": "DELL 3020 Wistron DIH81R_Tigris SFF 12125-1M.pdf",
+        "size": 3160060,
+        "sha256": "6e1869cffe46ebd2cfa04b3790527281bfa7fcf251b4c4669cbc5bdbddf03f1b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-3020-wistron-dih81r-tigris-sff-1212-be0d43/DELL_3020_Wistron_DIH81R_Tigris_SFF_12125-1M.pdf",
+        "asset_id": 927385356
+      }
+    },
     {
       "id": "dell-1450-h901l-arrandale-uma-schematics-789bec",
       "title": "Dell 1450 H901L Arrandale UMA Schematics",
