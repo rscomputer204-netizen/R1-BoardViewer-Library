@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:51:37Z",
+  "updated": "2026-12-23T14:51:48Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq20-hp-2230s-6050a22-bf2999",
+      "title": "HP Compaq Presario CQ20 HP 2230S 6050A2200001-MB-A03 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:51:44Z",
+      "updated": "2026-12-23T14:51:44Z",
+      "release_id": 494749090,
+      "tag": "m-hp-compaq-presario-cq20-hp-2230s-6050a22-bf2999",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ20_HP_2230S_6050A2200001-MB-A03_Schematic.pdf",
+        "original_name": "HP Compaq Presario CQ20 HP 2230S 6050A2200001-MB-A03 Schematic.pdf",
+        "size": 731496,
+        "sha256": "a08d374fab931db29ef61e8df4831859cdcb004d54e2b988c9c3dffe7688653e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq20-hp-2230s-6050a22-bf2999/HP_Compaq_Presario_CQ20_HP_2230S_6050A2200001-MB-A03_Schematic.pdf",
+        "asset_id": 928617188
+      }
+    },
     {
       "id": "hp-compaq-presario-c700-compal-la-4031-r-cc6419",
       "title": "HP COMPAQ PRESARIO C700 COMPAL LA-4031 REV 1.0 Schematics",
