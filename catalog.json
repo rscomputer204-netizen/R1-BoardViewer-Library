@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:07:28Z",
+  "updated": "2026-12-23T12:07:41Z",
   "models": [
+    {
+      "id": "wistron-southpeak13-tgl-a00-19817-17f112",
+      "title": "Wistron SouthPeak13 TGL A00 19817",
+      "description": "",
+      "added": "2026-12-23T12:07:34Z",
+      "updated": "2026-12-23T12:07:34Z",
+      "release_id": 494522869,
+      "tag": "m-wistron-southpeak13-tgl-a00-19817-17f112",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_SouthPeak13_TGL_A00_19817.pdf",
+        "original_name": "Wistron SouthPeak13 TGL A00 19817.pdf",
+        "size": 4709781,
+        "sha256": "9874cf114c185a3d465cb3ed3e811c02eb140a6e33e1746cac97b53b36018af4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-southpeak13-tgl-a00-19817-17f112/Wistron_SouthPeak13_TGL_A00_19817.pdf",
+        "asset_id": 927810686
+      }
+    },
     {
       "id": "wistron-rosa-mission-hills-sawgrass-rev-c8e122",
       "title": "WISTRON ROSA MISSION HILLS-SAWGRASS REV. SA",
