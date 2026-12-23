@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:15Z",
+  "updated": "2026-12-23T11:05:24Z",
   "models": [
+    {
+      "id": "dell-inspiron-m5030-dj-09296-sa-48-4em07-557cc4",
+      "title": "Dell Inspiron M5030 DJ 09296-SA 48.4EM07.0SA UMA Rev X00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:05:20Z",
+      "updated": "2026-12-23T11:05:20Z",
+      "release_id": 494446051,
+      "tag": "m-dell-inspiron-m5030-dj-09296-sa-48-4em07-557cc4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M5030_DJ_09296-SA_48.4EM07.0SA_UMA_Rev_X00_Schematics.pdf",
+        "original_name": "Dell Inspiron M5030 DJ 09296-SA 48.4EM07.0SA UMA Rev X00 Schematics.pdf",
+        "size": 1138790,
+        "sha256": "dc93955f615414e21c9def8caabdb8c07fe722f03c6a7f546edb59beec349de3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m5030-dj-09296-sa-48-4em07-557cc4/Dell_Inspiron_M5030_DJ_09296-SA_48.4EM07.0SA_UMA_Rev_X00_Schematics.pdf",
+        "asset_id": 927516250
+      }
+    },
     {
       "id": "dell-inspiron-m5030-amd-10211-1-48-4em18-b0d670",
       "title": "Dell Inspiron M5030 AMD 10211-1 48.4EM18.110 Schematics",
