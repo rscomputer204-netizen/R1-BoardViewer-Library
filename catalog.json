@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:16:23Z",
+  "updated": "2026-12-23T11:16:34Z",
   "models": [
+    {
+      "id": "dell-latitude-d620-compal-la-2792-rev-1-6ab1d8",
+      "title": "Dell Latitude D620 Compal LA-2792 Rev 1.0 Discrete Schematic",
+      "description": "",
+      "added": "2026-12-23T11:16:30Z",
+      "updated": "2026-12-23T11:16:30Z",
+      "release_id": 494459878,
+      "tag": "m-dell-latitude-d620-compal-la-2792-rev-1-6ab1d8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D620_Compal_LA-2792_Rev_1.0_Discrete_Schematic.pdf",
+        "original_name": "Dell Latitude D620 Compal LA-2792 Rev 1.0 Discrete Schematic.pdf",
+        "size": 1041566,
+        "sha256": "5af747589e5a700e9e041863bb5e9c5dcddbe2f7522dcdcbfaa15db5519cb21f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d620-compal-la-2792-rev-1-6ab1d8/Dell_Latitude_D620_Compal_LA-2792_Rev_1.0_Discrete_Schematic.pdf",
+        "asset_id": 927569083
+      }
+    },
     {
       "id": "dell-latitude-d620-compal-la-2791-rev-1-0978c4",
       "title": "Dell Latitude D620 Compal LA-2791 Rev 1.0 UMA Schematic",
