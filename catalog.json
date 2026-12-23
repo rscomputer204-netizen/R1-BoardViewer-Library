@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:17:09Z",
+  "updated": "2026-12-23T08:17:18Z",
   "models": [
+    {
+      "id": "k72jk-unlocked-45ee89",
+      "title": "k72jk-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:17:14Z",
+      "updated": "2026-12-23T08:17:14Z",
+      "release_id": 494233399,
+      "tag": "m-k72jk-unlocked-45ee89",
+      "board": null,
+      "pdf": {
+        "name": "k72jk-unlocked.pdf",
+        "original_name": "k72jk-unlocked.pdf",
+        "size": 1351981,
+        "sha256": "38246a387be26b9dc97028e2677d9fc14f0bad4cb0ff9c6d129fb8be50e67b98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k72jk-unlocked-45ee89/k72jk-unlocked.pdf",
+        "asset_id": 926714011
+      }
+    },
     {
       "id": "k42jv-unlocked-a99fab",
       "title": "k42jv-unlocked",
