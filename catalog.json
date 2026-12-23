@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:02Z",
+  "updated": "2026-12-23T07:58:09Z",
   "models": [
+    {
+      "id": "asus-z96jm-ae646e",
+      "title": "asus Z96Jm",
+      "description": "",
+      "added": "2026-12-23T07:58:06Z",
+      "updated": "2026-12-23T07:58:06Z",
+      "release_id": 494212663,
+      "tag": "m-asus-z96jm-ae646e",
+      "board": null,
+      "pdf": {
+        "name": "asus_Z96Jm.pdf",
+        "original_name": "asus Z96Jm.pdf",
+        "size": 920022,
+        "sha256": "b929749a22e10e1c55d4a832df32179c92f6ca31fe809a64517878ce3a5c2e49",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z96jm-ae646e/asus_Z96Jm.pdf",
+        "asset_id": 926630762
+      }
+    },
     {
       "id": "asus-z96jm-rev1-0-schematic-diagram-6d8eac",
       "title": "ASUS Z96Jm Rev1.0 Schematic Diagram",
