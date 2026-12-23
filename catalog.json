@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:57:06Z",
+  "updated": "2026-12-23T14:57:19Z",
   "models": [
+    {
+      "id": "hp-dv3000-intel-inventec-diablo-13-3-si-15cf7b",
+      "title": "HP DV3000 Intel INVENTEC DIABLO 13.3 SI Build Rev AX1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:57:14Z",
+      "updated": "2026-12-23T14:57:14Z",
+      "release_id": 494756879,
+      "tag": "m-hp-dv3000-intel-inventec-diablo-13-3-si-15cf7b",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV3000_Intel_INVENTEC_DIABLO_13.3_SI_Build_Rev_AX1_Schematics.pdf",
+        "original_name": "HP DV3000 Intel INVENTEC DIABLO 13.3 SI Build Rev AX1 Schematics.pdf",
+        "size": 969192,
+        "sha256": "3ee678eca9349ce9f3ccb00baa0c2bdb25961537899eb326da6bf4003645c231",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv3000-intel-inventec-diablo-13-3-si-15cf7b/HP_DV3000_Intel_INVENTEC_DIABLO_13.3_SI_Build_Rev_AX1_Schematics.pdf",
+        "asset_id": 928643942
+      }
+    },
     {
       "id": "hp-dv1000-wistron-leopard3-schematics-314f32",
       "title": "HP DV1000 Wistron Leopard3 Schematics",
