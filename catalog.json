@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:15Z",
+  "updated": "2026-12-23T08:00:27Z",
   "models": [
+    {
+      "id": "asus-zenfone-6-user-manual-1-286864",
+      "title": "Asus ZenFone 6 User Manual (1)",
+      "description": "",
+      "added": "2026-12-23T08:00:21Z",
+      "updated": "2026-12-23T08:00:21Z",
+      "release_id": 494215128,
+      "tag": "m-asus-zenfone-6-user-manual-1-286864",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_6_User_Manual_1.pdf",
+        "original_name": "Asus ZenFone 6 User Manual (1).pdf",
+        "size": 1086357,
+        "sha256": "9349c3a1c6c017a0b94670dccd7b9822929db43dc4cc6861d7822a4d6c40e480",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-6-user-manual-1-286864/Asus_ZenFone_6_User_Manual_1.pdf",
+        "asset_id": 926639938
+      }
+    },
     {
       "id": "asus-zenfone-5-user-manual-6781f8",
       "title": "Asus ZenFone 5 User Manual",
