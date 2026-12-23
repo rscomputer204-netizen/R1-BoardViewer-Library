@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:53Z",
+  "updated": "2026-12-23T12:14:02Z",
   "models": [
+    {
+      "id": "dell-xps13-la-b441p-boardview-bdv-cad-67e14f",
+      "title": "DELL XPS13 LA B441P BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T12:13:57Z",
+      "updated": "2026-12-23T12:13:57Z",
+      "release_id": 494530659,
+      "tag": "m-dell-xps13-la-b441p-boardview-bdv-cad-67e14f",
+      "board": {
+        "name": "DELL_XPS13_LA_B441P_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "DELL XPS13 LA B441P BOARDVIEW(BDV)(.CAD).cad",
+        "size": 1703559,
+        "sha256": "b28b339cf79e5da62512187587ec0e67183770169cd5e2668d66cc8b54c03b0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps13-la-b441p-boardview-bdv-cad-67e14f/DELL_XPS13_LA_B441P_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 927840722
+      },
+      "pdf": null
+    },
     {
       "id": "dell-xps-15-9550-aam00-la-c361p-2014-05-ae56b5",
       "title": "Dell XPS 15 9550 AAM00 LA-C361P 2014-05-22",
