@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:18:53Z",
+  "updated": "2026-12-23T07:19:00Z",
   "models": [
+    {
+      "id": "asus-eee-pc-1005ha-rev1-1g-schematic-2b7f05",
+      "title": "ASUS Eee PC 1005HA Rev1.1G schematic",
+      "description": "",
+      "added": "2026-12-23T07:18:57Z",
+      "updated": "2026-12-23T07:18:57Z",
+      "release_id": 494172837,
+      "tag": "m-asus-eee-pc-1005ha-rev1-1g-schematic-2b7f05",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Eee_PC_1005HA_Rev1.1G_schematic.pdf",
+        "original_name": "ASUS Eee PC 1005HA Rev1.1G schematic.pdf",
+        "size": 829355,
+        "sha256": "182aa5bf375152b82b18c4f2e478450e9e125ea84ee3cd0a288d491540891e6d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-1005ha-rev1-1g-schematic-2b7f05/ASUS_Eee_PC_1005HA_Rev1.1G_schematic.pdf",
+        "asset_id": 926461558
+      }
+    },
     {
       "id": "asus-eee-pc-1003ha-rev1-3g-schematic-f034c3",
       "title": "Asus Eee Pc 1003HA Rev1.3G schematic",
