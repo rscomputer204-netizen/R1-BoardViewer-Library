@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:08:29Z",
+  "updated": "2026-12-23T16:08:42Z",
   "models": [
+    {
+      "id": "quanta-lg2c-4c-14-15-6-uma-rev-1a-lg-s46-2be94c",
+      "title": "QUANTA LG2C 4C (14,15.6) UMA REV 1A (LG S460-L)",
+      "description": "",
+      "added": "2026-12-23T16:08:36Z",
+      "updated": "2026-12-23T16:08:36Z",
+      "release_id": 494858274,
+      "tag": "m-quanta-lg2c-4c-14-15-6-uma-rev-1a-lg-s46-2be94c",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_LG2C_4C_14_15.6_UMA_REV_1A_LG_S460-L.pdf",
+        "original_name": "QUANTA LG2C 4C (14,15.6) UMA REV 1A (LG S460-L).pdf",
+        "size": 779683,
+        "sha256": "05c978f4e3abcea40e70562fdb267216086704966d656a4794bd676f2f52b8ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-lg2c-4c-14-15-6-uma-rev-1a-lg-s46-2be94c/QUANTA_LG2C_4C_14_15.6_UMA_REV_1A_LG_S460-L.pdf",
+        "asset_id": 929011849
+      }
+    },
     {
       "id": "quanta-lg2-4-muxless-rev-3a-lg-s430-c90f57",
       "title": "QUANTA LG2 4 MUXLESS REV 3A (LG S430)",
