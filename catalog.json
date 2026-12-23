@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:55:08Z",
+  "updated": "2026-12-23T11:55:18Z",
   "models": [
+    {
+      "id": "la-b016p-r10-1020b-cad-bdv-de43b4",
+      "title": "LA-B016P R10-1020B CAD BDV",
+      "description": "",
+      "added": "2026-12-23T11:55:13Z",
+      "updated": "2026-12-23T11:55:13Z",
+      "release_id": 494507473,
+      "tag": "m-la-b016p-r10-1020b-cad-bdv-de43b4",
+      "board": {
+        "name": "LA-B016P_R10-1020B_CAD_BDV.cad",
+        "original_name": "LA-B016P R10-1020B CAD BDV .cad",
+        "size": 1877251,
+        "sha256": "011892c0f0c186c7d2898e24949b74c2a346f888a7b600cdb05e2b7d02ab408d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-b016p-r10-1020b-cad-bdv-de43b4/LA-B016P_R10-1020B_CAD_BDV.cad",
+        "asset_id": 927753069
+      },
+      "pdf": null
+    },
     {
       "id": "jk-14n-16nv-antman-14-16-203128-1-213102-75055f",
       "title": "JK_14N_16NV_&_Antman_14&16_203128_1_213102_1_213103_1 PDF",
