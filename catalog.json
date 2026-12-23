@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:48:33Z",
+  "updated": "2026-12-23T19:48:45Z",
   "models": [
+    {
+      "id": "dell-studio-1555-1557-1558-fm9b-mb-c-boa-44787f",
+      "title": "Dell Studio 1555 1557 1558 FM9B-MB-C boardview",
+      "description": "",
+      "added": "2026-12-23T19:48:41Z",
+      "updated": "2026-12-23T19:48:41Z",
+      "release_id": 495142679,
+      "tag": "m-dell-studio-1555-1557-1558-fm9b-mb-c-boa-44787f",
+      "board": {
+        "name": "Dell_Studio_1555_1557_1558_FM9B-MB-C_boardview.brd",
+        "original_name": "Dell Studio 1555 1557 1558 FM9B-MB-C boardview.brd",
+        "size": 238917,
+        "sha256": "edd1b58396b88c397ae469936c51adb5dc5c3e5204e576f0e928ea8fae8adefa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1555-1557-1558-fm9b-mb-c-boa-44787f/Dell_Studio_1555_1557_1558_FM9B-MB-C_boardview.brd",
+        "asset_id": 930094077
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e6540-la-9411p-a8855f",
       "title": "Dell Latitude E6540 LA-9411P",
