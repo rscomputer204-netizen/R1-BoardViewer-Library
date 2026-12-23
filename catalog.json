@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:35:22Z",
+  "updated": "2026-12-23T07:35:30Z",
   "models": [
+    {
+      "id": "asus-l3c-rev-3-3-0e79a6",
+      "title": "ASUS L3C REV 3.3",
+      "description": "",
+      "added": "2026-12-23T07:35:26Z",
+      "updated": "2026-12-23T07:35:26Z",
+      "release_id": 494189912,
+      "tag": "m-asus-l3c-rev-3-3-0e79a6",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_L3C_REV_3.3.pdf",
+        "original_name": "ASUS L3C REV 3.3 .pdf",
+        "size": 1313841,
+        "sha256": "11e09c8070b0f4f86bfe95823c5001bdb7d85ffae5ab521e45794e38ae3889a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-l3c-rev-3-3-0e79a6/ASUS_L3C_REV_3.3.pdf",
+        "asset_id": 926535753
+      }
+    },
     {
       "id": "asus-k401lb-repair-guide-cb2800",
       "title": "Asus K401LB Repair Guide",
