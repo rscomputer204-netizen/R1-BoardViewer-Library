@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:19:48Z",
+  "updated": "2026-12-23T08:19:58Z",
   "models": [
+    {
+      "id": "pins-31bb07",
+      "title": "Pins",
+      "description": "",
+      "added": "2026-12-23T08:19:54Z",
+      "updated": "2026-12-23T08:19:54Z",
+      "release_id": 494236390,
+      "tag": "m-pins-31bb07",
+      "board": {
+        "name": "Pins.asc",
+        "original_name": "Pins.asc",
+        "size": 798304,
+        "sha256": "6e0bdd3bb473c31c4dd381472716087f3bc8e80610fcf7f7aefee6d57ec55fbc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-pins-31bb07/Pins.asc",
+        "asset_id": 926726744
+      },
+      "pdf": null
+    },
     {
       "id": "pegatron-m52v-g60vx-unlocked-49866b",
       "title": "pegatron-m52v-g60vx-unlocked",
