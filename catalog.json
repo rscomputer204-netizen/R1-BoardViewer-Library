@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:14:08Z",
+  "updated": "2026-12-23T08:14:16Z",
   "models": [
+    {
+      "id": "f80q-ae0920",
+      "title": "F80Q",
+      "description": "",
+      "added": "2026-12-23T08:14:11Z",
+      "updated": "2026-12-23T08:14:11Z",
+      "release_id": 494229998,
+      "tag": "m-f80q-ae0920",
+      "board": null,
+      "pdf": {
+        "name": "F80Q.pdf",
+        "original_name": "F80Q.pdf",
+        "size": 1453572,
+        "sha256": "468eef358123da85caa3e6fe5de5f8cd6c43b75bde392899fb80034b5cfebdf6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f80q-ae0920/F80Q.pdf",
+        "asset_id": 926700623
+      }
+    },
     {
       "id": "f70sl-72bb64",
       "title": "F70SL",
