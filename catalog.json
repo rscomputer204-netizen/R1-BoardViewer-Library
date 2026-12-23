@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:47:00Z",
+  "updated": "2026-12-23T17:47:11Z",
   "models": [
+    {
+      "id": "e2100-service-schematics-rev0-7-efrcom-c2fecc",
+      "title": "E2100 Service Schematics rev0.7_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:47:08Z",
+      "updated": "2026-12-23T17:47:08Z",
+      "release_id": 494988578,
+      "tag": "m-e2100-service-schematics-rev0-7-efrcom-c2fecc",
+      "board": null,
+      "pdf": {
+        "name": "E2100_Service_Schematics_rev0.7_efrcom.pdf",
+        "original_name": "E2100 Service Schematics rev0.7_efrcom.pdf",
+        "size": 253238,
+        "sha256": "3fa353b9f30d4ffeec492b79fcf57753e4f5b3b4d542d5fbe59a2ab1fbb14cc3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2100-service-schematics-rev0-7-efrcom-c2fecc/E2100_Service_Schematics_rev0.7_efrcom.pdf",
+        "asset_id": 929511655
+      }
+    },
     {
       "id": "e1390-service-schematics-rev0-0-efrcom-04a67f",
       "title": "E1390 Service Schematics rev0.0_efrcom",
