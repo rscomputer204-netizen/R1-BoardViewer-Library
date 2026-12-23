@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:37Z",
+  "updated": "2026-12-23T11:18:48Z",
   "models": [
+    {
+      "id": "dell-latitude-e4300-jal10-compal-la-4151-5d63fa",
+      "title": "Dell Latitude E4300 JAL10 Compal LA-4151P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:18:43Z",
+      "updated": "2026-12-23T11:18:43Z",
+      "release_id": 494462713,
+      "tag": "m-dell-latitude-e4300-jal10-compal-la-4151-5d63fa",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E4300_JAL10_Compal_LA-4151P_Schematics.pdf",
+        "original_name": "Dell Latitude E4300 JAL10 Compal LA-4151P Schematics.pdf",
+        "size": 2854033,
+        "sha256": "7c3370aa4545cfde87cb4daa2adb9552824cf5d2ec0d017771359fe0f9b4f8d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e4300-jal10-compal-la-4151-5d63fa/Dell_Latitude_E4300_JAL10_Compal_LA-4151P_Schematics.pdf",
+        "asset_id": 927579265
+      }
+    },
     {
       "id": "dell-latitude-e4200-compal-la-4291p-rev-02c495",
       "title": "Dell Latitude E4200 Compal LA-4291P Rev 0.1 Schematic",
