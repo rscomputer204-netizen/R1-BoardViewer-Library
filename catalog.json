@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:56:48Z",
+  "updated": "2026-12-23T15:57:00Z",
   "models": [
+    {
+      "id": "quanta-ax3-winbledon-ax3-5-da0ax3mb6c2-d-3a769d",
+      "title": "QUANTA AX3 WINBLEDON AX3.5 - DA0AX3MB6C2 DDR3 - REV 1A",
+      "description": "",
+      "added": "2026-12-23T15:56:56Z",
+      "updated": "2026-12-23T15:56:56Z",
+      "release_id": 494842351,
+      "tag": "m-quanta-ax3-winbledon-ax3-5-da0ax3mb6c2-d-3a769d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_AX3_WINBLEDON_AX3.5_-_DA0AX3MB6C2_DDR3_-_REV_1A.pdf",
+        "original_name": "QUANTA AX3 WINBLEDON AX3.5 - DA0AX3MB6C2 DDR3 - REV 1A.pdf",
+        "size": 1144195,
+        "sha256": "d1f88318ea19f59dce7482d890bc089e59a31be57a70f034d93fd7bbe898b391",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ax3-winbledon-ax3-5-da0ax3mb6c2-d-3a769d/QUANTA_AX3_WINBLEDON_AX3.5_-_DA0AX3MB6C2_DDR3_-_REV_1A.pdf",
+        "asset_id": 928951189
+      }
+    },
     {
       "id": "quanta-at6-rev-1a-ab7307",
       "title": "QUANTA AT6 - REV 1A",
