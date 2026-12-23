@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:16:08Z",
+  "updated": "2026-12-23T16:16:25Z",
   "models": [
+    {
+      "id": "quanta-u72-da0u72mb6d0-rev-1a-hp-14-f023-0612c0",
+      "title": "QUANTA U72 DA0U72MB6D0 REV 1A (HP 14-F023CL)",
+      "description": "",
+      "added": "2026-12-23T16:16:19Z",
+      "updated": "2026-12-23T16:16:19Z",
+      "release_id": 494868902,
+      "tag": "m-quanta-u72-da0u72mb6d0-rev-1a-hp-14-f023-0612c0",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_U72_DA0U72MB6D0_REV_1A_HP_14-F023CL.pdf",
+        "original_name": "QUANTA U72 DA0U72MB6D0 REV 1A (HP 14-F023CL).pdf",
+        "size": 956589,
+        "sha256": "0f460cae6ac0a44c7d9f382cde48e74966a93fa2e3d0b6b6a2c6fc0867ed4ea3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-u72-da0u72mb6d0-rev-1a-hp-14-f023-0612c0/QUANTA_U72_DA0U72MB6D0_REV_1A_HP_14-F023CL.pdf",
+        "asset_id": 929051215
+      }
+    },
     {
       "id": "quanta-tw7-rev-3a-aristo-prestige-1800-cee065",
       "title": "QUANTA TW7 - REV 3A (ARISTO PRESTIGE 1800)",
