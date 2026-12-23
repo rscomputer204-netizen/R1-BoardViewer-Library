@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:16Z",
+  "updated": "2026-12-23T07:20:24Z",
   "models": [
+    {
+      "id": "asus-eeepc-1008ha-power-board-57c3c9",
+      "title": "Asus EEEPC 1008ha - Power Board",
+      "description": "",
+      "added": "2026-12-23T07:20:21Z",
+      "updated": "2026-12-23T07:20:21Z",
+      "release_id": 494174313,
+      "tag": "m-asus-eeepc-1008ha-power-board-57c3c9",
+      "board": null,
+      "pdf": {
+        "name": "Asus_EEEPC_1008ha_-_Power_Board.pdf",
+        "original_name": "Asus EEEPC 1008ha - Power Board.pdf",
+        "size": 109872,
+        "sha256": "370de583f22802ceed1d90b38cd4def29bb2d9df56c37796f422cefb14c274c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eeepc-1008ha-power-board-57c3c9/Asus_EEEPC_1008ha_-_Power_Board.pdf",
+        "asset_id": 926467138
+      }
+    },
     {
       "id": "asus-eeebook-e402sa-repair-guide-d8c10a",
       "title": "Asus EeeBook E402SA Repair Guide",
