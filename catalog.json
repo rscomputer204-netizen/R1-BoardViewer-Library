@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:44:49Z",
+  "updated": "2026-12-23T15:45:00Z",
   "models": [
+    {
+      "id": "hp-zv6000-compal-la-2421-amd-k8-schemati-9098a7",
+      "title": "HP ZV6000 COMPAL LA-2421 AMD K8 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:44:56Z",
+      "updated": "2026-12-23T15:44:56Z",
+      "release_id": 494825420,
+      "tag": "m-hp-zv6000-compal-la-2421-amd-k8-schemati-9098a7",
+      "board": null,
+      "pdf": {
+        "name": "HP_ZV6000_COMPAL_LA-2421_AMD_K8_Schematics.pdf",
+        "original_name": "HP ZV6000 COMPAL LA-2421 AMD K8 Schematics.pdf",
+        "size": 841653,
+        "sha256": "abc5aaaf72368f82bcdd408289523a43bee4e678830df60e52694007655c024b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-zv6000-compal-la-2421-amd-k8-schemati-9098a7/HP_ZV6000_COMPAL_LA-2421_AMD_K8_Schematics.pdf",
+        "asset_id": 928888905
+      }
+    },
     {
       "id": "hp-zbook-17-g5-da0xw3mbag0-rev-g-boardvi-9c244d",
       "title": "HP ZBOOK 17 G5 DA0XW3MBAG0 REV G BOARDVIEW(BDV)(.CAD)",
