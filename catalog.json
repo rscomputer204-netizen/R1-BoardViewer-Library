@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:11Z",
+  "updated": "2026-12-23T08:05:21Z",
   "models": [
+    {
+      "id": "asus-k40aa-r1-2-schematics-a8f8ce",
+      "title": "asus_k40aa_r1.2_schematics",
+      "description": "",
+      "added": "2026-12-23T08:05:16Z",
+      "updated": "2026-12-23T08:05:16Z",
+      "release_id": 494220489,
+      "tag": "m-asus-k40aa-r1-2-schematics-a8f8ce",
+      "board": null,
+      "pdf": {
+        "name": "asus_k40aa_r1.2_schematics.pdf",
+        "original_name": "asus_k40aa_r1.2_schematics.pdf",
+        "size": 1344445,
+        "sha256": "35f1e7f38e30715fe0d9437e7d6f35f1570aee34c810238545f5d926c4986a98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40aa-r1-2-schematics-a8f8ce/asus_k40aa_r1.2_schematics.pdf",
+        "asset_id": 926661397
+      }
+    },
     {
       "id": "asus-f80s-f81s-rev-1-1-570400",
       "title": "ASUS_F80S_F81S_-_REV_1.1",
