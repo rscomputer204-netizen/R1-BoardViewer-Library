@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:34:53Z",
+  "updated": "2026-12-23T13:35:05Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ir533-rev-1-0-96cdc9",
+      "title": "GIGABYTE GA-8IR533 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:35:00Z",
+      "updated": "2026-12-23T13:35:00Z",
+      "release_id": 494639924,
+      "tag": "m-gigabyte-ga-8ir533-rev-1-0-96cdc9",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IR533_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8IR533 - REV 1.0.PDF",
+        "size": 660367,
+        "sha256": "47b6dbed4fe0e96fcc5fdfe3a36b1cb88b99c45b49d498c759937583085ce988",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ir533-rev-1-0-96cdc9/GIGABYTE_GA-8IR533_-_REV_1.0.pdf",
+        "asset_id": 928229196
+      }
+    },
     {
       "id": "gigabyte-ga-8ipe1000-g-r4-0-6f1fa1",
       "title": "GIGABYTE GA-8IPE1000-G R4.0",
