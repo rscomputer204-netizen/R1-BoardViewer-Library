@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:39:01Z",
+  "updated": "2026-12-23T18:39:16Z",
   "models": [
+    {
+      "id": "la-b731p-0331bc",
+      "title": "LA-B731P",
+      "description": "",
+      "added": "2026-12-23T18:39:11Z",
+      "updated": "2026-12-23T18:39:11Z",
+      "release_id": 495055245,
+      "tag": "m-la-b731p-0331bc",
+      "board": {
+        "name": "LA-B731P.bdv",
+        "original_name": "LA-B731P.bdv",
+        "size": 1034285,
+        "sha256": "96329832131e773bc2e34b6918ce2b3ba8be5f1f6997394f541b409933db78ee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-b731p-0331bc/LA-B731P.bdv",
+        "asset_id": 929764020
+      },
+      "pdf": null
+    },
     {
       "id": "la-j-h801p-rev1-0-a1f1e8",
       "title": "LA-(J)H801P_Rev1.0",
