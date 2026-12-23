@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:57:48Z",
+  "updated": "2026-12-23T16:58:03Z",
   "models": [
+    {
+      "id": "720s-13ikb-nm-b331-ds321-d599cc",
+      "title": "720S-13IKB NM-B331 DS321",
+      "description": "",
+      "added": "2026-12-23T16:57:57Z",
+      "updated": "2026-12-23T16:57:57Z",
+      "release_id": 494924729,
+      "tag": "m-720s-13ikb-nm-b331-ds321-d599cc",
+      "board": {
+        "name": "720S-13IKB_NM-B331_DS321.tvw",
+        "original_name": "720S-13IKB NM-B331 DS321.tvw",
+        "size": 7066262,
+        "sha256": "da1db369d33f2779b2899bc9015a945d8dcfa8b7a8a791dc454f2f944853fc34",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-720s-13ikb-nm-b331-ds321-d599cc/720S-13IKB_NM-B331_DS321.tvw",
+        "asset_id": 929263908
+      },
+      "pdf": null
+    },
     {
       "id": "309-7f8ae7",
       "title": "309按键板原理图",
