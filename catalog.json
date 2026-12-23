@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:46Z",
+  "updated": "2026-12-23T10:38:57Z",
   "models": [
+    {
+      "id": "dell-1000-1501-kirin-fx2-quanta-schemati-4ee2e6",
+      "title": "Dell 1000 1501 Kirin FX2 Quanta Schematics",
+      "description": "",
+      "added": "2026-12-23T10:38:52Z",
+      "updated": "2026-12-23T10:38:52Z",
+      "release_id": 494412778,
+      "tag": "m-dell-1000-1501-kirin-fx2-quanta-schemati-4ee2e6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_1000_1501_Kirin_FX2_Quanta_Schematics.pdf",
+        "original_name": "Dell 1000 1501 Kirin FX2 Quanta Schematics.pdf",
+        "size": 983464,
+        "sha256": "20c385b43edcf15752acfdd4eade7f148fd8ae232d9d431de3128aa4fdb04e18",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1000-1501-kirin-fx2-quanta-schemati-4ee2e6/Dell_1000_1501_Kirin_FX2_Quanta_Schematics.pdf",
+        "asset_id": 927382914
+      }
+    },
     {
       "id": "dell-14-hsw-la-b843p-schematic-88b2e0",
       "title": "Dell 14 hsw LA-B843P Schematic",
