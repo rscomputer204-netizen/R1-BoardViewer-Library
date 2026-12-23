@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:55:07Z",
+  "updated": "2026-12-23T07:55:15Z",
   "models": [
+    {
+      "id": "asus-x750la-x750lb-pegatron-x750lb-la-re-be2822",
+      "title": "ASUS X750LA X750LB (PEGATRON X750LB LA REV 1.1)",
+      "description": "",
+      "added": "2026-12-23T07:55:11Z",
+      "updated": "2026-12-23T07:55:11Z",
+      "release_id": 494209792,
+      "tag": "m-asus-x750la-x750lb-pegatron-x750lb-la-re-be2822",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X750LA_X750LB_PEGATRON_X750LB_LA_REV_1.1.pdf",
+        "original_name": "ASUS X750LA X750LB (PEGATRON X750LB LA  REV 1.1).pdf",
+        "size": 1980735,
+        "sha256": "bad120b8087dcb4fc40ace2c1414bc9fb2a69216d3ca85601287c88b4e4463e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x750la-x750lb-pegatron-x750lb-la-re-be2822/ASUS_X750LA_X750LB_PEGATRON_X750LB_LA_REV_1.1.pdf",
+        "asset_id": 926619505
+      }
+    },
     {
       "id": "asus-x556uv-x556uj-x556ua-x556ub-x556uf-1ed9e3",
       "title": "ASUS X556UV_X556UJ_X556UA_X556UB_X556UF_X556UQ_X556UQK_X556UR_REV3_1 PDF",
