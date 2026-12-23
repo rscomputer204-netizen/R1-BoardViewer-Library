@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:04:58Z",
+  "updated": "2026-12-23T16:05:11Z",
   "models": [
+    {
+      "id": "quanta-g38d-boardview-0cdbeb",
+      "title": "QUANTA G38D (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T16:05:07Z",
+      "updated": "2026-12-23T16:05:07Z",
+      "release_id": 494853588,
+      "tag": "m-quanta-g38d-boardview-0cdbeb",
+      "board": {
+        "name": "QUANTA_G38D_BOARDVIEW.brd",
+        "original_name": "QUANTA G38D (BOARDVIEW).brd",
+        "size": 463084,
+        "sha256": "32806b7a88c3222f8ce4781cff18632acb6ff97481e65d25329a9e5099a370e1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g38d-boardview-0cdbeb/QUANTA_G38D_BOARDVIEW.brd",
+        "asset_id": 928994906
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g35d-r1a-5d8df8",
       "title": "Quanta G35D r1A",
