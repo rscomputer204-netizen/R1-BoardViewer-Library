@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:43:48Z",
+  "updated": "2026-12-23T16:44:00Z",
   "models": [
+    {
+      "id": "11-05-gt-e2210-sound-problem-repair-guid-3e6e39",
+      "title": "(11-05)_GT-E2210_Sound_Problem_Repair_Guide_rev1.0",
+      "description": "",
+      "added": "2026-12-23T16:43:56Z",
+      "updated": "2026-12-23T16:43:56Z",
+      "release_id": 494906093,
+      "tag": "m-11-05-gt-e2210-sound-problem-repair-guid-3e6e39",
+      "board": null,
+      "pdf": {
+        "name": "11-05_GT-E2210_Sound_Problem_Repair_Guide_rev1.0.pdf",
+        "original_name": "(11-05)_GT-E2210_Sound_Problem_Repair_Guide_rev1.0.pdf",
+        "size": 54543,
+        "sha256": "a13941927202c79e8e1909b6861484991c9dc98d1905436c474d37c0a90e2b6f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-11-05-gt-e2210-sound-problem-repair-guid-3e6e39/11-05_GT-E2210_Sound_Problem_Repair_Guide_rev1.0.pdf",
+        "asset_id": 929190850
+      }
+    },
     {
       "id": "10-56-gt-e2370-water-ingress-warranty-gu-45e0df",
       "title": "(10-56) GT-E2370 Water ingress warranty guide_rev1.0",
