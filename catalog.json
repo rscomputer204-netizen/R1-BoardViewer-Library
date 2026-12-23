@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:22:47Z",
+  "updated": "2026-12-23T07:22:54Z",
   "models": [
+    {
+      "id": "asus-f5z-rev-2-0-d2a09f",
+      "title": "Asus F5Z - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:22:51Z",
+      "updated": "2026-12-23T07:22:51Z",
+      "release_id": 494176820,
+      "tag": "m-asus-f5z-rev-2-0-d2a09f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_F5Z_-_REV_2.0.pdf",
+        "original_name": "Asus F5Z - REV 2.0.pdf",
+        "size": 883346,
+        "sha256": "c314022aab54f2b26790008817f5d2ea389dd66daea6f9ea6a54d711b649d884",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f5z-rev-2-0-d2a09f/Asus_F5Z_-_REV_2.0.pdf",
+        "asset_id": 926477770
+      }
+    },
     {
       "id": "asus-f5vl-rev-1-0-536e08",
       "title": "ASUS F5VL REV 1.0",
