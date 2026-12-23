@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:49:12Z",
+  "updated": "2026-12-23T13:49:23Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ep43-ud3-rev-1-0-894b26",
+      "title": "GIGABYTE GA-EP43-UD3 REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:49:19Z",
+      "updated": "2026-12-23T13:49:19Z",
+      "release_id": 494659960,
+      "tag": "m-gigabyte-ga-ep43-ud3-rev-1-0-894b26",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-EP43-UD3_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-EP43-UD3 REV. 1.0.pdf",
+        "size": 952575,
+        "sha256": "4d660be58568b48bdeeb3bfee10c242b660f8a6ac630837ee287b7996cfafc5b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ep43-ud3-rev-1-0-894b26/GIGABYTE_GA-EP43-UD3_REV._1.0.pdf",
+        "asset_id": 928302140
+      }
+    },
     {
       "id": "gigabyte-ga-ep31-ds3l-23815c",
       "title": "GIGABYTE GA-EP31 DS3L",
