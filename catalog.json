@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:07:25Z",
+  "updated": "2026-12-23T15:07:35Z",
   "models": [
+    {
+      "id": "hp-g60-compaq-cq60-wistron-09233-hbu16-1-4fa458",
+      "title": "HP G60 Compaq CQ60 WISTRON 09233 HBU16-1.2 Intel UMA REV 1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:07:31Z",
+      "updated": "2026-12-23T15:07:31Z",
+      "release_id": 494772013,
+      "tag": "m-hp-g60-compaq-cq60-wistron-09233-hbu16-1-4fa458",
+      "board": null,
+      "pdf": {
+        "name": "HP_G60_Compaq_CQ60_WISTRON_09233_HBU16-1.2_Intel_UMA_REV_1_Schematics.pdf",
+        "original_name": "HP G60 Compaq CQ60 WISTRON 09233 HBU16-1.2 Intel UMA REV 1 Schematics.pdf",
+        "size": 1024261,
+        "sha256": "7617cda3ce0ab60f8d8a9349b3e8fa36707a2124fc0ba0127af3c4cfb7b80b50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g60-compaq-cq60-wistron-09233-hbu16-1-4fa458/HP_G60_Compaq_CQ60_WISTRON_09233_HBU16-1.2_Intel_UMA_REV_1_Schematics.pdf",
+        "asset_id": 928698321
+      }
+    },
     {
       "id": "hp-g42-g62-compaq-presario-cq42-quanta-a-1edb36",
       "title": "HP G42 G62 Compaq Presario CQ42 QUANTA AX1 REV 1A Intel UMA Discrete schematic",
