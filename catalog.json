@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:38Z",
+  "updated": "2026-12-23T08:24:47Z",
   "models": [
+    {
+      "id": "w7j-f3e1ec",
+      "title": "W7J",
+      "description": "",
+      "added": "2026-12-23T08:24:43Z",
+      "updated": "2026-12-23T08:24:43Z",
+      "release_id": 494242038,
+      "tag": "m-w7j-f3e1ec",
+      "board": null,
+      "pdf": {
+        "name": "W7J.pdf",
+        "original_name": "W7J.pdf",
+        "size": 1326752,
+        "sha256": "e08da04987578a236a9b23bb38be49b8ef1ccf259f55b49a5b331de33e9c5825",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-w7j-f3e1ec/W7J.pdf",
+        "asset_id": 926749884
+      }
+    },
     {
       "id": "w3v-a-124033",
       "title": "W3V-A",
