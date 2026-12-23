@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:17Z",
+  "updated": "2026-12-23T10:55:26Z",
   "models": [
+    {
+      "id": "dell-inspiron-1520-quanta-m08-discrete-s-2f7de3",
+      "title": "Dell Inspiron 1520 Quanta M08 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T10:55:23Z",
+      "updated": "2026-12-23T10:55:23Z",
+      "release_id": 494433265,
+      "tag": "m-dell-inspiron-1520-quanta-m08-discrete-s-2f7de3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1520_Quanta_M08_Discrete_Schematics.pdf",
+        "original_name": "Dell Inspiron 1520 Quanta M08 Discrete Schematics.pdf",
+        "size": 1170840,
+        "sha256": "4294dff4389c81fc7045c689b81c86fe62a9d46fbca61fa9f3b74f1031341332",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1520-quanta-m08-discrete-s-2f7de3/Dell_Inspiron_1520_Quanta_M08_Discrete_Schematics.pdf",
+        "asset_id": 927464632
+      }
+    },
     {
       "id": "dell-inspiron-1501-quanta-kirin-fx2-with-b2f6dc",
       "title": "DELL Inspiron 1501 Quanta KIRIN FX2 with NS Rev 1A Schematics",
