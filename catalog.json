@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:31:19Z",
+  "updated": "2026-12-23T10:31:29Z",
   "models": [
+    {
+      "id": "cedar-amd-13283-1-beema-a001-b6f6e6",
+      "title": "CEDAR AMD 13283-1 Beema_A001",
+      "description": "",
+      "added": "2026-12-23T10:31:24Z",
+      "updated": "2026-12-23T10:31:24Z",
+      "release_id": 494402125,
+      "tag": "m-cedar-amd-13283-1-beema-a001-b6f6e6",
+      "board": null,
+      "pdf": {
+        "name": "CEDAR_AMD_13283-1_Beema_A001.pdf",
+        "original_name": "CEDAR AMD 13283-1 Beema_A001.pdf",
+        "size": 1500302,
+        "sha256": "bc8b38b7c30064df183eee25013d0127ca8710b8a76a047e98267ada46efdf74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cedar-amd-13283-1-beema-a001-b6f6e6/CEDAR_AMD_13283-1_Beema_A001.pdf",
+        "asset_id": 927344770
+      }
+    },
     {
       "id": "caz20-la-e132p-rev-1-0-a00-bdv-cad-dde90f",
       "title": "CAZ20 LA-E132P (REV 1.0) (A00) (BDV)(.CAD)",
