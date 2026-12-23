@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:25:12Z",
+  "updated": "2026-12-23T07:25:20Z",
   "models": [
+    {
+      "id": "asus-f70sl-rev1-0-schematic-diagram-a6eb09",
+      "title": "ASUS F70SL Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:25:17Z",
+      "updated": "2026-12-23T07:25:17Z",
+      "release_id": 494179270,
+      "tag": "m-asus-f70sl-rev1-0-schematic-diagram-a6eb09",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F70SL_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS F70SL Rev1.0 Schematic Diagram.pdf",
+        "size": 1177669,
+        "sha256": "701e876109488c9e6ccae7f084ef6631c7f43e078d07c535c7f7445c7a0ef2b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f70sl-rev1-0-schematic-diagram-a6eb09/ASUS_F70SL_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926488818
+      }
+    },
     {
       "id": "asus-f9s-rev1-1-schematic-diagram-93aaec",
       "title": "ASUS F9S Rev1.1 Schematic Diagram",
