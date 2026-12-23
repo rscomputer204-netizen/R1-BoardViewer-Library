@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:26Z",
+  "updated": "2026-12-23T07:53:33Z",
   "models": [
+    {
+      "id": "asus-x540lj-rrpair-guide-ec64de",
+      "title": "ASUS X540LJ Rrpair Guide",
+      "description": "",
+      "added": "2026-12-23T07:53:29Z",
+      "updated": "2026-12-23T07:53:29Z",
+      "release_id": 494208139,
+      "tag": "m-asus-x540lj-rrpair-guide-ec64de",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X540LJ_Rrpair_Guide.pdf",
+        "original_name": "ASUS X540LJ Rrpair Guide.pdf",
+        "size": 584640,
+        "sha256": "e72a7a6422f421257bed9023cabdb23e5bb20daa6c62ca12440a1569dfe4ef52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x540lj-rrpair-guide-ec64de/ASUS_X540LJ_Rrpair_Guide.pdf",
+        "asset_id": 926612666
+      }
+    },
     {
       "id": "asus-x530fn-2-2-pdf-535476",
       "title": "ASUS X530FN_2.2 PDF",
