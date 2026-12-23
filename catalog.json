@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:21:32Z",
+  "updated": "2026-12-23T15:21:45Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv2000-965pm-compaq-v3000-96-69d1b6",
+      "title": "HP Pavilion dv2000 (965PM) Compaq V3000 (965PM) Discrete 06230 REV SC Schematics",
+      "description": "",
+      "added": "2026-12-23T15:21:40Z",
+      "updated": "2026-12-23T15:21:40Z",
+      "release_id": 494792787,
+      "tag": "m-hp-pavilion-dv2000-965pm-compaq-v3000-96-69d1b6",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv2000_965PM_Compaq_V3000_965PM_Discrete_06230_REV_SC_Schematics.pdf",
+        "original_name": "HP Pavilion dv2000 (965PM) Compaq V3000 (965PM) Discrete 06230 REV SC Schematics.pdf",
+        "size": 942102,
+        "sha256": "06e39d307dfdd4ee3e2c0cf1f9e854d624afa41613479784b62d95b406e0ada3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv2000-965pm-compaq-v3000-96-69d1b6/HP_Pavilion_dv2000_965PM_Compaq_V3000_965PM_Discrete_06230_REV_SC_Schematics.pdf",
+        "asset_id": 928770154
+      }
+    },
     {
       "id": "hp-pavilion-dv2000-965gm-wistron-pamirs-343cac",
       "title": "HP Pavilion DV2000 (965GM) WISTRON PAMIRS UMA 06228 REV SB Schematics",
