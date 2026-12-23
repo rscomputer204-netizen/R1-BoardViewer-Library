@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:42:01Z",
+  "updated": "2026-12-23T11:42:11Z",
   "models": [
+    {
+      "id": "dell-vostro-1500-compal-la-1452-rev-1c-s-ff4fc4",
+      "title": "Dell Vostro 1500 Compal LA-1452 Rev 1C Schematics",
+      "description": "",
+      "added": "2026-12-23T11:42:08Z",
+      "updated": "2026-12-23T11:42:08Z",
+      "release_id": 494491221,
+      "tag": "m-dell-vostro-1500-compal-la-1452-rev-1c-s-ff4fc4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1500_Compal_LA-1452_Rev_1C_Schematics.pdf",
+        "original_name": "Dell Vostro 1500 Compal LA-1452 Rev 1C Schematics.pdf",
+        "size": 692667,
+        "sha256": "9bba412c772166f77e166997fa35dd7c4e34278f41c49db35e3d83ad8a34e370",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1500-compal-la-1452-rev-1c-s-ff4fc4/Dell_Vostro_1500_Compal_LA-1452_Rev_1C_Schematics.pdf",
+        "asset_id": 927688353
+      }
+    },
     {
       "id": "dell-vostro-1500-compal-la-1452-rev-1-0-a7e2f6",
       "title": "Dell Vostro 1500 Compal LA-1452 Rev 1.0 Schematics",
