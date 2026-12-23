@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:53:22Z",
+  "updated": "2026-12-23T14:53:34Z",
   "models": [
+    {
+      "id": "hp-compaq-v3706tx-wistron-viking-pamirs-c145ec",
+      "title": "HP Compaq V3706TX Wistron Viking Pamirs-Discrete MV-5 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:53:30Z",
+      "updated": "2026-12-23T14:53:30Z",
+      "release_id": 494751621,
+      "tag": "m-hp-compaq-v3706tx-wistron-viking-pamirs-c145ec",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_V3706TX_Wistron_Viking_Pamirs-Discrete_MV-5_Schematic.pdf",
+        "original_name": "HP Compaq V3706TX Wistron Viking Pamirs-Discrete MV-5 Schematic.pdf",
+        "size": 1109671,
+        "sha256": "ec53d7b4efccccd9b9260bd3c1dfe5e4b6369d4949f0fe0dbfcf221ed1c9b04c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-v3706tx-wistron-viking-pamirs-c145ec/HP_Compaq_V3706TX_Wistron_Viking_Pamirs-Discrete_MV-5_Schematic.pdf",
+        "asset_id": 928626091
+      }
+    },
     {
       "id": "hp-compaq-v3000-v3500-amd-dv2000-amd-wis-898412",
       "title": "HP Compaq V3000 V3500 (AMD) Dv2000 (AMD) WISTRON TIBET Rev SA Schematics",
