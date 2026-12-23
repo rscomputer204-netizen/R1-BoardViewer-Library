@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:50Z",
+  "updated": "2026-12-23T07:51:59Z",
   "models": [
+    {
+      "id": "asus-x401a-repair-guide-1a2b9e",
+      "title": "Asus X401A repair guide",
+      "description": "",
+      "added": "2026-12-23T07:51:56Z",
+      "updated": "2026-12-23T07:51:56Z",
+      "release_id": 494206641,
+      "tag": "m-asus-x401a-repair-guide-1a2b9e",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X401A_repair_guide.pdf",
+        "original_name": "Asus X401A repair guide.pdf",
+        "size": 669742,
+        "sha256": "f3fe4f47f9f5b37e9465eed73ced82f01235c899238175af0538af1f171bb90e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x401a-repair-guide-1a2b9e/Asus_X401A_repair_guide.pdf",
+        "asset_id": 926606536
+      }
+    },
     {
       "id": "asus-x101ch-3-rev1-3g-schematic-diagram-ae44fe",
       "title": "Asus x101ch_3 Rev1.3G Schematic Diagram",
