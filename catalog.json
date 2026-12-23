@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:32Z",
+  "updated": "2026-12-23T07:51:42Z",
   "models": [
+    {
+      "id": "asus-x99-a-repair-guide-6f2a03",
+      "title": "Asus X99-A repair guide",
+      "description": "",
+      "added": "2026-12-23T07:51:38Z",
+      "updated": "2026-12-23T07:51:38Z",
+      "release_id": 494206333,
+      "tag": "m-asus-x99-a-repair-guide-6f2a03",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X99-A_repair_guide.pdf",
+        "original_name": "Asus X99-A repair guide.pdf",
+        "size": 999955,
+        "sha256": "b33cf817a2a87c4cbe039f7963ba9b1acb11b831f3ed6185e8209cf33453103d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x99-a-repair-guide-6f2a03/Asus_X99-A_repair_guide.pdf",
+        "asset_id": 926605430
+      }
+    },
     {
       "id": "asus-x51rl-rev2-0-schematic-diagram-55526a",
       "title": "ASUS X51RL Rev2.0 Schematic Diagram",
