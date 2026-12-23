@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:40:17Z",
+  "updated": "2026-12-23T12:40:27Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-si3655-ecs-f30ii0-reva-s-bec919",
+      "title": "Fujitsu Siemens Si3655 ECS F30II0 RevA Schematic",
+      "description": "",
+      "added": "2026-12-23T12:40:23Z",
+      "updated": "2026-12-23T12:40:23Z",
+      "release_id": 494565207,
+      "tag": "m-fujitsu-siemens-si3655-ecs-f30ii0-reva-s-bec919",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Si3655_ECS_F30II0_RevA_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Si3655 ECS F30II0 RevA Schematic.pdf",
+        "size": 802238,
+        "sha256": "8c8adc940af03f36aa46e457cc3eabad7ea11564d8c9454e319857cc7b34b4a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-si3655-ecs-f30ii0-reva-s-bec919/Fujitsu_Siemens_Si3655_ECS_F30II0_RevA_Schematic.pdf",
+        "asset_id": 927966494
+      }
+    },
     {
       "id": "fujitsu-siemens-si1848-uniwill-s50iax-re-674657",
       "title": "Fujitsu Siemens Si1848 Uniwill S50IAx RevD Schematic",
