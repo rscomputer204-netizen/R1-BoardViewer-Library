@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:16:55Z",
+  "updated": "2026-12-23T17:17:06Z",
   "models": [
+    {
+      "id": "at01-l2-service-manual-655fbc",
+      "title": "AT01 L2 Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:17:01Z",
+      "updated": "2026-12-23T17:17:01Z",
+      "release_id": 494949667,
+      "tag": "m-at01-l2-service-manual-655fbc",
+      "board": null,
+      "pdf": {
+        "name": "AT01_L2_Service_Manual.pdf",
+        "original_name": "AT01 L2 Service Manual.pdf",
+        "size": 1504880,
+        "sha256": "cd90813d4e3c4b42deb6373ecfb121bd6b4d98ba62648b37dcb53657aa5ec7a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-at01-l2-service-manual-655fbc/AT01_L2_Service_Manual.pdf",
+        "asset_id": 929362873
+      }
+    },
     {
       "id": "asus-g752vsk-rev2-0-schematic-1-1c2b3a",
       "title": "Asus G752VSK Rev2.0 Schematic (1)",
