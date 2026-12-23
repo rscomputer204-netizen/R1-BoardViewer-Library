@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:58:03Z",
+  "updated": "2026-12-23T16:58:18Z",
   "models": [
+    {
+      "id": "901-2f1959",
+      "title": "901按键板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:58:13Z",
+      "updated": "2026-12-23T16:58:13Z",
+      "release_id": 494925049,
+      "tag": "m-901-2f1959",
+      "board": null,
+      "pdf": {
+        "name": "901.pdf",
+        "original_name": "901按键板元件位号图.pdf",
+        "size": 26483,
+        "sha256": "b13cfe55e2767aa2b642cf2540434d70d6d488b285d45c01cdaaa2bfea27a04a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-901-2f1959/901.pdf",
+        "asset_id": 929265348
+      }
+    },
     {
       "id": "720s-13ikb-nm-b331-ds321-d599cc",
       "title": "720S-13IKB NM-B331 DS321",
