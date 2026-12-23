@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:27Z",
+  "updated": "2026-12-23T08:00:36Z",
   "models": [
+    {
+      "id": "asus-zenfone-ar-asus-zenfone-ar-user-gui-eabd23",
+      "title": "Asus ZenFone AR - Asus ZenFone AR User Guide",
+      "description": "",
+      "added": "2026-12-23T08:00:32Z",
+      "updated": "2026-12-23T08:00:32Z",
+      "release_id": 494215336,
+      "tag": "m-asus-zenfone-ar-asus-zenfone-ar-user-gui-eabd23",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_AR_-_Asus_ZenFone_AR_User_Guide.pdf",
+        "original_name": "Asus ZenFone AR - Asus ZenFone AR User Guide.pdf",
+        "size": 569336,
+        "sha256": "0ab4ff7334514b3b9895e7149f7565ca916451b161f7adaf6dc53d8092c24122",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-ar-asus-zenfone-ar-user-gui-eabd23/Asus_ZenFone_AR_-_Asus_ZenFone_AR_User_Guide.pdf",
+        "asset_id": 926640766
+      }
+    },
     {
       "id": "asus-zenfone-6-user-manual-1-286864",
       "title": "Asus ZenFone 6 User Manual (1)",
