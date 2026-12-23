@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:19:02Z",
+  "updated": "2026-12-23T13:19:14Z",
   "models": [
+    {
+      "id": "gigabyte-8simlh-p-rev-4-0-5b0fe6",
+      "title": "GIGABYTE 8SIMLH-P - REV 4.0",
+      "description": "",
+      "added": "2026-12-23T13:19:09Z",
+      "updated": "2026-12-23T13:19:09Z",
+      "release_id": 494617899,
+      "tag": "m-gigabyte-8simlh-p-rev-4-0-5b0fe6",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SIMLH-P_-_REV_4.0.pdf",
+        "original_name": "GIGABYTE 8SIMLH-P - REV 4.0.pdf",
+        "size": 761589,
+        "sha256": "be341bf177c24a352ad49bc781a1de4053ea55b0d11b228fee9d6a4a3e8fcb56",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8simlh-p-rev-4-0-5b0fe6/GIGABYTE_8SIMLH-P_-_REV_4.0.pdf",
+        "asset_id": 928149956
+      }
+    },
     {
       "id": "gigabyte-8simlh-rev-3-02-d2eb34",
       "title": "GIGABYTE 8SIMLH - REV 3.02",
