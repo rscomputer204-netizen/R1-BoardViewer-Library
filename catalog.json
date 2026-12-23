@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:54:11Z",
+  "updated": "2026-12-23T07:04:36Z",
   "models": [
+    {
+      "id": "900hd-unlocked-de2bc7",
+      "title": "900hd-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:04:31Z",
+      "updated": "2026-12-23T07:04:31Z",
+      "release_id": 494154616,
+      "tag": "m-900hd-unlocked-de2bc7",
+      "board": null,
+      "pdf": {
+        "name": "900hd-unlocked.pdf",
+        "original_name": "900hd-unlocked.pdf",
+        "size": 680411,
+        "sha256": "5aebb379878db632862dd93b0b7f6b5a64a7be1c5a6fa5fe901801315d36092e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-900hd-unlocked-de2bc7/900hd-unlocked.pdf",
+        "asset_id": 926399748
+      }
+    },
     {
       "id": "x1783-mlb-tksb-820-01958-a-pdf-83a878",
       "title": "X1783 MLB-TKSB 820-01958-A PDF",
