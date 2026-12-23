@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:33:17Z",
+  "updated": "2026-12-23T18:33:39Z",
   "models": [
+    {
+      "id": "acer-swift-go-14-sfg14-71-compal-ih4st-l-59506e",
+      "title": "Acer Swift Go 14 SFG14-71 Compal IH4ST LA-M721P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:33:33Z",
+      "updated": "2026-12-23T18:33:33Z",
+      "release_id": 495048529,
+      "tag": "m-acer-swift-go-14-sfg14-71-compal-ih4st-l-59506e",
+      "board": {
+        "name": "Acer_Swift_Go_14_SFG14-71_Compal_IH4ST_LA-M721P_Rev_1.0_BoardView.cad",
+        "original_name": "Acer Swift Go 14 SFG14-71 Compal IH4ST LA-M721P Rev 1.0 BoardView.cad",
+        "size": 870337,
+        "sha256": "d7f04fbe1cea52ac243434d6942a99d954c8e813422ee6124e82058b6203c2f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-swift-go-14-sfg14-71-compal-ih4st-l-59506e/Acer_Swift_Go_14_SFG14-71_Compal_IH4ST_LA-M721P_Rev_1.0_BoardView.cad",
+        "asset_id": 929736084
+      },
+      "pdf": null
+    },
     {
       "id": "acer-spin-5-sp515-51n-16932-buzz-dis-169-994283",
       "title": "Acer Spin 5 SP515-51N 16932 Buzz DIS 16932-1",
