@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:29:08Z",
+  "updated": "2026-12-23T15:29:19Z",
   "models": [
+    {
+      "id": "hp-probook-440-g1-da0u83mb6e0-bdv-ccd00a",
+      "title": "HP ProBook 440 G1 DA0U83MB6E0 (BDV)",
+      "description": "",
+      "added": "2026-12-23T15:29:14Z",
+      "updated": "2026-12-23T15:29:14Z",
+      "release_id": 494803259,
+      "tag": "m-hp-probook-440-g1-da0u83mb6e0-bdv-ccd00a",
+      "board": {
+        "name": "HP_ProBook_440_G1_DA0U83MB6E0_BDV.bdv",
+        "original_name": "HP ProBook 440 G1 DA0U83MB6E0 (BDV).bdv",
+        "size": 742429,
+        "sha256": "69ba115e551a7a958fe85d8a26f185606f20c36a15bd9bd24446fe18687d6ba6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g1-da0u83mb6e0-bdv-ccd00a/HP_ProBook_440_G1_DA0U83MB6E0_BDV.bdv",
+        "asset_id": 928809914
+      },
+      "pdf": null
+    },
     {
       "id": "hp-pro-tablet-408-g1-hp-pro-tablet-408-g-c508fd",
       "title": "HP Pro Tablet 408 G1 - HP Pro Tablet 408 G1 User Guide",
