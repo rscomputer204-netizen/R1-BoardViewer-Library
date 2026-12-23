@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:38:48Z",
+  "updated": "2026-12-23T18:39:01Z",
   "models": [
+    {
+      "id": "la-j-h801p-rev1-0-a1f1e8",
+      "title": "LA-(J)H801P_Rev1.0",
+      "description": "",
+      "added": "2026-12-23T18:38:57Z",
+      "updated": "2026-12-23T18:38:57Z",
+      "release_id": 495054925,
+      "tag": "m-la-j-h801p-rev1-0-a1f1e8",
+      "board": {
+        "name": "LA-_J_H801P_Rev1.0.brd",
+        "original_name": "LA-(J)H801P_Rev1.0.BRD",
+        "size": 196887,
+        "sha256": "e5776f0d972c07dbbf38fbb4202364e8fab01f6875f8c979177b8e8287f35bc1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-j-h801p-rev1-0-a1f1e8/LA-_J_H801P_Rev1.0.brd",
+        "asset_id": 929763084
+      },
+      "pdf": null
+    },
     {
       "id": "jv50-8dfeb2",
       "title": "JV50",
