@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:57:23Z",
+  "updated": "2026-12-23T13:57:37Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h97-d3h-rev-1-0-aff220",
+      "title": "GIGABYTE GA-H97-D3H REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:57:30Z",
+      "updated": "2026-12-23T13:57:30Z",
+      "release_id": 494671148,
+      "tag": "m-gigabyte-ga-h97-d3h-rev-1-0-aff220",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H97-D3H_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-H97-D3H REV. 1.0.pdf",
+        "size": 4012589,
+        "sha256": "479436f808e068d2b6f931ca9e4808c4bd4166c1e55b2f36ebcf320d6626505d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h97-d3h-rev-1-0-aff220/GIGABYTE_GA-H97-D3H_REV._1.0.pdf",
+        "asset_id": 928342956
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-s1-rev-1-0-98552e",
       "title": "GIGABYTE GA-H81M-S1 REV. 1.0",
