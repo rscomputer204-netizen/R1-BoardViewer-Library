@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:03:00Z",
+  "updated": "2026-12-23T08:03:10Z",
   "models": [
+    {
+      "id": "asus-a3n-a181a0",
+      "title": "ASUS_A3N",
+      "description": "",
+      "added": "2026-12-23T08:03:05Z",
+      "updated": "2026-12-23T08:03:05Z",
+      "release_id": 494218103,
+      "tag": "m-asus-a3n-a181a0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A3N.pdf",
+        "original_name": "ASUS_A3N.pdf",
+        "size": 1058974,
+        "sha256": "408855e47dfa9329b1cfccc2fdf2cddf1e09a6168cf8cf0c2ae47cd720b84a62",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3n-a181a0/ASUS_A3N.pdf",
+        "asset_id": 926651952
+      }
+    },
     {
       "id": "asus-a3h-sc-255f63",
       "title": "ASUS_A3H_-_SC",
