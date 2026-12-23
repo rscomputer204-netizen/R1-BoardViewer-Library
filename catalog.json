@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:13:58Z",
+  "updated": "2026-12-23T08:14:08Z",
   "models": [
+    {
+      "id": "f70sl-72bb64",
+      "title": "F70SL",
+      "description": "",
+      "added": "2026-12-23T08:14:03Z",
+      "updated": "2026-12-23T08:14:03Z",
+      "release_id": 494229836,
+      "tag": "m-f70sl-72bb64",
+      "board": null,
+      "pdf": {
+        "name": "F70SL.pdf",
+        "original_name": "F70SL.pdf",
+        "size": 1607857,
+        "sha256": "cf2e8e8922bbe6bd3620fe0c9bf5af7a0217d7b6f3774cb1273501677e3df5c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f70sl-72bb64/F70SL.pdf",
+        "asset_id": 926700096
+      }
+    },
     {
       "id": "f9s-mb-r13-5f18d7",
       "title": "f9s_mb_r13",
