@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:36:40Z",
+  "updated": "2026-12-23T10:36:51Z",
   "models": [
+    {
+      "id": "compal-la-m401p-schematic-35ce12",
+      "title": "Compal-la-m401p-schematic",
+      "description": "",
+      "added": "2026-12-23T10:36:45Z",
+      "updated": "2026-12-23T10:36:45Z",
+      "release_id": 494410236,
+      "tag": "m-compal-la-m401p-schematic-35ce12",
+      "board": null,
+      "pdf": {
+        "name": "Compal-la-m401p-schematic.pdf",
+        "original_name": "Compal-la-m401p-schematic.pdf",
+        "size": 2806288,
+        "sha256": "c3ab51ff4078a3f57b0ffb7ed3c596381c59f548dbf8df3074cca0604c4a321b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-m401p-schematic-35ce12/Compal-la-m401p-schematic.pdf",
+        "asset_id": 927373390
+      }
+    },
     {
       "id": "compal-la-e132p-caz20-r1-0-boardview-pdf-add179",
       "title": "Compal_LA-E132P_CAZ20_r1.0_boardview PDF",
