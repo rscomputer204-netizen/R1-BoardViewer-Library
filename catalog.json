@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:48:57Z",
+  "updated": "2026-12-23T17:49:11Z",
   "models": [
+    {
+      "id": "e2370electrical-part-list-9d8d80",
+      "title": "E2370Electrical Part List",
+      "description": "",
+      "added": "2026-12-23T17:49:06Z",
+      "updated": "2026-12-23T17:49:06Z",
+      "release_id": 494991172,
+      "tag": "m-e2370electrical-part-list-9d8d80",
+      "board": null,
+      "pdf": {
+        "name": "E2370Electrical_Part_List.pdf",
+        "original_name": "E2370Electrical Part List.pdf",
+        "size": 188264,
+        "sha256": "a09aabd4d417d4b3efb79447b202344c861956a4509b507b487167ec2cf6c0cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370electrical-part-list-9d8d80/E2370Electrical_Part_List.pdf",
+        "asset_id": 929521691
+      }
+    },
     {
       "id": "e2370disassembly-reassembly-c7a0be",
       "title": "E2370Disassembly & Reassembly",
