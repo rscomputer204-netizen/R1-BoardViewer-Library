@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:04Z",
+  "updated": "2026-12-23T08:04:12Z",
   "models": [
+    {
+      "id": "asus-a6vc-r2-0-schematics-430cc5",
+      "title": "asus_a6vc_r2.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:04:08Z",
+      "updated": "2026-12-23T08:04:08Z",
+      "release_id": 494219247,
+      "tag": "m-asus-a6vc-r2-0-schematics-430cc5",
+      "board": null,
+      "pdf": {
+        "name": "asus_a6vc_r2.0_schematics.pdf",
+        "original_name": "asus_a6vc_r2.0_schematics.pdf",
+        "size": 1501035,
+        "sha256": "7999a1f6c86637d73072999f24af9a2672f3f3781ec3da5ff8a8f71cf232b7cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6vc-r2-0-schematics-430cc5/asus_a6vc_r2.0_schematics.pdf",
+        "asset_id": 926656277
+      }
+    },
     {
       "id": "asus-a6t-r1-01-schematics-5fe470",
       "title": "asus_a6t_r1.01_schematics",
