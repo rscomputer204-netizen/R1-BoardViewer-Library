@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:32:42Z",
+  "updated": "2026-12-23T13:32:50Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ilmt4-rev-1-0-2f8df3",
+      "title": "GIGABYTE GA-8ILMT4 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:32:46Z",
+      "updated": "2026-12-23T13:32:46Z",
+      "release_id": 494636813,
+      "tag": "m-gigabyte-ga-8ilmt4-rev-1-0-2f8df3",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8ILMT4_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8ILMT4 - REV 1.0.pdf",
+        "size": 736565,
+        "sha256": "d771e0595a3fa36c8380c8fef27670e4d864885727ae0637cde8128dd89a88f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ilmt4-rev-1-0-2f8df3/GIGABYTE_GA-8ILMT4_-_REV_1.0.pdf",
+        "asset_id": 928218013
+      }
+    },
     {
       "id": "gigabyte-ga-8ik1100-rev-2-0-f132da",
       "title": "GIGABYTE GA-8IK1100 - REV 2.0",
