@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:57:37Z",
+  "updated": "2026-12-23T13:57:47Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h97m-gaming-3-r10-22cf57",
+      "title": "GIGABYTE GA-H97M GAMING 3 R10",
+      "description": "",
+      "added": "2026-12-23T13:57:43Z",
+      "updated": "2026-12-23T13:57:43Z",
+      "release_id": 494671438,
+      "tag": "m-gigabyte-ga-h97m-gaming-3-r10-22cf57",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H97M_GAMING_3_R10.pdf",
+        "original_name": "GIGABYTE GA-H97M GAMING 3 R10.pdf",
+        "size": 958483,
+        "sha256": "2d7ce7292cafadf5348dfccff317e703ff6d8209b13ef841c2736d2e6d1c994e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h97m-gaming-3-r10-22cf57/GIGABYTE_GA-H97M_GAMING_3_R10.pdf",
+        "asset_id": 928344046
+      }
+    },
     {
       "id": "gigabyte-ga-h97-d3h-rev-1-0-aff220",
       "title": "GIGABYTE GA-H97-D3H REV. 1.0",
