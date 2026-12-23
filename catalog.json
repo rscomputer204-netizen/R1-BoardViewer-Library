@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:06:32Z",
+  "updated": "2026-12-23T16:06:45Z",
   "models": [
+    {
+      "id": "quanta-grunt-zad-rev-2a-eb95aa",
+      "title": "QUANTA GRUNT ZAD REV 2A",
+      "description": "",
+      "added": "2026-12-23T16:06:40Z",
+      "updated": "2026-12-23T16:06:40Z",
+      "release_id": 494855676,
+      "tag": "m-quanta-grunt-zad-rev-2a-eb95aa",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_GRUNT_ZAD_REV_2A.pdf",
+        "original_name": "QUANTA GRUNT ZAD REV 2A.pdf",
+        "size": 1556234,
+        "sha256": "b041421dc3329adc9fb1303b4465e141296218024f26451a6bfa3cb81eef8b0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-grunt-zad-rev-2a-eb95aa/QUANTA_GRUNT_ZAD_REV_2A.pdf",
+        "asset_id": 929002263
+      }
+    },
     {
       "id": "quanta-gm3-rev-2b-53c5dd",
       "title": "QUANTA GM3 - REV 2B",
