@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:36:30Z",
+  "updated": "2026-12-23T12:36:41Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-si2654-fic-my031-r-188349",
+      "title": "Fujitsu Siemens Amilo Si2654 FIC MY031 Rev0.5 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:36:37Z",
+      "updated": "2026-12-23T12:36:37Z",
+      "release_id": 494560091,
+      "tag": "m-fujitsu-siemens-amilo-si2654-fic-my031-r-188349",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Si2654_FIC_MY031_Rev0.5_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Si2654 FIC MY031 Rev0.5 Schematic.pdf",
+        "size": 858258,
+        "sha256": "dc19f05468ed30a6f6b90c03a8ab857767838ffaffe23c6edce979ea4b693c53",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-si2654-fic-my031-r-188349/Fujitsu_Siemens_Amilo_Si2654_FIC_MY031_Rev0.5_Schematic.pdf",
+        "asset_id": 927948131
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-si2636-fic-mr030-r-a29d52",
       "title": "Fujitsu Siemens Amilo Si2636 FIC MR030 Rev0.1 Schematic",
