@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:20:59Z",
+  "updated": "2026-12-23T16:21:25Z",
   "models": [
+    {
+      "id": "quanta-zhy-rev-3a-dd9d40",
+      "title": "QUANTA ZHY REV 3A",
+      "description": "",
+      "added": "2026-12-23T16:21:19Z",
+      "updated": "2026-12-23T16:21:19Z",
+      "release_id": 494875789,
+      "tag": "m-quanta-zhy-rev-3a-dd9d40",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZHY_REV_3A.pdf",
+        "original_name": "QUANTA ZHY REV 3A.pdf",
+        "size": 851717,
+        "sha256": "6f7f1ed0cb736e9b68796ab4337c9f6cc421cd926bde9bcca6c7a85e29ccb4e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zhy-rev-3a-dd9d40/QUANTA_ZHY_REV_3A.pdf",
+        "asset_id": 929077389
+      }
+    },
     {
       "id": "quanta-zak-zan-zap-zaq-rev-1a-5ced29",
       "title": "QUANTA ZAK ZAN ZAP ZAQ REV 1A",
