@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:57:57Z",
+  "updated": "2026-12-23T14:58:10Z",
   "models": [
+    {
+      "id": "hp-elitebook-745-g6-inventec-tenjin-6050-b0f7eb",
+      "title": "HP EliteBook 745 G6 Inventec TENJIN 6050A3044201-MB-A01 (A1) Rev.X01",
+      "description": "",
+      "added": "2026-12-23T14:58:04Z",
+      "updated": "2026-12-23T14:58:04Z",
+      "release_id": 494758067,
+      "tag": "m-hp-elitebook-745-g6-inventec-tenjin-6050-b0f7eb",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_745_G6_Inventec_TENJIN_6050A3044201-MB-A01_A1_Rev.X01.pdf",
+        "original_name": "HP EliteBook 745 G6 Inventec TENJIN 6050A3044201-MB-A01 (A1) Rev.X01.pdf",
+        "size": 1723020,
+        "sha256": "cd5228e5914e312d914000bd9dd37163965c6e66b3a3bf9f38f80a27e517d48f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-745-g6-inventec-tenjin-6050-b0f7eb/HP_EliteBook_745_G6_Inventec_TENJIN_6050A3044201-MB-A01_A1_Rev.X01.pdf",
+        "asset_id": 928648029
+      }
+    },
     {
       "id": "hp-elitbook-840-g2-6050a2637901-mb-a02-d18d0c",
       "title": "HP ElitBook 840 G2 6050A2637901-MB-A02",
