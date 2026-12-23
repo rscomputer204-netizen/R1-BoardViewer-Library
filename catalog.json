@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:46:50Z",
+  "updated": "2026-12-23T14:47:00Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6230-a6050a0053201-mb-a03-sc-0faa36",
+      "title": "Hp Compaq nc6230 A6050A0053201-MB-A03 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:46:55Z",
+      "updated": "2026-12-23T14:46:55Z",
+      "release_id": 494742030,
+      "tag": "m-hp-compaq-nc6230-a6050a0053201-mb-a03-sc-0faa36",
+      "board": null,
+      "pdf": {
+        "name": "Hp_Compaq_nc6230_A6050A0053201-MB-A03_Schematic.pdf",
+        "original_name": "Hp Compaq nc6230 A6050A0053201-MB-A03 Schematic.pdf",
+        "size": 1099421,
+        "sha256": "c7f8391b0edd65c75d7fbc73a454806eed3c8155cac3c46a60bd8d0715727e8e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6230-a6050a0053201-mb-a03-sc-0faa36/Hp_Compaq_nc6230_A6050A0053201-MB-A03_Schematic.pdf",
+        "asset_id": 928594195
+      }
+    },
     {
       "id": "hp-compaq-nc6220-nx6220-inventec-aspen-u-877630",
       "title": "HP Compaq nc6220 nx6220 Inventec Aspen UMA SI2 Rev AX1 Schematic",
