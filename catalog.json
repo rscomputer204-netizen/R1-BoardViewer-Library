@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:39:45Z",
+  "updated": "2026-12-23T14:39:57Z",
   "models": [
+    {
+      "id": "hp-compaq-540-6520s-6720s-inventec-ddd-u-b6d19f",
+      "title": "HP Compaq 540 6520s 6720s Inventec DDD UMA REV AX1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:39:51Z",
+      "updated": "2026-12-23T14:39:51Z",
+      "release_id": 494731752,
+      "tag": "m-hp-compaq-540-6520s-6720s-inventec-ddd-u-b6d19f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_540_6520s_6720s_Inventec_DDD_UMA_REV_AX1_Schematics.pdf",
+        "original_name": "HP Compaq 540 6520s 6720s Inventec DDD UMA REV AX1 Schematics.pdf",
+        "size": 811063,
+        "sha256": "ce2e37f0886f729041393a9fce9b314caedab1602fc946392ac2a3423330034c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-540-6520s-6720s-inventec-ddd-u-b6d19f/HP_Compaq_540_6520s_6720s_Inventec_DDD_UMA_REV_AX1_Schematics.pdf",
+        "asset_id": 928560166
+      }
+    },
     {
       "id": "hp-compaq-540-6520s-6720s-schematics-inv-601906",
       "title": "HP Compaq 540 – 6520s – 6720s schematics (Inventec DDD UMA)",
