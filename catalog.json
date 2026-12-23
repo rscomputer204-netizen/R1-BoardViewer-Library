@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:28:17Z",
+  "updated": "2026-12-23T10:28:29Z",
   "models": [
+    {
+      "id": "19844-sa-cyborg-n5-h-eiv-20201113-gtx-1-23444b",
+      "title": "19844-SA CYBORG N5-H_EIV_20201113_GTX_1 PDF",
+      "description": "",
+      "added": "2026-12-23T10:28:24Z",
+      "updated": "2026-12-23T10:28:24Z",
+      "release_id": 494398403,
+      "tag": "m-19844-sa-cyborg-n5-h-eiv-20201113-gtx-1-23444b",
+      "board": null,
+      "pdf": {
+        "name": "19844-SA_CYBORG_N5-H_EIV_20201113_GTX_1_PDF.pdf",
+        "original_name": "19844-SA CYBORG N5-H_EIV_20201113_GTX_1 PDF.pdf",
+        "size": 4444691,
+        "sha256": "bb7f6c427f292af577c76025aceed2151be6c3161dbb8da2abd1a9062c6e68d5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-19844-sa-cyborg-n5-h-eiv-20201113-gtx-1-23444b/19844-SA_CYBORG_N5-H_EIV_20201113_GTX_1_PDF.pdf",
+        "asset_id": 927330193
+      }
+    },
     {
       "id": "19481-3-iindiafix-bv-2c3313",
       "title": "19481-3 iindiafix BV",
