@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:23Z",
+  "updated": "2026-12-23T14:52:34Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq40-compal-la-4111p-336409",
+      "title": "HP Compaq Presario CQ40 Compal LA-4111P JBL20 Rev 0.2 AMD UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T14:52:31Z",
+      "updated": "2026-12-23T14:52:31Z",
+      "release_id": 494750192,
+      "tag": "m-hp-compaq-presario-cq40-compal-la-4111p-336409",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ40_Compal_LA-4111P_JBL20_Rev_0.2_AMD_UMA_Schematics.pdf",
+        "original_name": "HP Compaq Presario CQ40 Compal LA-4111P JBL20 Rev 0.2 AMD UMA Schematics.pdf",
+        "size": 765085,
+        "sha256": "66321ce7889b53060ef3961e10d5b8d9345fc7893985d76162ad06e0d11558f7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq40-compal-la-4111p-336409/HP_Compaq_Presario_CQ40_Compal_LA-4111P_JBL20_Rev_0.2_AMD_UMA_Schematics.pdf",
+        "asset_id": 928621111
+      }
+    },
     {
       "id": "hp-compaq-presario-cq36-compal-la-4743p-aefab5",
       "title": "HP Compaq Presario CQ36 Compal LA-4743P DIS UMA Schematic",
