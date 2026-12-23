@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:59:24Z",
+  "updated": "2026-12-23T11:59:36Z",
   "models": [
+    {
+      "id": "la-l382p-schematic-84a092",
+      "title": "LA-L382P Schematic",
+      "description": "",
+      "added": "2026-12-23T11:59:29Z",
+      "updated": "2026-12-23T11:59:29Z",
+      "release_id": 494512788,
+      "tag": "m-la-l382p-schematic-84a092",
+      "board": null,
+      "pdf": {
+        "name": "LA-L382P_Schematic.pdf",
+        "original_name": "LA-L382P Schematic.pdf",
+        "size": 3023162,
+        "sha256": "2fcd6d50ec252b460bf2b199a8c86c16c4a2faa2d007b980ba917d47181a2d52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l382p-schematic-84a092/LA-L382P_Schematic.pdf",
+        "asset_id": 927772486
+      }
+    },
     {
       "id": "la-l382p-boardview-c4670e",
       "title": "LA-L382P boardview",
