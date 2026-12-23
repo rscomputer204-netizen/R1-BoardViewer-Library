@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:18:05Z",
+  "updated": "2026-12-23T16:18:16Z",
   "models": [
+    {
+      "id": "quanta-x73a-400-series-palazzo-rev-1a-hp-1a7ccc",
+      "title": "QUANTA X73A 400 SERIES PALAZZO REV 1A (HP PROBOOK 455 G3)",
+      "description": "",
+      "added": "2026-12-23T16:18:12Z",
+      "updated": "2026-12-23T16:18:12Z",
+      "release_id": 494871440,
+      "tag": "m-quanta-x73a-400-series-palazzo-rev-1a-hp-1a7ccc",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_X73A_400_SERIES_PALAZZO_REV_1A_HP_PROBOOK_455_G3.pdf",
+        "original_name": "QUANTA X73A 400 SERIES PALAZZO REV 1A (HP PROBOOK 455 G3).pdf",
+        "size": 1210747,
+        "sha256": "a3a5a87b2a648ea136361222748d900923f16b04d0baba64fd235cb6ed8441e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x73a-400-series-palazzo-rev-1a-hp-1a7ccc/QUANTA_X73A_400_SERIES_PALAZZO_REV_1A_HP_PROBOOK_455_G3.pdf",
+        "asset_id": 929061755
+      }
+    },
     {
       "id": "quanta-x63-da0x63mb6h1-rev-1a-hp-probook-3ca56a",
       "title": "QUANTA X63 DA0X63MB6H1 REV 1A (HP PROBOOK 450 G3)",
