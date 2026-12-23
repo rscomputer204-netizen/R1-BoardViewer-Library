@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:58Z",
+  "updated": "2026-12-23T07:54:05Z",
   "models": [
+    {
+      "id": "asus-x550ld-repair-guide-929b2c",
+      "title": "Asus X550LD repair guide",
+      "description": "",
+      "added": "2026-12-23T07:54:01Z",
+      "updated": "2026-12-23T07:54:01Z",
+      "release_id": 494208661,
+      "tag": "m-asus-x550ld-repair-guide-929b2c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X550LD_repair_guide.pdf",
+        "original_name": "Asus X550LD repair guide.pdf",
+        "size": 759217,
+        "sha256": "1e3cd4845adc9bba2936f39476295d2cb8c0a44af06bde99f679a22413e7d355",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x550ld-repair-guide-929b2c/Asus_X550LD_repair_guide.pdf",
+        "asset_id": 926614719
+      }
+    },
     {
       "id": "asus-x542un-2-0-pdf-f37bac",
       "title": "ASUS X542UN 2.0 PDF",
