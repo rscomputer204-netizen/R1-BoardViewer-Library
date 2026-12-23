@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:08:50Z",
+  "updated": "2026-12-23T08:08:58Z",
   "models": [
+    {
+      "id": "asus-p901-r1-00g-unlocked-452c88",
+      "title": "asus-p901_r1-00g-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:08:55Z",
+      "updated": "2026-12-23T08:08:55Z",
+      "release_id": 494224310,
+      "tag": "m-asus-p901-r1-00g-unlocked-452c88",
+      "board": null,
+      "pdf": {
+        "name": "asus-p901_r1-00g-unlocked.pdf",
+        "original_name": "asus-p901_r1-00g-unlocked.pdf",
+        "size": 674692,
+        "sha256": "a41eee93ff722273a074b8e285c6dd6b4c4f06876e87e4a381f1196d6bdae9ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p901-r1-00g-unlocked-452c88/asus-p901_r1-00g-unlocked.pdf",
+        "asset_id": 926677740
+      }
+    },
     {
       "id": "asus-p704-unlocked-c9d7ba",
       "title": "asus-p704-unlocked",
