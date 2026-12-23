@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:55Z",
+  "updated": "2026-12-23T07:41:03Z",
   "models": [
+    {
+      "id": "asus-p5kpl-vm-si-rev-4-01g-c1ba56",
+      "title": "ASUS P5KPL-VM,SI REV 4.01G",
+      "description": "",
+      "added": "2026-12-23T07:40:59Z",
+      "updated": "2026-12-23T07:40:59Z",
+      "release_id": 494195488,
+      "tag": "m-asus-p5kpl-vm-si-rev-4-01g-c1ba56",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5KPL-VM_SI_REV_4.01G.pdf",
+        "original_name": "ASUS P5KPL-VM,SI REV 4.01G.pdf",
+        "size": 2652938,
+        "sha256": "5417af841abf6c498bf8249fe579689e845dbfb56447412d81402e66a3609118",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5kpl-vm-si-rev-4-01g-c1ba56/ASUS_P5KPL-VM_SI_REV_4.01G.pdf",
+        "asset_id": 926559880
+      }
+    },
     {
       "id": "asus-p5kpl-am-se-pdf-9153fa",
       "title": "ASUS P5KPL-AM_SE PDF",
