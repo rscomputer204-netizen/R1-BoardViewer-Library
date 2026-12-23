@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:08:32Z",
+  "updated": "2026-12-23T13:08:43Z",
   "models": [
+    {
+      "id": "b550m-ds3h-rev1-0-pdf-c0aa06",
+      "title": "B550M DS3H REV1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T13:08:39Z",
+      "updated": "2026-12-23T13:08:39Z",
+      "release_id": 494602984,
+      "tag": "m-b550m-ds3h-rev1-0-pdf-c0aa06",
+      "board": null,
+      "pdf": {
+        "name": "B550M_DS3H_REV1.0_PDF.pdf",
+        "original_name": "B550M DS3H REV1.0 PDF .pdf",
+        "size": 1262769,
+        "sha256": "5cce73c8961df6719b9a23f19cc3d91f9fce4a5134613465e7bc26ac9bec6603",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b550m-ds3h-rev1-0-pdf-c0aa06/B550M_DS3H_REV1.0_PDF.pdf",
+        "asset_id": 928101111
+      }
+    },
     {
       "id": "b460m-aorus-elite-r102-f34465",
       "title": "B460M AORUS ELITE_R102",
