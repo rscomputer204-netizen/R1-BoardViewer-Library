@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:10:04Z",
+  "updated": "2026-12-23T17:10:17Z",
   "models": [
+    {
+      "id": "all-in-one-lenovo-ideacentre-c560-compal-36f0a7",
+      "title": "All-in-One Lenovo IdeaCentre C560 compal LA-A061p Rev1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T17:10:12Z",
+      "updated": "2026-12-23T17:10:12Z",
+      "release_id": 494940806,
+      "tag": "m-all-in-one-lenovo-ideacentre-c560-compal-36f0a7",
+      "board": null,
+      "pdf": {
+        "name": "All-in-One_Lenovo_IdeaCentre_C560_compal_LA-A061p_Rev1.0_schematic.pdf",
+        "original_name": "All-in-One Lenovo IdeaCentre C560 compal LA-A061p Rev1.0 schematic.pdf",
+        "size": 1674277,
+        "sha256": "2464464f9766e0d9507e275e197b1b560897d5d59159715e4313dced7fb5dc23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-all-in-one-lenovo-ideacentre-c560-compal-36f0a7/All-in-One_Lenovo_IdeaCentre_C560_compal_LA-A061p_Rev1.0_schematic.pdf",
+        "asset_id": 929329057
+      }
+    },
     {
       "id": "all-in-one-lenovo-ideacentre-c260-compal-2879c1",
       "title": "All-in-One Lenovo IdeaCentre C260 compal LA-B001p Rev1.0 schematic",
