@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:10:52Z",
+  "updated": "2026-12-23T13:11:01Z",
   "models": [
+    {
+      "id": "gigabyte-7vm400m-rz-rev-1-0-699adc",
+      "title": "GIGABYTE 7VM400M-RZ - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:10:57Z",
+      "updated": "2026-12-23T13:10:57Z",
+      "release_id": 494606167,
+      "tag": "m-gigabyte-7vm400m-rz-rev-1-0-699adc",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_7VM400M-RZ_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 7VM400M-RZ - REV 1.0.pdf",
+        "size": 1829192,
+        "sha256": "3b9cc50f9b683e131088543848b6d6a2d03e68fdc877862681177fa421dcf4ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-7vm400m-rz-rev-1-0-699adc/GIGABYTE_7VM400M-RZ_-_REV_1.0.pdf",
+        "asset_id": 928111628
+      }
+    },
     {
       "id": "gigabyte-7vm400amf-rev-1-0-5aacfb",
       "title": "GIGABYTE 7VM400AMF - REV 1.0",
