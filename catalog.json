@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:16:26Z",
+  "updated": "2026-12-23T17:16:40Z",
   "models": [
+    {
+      "id": "astrsb2-ba8h26-db-20170925-pm1-lenovo-id-1b0481",
+      "title": "ASTRSB2_BA8H26_DB_20170925_PM1 Lenovo IdeaPad 330-20IGM IGMLSB",
+      "description": "",
+      "added": "2026-12-23T17:16:35Z",
+      "updated": "2026-12-23T17:16:35Z",
+      "release_id": 494949111,
+      "tag": "m-astrsb2-ba8h26-db-20170925-pm1-lenovo-id-1b0481",
+      "board": null,
+      "pdf": {
+        "name": "ASTRSB2_BA8H26_DB_20170925_PM1_Lenovo_IdeaPad_330-20IGM_IGMLSB.pdf",
+        "original_name": "ASTRSB2_BA8H26_DB_20170925_PM1 Lenovo IdeaPad 330-20IGM IGMLSB.pdf",
+        "size": 160291,
+        "sha256": "ce06de6cb4ebccfb6c58f21c1bcb30f056c367c5981b2ed9ee999e3c9f6a249f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-astrsb2-ba8h26-db-20170925-pm1-lenovo-id-1b0481/ASTRSB2_BA8H26_DB_20170925_PM1_Lenovo_IdeaPad_330-20IGM_IGMLSB.pdf",
+        "asset_id": 929360499
+      }
+    },
     {
       "id": "aspire-a515-54-da0zawmb8c0-quanta-zaw-sc-c0e5cf",
       "title": "Aspire A515-54 DA0ZAWMB8C0 Quanta ZAW schematic",
