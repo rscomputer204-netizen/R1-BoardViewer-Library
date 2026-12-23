@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:36:52Z",
+  "updated": "2026-12-23T17:37:06Z",
   "models": [
+    {
+      "id": "dg425-dg525-dg725-nm-b321-rev-1-0-bdv-af907b",
+      "title": "DG425 DG525 DG725 NM-B321 (REV 1.0) (BDV)",
+      "description": "",
+      "added": "2026-12-23T17:37:00Z",
+      "updated": "2026-12-23T17:37:00Z",
+      "release_id": 494975790,
+      "tag": "m-dg425-dg525-dg725-nm-b321-rev-1-0-bdv-af907b",
+      "board": {
+        "name": "DG425_DG525_DG725_NM-B321_REV_1.0_BDV.tvw",
+        "original_name": "DG425 DG525 DG725 NM-B321 (REV 1.0) (BDV).tvw",
+        "size": 5288868,
+        "sha256": "edb0cef9288b4158b3c725bd07936a068a4a7d2e538de04a1b5203c59f970c2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dg425-dg525-dg725-nm-b321-rev-1-0-bdv-af907b/DG425_DG525_DG725_NM-B321_REV_1.0_BDV.tvw",
+        "asset_id": 929462236
+      },
+      "pdf": null
+    },
     {
       "id": "dasw6cmb6a0-quanta-sw6c-f732f5",
       "title": "DASW6CMB6A0 Quanta SW6C",
