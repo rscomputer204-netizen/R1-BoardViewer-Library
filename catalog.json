@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:48:50Z",
+  "updated": "2026-12-23T10:49:01Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-7000-series-7547-7548-q-46765a",
+      "title": "Dell Inspiron 15 7000 series 7547 7548 Quanta AM6 DA0AM6MB8F1 Rev F Schematics",
+      "description": "",
+      "added": "2026-12-23T10:48:57Z",
+      "updated": "2026-12-23T10:48:57Z",
+      "release_id": 494425230,
+      "tag": "m-dell-inspiron-15-7000-series-7547-7548-q-46765a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_7000_series_7547_7548_Quanta_AM6_DA0AM6MB8F1_Rev_F_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 7000 series 7547 7548 Quanta AM6 DA0AM6MB8F1 Rev F Schematics.pdf",
+        "size": 944001,
+        "sha256": "e817ea12f207ea9aab6a36692e81cc797a430765657a2b06807a4e231c73ebcf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-7000-series-7547-7548-q-46765a/Dell_Inspiron_15_7000_series_7547_7548_Quanta_AM6_DA0AM6MB8F1_Rev_F_Schematics.pdf",
+        "asset_id": 927432969
+      }
+    },
     {
       "id": "dell-inspiron-15-5567-bal20-la-d801p-rev-c7f13d",
       "title": "Dell Inspiron 15 5567 BAL20 LA-D801P Rev 1.0 (A00) Schematics",
