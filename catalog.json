@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:05:41Z",
+  "updated": "2026-12-23T16:05:53Z",
   "models": [
+    {
+      "id": "quanta-g72e-boardview-6a8ff9",
+      "title": "QUANTA G72E (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T16:05:49Z",
+      "updated": "2026-12-23T16:05:49Z",
+      "release_id": 494854512,
+      "tag": "m-quanta-g72e-boardview-6a8ff9",
+      "board": {
+        "name": "QUANTA_G72E_BOARDVIEW.brd",
+        "original_name": "QUANTA G72E (BOARDVIEW).brd",
+        "size": 269211,
+        "sha256": "0431ce57bf94be7f070a57f49c8bc24b8c3cb54f467896dcad535ea694c96da1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g72e-boardview-6a8ff9/QUANTA_G72E_BOARDVIEW.brd",
+        "asset_id": 928998255
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g38d-sp-n17e-cr-0531-1530-fabef9",
       "title": "QUANTA G38D-SP N17E CR 0531 1530",
