@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:50:32Z",
+  "updated": "2026-12-23T15:50:59Z",
   "models": [
+    {
+      "id": "lsb551p-r03-a57f3a",
+      "title": "LSB551P_R03",
+      "description": "",
+      "added": "2026-12-23T15:50:47Z",
+      "updated": "2026-12-23T15:50:47Z",
+      "release_id": 494833859,
+      "tag": "m-lsb551p-r03-a57f3a",
+      "board": {
+        "name": "LSB551P_R03.bdv",
+        "original_name": "LSB551P_R03.bdv",
+        "size": 7682,
+        "sha256": "bff2124649073d39ac7e872c61e8eb2ee21685c30395d24b0b3d45b1fa2917ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsb551p-r03-a57f3a/LSB551P_R03.bdv",
+        "asset_id": 928920183
+      },
+      "pdf": null
+    },
     {
       "id": "llarga-6050a3044101-mb-a01-a1-pdf-f0f60a",
       "title": "LLARGA 6050A3044101-MB-A01 (A1) PDF",
