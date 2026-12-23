@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:48Z",
+  "updated": "2026-12-23T14:42:57Z",
   "models": [
+    {
+      "id": "hp-compaq-6535s-6735s-amd-inventec-princ-ae65c3",
+      "title": "HP Compaq 6535s 6735S AMD Inventec Prince Pearl Schematic",
+      "description": "",
+      "added": "2026-12-23T14:42:53Z",
+      "updated": "2026-12-23T14:42:53Z",
+      "release_id": 494736283,
+      "tag": "m-hp-compaq-6535s-6735s-amd-inventec-princ-ae65c3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6535s_6735S_AMD_Inventec_Prince_Pearl_Schematic.pdf",
+        "original_name": "HP Compaq 6535s 6735S AMD Inventec Prince Pearl Schematic.pdf",
+        "size": 1033731,
+        "sha256": "afa37200adf693ae144be0450aa8754312bef99f2d472bc296f373e81b3c5d0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6535s-6735s-amd-inventec-princ-ae65c3/HP_Compaq_6535s_6735S_AMD_Inventec_Prince_Pearl_Schematic.pdf",
+        "asset_id": 928575290
+      }
+    },
     {
       "id": "hp-compaq-6535b-inventec-tt2-0-rev-ax4-s-a28c19",
       "title": "HP Compaq 6535b INVENTEC TT2.0 Rev AX4 Schematic",
