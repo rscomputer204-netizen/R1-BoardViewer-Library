@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:18Z",
+  "updated": "2026-12-23T07:43:27Z",
   "models": [
+    {
+      "id": "asus-rog-n550jx-repair-guide-8aac78",
+      "title": "ASUS ROG N550JX Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:43:23Z",
+      "updated": "2026-12-23T07:43:23Z",
+      "release_id": 494197907,
+      "tag": "m-asus-rog-n550jx-repair-guide-8aac78",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_ROG_N550JX_Repair_Guide.pdf",
+        "original_name": "ASUS ROG N550JX Repair Guide.pdf",
+        "size": 1315509,
+        "sha256": "3e7bf8fe5abe94006085733974b7dc92fde3a559d3d931c482bfb8ae5f145b8f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-rog-n550jx-repair-guide-8aac78/ASUS_ROG_N550JX_Repair_Guide.pdf",
+        "asset_id": 926569955
+      }
+    },
     {
       "id": "asus-rog-gl552vw-9b0023",
       "title": "Asus ROG GL552VW",
