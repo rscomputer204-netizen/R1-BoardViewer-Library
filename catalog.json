@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:01:56Z",
+  "updated": "2026-12-23T08:02:05Z",
   "models": [
+    {
+      "id": "asus-zenpad-10-z301mfl-fhd-4g-asus-zenpa-b727ca",
+      "title": "Asus ZenPad 10 Z301MFL FHD 4G - Asus ZenPad 10 Z301MFL FHD 4G User Guide",
+      "description": "",
+      "added": "2026-12-23T08:02:00Z",
+      "updated": "2026-12-23T08:02:00Z",
+      "release_id": 494216920,
+      "tag": "m-asus-zenpad-10-z301mfl-fhd-4g-asus-zenpa-b727ca",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenPad_10_Z301MFL_FHD_4G_-_Asus_ZenPad_10_Z301MFL_FHD_4G_User_Guide.pdf",
+        "original_name": "Asus ZenPad 10 Z301MFL FHD 4G - Asus ZenPad 10 Z301MFL FHD 4G User Guide.pdf",
+        "size": 2379172,
+        "sha256": "0a4a6ebcfc0a4a3e22a2ae235e9d24edecbe12e8f19bf3d48aa8948cf9c8f16e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenpad-10-z301mfl-fhd-4g-asus-zenpa-b727ca/Asus_ZenPad_10_Z301MFL_FHD_4G_-_Asus_ZenPad_10_Z301MFL_FHD_4G_User_Guide.pdf",
+        "asset_id": 926647210
+      }
+    },
     {
       "id": "asus-zenpad-3s-10-z500m-asus-zenpad-3s-1-f1e63c",
       "title": "Asus ZenPad 3S 10 Z500M - Asus ZenPad 3S 10 User Guide",
