@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:41:40Z",
+  "updated": "2026-12-23T11:41:51Z",
   "models": [
+    {
+      "id": "dell-vostro-1500-compal-la-1452-rev-0-2-163a1f",
+      "title": "Dell Vostro 1500 Compal LA-1452 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:41:47Z",
+      "updated": "2026-12-23T11:41:47Z",
+      "release_id": 494490780,
+      "tag": "m-dell-vostro-1500-compal-la-1452-rev-0-2-163a1f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1500_Compal_LA-1452_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Vostro 1500 Compal LA-1452 Rev 0.2 Schematics.pdf",
+        "size": 820763,
+        "sha256": "0a144d20584acabd30131097a197319c8359ec291cc01b56666868705889640d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1500-compal-la-1452-rev-0-2-163a1f/Dell_Vostro_1500_Compal_LA-1452_Rev_0.2_Schematics.pdf",
+        "asset_id": 927686782
+      }
+    },
     {
       "id": "dell-vostro-1400-quanta-fm5-uma-rev-2b-s-8aaf25",
       "title": "Dell Vostro 1400 Quanta FM5 UMA Rev 2B Schematics",
