@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:32:10Z",
+  "updated": "2026-12-23T15:32:23Z",
   "models": [
+    {
+      "id": "hp-probook-455-g3-quanta-x73a-dax73amb6e-bcb0da",
+      "title": "HP Probook 455 G3 Quanta X73A DAX73AMB6E1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:32:19Z",
+      "updated": "2026-12-23T15:32:19Z",
+      "release_id": 494807652,
+      "tag": "m-hp-probook-455-g3-quanta-x73a-dax73amb6e-bcb0da",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_455_G3_Quanta_X73A_DAX73AMB6E1_Schematics.pdf",
+        "original_name": "HP Probook 455 G3 Quanta X73A DAX73AMB6E1 Schematics.pdf",
+        "size": 1474196,
+        "sha256": "e39368087f29e5c0b3eeaf5a3488bac2a845e4c2146c560c6aa8c5e61bcc0fb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-455-g3-quanta-x73a-dax73amb6e-bcb0da/HP_Probook_455_G3_Quanta_X73A_DAX73AMB6E1_Schematics.pdf",
+        "asset_id": 928826209
+      }
+    },
     {
       "id": "hp-probook-450-g7-da0x8mmb6d0-quanta-x8m-0f92e1",
       "title": "HP ProBook 450 G7 DA0X8MMB6D0 Quanta X8M Rev D BV (BDV)(.CAD)",
