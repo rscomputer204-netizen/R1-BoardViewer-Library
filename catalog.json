@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:04:19Z",
+  "updated": "2026-12-23T16:04:32Z",
   "models": [
+    {
+      "id": "quanta-g3jc-dag3jcmbce0-pdf-2d91ff",
+      "title": "Quanta G3JC DAG3JCMBCE0 PDF",
+      "description": "",
+      "added": "2026-12-23T16:04:26Z",
+      "updated": "2026-12-23T16:04:26Z",
+      "release_id": 494852658,
+      "tag": "m-quanta-g3jc-dag3jcmbce0-pdf-2d91ff",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_G3JC_DAG3JCMBCE0_PDF.pdf",
+        "original_name": "Quanta G3JC DAG3JCMBCE0 PDF .pdf",
+        "size": 2680749,
+        "sha256": "b6196a8032a9a60c65f154c6afbe4ac2817b3816210e46f2993e295f5eba565f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3jc-dag3jcmbce0-pdf-2d91ff/Quanta_G3JC_DAG3JCMBCE0_PDF.pdf",
+        "asset_id": 928991523
+      }
+    },
     {
       "id": "quanta-g3jc-dag3jcmbce0-boardview-bdv-ca-7243ff",
       "title": "Quanta G3JC DAG3JCMBCE0 BOARDVIEW(BDV)(.CAD)",
