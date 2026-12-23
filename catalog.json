@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:55:48Z",
+  "updated": "2026-12-23T18:56:03Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-touch-bar-2018-x119-47f915",
+      "title": "APPLE MACBOOK PRO 15 TOUCH BAR 2018 X1190 MLB 820-01041 A 051-02643 REV4.0.0",
+      "description": "",
+      "added": "2026-12-23T18:55:57Z",
+      "updated": "2026-12-23T18:55:57Z",
+      "release_id": 495078015,
+      "tag": "m-apple-macbook-pro-15-touch-bar-2018-x119-47f915",
+      "board": {
+        "name": "APPLE_MACBOOK_PRO_15_TOUCH_BAR_2018_X1190_MLB_820-01041_A_051-02643_REV4.0.0.brd",
+        "original_name": "APPLE MACBOOK PRO 15 TOUCH BAR 2018 X1190 MLB 820-01041 A 051-02643 REV4.0.0.brd",
+        "size": 1199598,
+        "sha256": "8643e125cb77cbbf809a940d21046a5086e4f9018b409cc6dbcee4870e816c9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-touch-bar-2018-x119-47f915/APPLE_MACBOOK_PRO_15_TOUCH_BAR_2018_X1190_MLB_820-01041_A_051-02643_REV4.0.0.brd",
+        "asset_id": 929840705
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-15-intel-quad-core-i7-375e08",
       "title": "Apple MacBook Pro 15 Intel Quad Core i7 2.7GHz 820-2915 BoardView",
