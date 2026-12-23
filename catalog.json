@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:17Z",
+  "updated": "2026-12-23T07:40:25Z",
   "models": [
+    {
+      "id": "asus-p4i45pe-rev-1-01-fafe77",
+      "title": "ASUS P4I45PE REV 1.01",
+      "description": "",
+      "added": "2026-12-23T07:40:21Z",
+      "updated": "2026-12-23T07:40:21Z",
+      "release_id": 494194867,
+      "tag": "m-asus-p4i45pe-rev-1-01-fafe77",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P4I45PE_REV_1.01.pdf",
+        "original_name": "ASUS P4I45PE REV 1.01 .pdf",
+        "size": 507544,
+        "sha256": "67b62d651b7e53d4f5222dcc0333eec5a92d6d6e5b7ffb44491701549dab98de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p4i45pe-rev-1-01-fafe77/ASUS_P4I45PE_REV_1.01.pdf",
+        "asset_id": 926557458
+      }
+    },
     {
       "id": "asus-p4i45gl-rev-1-00-3dbadd",
       "title": "ASUS P4I45GL REV 1.00",
