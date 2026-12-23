@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:14:28Z",
+  "updated": "2026-12-23T11:14:40Z",
   "models": [
+    {
+      "id": "dell-latitude-7490-da240-la-f322-sbmlk14-ad616d",
+      "title": "Dell Latitude 7490 DA240 LA-F322 SBMLK14_NONAR_MB R20 A01",
+      "description": "",
+      "added": "2026-12-23T11:14:36Z",
+      "updated": "2026-12-23T11:14:36Z",
+      "release_id": 494457561,
+      "tag": "m-dell-latitude-7490-da240-la-f322-sbmlk14-ad616d",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_7490_DA240_LA-F322_SBMLK14_NONAR_MB_R20_A01.pdf",
+        "original_name": "Dell Latitude 7490 DA240 LA-F322 SBMLK14_NONAR_MB R20 A01.pdf",
+        "size": 1748703,
+        "sha256": "b3ef3e591a4a55cddbe3a8ca37f1ff3aec78582585f3367827901587817c3a66",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7490-da240-la-f322-sbmlk14-ad616d/Dell_Latitude_7490_DA240_LA-F322_SBMLK14_NONAR_MB_R20_A01.pdf",
+        "asset_id": 927560297
+      }
+    },
     {
       "id": "dell-latitude-7480-la-e131p-boardview-ca-d96c0b",
       "title": "Dell Latitude 7480 - LA-E131P Boardview (.CAD)",
