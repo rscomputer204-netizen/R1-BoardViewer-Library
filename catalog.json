@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:27Z",
+  "updated": "2026-12-23T07:43:35Z",
   "models": [
+    {
+      "id": "asus-rog-strix-gl702vsk-60nb0dz0-mb1260-617b3d",
+      "title": "ASUS ROG Strix GL702VSK (60NB0DZ0-MB1260) REV 2.0 - BoardView (.FZ)",
+      "description": "",
+      "added": "2026-12-23T07:43:31Z",
+      "updated": "2026-12-23T07:43:31Z",
+      "release_id": 494198041,
+      "tag": "m-asus-rog-strix-gl702vsk-60nb0dz0-mb1260-617b3d",
+      "board": {
+        "name": "ASUS_ROG_Strix_GL702VSK_60NB0DZ0-MB1260_REV_2.0_-_BoardView_.FZ.fz",
+        "original_name": "ASUS ROG Strix GL702VSK (60NB0DZ0-MB1260) REV 2.0 - BoardView (.FZ).fz",
+        "size": 186835,
+        "sha256": "d4ec5cc226427ea15ad2696d3c6efdbf073dc88a0e763a9e40becf0b47ef6db0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-rog-strix-gl702vsk-60nb0dz0-mb1260-617b3d/ASUS_ROG_Strix_GL702VSK_60NB0DZ0-MB1260_REV_2.0_-_BoardView_.FZ.fz",
+        "asset_id": 926570593
+      },
+      "pdf": null
+    },
     {
       "id": "asus-rog-n550jx-repair-guide-8aac78",
       "title": "ASUS ROG N550JX Repair Guide",
