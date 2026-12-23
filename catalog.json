@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:53:37Z",
+  "updated": "2026-12-23T11:53:50Z",
   "models": [
+    {
+      "id": "hdl5a-la-l946p-rev-1-0-pdf-c84a45",
+      "title": "HDL5A LA-L946P Rev 1.0С PDF",
+      "description": "",
+      "added": "2026-12-23T11:53:43Z",
+      "updated": "2026-12-23T11:53:43Z",
+      "release_id": 494505614,
+      "tag": "m-hdl5a-la-l946p-rev-1-0-pdf-c84a45",
+      "board": null,
+      "pdf": {
+        "name": "HDL5A_LA-L946P_Rev_1.0_PDF.pdf",
+        "original_name": "HDL5A LA-L946P Rev 1.0С PDF .pdf",
+        "size": 4144505,
+        "sha256": "cd8af34df1d90e30a036e4b3ab6ba74722ae5231310a2816e4a678197bf72a2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hdl5a-la-l946p-rev-1-0-pdf-c84a45/HDL5A_LA-L946P_Rev_1.0_PDF.pdf",
+        "asset_id": 927745994
+      }
+    },
     {
       "id": "fdi52-la-h872p-rev-1-0-bdv-cad-ccd217",
       "title": "FDI52 LA-H872P REV 1.0 (BDV)(.CAD)",
