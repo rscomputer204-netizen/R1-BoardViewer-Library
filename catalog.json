@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:42:07Z",
+  "updated": "2026-12-23T13:42:19Z",
   "models": [
+    {
+      "id": "gigabyte-ga-965qm-ds2-r-2-0-b14bcf",
+      "title": "GIGABYTE GA-965QM-DS2 R.2.0",
+      "description": "",
+      "added": "2026-12-23T13:42:15Z",
+      "updated": "2026-12-23T13:42:15Z",
+      "release_id": 494650202,
+      "tag": "m-gigabyte-ga-965qm-ds2-r-2-0-b14bcf",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-965QM-DS2_R.2.0.pdf",
+        "original_name": "GIGABYTE GA-965QM-DS2 R.2.0 .pdf",
+        "size": 902988,
+        "sha256": "b961fde24c349db068090e4f6173ce28fb2818252e61743a74e4492f96ba3013",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-965qm-ds2-r-2-0-b14bcf/GIGABYTE_GA-965QM-DS2_R.2.0.pdf",
+        "asset_id": 928266814
+      }
+    },
     {
       "id": "gigabyte-ga-965p-s3-r3-3-558d0b",
       "title": "GIGABYTE GA-965P-S3 R3.3",
