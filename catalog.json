@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:59Z",
+  "updated": "2026-12-23T11:34:11Z",
   "models": [
+    {
+      "id": "dell-studio-1535-1536-quanta-fx6-rev-3a-a79ce2",
+      "title": "Dell Studio 1535 1536 Quanta FX6 Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:34:07Z",
+      "updated": "2026-12-23T11:34:07Z",
+      "release_id": 494481569,
+      "tag": "m-dell-studio-1535-1536-quanta-fx6-rev-3a-a79ce2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1535_1536_Quanta_FX6_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Studio 1535 1536 Quanta FX6 Rev 3A Schematics.pdf",
+        "size": 1025950,
+        "sha256": "bd3cc758e6e4451675026c40853363dcd5c25d067dab8561aa6533ea8b3b6078",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1535-1536-quanta-fx6-rev-3a-a79ce2/Dell_Studio_1535_1536_Quanta_FX6_Rev_3A_Schematics.pdf",
+        "asset_id": 927649529
+      }
+    },
     {
       "id": "dell-studio-1450-1458-h902-discrete-sche-35a3a3",
       "title": "Dell Studio 1450 1458 H902 Discrete Schematics",
