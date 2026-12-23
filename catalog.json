@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:45:19Z",
+  "updated": "2026-12-23T13:45:31Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ax370-gaming-k3-rev-1-0-boar-be9694",
+      "title": "GIGABYTE GA-AX370 GAMING K3 REV 1.0 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:45:24Z",
+      "updated": "2026-12-23T13:45:24Z",
+      "release_id": 494654502,
+      "tag": "m-gigabyte-ga-ax370-gaming-k3-rev-1-0-boar-be9694",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-AX370_GAMING_K3_REV_1.0_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-AX370 GAMING K3 REV 1.0 (BOARDVIEW).pdf",
+        "size": 949719,
+        "sha256": "4991078f7917c7636a3cbe758ef71e94566b8fd63837e8f633e4b3bd08937b2a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ax370-gaming-k3-rev-1-0-boar-be9694/GIGABYTE_GA-AX370_GAMING_K3_REV_1.0_BOARDVIEW.pdf",
+        "asset_id": 928282133
+      }
+    },
     {
       "id": "gigabyte-ga-ax370-gaming-5-990833",
       "title": "GIGABYTE GA-AX370 GAMING 5",
