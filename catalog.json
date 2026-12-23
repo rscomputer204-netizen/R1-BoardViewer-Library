@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:46:17Z",
+  "updated": "2026-12-23T16:46:32Z",
   "models": [
+    {
+      "id": "02-gt-c3782-pspec-2-9dee60",
+      "title": "02-GT-C3782-PSPEC-2",
+      "description": "",
+      "added": "2026-12-23T16:46:26Z",
+      "updated": "2026-12-23T16:46:26Z",
+      "release_id": 494909531,
+      "tag": "m-02-gt-c3782-pspec-2-9dee60",
+      "board": null,
+      "pdf": {
+        "name": "02-GT-C3782-PSPEC-2.pdf",
+        "original_name": "02-GT-C3782-PSPEC-2.pdf",
+        "size": 2378144,
+        "sha256": "eab490d21738f579c0d1bfbc4054ba7330f9afcddc7ee588d09c7e26f40c431b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-02-gt-c3782-pspec-2-9dee60/02-GT-C3782-PSPEC-2.pdf",
+        "asset_id": 929203940
+      }
+    },
     {
       "id": "02-gt-c3510l-pspec-2-f37620",
       "title": "02-GT-C3510L-PSPEC-2",
