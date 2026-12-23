@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:39:09Z",
+  "updated": "2026-12-23T14:39:21Z",
   "models": [
+    {
+      "id": "hp-compaq-515-volna-amd-uma-rev-a03-sche-482f46",
+      "title": "HP Compaq 515 Volna AMD UMA Rev A03 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:39:17Z",
+      "updated": "2026-12-23T14:39:17Z",
+      "release_id": 494730855,
+      "tag": "m-hp-compaq-515-volna-amd-uma-rev-a03-sche-482f46",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_515_Volna_AMD_UMA_Rev_A03_Schematics.pdf",
+        "original_name": "HP Compaq 515 Volna AMD UMA Rev A03 Schematics.pdf",
+        "size": 620037,
+        "sha256": "dde34fd707043eb4a2eca2a8eefb2fb53aa59ce1d56a561278434f66a1091872",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-515-volna-amd-uma-rev-a03-sche-482f46/HP_Compaq_515_Volna_AMD_UMA_Rev_A03_Schematics.pdf",
+        "asset_id": 928557409
+      }
+    },
     {
       "id": "hp-compaq-510-511-610-inventec-vulcain-r-5da715",
       "title": "HP Compaq 510 511 610 Inventec VULCAIN Rev AX1 Schematic",
