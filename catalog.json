@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:51Z",
+  "updated": "2026-12-23T08:12:01Z",
   "models": [
+    {
+      "id": "e13753a-ze620kl-2sim-em-web-78eda5",
+      "title": "E13753a_ZE620KL_2SIM_EM_WEB",
+      "description": "",
+      "added": "2026-12-23T08:11:56Z",
+      "updated": "2026-12-23T08:11:56Z",
+      "release_id": 494227548,
+      "tag": "m-e13753a-ze620kl-2sim-em-web-78eda5",
+      "board": null,
+      "pdf": {
+        "name": "E13753a_ZE620KL_2SIM_EM_WEB.pdf",
+        "original_name": "E13753a_ZE620KL_2SIM_EM_WEB.pdf",
+        "size": 7640110,
+        "sha256": "943bf097c361e69d37a2712b659071bad36b8b961e427a2033e7282583576eb6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e13753a-ze620kl-2sim-em-web-78eda5/E13753a_ZE620KL_2SIM_EM_WEB.pdf",
+        "asset_id": 926691136
+      }
+    },
     {
       "id": "e725-kawf0-kawh0-la-4851p-7aeec6",
       "title": "E725 KAWF0 KAWH0 LA-4851P",
