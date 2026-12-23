@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:09:31Z",
+  "updated": "2026-12-23T08:09:39Z",
   "models": [
+    {
+      "id": "asus-s101-r1-1g-unlocked-cb1e67",
+      "title": "asus-s101-r1-1g-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:09:35Z",
+      "updated": "2026-12-23T08:09:35Z",
+      "release_id": 494224955,
+      "tag": "m-asus-s101-r1-1g-unlocked-cb1e67",
+      "board": null,
+      "pdf": {
+        "name": "asus-s101-r1-1g-unlocked.pdf",
+        "original_name": "asus-s101-r1-1g-unlocked.pdf",
+        "size": 680382,
+        "sha256": "17fae81f68194cd3bc6a9d0544797f696cdf8de99ff0a5fabd6d4592a11a3802",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s101-r1-1g-unlocked-cb1e67/asus-s101-r1-1g-unlocked.pdf",
+        "asset_id": 926680432
+      }
+    },
     {
       "id": "asus-s96f-unlocked-467f0b",
       "title": "asus-s96f-unlocked",
