@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:15Z",
+  "updated": "2026-12-23T07:24:25Z",
   "models": [
+    {
+      "id": "asus-f8p-rev2-3-schematic-diagram-41b977",
+      "title": "ASUS F8P Rev2.3 Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:24:21Z",
+      "updated": "2026-12-23T07:24:21Z",
+      "release_id": 494178355,
+      "tag": "m-asus-f8p-rev2-3-schematic-diagram-41b977",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F8P_Rev2.3_Schematic_diagram.pdf",
+        "original_name": "ASUS F8P Rev2.3 Schematic diagram.pdf",
+        "size": 3494180,
+        "sha256": "4c00a3000354e648444b4bd78792f1698246ed936222af106921b32abc2e0a9e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f8p-rev2-3-schematic-diagram-41b977/ASUS_F8P_Rev2.3_Schematic_diagram.pdf",
+        "asset_id": 926484775
+      }
+    },
     {
       "id": "asus-f7z-rev2-0-schematic-diagram-cf60f9",
       "title": "ASUS F7Z Rev2.0 Schematic Diagram",
