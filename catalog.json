@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:52Z",
+  "updated": "2026-12-23T07:44:00Z",
   "models": [
+    {
+      "id": "asus-s6f-rev2-0-schematic-diagram-ba19a3",
+      "title": "ASUS S6F Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:43:56Z",
+      "updated": "2026-12-23T07:43:56Z",
+      "release_id": 494198441,
+      "tag": "m-asus-s6f-rev2-0-schematic-diagram-ba19a3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_S6F_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS S6F Rev2.0 Schematic Diagram.pdf",
+        "size": 774215,
+        "sha256": "0ecfefb8222a4e062b76addb9dd676c6c2893472752123717ae6434b4bf2ce9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s6f-rev2-0-schematic-diagram-ba19a3/ASUS_S6F_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926572451
+      }
+    },
     {
       "id": "asus-s6f-rev-2-0-7ac91b",
       "title": "ASUS S6F REV 2.0",
