@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:28:47Z",
+  "updated": "2026-12-23T15:28:57Z",
   "models": [
+    {
+      "id": "hp-pro-tablet-10-ee-windows-hp-pro-table-f5f258",
+      "title": "HP Pro Tablet 10 EE Windows - HP Pro Tablet 10 EE Windows User Guide",
+      "description": "",
+      "added": "2026-12-23T15:28:54Z",
+      "updated": "2026-12-23T15:28:54Z",
+      "release_id": 494802801,
+      "tag": "m-hp-pro-tablet-10-ee-windows-hp-pro-table-f5f258",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pro_Tablet_10_EE_Windows_-_HP_Pro_Tablet_10_EE_Windows_User_Guide.pdf",
+        "original_name": "HP Pro Tablet 10 EE Windows - HP Pro Tablet 10 EE Windows User Guide.pdf",
+        "size": 1218159,
+        "sha256": "d6259f621661f8fc211ef92054217e3f4f99271e349d6954f2ac6622f2a25bbd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pro-tablet-10-ee-windows-hp-pro-table-f5f258/HP_Pro_Tablet_10_EE_Windows_-_HP_Pro_Tablet_10_EE_Windows_User_Guide.pdf",
+        "asset_id": 928808035
+      }
+    },
     {
       "id": "hp-pro-slate-10-ee-tablet-hp-pro-slate-1-baa8e8",
       "title": "HP Pro Slate 10 EE Tablet - HP Pro Slate 10 EE Tablet User Guide",
