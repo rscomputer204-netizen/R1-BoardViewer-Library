@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:46:27Z",
+  "updated": "2026-12-23T15:46:38Z",
   "models": [
+    {
+      "id": "lab161p-r03-d88a8b",
+      "title": "LAB161P_r03",
+      "description": "",
+      "added": "2026-12-23T15:46:33Z",
+      "updated": "2026-12-23T15:46:33Z",
+      "release_id": 494827564,
+      "tag": "m-lab161p-r03-d88a8b",
+      "board": {
+        "name": "LAB161P_r03.bdv",
+        "original_name": "LAB161P_r03.bdv",
+        "size": 591204,
+        "sha256": "d93b9f06fb1dcfc2dee1caa965685c0437d986c7e13daaaaefbdde38da3b35be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lab161p-r03-d88a8b/LAB161P_r03.bdv",
+        "asset_id": 928897484
+      },
+      "pdf": null
+    },
     {
       "id": "la-b102p-r10-965729",
       "title": "LA-B102P-R10",
