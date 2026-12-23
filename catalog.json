@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:03:39Z",
+  "updated": "2026-12-23T08:03:47Z",
   "models": [
+    {
+      "id": "asus-a6k-r1-1-schematics-795f52",
+      "title": "asus_a6k_r1.1_schematics",
+      "description": "",
+      "added": "2026-12-23T08:03:43Z",
+      "updated": "2026-12-23T08:03:43Z",
+      "release_id": 494218795,
+      "tag": "m-asus-a6k-r1-1-schematics-795f52",
+      "board": null,
+      "pdf": {
+        "name": "asus_a6k_r1.1_schematics.pdf",
+        "original_name": "asus_a6k_r1.1_schematics.pdf",
+        "size": 1809651,
+        "sha256": "913d7d35cd5e1e5af0964aa81f633f23fbbe3c98cfedba3f9e428c5880edbbe1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6k-r1-1-schematics-795f52/asus_a6k_r1.1_schematics.pdf",
+        "asset_id": 926654509
+      }
+    },
     {
       "id": "asus-a6jc-a6jm-r2-1-schematics-1b7534",
       "title": "asus_a6jc,_a6jm_r2.1_schematics",
