@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:00:06Z",
+  "updated": "2026-12-23T11:00:18Z",
   "models": [
+    {
+      "id": "dell-inspiron-5720-7720-quanta-r09-r09a-e309b9",
+      "title": "Dell Inspiron 5720 - 7720 Quanta R09, R09A Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:00:13Z",
+      "updated": "2026-12-23T11:00:13Z",
+      "release_id": 494439475,
+      "tag": "m-dell-inspiron-5720-7720-quanta-r09-r09a-e309b9",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_5720_-_7720_Quanta_R09_R09A_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Inspiron 5720 - 7720 Quanta R09, R09A Rev 3A Schematics.pdf",
+        "size": 1183829,
+        "sha256": "e14e58a27546d2003d26359b78f3f757962af2090e63d8b09f58879e2c4d86df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-5720-7720-quanta-r09-r09a-e309b9/Dell_Inspiron_5720_-_7720_Quanta_R09_R09A_Rev_3A_Schematics.pdf",
+        "asset_id": 927488776
+      }
+    },
     {
       "id": "dell-inspiron-5620-odin-mx-adl-p-203128-3da140",
       "title": "Dell inspiron 5620 Odin MX ADL-P 203128-1 Schematic",
