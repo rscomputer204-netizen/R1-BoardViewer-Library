@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:56:57Z",
+  "updated": "2026-12-23T11:57:07Z",
   "models": [
+    {
+      "id": "la-f391p-brmlk12u-uma-mb-a00-20170925-pd-ef758c",
+      "title": "LA-F391P BRMLK12U_UMA_MB_A00_20170925 PDF",
+      "description": "",
+      "added": "2026-12-23T11:57:02Z",
+      "updated": "2026-12-23T11:57:02Z",
+      "release_id": 494509831,
+      "tag": "m-la-f391p-brmlk12u-uma-mb-a00-20170925-pd-ef758c",
+      "board": null,
+      "pdf": {
+        "name": "LA-F391P_BRMLK12U_UMA_MB_A00_20170925_PDF.pdf",
+        "original_name": "LA-F391P BRMLK12U_UMA_MB_A00_20170925 PDF .pdf",
+        "size": 2112020,
+        "sha256": "1fb5fd1ab75cc7572a817ad25c5d36a0b4713368bb3a35244375fe3fe1d8c67d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f391p-brmlk12u-uma-mb-a00-20170925-pd-ef758c/LA-F391P_BRMLK12U_UMA_MB_A00_20170925_PDF.pdf",
+        "asset_id": 927761381
+      }
+    },
     {
       "id": "la-f121p-boardview-702bc4",
       "title": "LA-F121P Boardview",
