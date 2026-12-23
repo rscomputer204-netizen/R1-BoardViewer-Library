@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:49:13Z",
+  "updated": "2026-12-23T19:49:24Z",
   "models": [
+    {
+      "id": "dell-studio-1735-gm3-mb-e-boardview-cb4041",
+      "title": "Dell Studio 1735 GM3-MB-E boardview",
+      "description": "",
+      "added": "2026-12-23T19:49:20Z",
+      "updated": "2026-12-23T19:49:20Z",
+      "release_id": 495143411,
+      "tag": "m-dell-studio-1735-gm3-mb-e-boardview-cb4041",
+      "board": {
+        "name": "Dell_Studio_1735_GM3-MB-E_boardview.brd",
+        "original_name": "Dell Studio 1735 GM3-MB-E boardview.brd",
+        "size": 386932,
+        "sha256": "182accafb3089959396d2750cf80e76488f240806ea452601df4e42ceab8a909",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1735-gm3-mb-e-boardview-cb4041/Dell_Studio_1735_GM3-MB-E_boardview.brd",
+        "asset_id": 930096462
+      },
+      "pdf": null
+    },
     {
       "id": "dell-studio-1558-fm9c-boardview-c9b22f",
       "title": "Dell Studio 1558 FM9C boardview",
