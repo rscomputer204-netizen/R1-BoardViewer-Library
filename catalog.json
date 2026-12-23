@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:50:04Z",
+  "updated": "2026-12-23T11:50:14Z",
   "models": [
+    {
+      "id": "dell-xps-m1220-12-1-quanta-am3-ver-c3a-s-4731a2",
+      "title": "Dell XPS M1220 12.1 Quanta AM3 Ver C3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:10Z",
+      "updated": "2026-12-23T11:50:10Z",
+      "release_id": 494501150,
+      "tag": "m-dell-xps-m1220-12-1-quanta-am3-ver-c3a-s-4731a2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1220_12.1_Quanta_AM3_Ver_C3A_Schematics.pdf",
+        "original_name": "Dell XPS M1220 12.1 Quanta AM3 Ver C3A Schematics.pdf",
+        "size": 821549,
+        "sha256": "972402b96a0d4b95229fc37c6f90814829c8ddebbcbb3290401dd28579b6ce93",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1220-12-1-quanta-am3-ver-c3a-s-4731a2/Dell_XPS_M1220_12.1_Quanta_AM3_Ver_C3A_Schematics.pdf",
+        "asset_id": 927727848
+      }
+    },
     {
       "id": "dell-xps-m170-compal-la-2171-rev-0-2-sch-09f0ad",
       "title": "Dell XPS M170 Compal LA-2171 Rev 0.2 Schematics",
