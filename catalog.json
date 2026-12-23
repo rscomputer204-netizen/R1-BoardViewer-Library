@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:03Z",
+  "updated": "2026-12-23T07:41:10Z",
   "models": [
+    {
+      "id": "asus-p5vd2-mx-rev-1-03g-98ea20",
+      "title": "ASUS P5VD2-MX REV 1.03G",
+      "description": "",
+      "added": "2026-12-23T07:41:07Z",
+      "updated": "2026-12-23T07:41:07Z",
+      "release_id": 494195636,
+      "tag": "m-asus-p5vd2-mx-rev-1-03g-98ea20",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5VD2-MX_REV_1.03G.pdf",
+        "original_name": "ASUS P5VD2-MX REV 1.03G.pdf",
+        "size": 652022,
+        "sha256": "8f2d66e73469b21c5e9fbe864432fec0f32d561a54e45b6a5c53c151ed19a0c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5vd2-mx-rev-1-03g-98ea20/ASUS_P5VD2-MX_REV_1.03G.pdf",
+        "asset_id": 926560434
+      }
+    },
     {
       "id": "asus-p5kpl-vm-si-rev-4-01g-c1ba56",
       "title": "ASUS P5KPL-VM,SI REV 4.01G",
