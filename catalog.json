@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:31:05Z",
+  "updated": "2026-12-23T15:31:19Z",
   "models": [
+    {
+      "id": "hp-probook-450-g3-da0x63mb6h1-revh-quant-d7a72b",
+      "title": "HP Probook 450 G3 DA0X63MB6H1 RevH Quanta X63 r1A",
+      "description": "",
+      "added": "2026-12-23T15:31:13Z",
+      "updated": "2026-12-23T15:31:13Z",
+      "release_id": 494806136,
+      "tag": "m-hp-probook-450-g3-da0x63mb6h1-revh-quant-d7a72b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_450_G3_DA0X63MB6H1_RevH_Quanta_X63_r1A.pdf",
+        "original_name": "HP Probook 450 G3 DA0X63MB6H1 RevH Quanta X63 r1A.pdf",
+        "size": 1658564,
+        "sha256": "0eadc0846307daadf0b96eb86aaa0293ce096970fd84ed9c56904046ed45aed4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g3-da0x63mb6h1-revh-quant-d7a72b/HP_Probook_450_G3_DA0X63MB6H1_RevH_Quanta_X63_r1A.pdf",
+        "asset_id": 928820787
+      }
+    },
     {
       "id": "hp-probook-450-g1-wistron-s-series-shark-ccdb63",
       "title": "HP ProBook 450 G1 Wistron S-Series Shark Bay 12241-1 48.4YW05.011 Schematics",
