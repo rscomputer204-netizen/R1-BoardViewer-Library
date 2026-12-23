@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:10Z",
+  "updated": "2026-12-23T11:47:20Z",
   "models": [
+    {
+      "id": "dell-xps-13-9365-la-d781p-boardview-cad-c0b66e",
+      "title": "Dell XPS 13 9365 - LA-D781P Boardview (.CAD)",
+      "description": "",
+      "added": "2026-12-23T11:47:15Z",
+      "updated": "2026-12-23T11:47:15Z",
+      "release_id": 494497430,
+      "tag": "m-dell-xps-13-9365-la-d781p-boardview-cad-c0b66e",
+      "board": {
+        "name": "Dell_XPS_13_9365_-_LA-D781P_Boardview_.CAD.cad",
+        "original_name": "Dell XPS 13 9365 - LA-D781P Boardview (.CAD).cad",
+        "size": 2514530,
+        "sha256": "0f234bb3f4ac94cc72730fff4a99d9c13871000b635f690189606d9f4ec7f05a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-9365-la-d781p-boardview-cad-c0b66e/Dell_XPS_13_9365_-_LA-D781P_Boardview_.CAD.cad",
+        "asset_id": 927712666
+      },
+      "pdf": null
+    },
     {
       "id": "dell-xps-13-9350-compal-la-c881p-rev-1-0-b8a67c",
       "title": "DELL XPS 13 9350 Compal LA-C881P Rev 1.0 (A00) PDF",
