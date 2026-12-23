@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:40:21Z",
+  "updated": "2026-12-23T10:40:31Z",
   "models": [
+    {
+      "id": "dell-alienware-17-r4-bap10-la-d751p-rev1-977a6d",
+      "title": "Dell Alienware 17 R4 BAP10 LA-D751P Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T10:40:27Z",
+      "updated": "2026-12-23T10:40:27Z",
+      "release_id": 494414601,
+      "tag": "m-dell-alienware-17-r4-bap10-la-d751p-rev1-977a6d",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_17_R4_BAP10_LA-D751P_Rev1.0_Schematic.pdf",
+        "original_name": "Dell Alienware 17 R4 BAP10 LA-D751P Rev1.0 Schematic.pdf",
+        "size": 1939676,
+        "sha256": "e331fcf10d675c5f91e874725a7cf75a66e73642c02c20716774e8f0560c45ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-17-r4-bap10-la-d751p-rev1-977a6d/Dell_Alienware_17_R4_BAP10_LA-D751P_Rev1.0_Schematic.pdf",
+        "asset_id": 927391137
+      }
+    },
     {
       "id": "dell-alienware-17-la-b753p-rev0-1-x00-684fc3",
       "title": "Dell Alienware 17 LA-B753P Rev0.1(X00)",
