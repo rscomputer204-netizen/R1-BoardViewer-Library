@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:57:52Z",
+  "updated": "2026-12-23T10:58:03Z",
   "models": [
+    {
+      "id": "dell-inspiron-3455-vostro-3055-15019-1-21bba2",
+      "title": "Dell Inspiron 3455 Vostro 3055 15019-1",
+      "description": "",
+      "added": "2026-12-23T10:57:58Z",
+      "updated": "2026-12-23T10:57:58Z",
+      "release_id": 494436495,
+      "tag": "m-dell-inspiron-3455-vostro-3055-15019-1-21bba2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3455_Vostro_3055_15019-1.pdf",
+        "original_name": "Dell Inspiron 3455 Vostro 3055 15019-1.pdf",
+        "size": 2360719,
+        "sha256": "bea9ab024088dab80e864b10baa4ffefbd826237829faa36dee70edebe03d47a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3455-vostro-3055-15019-1-21bba2/Dell_Inspiron_3455_Vostro_3055_15019-1.pdf",
+        "asset_id": 927477212
+      }
+    },
     {
       "id": "dell-inspiron-3135-quanta-zm5-da0zm5mb8d-3e1a25",
       "title": "Dell Inspiron 3135 Quanta ZM5 da0zm5mb8d0 r3A",
