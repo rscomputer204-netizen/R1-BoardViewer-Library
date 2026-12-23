@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:26:30Z",
+  "updated": "2026-12-23T10:26:42Z",
   "models": [
+    {
+      "id": "14279-1-schematic-1bb5c1",
+      "title": "14279-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T10:26:35Z",
+      "updated": "2026-12-23T10:26:35Z",
+      "release_id": 494396003,
+      "tag": "m-14279-1-schematic-1bb5c1",
+      "board": null,
+      "pdf": {
+        "name": "14279-1_Schematic.pdf",
+        "original_name": "14279-1 Schematic.pdf",
+        "size": 3435289,
+        "sha256": "3001833944ecb981a500a3ad3e449763fa58090c237aab60aa1873b84af0b8ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-14279-1-schematic-1bb5c1/14279-1_Schematic.pdf",
+        "asset_id": 927321984
+      }
+    },
     {
       "id": "14279-1-boardview-09dbcd",
       "title": "14279-1 Boardview",
