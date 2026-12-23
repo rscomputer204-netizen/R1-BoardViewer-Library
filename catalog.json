@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:48Z",
+  "updated": "2026-12-23T07:40:55Z",
   "models": [
+    {
+      "id": "asus-p5kpl-am-se-pdf-9153fa",
+      "title": "ASUS P5KPL-AM_SE PDF",
+      "description": "",
+      "added": "2026-12-23T07:40:52Z",
+      "updated": "2026-12-23T07:40:52Z",
+      "release_id": 494195377,
+      "tag": "m-asus-p5kpl-am-se-pdf-9153fa",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5KPL-AM_SE_PDF.pdf",
+        "original_name": "ASUS P5KPL-AM_SE PDF.pdf",
+        "size": 124661,
+        "sha256": "9b8381c35d4f3b390c25abbcd5a41dadbaa8fd0a29b94ba527da94cbb732fe9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5kpl-am-se-pdf-9153fa/ASUS_P5KPL-AM_SE_PDF.pdf",
+        "asset_id": 926559416
+      }
+    },
     {
       "id": "asus-p5gc-mx-rev-2-0-b648ec",
       "title": "ASUS P5GC-MX - REV 2.0",
