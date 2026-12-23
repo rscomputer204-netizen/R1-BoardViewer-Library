@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:03Z",
+  "updated": "2026-12-23T10:45:15Z",
   "models": [
+    {
+      "id": "dell-inspirion-15-5551-compal-la-b912p-r-07d2c6",
+      "title": "Dell Inspirion 15 5551 Compal LA-B912P r1.0",
+      "description": "",
+      "added": "2026-12-23T10:45:10Z",
+      "updated": "2026-12-23T10:45:10Z",
+      "release_id": 494420553,
+      "tag": "m-dell-inspirion-15-5551-compal-la-b912p-r-07d2c6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspirion_15_5551_Compal_LA-B912P_r1.0.pdf",
+        "original_name": "Dell Inspirion 15 5551 Compal LA-B912P r1.0.pdf",
+        "size": 2243803,
+        "sha256": "5f60c4116cf7809be1843ddd271f30ad9522a642f67be01384bee892f3bd9651",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspirion-15-5551-compal-la-b912p-r-07d2c6/Dell_Inspirion_15_5551_Compal_LA-B912P_r1.0.pdf",
+        "asset_id": 927415104
+      }
+    },
     {
       "id": "dell-g3-3590-wistron-selek-cfl-h-18225-1-f86f3c",
       "title": "Dell G3 3590 Wistron Selek CFL-H 18225-1",
