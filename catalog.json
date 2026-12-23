@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:20:21Z",
+  "updated": "2026-12-23T08:20:29Z",
   "models": [
+    {
+      "id": "t12f-2d1ba5",
+      "title": "T12F",
+      "description": "",
+      "added": "2026-12-23T08:20:25Z",
+      "updated": "2026-12-23T08:20:25Z",
+      "release_id": 494236945,
+      "tag": "m-t12f-2d1ba5",
+      "board": null,
+      "pdf": {
+        "name": "T12F.pdf",
+        "original_name": "T12F.pdf",
+        "size": 3285992,
+        "sha256": "4b0c42b59b56f9cfa8c4c130f91a5b08a46f9767e7692428a2c8456b7ef974bc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t12f-2d1ba5/T12F.pdf",
+        "asset_id": 926729365
+      }
+    },
     {
       "id": "t12eg-e3e6c7",
       "title": "T12EG",
