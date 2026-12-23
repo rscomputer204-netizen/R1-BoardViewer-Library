@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:59:12Z",
+  "updated": "2026-12-23T12:59:23Z",
   "models": [
+    {
+      "id": "gateway-nv57h-compal-la-6901p-rev2-0-sch-ef8505",
+      "title": "Gateway NV57H Compal LA-6901P Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:59:18Z",
+      "updated": "2026-12-23T12:59:18Z",
+      "release_id": 494590223,
+      "tag": "m-gateway-nv57h-compal-la-6901p-rev2-0-sch-ef8505",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV57H_Compal_LA-6901P_Rev2.0_Schematic.pdf",
+        "original_name": "Gateway NV57H Compal LA-6901P Rev2.0 Schematic.pdf",
+        "size": 946138,
+        "sha256": "c51ad05919bfba2f1bf45e632b50eda4c760bbb3df7acbd7780a2805eaaf68ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv57h-compal-la-6901p-rev2-0-sch-ef8505/Gateway_NV57H_Compal_LA-6901P_Rev2.0_Schematic.pdf",
+        "asset_id": 928057390
+      }
+    },
     {
       "id": "gateway-nv55s-compal-la-6973p-rev1-0-sch-4a0119",
       "title": "Gateway NV55S Compal LA-6973P Rev1.0 Schematic Diagram",
