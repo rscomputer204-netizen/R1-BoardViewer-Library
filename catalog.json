@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:20:29Z",
+  "updated": "2026-12-23T14:20:41Z",
   "models": [
+    {
+      "id": "compal-la-c881p-dino2-mb-1-0-a00-dell-xp-a7b383",
+      "title": "COMPAL LA-C881P DINO2_MB_1.0_A00 (DELL XPS 13 9350 AAZ80)",
+      "description": "",
+      "added": "2026-12-23T14:20:36Z",
+      "updated": "2026-12-23T14:20:36Z",
+      "release_id": 494703952,
+      "tag": "m-compal-la-c881p-dino2-mb-1-0-a00-dell-xp-a7b383",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-C881P_DINO2_MB_1.0_A00_DELL_XPS_13_9350_AAZ80.pdf",
+        "original_name": "COMPAL LA-C881P DINO2_MB_1.0_A00 (DELL XPS 13 9350 AAZ80).pdf",
+        "size": 3512205,
+        "sha256": "2d8049f1f7d380e2ad5ad9adb66ffe5ddd15c33588060aad541e9384d8ede5d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c881p-dino2-mb-1-0-a00-dell-xp-a7b383/COMPAL_LA-C881P_DINO2_MB_1.0_A00_DELL_XPS_13_9350_AAZ80.pdf",
+        "asset_id": 928461596
+      }
+    },
     {
       "id": "compal-la-c701p-rev-0-1-5c664a",
       "title": "COMPAL LA-C701P REV. 0.1",
