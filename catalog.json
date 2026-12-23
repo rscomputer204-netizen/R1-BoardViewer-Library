@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:48:11Z",
+  "updated": "2026-12-23T16:48:25Z",
   "models": [
+    {
+      "id": "04-gt-e2530-evapl-3-1-dd4adf",
+      "title": "04-GT-E2530-EVAPL-3[1]",
+      "description": "",
+      "added": "2026-12-23T16:48:20Z",
+      "updated": "2026-12-23T16:48:20Z",
+      "release_id": 494912106,
+      "tag": "m-04-gt-e2530-evapl-3-1-dd4adf",
+      "board": null,
+      "pdf": {
+        "name": "04-GT-E2530-EVAPL-3_1.pdf",
+        "original_name": "04-GT-E2530-EVAPL-3[1].pdf",
+        "size": 593091,
+        "sha256": "266ff6bc4494dd3694e3bb13bbe32bfe0d5d5a827f9e5a9a348f35f5b9cf535f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-04-gt-e2530-evapl-3-1-dd4adf/04-GT-E2530-EVAPL-3_1.pdf",
+        "asset_id": 929213490
+      }
+    },
     {
       "id": "04-troubleshooting-d72e4a",
       "title": "04_Troubleshooting",
