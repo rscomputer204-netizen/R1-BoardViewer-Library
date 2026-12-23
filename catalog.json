@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:45:24Z",
+  "updated": "2026-12-23T07:45:32Z",
   "models": [
+    {
+      "id": "asus-t12c-x51c-rev1-1-schematic-diagram-94a5fe",
+      "title": "ASUS T12C X51C Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:45:28Z",
+      "updated": "2026-12-23T07:45:28Z",
+      "release_id": 494199983,
+      "tag": "m-asus-t12c-x51c-rev1-1-schematic-diagram-94a5fe",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T12C_X51C_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS T12C X51C Rev1.1 Schematic Diagram.pdf",
+        "size": 1191869,
+        "sha256": "1aa4db559abb575fb32d484d4bb0c2c3a25d228c6da7322172f30dd727a31efe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t12c-x51c-rev1-1-schematic-diagram-94a5fe/ASUS_T12C_X51C_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926578778
+      }
+    },
     {
       "id": "asus-t11s-rev1-1-schematic-diagram-386a1b",
       "title": "ASUS T11S Rev1.1 Schematic Diagram",
