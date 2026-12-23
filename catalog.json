@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:56:21Z",
+  "updated": "2026-12-23T15:56:34Z",
   "models": [
+    {
+      "id": "quanta-at3u-rev-2a-hp-v6500-96c746",
+      "title": "QUANTA AT3U REV 2A (HP V6500)",
+      "description": "",
+      "added": "2026-12-23T15:56:29Z",
+      "updated": "2026-12-23T15:56:29Z",
+      "release_id": 494841740,
+      "tag": "m-quanta-at3u-rev-2a-hp-v6500-96c746",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_AT3U_REV_2A_HP_V6500.pdf",
+        "original_name": "QUANTA AT3U REV 2A (HP V6500).pdf",
+        "size": 1119817,
+        "sha256": "262a056d031ee454693ea484e05da9b113962f6de10538aff9a7e029a5362321",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-at3u-rev-2a-hp-v6500-96c746/QUANTA_AT3U_REV_2A_HP_V6500.pdf",
+        "asset_id": 928948974
+      }
+    },
     {
       "id": "quanta-am9a-ra0-dell-7557-8ac03d",
       "title": "QUANTA AM9A RA0 (DELL 7557)",
