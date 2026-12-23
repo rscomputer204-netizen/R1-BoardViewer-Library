@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:44Z",
+  "updated": "2026-12-23T07:49:52Z",
   "models": [
+    {
+      "id": "asus-ux305fa-repair-guide-57ef4e",
+      "title": "Asus UX305FA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:49:48Z",
+      "updated": "2026-12-23T07:49:48Z",
+      "release_id": 494204536,
+      "tag": "m-asus-ux305fa-repair-guide-57ef4e",
+      "board": null,
+      "pdf": {
+        "name": "Asus_UX305FA_Repair_Guide.pdf",
+        "original_name": "Asus UX305FA Repair Guide.pdf",
+        "size": 858761,
+        "sha256": "9d32a17b241fd6c745ba38a51860e331819e5cd14b77b9f1c09f7086349fd834",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux305fa-repair-guide-57ef4e/Asus_UX305FA_Repair_Guide.pdf",
+        "asset_id": 926598198
+      }
+    },
     {
       "id": "asus-ux305ca-rg-7a3c96",
       "title": "ASUS UX305CA RG",
