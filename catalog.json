@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:29:22Z",
+  "updated": "2026-12-23T14:29:33Z",
   "models": [
+    {
+      "id": "hp-14-bs000-quanta-0p1-da00p1mb6d0-schem-782a69",
+      "title": "HP 14-bs000 Quanta 0P1 DA00P1MB6D0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:29:29Z",
+      "updated": "2026-12-23T14:29:29Z",
+      "release_id": 494716442,
+      "tag": "m-hp-14-bs000-quanta-0p1-da00p1mb6d0-schem-782a69",
+      "board": null,
+      "pdf": {
+        "name": "HP_14-bs000_Quanta_0P1_DA00P1MB6D0_Schematics.pdf",
+        "original_name": "HP 14-bs000 Quanta 0P1 DA00P1MB6D0 Schematics.pdf",
+        "size": 924437,
+        "sha256": "4735f0a237fea76b8de4feca2665c05f5db0a30eab224619c10242cec61563b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-14-bs000-quanta-0p1-da00p1mb6d0-schem-782a69/HP_14-bs000_Quanta_0P1_DA00P1MB6D0_Schematics.pdf",
+        "asset_id": 928507013
+      }
+    },
     {
       "id": "hp-11-da0y0emb6c0-rocher-y0e-6l-c37ca5",
       "title": "HP 11 DA0Y0EMB6C0 Rocher Y0E 6L",
