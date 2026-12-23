@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:14:40Z",
+  "updated": "2026-12-23T11:14:51Z",
   "models": [
+    {
+      "id": "dell-latitude-c600-schematics-3f384c",
+      "title": "Dell Latitude C600 schematics",
+      "description": "",
+      "added": "2026-12-23T11:14:47Z",
+      "updated": "2026-12-23T11:14:47Z",
+      "release_id": 494457804,
+      "tag": "m-dell-latitude-c600-schematics-3f384c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_C600_schematics.pdf",
+        "original_name": "Dell Latitude C600 schematics.pdf",
+        "size": 642492,
+        "sha256": "cbbe734e33e4108087b027b661921f29eb986bcd205350658711074413b9341a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-c600-schematics-3f384c/Dell_Latitude_C600_schematics.pdf",
+        "asset_id": 927561282
+      }
+    },
     {
       "id": "dell-latitude-7490-da240-la-f322-sbmlk14-ad616d",
       "title": "Dell Latitude 7490 DA240 LA-F322 SBMLK14_NONAR_MB R20 A01",
