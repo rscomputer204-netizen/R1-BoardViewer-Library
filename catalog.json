@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:09Z",
+  "updated": "2026-12-23T07:47:17Z",
   "models": [
+    {
+      "id": "asus-t53s-rev-1-2-d13847",
+      "title": "ASUS T53S REV 1.2",
+      "description": "",
+      "added": "2026-12-23T07:47:13Z",
+      "updated": "2026-12-23T07:47:13Z",
+      "release_id": 494201769,
+      "tag": "m-asus-t53s-rev-1-2-d13847",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T53S_REV_1.2.pdf",
+        "original_name": "ASUS T53S REV 1.2 .pdf",
+        "size": 2331695,
+        "sha256": "af34d2926b81ed67625947448b621991774fc4795b9dbb9e11d4ea699fc0df75",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t53s-rev-1-2-d13847/ASUS_T53S_REV_1.2.pdf",
+        "asset_id": 926586543
+      }
+    },
     {
       "id": "asus-t19r-rev2-0-schematic-diagram-f68778",
       "title": "ASUS T19R Rev2.0 Schematic Diagram",
