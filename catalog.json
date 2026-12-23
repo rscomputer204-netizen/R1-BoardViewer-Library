@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:06Z",
+  "updated": "2026-12-23T08:11:15Z",
   "models": [
+    {
+      "id": "c90s-110c45",
+      "title": "C90S",
+      "description": "",
+      "added": "2026-12-23T08:11:11Z",
+      "updated": "2026-12-23T08:11:11Z",
+      "release_id": 494226698,
+      "tag": "m-c90s-110c45",
+      "board": null,
+      "pdf": {
+        "name": "C90S.pdf",
+        "original_name": "C90S.pdf",
+        "size": 2768679,
+        "sha256": "b4acb4f182d12711b4d715a52bfc1912fa30b3b38e37418c809f3feba4deb0b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c90s-110c45/C90S.pdf",
+        "asset_id": 926687501
+      }
+    },
     {
       "id": "b150-plus-rg-pdf-66d57b",
       "title": "B150-PLUS RG PDF",
