@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:21:08Z",
+  "updated": "2026-12-23T15:21:20Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv1600-dv1700-quanta-ct6-rev-1a9819",
+      "title": "HP Pavilion dv1600 dv1700 Quanta CT6 Rev 1B Schematics",
+      "description": "",
+      "added": "2026-12-23T15:21:16Z",
+      "updated": "2026-12-23T15:21:16Z",
+      "release_id": 494792170,
+      "tag": "m-hp-pavilion-dv1600-dv1700-quanta-ct6-rev-1a9819",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv1600_dv1700_Quanta_CT6_Rev_1B_Schematics.pdf",
+        "original_name": "HP Pavilion dv1600 dv1700 Quanta CT6 Rev 1B Schematics.pdf",
+        "size": 741142,
+        "sha256": "1d123ce91a75439233a216585fd1d89239d75b44c6fb6741669fa9e55dd5faf2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv1600-dv1700-quanta-ct6-rev-1a9819/HP_Pavilion_dv1600_dv1700_Quanta_CT6_Rev_1B_Schematics.pdf",
+        "asset_id": 928768178
+      }
+    },
     {
       "id": "hp-pavilion-dv8-quanta-ut8a-v2-0-morpheu-93b332",
       "title": "HP Pavilion DV8 Quanta UT8A V2.0 Morpheus Rev 3A Schematics",
