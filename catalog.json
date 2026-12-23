@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:12:08Z",
+  "updated": "2026-12-23T12:12:19Z",
   "models": [
+    {
+      "id": "dell-latitude-e7440-compal-la-9591p-7d0275",
+      "title": "Dell Latitude E7440 Compal LA-9591P",
+      "description": "",
+      "added": "2026-12-23T12:12:14Z",
+      "updated": "2026-12-23T12:12:14Z",
+      "release_id": 494528598,
+      "tag": "m-dell-latitude-e7440-compal-la-9591p-7d0275",
+      "board": {
+        "name": "Dell_Latitude_E7440_Compal_LA-9591P.cad",
+        "original_name": "Dell Latitude E7440 Compal LA-9591P.cad",
+        "size": 2038308,
+        "sha256": "ed9df11263b8338941e52af361429f2fc768f27924b7abeee9f299efa8e9a937",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7440-compal-la-9591p-7d0275/Dell_Latitude_E7440_Compal_LA-9591P.cad",
+        "asset_id": 927832585
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e6440-compal-la-9932p-val9-6ef8b6",
       "title": "Dell Latitude E6440 Compal LA-9932P VAL91 R10",
