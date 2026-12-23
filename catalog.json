@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:45:14Z",
+  "updated": "2026-12-23T16:45:29Z",
   "models": [
+    {
+      "id": "01-lcfc-jt4c1-jt6c1-nm-e441-schematic-85e906",
+      "title": "01 LCFC JT4C1 JT6C1 NM-E441 Schematic",
+      "description": "",
+      "added": "2026-12-23T16:45:21Z",
+      "updated": "2026-12-23T16:45:21Z",
+      "release_id": 494907971,
+      "tag": "m-01-lcfc-jt4c1-jt6c1-nm-e441-schematic-85e906",
+      "board": null,
+      "pdf": {
+        "name": "01_LCFC_JT4C1_JT6C1_NM-E441_Schematic.pdf",
+        "original_name": "01 LCFC JT4C1 JT6C1 NM-E441 Schematic.pdf",
+        "size": 3117629,
+        "sha256": "20cf6a917d56eafa42abab78983c5a0194597455d8d660e134a673c94e2bdd29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-01-lcfc-jt4c1-jt6c1-nm-e441-schematic-85e906/01_LCFC_JT4C1_JT6C1_NM-E441_Schematic.pdf",
+        "asset_id": 929197919
+      }
+    },
     {
       "id": "00-gt-e3210-cover-1-1-7595c9",
       "title": "00-GT-E3210-COVER-1[1]",
