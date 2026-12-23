@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:47:02Z",
+  "updated": "2026-12-23T19:47:14Z",
   "models": [
+    {
+      "id": "dell-latitude-e5410-e5510-wistron-df3-09-5ce9ef",
+      "title": "Dell Latitude E5410 E5510 Wistron DF3 09226-1 boardview",
+      "description": "",
+      "added": "2026-12-23T19:47:09Z",
+      "updated": "2026-12-23T19:47:09Z",
+      "release_id": 495140915,
+      "tag": "m-dell-latitude-e5410-e5510-wistron-df3-09-5ce9ef",
+      "board": {
+        "name": "Dell_Latitude_E5410_E5510_Wistron_DF3_09226-1_boardview.brd",
+        "original_name": "Dell Latitude E5410 E5510 Wistron DF3 09226-1 boardview.brd",
+        "size": 343019,
+        "sha256": "393e67fde2642f577ff3e0928ebef8b375c555319f1e3d784c976bc607535ec3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5410-e5510-wistron-df3-09-5ce9ef/Dell_Latitude_E5410_E5510_Wistron_DF3_09226-1_boardview.brd",
+        "asset_id": 930087500
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-3340-wistron-dlr30-round-r-c434a6",
       "title": "Dell Latitude 3340 Wistron DLR30 Round Rock 13.3 UMA 13229-1",
