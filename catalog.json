@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:10:04Z",
+  "updated": "2026-12-23T07:10:11Z",
   "models": [
+    {
+      "id": "asus-900pv-rev1-0g-schematic-diagram-27b2a9",
+      "title": "ASUS 900pv Rev1.0G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:10:08Z",
+      "updated": "2026-12-23T07:10:08Z",
+      "release_id": 494160584,
+      "tag": "m-asus-900pv-rev1-0g-schematic-diagram-27b2a9",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_900pv_Rev1.0G_Schematic_Diagram.pdf",
+        "original_name": "ASUS 900pv Rev1.0G Schematic Diagram.pdf",
+        "size": 857750,
+        "sha256": "2a6c803690d2b8dfb7cf8d060cb80fef2915223ee7462df80cba30ffe1c21f20",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-900pv-rev1-0g-schematic-diagram-27b2a9/ASUS_900pv_Rev1.0G_Schematic_Diagram.pdf",
+        "asset_id": 926423637
+      }
+    },
     {
       "id": "asus-701sdx-mb-rev1-1g-schematic-diagram-470bbf",
       "title": "ASUS 701SDX_MB Rev1.1G Schematic diagram",
