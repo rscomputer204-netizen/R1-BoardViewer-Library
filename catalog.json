@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:07Z",
+  "updated": "2026-12-23T14:43:16Z",
   "models": [
+    {
+      "id": "hp-compaq-6910p-compal-la-3262p-discrete-18ddff",
+      "title": "HP Compaq 6910p Compal LA-3262P Discrete Rev 1A Schematic",
+      "description": "",
+      "added": "2026-12-23T14:43:12Z",
+      "updated": "2026-12-23T14:43:12Z",
+      "release_id": 494736706,
+      "tag": "m-hp-compaq-6910p-compal-la-3262p-discrete-18ddff",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6910p_Compal_LA-3262P_Discrete_Rev_1A_Schematic.pdf",
+        "original_name": "HP Compaq 6910p Compal LA-3262P Discrete Rev 1A Schematic.pdf",
+        "size": 1038531,
+        "sha256": "65aed11fc2ce1c4f7dba1d6790b266a5e9badf5ababfaba68ab0f47c113b16e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6910p-compal-la-3262p-discrete-18ddff/HP_Compaq_6910p_Compal_LA-3262P_Discrete_Rev_1A_Schematic.pdf",
+        "asset_id": 928576863
+      }
+    },
     {
       "id": "hp-compaq-6910p-compal-la-3261p-uma-rev-52663c",
       "title": "HP compaq 6910p Compal LA-3261p UMA Rev 1A Schematic",
