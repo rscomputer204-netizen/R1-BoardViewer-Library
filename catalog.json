@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:29:23Z",
+  "updated": "2026-12-23T18:29:44Z",
   "models": [
+    {
+      "id": "acer-aspire-es1-520-es1-521-es1-522-b5w1-06e047",
+      "title": "Acer Aspire ES1-520 ES1-521 ES1-522 B5W1E LA-D121P",
+      "description": "",
+      "added": "2026-12-23T18:29:40Z",
+      "updated": "2026-12-23T18:29:40Z",
+      "release_id": 495043679,
+      "tag": "m-acer-aspire-es1-520-es1-521-es1-522-b5w1-06e047",
+      "board": {
+        "name": "Acer_Aspire_ES1-520_ES1-521_ES1-522_B5W1E_LA-D121P.bdv",
+        "original_name": "Acer Aspire ES1-520 ES1-521 ES1-522 B5W1E LA-D121P.bdv",
+        "size": 555186,
+        "sha256": "72fb0e866f8d937b4ec6092e900c1274b5929d5d7634e20271ebd5886f382f36",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-es1-520-es1-521-es1-522-b5w1-06e047/Acer_Aspire_ES1-520_ES1-521_ES1-522_B5W1E_LA-D121P.bdv",
+        "asset_id": 929717138
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e5-473-e5-473g-e5-473t-e5-47-9857eb",
       "title": "Acer Aspire E5-473 E5-473G E5-473T E5-473TG LA-C341P R10",
