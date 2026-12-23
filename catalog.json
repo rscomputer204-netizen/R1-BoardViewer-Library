@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:28Z",
+  "updated": "2026-12-23T07:42:35Z",
   "models": [
+    {
+      "id": "asus-phoenix-2-rev-x01-dc5535",
+      "title": "ASUS PHOENIX 2 REV X01",
+      "description": "",
+      "added": "2026-12-23T07:42:32Z",
+      "updated": "2026-12-23T07:42:32Z",
+      "release_id": 494197032,
+      "tag": "m-asus-phoenix-2-rev-x01-dc5535",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_PHOENIX_2_REV_X01.pdf",
+        "original_name": "ASUS PHOENIX 2 REV X01 .pdf",
+        "size": 1047915,
+        "sha256": "ec9a84d0644afa787d03595c6368ed449f519830d6b2cb9ee8165ecf8250c596",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-phoenix-2-rev-x01-dc5535/ASUS_PHOENIX_2_REV_X01.pdf",
+        "asset_id": 926566329
+      }
+    },
     {
       "id": "asus-p1000-aab19b",
       "title": "ASUS P1000",
