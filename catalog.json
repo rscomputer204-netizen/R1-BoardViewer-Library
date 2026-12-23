@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:42:17Z",
+  "updated": "2026-12-23T10:42:28Z",
   "models": [
+    {
+      "id": "dell-alienware-m17x-r4-compal-la-8341p-r-a98b73",
+      "title": "Dell Alienware M17x R4 Compal LA-8341P Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:42:23Z",
+      "updated": "2026-12-23T10:42:23Z",
+      "release_id": 494416936,
+      "tag": "m-dell-alienware-m17x-r4-compal-la-8341p-r-a98b73",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M17x_R4_Compal_LA-8341P_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Alienware M17x R4 Compal LA-8341P Rev A00 Schematics.pdf",
+        "size": 2255927,
+        "sha256": "d8b0cbae513b07a02f0b10b2010db8720980ab3147d35ec62dcaf96ed1d4dc13",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m17x-r4-compal-la-8341p-r-a98b73/Dell_Alienware_M17x_R4_Compal_LA-8341P_Rev_A00_Schematics.pdf",
+        "asset_id": 927401248
+      }
+    },
     {
       "id": "dell-alienware-m17x-r3-compal-la-6601p-r-1252fa",
       "title": "Dell Alienware M17x R3 Compal LA-6601P Rev 1.0 Schematics",
