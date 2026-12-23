@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:18:13Z",
+  "updated": "2026-12-23T08:18:21Z",
   "models": [
+    {
+      "id": "nr2301l-mb-2-1-60nv0gy0-mb1510-nr2301l-m-9995f5",
+      "title": "NR2301L_MB 2.1 60NV0GY0-MB1510 NR2301L MB._16G_R7-7840U_R2.1(AX)",
+      "description": "",
+      "added": "2026-12-23T08:18:18Z",
+      "updated": "2026-12-23T08:18:18Z",
+      "release_id": 494234605,
+      "tag": "m-nr2301l-mb-2-1-60nv0gy0-mb1510-nr2301l-m-9995f5",
+      "board": {
+        "name": "NR2301L_MB_2.1_60NV0GY0-MB1510_NR2301L_MB._16G_R7-7840U_R2.1_AX.cad",
+        "original_name": "NR2301L_MB 2.1 60NV0GY0-MB1510 NR2301L MB._16G_R7-7840U_R2.1(AX).cad",
+        "size": 2383665,
+        "sha256": "e5aa1ea1ec7f7720c874c1222f6176536004caebfc829cd05f38d66e44879772",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-nr2301l-mb-2-1-60nv0gy0-mb1510-nr2301l-m-9995f5/NR2301L_MB_2.1_60NV0GY0-MB1510_NR2301L_MB._16G_R7-7840U_R2.1_AX.cad",
+        "asset_id": 926719193
+      },
+      "pdf": null
+    },
     {
       "id": "n50an51a-unlocked-1c4956",
       "title": "n50an51a-unlocked",
