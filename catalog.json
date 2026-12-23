@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:00:42Z",
+  "updated": "2026-12-23T16:00:53Z",
   "models": [
+    {
+      "id": "quanta-ed3-ver-b3b-eed78f",
+      "title": "QUANTA ED3 VER B3B",
+      "description": "",
+      "added": "2026-12-23T16:00:48Z",
+      "updated": "2026-12-23T16:00:48Z",
+      "release_id": 494847704,
+      "tag": "m-quanta-ed3-ver-b3b-eed78f",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ED3_VER_B3B.pdf",
+        "original_name": "QUANTA ED3 VER B3B.pdf",
+        "size": 1055844,
+        "sha256": "5f852b8cfd828b8609e89d3775f3427ea820f29d4573fe5fc355b8f8f0623af8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ed3-ver-b3b-eed78f/QUANTA_ED3_VER_B3B.pdf",
+        "asset_id": 928971038
+      }
+    },
     {
       "id": "quanta-ed2l-rev-e3a-d5c895",
       "title": "QUANTA ED2L - REV E3A",
