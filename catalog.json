@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:28:50Z",
+  "updated": "2026-12-23T12:29:01Z",
   "models": [
+    {
+      "id": "foxconn-m851-mbx-217-r1-0-schematics-2bb2b2",
+      "title": "FOXCONN M851 MBX-217 R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:28:56Z",
+      "updated": "2026-12-23T12:28:56Z",
+      "release_id": 494550091,
+      "tag": "m-foxconn-m851-mbx-217-r1-0-schematics-2bb2b2",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_M851_MBX-217_R1.0_SCHEMATICS.pdf",
+        "original_name": "FOXCONN M851 MBX-217 R1.0 SCHEMATICS.pdf",
+        "size": 1918631,
+        "sha256": "daab2e99c31d0895f4f003dde8ce881dbb10ad8d22d6f1720ade1288b2d643f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-m851-mbx-217-r1-0-schematics-2bb2b2/FOXCONN_M851_MBX-217_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927909459
+      }
+    },
     {
       "id": "foxconn-m850-mbx-204-mbx-218-r1-1-schema-0fbf4e",
       "title": "FOXCONN M850 MBX-204, MBX-218 R1.1 SCHEMATICS",
