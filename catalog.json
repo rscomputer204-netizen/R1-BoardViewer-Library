@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:35:06Z",
+  "updated": "2026-12-23T12:35:17Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pa3515-pa3553-wist-c3f0aa",
+      "title": "Fujitsu Siemens Amilo Pa3515_Pa3553 Wistron P1_P15 Rev-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:35:13Z",
+      "updated": "2026-12-23T12:35:13Z",
+      "release_id": 494558271,
+      "tag": "m-fujitsu-siemens-amilo-pa3515-pa3553-wist-c3f0aa",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pa3515_Pa3553_Wistron_P1_P15_Rev-1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pa3515_Pa3553 Wistron P1_P15 Rev-1 Schematic.pdf",
+        "size": 1061174,
+        "sha256": "f1c9b768822ad902a286a23f242a484d028612658493ad824959814f35fe3522",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pa3515-pa3553-wist-c3f0aa/Fujitsu_Siemens_Amilo_Pa3515_Pa3553_Wistron_P1_P15_Rev-1_Schematic.pdf",
+        "asset_id": 927941336
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pa2548-fic-ptt50-r-423603",
       "title": "Fujitsu Siemens Amilo Pa2548 Fic PTT50 Rev0.4 Schematic",
