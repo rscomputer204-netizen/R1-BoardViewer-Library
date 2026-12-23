@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:31:10Z",
+  "updated": "2026-12-23T18:31:22Z",
   "models": [
+    {
+      "id": "acer-e5-572g-e5-536w-la-b702p-rev1-0-e7e61e",
+      "title": "Acer E5-572G E5-536W LA-B702P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T18:31:18Z",
+      "updated": "2026-12-23T18:31:18Z",
+      "release_id": 495045758,
+      "tag": "m-acer-e5-572g-e5-536w-la-b702p-rev1-0-e7e61e",
+      "board": null,
+      "pdf": {
+        "name": "Acer_E5-572G_E5-536W_LA-B702P_Rev1.0.pdf",
+        "original_name": "Acer E5-572G E5-536W LA-B702P Rev1.0.pdf",
+        "size": 981528,
+        "sha256": "7d4971a4dc34012a294e95017bcb5de49ee68f753350aa7c7f8c1c719a6f2b64",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-572g-e5-536w-la-b702p-rev1-0-e7e61e/Acer_E5-572G_E5-536W_LA-B702P_Rev1.0.pdf",
+        "asset_id": 929725975
+      }
+    },
     {
       "id": "acer-e5-511g-la-b211p-r10-85f88b",
       "title": "Acer E5-511G LA-B211P R10",
