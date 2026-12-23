@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:39:21Z",
+  "updated": "2026-12-23T14:39:34Z",
   "models": [
+    {
+      "id": "hp-compaq-520-530-compal-la-3491p-schema-841e69",
+      "title": "HP Compaq 520 530 Compal LA-3491P Schematics",
+      "description": "",
+      "added": "2026-12-23T14:39:29Z",
+      "updated": "2026-12-23T14:39:29Z",
+      "release_id": 494731134,
+      "tag": "m-hp-compaq-520-530-compal-la-3491p-schema-841e69",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_520_530_Compal_LA-3491P_Schematics.pdf",
+        "original_name": "HP Compaq 520 530 Compal LA-3491P Schematics.pdf",
+        "size": 718488,
+        "sha256": "139bc9f9c94733c737b2bdc1e3039cca61d09e4b5b7c4e0c45cd1d5878f4eac8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-520-530-compal-la-3491p-schema-841e69/HP_Compaq_520_530_Compal_LA-3491P_Schematics.pdf",
+        "asset_id": 928558383
+      }
+    },
     {
       "id": "hp-compaq-515-volna-amd-uma-rev-a03-sche-482f46",
       "title": "HP Compaq 515 Volna AMD UMA Rev A03 Schematics",
