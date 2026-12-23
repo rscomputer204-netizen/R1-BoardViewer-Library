@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:33:55Z",
+  "updated": "2026-12-23T12:34:06Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-li2727-2732-2735-w-abf66d",
+      "title": "Fujitsu Siemens Amilo Li2727_2732_2735 Wistron LV1_LV2 Rev-1 schematic",
+      "description": "",
+      "added": "2026-12-23T12:34:02Z",
+      "updated": "2026-12-23T12:34:02Z",
+      "release_id": 494556770,
+      "tag": "m-fujitsu-siemens-amilo-li2727-2732-2735-w-abf66d",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Li2727_2732_2735_Wistron_LV1_LV2_Rev-1_schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Li2727_2732_2735 Wistron LV1_LV2 Rev-1 schematic.pdf",
+        "size": 717065,
+        "sha256": "d2f0a3ee357196cbc85fd7658b3108f87e8f2239dc46875587a282ed1b715ef4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-li2727-2732-2735-w-abf66d/Fujitsu_Siemens_Amilo_Li2727_2732_2735_Wistron_LV1_LV2_Rev-1_schematic.pdf",
+        "asset_id": 927935835
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-li1720-wistron-y4a-d79039",
       "title": "Fujitsu Siemens Amilo Li1720 Wistron Y4A RevSB Schematic",
