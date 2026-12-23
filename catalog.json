@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:24:53Z",
+  "updated": "2026-12-23T16:25:06Z",
   "models": [
+    {
+      "id": "wistron-slinky-203032-1-hp-pavilion-x360-ba5068",
+      "title": "Wistron_SLINKY_203032-1_HP-Pavilion-X360_14-DY_TGL-U PDF",
+      "description": "",
+      "added": "2026-12-23T16:25:00Z",
+      "updated": "2026-12-23T16:25:00Z",
+      "release_id": 494880848,
+      "tag": "m-wistron-slinky-203032-1-hp-pavilion-x360-ba5068",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_SLINKY_203032-1_HP-Pavilion-X360_14-DY_TGL-U_PDF.pdf",
+        "original_name": "Wistron_SLINKY_203032-1_HP-Pavilion-X360_14-DY_TGL-U PDF .pdf",
+        "size": 3252516,
+        "sha256": "ae6e469a861fa18d04c101c98c5640df67ac33e3acc17c229da5671a2ad3a303",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-slinky-203032-1-hp-pavilion-x360-ba5068/Wistron_SLINKY_203032-1_HP-Pavilion-X360_14-DY_TGL-U_PDF.pdf",
+        "asset_id": 929095727
+      }
+    },
     {
       "id": "wistron-6050a2569401-mb-a02-pdf-25a4a0",
       "title": "WISTRON 6050A2569401-MB-A02 PDF",
