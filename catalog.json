@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:39:48Z",
+  "updated": "2026-12-23T11:40:00Z",
   "models": [
+    {
+      "id": "dell-vostro-1014-quanta-vm8m-intel-uma-r-80a827",
+      "title": "Dell Vostro 1014 Quanta VM8M Intel UMA Rev E3B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:39:55Z",
+      "updated": "2026-12-23T11:39:55Z",
+      "release_id": 494488572,
+      "tag": "m-dell-vostro-1014-quanta-vm8m-intel-uma-r-80a827",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1014_Quanta_VM8M_Intel_UMA_Rev_E3B_Schematics.pdf",
+        "original_name": "Dell Vostro 1014 Quanta VM8M Intel UMA Rev E3B Schematics.pdf",
+        "size": 854449,
+        "sha256": "43aaf04ef48a4b1641ea9d193ef8345b9381ce0c84b4bbe5bca75c05dde8437d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1014-quanta-vm8m-intel-uma-r-80a827/Dell_Vostro_1014_Quanta_VM8M_Intel_UMA_Rev_E3B_Schematics.pdf",
+        "asset_id": 927677488
+      }
+    },
     {
       "id": "dell-vostro-1000-kirin-fx2-with-ns-ver-3-2dd078",
       "title": "Dell Vostro 1000 Kirin (FX2 with NS) VER 3A Schematics",
