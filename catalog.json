@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:00Z",
+  "updated": "2026-12-23T11:47:10Z",
   "models": [
+    {
+      "id": "dell-xps-13-9350-compal-la-c881p-rev-1-0-b8a67c",
+      "title": "DELL XPS 13 9350 Compal LA-C881P Rev 1.0 (A00) PDF",
+      "description": "",
+      "added": "2026-12-23T11:47:06Z",
+      "updated": "2026-12-23T11:47:06Z",
+      "release_id": 494497247,
+      "tag": "m-dell-xps-13-9350-compal-la-c881p-rev-1-0-b8a67c",
+      "board": null,
+      "pdf": {
+        "name": "DELL_XPS_13_9350_Compal_LA-C881P_Rev_1.0_A00_PDF.pdf",
+        "original_name": "DELL XPS 13 9350 Compal LA-C881P Rev 1.0 (A00) PDF .pdf",
+        "size": 1735074,
+        "sha256": "49ae7a3cde1c152f6db2d9e104c71fc86b87a50203fff1417a5ae35f7c3b537b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-9350-compal-la-c881p-rev-1-0-b8a67c/DELL_XPS_13_9350_Compal_LA-C881P_Rev_1.0_A00_PDF.pdf",
+        "asset_id": 927711852
+      }
+    },
     {
       "id": "dell-xps-13-9350-aaz80-la-c881p-dino2-mb-63fccc",
       "title": "DELL XPS 13 9350 AAZ80 LA-C881P DINO2 MB Rev 1.0(A00) Schematics",
