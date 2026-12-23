@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:32:06Z",
+  "updated": "2026-12-23T11:32:16Z",
   "models": [
+    {
+      "id": "dell-precision-m90-compal-la-2881p-rev-2-111af1",
+      "title": "Dell Precision M90 Compal LA-2881P Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:32:11Z",
+      "updated": "2026-12-23T11:32:11Z",
+      "release_id": 494479100,
+      "tag": "m-dell-precision-m90-compal-la-2881p-rev-2-111af1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M90_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "original_name": "Dell Precision M90 Compal LA-2881P Rev 2.0 Schematics.pdf",
+        "size": 1373134,
+        "sha256": "525c4c7f9f1cfb3f7a15e130682a19e4e53d1f23d7a982b0845a41c2b0940808",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m90-compal-la-2881p-rev-2-111af1/Dell_Precision_M90_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "asset_id": 927640462
+      }
+    },
     {
       "id": "dell-precision-7520-7720-cap10-la-e321p-e1edbb",
       "title": "Dell Precision 7520 7720 CAP10 LA-E321P Rev1.0 Schematic",
