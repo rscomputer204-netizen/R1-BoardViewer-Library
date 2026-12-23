@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:07:05Z",
+  "updated": "2026-12-23T11:07:16Z",
   "models": [
+    {
+      "id": "dell-inspiron-n4010-quanta-um8-uma-rev-1-cf3f56",
+      "title": "Dell Inspiron N4010 QUANTA UM8 UMA REV 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:07:11Z",
+      "updated": "2026-12-23T11:07:11Z",
+      "release_id": 494448425,
+      "tag": "m-dell-inspiron-n4010-quanta-um8-uma-rev-1-cf3f56",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N4010_QUANTA_UM8_UMA_REV_1A_Schematics.pdf",
+        "original_name": "Dell Inspiron N4010 QUANTA UM8 UMA REV 1A Schematics.pdf",
+        "size": 748359,
+        "sha256": "37a2f92b48e9293005b902d9674aeadcef1be3692b5c1e6246777e447e1039f7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n4010-quanta-um8-uma-rev-1-cf3f56/Dell_Inspiron_N4010_QUANTA_UM8_UMA_REV_1A_Schematics.pdf",
+        "asset_id": 927524998
+      }
+    },
     {
       "id": "dell-inspiron-n3010-um7b-dis-schematics-2c72fb",
       "title": "Dell Inspiron N3010 UM7B DIS Schematics",
