@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:10:19Z",
+  "updated": "2026-12-23T07:10:27Z",
   "models": [
+    {
+      "id": "asus-1000he-rev1-1g-schematic-6557c2",
+      "title": "ASUS 1000HE Rev1.1G schematic",
+      "description": "",
+      "added": "2026-12-23T07:10:24Z",
+      "updated": "2026-12-23T07:10:24Z",
+      "release_id": 494161088,
+      "tag": "m-asus-1000he-rev1-1g-schematic-6557c2",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_1000HE_Rev1.1G_schematic.pdf",
+        "original_name": "ASUS 1000HE Rev1.1G schematic.pdf",
+        "size": 855935,
+        "sha256": "8d57cfe87d014a611a634228aa7ec1ec34ef96937e8914695892e4522c672df0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1000he-rev1-1g-schematic-6557c2/ASUS_1000HE_Rev1.1G_schematic.pdf",
+        "asset_id": 926424767
+      }
+    },
     {
       "id": "asus-900sd-md-rev1-0g-schematic-diagram-cb5d8f",
       "title": "Asus 900SD_MD Rev1.0G Schematic Diagram",
