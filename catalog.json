@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:04:49Z",
+  "updated": "2026-12-23T14:04:58Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-ud3-rev1-0-a97841",
+      "title": "Gigabyte GA-X99-UD3 Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:04:54Z",
+      "updated": "2026-12-23T14:04:54Z",
+      "release_id": 494681640,
+      "tag": "m-gigabyte-ga-x99-ud3-rev1-0-a97841",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-UD3_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-X99-UD3 Rev1.0.pdf",
+        "size": 1211157,
+        "sha256": "5a689c9ef240374b93e8db32ffc4c78749041bf428ce1c3b444b975c7094904a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-ud3-rev1-0-a97841/Gigabyte_GA-X99-UD3_Rev1.0.pdf",
+        "asset_id": 928380870
+      }
+    },
     {
       "id": "gigabyte-ga-x99-soc-force-ln2-rev1-02-17661f",
       "title": "Gigabyte GA-X99-SOC Force-LN2 Rev1.02",
