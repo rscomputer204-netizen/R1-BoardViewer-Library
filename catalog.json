@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:31:13Z",
+  "updated": "2026-12-23T11:31:29Z",
   "models": [
+    {
+      "id": "dell-optiplex-7440-ippsl-bf-boardview-e0888c",
+      "title": "Dell OptiPlex 7440 (IPPSL-BF) boardview",
+      "description": "",
+      "added": "2026-12-23T11:31:21Z",
+      "updated": "2026-12-23T11:31:21Z",
+      "release_id": 494478096,
+      "tag": "m-dell-optiplex-7440-ippsl-bf-boardview-e0888c",
+      "board": {
+        "name": "Dell_OptiPlex_7440_IPPSL-BF_boardview.cad",
+        "original_name": "Dell OptiPlex 7440 (IPPSL-BF) boardview.cad",
+        "size": 1354048,
+        "sha256": "34651844242cd99b0d7278524bb86e9419ec7a661523ded12eddd7d39f9473db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-optiplex-7440-ippsl-bf-boardview-e0888c/Dell_OptiPlex_7440_IPPSL-BF_boardview.cad",
+        "asset_id": 927636848
+      },
+      "pdf": null
+    },
     {
       "id": "dell-n5110-m5110-wistron-queen-15-discre-435f15",
       "title": "Dell N5110 M5110 Wistron Queen 15 Discrete UMA Rev A00 Schematics",
