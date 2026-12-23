@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:21:32Z",
+  "updated": "2026-12-23T11:21:42Z",
   "models": [
+    {
+      "id": "dell-latitude-e5530-compal-la-7902p-rev-7cd80f",
+      "title": "Dell Latitude E5530 Compal LA-7902P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:21:37Z",
+      "updated": "2026-12-23T11:21:37Z",
+      "release_id": 494466394,
+      "tag": "m-dell-latitude-e5530-compal-la-7902p-rev-7cd80f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5530_Compal_LA-7902P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E5530 Compal LA-7902P Rev 1.0 Schematics.pdf",
+        "size": 1219657,
+        "sha256": "3a533a0fef081a696f366284ebdc396a0331c9088d710123bf75f5d228bb42d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5530-compal-la-7902p-rev-7cd80f/Dell_Latitude_E5530_Compal_LA-7902P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927592519
+      }
+    },
     {
       "id": "dell-latitude-e5510-fonseca15-uma-09226-050093",
       "title": "Dell Latitude E5510 FONSECA15 UMA 09226-SB Rev X01 Schematics",
