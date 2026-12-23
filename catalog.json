@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:35:50Z",
+  "updated": "2026-12-23T17:36:01Z",
   "models": [
+    {
+      "id": "d600e-schematics-3v1e-sheet-ef9b87",
+      "title": "D600E_Schematics_3v1E(SHEET)",
+      "description": "",
+      "added": "2026-12-23T17:35:56Z",
+      "updated": "2026-12-23T17:35:56Z",
+      "release_id": 494974229,
+      "tag": "m-d600e-schematics-3v1e-sheet-ef9b87",
+      "board": null,
+      "pdf": {
+        "name": "D600E_Schematics_3v1E_SHEET.pdf",
+        "original_name": "D600E_Schematics_3v1E(SHEET).pdf",
+        "size": 398887,
+        "sha256": "0891114baea2dab5f58326381365705380fdc7464c967045a5b0e39875eff204",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d600e-schematics-3v1e-sheet-ef9b87/D600E_Schematics_3v1E_SHEET.pdf",
+        "asset_id": 929457707
+      }
+    },
     {
       "id": "d520-schematics-gh68-10734a-tshoo-9-45d7e9",
       "title": "D520_Schematics_GH68-10734A-TSHOO-9",
