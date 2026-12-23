@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:52Z",
+  "updated": "2026-12-23T12:55:02Z",
   "models": [
+    {
+      "id": "gateway-id49c04u-id49c11u-nela0-compal-l-24d414",
+      "title": "GateWay ID49C04U_ID49C11U NELA0 Compal LA-6151P Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:54:57Z",
+      "updated": "2026-12-23T12:54:57Z",
+      "release_id": 494584322,
+      "tag": "m-gateway-id49c04u-id49c11u-nela0-compal-l-24d414",
+      "board": null,
+      "pdf": {
+        "name": "GateWay_ID49C04U_ID49C11U_NELA0_Compal_LA-6151P_Rev1.0_Schematic.pdf",
+        "original_name": "GateWay ID49C04U_ID49C11U NELA0 Compal LA-6151P Rev1.0 Schematic.pdf",
+        "size": 1418430,
+        "sha256": "911e645c1a46b9dfa0d60e4b42d813ea98ef69b6b714150f310999d2f956f8e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-id49c04u-id49c11u-nela0-compal-l-24d414/GateWay_ID49C04U_ID49C11U_NELA0_Compal_LA-6151P_Rev1.0_Schematic.pdf",
+        "asset_id": 928036617
+      }
+    },
     {
       "id": "gateway-id47h-sjm40-hr-compal-la-241p-re-9725e3",
       "title": "Gateway ID47H SJM40-HR Compal LA-241P Rev0.2 Schematic",
