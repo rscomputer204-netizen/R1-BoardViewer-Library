@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:14:37Z",
+  "updated": "2026-12-23T17:14:49Z",
   "models": [
+    {
+      "id": "apc-smart-ups-su2200-3000-d7ead4",
+      "title": "APC SMART-UPS SU2200 3000",
+      "description": "",
+      "added": "2026-12-23T17:14:44Z",
+      "updated": "2026-12-23T17:14:44Z",
+      "release_id": 494946646,
+      "tag": "m-apc-smart-ups-su2200-3000-d7ead4",
+      "board": null,
+      "pdf": {
+        "name": "APC_SMART-UPS_SU2200_3000.pdf",
+        "original_name": "APC SMART-UPS SU2200 3000.pdf",
+        "size": 493631,
+        "sha256": "3e56e4827c1bffd39d0b914becfbbc8d1c367d30185e4daac5c64173d465b17d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-smart-ups-su2200-3000-d7ead4/APC_SMART-UPS_SU2200_3000.pdf",
+        "asset_id": 929351467
+      }
+    },
     {
       "id": "apc-smart-ups-1000-1400-a221e0",
       "title": "APC Smart-UPS 1000 1400",
