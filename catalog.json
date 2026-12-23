@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:17:24Z",
+  "updated": "2026-12-23T16:17:37Z",
   "models": [
+    {
+      "id": "quanta-x31-dax31mb1aa0-pdf-21ea0a",
+      "title": "QUANTA X31 DAX31MB1AA0 PDF",
+      "description": "",
+      "added": "2026-12-23T16:17:32Z",
+      "updated": "2026-12-23T16:17:32Z",
+      "release_id": 494870565,
+      "tag": "m-quanta-x31-dax31mb1aa0-pdf-21ea0a",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_X31_DAX31MB1AA0_PDF.pdf",
+        "original_name": "QUANTA X31 DAX31MB1AA0 PDF .pdf",
+        "size": 1211256,
+        "sha256": "4bd5997d723f5e51604d349ac1ead436cfa9e4b3886f961e3f733a0dba832e73",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x31-dax31mb1aa0-pdf-21ea0a/QUANTA_X31_DAX31MB1AA0_PDF.pdf",
+        "asset_id": 929058494
+      }
+    },
     {
       "id": "quanta-x12-x12a-dax12amb6d0-hp-15-ab225u-3a959f",
       "title": "QUANTA X12 X12A DAX12AMB6D0 (HP 15-AB225UR)",
