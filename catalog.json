@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:30:34Z",
+  "updated": "2026-12-23T11:30:46Z",
   "models": [
+    {
+      "id": "dell-n5040-dv15-cp-10263-1-48-4ip01-011-01c4c1",
+      "title": "Dell N5040 dv15 cp 10263-1 48.4IP01.011 Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:30:40Z",
+      "updated": "2026-12-23T11:30:40Z",
+      "release_id": 494477334,
+      "tag": "m-dell-n5040-dv15-cp-10263-1-48-4ip01-011-01c4c1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N5040_dv15_cp_10263-1_48.4IP01.011_Rev_A00_Schematics.pdf",
+        "original_name": "Dell N5040 dv15 cp 10263-1 48.4IP01.011 Rev A00 Schematics.pdf",
+        "size": 1362933,
+        "sha256": "413acb90793ba96366b22c9736392b8dc55bdbca0a539c4b63ad73a1dc08fd14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5040-dv15-cp-10263-1-48-4ip01-011-01c4c1/Dell_N5040_dv15_cp_10263-1_48.4IP01.011_Rev_A00_Schematics.pdf",
+        "asset_id": 927633332
+      }
+    },
     {
       "id": "dell-n5010-berry-dg15-discrete-uma-rev-x-381101",
       "title": "Dell N5010 Berry DG15 Discrete UMA Rev X01 INTEL Schematics",
