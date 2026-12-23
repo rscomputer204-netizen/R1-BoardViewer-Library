@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:02:08Z",
+  "updated": "2026-12-23T15:02:19Z",
   "models": [
+    {
+      "id": "hp-elitebook-8540p-8540w-compal-la-4951p-959452",
+      "title": "HP EliteBook 8540p 8540w Compal LA-4951P Rev 0.4 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:02:14Z",
+      "updated": "2026-12-23T15:02:14Z",
+      "release_id": 494764347,
+      "tag": "m-hp-elitebook-8540p-8540w-compal-la-4951p-959452",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_8540p_8540w_Compal_LA-4951P_Rev_0.4_Schematics.pdf",
+        "original_name": "HP EliteBook 8540p 8540w Compal LA-4951P Rev 0.4 Schematics.pdf",
+        "size": 1052703,
+        "sha256": "539f531138da13603e6d2841bf2a08f74d278ab9447ba70a3ba147b1c17e0c2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8540p-8540w-compal-la-4951p-959452/HP_EliteBook_8540p_8540w_Compal_LA-4951P_Rev_0.4_Schematics.pdf",
+        "asset_id": 928670346
+      }
+    },
     {
       "id": "hp-elitebook-8530w-8530p-wistron-artemis-6d3d76",
       "title": "HP EliteBook 8530W 8530P Wistron Artemis Rev MV-3 Schematics",
