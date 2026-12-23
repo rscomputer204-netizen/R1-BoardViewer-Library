@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:45Z",
+  "updated": "2026-12-23T08:25:55Z",
   "models": [
+    {
+      "id": "z62ha-f4d54e",
+      "title": "Z62HA",
+      "description": "",
+      "added": "2026-12-23T08:25:50Z",
+      "updated": "2026-12-23T08:25:50Z",
+      "release_id": 494243596,
+      "tag": "m-z62ha-f4d54e",
+      "board": null,
+      "pdf": {
+        "name": "Z62HA.pdf",
+        "original_name": "Z62HA.pdf",
+        "size": 1205344,
+        "sha256": "0be86b30f41934bd7df4bde45fadeaaa1e0ccd4f961f086e578a8e0a89f031e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z62ha-f4d54e/Z62HA.pdf",
+        "asset_id": 926755010
+      }
+    },
     {
       "id": "z62h-b7043e",
       "title": "Z62H",
