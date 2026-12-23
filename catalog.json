@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:06:00Z",
+  "updated": "2026-12-23T12:06:11Z",
   "models": [
+    {
+      "id": "wistron-dellen-rsa-schematics-3eaab0",
+      "title": "WISTRON DELLEN RSA SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:06:06Z",
+      "updated": "2026-12-23T12:06:06Z",
+      "release_id": 494521062,
+      "tag": "m-wistron-dellen-rsa-schematics-3eaab0",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_DELLEN_RSA_SCHEMATICS.pdf",
+        "original_name": "WISTRON DELLEN RSA SCHEMATICS.pdf",
+        "size": 1328266,
+        "sha256": "9dc79d51833c6bf7b9c7526ba38b083177f4a0d3979ca62c31baf38b3575f971",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-dellen-rsa-schematics-3eaab0/WISTRON_DELLEN_RSA_SCHEMATICS.pdf",
+        "asset_id": 927803538
+      }
+    },
     {
       "id": "wistron-203005-1-pdf-222f2e",
       "title": "WISTRON _203005-1 PDF",
