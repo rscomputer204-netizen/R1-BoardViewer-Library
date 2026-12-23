@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:34Z",
+  "updated": "2026-12-23T07:50:44Z",
   "models": [
+    {
+      "id": "asus-w3v-rev2-1-schematic-diagram-9e7377",
+      "title": "ASUS W3V Rev2.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:50:39Z",
+      "updated": "2026-12-23T07:50:39Z",
+      "release_id": 494205323,
+      "tag": "m-asus-w3v-rev2-1-schematic-diagram-9e7377",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_W3V_Rev2.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS W3V Rev2.1 Schematic Diagram.pdf",
+        "size": 1206428,
+        "sha256": "024544584935cc39573c9091c945cf633f5fe08193101fd096f75bc33f1a9544",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-w3v-rev2-1-schematic-diagram-9e7377/ASUS_W3V_Rev2.1_Schematic_Diagram.pdf",
+        "asset_id": 926601628
+      }
+    },
     {
       "id": "asus-vivobook-14-x415ma-rev-0-9-schemati-5c9894",
       "title": "Asus Vivobook 14 X415MA Rev 0.9 Schematic",
