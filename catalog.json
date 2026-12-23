@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:58:17Z",
+  "updated": "2026-12-23T10:58:29Z",
   "models": [
+    {
+      "id": "dell-inspiron-3480-3580-3583-3780-compal-a11667",
+      "title": "Dell Inspiron 3480 3580 3583 3780 Compal LA-G711P EDI73 r1.0",
+      "description": "",
+      "added": "2026-12-23T10:58:23Z",
+      "updated": "2026-12-23T10:58:23Z",
+      "release_id": 494437054,
+      "tag": "m-dell-inspiron-3480-3580-3583-3780-compal-a11667",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3480_3580_3583_3780_Compal_LA-G711P_EDI73_r1.0.pdf",
+        "original_name": "Dell Inspiron 3480 3580 3583 3780 Compal LA-G711P EDI73 r1.0.pdf",
+        "size": 4373262,
+        "sha256": "55a712bac1783470b87f612e9d5db5041b00eb6f31d7a675c69e71b801a62dd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3480-3580-3583-3780-compal-a11667/Dell_Inspiron_3480_3580_3583_3780_Compal_LA-G711P_EDI73_r1.0.pdf",
+        "asset_id": 927479699
+      }
+    },
     {
       "id": "dell-inspiron-3459-3559-iris-skl-14236-1-c64ef5",
       "title": "Dell Inspiron 3459 3559 Iris SKL 14236-1 PWB CPWW0 REV A00 PDF",
