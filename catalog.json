@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:29:19Z",
+  "updated": "2026-12-23T11:29:35Z",
   "models": [
+    {
+      "id": "dell-mini-9-compal-la-4421p-schematics-252090",
+      "title": "DELL Mini 9 Compal LA-4421P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:29:26Z",
+      "updated": "2026-12-23T11:29:26Z",
+      "release_id": 494475828,
+      "tag": "m-dell-mini-9-compal-la-4421p-schematics-252090",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Mini_9_Compal_LA-4421P_Schematics.pdf",
+        "original_name": "DELL Mini 9 Compal LA-4421P Schematics.pdf",
+        "size": 1240796,
+        "sha256": "9e7bb96964828438081141847d58c3d840842a4df701dff14c1c97c977d3ddef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-mini-9-compal-la-4421p-schematics-252090/DELL_Mini_9_Compal_LA-4421P_Schematics.pdf",
+        "asset_id": 927627474
+      }
+    },
     {
       "id": "dell-m5010-dg15-amd-09913-1-berry-discre-b8fd19",
       "title": "Dell M5010 DG15 AMD 09913-1 Berry Discrete_UMA Schematics",
