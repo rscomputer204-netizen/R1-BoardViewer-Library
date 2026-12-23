@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:42:07Z",
+  "updated": "2026-12-23T10:42:17Z",
   "models": [
+    {
+      "id": "dell-alienware-m17x-r3-compal-la-6601p-r-1252fa",
+      "title": "Dell Alienware M17x R3 Compal LA-6601P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:42:13Z",
+      "updated": "2026-12-23T10:42:13Z",
+      "release_id": 494416744,
+      "tag": "m-dell-alienware-m17x-r3-compal-la-6601p-r-1252fa",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M17x_R3_Compal_LA-6601P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Alienware M17x R3 Compal LA-6601P Rev 1.0 Schematics.pdf",
+        "size": 1496263,
+        "sha256": "342a029fa577d4721b089048afa49a186832f0119c009c3bf8750a87b910201b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m17x-r3-compal-la-6601p-r-1252fa/Dell_Alienware_M17x_R3_Compal_LA-6601P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927400331
+      }
+    },
     {
       "id": "dell-alienware-m17x-dell-flex-quicksilve-d23641",
       "title": "Dell Alienware M17x DELL FLEX Quicksilver Rev A00 Schematics",
