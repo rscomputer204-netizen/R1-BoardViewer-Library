@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:21:03Z",
+  "updated": "2026-12-23T14:21:14Z",
   "models": [
+    {
+      "id": "compal-la-d821p-r1-0-dell-inspiron-7460-8c7d79",
+      "title": "COMPAL LA-D821P R1.0 (DELL INSPIRON 7460)",
+      "description": "",
+      "added": "2026-12-23T14:21:09Z",
+      "updated": "2026-12-23T14:21:09Z",
+      "release_id": 494704671,
+      "tag": "m-compal-la-d821p-r1-0-dell-inspiron-7460-8c7d79",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-D821P_R1.0_DELL_INSPIRON_7460.pdf",
+        "original_name": "COMPAL LA-D821P R1.0 (DELL INSPIRON 7460).pdf",
+        "size": 4322703,
+        "sha256": "549a2bb28229dea2c1d02619fe85248ccba6e32d926a32ebfb6f0d953898f2b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d821p-r1-0-dell-inspiron-7460-8c7d79/COMPAL_LA-D821P_R1.0_DELL_INSPIRON_7460.pdf",
+        "asset_id": 928463975
+      }
+    },
     {
       "id": "compal-la-d641p-r1-a-624b4e",
       "title": "COMPAL LA-D641P R1.A",
