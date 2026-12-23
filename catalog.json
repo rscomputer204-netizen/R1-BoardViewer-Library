@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:54:22Z",
+  "updated": "2026-12-23T14:54:38Z",
   "models": [
+    {
+      "id": "hp-da0xw3mbag0-rev-g-pdf-521b71",
+      "title": "HP DA0XW3MBAG0 REV G PDF",
+      "description": "",
+      "added": "2026-12-23T14:54:31Z",
+      "updated": "2026-12-23T14:54:31Z",
+      "release_id": 494753030,
+      "tag": "m-hp-da0xw3mbag0-rev-g-pdf-521b71",
+      "board": null,
+      "pdf": {
+        "name": "HP_DA0XW3MBAG0_REV_G_PDF.pdf",
+        "original_name": "HP DA0XW3MBAG0 REV G PDF  .pdf",
+        "size": 3461116,
+        "sha256": "bf11275fefec106a9e38fd0e6b8c573df75bf06f32452af1ecd8f1345cc0062e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-da0xw3mbag0-rev-g-pdf-521b71/HP_DA0XW3MBAG0_REV_G_PDF.pdf",
+        "asset_id": 928630617
+      }
+    },
     {
       "id": "hp-da0r75mb6c1-pdf-pdf-ef3187",
       "title": "HP DA0R75MB6C1 PDF.PDF",
