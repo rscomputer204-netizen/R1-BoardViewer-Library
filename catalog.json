@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:41Z",
+  "updated": "2026-12-23T06:53:48Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-q59v13-14f879",
+      "title": "scheme-apple-macbook-q59v13",
+      "description": "",
+      "added": "2026-12-23T06:53:45Z",
+      "updated": "2026-12-23T06:53:45Z",
+      "release_id": 494144400,
+      "tag": "m-scheme-apple-macbook-q59v13-14f879",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-q59v13.pdf",
+        "original_name": "scheme-apple-macbook-q59v13.pdf",
+        "size": 1356837,
+        "sha256": "acfaf2726c430b1ac115ef0c381f1b6fb437a76f4a8dfa7be23a618baac32c6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-q59v13-14f879/scheme-apple-macbook-q59v13.pdf",
+        "asset_id": 926353202
+      }
+    },
     {
       "id": "scheme-apple-macbookpro-a1502-x304-dvt-0-523353",
       "title": "scheme-apple-macbookpro-a1502-x304-dvt-051-1573-820-4924-r8.0.0",
