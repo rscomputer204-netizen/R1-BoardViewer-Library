@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:12Z",
+  "updated": "2026-12-23T08:26:21Z",
   "models": [
+    {
+      "id": "z65-ea1bef",
+      "title": "Z65",
+      "description": "",
+      "added": "2026-12-23T08:26:17Z",
+      "updated": "2026-12-23T08:26:17Z",
+      "release_id": 494244145,
+      "tag": "m-z65-ea1bef",
+      "board": null,
+      "pdf": {
+        "name": "Z65.pdf",
+        "original_name": "Z65.pdf",
+        "size": 1645656,
+        "sha256": "e2a53c5cf01cd150013764db161adf521568244ad8d2eda4e39105a9c393e664",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z65-ea1bef/Z65.pdf",
+        "asset_id": 926757028
+      }
+    },
     {
       "id": "z62jm-unlocked-d871b0",
       "title": "z62jm-unlocked",
