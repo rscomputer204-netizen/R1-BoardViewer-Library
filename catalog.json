@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:45:56Z",
+  "updated": "2026-12-23T11:46:07Z",
   "models": [
+    {
+      "id": "dell-vostro-v13-v13tl-6050a2296601-mb-a0-ad9fcf",
+      "title": "Dell Vostro V13 V13TL 6050A2296601-MB-A02 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:46:03Z",
+      "updated": "2026-12-23T11:46:03Z",
+      "release_id": 494496006,
+      "tag": "m-dell-vostro-v13-v13tl-6050a2296601-mb-a0-ad9fcf",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_V13_V13TL_6050A2296601-MB-A02_Schematic.pdf",
+        "original_name": "Dell Vostro V13 V13TL 6050A2296601-MB-A02 Schematic.pdf",
+        "size": 792153,
+        "sha256": "6d1b9fe312d8c8270fcd719825bfe7b4568f57b7533ea949ab4e08aa008b0fc4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-v13-v13tl-6050a2296601-mb-a0-ad9fcf/Dell_Vostro_V13_V13TL_6050A2296601-MB-A02_Schematic.pdf",
+        "asset_id": 927706716
+      }
+    },
     {
       "id": "dell-vostro-a860-quanta-vm9m-uma-rev-f3b-a0e9e4",
       "title": "Dell Vostro A860 Quanta VM9M UMA Rev F3B Schematics",
