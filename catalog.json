@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:26:14Z",
+  "updated": "2026-12-23T18:26:28Z",
   "models": [
+    {
+      "id": "acer-4750-ms3217-je40-hr-mb-10267-4-boar-35a308",
+      "title": "Acer 4750 MS3217 JE40 HR MB 10267-4 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:26:23Z",
+      "updated": "2026-12-23T18:26:23Z",
+      "release_id": 495039176,
+      "tag": "m-acer-4750-ms3217-je40-hr-mb-10267-4-boar-35a308",
+      "board": {
+        "name": "Acer_4750_MS3217_JE40_HR_MB_10267-4_BoardView.bdv",
+        "original_name": "Acer 4750 MS3217 JE40 HR MB 10267-4 BoardView.bdv",
+        "size": 1017337,
+        "sha256": "ff52367588ea3cf8c8f58d6f55043dfe9b2b7fc1bd62a0cf1dc21dd724946f41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-4750-ms3217-je40-hr-mb-10267-4-boar-35a308/Acer_4750_MS3217_JE40_HR_MB_10267-4_BoardView.bdv",
+        "asset_id": 929701388
+      },
+      "pdf": null
+    },
     {
       "id": "acer-h81-m1-rev-1-02a-bdv-b90406",
       "title": "ACER H81-M1 (REV 1.02A) (BDV)",
