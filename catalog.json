@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:36:05Z",
+  "updated": "2026-12-23T12:36:17Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-sa3650-wistron-s13-0482c4",
+      "title": "Fujitsu Siemens Amilo Sa3650 Wistron S13 RevSC Schematic",
+      "description": "",
+      "added": "2026-12-23T12:36:12Z",
+      "updated": "2026-12-23T12:36:12Z",
+      "release_id": 494559576,
+      "tag": "m-fujitsu-siemens-amilo-sa3650-wistron-s13-0482c4",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Sa3650_Wistron_S13_RevSC_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Sa3650 Wistron S13 RevSC Schematic.pdf",
+        "size": 858161,
+        "sha256": "ae2946a46c64d152403bdbff9ade80842a2caae6e1adad7b222c8878832d641d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-sa3650-wistron-s13-0482c4/Fujitsu_Siemens_Amilo_Sa3650_Wistron_S13_RevSC_Schematic.pdf",
+        "asset_id": 927946412
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pro-v3505-wistron-03caba",
       "title": "Fujitsu Siemens Amilo Pro V3505 Wistron Y41_Y40 Rev-1 Schematic",
