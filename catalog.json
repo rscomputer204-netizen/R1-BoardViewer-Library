@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:36:39Z",
+  "updated": "2026-12-23T17:36:52Z",
   "models": [
+    {
+      "id": "dasw6cmb6a0-quanta-sw6c-f732f5",
+      "title": "DASW6CMB6A0 Quanta SW6C",
+      "description": "",
+      "added": "2026-12-23T17:36:47Z",
+      "updated": "2026-12-23T17:36:47Z",
+      "release_id": 494975538,
+      "tag": "m-dasw6cmb6a0-quanta-sw6c-f732f5",
+      "board": null,
+      "pdf": {
+        "name": "DASW6CMB6A0_Quanta_SW6C.pdf",
+        "original_name": "DASW6CMB6A0 Quanta SW6C.pdf",
+        "size": 713616,
+        "sha256": "27301b68cc9f0f1a7485af1e0f91270201a8708fa465776712a9e31dbce33c50",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dasw6cmb6a0-quanta-sw6c-f732f5/DASW6CMB6A0_Quanta_SW6C.pdf",
+        "asset_id": 929461418
+      }
+    },
     {
       "id": "da0gd5mb8e0-schematics-041b9b",
       "title": "DA0GD5MB8E0 schematics",
