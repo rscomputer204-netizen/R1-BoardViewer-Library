@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:08:10Z",
+  "updated": "2026-12-23T08:08:18Z",
   "models": [
+    {
+      "id": "asus-k43t-la-7551p-2041f8",
+      "title": "ASUS-K43T(la-7551p)",
+      "description": "",
+      "added": "2026-12-23T08:08:14Z",
+      "updated": "2026-12-23T08:08:14Z",
+      "release_id": 494223590,
+      "tag": "m-asus-k43t-la-7551p-2041f8",
+      "board": null,
+      "pdf": {
+        "name": "ASUS-K43T_la-7551p.pdf",
+        "original_name": "ASUS-K43T(la-7551p).pdf",
+        "size": 1527940,
+        "sha256": "c919c5c9bf69c4d97f4da9f7fe3cd2d48484973720c3fa74af2d53dc19a3a84f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k43t-la-7551p-2041f8/ASUS-K43T_la-7551p.pdf",
+        "asset_id": 926674854
+      }
+    },
     {
       "id": "asus-f9s-rev-1-3-d61056",
       "title": "asus-f9s-rev-1-3",
