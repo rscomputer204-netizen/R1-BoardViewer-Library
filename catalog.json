@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:01Z",
+  "updated": "2026-12-23T12:01:12Z",
   "models": [
+    {
+      "id": "la-l761pr10-c92e44",
+      "title": "LA-L761PR10",
+      "description": "",
+      "added": "2026-12-23T12:01:08Z",
+      "updated": "2026-12-23T12:01:08Z",
+      "release_id": 494514863,
+      "tag": "m-la-l761pr10-c92e44",
+      "board": {
+        "name": "LA-L761PR10.cad",
+        "original_name": "LA-L761PR10.cad",
+        "size": 1554645,
+        "sha256": "e3ae9dc1529be3a85875b5770fc4dcc71575b7c5e4fd556fbdec890ef1f99979",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l761pr10-c92e44/LA-L761PR10.cad",
+        "asset_id": 927780365
+      },
+      "pdf": null
+    },
     {
       "id": "la-l761p-rev-1-0-schematic-9cb7a1",
       "title": "la-L761p rev 1.0 schematic",
