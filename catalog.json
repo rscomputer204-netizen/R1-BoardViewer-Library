@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:10:44Z",
+  "updated": "2026-12-23T07:10:52Z",
   "models": [
+    {
+      "id": "asus-1201t-rev2-0-schematic-247608",
+      "title": "Asus 1201T Rev2.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:10:48Z",
+      "updated": "2026-12-23T07:10:48Z",
+      "release_id": 494161826,
+      "tag": "m-asus-1201t-rev2-0-schematic-247608",
+      "board": null,
+      "pdf": {
+        "name": "Asus_1201T_Rev2.0_schematic.pdf",
+        "original_name": "Asus 1201T Rev2.0 schematic.pdf",
+        "size": 824977,
+        "sha256": "be3cf5b36076c41caaddd4cf2a19dbe34f67f26fd95b8dd0050c19b73b4cb457",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1201t-rev2-0-schematic-247608/Asus_1201T_Rev2.0_schematic.pdf",
+        "asset_id": 926426834
+      }
+    },
     {
       "id": "asus-1201i-n-rev1-0-schematic-95f6f8",
       "title": "Asus 1201I-N Rev1.0 schematic",
