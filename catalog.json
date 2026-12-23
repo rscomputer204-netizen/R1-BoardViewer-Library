@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:26:42Z",
+  "updated": "2026-12-23T10:26:54Z",
   "models": [
+    {
+      "id": "15141-1-vostro-3668-3669-3268-3667-3660-5e2df3",
+      "title": "15141-1 Vostro_3668_3669_3268_3667_3660_3267 MLK 15141-1 PDF",
+      "description": "",
+      "added": "2026-12-23T10:26:47Z",
+      "updated": "2026-12-23T10:26:47Z",
+      "release_id": 494396266,
+      "tag": "m-15141-1-vostro-3668-3669-3268-3667-3660-5e2df3",
+      "board": null,
+      "pdf": {
+        "name": "15141-1_Vostro_3668_3669_3268_3667_3660_3267_MLK_15141-1_PDF.pdf",
+        "original_name": "15141-1 Vostro_3668_3669_3268_3667_3660_3267 MLK 15141-1 PDF  .pdf",
+        "size": 3304594,
+        "sha256": "902d1ea626b9b2c1c3f8a8f1f3abc610462e0ae72a4afcbd046f1aac6c6421d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-15141-1-vostro-3668-3669-3268-3667-3660-5e2df3/15141-1_Vostro_3668_3669_3268_3667_3660_3267_MLK_15141-1_PDF.pdf",
+        "asset_id": 927322943
+      }
+    },
     {
       "id": "14279-1-schematic-1bb5c1",
       "title": "14279-1 Schematic",
