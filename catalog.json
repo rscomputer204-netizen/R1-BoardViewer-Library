@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:13:52Z",
+  "updated": "2026-12-23T17:14:01Z",
   "models": [
+    {
+      "id": "apc-smart-ups-600-chassis-640-0911-a-d44e5a",
+      "title": "APC Smart-UPS 600 chassis 640 0911 a",
+      "description": "",
+      "added": "2026-12-23T17:13:57Z",
+      "updated": "2026-12-23T17:13:57Z",
+      "release_id": 494945560,
+      "tag": "m-apc-smart-ups-600-chassis-640-0911-a-d44e5a",
+      "board": null,
+      "pdf": {
+        "name": "APC_Smart-UPS_600_chassis_640_0911_a.pdf",
+        "original_name": "APC Smart-UPS 600 chassis 640 0911 a.pdf",
+        "size": 792503,
+        "sha256": "d46b6c6df052cbe66883fe9cf3b186e7641d1edf087e8e943d67dbb9467e3ac8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-smart-ups-600-chassis-640-0911-a-d44e5a/APC_Smart-UPS_600_chassis_640_0911_a.pdf",
+        "asset_id": 929347612
+      }
+    },
     {
       "id": "apc-smart-ups-450-700-1000-1400-shassis-c72f61",
       "title": "APC Smart-UPS 450 700 1000 1400 Shassis 640-0730, 640-0732",
