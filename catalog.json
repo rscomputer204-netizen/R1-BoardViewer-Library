@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:30:22Z",
+  "updated": "2026-12-23T18:30:34Z",
   "models": [
+    {
+      "id": "acer-aspire-one-725-zhg-mb-d-boardview-511171",
+      "title": "Acer Aspire One 725 ZHG-MB-D BoardView",
+      "description": "",
+      "added": "2026-12-23T18:30:30Z",
+      "updated": "2026-12-23T18:30:30Z",
+      "release_id": 495044731,
+      "tag": "m-acer-aspire-one-725-zhg-mb-d-boardview-511171",
+      "board": {
+        "name": "Acer_Aspire_One_725_ZHG-MB-D_BoardView.bdv",
+        "original_name": "Acer Aspire One 725 ZHG-MB-D BoardView.bdv",
+        "size": 632090,
+        "sha256": "6cd2cc867fef61adbacb413c5c714390c9962677a8f044ae3290fab925196cb7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-725-zhg-mb-d-boardview-511171/Acer_Aspire_One_725_ZHG-MB-D_BoardView.bdv",
+        "asset_id": 929721023
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-one-533-138kk-pav01-compal-l-d87637",
       "title": "Acer Aspire One 533-138kk PAV01 Compal LA-6222P NAV80 Rev 1.0",
