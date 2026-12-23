@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:10:37Z",
+  "updated": "2026-12-23T11:10:49Z",
   "models": [
+    {
+      "id": "dell-latitude-3410-mockingbird-l-cml-197-7357dc",
+      "title": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1 DIS PDF",
+      "description": "",
+      "added": "2026-12-23T11:10:42Z",
+      "updated": "2026-12-23T11:10:42Z",
+      "release_id": 494452768,
+      "tag": "m-dell-latitude-3410-mockingbird-l-cml-197-7357dc",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3410_MOCKINGBIRD-L_CML_19709-1_19746-1_19775-1_19812-1_DIS_PDF.pdf",
+        "original_name": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1  DIS PDF .pdf",
+        "size": 5335258,
+        "sha256": "eb1f67f1568a6176581621702348c000e88283e443884739834be2b65298da7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3410-mockingbird-l-cml-197-7357dc/Dell_Latitude_3410_MOCKINGBIRD-L_CML_19709-1_19746-1_19775-1_19812-1_DIS_PDF.pdf",
+        "asset_id": 927542044
+      }
+    },
     {
       "id": "dell-latitude-3390-17810-1-schematic-cadee2",
       "title": "Dell Latitude 3390 17810-1 Schematic",
