@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:49Z",
+  "updated": "2026-12-23T07:28:57Z",
   "models": [
+    {
+      "id": "asus-h81m-k-repair-guide-231d76",
+      "title": "Asus H81M-K Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:28:53Z",
+      "updated": "2026-12-23T07:28:53Z",
+      "release_id": 494182942,
+      "tag": "m-asus-h81m-k-repair-guide-231d76",
+      "board": null,
+      "pdf": {
+        "name": "Asus_H81M-K_Repair_Guide.pdf",
+        "original_name": "Asus H81M-K Repair Guide.pdf",
+        "size": 846599,
+        "sha256": "5b9030ee93c93126964d6ea04701dd1f5607fd46f289a89297347366d0201d17",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-h81m-k-repair-guide-231d76/Asus_H81M-K_Repair_Guide.pdf",
+        "asset_id": 926504834
+      }
+    },
     {
       "id": "asus-h61m-repair-guide-4f80c7",
       "title": "ASUS H61M (REPAIR GUIDE)",
