@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:56:20Z",
+  "updated": "2026-12-23T10:56:31Z",
   "models": [
+    {
+      "id": "dell-inspiron-1720-quanta-fm5-uma-rev-2b-0f67b1",
+      "title": "Dell Inspiron 1720 Quanta FM5 UMA Rev 2B Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:26Z",
+      "updated": "2026-12-23T10:56:26Z",
+      "release_id": 494434595,
+      "tag": "m-dell-inspiron-1720-quanta-fm5-uma-rev-2b-0f67b1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1720_Quanta_FM5_UMA_Rev_2B_Schematics.pdf",
+        "original_name": "Dell Inspiron 1720 Quanta FM5 UMA Rev 2B Schematics.pdf",
+        "size": 1326105,
+        "sha256": "fb3d475a62cfc5c69a67a5bb7824ca40baf2e1492a5b6311b52daa9c0ac4fe83",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1720-quanta-fm5-uma-rev-2b-0f67b1/Dell_Inspiron_1720_Quanta_FM5_UMA_Rev_2B_Schematics.pdf",
+        "asset_id": 927469547
+      }
+    },
     {
       "id": "dell-inspiron-1720-quanta-fm5-discrete-r-9c61b4",
       "title": "Dell Inspiron 1720 Quanta FM5 Discrete Rev X02 Schematics",
