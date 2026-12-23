@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:59:37Z",
+  "updated": "2026-12-23T14:59:51Z",
   "models": [
+    {
+      "id": "hp-elitebook-2740p-wistron-norn-3-0-sche-b5527e",
+      "title": "HP Elitebook 2740p Wistron NORN 3.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T14:59:46Z",
+      "updated": "2026-12-23T14:59:46Z",
+      "release_id": 494760501,
+      "tag": "m-hp-elitebook-2740p-wistron-norn-3-0-sche-b5527e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_2740p_Wistron_NORN_3.0_Schematic_Diagram.pdf",
+        "original_name": "HP Elitebook 2740p Wistron NORN 3.0 Schematic Diagram.pdf",
+        "size": 1410985,
+        "sha256": "45d4189fbaf92ead486ce858a37ff0360c91668d770ad5a2fe8c505c7dffbbdc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-2740p-wistron-norn-3-0-sche-b5527e/HP_Elitebook_2740p_Wistron_NORN_3.0_Schematic_Diagram.pdf",
+        "asset_id": 928656438
+      }
+    },
     {
       "id": "hp-elitebook-2730p-wistron-norn-2-0-4y80-04489f",
       "title": "HP Elitebook 2730P WISTRON NORN 2.0 4Y801 07243 Rev DB1 Schematics",
