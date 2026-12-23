@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:36Z",
+  "updated": "2026-12-23T07:36:44Z",
   "models": [
+    {
+      "id": "asus-m50vm-rev1-0-schematic-diagram-b825ed",
+      "title": "ASUS M50vm Rev1.0 schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:36:40Z",
+      "updated": "2026-12-23T07:36:40Z",
+      "release_id": 494191100,
+      "tag": "m-asus-m50vm-rev1-0-schematic-diagram-b825ed",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M50vm_Rev1.0_schematic_diagram.pdf",
+        "original_name": "ASUS M50vm Rev1.0 schematic diagram.pdf",
+        "size": 1031604,
+        "sha256": "c07be70b5a550872a9f45534baf97c1e653bc0062379976f81b2f54cdc17f09c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m50vm-rev1-0-schematic-diagram-b825ed/ASUS_M50vm_Rev1.0_schematic_diagram.pdf",
+        "asset_id": 926541864
+      }
+    },
     {
       "id": "asus-m50s-x55s-rev2-0-schematic-diagram-c40374",
       "title": "ASUS M50S X55S Rev2.0 Schematic Diagram",
