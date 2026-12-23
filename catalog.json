@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:21:56Z",
+  "updated": "2026-12-23T15:22:08Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv3000-inventec-60502215501-3eb978",
+      "title": "HP Pavilion DV3000 Inventec 60502215501 DIABLO2.0 MP Rev A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:22:04Z",
+      "updated": "2026-12-23T15:22:04Z",
+      "release_id": 494793362,
+      "tag": "m-hp-pavilion-dv3000-inventec-60502215501-3eb978",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV3000_Inventec_60502215501_DIABLO2.0_MP_Rev_A02_Schematics.pdf",
+        "original_name": "HP Pavilion DV3000 Inventec 60502215501 DIABLO2.0 MP Rev A02 Schematics.pdf",
+        "size": 950695,
+        "sha256": "7d0fcce177d8c28e848cf39b03f8ca1a2c99fb49ea7bb94feafb0a48249039c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv3000-inventec-60502215501-3eb978/HP_Pavilion_DV3000_Inventec_60502215501_DIABLO2.0_MP_Rev_A02_Schematics.pdf",
+        "asset_id": 928772131
+      }
+    },
     {
       "id": "hp-pavilion-dv2000-intel-945-akita-05232-659fec",
       "title": "hp pavilion dv2000 intel 945 akita 05232 Rev SD schematics",
