@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:45:52Z",
+  "updated": "2026-12-23T16:46:03Z",
   "models": [
+    {
+      "id": "02-product-specification-32da0b",
+      "title": "02_Product Specification",
+      "description": "",
+      "added": "2026-12-23T16:46:00Z",
+      "updated": "2026-12-23T16:46:00Z",
+      "release_id": 494908791,
+      "tag": "m-02-product-specification-32da0b",
+      "board": null,
+      "pdf": {
+        "name": "02_Product_Specification.pdf",
+        "original_name": "02_Product Specification.pdf",
+        "size": 12939,
+        "sha256": "82dcd5375456e6faacd352ac4aaf64993c696128c33ae1e200e0cc1fd4d7935f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-02-product-specification-32da0b/02_Product_Specification.pdf",
+        "asset_id": 929201477
+      }
+    },
     {
       "id": "1-7cbf59",
       "title": "1",
