@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:54Z",
+  "updated": "2026-12-23T08:27:03Z",
   "models": [
+    {
+      "id": "z94-r-1-1-5f0312",
+      "title": "Z94_R-1.1",
+      "description": "",
+      "added": "2026-12-23T08:26:59Z",
+      "updated": "2026-12-23T08:26:59Z",
+      "release_id": 494244990,
+      "tag": "m-z94-r-1-1-5f0312",
+      "board": null,
+      "pdf": {
+        "name": "Z94_R-1.1.pdf",
+        "original_name": "Z94_R-1.1.pdf",
+        "size": 923342,
+        "sha256": "ffc30cb57301c7bebeb7481b16d92d94c0b8957d3a429efeac58ff568004062d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z94-r-1-1-5f0312/Z94_R-1.1.pdf",
+        "asset_id": 926760201
+      }
+    },
     {
       "id": "z84j-f90d1e",
       "title": "Z84J",
