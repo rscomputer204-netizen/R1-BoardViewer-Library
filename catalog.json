@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:59:00Z",
+  "updated": "2026-12-23T14:59:12Z",
   "models": [
+    {
+      "id": "hp-elitebook-2540p-compal-la-5251p-swatc-d4b31c",
+      "title": "HP EliteBook 2540P Compal LA-5251P Swatch-UMA Rev 0.9 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:59:07Z",
+      "updated": "2026-12-23T14:59:07Z",
+      "release_id": 494759632,
+      "tag": "m-hp-elitebook-2540p-compal-la-5251p-swatc-d4b31c",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_2540P_Compal_LA-5251P_Swatch-UMA_Rev_0.9_Schematics.pdf",
+        "original_name": "HP EliteBook 2540P Compal LA-5251P Swatch-UMA Rev 0.9 Schematics.pdf",
+        "size": 1063901,
+        "sha256": "1d014c66177a398a5b5c3da4fc946fdcff5d19a84638d39337b5375def1109f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-2540p-compal-la-5251p-swatc-d4b31c/HP_EliteBook_2540P_Compal_LA-5251P_Swatch-UMA_Rev_0.9_Schematics.pdf",
+        "asset_id": 928653115
+      }
+    },
     {
       "id": "hp-elitebook-2530p-jat00-la-4021-schemat-2b3800",
       "title": "HP EliteBook 2530p JAT00 LA-4021 Schematics",
