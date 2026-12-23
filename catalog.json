@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:32:40Z",
+  "updated": "2026-12-23T11:32:52Z",
   "models": [
+    {
+      "id": "dell-precision-m6400-xm1-daxm1mb1ae0-rev-c5e0d5",
+      "title": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev A1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:32:48Z",
+      "updated": "2026-12-23T11:32:48Z",
+      "release_id": 494479834,
+      "tag": "m-dell-precision-m6400-xm1-daxm1mb1ae0-rev-c5e0d5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Precision_M6400_XM1_DAXM1MB1AE0_Rev_A1A_Schematics.pdf",
+        "original_name": "Dell Precision M6400 XM1 DAXM1MB1AE0 Rev A1A Schematics.pdf",
+        "size": 1009676,
+        "sha256": "b5aef2b8cc613839466c8c53a5b03463bd8b7fa84159c18a1d86d38619ac9eee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-precision-m6400-xm1-daxm1mb1ae0-rev-c5e0d5/Dell_Precision_M6400_XM1_DAXM1MB1AE0_Rev_A1A_Schematics.pdf",
+        "asset_id": 927643109
+      }
+    },
     {
       "id": "dell-precision-m4800-vaq10-la-9771p-rev-54d388",
       "title": "Dell Precision M4800 VAQ10 LA-9771P Rev 1.0",
