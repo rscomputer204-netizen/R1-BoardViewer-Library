@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:34:11Z",
+  "updated": "2026-12-23T11:34:23Z",
   "models": [
+    {
+      "id": "dell-studio-1555-quanta-fm8-daofm8mb8e0-acde7f",
+      "title": "Dell Studio 1555 Quanta FM8 DAOFM8MB8E0 Discrete Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:34:18Z",
+      "updated": "2026-12-23T11:34:18Z",
+      "release_id": 494481812,
+      "tag": "m-dell-studio-1555-quanta-fm8-daofm8mb8e0-acde7f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1555_Quanta_FM8_DAOFM8MB8E0_Discrete_Rev_3A_Schematics.pdf",
+        "original_name": "Dell Studio 1555 Quanta FM8 DAOFM8MB8E0 Discrete Rev 3A Schematics.pdf",
+        "size": 1271998,
+        "sha256": "377c55a17a1aeb7195f67f8a73af0a8892d41bd489dcfe91c636d1912bec0bb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1555-quanta-fm8-daofm8mb8e0-acde7f/Dell_Studio_1555_Quanta_FM8_DAOFM8MB8E0_Discrete_Rev_3A_Schematics.pdf",
+        "asset_id": 927650433
+      }
+    },
     {
       "id": "dell-studio-1535-1536-quanta-fx6-rev-3a-a79ce2",
       "title": "Dell Studio 1535 1536 Quanta FX6 Rev 3A Schematics",
