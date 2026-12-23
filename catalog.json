@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:57:31Z",
+  "updated": "2026-12-23T07:57:39Z",
   "models": [
+    {
+      "id": "asus-z96h-schematic-diagrams-6d726b",
+      "title": "ASUS Z96H - Schematic Diagrams",
+      "description": "",
+      "added": "2026-12-23T07:57:36Z",
+      "updated": "2026-12-23T07:57:36Z",
+      "release_id": 494212128,
+      "tag": "m-asus-z96h-schematic-diagrams-6d726b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z96H_-_Schematic_Diagrams.pdf",
+        "original_name": "ASUS Z96H  - Schematic Diagrams.pdf",
+        "size": 1075316,
+        "sha256": "548c441942639e3dc6fa77805604e645ac8b708809ae3bd169226c85b63eb30a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z96h-schematic-diagrams-6d726b/ASUS_Z96H_-_Schematic_Diagrams.pdf",
+        "asset_id": 926628762
+      }
+    },
     {
       "id": "asus-z96fm-rev1-0-schematic-diagram-191ca8",
       "title": "ASUS Z96FM Rev1.0 Schematic Diagram",
