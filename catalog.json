@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:52:42Z",
+  "updated": "2026-12-23T16:52:56Z",
   "models": [
+    {
+      "id": "7-1d5af2",
+      "title": "7",
+      "description": "",
+      "added": "2026-12-23T16:52:51Z",
+      "updated": "2026-12-23T16:52:51Z",
+      "release_id": 494917893,
+      "tag": "m-7-1d5af2",
+      "board": null,
+      "pdf": {
+        "name": "7.pdf",
+        "original_name": "7.pdf",
+        "size": 2126738,
+        "sha256": "615779947030182c663dfcef7e347bf2e82cb42cce92b1a82e9943bc850da4b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-7-1d5af2/7.pdf",
+        "asset_id": 929237760
+      }
+    },
     {
       "id": "07-gt-e3210-direy-6-1-3cd400",
       "title": "07-GT-E3210-Direy-6[1]",
