@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:06:53Z",
+  "updated": "2026-12-23T08:07:01Z",
   "models": [
+    {
+      "id": "asus-z62ha-9a1b08",
+      "title": "ASUS_Z62HA",
+      "description": "",
+      "added": "2026-12-23T08:06:57Z",
+      "updated": "2026-12-23T08:06:57Z",
+      "release_id": 494222235,
+      "tag": "m-asus-z62ha-9a1b08",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z62HA.pdf",
+        "original_name": "ASUS_Z62HA.pdf",
+        "size": 3078346,
+        "sha256": "281aa5899facd11a530d358d4b5d4e9473863994b0f1d894a87d9b273a3c15b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z62ha-9a1b08/ASUS_Z62HA.pdf",
+        "asset_id": 926668966
+      }
+    },
     {
       "id": "asus-ux31a2-r2-0-schematics-2c7a1b",
       "title": "asus_ux31a2_r2.0_schematics",
