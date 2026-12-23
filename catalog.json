@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:11:00Z",
+  "updated": "2026-12-23T11:11:13Z",
   "models": [
+    {
+      "id": "dell-latitude-3520-cyborg-l15-icl-203074-477e58",
+      "title": "Dell Latitude 3520 Cyborg L15 ICL 203074-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:11:06Z",
+      "updated": "2026-12-23T11:11:06Z",
+      "release_id": 494453213,
+      "tag": "m-dell-latitude-3520-cyborg-l15-icl-203074-477e58",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3520_Cyborg_L15_ICL_203074-1_Schematic.pdf",
+        "original_name": "Dell Latitude 3520 Cyborg L15 ICL 203074-1 Schematic.pdf",
+        "size": 5514058,
+        "sha256": "afc24b8b14212f6771e259af9d57e5db9d1ddd40a4277705a6366b7c619791b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3520-cyborg-l15-icl-203074-477e58/Dell_Latitude_3520_Cyborg_L15_ICL_203074-1_Schematic.pdf",
+        "asset_id": 927543938
+      }
+    },
     {
       "id": "dell-latitude-3410-mockingbird-l-cml-197-4e2812",
       "title": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1 UMA PDF",
