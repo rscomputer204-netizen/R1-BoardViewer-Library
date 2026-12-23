@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:49:09Z",
+  "updated": "2026-12-23T14:49:20Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6325-inventec-6050a2030501-t-550058",
+      "title": "Hp compaq nx6325 inventec 6050A2030501 taos 2.0 Rev AX02 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:49:17Z",
+      "updated": "2026-12-23T14:49:17Z",
+      "release_id": 494745455,
+      "tag": "m-hp-compaq-nx6325-inventec-6050a2030501-t-550058",
+      "board": null,
+      "pdf": {
+        "name": "Hp_compaq_nx6325_inventec_6050A2030501_taos_2.0_Rev_AX02_Schematics.pdf",
+        "original_name": "Hp compaq nx6325 inventec 6050A2030501 taos 2.0 Rev AX02 Schematics.pdf",
+        "size": 962591,
+        "sha256": "eefcbc68d39ad43c79efecc69454b9a9158727d7b925a7cf63a7315842770c61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6325-inventec-6050a2030501-t-550058/Hp_compaq_nx6325_inventec_6050A2030501_taos_2.0_Rev_AX02_Schematics.pdf",
+        "asset_id": 928604650
+      }
+    },
     {
       "id": "hp-compaq-nx6320-quanta-ot1-rev-1a-schem-7f3039",
       "title": "HP Compaq nx6320 Quanta OT1 Rev 1A Schematic",
