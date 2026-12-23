@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:20:31Z",
+  "updated": "2026-12-23T17:20:46Z",
   "models": [
+    {
+      "id": "b3410-service-manual-886159",
+      "title": "B3410_Service_Manual",
+      "description": "",
+      "added": "2026-12-23T17:20:39Z",
+      "updated": "2026-12-23T17:20:39Z",
+      "release_id": 494954615,
+      "tag": "m-b3410-service-manual-886159",
+      "board": null,
+      "pdf": {
+        "name": "B3410_Service_Manual.pdf",
+        "original_name": "B3410_Service_Manual.pdf",
+        "size": 4699212,
+        "sha256": "9eb6e43d308c5c5de620d29abd7997e4894d6a89c7225e70e25834455ed902a0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b3410-service-manual-886159/B3410_Service_Manual.pdf",
+        "asset_id": 929382269
+      }
+    },
     {
       "id": "b520-service-schematics-rev0-3-efrcom-b3e890",
       "title": "B520 Service Schematics rev0.3_efrcom",
