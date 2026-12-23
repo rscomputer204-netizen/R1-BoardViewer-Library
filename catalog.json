@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:20:18Z",
+  "updated": "2026-12-23T17:20:31Z",
   "models": [
+    {
+      "id": "b520-service-schematics-rev0-3-efrcom-b3e890",
+      "title": "B520 Service Schematics rev0.3_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:20:26Z",
+      "updated": "2026-12-23T17:20:26Z",
+      "release_id": 494954295,
+      "tag": "m-b520-service-schematics-rev0-3-efrcom-b3e890",
+      "board": null,
+      "pdf": {
+        "name": "B520_Service_Schematics_rev0.3_efrcom.pdf",
+        "original_name": "B520 Service Schematics rev0.3_efrcom.pdf",
+        "size": 606494,
+        "sha256": "680410fbfa17eedf5521ce2a60c66954295b4dd398962202f81b63bc234c639e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b520-service-schematics-rev0-3-efrcom-b3e890/B520_Service_Schematics_rev0.3_efrcom.pdf",
+        "asset_id": 929380958
+      }
+    },
     {
       "id": "b242-schematic-ddf313",
       "title": "B242 schematic",
