@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:57:01Z",
+  "updated": "2026-12-23T12:57:12Z",
   "models": [
+    {
+      "id": "gateway-mx6920-6931-mt6840-622b-6704-qua-59d1a4",
+      "title": "Gateway MX6920_6931 MT6840_622b_6704 Quanta MA7 Rev3A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:57:08Z",
+      "updated": "2026-12-23T12:57:08Z",
+      "release_id": 494587210,
+      "tag": "m-gateway-mx6920-6931-mt6840-622b-6704-qua-59d1a4",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MX6920_6931_MT6840_622b_6704_Quanta_MA7_Rev3A_Schematic.pdf",
+        "original_name": "Gateway MX6920_6931 MT6840_622b_6704 Quanta MA7 Rev3A Schematic.pdf",
+        "size": 846389,
+        "sha256": "96e26c1506ae35c5e3fa1564a40642c64c1f1c67ce0caca47acd0110046f0e55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mx6920-6931-mt6840-622b-6704-qua-59d1a4/Gateway_MX6920_6931_MT6840_622b_6704_Quanta_MA7_Rev3A_Schematic.pdf",
+        "asset_id": 928047569
+      }
+    },
     {
       "id": "gateway-mx6708-quanta-ma6-rev1a-schemati-cbfd46",
       "title": "Gateway MX6708 Quanta MA6 Rev1A Schematic",
