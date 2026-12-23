@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:12:50Z",
+  "updated": "2026-12-23T15:13:03Z",
   "models": [
+    {
+      "id": "hp-pavilion-11-n010ea-x360-compal-zpt10-b8748d",
+      "title": "HP Pavilion 11-N010EA X360 Compal ZPT10 LA-B151P Rev1.0 2014-01-14",
+      "description": "",
+      "added": "2026-12-23T15:12:58Z",
+      "updated": "2026-12-23T15:12:58Z",
+      "release_id": 494780150,
+      "tag": "m-hp-pavilion-11-n010ea-x360-compal-zpt10-b8748d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_11-N010EA_X360_Compal_ZPT10_LA-B151P_Rev1.0_2014-01-14.pdf",
+        "original_name": "HP Pavilion 11-N010EA X360 Compal ZPT10 LA-B151P Rev1.0 2014-01-14.pdf",
+        "size": 1137784,
+        "sha256": "14d34a0bafd0c4fb562aa200f60855cff979f88839b04864118655b618b63dfd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-11-n010ea-x360-compal-zpt10-b8748d/HP_Pavilion_11-N010EA_X360_Compal_ZPT10_LA-B151P_Rev1.0_2014-01-14.pdf",
+        "asset_id": 928726993
+      }
+    },
     {
       "id": "hp-pavilion-envy-14-15-17-quanta-y11-y11-127f46",
       "title": "HP Pavilion _Envy 14 15 17 Quanta Y11 Y11A Y11C DAY11AMB6E0 Schematics",
