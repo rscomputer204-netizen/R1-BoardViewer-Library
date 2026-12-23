@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:45:53Z",
+  "updated": "2026-12-23T13:46:05Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b75m-d3h-rev-1-1-9e7401",
+      "title": "GIGABYTE GA-B75M-D3H REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:46:00Z",
+      "updated": "2026-12-23T13:46:00Z",
+      "release_id": 494655372,
+      "tag": "m-gigabyte-ga-b75m-d3h-rev-1-1-9e7401",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B75M-D3H_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-B75M-D3H  REV 1.1.pdf",
+        "size": 873750,
+        "sha256": "f694dbc6d7e0016d5794860d14f3c179523ca78d8ebadaff4677ce63007bc7ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b75m-d3h-rev-1-1-9e7401/GIGABYTE_GA-B75M-D3H_REV_1.1.pdf",
+        "asset_id": 928285095
+      }
+    },
     {
       "id": "gigabyte-ga-b75m-d2v-rev-1-0-pdf-boardvi-7218b9",
       "title": "GIGABYTE GA-B75M-D2V REV 1.0 (PDF BOARDVIEW)",
