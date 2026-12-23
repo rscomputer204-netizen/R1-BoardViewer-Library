@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:45:40Z",
+  "updated": "2026-12-23T07:45:50Z",
   "models": [
+    {
+      "id": "asus-t12f-rev-2-3-sata-schematic-diagram-32dfec",
+      "title": "ASUS T12F Rev.2.3 SATA Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:45:45Z",
+      "updated": "2026-12-23T07:45:45Z",
+      "release_id": 494200239,
+      "tag": "m-asus-t12f-rev-2-3-sata-schematic-diagram-32dfec",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T12F_Rev.2.3_SATA_Schematic_Diagram.pdf",
+        "original_name": "ASUS T12F Rev.2.3 SATA Schematic Diagram.pdf",
+        "size": 986336,
+        "sha256": "a237c5c4cd807b4c446b76d9adca1c4187621f920125a9f3dad7ee09d3946079",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t12f-rev-2-3-sata-schematic-diagram-32dfec/ASUS_T12F_Rev.2.3_SATA_Schematic_Diagram.pdf",
+        "asset_id": 926579844
+      }
+    },
     {
       "id": "asus-t12eg-rev2-0-schematic-diagram-5b9432",
       "title": "ASUS T12Eg Rev2.0 Schematic Diagram",
