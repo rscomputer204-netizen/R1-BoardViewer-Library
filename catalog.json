@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:58:56Z",
+  "updated": "2026-12-23T16:59:08Z",
   "models": [
+    {
+      "id": "923-1f8d6b",
+      "title": "923主板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:59:04Z",
+      "updated": "2026-12-23T16:59:04Z",
+      "release_id": 494926139,
+      "tag": "m-923-1f8d6b",
+      "board": null,
+      "pdf": {
+        "name": "923.pdf",
+        "original_name": "923主板元件位号图.pdf",
+        "size": 189505,
+        "sha256": "7860848f7a75152d946f686b6e1738836d2ba677bde1cc91e2205f2de4aba19c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-923-1f8d6b/923.pdf",
+        "asset_id": 929269500
+      }
+    },
     {
       "id": "907-2b0ae7",
       "title": "907主板原理图",
