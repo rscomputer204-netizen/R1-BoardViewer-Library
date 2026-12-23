@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:25:39Z",
+  "updated": "2026-12-23T14:25:49Z",
   "models": [
+    {
+      "id": "da0xw2mbag0-quanta-xw2-pdf-13c1e3",
+      "title": "DA0XW2MBAG0 QUANTA XW2 PDF",
+      "description": "",
+      "added": "2026-12-23T14:25:44Z",
+      "updated": "2026-12-23T14:25:44Z",
+      "release_id": 494711168,
+      "tag": "m-da0xw2mbag0-quanta-xw2-pdf-13c1e3",
+      "board": null,
+      "pdf": {
+        "name": "DA0XW2MBAG0_QUANTA_XW2_PDF.pdf",
+        "original_name": "DA0XW2MBAG0 QUANTA XW2 PDF .pdf",
+        "size": 3536781,
+        "sha256": "2cc7dea1707aa6e732dab1cdb9777c4e35105121c80231f38dc984d68027b6a5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0xw2mbag0-quanta-xw2-pdf-13c1e3/DA0XW2MBAG0_QUANTA_XW2_PDF.pdf",
+        "asset_id": 928486324
+      }
+    },
     {
       "id": "da0x9mmb8f0-f-boardview-471340",
       "title": "da0x9mmb8f0-f boardview",
