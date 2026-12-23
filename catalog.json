@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:10:49Z",
+  "updated": "2026-12-23T11:11:00Z",
   "models": [
+    {
+      "id": "dell-latitude-3410-mockingbird-l-cml-197-4e2812",
+      "title": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1 UMA PDF",
+      "description": "",
+      "added": "2026-12-23T11:10:54Z",
+      "updated": "2026-12-23T11:10:54Z",
+      "release_id": 494452987,
+      "tag": "m-dell-latitude-3410-mockingbird-l-cml-197-4e2812",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3410_MOCKINGBIRD-L_CML_19709-1_19746-1_19775-1_19812-1_UMA_PDF.pdf",
+        "original_name": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1  UMA PDF  .pdf",
+        "size": 3153307,
+        "sha256": "ca4a8dd51ef26f530201b1381d03e6ad3db2bbba23f257f499e93202718dbd63",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3410-mockingbird-l-cml-197-4e2812/Dell_Latitude_3410_MOCKINGBIRD-L_CML_19709-1_19746-1_19775-1_19812-1_UMA_PDF.pdf",
+        "asset_id": 927542925
+      }
+    },
     {
       "id": "dell-latitude-3410-mockingbird-l-cml-197-7357dc",
       "title": "Dell Latitude 3410 MOCKINGBIRD-L CML 19709-1 19746-1 19775-1 19812-1 DIS PDF",
