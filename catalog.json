@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:16Z",
+  "updated": "2026-12-23T07:56:24Z",
   "models": [
+    {
+      "id": "asus-z84f-rev-2-00g-schematic-diagram-80d9f1",
+      "title": "ASUS Z84F Rev.2.00G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:56:20Z",
+      "updated": "2026-12-23T07:56:20Z",
+      "release_id": 494210897,
+      "tag": "m-asus-z84f-rev-2-00g-schematic-diagram-80d9f1",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z84F_Rev.2.00G_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z84F Rev.2.00G Schematic Diagram.pdf",
+        "size": 771566,
+        "sha256": "866fb8ef5b62b223dc373b04df0867c425a69eb8b18f43aad807bfad6e9297a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z84f-rev-2-00g-schematic-diagram-80d9f1/ASUS_Z84F_Rev.2.00G_Schematic_Diagram.pdf",
+        "asset_id": 926624165
+      }
+    },
     {
       "id": "asus-z65r-h-rev1-1-schematic-diagram-e0b572",
       "title": "ASUS Z65R-H Rev1.1 Schematic Diagram",
