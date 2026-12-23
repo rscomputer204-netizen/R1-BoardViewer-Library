@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:04:58Z",
+  "updated": "2026-12-23T14:05:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-ud3p-rev1-0-f5ae83",
+      "title": "Gigabyte GA-X99-UD3P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:05:03Z",
+      "updated": "2026-12-23T14:05:03Z",
+      "release_id": 494681860,
+      "tag": "m-gigabyte-ga-x99-ud3p-rev1-0-f5ae83",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-UD3P_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-X99-UD3P Rev1.0.pdf",
+        "size": 1595349,
+        "sha256": "44fe62ca78029216363bddb9136f9d9c36764be146d5d5f3338516e62e3e712b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-ud3p-rev1-0-f5ae83/Gigabyte_GA-X99-UD3P_Rev1.0.pdf",
+        "asset_id": 928381818
+      }
+    },
     {
       "id": "gigabyte-ga-x99-ud3-rev1-0-a97841",
       "title": "Gigabyte GA-X99-UD3 Rev1.0",
