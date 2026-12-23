@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:08:56Z",
+  "updated": "2026-12-23T13:09:08Z",
   "models": [
+    {
+      "id": "b550m-ds3h-rev1-01-pdf-a1b513",
+      "title": "B550M DS3H REV1.01 PDF",
+      "description": "",
+      "added": "2026-12-23T13:09:03Z",
+      "updated": "2026-12-23T13:09:03Z",
+      "release_id": 494603543,
+      "tag": "m-b550m-ds3h-rev1-01-pdf-a1b513",
+      "board": null,
+      "pdf": {
+        "name": "B550M_DS3H_REV1.01_PDF.pdf",
+        "original_name": "B550M DS3H REV1.01 PDF .pdf",
+        "size": 1263686,
+        "sha256": "1ff9fb96ec7ee31f9cc8d53d0d581a90fd3b55f29fc67d52a9063bca39363cc4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b550m-ds3h-rev1-01-pdf-a1b513/B550M_DS3H_REV1.01_PDF.pdf",
+        "asset_id": 928103221
+      }
+    },
     {
       "id": "b550m-ds3h-rev1-0-7bca02",
       "title": "B550M DS3H REV1.0",
