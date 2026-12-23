@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:28:54Z",
+  "updated": "2026-12-23T11:29:07Z",
   "models": [
+    {
+      "id": "dell-m4040-dv14-amd-brazos-4iu01-10265-1-5073fe",
+      "title": "Dell M4040 DV14 AMD Brazos 4IU01 10265-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:29:01Z",
+      "updated": "2026-12-23T11:29:01Z",
+      "release_id": 494475307,
+      "tag": "m-dell-m4040-dv14-amd-brazos-4iu01-10265-1-5073fe",
+      "board": null,
+      "pdf": {
+        "name": "Dell_M4040_DV14_AMD_Brazos_4IU01_10265-1_Schematics.pdf",
+        "original_name": "Dell M4040 DV14 AMD Brazos 4IU01 10265-1 Schematics.pdf",
+        "size": 1436084,
+        "sha256": "702011ce4858faeb0cb77b3e540ec588d20f03b18ad97dc4c755cf554e028f3e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-m4040-dv14-amd-brazos-4iu01-10265-1-5073fe/Dell_M4040_DV14_AMD_Brazos_4IU01_10265-1_Schematics.pdf",
+        "asset_id": 927625748
+      }
+    },
     {
       "id": "dell-latitude-7390-la-f292p-bav-cad-de428a",
       "title": "Dell Latitude_7390 - LA-F292P (BAV) (.CAD)",
