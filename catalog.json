@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:58:50Z",
+  "updated": "2026-12-23T14:59:00Z",
   "models": [
+    {
+      "id": "hp-elitebook-2530p-jat00-la-4021-schemat-2b3800",
+      "title": "HP EliteBook 2530p JAT00 LA-4021 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:58:56Z",
+      "updated": "2026-12-23T14:58:56Z",
+      "release_id": 494759349,
+      "tag": "m-hp-elitebook-2530p-jat00-la-4021-schemat-2b3800",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_2530p_JAT00_LA-4021_Schematics.pdf",
+        "original_name": "HP EliteBook 2530p JAT00 LA-4021 Schematics.pdf",
+        "size": 769970,
+        "sha256": "f2fe5e1de2fb948318f1489c01d0800bc5eab2cdfef7e061665e2a81736dca68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-2530p-jat00-la-4021-schemat-2b3800/HP_EliteBook_2530p_JAT00_LA-4021_Schematics.pdf",
+        "asset_id": 928652125
+      }
+    },
     {
       "id": "hp-elitebook-840-zbook-14-6050a2559101-m-37682f",
       "title": "HP EliteBook 840 - ZBOOK 14 6050A2559101-MB-AX1 COMET DIS SI2 Schematics",
