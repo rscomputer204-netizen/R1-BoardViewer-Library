@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:49:24Z",
+  "updated": "2026-12-23T19:49:35Z",
   "models": [
+    {
+      "id": "dell-vostro-1500-gm2b-boardview-87f827",
+      "title": "Dell Vostro 1500 GM2B boardview",
+      "description": "",
+      "added": "2026-12-23T19:49:31Z",
+      "updated": "2026-12-23T19:49:31Z",
+      "release_id": 495143606,
+      "tag": "m-dell-vostro-1500-gm2b-boardview-87f827",
+      "board": {
+        "name": "Dell_Vostro_1500_GM2B_boardview.brd",
+        "original_name": "Dell Vostro 1500 GM2B boardview.brd",
+        "size": 294183,
+        "sha256": "d9f2365584da58ebec3b185dee2a114535be4b143f6b6961ab542c7902379962",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1500-gm2b-boardview-87f827/Dell_Vostro_1500_GM2B_boardview.brd",
+        "asset_id": 930097103
+      },
+      "pdf": null
+    },
     {
       "id": "dell-studio-1735-gm3-mb-e-boardview-cb4041",
       "title": "Dell Studio 1735 GM3-MB-E boardview",
