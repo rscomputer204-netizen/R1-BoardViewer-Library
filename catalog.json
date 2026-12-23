@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:44:10Z",
+  "updated": "2026-12-23T14:44:20Z",
   "models": [
+    {
+      "id": "hp-compaq-cq61-g61-op8-amd-da0op8mb6d0-3-9b1757",
+      "title": "HP Compaq CQ61 G61 OP8 AMD DA0OP8MB6D0 ( 31OP8MB0030 ) Rev D Schematics",
+      "description": "",
+      "added": "2026-12-23T14:44:16Z",
+      "updated": "2026-12-23T14:44:16Z",
+      "release_id": 494738269,
+      "tag": "m-hp-compaq-cq61-g61-op8-amd-da0op8mb6d0-3-9b1757",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ61_G61_OP8_AMD_DA0OP8MB6D0_31OP8MB0030_Rev_D_Schematics.pdf",
+        "original_name": "HP Compaq CQ61 G61 OP8 AMD DA0OP8MB6D0 ( 31OP8MB0030 ) Rev D Schematics.pdf",
+        "size": 954464,
+        "sha256": "8c5daceb0d80e6a7a1cbc0302f7da665ac7ec42c95865065a9e293dbdce347e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq61-g61-op8-amd-da0op8mb6d0-3-9b1757/HP_Compaq_CQ61_G61_OP8_AMD_DA0OP8MB6D0_31OP8MB0030_Rev_D_Schematics.pdf",
+        "asset_id": 928581686
+      }
+    },
     {
       "id": "hp-compaq-cq57-foxconn-chicago-br-hpc-mv-1a902d",
       "title": "HP Compaq CQ57 foxconn CHICAGO_BR_HPC MV_MB_V2 schematics",
