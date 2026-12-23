@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:42:36Z",
+  "updated": "2026-12-23T17:42:48Z",
   "models": [
+    {
+      "id": "e1070-service-schematics-rev0-5-efrcom-2b3aee",
+      "title": "E1070 Service Schematics rev0.5_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:42:44Z",
+      "updated": "2026-12-23T17:42:44Z",
+      "release_id": 494983078,
+      "tag": "m-e1070-service-schematics-rev0-5-efrcom-2b3aee",
+      "board": null,
+      "pdf": {
+        "name": "E1070_Service_Schematics_rev0.5_efrcom.pdf",
+        "original_name": "E1070 Service Schematics rev0.5_efrcom.pdf",
+        "size": 279973,
+        "sha256": "4dc7f5eb5521233243cf77010fc85d22c12cd93806761e8dd411f9f4a614de90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1070-service-schematics-rev0-5-efrcom-2b3aee/E1070_Service_Schematics_rev0.5_efrcom.pdf",
+        "asset_id": 929489549
+      }
+    },
     {
       "id": "e910-schematics-rev2-9-1005-ea2408",
       "title": "E910_Schematics_REV2_9_1005",
