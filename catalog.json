@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:48:27Z",
+  "updated": "2026-12-23T10:48:38Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5565-la-d804p-boardview-634fde",
+      "title": "Dell Inspiron 15 5565 LA-D804P Boardview (.CAD)",
+      "description": "",
+      "added": "2026-12-23T10:48:33Z",
+      "updated": "2026-12-23T10:48:33Z",
+      "release_id": 494424745,
+      "tag": "m-dell-inspiron-15-5565-la-d804p-boardview-634fde",
+      "board": {
+        "name": "Dell_Inspiron_15_5565_LA-D804P_Boardview_.CAD.cad",
+        "original_name": "Dell Inspiron 15 5565 LA-D804P Boardview (.CAD).cad",
+        "size": 1912398,
+        "sha256": "14619a40b4bcd4add9f8f1af78eb72765c5197cc9e36f8e83c191df6ea1a2168",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5565-la-d804p-boardview-634fde/Dell_Inspiron_15_5565_LA-D804P_Boardview_.CAD.cad",
+        "asset_id": 927431226
+      },
+      "pdf": null
+    },
     {
       "id": "dell-inspiron-15-5548-compal-la-b016p-re-84d2cb",
       "title": "Dell Inspiron 15 5548 Compal LA-B016P Rev 1.0 Schematics",
