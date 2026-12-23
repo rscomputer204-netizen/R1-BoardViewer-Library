@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:08:16Z",
+  "updated": "2026-12-23T16:08:29Z",
   "models": [
+    {
+      "id": "quanta-lg2-4-muxless-rev-3a-lg-s430-c90f57",
+      "title": "QUANTA LG2 4 MUXLESS REV 3A (LG S430)",
+      "description": "",
+      "added": "2026-12-23T16:08:24Z",
+      "updated": "2026-12-23T16:08:24Z",
+      "release_id": 494857985,
+      "tag": "m-quanta-lg2-4-muxless-rev-3a-lg-s430-c90f57",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_LG2_4_MUXLESS_REV_3A_LG_S430.pdf",
+        "original_name": "QUANTA LG2 4 MUXLESS REV 3A (LG S430).pdf",
+        "size": 1056271,
+        "sha256": "4994dadcdbcdc8889931943fca1045dd2213f0c9e470a74e2de0a4acdc649899",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-lg2-4-muxless-rev-3a-lg-s430-c90f57/QUANTA_LG2_4_MUXLESS_REV_3A_LG_S430.pdf",
+        "asset_id": 929010845
+      }
+    },
     {
       "id": "quanta-kt3a-rev-1a-74cb9b",
       "title": "QUANTA KT3A REV 1A",
