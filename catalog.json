@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:02:54Z",
+  "updated": "2026-12-23T15:03:08Z",
   "models": [
+    {
+      "id": "hp-elitepad-900-user-manual-download-7b8342",
+      "title": "HP ElitePad 900 - User Manual Download",
+      "description": "",
+      "added": "2026-12-23T15:03:02Z",
+      "updated": "2026-12-23T15:03:02Z",
+      "release_id": 494765489,
+      "tag": "m-hp-elitepad-900-user-manual-download-7b8342",
+      "board": null,
+      "pdf": {
+        "name": "HP_ElitePad_900_-_User_Manual_Download.pdf",
+        "original_name": "HP ElitePad 900 - User Manual Download.pdf",
+        "size": 2041788,
+        "sha256": "2a1a287cd9e2ba6caa721ff81c47a3306dfcf42f2b406609fb1f4c0a604d0c3b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitepad-900-user-manual-download-7b8342/HP_ElitePad_900_-_User_Manual_Download.pdf",
+        "asset_id": 928674315
+      }
+    },
     {
       "id": "hp-elitebook-x360-1040-g8-compal-gpm30-g-0636ee",
       "title": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev 1.0",
