@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:30Z",
+  "updated": "2026-12-23T07:34:39Z",
   "models": [
+    {
+      "id": "asus-k73t-k73ta-k73tk-qbl70-compal-la-75-b63ac4",
+      "title": "Asus K73T K73TA K73TK QBL70 Compal LA-7553P AMD Sabine Rev0.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:34:35Z",
+      "updated": "2026-12-23T07:34:35Z",
+      "release_id": 494189052,
+      "tag": "m-asus-k73t-k73ta-k73tk-qbl70-compal-la-75-b63ac4",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K73T_K73TA_K73TK_QBL70_Compal_LA-7553P_AMD_Sabine_Rev0.2_schematic.pdf",
+        "original_name": "Asus K73T K73TA K73TK QBL70 Compal LA-7553P AMD Sabine Rev0.2 schematic.pdf",
+        "size": 1138195,
+        "sha256": "ef14ba118c12c9f71bbadd9c3ecf1f12e40a38763578b8771ef4e5585be0033f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k73t-k73ta-k73tk-qbl70-compal-la-75-b63ac4/Asus_K73T_K73TA_K73TK_QBL70_Compal_LA-7553P_AMD_Sabine_Rev0.2_schematic.pdf",
+        "asset_id": 926531395
+      }
+    },
     {
       "id": "asus-k73b-k73br-k73by-k73-la-7323p-rev0-164533",
       "title": "Asus K73B K73BR K73BY K73 LA-7323P Rev0.22 Schematic",
