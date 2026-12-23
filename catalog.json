@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:30:01Z",
+  "updated": "2026-12-23T17:30:15Z",
   "models": [
+    {
+      "id": "c5212-tshoo-6-d26e5f",
+      "title": "C5212-TSHOO-6",
+      "description": "",
+      "added": "2026-12-23T17:30:09Z",
+      "updated": "2026-12-23T17:30:09Z",
+      "release_id": 494966846,
+      "tag": "m-c5212-tshoo-6-d26e5f",
+      "board": null,
+      "pdf": {
+        "name": "C5212-TSHOO-6.pdf",
+        "original_name": "C5212-TSHOO-6.pdf",
+        "size": 2048865,
+        "sha256": "37897283c651e611e342edff4955768d64d45aea11cf963d7a18082916c3c45d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5212-tshoo-6-d26e5f/C5212-TSHOO-6.pdf",
+        "asset_id": 929429911
+      }
+    },
     {
       "id": "c5212i-b87897",
       "title": "C5212i",
