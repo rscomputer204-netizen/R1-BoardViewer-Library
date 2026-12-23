@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:02:58Z",
+  "updated": "2026-12-23T14:03:10Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x48-dq6-rev-1-11-cc032b",
+      "title": "GIGABYTE GA-X48-DQ6 REV. 1.11",
+      "description": "",
+      "added": "2026-12-23T14:03:04Z",
+      "updated": "2026-12-23T14:03:04Z",
+      "release_id": 494678970,
+      "tag": "m-gigabyte-ga-x48-dq6-rev-1-11-cc032b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-X48-DQ6_REV._1.11.pdf",
+        "original_name": "GIGABYTE GA-X48-DQ6 REV. 1.11.pdf",
+        "size": 1659350,
+        "sha256": "0a9f43cbaa6f828f28ce7390080b00dc27d0b8bcd0ac9b71e2359cb89e93cf36",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x48-dq6-rev-1-11-cc032b/GIGABYTE_GA-X48-DQ6_REV._1.11.pdf",
+        "asset_id": 928370544
+      }
+    },
     {
       "id": "gigabyte-ga-vm900m-rev-1-0-737a83",
       "title": "GIGABYTE GA-VM900M - REV 1.0",
