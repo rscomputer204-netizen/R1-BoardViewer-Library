@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:09:28Z",
+  "updated": "2026-12-23T11:09:40Z",
   "models": [
+    {
+      "id": "dell-latitude-120l-wistron-key-west-kinn-598a59",
+      "title": "Dell Latitude 120L WISTRON KEY WEST KINNEY Rev 2Sec",
+      "description": "",
+      "added": "2026-12-23T11:09:36Z",
+      "updated": "2026-12-23T11:09:36Z",
+      "release_id": 494451457,
+      "tag": "m-dell-latitude-120l-wistron-key-west-kinn-598a59",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_120L_WISTRON_KEY_WEST_KINNEY_Rev_2Sec.pdf",
+        "original_name": "Dell Latitude 120L WISTRON KEY WEST KINNEY Rev 2Sec.pdf",
+        "size": 790914,
+        "sha256": "1e76ea8864ce0489f8d3bae026139cfbce6c7b159d343c6087ec786e52c8c1b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-120l-wistron-key-west-kinn-598a59/Dell_Latitude_120L_WISTRON_KEY_WEST_KINNEY_Rev_2Sec.pdf",
+        "asset_id": 927536435
+      }
+    },
     {
       "id": "dell-latitude-100l-compal-la-1684-rev-1-8e20c6",
       "title": "Dell Latitude 100L Compal LA-1684 Rev 1.0 Schematics",
