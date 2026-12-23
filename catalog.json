@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:53:02Z",
+  "updated": "2026-12-23T11:53:13Z",
   "models": [
+    {
+      "id": "e4b5a-compal-la-b016p-r1-0-2014-b19bd2",
+      "title": "e4b5a_Compal_LA-B016P_r1.0_2014",
+      "description": "",
+      "added": "2026-12-23T11:53:09Z",
+      "updated": "2026-12-23T11:53:09Z",
+      "release_id": 494504911,
+      "tag": "m-e4b5a-compal-la-b016p-r1-0-2014-b19bd2",
+      "board": null,
+      "pdf": {
+        "name": "e4b5a_Compal_LA-B016P_r1.0_2014.pdf",
+        "original_name": "e4b5a_Compal_LA-B016P_r1.0_2014.pdf",
+        "size": 1340886,
+        "sha256": "a0076e0131920ed08c7bfdfecabfdcf351f74e162ef013198b6f7d0050577848",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e4b5a-compal-la-b016p-r1-0-2014-b19bd2/e4b5a_Compal_LA-B016P_r1.0_2014.pdf",
+        "asset_id": 927743134
+      }
+    },
     {
       "id": "dell-inspiro-15r-3537-la9982p-r30-laptop-b3f427",
       "title": "dell-inspiro-15r-3537-la9982p-r30-laptop-schematics",
