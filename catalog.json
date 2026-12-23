@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:15Z",
+  "updated": "2026-12-23T12:04:25Z",
   "models": [
+    {
+      "id": "quanta-am8-da0am8mb8d0-rev1a-4ce901",
+      "title": "Quanta AM8 DA0AM8MB8D0 Rev1A",
+      "description": "",
+      "added": "2026-12-23T12:04:21Z",
+      "updated": "2026-12-23T12:04:21Z",
+      "release_id": 494518834,
+      "tag": "m-quanta-am8-da0am8mb8d0-rev1a-4ce901",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_AM8_DA0AM8MB8D0_Rev1A.pdf",
+        "original_name": "Quanta AM8 DA0AM8MB8D0 Rev1A.pdf",
+        "size": 1649420,
+        "sha256": "13e99107e7c1b3fdd8936a5b0f47d9b8c3bc75c6e2cb2761b184503e8068bcbb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-am8-da0am8mb8d0-rev1a-4ce901/Quanta_AM8_DA0AM8MB8D0_Rev1A.pdf",
+        "asset_id": 927794987
+      }
+    },
     {
       "id": "qrqy00001063-schematic-5cfebb",
       "title": "QRQY00001063 Schematic",
