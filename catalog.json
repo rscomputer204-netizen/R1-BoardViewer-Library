@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:46:19Z",
+  "updated": "2026-12-23T15:46:27Z",
   "models": [
+    {
+      "id": "la-b102p-r10-965729",
+      "title": "LA-B102P-R10",
+      "description": "",
+      "added": "2026-12-23T15:46:24Z",
+      "updated": "2026-12-23T15:46:24Z",
+      "release_id": 494827340,
+      "tag": "m-la-b102p-r10-965729",
+      "board": {
+        "name": "LA-B102P-R10.bdv",
+        "original_name": "LA-B102P-R10.bdv",
+        "size": 709270,
+        "sha256": "29e3ed876c1de2880e3cd55599a67224cc8bc743279df4adc6721da36dac5b8d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-b102p-r10-965729/LA-B102P-R10.bdv",
+        "asset_id": 928896645
+      },
+      "pdf": null
+    },
     {
       "id": "la-a621pr03-1f571a",
       "title": "LA-A621PR03",
