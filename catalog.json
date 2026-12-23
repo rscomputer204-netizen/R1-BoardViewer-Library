@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:59:08Z",
+  "updated": "2026-12-23T16:59:20Z",
   "models": [
+    {
+      "id": "925-ddcf89",
+      "title": "925主板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:59:16Z",
+      "updated": "2026-12-23T16:59:16Z",
+      "release_id": 494926422,
+      "tag": "m-925-ddcf89",
+      "board": null,
+      "pdf": {
+        "name": "925.pdf",
+        "original_name": "925主板元件位号图.pdf",
+        "size": 199995,
+        "sha256": "a32230c1defeba149a3800ec72766c39280f449297954b3f146112c7a3f965e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-925-ddcf89/925.pdf",
+        "asset_id": 929270509
+      }
+    },
     {
       "id": "923-1f8d6b",
       "title": "923主板元件位号图",
