@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:10:27Z",
+  "updated": "2026-12-23T07:10:34Z",
   "models": [
+    {
+      "id": "asus-1001px-n455-rev1-2g-schematic-b7095c",
+      "title": "Asus 1001PX N455 Rev1.2G schematic",
+      "description": "",
+      "added": "2026-12-23T07:10:30Z",
+      "updated": "2026-12-23T07:10:30Z",
+      "release_id": 494161338,
+      "tag": "m-asus-1001px-n455-rev1-2g-schematic-b7095c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_1001PX_N455_Rev1.2G_schematic.pdf",
+        "original_name": "Asus 1001PX N455 Rev1.2G schematic.pdf",
+        "size": 611796,
+        "sha256": "677690bcbcda22da4208b5ec4818e55c25dbe7a39d532a0fe278e351da671bad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1001px-n455-rev1-2g-schematic-b7095c/Asus_1001PX_N455_Rev1.2G_schematic.pdf",
+        "asset_id": 926425311
+      }
+    },
     {
       "id": "asus-1000he-rev1-1g-schematic-6557c2",
       "title": "ASUS 1000HE Rev1.1G schematic",
