@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:33Z",
+  "updated": "2026-12-23T07:53:41Z",
   "models": [
+    {
+      "id": "asus-x540sc-repair-guide-537b0c",
+      "title": "Asus X540SC Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:53:38Z",
+      "updated": "2026-12-23T07:53:38Z",
+      "release_id": 494208272,
+      "tag": "m-asus-x540sc-repair-guide-537b0c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X540SC_Repair_Guide.pdf",
+        "original_name": "Asus X540SC Repair Guide.pdf",
+        "size": 462575,
+        "sha256": "a0e8ecbfd569884689a573eb91e2cb52281cf4ae8d11f2a0bc05fe5c4597a4f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x540sc-repair-guide-537b0c/Asus_X540SC_Repair_Guide.pdf",
+        "asset_id": 926613138
+      }
+    },
     {
       "id": "asus-x540lj-rrpair-guide-ec64de",
       "title": "ASUS X540LJ Rrpair Guide",
