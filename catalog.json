@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:58:41Z",
+  "updated": "2026-12-23T15:58:54Z",
   "models": [
+    {
+      "id": "quanta-ct6-76a2fd",
+      "title": "QUANTA CT6",
+      "description": "",
+      "added": "2026-12-23T15:58:49Z",
+      "updated": "2026-12-23T15:58:49Z",
+      "release_id": 494844927,
+      "tag": "m-quanta-ct6-76a2fd",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_CT6.pdf",
+        "original_name": "QUANTA CT6.pdf",
+        "size": 1009511,
+        "sha256": "92f5c5eef0ee1e8019a78a98c3dbe3e8f99d8ac3772c392506fab141fb6c3d9f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ct6-76a2fd/QUANTA_CT6.pdf",
+        "asset_id": 928960509
+      }
+    },
     {
       "id": "quanta-cosica-gilligan-uma-1855b6",
       "title": "QUANTA COSICA GILLIGAN UMA",
