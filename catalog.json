@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:49:34Z",
+  "updated": "2026-12-23T16:49:46Z",
   "models": [
+    {
+      "id": "05-gt-e1070-evapl-3-ba5d96",
+      "title": "05-GT-E1070-EVAPL-3",
+      "description": "",
+      "added": "2026-12-23T16:49:40Z",
+      "updated": "2026-12-23T16:49:40Z",
+      "release_id": 494913869,
+      "tag": "m-05-gt-e1070-evapl-3-ba5d96",
+      "board": null,
+      "pdf": {
+        "name": "05-GT-E1070-EVAPL-3.pdf",
+        "original_name": "05-GT-E1070-EVAPL-3.pdf",
+        "size": 1519185,
+        "sha256": "268e93c1aa276e2b94f419c441cafc0209b4dd703e6a7192a53c099d7bcd0d44",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-05-gt-e1070-evapl-3-ba5d96/05-GT-E1070-EVAPL-3.pdf",
+        "asset_id": 929220573
+      }
+    },
     {
       "id": "05-gt-c3510l-evapl-3-be089e",
       "title": "05-GT-C3510L-EVAPL-3",
