@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:18:56Z",
+  "updated": "2026-12-23T14:19:05Z",
   "models": [
+    {
+      "id": "compal-la-b092p-rev-1-0-57def2",
+      "title": "COMPAL LA-B092P REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T14:19:02Z",
+      "updated": "2026-12-23T14:19:02Z",
+      "release_id": 494701764,
+      "tag": "m-compal-la-b092p-rev-1-0-57def2",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B092P_REV._1.0.pdf",
+        "original_name": "COMPAL LA-B092P REV. 1.0.pdf",
+        "size": 1176563,
+        "sha256": "3370650bb8779e863bc69f2452447aab534ad9cd04a4f37526d061c525ef09e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b092p-rev-1-0-57def2/COMPAL_LA-B092P_REV._1.0.pdf",
+        "asset_id": 928453143
+      }
+    },
     {
       "id": "compal-la-9104p-r1-0-759bb3",
       "title": "COMPAL LA-9104P R1.0",
