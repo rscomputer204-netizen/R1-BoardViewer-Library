@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:43Z",
+  "updated": "2026-12-23T10:30:51Z",
   "models": [
+    {
+      "id": "223032-1-arches-15-rtl-u-ddr4-cus-e625dc",
+      "title": "223032-1_arches_15_rtl-u_ddr4(CUS)",
+      "description": "",
+      "added": "2026-12-23T10:30:47Z",
+      "updated": "2026-12-23T10:30:47Z",
+      "release_id": 494401318,
+      "tag": "m-223032-1-arches-15-rtl-u-ddr4-cus-e625dc",
+      "board": null,
+      "pdf": {
+        "name": "223032-1_arches_15_rtl-u_ddr4_CUS.pdf",
+        "original_name": "223032-1_arches_15_rtl-u_ddr4(CUS).pdf",
+        "size": 4390156,
+        "sha256": "5d600a074e02549c2a3e7ba0cdd6908b558f6cc4f7f2402928f4577b3ad41fcc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-223032-1-arches-15-rtl-u-ddr4-cus-e625dc/223032-1_arches_15_rtl-u_ddr4_CUS.pdf",
+        "asset_id": 927341480
+      }
+    },
     {
       "id": "223032-1-d13982",
       "title": "223032-1",
