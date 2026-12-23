@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:50:12Z",
+  "updated": "2026-12-23T10:50:23Z",
   "models": [
+    {
+      "id": "dell-inspiron-15r-5525-compal-la-8251p-r-52b6e8",
+      "title": "Dell Inspiron 15R 5525 Compal LA-8251P Rev 1.0(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T10:50:19Z",
+      "updated": "2026-12-23T10:50:19Z",
+      "release_id": 494426941,
+      "tag": "m-dell-inspiron-15r-5525-compal-la-8251p-r-52b6e8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15R_5525_Compal_LA-8251P_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron 15R 5525 Compal LA-8251P Rev 1.0(A00) Schematics.pdf",
+        "size": 1503661,
+        "sha256": "ab935da0b4b7aa8c7dea6a58b9c29acec24271ff42b2512c3de141ac4b902388",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15r-5525-compal-la-8251p-r-52b6e8/Dell_Inspiron_15R_5525_Compal_LA-8251P_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927439395
+      }
+    },
     {
       "id": "dell-inspiron-15r-5521-la-9104p-rev-1-0-0ec017",
       "title": "Dell Inspiron 15R 5521 LA-9104P Rev 1.0 Schematics",
