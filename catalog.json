@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:28Z",
+  "updated": "2026-12-23T07:26:34Z",
   "models": [
+    {
+      "id": "asus-g1s-rev1-1-schematic-diagram-f6332a",
+      "title": "ASUS G1S Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:26:31Z",
+      "updated": "2026-12-23T07:26:31Z",
+      "release_id": 494180579,
+      "tag": "m-asus-g1s-rev1-1-schematic-diagram-f6332a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G1S_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS G1S Rev1.1 Schematic Diagram.pdf",
+        "size": 577443,
+        "sha256": "4d58acce92c30f163eb52a295c389ae43cf1eb3312c4fe06ff5e90b5cf6ec7a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g1s-rev1-1-schematic-diagram-f6332a/ASUS_G1S_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926494571
+      }
+    },
     {
       "id": "asus-fx506l-fx706l-dabkxdmb8e0-bkxd-sche-454427",
       "title": "ASUS FX506L-FX706L DABKXDMB8E0-BKXD schematic",
