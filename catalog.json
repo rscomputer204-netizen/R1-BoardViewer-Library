@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:47Z",
+  "updated": "2026-12-23T07:48:54Z",
   "models": [
+    {
+      "id": "asus-ul20a-rev2-0-schematic-diagram-2598b3",
+      "title": "ASUS UL20A Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:48:51Z",
+      "updated": "2026-12-23T07:48:51Z",
+      "release_id": 494203553,
+      "tag": "m-asus-ul20a-rev2-0-schematic-diagram-2598b3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_UL20A_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS UL20A Rev2.0 Schematic Diagram.pdf",
+        "size": 991748,
+        "sha256": "775596364fbf505e49bab8512ba471bd29c3553b60b45685d28e66272626f782",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ul20a-rev2-0-schematic-diagram-2598b3/ASUS_UL20A_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926593885
+      }
+    },
     {
       "id": "asus-u47a-repair-guide-30c2d2",
       "title": "ASUS U47A Repair Guide",
