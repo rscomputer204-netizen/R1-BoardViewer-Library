@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:50:14Z",
+  "updated": "2026-12-23T11:50:25Z",
   "models": [
+    {
+      "id": "dell-xps-m1330-06247-1-thurman-discrete-ab0bd3",
+      "title": "Dell XPS M1330 06247-1 Thurman Discrete VGA nVidia G86 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:20Z",
+      "updated": "2026-12-23T11:50:20Z",
+      "release_id": 494501366,
+      "tag": "m-dell-xps-m1330-06247-1-thurman-discrete-ab0bd3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1330_06247-1_Thurman_Discrete_VGA_nVidia_G86_Schematics.pdf",
+        "original_name": "Dell XPS M1330 06247-1 Thurman Discrete VGA nVidia G86 Schematics.pdf",
+        "size": 1110481,
+        "sha256": "f8a311f7033c6f814b7c326b2f3428d4741d42fe9e92d9f8ba6e8314f2f52aba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1330-06247-1-thurman-discrete-ab0bd3/Dell_XPS_M1330_06247-1_Thurman_Discrete_VGA_nVidia_G86_Schematics.pdf",
+        "asset_id": 927728617
+      }
+    },
     {
       "id": "dell-xps-m1220-12-1-quanta-am3-ver-c3a-s-4731a2",
       "title": "Dell XPS M1220 12.1 Quanta AM3 Ver C3A Schematics",
