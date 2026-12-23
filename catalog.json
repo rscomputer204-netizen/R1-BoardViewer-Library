@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:33Z",
+  "updated": "2026-12-23T07:41:40Z",
   "models": [
+    {
+      "id": "asus-p704-rev1-0g-schematic-diagram-332d59",
+      "title": "ASUS P704 Rev1.0G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:41:37Z",
+      "updated": "2026-12-23T07:41:37Z",
+      "release_id": 494196129,
+      "tag": "m-asus-p704-rev1-0g-schematic-diagram-332d59",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P704_Rev1.0G_Schematic_Diagram.pdf",
+        "original_name": "ASUS P704 Rev1.0G Schematic Diagram.pdf",
+        "size": 830667,
+        "sha256": "e593b4551057902cbabd3c6b1c12b8e66f97231e3d6dca8ce823bcbe5fea4c7b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p704-rev1-0g-schematic-diagram-332d59/ASUS_P704_Rev1.0G_Schematic_Diagram.pdf",
+        "asset_id": 926562451
+      }
+    },
     {
       "id": "asus-p700-rev2-00g-schematic-diagram-7b7402",
       "title": "ASUS P700 Rev2.00G Schematic Diagram",
