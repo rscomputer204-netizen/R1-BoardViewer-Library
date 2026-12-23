@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:08Z",
+  "updated": "2026-12-23T08:22:17Z",
   "models": [
+    {
+      "id": "t91-unlocked-9c7af5",
+      "title": "t91-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:22:13Z",
+      "updated": "2026-12-23T08:22:13Z",
+      "release_id": 494239161,
+      "tag": "m-t91-unlocked-9c7af5",
+      "board": null,
+      "pdf": {
+        "name": "t91-unlocked.pdf",
+        "original_name": "t91-unlocked.pdf",
+        "size": 942470,
+        "sha256": "2a4d798aaeccfee596cf9f61146c2c887d78ca4c6bf55a2a87787602bd2d4594",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t91-unlocked-9c7af5/t91-unlocked.pdf",
+        "asset_id": 926738145
+      }
+    },
     {
       "id": "t76j-r2-0-haier-c40690",
       "title": "T76J_R2.0(HAIER)",
