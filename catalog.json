@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:57:19Z",
+  "updated": "2026-12-23T14:57:30Z",
   "models": [
+    {
+      "id": "hp-dv4000-wistron-leopard-48-49q01-001-r-3aea26",
+      "title": "HP DV4000 Wistron Leopard 48.49Q01.001 Rev 04221-2 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:57:26Z",
+      "updated": "2026-12-23T14:57:26Z",
+      "release_id": 494757197,
+      "tag": "m-hp-dv4000-wistron-leopard-48-49q01-001-r-3aea26",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4000_Wistron_Leopard_48.49Q01.001_Rev_04221-2_Schematics.pdf",
+        "original_name": "HP DV4000 Wistron Leopard 48.49Q01.001 Rev 04221-2 Schematics.pdf",
+        "size": 747139,
+        "sha256": "c13dc54c7c7980ea7c25360c7373deecd056d35c0b7000a495597e862beb69e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4000-wistron-leopard-48-49q01-001-r-3aea26/HP_DV4000_Wistron_Leopard_48.49Q01.001_Rev_04221-2_Schematics.pdf",
+        "asset_id": 928644838
+      }
+    },
     {
       "id": "hp-dv3000-intel-inventec-diablo-13-3-si-15cf7b",
       "title": "HP DV3000 Intel INVENTEC DIABLO 13.3 SI Build Rev AX1 Schematics",
