@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:20:46Z",
+  "updated": "2026-12-23T15:20:57Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv7-quanta-sa1-rev-2a-schema-709a8f",
+      "title": "HP Pavilion DV7 QUANTA SA1 Rev 2A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:20:53Z",
+      "updated": "2026-12-23T15:20:53Z",
+      "release_id": 494791609,
+      "tag": "m-hp-pavilion-dv7-quanta-sa1-rev-2a-schema-709a8f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV7_QUANTA_SA1_Rev_2A_Schematics.pdf",
+        "original_name": "HP Pavilion DV7 QUANTA SA1 Rev 2A Schematics.pdf",
+        "size": 718793,
+        "sha256": "a4be04d7ac5fecdb67d1c54575059af53325e62ccb53416b637480ec71a7b866",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv7-quanta-sa1-rev-2a-schema-709a8f/HP_Pavilion_DV7_QUANTA_SA1_Rev_2A_Schematics.pdf",
+        "asset_id": 928766608
+      }
+    },
     {
       "id": "hp-pavilion-dv7-compal-la-4081p-uma-rev-1ac218",
       "title": "HP Pavilion DV7 Compal LA-4081P UMA Rev 0.3 Schematics",
