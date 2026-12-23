@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:00:04Z",
+  "updated": "2026-12-23T08:00:15Z",
   "models": [
+    {
+      "id": "asus-zenfone-5-user-manual-6781f8",
+      "title": "Asus ZenFone 5 User Manual",
+      "description": "",
+      "added": "2026-12-23T08:00:10Z",
+      "updated": "2026-12-23T08:00:10Z",
+      "release_id": 494214919,
+      "tag": "m-asus-zenfone-5-user-manual-6781f8",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_5_User_Manual.pdf",
+        "original_name": "Asus ZenFone 5 User Manual.pdf",
+        "size": 9770642,
+        "sha256": "fe38ed676f2a303f60a4b555d6cdfb228eadfe2c01b2e9123bc63eb151fe275c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-5-user-manual-6781f8/Asus_ZenFone_5_User_Manual.pdf",
+        "asset_id": 926639153
+      }
+    },
     {
       "id": "asus-zenfone-3s-max-zc521tl-asus-zenfone-627beb",
       "title": "Asus Zenfone 3s Max ZC521TL - Asus Zenfone 3s Max ZC521TL User Guide",
