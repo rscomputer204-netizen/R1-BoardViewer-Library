@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:40:20Z",
+  "updated": "2026-12-23T14:40:31Z",
   "models": [
+    {
+      "id": "hp-compaq-625-325-inventec-6050a2346901-5a32f2",
+      "title": "HP Compaq 625 325 Inventec 6050a2346901 Valima AMD C2 UMA Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:40:27Z",
+      "updated": "2026-12-23T14:40:27Z",
+      "release_id": 494732612,
+      "tag": "m-hp-compaq-625-325-inventec-6050a2346901-5a32f2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_625_325_Inventec_6050a2346901_Valima_AMD_C2_UMA_Rev_A01_Schematics.pdf",
+        "original_name": "HP Compaq 625 325 Inventec 6050a2346901 Valima AMD C2 UMA Rev A01 Schematics.pdf",
+        "size": 499580,
+        "sha256": "8500597425de04b17bd7a1320451f7f8be6d59d99a94a922522569bded63c4ee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-625-325-inventec-6050a2346901-5a32f2/HP_Compaq_625_325_Inventec_6050a2346901_Valima_AMD_C2_UMA_Rev_A01_Schematics.pdf",
+        "asset_id": 928562651
+      }
+    },
     {
       "id": "hp-compaq-620-cq320-cq321-inventec-ville-1e34ef",
       "title": "HP Compaq 620 CQ320 CQ321 INVENTEC VILLEMONT VV10 INTEL UMA 6050A2364601 REV A02 Schematic",
