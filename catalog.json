@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:53:32Z",
+  "updated": "2026-12-23T10:53:42Z",
   "models": [
+    {
+      "id": "dell-inspiron-1420-elsa-lanai-discrete-l-02524a",
+      "title": "Dell Inspiron 1420 (ELSA LANAI DISCRETE) Laptop Schematics",
+      "description": "",
+      "added": "2026-12-23T10:53:38Z",
+      "updated": "2026-12-23T10:53:38Z",
+      "release_id": 494431128,
+      "tag": "m-dell-inspiron-1420-elsa-lanai-discrete-l-02524a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1420_ELSA_LANAI_DISCRETE_Laptop_Schematics.pdf",
+        "original_name": "Dell Inspiron 1420 (ELSA LANAI DISCRETE) Laptop Schematics.pdf",
+        "size": 1397623,
+        "sha256": "9e037ba45406ed25a58f150bfa94e1800d66dddde0ba3a27f00216e933a37035",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1420-elsa-lanai-discrete-l-02524a/Dell_Inspiron_1420_ELSA_LANAI_DISCRETE_Laptop_Schematics.pdf",
+        "asset_id": 927456330
+      }
+    },
     {
       "id": "dell-inspiron-1370-compal-la-5541p-rev-1-38c7f5",
       "title": "Dell Inspiron 1370 Compal LA-5541P Rev 1.0 Schematics",
