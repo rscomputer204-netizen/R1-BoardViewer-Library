@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:18:56Z",
+  "updated": "2026-12-23T16:19:09Z",
   "models": [
+    {
+      "id": "quanta-y11c-day11amb6e0-rev-1a-4ce37e",
+      "title": "QUANTA Y11C DAY11AMB6E0 REV. 1A",
+      "description": "",
+      "added": "2026-12-23T16:19:04Z",
+      "updated": "2026-12-23T16:19:04Z",
+      "release_id": 494872704,
+      "tag": "m-quanta-y11c-day11amb6e0-rev-1a-4ce37e",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y11C_DAY11AMB6E0_REV._1A.pdf",
+        "original_name": "QUANTA Y11C DAY11AMB6E0 REV. 1A.pdf",
+        "size": 2476333,
+        "sha256": "1fa8c49016e52706b915fc26b69ffa62f47ff4bbd8668973b4b6c5a02c62aba3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y11c-day11amb6e0-rev-1a-4ce37e/QUANTA_Y11C_DAY11AMB6E0_REV._1A.pdf",
+        "asset_id": 929065917
+      }
+    },
     {
       "id": "quanta-y09-rev-1a-hp-chromebook-14-x-ser-7c0d26",
       "title": "QUANTA Y09 REV 1A (HP CHROMEBOOK 14-X SERIES)",
