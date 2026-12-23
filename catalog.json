@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:27:18Z",
+  "updated": "2026-12-23T10:27:30Z",
   "models": [
+    {
+      "id": "18717-1-boardview-cad-c576bc",
+      "title": "18717-1 Boardview (.CAD)",
+      "description": "",
+      "added": "2026-12-23T10:27:24Z",
+      "updated": "2026-12-23T10:27:24Z",
+      "release_id": 494397236,
+      "tag": "m-18717-1-boardview-cad-c576bc",
+      "board": {
+        "name": "18717-1_Boardview_.CAD.cad",
+        "original_name": "18717-1 Boardview (.CAD) .cad",
+        "size": 3964517,
+        "sha256": "e728fb60ee2a7b3fb1b3331e576d3827a4257ba3a984034c28f6b8500610efc8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-18717-1-boardview-cad-c576bc/18717-1_Boardview_.CAD.cad",
+        "asset_id": 927325767
+      },
+      "pdf": null
+    },
     {
       "id": "18440-1-schematic-pdf-81ba99",
       "title": "18440-1 SCHEMATIC PDF",
