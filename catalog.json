@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:36:22Z",
+  "updated": "2026-12-23T13:36:32Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ld533-rev-1-0-f39797",
+      "title": "GIGABYTE GA-8LD533 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:36:29Z",
+      "updated": "2026-12-23T13:36:29Z",
+      "release_id": 494642202,
+      "tag": "m-gigabyte-ga-8ld533-rev-1-0-f39797",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8LD533_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8LD533 - REV 1.0.pdf",
+        "size": 735798,
+        "sha256": "739d7f96aafa17ffede3e0508abc8a2a8b2b6e2d8a1ceeb2d2c20c2d16481b03",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ld533-rev-1-0-f39797/GIGABYTE_GA-8LD533_-_REV_1.0.pdf",
+        "asset_id": 928236649
+      }
+    },
     {
       "id": "gigabyte-ga-8knxp-rev-2-0-935589",
       "title": "GIGABYTE GA-8KNXP - REV 2.0",
