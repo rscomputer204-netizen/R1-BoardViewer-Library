@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:11:39Z",
+  "updated": "2026-12-23T07:11:48Z",
   "models": [
+    {
+      "id": "asus-a3g-rev-2-0-c87879",
+      "title": "ASUS A3G REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:11:44Z",
+      "updated": "2026-12-23T07:11:44Z",
+      "release_id": 494163782,
+      "tag": "m-asus-a3g-rev-2-0-c87879",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A3G_REV_2.0.pdf",
+        "original_name": "ASUS A3G REV 2.0.pdf",
+        "size": 1399290,
+        "sha256": "3fc9580af114a00dc618e390aa412d444cd77d01c3e911b191479641f5465af0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3g-rev-2-0-c87879/ASUS_A3G_REV_2.0.pdf",
+        "asset_id": 926431027
+      }
+    },
     {
       "id": "asus-a3f-rev2-0-schematic-8cebdd",
       "title": "Asus A3F Rev2.0 Schematic",
