@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:28:37Z",
+  "updated": "2026-12-23T14:28:49Z",
   "models": [
+    {
+      "id": "hp-7-plus-1301-hp-7-plus-tablet-user-gui-3c6da7",
+      "title": "HP 7 Plus 1301 - HP 7 Plus Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T14:28:45Z",
+      "updated": "2026-12-23T14:28:45Z",
+      "release_id": 494715465,
+      "tag": "m-hp-7-plus-1301-hp-7-plus-tablet-user-gui-3c6da7",
+      "board": null,
+      "pdf": {
+        "name": "HP_7_Plus_1301_-_HP_7_Plus_Tablet_User_Guide.pdf",
+        "original_name": "HP 7 Plus 1301 - HP 7 Plus Tablet User Guide.pdf",
+        "size": 559947,
+        "sha256": "5fb55ee19099013e1c2500553ecc26b798ebf4d2a00964abd6a043b89dbe6873",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-7-plus-1301-hp-7-plus-tablet-user-gui-3c6da7/HP_7_Plus_1301_-_HP_7_Plus_Tablet_User_Guide.pdf",
+        "asset_id": 928503007
+      }
+    },
     {
       "id": "hp-quanta-g34a-dag34amb6d0-pdf-c44764",
       "title": "HP Quanta G34A DAG34AMB6D0 PDF",
