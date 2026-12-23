@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:57Z",
+  "updated": "2026-12-23T14:53:10Z",
   "models": [
+    {
+      "id": "hp-compaq-v3000-amd-winstrom-shiba-05234-ef6628",
+      "title": "HP COMPAQ V3000 AMD WINSTROM SHIBA 05234 Rev SC Schematics",
+      "description": "",
+      "added": "2026-12-23T14:53:05Z",
+      "updated": "2026-12-23T14:53:05Z",
+      "release_id": 494751004,
+      "tag": "m-hp-compaq-v3000-amd-winstrom-shiba-05234-ef6628",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_V3000_AMD_WINSTROM_SHIBA_05234_Rev_SC_Schematics.pdf",
+        "original_name": "HP COMPAQ V3000 AMD WINSTROM SHIBA 05234 Rev SC Schematics.pdf",
+        "size": 1072986,
+        "sha256": "c22f3379f75ad975efe7ce9e4fed4641d00b885efb48c79dec1e6a5c90617184",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-v3000-amd-winstrom-shiba-05234-ef6628/HP_COMPAQ_V3000_AMD_WINSTROM_SHIBA_05234_Rev_SC_Schematics.pdf",
+        "asset_id": 928623907
+      }
+    },
     {
       "id": "hp-compaq-presario-cq50-amd-wistron-astr-7a7da1",
       "title": "HP COMPAQ PRESARIO CQ50 AMD WISTRON ASTROSPHERE Schematics",
