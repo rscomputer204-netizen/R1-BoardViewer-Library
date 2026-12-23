@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:25:47Z",
+  "updated": "2026-12-23T07:25:55Z",
   "models": [
+    {
+      "id": "asus-f83t-rev1-0-shematic-diagram-ef88b6",
+      "title": "ASUS F83T Rev1.0 Shematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:25:51Z",
+      "updated": "2026-12-23T07:25:51Z",
+      "release_id": 494179852,
+      "tag": "m-asus-f83t-rev1-0-shematic-diagram-ef88b6",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F83T_Rev1.0_Shematic_Diagram.pdf",
+        "original_name": "ASUS F83T Rev1.0 Shematic Diagram.pdf",
+        "size": 1272686,
+        "sha256": "8ff43a13229d2e409754afb75d93871e6a8058e4b8c85144aeda0b7c123eee39",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f83t-rev1-0-shematic-diagram-ef88b6/ASUS_F83T_Rev1.0_Shematic_Diagram.pdf",
+        "asset_id": 926491359
+      }
+    },
     {
       "id": "asus-f82a-q-rev1-2-schematic-diagram-64a01b",
       "title": "ASUS F82A-Q Rev1.2 Schematic Diagram",
