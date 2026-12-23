@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:56:51Z",
+  "updated": "2026-12-23T12:57:01Z",
   "models": [
+    {
+      "id": "gateway-mx6708-quanta-ma6-rev1a-schemati-cbfd46",
+      "title": "Gateway MX6708 Quanta MA6 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:56:57Z",
+      "updated": "2026-12-23T12:56:57Z",
+      "release_id": 494586991,
+      "tag": "m-gateway-mx6708-quanta-ma6-rev1a-schemati-cbfd46",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MX6708_Quanta_MA6_Rev1A_Schematic.pdf",
+        "original_name": "Gateway MX6708 Quanta MA6 Rev1A Schematic.pdf",
+        "size": 897150,
+        "sha256": "de74b85934ab0452756f007c4e807acf705847faeac8d43180ab32d0d86d8866",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mx6708-quanta-ma6-rev1a-schemati-cbfd46/Gateway_MX6708_Quanta_MA6_Rev1A_Schematic.pdf",
+        "asset_id": 928046657
+      }
+    },
     {
       "id": "gateway-mx6437-6438-6453-6454-6448-6452-acfaa0",
       "title": "Gateway MX6437_6438_6453_6454_6448_6452 Quanta MA3 Rev3B Schematic",
