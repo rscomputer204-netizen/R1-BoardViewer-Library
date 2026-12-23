@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:14:04Z",
+  "updated": "2026-12-23T16:14:17Z",
   "models": [
+    {
+      "id": "quanta-shasta-nz2-rev-f-0915-385137",
+      "title": "QUANTA SHASTA NZ2 REV F 0915",
+      "description": "",
+      "added": "2026-12-23T16:14:13Z",
+      "updated": "2026-12-23T16:14:13Z",
+      "release_id": 494865992,
+      "tag": "m-quanta-shasta-nz2-rev-f-0915-385137",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SHASTA_NZ2_REV_F_0915.pdf",
+        "original_name": "QUANTA SHASTA NZ2 REV F 0915.pdf",
+        "size": 1342239,
+        "sha256": "d5555aa0cfae1379a0d6dd3b68321e3faa095399c03e3df1dca43bdbcb9d5e45",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-shasta-nz2-rev-f-0915-385137/QUANTA_SHASTA_NZ2_REV_F_0915.pdf",
+        "asset_id": 929039895
+      }
+    },
     {
       "id": "quanta-sa8-gateway-m-73xx-e4fcb2",
       "title": "QUANTA SA8 (GATEWAY M-73XX)",
