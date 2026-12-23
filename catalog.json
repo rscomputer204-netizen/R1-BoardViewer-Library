@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:51:59Z",
+  "updated": "2026-12-23T06:52:06Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m75-051-7225-resolv-a03b4a",
+      "title": "scheme-apple-macbook-m75-051-7225_resolved1",
+      "description": "",
+      "added": "2026-12-23T06:52:03Z",
+      "updated": "2026-12-23T06:52:03Z",
+      "release_id": 494142764,
+      "tag": "m-scheme-apple-macbook-m75-051-7225-resolv-a03b4a",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m75-051-7225_resolved1.pdf",
+        "original_name": "scheme-apple-macbook-m75-051-7225_resolved1.pdf",
+        "size": 1978016,
+        "sha256": "e6580f7dc506731f4540c322cc1f0f4679812530bcb8a520c389717863c42765",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m75-051-7225-resolv-a03b4a/scheme-apple-macbook-m75-051-7225_resolved1.pdf",
+        "asset_id": 926344994
+      }
+    },
     {
       "id": "scheme-apple-macbook-m42c-4ad77a",
       "title": "scheme-apple-macbook-m42c",
