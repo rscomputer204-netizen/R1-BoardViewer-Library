@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:30Z",
+  "updated": "2026-12-23T14:48:39Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6125-compal-la-2541-schemati-cef26e",
+      "title": "HP Compaq nx6125 Compal LA-2541 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:48:35Z",
+      "updated": "2026-12-23T14:48:35Z",
+      "release_id": 494744442,
+      "tag": "m-hp-compaq-nx6125-compal-la-2541-schemati-cef26e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx6125_Compal_LA-2541_Schematic.pdf",
+        "original_name": "HP Compaq nx6125 Compal LA-2541 Schematic.pdf",
+        "size": 902192,
+        "sha256": "35ab2a95899df3e77e9874164561c7c3ecba4ce536758d84f1618e9b0c0fdb61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6125-compal-la-2541-schemati-cef26e/HP_Compaq_nx6125_Compal_LA-2541_Schematic.pdf",
+        "asset_id": 928601742
+      }
+    },
     {
       "id": "hp-compaq-nx6120-inventec-davos-ff-rev-a-6138fa",
       "title": "HP Compaq nx6120 Inventec Davos-FF Rev A08 Schematic",
