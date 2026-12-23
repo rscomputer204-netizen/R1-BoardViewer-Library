@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:17Z",
+  "updated": "2026-12-23T07:47:26Z",
   "models": [
+    {
+      "id": "asus-t53s-rev1-2-schematic-diagram-27c893",
+      "title": "ASUS T53S Rev1.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:47:22Z",
+      "updated": "2026-12-23T07:47:22Z",
+      "release_id": 494201931,
+      "tag": "m-asus-t53s-rev1-2-schematic-diagram-27c893",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T53S_Rev1.2_Schematic_Diagram.pdf",
+        "original_name": "ASUS T53S Rev1.2 Schematic Diagram.pdf",
+        "size": 1365888,
+        "sha256": "f81c678ddba918021d14d0f419475ac7e914bf3fe4a58f759c111586e6456fde",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t53s-rev1-2-schematic-diagram-27c893/ASUS_T53S_Rev1.2_Schematic_Diagram.pdf",
+        "asset_id": 926587115
+      }
+    },
     {
       "id": "asus-t53s-rev-1-2-d13847",
       "title": "ASUS T53S REV 1.2",
