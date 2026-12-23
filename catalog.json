@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:46Z",
+  "updated": "2026-12-23T08:04:54Z",
   "models": [
+    {
+      "id": "asus-f9j-e81a68",
+      "title": "ASUS_F9J",
+      "description": "",
+      "added": "2026-12-23T08:04:50Z",
+      "updated": "2026-12-23T08:04:50Z",
+      "release_id": 494220017,
+      "tag": "m-asus-f9j-e81a68",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F9J.pdf",
+        "original_name": "ASUS_F9J.pdf",
+        "size": 1900408,
+        "sha256": "bd2a96d019bf29b97b81986d8e3da623e782968ab486d165a7f944814e02aea9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f9j-e81a68/ASUS_F9J.pdf",
+        "asset_id": 926659244
+      }
+    },
     {
       "id": "asus-f5n-r1-0-schematics-9173a1",
       "title": "asus_f5n_r1.0_schematics",
