@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:19:14Z",
+  "updated": "2026-12-23T14:19:28Z",
   "models": [
+    {
+      "id": "compal-la-b241p-zku10-uma-r10-72b148",
+      "title": "COMPAL LA-B241P ZKU10 UMA R10",
+      "description": "",
+      "added": "2026-12-23T14:19:23Z",
+      "updated": "2026-12-23T14:19:23Z",
+      "release_id": 494702232,
+      "tag": "m-compal-la-b241p-zku10-uma-r10-72b148",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B241P_ZKU10_UMA_R10.pdf",
+        "original_name": "COMPAL LA-B241P ZKU10 UMA R10.pdf",
+        "size": 3299269,
+        "sha256": "a9270e7c7b94548d5f2e8b6840fbfd3569d0d286061446a27db446ddc68c955a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b241p-zku10-uma-r10-72b148/COMPAL_LA-B241P_ZKU10_UMA_R10.pdf",
+        "asset_id": 928454964
+      }
+    },
     {
       "id": "compal-la-b101p-intel-baytrail-m-platfor-1e9133",
       "title": "COMPAL LA-B101P Intel BayTrail-M Platform 0.1",
