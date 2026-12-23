@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:30Z",
+  "updated": "2026-12-23T08:24:38Z",
   "models": [
+    {
+      "id": "w3v-a-124033",
+      "title": "W3V-A",
+      "description": "",
+      "added": "2026-12-23T08:24:35Z",
+      "updated": "2026-12-23T08:24:35Z",
+      "release_id": 494241810,
+      "tag": "m-w3v-a-124033",
+      "board": null,
+      "pdf": {
+        "name": "W3V-A.pdf",
+        "original_name": "W3V-A.pdf",
+        "size": 1623091,
+        "sha256": "f288313fabe7b2e90c1538897c10545ec82a7665de0cd8cd1a8bdd48c24f50c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-w3v-a-124033/W3V-A.pdf",
+        "asset_id": 926749035
+      }
+    },
     {
       "id": "v6j-unlocked-865cf2",
       "title": "v6j-unlocked",
