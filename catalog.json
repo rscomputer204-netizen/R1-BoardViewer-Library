@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:56:35Z",
+  "updated": "2026-12-23T11:56:46Z",
   "models": [
+    {
+      "id": "la-e441p-latitude-7285-boardview-pdf-a6339e",
+      "title": "LA-E441P_Latitude 7285 Boardview PDF",
+      "description": "",
+      "added": "2026-12-23T11:56:41Z",
+      "updated": "2026-12-23T11:56:41Z",
+      "release_id": 494509386,
+      "tag": "m-la-e441p-latitude-7285-boardview-pdf-a6339e",
+      "board": null,
+      "pdf": {
+        "name": "LA-E441P_Latitude_7285_Boardview_PDF.pdf",
+        "original_name": "LA-E441P_Latitude 7285 Boardview PDF.pdf",
+        "size": 82156,
+        "sha256": "c8b057e9d6bfc8a6206119486936d6a0d0261fae5559cefe7e0cf1dddadf625b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e441p-latitude-7285-boardview-pdf-a6339e/LA-E441P_Latitude_7285_Boardview_PDF.pdf",
+        "asset_id": 927759821
+      }
+    },
     {
       "id": "la-e441p-cema-pdf-607617",
       "title": "LA-E441P CEMA PDF",
