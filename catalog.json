@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:34:56Z",
+  "updated": "2026-12-23T14:35:06Z",
   "models": [
+    {
+      "id": "hp-245-g3-zso41-la-a997p-r1-0-3c33d3",
+      "title": "HP 245 G3 ZSO41 LA-A997P r1.0",
+      "description": "",
+      "added": "2026-12-23T14:35:03Z",
+      "updated": "2026-12-23T14:35:03Z",
+      "release_id": 494724516,
+      "tag": "m-hp-245-g3-zso41-la-a997p-r1-0-3c33d3",
+      "board": null,
+      "pdf": {
+        "name": "HP_245_G3_ZSO41_LA-A997P_r1.0.pdf",
+        "original_name": "HP 245 G3 ZSO41 LA-A997P r1.0.pdf",
+        "size": 924435,
+        "sha256": "a37b65e676b7cf3dc4fe8fc9c00d349be800192aa8b4adbf11d2827e58300fd7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-245-g3-zso41-la-a997p-r1-0-3c33d3/HP_245_G3_ZSO41_LA-A997P_r1.0.pdf",
+        "asset_id": 928535870
+      }
+    },
     {
       "id": "hp-17-ab-dag37dmbad0-quanta-g37d-64d6b3",
       "title": "HP 17-AB DAG37DMBAD0 Quanta G37D",
