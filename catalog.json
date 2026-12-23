@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:15:55Z",
+  "updated": "2026-12-23T12:16:07Z",
   "models": [
+    {
+      "id": "la-e132p-909b6f",
+      "title": "LA-E132P",
+      "description": "",
+      "added": "2026-12-23T12:16:02Z",
+      "updated": "2026-12-23T12:16:02Z",
+      "release_id": 494533172,
+      "tag": "m-la-e132p-909b6f",
+      "board": null,
+      "pdf": {
+        "name": "LA-E132P.pdf",
+        "original_name": "LA-E132P .pdf",
+        "size": 909055,
+        "sha256": "36d4f85056973ee5eea88631e444aa6aa5c20a957bbc5ff4ac017b259cf51f1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e132p-909b6f/LA-E132P.pdf",
+        "asset_id": 927850451
+      }
+    },
     {
       "id": "la-e132p-2-2286a6",
       "title": "LA-E132P (2)",
