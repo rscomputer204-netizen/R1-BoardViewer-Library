@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:57:25Z",
+  "updated": "2026-12-23T17:57:38Z",
   "models": [
+    {
+      "id": "fit-pdf-user-manual-cb2ff7",
+      "title": "FIT PDF User Manual",
+      "description": "",
+      "added": "2026-12-23T17:57:33Z",
+      "updated": "2026-12-23T17:57:33Z",
+      "release_id": 495001464,
+      "tag": "m-fit-pdf-user-manual-cb2ff7",
+      "board": null,
+      "pdf": {
+        "name": "FIT_PDF_User_Manual.pdf",
+        "original_name": "FIT PDF User Manual.pdf",
+        "size": 1205306,
+        "sha256": "feb0ba1d07215c7cd3738be9efee54e1a04b44f5d8fdb854b04340040e680601",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fit-pdf-user-manual-cb2ff7/FIT_PDF_User_Manual.pdf",
+        "asset_id": 929562539
+      }
+    },
     {
       "id": "fisio-120-121-level2-377277",
       "title": "Fisio_120_121_LEVEL2",
