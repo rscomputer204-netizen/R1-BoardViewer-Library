@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:12:52Z",
+  "updated": "2026-12-23T11:13:02Z",
   "models": [
+    {
+      "id": "dell-latitude-5491-5591-precision-3530-l-7fc8e8",
+      "title": "Dell Latitude 5491, 5591 Precision 3530 LA-F711P",
+      "description": "",
+      "added": "2026-12-23T11:12:59Z",
+      "updated": "2026-12-23T11:12:59Z",
+      "release_id": 494455453,
+      "tag": "m-dell-latitude-5491-5591-precision-3530-l-7fc8e8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5491_5591_Precision_3530_LA-F711P.pdf",
+        "original_name": "Dell Latitude 5491, 5591 Precision 3530 LA-F711P.pdf",
+        "size": 2123058,
+        "sha256": "c526a8266fe6f10897c52aa752fe5db662c4eb8731a26842953312009d9a3879",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5491-5591-precision-3530-l-7fc8e8/Dell_Latitude_5491_5591_Precision_3530_LA-F711P.pdf",
+        "asset_id": 927552692
+      }
+    },
     {
       "id": "dell-latitude-5480-cdp70-la-e141p-r0-2-899e48",
       "title": "Dell Latitude 5480 CDP70 LA-E141P r0.2",
