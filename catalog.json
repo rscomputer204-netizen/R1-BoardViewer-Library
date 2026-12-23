@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:56:06Z",
+  "updated": "2026-12-23T15:56:21Z",
   "models": [
+    {
+      "id": "quanta-am9a-ra0-dell-7557-8ac03d",
+      "title": "QUANTA AM9A RA0 (DELL 7557)",
+      "description": "",
+      "added": "2026-12-23T15:56:15Z",
+      "updated": "2026-12-23T15:56:15Z",
+      "release_id": 494841400,
+      "tag": "m-quanta-am9a-ra0-dell-7557-8ac03d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_AM9A_RA0_DELL_7557.pdf",
+        "original_name": "QUANTA AM9A RA0 (DELL 7557).pdf",
+        "size": 4344578,
+        "sha256": "6be432abf185d12e134cfcc984f64dc72370c33db6da9d074ceebd5aa298895c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-am9a-ra0-dell-7557-8ac03d/QUANTA_AM9A_RA0_DELL_7557.pdf",
+        "asset_id": 928947751
+      }
+    },
     {
       "id": "quanta-ak1-rev-1a-f5ae83",
       "title": "QUANTA AK1 REV 1A",
