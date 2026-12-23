@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:59Z",
+  "updated": "2026-12-23T10:56:09Z",
   "models": [
+    {
+      "id": "dell-inspiron-1545-08212-1-48-4aq01-011-d29bb3",
+      "title": "Dell Inspiron 1545 08212-1 48.4AQ01.011 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:05Z",
+      "updated": "2026-12-23T10:56:05Z",
+      "release_id": 494434148,
+      "tag": "m-dell-inspiron-1545-08212-1-48-4aq01-011-d29bb3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1545_08212-1_48.4AQ01.011_Schematics.pdf",
+        "original_name": "Dell Inspiron 1545 08212-1 48.4AQ01.011 Schematics.pdf",
+        "size": 885162,
+        "sha256": "4e7f3c05395ea8e16310e05405046bfec1c389020c0f0b6c8886041a64317d4c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1545-08212-1-48-4aq01-011-d29bb3/Dell_Inspiron_1545_08212-1_48.4AQ01.011_Schematics.pdf",
+        "asset_id": 927467881
+      }
+    },
     {
       "id": "dell-inspiron-1535-1537-quanta-fm7-ver-d-727efc",
       "title": "Dell Inspiron 1535 1537 Quanta FM7 VER D3B Schematics",
