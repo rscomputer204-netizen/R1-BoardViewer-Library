@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:06:28Z",
+  "updated": "2026-12-23T14:06:38Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-ud5-wifi-rev1-1-d51b25",
+      "title": "Gigabyte GA-X99-UD5 WIFI Rev1.1",
+      "description": "",
+      "added": "2026-12-23T14:06:32Z",
+      "updated": "2026-12-23T14:06:32Z",
+      "release_id": 494683950,
+      "tag": "m-gigabyte-ga-x99-ud5-wifi-rev1-1-d51b25",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-UD5_WIFI_Rev1.1.pdf",
+        "original_name": "Gigabyte GA-X99-UD5 WIFI Rev1.1.pdf",
+        "size": 2164984,
+        "sha256": "64ac6f745935ab3b65fc396642c5133ada6b6ffa6fe140d5a205a63b56b9ec28",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-ud5-wifi-rev1-1-d51b25/Gigabyte_GA-X99-UD5_WIFI_Rev1.1.pdf",
+        "asset_id": 928389377
+      }
+    },
     {
       "id": "gigabyte-ga-x99-ud5-wifi-rev1-0-2a13c1",
       "title": "Gigabyte GA-X99-UD5 WIFI Rev1.0",
