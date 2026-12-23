@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:59Z",
+  "updated": "2026-12-23T07:48:06Z",
   "models": [
+    {
+      "id": "asus-tm8-rev-h3c-6ecaab",
+      "title": "ASUS TM8 REV H3C",
+      "description": "",
+      "added": "2026-12-23T07:48:03Z",
+      "updated": "2026-12-23T07:48:03Z",
+      "release_id": 494202715,
+      "tag": "m-asus-tm8-rev-h3c-6ecaab",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_TM8_REV_H3C.pdf",
+        "original_name": "ASUS TM8 REV H3C .pdf",
+        "size": 1210533,
+        "sha256": "dd0c60221db98b98898eaf1ddd80b07f65e91fb2790b8ab8e5b38b7c2bc41e06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-tm8-rev-h3c-6ecaab/ASUS_TM8_REV_H3C.pdf",
+        "asset_id": 926590221
+      }
+    },
     {
       "id": "asus-t101mt-rev1-0g-schematic-diagram-8f48a3",
       "title": "ASUS T101MT Rev1.0G Schematic Diagram",
