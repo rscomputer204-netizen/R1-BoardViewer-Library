@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:25Z",
+  "updated": "2026-12-23T08:23:34Z",
   "models": [
+    {
+      "id": "ul20a-94e998",
+      "title": "UL20A",
+      "description": "",
+      "added": "2026-12-23T08:23:30Z",
+      "updated": "2026-12-23T08:23:30Z",
+      "release_id": 494240633,
+      "tag": "m-ul20a-94e998",
+      "board": null,
+      "pdf": {
+        "name": "UL20A.pdf",
+        "original_name": "UL20A.pdf",
+        "size": 1389267,
+        "sha256": "67e684d3daaba591cc737015607d39f5df80584f7b52104d08eabcebb82a85fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ul20a-94e998/UL20A.pdf",
+        "asset_id": 926744347
+      }
+    },
     {
       "id": "u6v-106553",
       "title": "U6V",
