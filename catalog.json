@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:32:49Z",
+  "updated": "2026-12-23T10:32:58Z",
   "models": [
+    {
+      "id": "compal-la-7903p-r1-0-a00-077023",
+      "title": "COMPAL LA-7903P R1.0 (A00)",
+      "description": "",
+      "added": "2026-12-23T10:32:55Z",
+      "updated": "2026-12-23T10:32:55Z",
+      "release_id": 494404150,
+      "tag": "m-compal-la-7903p-r1-0-a00-077023",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7903P_R1.0_A00.pdf",
+        "original_name": "COMPAL LA-7903P R1.0 (A00).pdf",
+        "size": 958291,
+        "sha256": "21f99f33f1dd613756d8bcccc4f49da0089b9f7757f0772207bbb92f9c89eb6d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7903p-r1-0-a00-077023/COMPAL_LA-7903P_R1.0_A00.pdf",
+        "asset_id": 927352821
+      }
+    },
     {
       "id": "compal-la-7851p-la-7852p-a1d251",
       "title": "COMPAL LA-7851P LA-7852P",
