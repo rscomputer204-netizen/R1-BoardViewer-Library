@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:47:42Z",
+  "updated": "2026-12-23T10:47:55Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5000-series-zavc0-la-b0-599059",
+      "title": "Dell Inspiron 15 5000 Series ZAVC0 LA-B012P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:47:49Z",
+      "updated": "2026-12-23T10:47:49Z",
+      "release_id": 494423887,
+      "tag": "m-dell-inspiron-15-5000-series-zavc0-la-b0-599059",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_5000_Series_ZAVC0_LA-B012P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 5000 Series ZAVC0 LA-B012P Rev 1.0 Schematics.pdf",
+        "size": 1717800,
+        "sha256": "a706861c53d311ba6e4cb1e5fa66831d70d403246a1b44f951bbe2d812e9fdce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5000-series-zavc0-la-b0-599059/Dell_Inspiron_15_5000_Series_ZAVC0_LA-B012P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927427615
+      }
+    },
     {
       "id": "dell-inspiron-15-3558-iris-hsw-bdw-14216-b94521",
       "title": "Dell Inspiron 15 3558 Iris HSW_BDW 14216-1 RevA00",
