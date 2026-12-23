@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:22:54Z",
+  "updated": "2026-12-23T16:23:09Z",
   "models": [
+    {
+      "id": "quanta-g3ec-4c1c9c",
+      "title": "QUANTA-G3EC",
+      "description": "",
+      "added": "2026-12-23T16:23:03Z",
+      "updated": "2026-12-23T16:23:03Z",
+      "release_id": 494878186,
+      "tag": "m-quanta-g3ec-4c1c9c",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA-G3EC.pdf",
+        "original_name": "QUANTA-G3EC.pdf",
+        "size": 2121251,
+        "sha256": "a0e0eca2c458a8db444665efd52a118a03eb20b80075117b697c314df682b5fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3ec-4c1c9c/QUANTA-G3EC.pdf",
+        "asset_id": 929085444
+      }
+    },
     {
       "id": "quanta-x1p-y19c-boardview-e6cf99",
       "title": "Quanta_X1P_(Y19C)_boardview",
