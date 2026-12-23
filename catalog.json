@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:20:05Z",
+  "updated": "2026-12-23T14:20:16Z",
   "models": [
+    {
+      "id": "compal-la-c581p-r10-0813a-de6142",
+      "title": "COMPAL LA-C581P R10 0813A",
+      "description": "",
+      "added": "2026-12-23T14:20:12Z",
+      "updated": "2026-12-23T14:20:12Z",
+      "release_id": 494703403,
+      "tag": "m-compal-la-c581p-r10-0813a-de6142",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-C581P_R10_0813A.pdf",
+        "original_name": "COMPAL LA-C581P R10 0813A.pdf",
+        "size": 1406535,
+        "sha256": "f61560fd0705b8a237afddaa32d6bb6cace24e701bf2733925aa9ff1ab6f0a68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c581p-r10-0813a-de6142/COMPAL_LA-C581P_R10_0813A.pdf",
+        "asset_id": 928459313
+      }
+    },
     {
       "id": "compal-la-c571p-171ee7",
       "title": "COMPAL LA-C571P",
