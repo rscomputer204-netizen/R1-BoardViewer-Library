@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:40:16Z",
+  "updated": "2026-12-23T15:40:29Z",
   "models": [
+    {
+      "id": "hp-slate-10-plus-3700-tablet-hp-slate-10-069f69",
+      "title": "HP Slate 10 Plus 3700 Tablet - HP Slate 10 Plus 3700 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:40:24Z",
+      "updated": "2026-12-23T15:40:24Z",
+      "release_id": 494819207,
+      "tag": "m-hp-slate-10-plus-3700-tablet-hp-slate-10-069f69",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_10_Plus_3700_Tablet_-_HP_Slate_10_Plus_3700_Tablet_User_Guide.pdf",
+        "original_name": "HP Slate 10 Plus 3700 Tablet - HP Slate 10 Plus 3700 Tablet User Guide.pdf",
+        "size": 497348,
+        "sha256": "5396e2146d7d9253d3d2c2f55fafdb7a8cfcc0b5137710288dd98b053477221b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-10-plus-3700-tablet-hp-slate-10-069f69/HP_Slate_10_Plus_3700_Tablet_-_HP_Slate_10_Plus_3700_Tablet_User_Guide.pdf",
+        "asset_id": 928867318
+      }
+    },
     {
       "id": "hp-slate-10-hd-slate10hduserguide-8c1740",
       "title": "HP Slate 10 HD - Slate10HDUserGuide",
