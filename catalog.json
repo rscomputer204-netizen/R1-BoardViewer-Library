@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:24:07Z",
+  "updated": "2026-12-23T14:24:18Z",
   "models": [
+    {
+      "id": "compaq-cq62-hp-g62-amd-pm-a-hpc-s-mv-mb-408784",
+      "title": "Compaq CQ62 HP G62 (AMD ) PM_A_HPC_S MV_MB_V1 SAFINA Schematics",
+      "description": "",
+      "added": "2026-12-23T14:24:14Z",
+      "updated": "2026-12-23T14:24:14Z",
+      "release_id": 494709004,
+      "tag": "m-compaq-cq62-hp-g62-amd-pm-a-hpc-s-mv-mb-408784",
+      "board": null,
+      "pdf": {
+        "name": "Compaq_CQ62_HP_G62_AMD_PM_A_HPC_S_MV_MB_V1_SAFINA_Schematics.pdf",
+        "original_name": "Compaq CQ62 HP G62 (AMD ) PM_A_HPC_S MV_MB_V1 SAFINA Schematics.pdf",
+        "size": 1082517,
+        "sha256": "5d03d03629ada2490e0899b83c4e5d4c7c96947dfdc55cfeade142979db9f0a5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-cq62-hp-g62-amd-pm-a-hpc-s-mv-mb-408784/Compaq_CQ62_HP_G62_AMD_PM_A_HPC_S_MV_MB_V1_SAFINA_Schematics.pdf",
+        "asset_id": 928478833
+      }
+    },
     {
       "id": "compal-la-a994p-r1-0-hp-250-g3255-g3-pav-263658",
       "title": "compal_la-a994p_r1.0_HP 250 G3255 G3,_Pavilion 15_r000 DC02C008600 _Compal ZSO50",
