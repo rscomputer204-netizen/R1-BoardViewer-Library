@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:12:09Z",
+  "updated": "2026-12-23T16:12:21Z",
   "models": [
+    {
+      "id": "quanta-r11-rev-1a-hp-r11-9c313b",
+      "title": "QUANTA R11 REV 1A (HP R11)",
+      "description": "",
+      "added": "2026-12-23T16:12:16Z",
+      "updated": "2026-12-23T16:12:16Z",
+      "release_id": 494863393,
+      "tag": "m-quanta-r11-rev-1a-hp-r11-9c313b",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R11_REV_1A_HP_R11.pdf",
+        "original_name": "QUANTA R11 REV 1A (HP R11).pdf",
+        "size": 908619,
+        "sha256": "fbb8e808fbeba6b674899cf0e1f1bd77e847ab34e7dfb0487ee34520f39e0618",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r11-rev-1a-hp-r11-9c313b/QUANTA_R11_REV_1A_HP_R11.pdf",
+        "asset_id": 929029225
+      }
+    },
     {
       "id": "quanta-r08-v08-rev-1a-dell-vostro-v3460-69d719",
       "title": "QUANTA R08 V08 REV 1A (DELL VOSTRO V3460 INSPIRON N5420)",
