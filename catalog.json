@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:01:03Z",
+  "updated": "2026-12-23T11:01:14Z",
   "models": [
+    {
+      "id": "dell-inspiron-7437-7537-7737-doh50-mb-12-b25ebb",
+      "title": "Dell Inspiron 7437-7537-7737 DOH50 MB 12311-1 48.47L01.021",
+      "description": "",
+      "added": "2026-12-23T11:01:08Z",
+      "updated": "2026-12-23T11:01:08Z",
+      "release_id": 494440643,
+      "tag": "m-dell-inspiron-7437-7537-7737-doh50-mb-12-b25ebb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_7437-7537-7737_DOH50_MB_12311-1_48.47L01.021.pdf",
+        "original_name": "Dell Inspiron 7437-7537-7737 DOH50 MB 12311-1 48.47L01.021.pdf",
+        "size": 2268588,
+        "sha256": "23d88811b2c46a06cccb6b6a5a0970636bd0605add872f1f7953018cf6002b1b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-7437-7537-7737-doh50-mb-12-b25ebb/Dell_Inspiron_7437-7537-7737_DOH50_MB_12311-1_48.47L01.021.pdf",
+        "asset_id": 927493380
+      }
+    },
     {
       "id": "dell-inspiron-7437-7537-7737-12311-1-doh-bfd41b",
       "title": "Dell Inspiron 7437-7537-7737 12311-1 DOH50_HW_ULT_MB Rev A00 Schematics",
