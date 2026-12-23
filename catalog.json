@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:43:24Z",
+  "updated": "2026-12-23T10:43:35Z",
   "models": [
+    {
+      "id": "dell-alienware-m18x-r2-compal-la-8321p-r-1c5cdb",
+      "title": "Dell Alienware M18x R2 Compal LA-8321P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:43:30Z",
+      "updated": "2026-12-23T10:43:30Z",
+      "release_id": 494418446,
+      "tag": "m-dell-alienware-m18x-r2-compal-la-8321p-r-1c5cdb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M18x_R2_Compal_LA-8321P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Alienware M18x R2 Compal LA-8321P Rev 1.0 Schematics.pdf",
+        "size": 1298005,
+        "sha256": "c986e7983bacf6e23949808165963caa1ca15bd87873a2a0a7b0ba138e328c7c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m18x-r2-compal-la-8321p-r-1c5cdb/Dell_Alienware_M18x_R2_Compal_LA-8321P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927406517
+      }
+    },
     {
       "id": "dell-alienware-m18x-r2-compal-la-8321p-r-bb6d46",
       "title": "Dell Alienware M18x R2 Compal LA-8321P Rev 0.3 Schematics",
