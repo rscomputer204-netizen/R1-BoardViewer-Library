@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:47Z",
+  "updated": "2026-12-23T07:33:55Z",
   "models": [
+    {
+      "id": "asus-k55vm-repair-guide-2ed394",
+      "title": "ASUS K55VM (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:33:51Z",
+      "updated": "2026-12-23T07:33:51Z",
+      "release_id": 494188319,
+      "tag": "m-asus-k55vm-repair-guide-2ed394",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K55VM_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS K55VM (REPAIR GUIDE).pdf",
+        "size": 1695770,
+        "sha256": "be27f44e8cfd31bf5890ad6fd5cd412913d4b52281f3c95374ff589a866b726a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k55vm-repair-guide-2ed394/ASUS_K55VM_REPAIR_GUIDE.pdf",
+        "asset_id": 926527992
+      }
+    },
     {
       "id": "asus-k55de-repair-guide-11dfbd",
       "title": "Asus K55DE Repair Guide",
