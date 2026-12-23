@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:38:20Z",
+  "updated": "2026-12-23T15:38:37Z",
   "models": [
+    {
+      "id": "hp-slate-7-beats-special-edition-hp-slat-96df3e",
+      "title": "HP Slate 7 Beats Special Edition - HP Slate 7 Beats Special Edition User Guide",
+      "description": "",
+      "added": "2026-12-23T15:38:31Z",
+      "updated": "2026-12-23T15:38:31Z",
+      "release_id": 494816441,
+      "tag": "m-hp-slate-7-beats-special-edition-hp-slat-96df3e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_7_Beats_Special_Edition_-_HP_Slate_7_Beats_Special_Edition_User_Guide.pdf",
+        "original_name": "HP Slate 7 Beats Special Edition - HP Slate 7 Beats Special Edition User Guide.pdf",
+        "size": 677260,
+        "sha256": "99b9665f2b8962ca62598eb9016cd456c2d367f341a8010a067fc406e59e4a90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-7-beats-special-edition-hp-slat-96df3e/HP_Slate_7_Beats_Special_Edition_-_HP_Slate_7_Beats_Special_Edition_User_Guide.pdf",
+        "asset_id": 928857136
+      }
+    },
     {
       "id": "hp-slate-7-user-manual-download-089b17",
       "title": "HP Slate 7 - User Manual Download",
