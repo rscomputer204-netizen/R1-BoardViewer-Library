@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:53:21Z",
+  "updated": "2026-12-23T10:53:32Z",
   "models": [
+    {
+      "id": "dell-inspiron-1370-compal-la-5541p-rev-1-38c7f5",
+      "title": "Dell Inspiron 1370 Compal LA-5541P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:53:28Z",
+      "updated": "2026-12-23T10:53:28Z",
+      "release_id": 494430937,
+      "tag": "m-dell-inspiron-1370-compal-la-5541p-rev-1-38c7f5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1370_Compal_LA-5541P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 1370 Compal LA-5541P Rev 1.0 Schematics.pdf",
+        "size": 738496,
+        "sha256": "52f6738de03f8f53a607da8557c2eb820c9e3fa1d6b79dcd639843aba388c124",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1370-compal-la-5541p-rev-1-38c7f5/Dell_Inspiron_1370_Compal_LA-5541P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927455412
+      }
+    },
     {
       "id": "dell-inspiron-1318-xps-m1330-06253-sb-um-c23a7a",
       "title": "Dell Inspiron 1318 XPS M1330 06253-SB UMA Rev -1 Schematics",
