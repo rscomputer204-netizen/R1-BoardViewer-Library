@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:28:14Z",
+  "updated": "2026-12-23T18:28:28Z",
   "models": [
+    {
+      "id": "acer-aspire-e-14-k4000-55zj-a4was-la-c61-dbbd26",
+      "title": "Acer Aspire E 14 K4000-55ZJ A4WAS LA-C611P R1.0",
+      "description": "",
+      "added": "2026-12-23T18:28:23Z",
+      "updated": "2026-12-23T18:28:23Z",
+      "release_id": 495041822,
+      "tag": "m-acer-aspire-e-14-k4000-55zj-a4was-la-c61-dbbd26",
+      "board": {
+        "name": "Acer_Aspire_E_14_K4000-55ZJ_A4WAS_LA-C611P_R1.0.bdv",
+        "original_name": "Acer Aspire E 14 K4000-55ZJ A4WAS LA-C611P R1.0.bdv",
+        "size": 1053787,
+        "sha256": "a04bfe07f9af78686bfc671e8e45a87c82424dd45cd053a93d5b9b82988058d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e-14-k4000-55zj-a4was-la-c61-dbbd26/Acer_Aspire_E_14_K4000-55ZJ_A4WAS_LA-C611P_R1.0.bdv",
+        "asset_id": 929710858
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-a715-71-c5mmh-la-e911p-board-a84940",
       "title": "Acer Aspire A715-71 C5MMH LA-E911P Boardview",
