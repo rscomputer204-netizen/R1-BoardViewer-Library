@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:22:55Z",
+  "updated": "2026-12-23T14:23:10Z",
   "models": [
+    {
+      "id": "compal-qala1-la-7762a-r1-0-a00-dell-e653-c59283",
+      "title": "COMPAL QALA1 LA-7762A R1.0 A00 (DELL E6530)",
+      "description": "",
+      "added": "2026-12-23T14:23:04Z",
+      "updated": "2026-12-23T14:23:04Z",
+      "release_id": 494707334,
+      "tag": "m-compal-qala1-la-7762a-r1-0-a00-dell-e653-c59283",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_QALA1_LA-7762A_R1.0_A00_DELL_E6530.pdf",
+        "original_name": "COMPAL QALA1 LA-7762A R1.0 A00 (DELL E6530).pdf",
+        "size": 3259147,
+        "sha256": "b04dda9b9a4c56d3582c39015ca6ea697ae4ff1a5fe22df0480b4d92b34a7d80",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-qala1-la-7762a-r1-0-a00-dell-e653-c59283/COMPAL_QALA1_LA-7762A_R1.0_A00_DELL_E6530.pdf",
+        "asset_id": 928473219
+      }
+    },
     {
       "id": "compal-nm-b301-dg424-dg524-rev-1-0-lenov-bf4369",
       "title": "COMPAL NM-B301 DG424_DG524 REV 1.0 (LENOVO IDEAPAD 320-15IAP)",
