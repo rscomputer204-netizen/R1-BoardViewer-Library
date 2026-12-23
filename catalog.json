@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:09:52Z",
+  "updated": "2026-12-23T14:10:02Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z170x-soc-force-rev-1-0-pdf-697610",
+      "title": "GIGABYTE GA-Z170X-SOC FORCE REV. 1.0 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:09:59Z",
+      "updated": "2026-12-23T14:09:59Z",
+      "release_id": 494688909,
+      "tag": "m-gigabyte-ga-z170x-soc-force-rev-1-0-pdf-697610",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z170X-SOC_FORCE_REV._1.0_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z170X-SOC FORCE REV. 1.0 (PDF BOARDVIEW).pdf",
+        "size": 672242,
+        "sha256": "eb4ec5e4b4d3b7b38a223b6515264915a3f1ce24eb927494330549d202d8b84e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z170x-soc-force-rev-1-0-pdf-697610/GIGABYTE_GA-Z170X-SOC_FORCE_REV._1.0_PDF_BOARDVIEW.pdf",
+        "asset_id": 928409077
+      }
+    },
     {
       "id": "gigabyte-ga-z170x-ultra-gaming-rev-1-0-b-b1327b",
       "title": "GIGABYTE GA-Z170X ULTRA GAMING REV 1.0 (BOARDVIEW)",
