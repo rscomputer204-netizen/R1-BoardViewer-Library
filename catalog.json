@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:55Z",
+  "updated": "2026-12-23T07:28:02Z",
   "models": [
+    {
+      "id": "asus-gl553vd-rev-2-0-pdf-cf851b",
+      "title": "ASUS GL553VD (REV 2.0)-PDF",
+      "description": "",
+      "added": "2026-12-23T07:27:59Z",
+      "updated": "2026-12-23T07:27:59Z",
+      "release_id": 494182035,
+      "tag": "m-asus-gl553vd-rev-2-0-pdf-cf851b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GL553VD_REV_2.0_-PDF.pdf",
+        "original_name": "ASUS GL553VD (REV 2.0)-PDF .pdf",
+        "size": 4578635,
+        "sha256": "2916bcc3843fca79b42139062b5f55292683ecb3d8d2477ee0e897781d6fc00a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl553vd-rev-2-0-pdf-cf851b/ASUS_GL553VD_REV_2.0_-PDF.pdf",
+        "asset_id": 926500501
+      }
+    },
     {
       "id": "asus-gl503ge-rev1-0-5c87ce",
       "title": "Asus GL503GE REV1.0",
