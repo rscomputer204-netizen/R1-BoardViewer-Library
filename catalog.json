@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:03:10Z",
+  "updated": "2026-12-23T08:03:20Z",
   "models": [
+    {
+      "id": "asus-a6f-r1-1-schematics-f7c3a3",
+      "title": "asus_a6f_r1.1_schematics",
+      "description": "",
+      "added": "2026-12-23T08:03:15Z",
+      "updated": "2026-12-23T08:03:15Z",
+      "release_id": 494218298,
+      "tag": "m-asus-a6f-r1-1-schematics-f7c3a3",
+      "board": null,
+      "pdf": {
+        "name": "asus_a6f_r1.1_schematics.pdf",
+        "original_name": "asus_a6f_r1.1_schematics.pdf",
+        "size": 1218886,
+        "sha256": "5e73346d9d0e8096940d6aae367ac03ea37511f96d8c64f96f4f9b225020147a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6f-r1-1-schematics-f7c3a3/asus_a6f_r1.1_schematics.pdf",
+        "asset_id": 926652704
+      }
+    },
     {
       "id": "asus-a3n-a181a0",
       "title": "ASUS_A3N",
