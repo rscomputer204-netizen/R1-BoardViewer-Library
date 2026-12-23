@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:14:28Z",
+  "updated": "2026-12-23T16:14:42Z",
   "models": [
+    {
+      "id": "quanta-sp9-huron-river-rev-1a-hp-envy-17-4cf1cb",
+      "title": "QUANTA SP9 HURON RIVER REV 1A (HP ENVY 17)",
+      "description": "",
+      "added": "2026-12-23T16:14:36Z",
+      "updated": "2026-12-23T16:14:36Z",
+      "release_id": 494866513,
+      "tag": "m-quanta-sp9-huron-river-rev-1a-hp-envy-17-4cf1cb",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SP9_HURON_RIVER_REV_1A_HP_ENVY_17.pdf",
+        "original_name": "QUANTA SP9 HURON RIVER REV 1A (HP ENVY 17).pdf",
+        "size": 1735339,
+        "sha256": "11c932d3d177878a59a47a46e5b144f3774800527658f1bc75f7b761926c20b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sp9-huron-river-rev-1a-hp-envy-17-4cf1cb/QUANTA_SP9_HURON_RIVER_REV_1A_HP_ENVY_17.pdf",
+        "asset_id": 929041775
+      }
+    },
     {
       "id": "quanta-sp9-da0sp9mb8d0-9f3832",
       "title": "Quanta SP9 DA0SP9MB8D0",
