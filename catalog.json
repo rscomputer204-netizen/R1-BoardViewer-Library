@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:47:02Z",
+  "updated": "2026-12-23T15:47:14Z",
   "models": [
+    {
+      "id": "la-c482p-schematic-b4f55e",
+      "title": "LA-C482P Schematic",
+      "description": "",
+      "added": "2026-12-23T15:47:10Z",
+      "updated": "2026-12-23T15:47:10Z",
+      "release_id": 494828399,
+      "tag": "m-la-c482p-schematic-b4f55e",
+      "board": null,
+      "pdf": {
+        "name": "LA-C482P_Schematic.pdf",
+        "original_name": "LA-C482P Schematic.pdf",
+        "size": 2297272,
+        "sha256": "29e63a812bda9411a73b69e6e86fbaa3c4459a122c73fa9b92654258a8c7a7f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-c482p-schematic-b4f55e/LA-C482P_Schematic.pdf",
+        "asset_id": 928901130
+      }
+    },
     {
       "id": "lab551p-r10-f3f10a",
       "title": "LAB551P_R10",
