@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:27:28Z",
+  "updated": "2026-12-23T18:27:40Z",
   "models": [
+    {
+      "id": "acer-aspire-5740-5741-5742-compal-new70-c7b02e",
+      "title": "Acer Aspire 5740 5741 5742 (Compal NEW70 LA-5892P)",
+      "description": "",
+      "added": "2026-12-23T18:27:34Z",
+      "updated": "2026-12-23T18:27:34Z",
+      "release_id": 495040869,
+      "tag": "m-acer-aspire-5740-5741-5742-compal-new70-c7b02e",
+      "board": {
+        "name": "Acer_Aspire_5740_5741_5742_Compal_NEW70_LA-5892P.bdv",
+        "original_name": "Acer Aspire 5740 5741 5742 (Compal NEW70 LA-5892P).bdv",
+        "size": 672285,
+        "sha256": "ed0101543f86ebca1753ff55c877f4f50098dcb3c5df3fa4c55a5f2cb1ac3631",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-5740-5741-5742-compal-new70-c7b02e/Acer_Aspire_5740_5741_5742_Compal_NEW70_LA-5892P.bdv",
+        "asset_id": 929707079
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-5551g-5552g-la-5911p-boardvi-b044bf",
       "title": "Acer Aspire 5551G 5552G la-5911p boardview",
