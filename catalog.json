@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:49:12Z",
+  "updated": "2026-12-23T16:49:24Z",
   "models": [
+    {
+      "id": "05-troubleshooting-788019",
+      "title": "05_Troubleshooting",
+      "description": "",
+      "added": "2026-12-23T16:49:18Z",
+      "updated": "2026-12-23T16:49:18Z",
+      "release_id": 494913392,
+      "tag": "m-05-troubleshooting-788019",
+      "board": null,
+      "pdf": {
+        "name": "05_Troubleshooting.pdf",
+        "original_name": "05_Troubleshooting.pdf",
+        "size": 1900284,
+        "sha256": "48c371050f4f1086e3f19c563b05b1e7d3c36a39851760641d082dc0ba76aa2d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-05-troubleshooting-788019/05_Troubleshooting.pdf",
+        "asset_id": 929218508
+      }
+    },
     {
       "id": "05-exploded-view-part-list-45bfa2",
       "title": "05_Exploded View & Part List",
