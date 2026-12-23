@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:48:47Z",
+  "updated": "2026-12-23T11:48:59Z",
   "models": [
+    {
+      "id": "dell-xps-15-quanta-gm6c-rev-1a-schematic-55837e",
+      "title": "Dell XPS 15 Quanta GM6C Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:48:53Z",
+      "updated": "2026-12-23T11:48:53Z",
+      "release_id": 494499565,
+      "tag": "m-dell-xps-15-quanta-gm6c-rev-1a-schematic-55837e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_15_Quanta_GM6C_Rev_1A_Schematics.pdf",
+        "original_name": "Dell XPS 15 Quanta GM6C Rev 1A Schematics.pdf",
+        "size": 1336252,
+        "sha256": "ccf2a1c586e74cc6172f536d6302afe41ecce05257f0174a34f891046347877e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15-quanta-gm6c-rev-1a-schematic-55837e/Dell_XPS_15_Quanta_GM6C_Rev_1A_Schematics.pdf",
+        "asset_id": 927721059
+      }
+    },
     {
       "id": "dell-xps-15-qbl00-la-7851p-rev-0-1-x00-s-e7171f",
       "title": "Dell XPS 15 QBl00 LA-7851P Rev 0.1 (X00) Schematics",
