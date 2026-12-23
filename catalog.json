@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:33Z",
+  "updated": "2026-12-23T07:56:41Z",
   "models": [
+    {
+      "id": "asus-z84j-rev1-1-schematic-diagram-4c615e",
+      "title": "ASUS Z84J Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:56:37Z",
+      "updated": "2026-12-23T07:56:37Z",
+      "release_id": 494211178,
+      "tag": "m-asus-z84j-rev1-1-schematic-diagram-4c615e",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z84J_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS Z84J Rev1.1 Schematic Diagram.pdf",
+        "size": 913251,
+        "sha256": "361660aa30a12e9ee869241864beff45972dbfa5d5c136c2eb5b9df7b7e56578",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z84j-rev1-1-schematic-diagram-4c615e/ASUS_Z84J_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926625288
+      }
+    },
     {
       "id": "asus-z84fm-rev2-0-schematic-diagram-e878e2",
       "title": "ASUS Z84FM Rev2.0 Schematic Diagram",
