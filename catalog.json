@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:22:17Z",
+  "updated": "2026-12-23T07:22:24Z",
   "models": [
+    {
+      "id": "asus-f5r-rev1-1-schematic-9ea9e7",
+      "title": "ASUS F5R Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:22:21Z",
+      "updated": "2026-12-23T07:22:21Z",
+      "release_id": 494176323,
+      "tag": "m-asus-f5r-rev1-1-schematic-9ea9e7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F5R_Rev1.1_Schematic.pdf",
+        "original_name": "ASUS F5R Rev1.1 Schematic.pdf",
+        "size": 976318,
+        "sha256": "6cae9d5f20c569edd4df39bc0bc19b629934d0616bc3c5b94a50ce1903c77d6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f5r-rev1-1-schematic-9ea9e7/ASUS_F5R_Rev1.1_Schematic.pdf",
+        "asset_id": 926475514
+      }
+    },
     {
       "id": "asus-f5n-f5u-rev1-0-schematic-7a02e6",
       "title": "ASUS F5N F5U Rev1.0 Schematic",
