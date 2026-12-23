@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:43Z",
+  "updated": "2026-12-23T07:42:52Z",
   "models": [
+    {
+      "id": "asus-ptgd2-la-rev-1-03-4d9eed",
+      "title": "ASUS PTGD2-LA REV 1.03",
+      "description": "",
+      "added": "2026-12-23T07:42:48Z",
+      "updated": "2026-12-23T07:42:48Z",
+      "release_id": 494197326,
+      "tag": "m-asus-ptgd2-la-rev-1-03-4d9eed",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_PTGD2-LA_REV_1.03.pdf",
+        "original_name": "ASUS PTGD2-LA REV 1.03 .pdf",
+        "size": 619843,
+        "sha256": "bc4482adff1d55aa8c5027b5f84844d77c29062230a7da818fd6503f5c652de5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ptgd2-la-rev-1-03-4d9eed/ASUS_PTGD2-LA_REV_1.03.pdf",
+        "asset_id": 926567479
+      }
+    },
     {
       "id": "asus-prime-z390-a-rev1-02-60mb0yt0-mb0a0-c72fa9",
       "title": "ASUS Prime Z390-A Rev1.02 (60MB0YT0-MB0A01)",
