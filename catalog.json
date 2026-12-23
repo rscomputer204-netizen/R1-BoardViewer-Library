@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:46:39Z",
+  "updated": "2026-12-23T13:46:49Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b85-hd3-rev-1-1-fe19f0",
+      "title": "GIGABYTE GA-B85-HD3 REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:46:44Z",
+      "updated": "2026-12-23T13:46:44Z",
+      "release_id": 494656367,
+      "tag": "m-gigabyte-ga-b85-hd3-rev-1-1-fe19f0",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B85-HD3_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-B85-HD3 REV 1.1.pdf",
+        "size": 1698515,
+        "sha256": "995ec70379c4513586ba172969a1fc5563d58d10d116056da2c558da87792abc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b85-hd3-rev-1-1-fe19f0/GIGABYTE_GA-B85-HD3_REV_1.1.pdf",
+        "asset_id": 928288570
+      }
+    },
     {
       "id": "gigabyte-ga-b85-d3v-rev-1-1-pdf-boardvie-f61d98",
       "title": "GIGABYTE GA-B85-D3V REV 1.1 (PDF BOARDVIEW)",
