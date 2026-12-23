@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:41Z",
+  "updated": "2026-12-23T07:24:48Z",
   "models": [
+    {
+      "id": "asus-f9dc-rev-2-0-d054cd",
+      "title": "ASUS F9DC REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:24:45Z",
+      "updated": "2026-12-23T07:24:45Z",
+      "release_id": 494178769,
+      "tag": "m-asus-f9dc-rev-2-0-d054cd",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F9DC_REV_2.0.pdf",
+        "original_name": "ASUS F9DC REV 2.0.pdf",
+        "size": 454458,
+        "sha256": "19c0f8b36b6313abeb078498491bcdaf55f39ceb6535086a943fb9b3fd19ca70",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f9dc-rev-2-0-d054cd/ASUS_F9DC_REV_2.0.pdf",
+        "asset_id": 926486324
+      }
+    },
     {
       "id": "asus-f8v-l80v-n80v-n81-rev1-0-schematic-b0654f",
       "title": "ASUS F8V L80V N80V N81 Rev1.0 Schematic Diagram",
