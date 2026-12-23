@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:22:11Z",
+  "updated": "2026-12-23T17:22:28Z",
   "models": [
+    {
+      "id": "b7620-b7620u-service-manual-086df3",
+      "title": "B7620 B7620U Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:22:19Z",
+      "updated": "2026-12-23T17:22:19Z",
+      "release_id": 494956831,
+      "tag": "m-b7620-b7620u-service-manual-086df3",
+      "board": null,
+      "pdf": {
+        "name": "B7620_B7620U_Service_Manual.pdf",
+        "original_name": "B7620 B7620U Service Manual.PDF",
+        "size": 7228654,
+        "sha256": "1f2138e3d1ad8f226ceed8a432f8f6db65676e6a550fe081fdcd6a219c029a21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b7620-b7620u-service-manual-086df3/B7620_B7620U_Service_Manual.pdf",
+        "asset_id": 929390725
+      }
+    },
     {
       "id": "b7300c-service-manual-ccbf2c",
       "title": "B7300C_Service_Manual",
