@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:19:43Z",
+  "updated": "2026-12-23T17:19:54Z",
   "models": [
+    {
+      "id": "b242-explode-7b112e",
+      "title": "B242 explode",
+      "description": "",
+      "added": "2026-12-23T17:19:50Z",
+      "updated": "2026-12-23T17:19:50Z",
+      "release_id": 494953532,
+      "tag": "m-b242-explode-7b112e",
+      "board": null,
+      "pdf": {
+        "name": "B242_explode.pdf",
+        "original_name": "B242 explode.pdf",
+        "size": 169338,
+        "sha256": "6e3c6113867158be6557c454918b6aaa5e564ba82db3ef20ab32c49728e160b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b242-explode-7b112e/B242_explode.pdf",
+        "asset_id": 929377299
+      }
+    },
     {
       "id": "b100-sm-19912d",
       "title": "B100_sm",
