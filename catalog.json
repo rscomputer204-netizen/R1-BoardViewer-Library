@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:56:26Z",
+  "updated": "2026-12-23T14:56:39Z",
   "models": [
+    {
+      "id": "hp-dv6-dv7-quanta-lx6-7-liverpool-daolx6-a872d8",
+      "title": "HP DV6-DV7 Quanta LX6_7 (Liverpool) DAOLX6MB6F2 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:56:34Z",
+      "updated": "2026-12-23T14:56:34Z",
+      "release_id": 494755928,
+      "tag": "m-hp-dv6-dv7-quanta-lx6-7-liverpool-daolx6-a872d8",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6-DV7_Quanta_LX6_7_Liverpool_DAOLX6MB6F2_Rev_1A_Schematics.pdf",
+        "original_name": "HP DV6-DV7 Quanta LX6_7 (Liverpool) DAOLX6MB6F2 Rev 1A Schematics.pdf",
+        "size": 1248360,
+        "sha256": "e79bd65dfcbd5744586b3339983829686a2de00ccd9ec3cf39a3ce7517f9f5eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-dv7-quanta-lx6-7-liverpool-daolx6-a872d8/HP_DV6-DV7_Quanta_LX6_7_Liverpool_DAOLX6MB6F2_Rev_1A_Schematics.pdf",
+        "asset_id": 928640691
+      }
+    },
     {
       "id": "hp-dv6-7000-goya-balen-11254-3-d475de",
       "title": "HP DV6-7000 GOYA BALEN 11254-3",
