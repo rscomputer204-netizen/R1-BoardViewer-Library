@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:37:48Z",
+  "updated": "2026-12-23T10:38:04Z",
   "models": [
+    {
+      "id": "cyborg-n15-mb-tgl-new-pd-213109-1-rev-a0-c6f5fc",
+      "title": "CYBORG-N15 MB TGL NEW PD 213109-1 REV A00",
+      "description": "",
+      "added": "2026-12-23T10:37:54Z",
+      "updated": "2026-12-23T10:37:54Z",
+      "release_id": 494411557,
+      "tag": "m-cyborg-n15-mb-tgl-new-pd-213109-1-rev-a0-c6f5fc",
+      "board": null,
+      "pdf": {
+        "name": "CYBORG-N15_MB_TGL_NEW_PD_213109-1_REV_A00.pdf",
+        "original_name": "CYBORG-N15 MB TGL NEW PD 213109-1 REV A00.pdf",
+        "size": 8472277,
+        "sha256": "f332b55d8cf742b91d83204db2271ec3e834601221dba8b8be6aeacbb1818eb6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cyborg-n15-mb-tgl-new-pd-213109-1-rev-a0-c6f5fc/CYBORG-N15_MB_TGL_NEW_PD_213109-1_REV_A00.pdf",
+        "asset_id": 927378726
+      }
+    },
     {
       "id": "cyborg-l15-mb-tgl-new-pd-213047-1-4c52d-6e866e",
       "title": "CYBORG-L15 MB TGL NEW PD (213047-1 4C52D) PDF",
