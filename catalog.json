@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:06Z",
+  "updated": "2026-12-23T07:48:14Z",
   "models": [
+    {
+      "id": "asus-u5a-rev2-0-schematic-diagram-a47240",
+      "title": "ASUS U5A Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:48:11Z",
+      "updated": "2026-12-23T07:48:11Z",
+      "release_id": 494202859,
+      "tag": "m-asus-u5a-rev2-0-schematic-diagram-a47240",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_U5A_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS U5A Rev2.0 Schematic Diagram.pdf",
+        "size": 824872,
+        "sha256": "2a914762bb3d5959a0b6b1cb95e5a1dcbb2fb257b071730252b90a4c5caa6fb2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-u5a-rev2-0-schematic-diagram-a47240/ASUS_U5A_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926590728
+      }
+    },
     {
       "id": "asus-tm8-rev-h3c-6ecaab",
       "title": "ASUS TM8 REV H3C",
