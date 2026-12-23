@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:02:02Z",
+  "updated": "2026-12-23T17:02:21Z",
   "models": [
+    {
+      "id": "511163232-samsung-galaxy-a405f-schematic-a4a3dd",
+      "title": "511163232-Samsung-Galaxy-A405F-Schematic-Diagram",
+      "description": "",
+      "added": "2026-12-23T17:02:10Z",
+      "updated": "2026-12-23T17:02:10Z",
+      "release_id": 494930239,
+      "tag": "m-511163232-samsung-galaxy-a405f-schematic-a4a3dd",
+      "board": null,
+      "pdf": {
+        "name": "511163232-Samsung-Galaxy-A405F-Schematic-Diagram.pdf",
+        "original_name": "511163232-Samsung-Galaxy-A405F-Schematic-Diagram.pdf",
+        "size": 10775180,
+        "sha256": "4523c6021f70f7d5dd7e425b571b85980537a5743fbf09a888c155de722a9ad7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-511163232-samsung-galaxy-a405f-schematic-a4a3dd/511163232-Samsung-Galaxy-A405F-Schematic-Diagram.pdf",
+        "asset_id": 929286243
+      }
+    },
     {
       "id": "502784445-y9-2018-hl1flam-schematic-diag-bc25a9",
       "title": "502784445-Y9-2018-HL1FLAM-Schematic-Diagram",
