@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:33:26Z",
+  "updated": "2026-12-23T13:33:35Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ipe775-pro-rev-1-01-f3d544",
+      "title": "GIGABYTE GA-8IPE775 PRO - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:33:30Z",
+      "updated": "2026-12-23T13:33:30Z",
+      "release_id": 494637749,
+      "tag": "m-gigabyte-ga-8ipe775-pro-rev-1-01-f3d544",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IPE775_PRO_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8IPE775 PRO - REV 1.01.pdf",
+        "size": 1009079,
+        "sha256": "a85a32bb729c1278383c462226cc7f82c0cff5d39a52bf17840ae00a608102da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ipe775-pro-rev-1-01-f3d544/GIGABYTE_GA-8IPE775_PRO_-_REV_1.01.pdf",
+        "asset_id": 928221717
+      }
+    },
     {
       "id": "gigabyte-ga-8ip900-l-rev-1-01-f2ca74",
       "title": "GIGABYTE GA-8IP900-L - REV 1.01",
