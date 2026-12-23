@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:18:10Z",
+  "updated": "2026-12-23T17:18:27Z",
   "models": [
+    {
+      "id": "ax830-sm-l2-5c47dc",
+      "title": "AX830_SM_L2",
+      "description": "",
+      "added": "2026-12-23T17:18:17Z",
+      "updated": "2026-12-23T17:18:17Z",
+      "release_id": 494951409,
+      "tag": "m-ax830-sm-l2-5c47dc",
+      "board": null,
+      "pdf": {
+        "name": "AX830_SM_L2.pdf",
+        "original_name": "AX830_SM_L2.pdf",
+        "size": 15441258,
+        "sha256": "9898895746bfffedeebcd4d0356255e84b7a56d3cceb63b619dc88b4746e01c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ax830-sm-l2-5c47dc/AX830_SM_L2.pdf",
+        "asset_id": 929369200
+      }
+    },
     {
       "id": "aw849a-mb-sch-v2-0-131221-6b961e",
       "title": "AW849A_MB_SCH_V2.0_131221",
