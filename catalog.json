@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:40:40Z",
+  "updated": "2026-12-23T14:40:51Z",
   "models": [
+    {
+      "id": "hp-compaq-2210b-inventec-suzhou-1-0-rev-ddc495",
+      "title": "HP COMPAQ 2210B INVENTEC SUZHOU 1.0 Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:40:47Z",
+      "updated": "2026-12-23T14:40:47Z",
+      "release_id": 494733092,
+      "tag": "m-hp-compaq-2210b-inventec-suzhou-1-0-rev-ddc495",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_2210B_INVENTEC_SUZHOU_1.0_Rev_X01_Schematics.pdf",
+        "original_name": "HP COMPAQ 2210B INVENTEC SUZHOU 1.0 Rev X01 Schematics.pdf",
+        "size": 771145,
+        "sha256": "6913bc890860129559d0b31170ce009b06573e10f2ef85cea578f4374f29c19b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2210b-inventec-suzhou-1-0-rev-ddc495/HP_COMPAQ_2210B_INVENTEC_SUZHOU_1.0_Rev_X01_Schematics.pdf",
+        "asset_id": 928564253
+      }
+    },
     {
       "id": "hp-compaq-2133-inventec-galileo-mv-schem-3c8c92",
       "title": "HP COMPAQ 2133 INVENTEC Galileo MV Schematics",
