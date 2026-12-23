@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:35:03Z",
+  "updated": "2026-12-23T15:35:20Z",
   "models": [
+    {
+      "id": "hp-probook-4520s-quanta-gc9a-rev-1a-sche-e713ac",
+      "title": "HP Probook 4520s QUANTA GC9A Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:35:14Z",
+      "updated": "2026-12-23T15:35:14Z",
+      "release_id": 494811777,
+      "tag": "m-hp-probook-4520s-quanta-gc9a-rev-1a-sche-e713ac",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_4520s_QUANTA_GC9A_Rev_1A_Schematics.pdf",
+        "original_name": "HP Probook 4520s QUANTA GC9A Rev 1A Schematics.pdf",
+        "size": 1182824,
+        "sha256": "2178a588b94efe22d1c7769f1b04003bd47ef9a6babf166c0c4d52cb0d5fe924",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4520s-quanta-gc9a-rev-1a-sche-e713ac/HP_Probook_4520s_QUANTA_GC9A_Rev_1A_Schematics.pdf",
+        "asset_id": 928840918
+      }
+    },
     {
       "id": "hp-probook-4510s-inventec-6050a2297401-z-91d182",
       "title": "HP ProBook 4510s Inventec 6050A2297401 Zenith UMA DDR3 Schematics",
