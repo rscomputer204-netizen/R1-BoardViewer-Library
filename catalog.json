@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:00:20Z",
+  "updated": "2026-12-23T13:00:31Z",
   "models": [
+    {
+      "id": "quanta-ma6-r1a-20050916-schematics-e570f8",
+      "title": "quanta_ma6_r1a_20050916_schematics",
+      "description": "",
+      "added": "2026-12-23T13:00:27Z",
+      "updated": "2026-12-23T13:00:27Z",
+      "release_id": 494591741,
+      "tag": "m-quanta-ma6-r1a-20050916-schematics-e570f8",
+      "board": null,
+      "pdf": {
+        "name": "quanta_ma6_r1a_20050916_schematics.pdf",
+        "original_name": "quanta_ma6_r1a_20050916_schematics.pdf",
+        "size": 1336626,
+        "sha256": "d8e8f46257d1f93856811472e129e8ed54f73f1cca8098d6a8e679d273752c2a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ma6-r1a-20050916-schematics-e570f8/quanta_ma6_r1a_20050916_schematics.pdf",
+        "asset_id": 928062739
+      }
+    },
     {
       "id": "gateway-nv79-nv7915u-nv7928u-compal-la-5-a02d03",
       "title": "Gateway NV79 NV7915U NV7928U Compal LA-5881P Rev0.1 Schematic",
