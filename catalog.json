@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:00:03Z",
+  "updated": "2026-12-23T15:00:19Z",
   "models": [
+    {
+      "id": "hp-elitebook-6440b-6540b-compal-la-4891p-6ab7f8",
+      "title": "HP EliteBook 6440b 6540b COMPAL LA-4891P KELL00 DIOR Discrete REV 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:00:10Z",
+      "updated": "2026-12-23T15:00:10Z",
+      "release_id": 494761119,
+      "tag": "m-hp-elitebook-6440b-6540b-compal-la-4891p-6ab7f8",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_6440b_6540b_COMPAL_LA-4891P_KELL00_DIOR_Discrete_REV_0.1_Schematics.pdf",
+        "original_name": "HP EliteBook 6440b 6540b COMPAL LA-4891P KELL00 DIOR Discrete REV 0.1 Schematics.pdf",
+        "size": 1188826,
+        "sha256": "5ab7d4b178ea261e0e06506ba4658eebb22bdb2f581bab9cba169b634add08a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-6440b-6540b-compal-la-4891p-6ab7f8/HP_EliteBook_6440b_6540b_COMPAL_LA-4891P_KELL00_DIOR_Discrete_REV_0.1_Schematics.pdf",
+        "asset_id": 928658976
+      }
+    },
     {
       "id": "hp-elitebook-2740p-wistron-norn3-0-schem-6583df",
       "title": "HP EliteBook 2740P Wistron Norn3.0 Schematics",
