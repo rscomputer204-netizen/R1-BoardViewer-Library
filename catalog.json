@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:57:42Z",
+  "updated": "2026-12-23T10:57:52Z",
   "models": [
+    {
+      "id": "dell-inspiron-3135-quanta-zm5-da0zm5mb8d-3e1a25",
+      "title": "Dell Inspiron 3135 Quanta ZM5 da0zm5mb8d0 r3A",
+      "description": "",
+      "added": "2026-12-23T10:57:48Z",
+      "updated": "2026-12-23T10:57:48Z",
+      "release_id": 494436293,
+      "tag": "m-dell-inspiron-3135-quanta-zm5-da0zm5mb8d-3e1a25",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3135_Quanta_ZM5_da0zm5mb8d0_r3A.pdf",
+        "original_name": "Dell Inspiron 3135 Quanta ZM5 da0zm5mb8d0 r3A.pdf",
+        "size": 633497,
+        "sha256": "794b80cfed3ebea763cd0bf9393b0595c86b81499cd19353ce44462a9c314ba8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3135-quanta-zm5-da0zm5mb8d-3e1a25/Dell_Inspiron_3135_Quanta_ZM5_da0zm5mb8d0_r3A.pdf",
+        "asset_id": 927476411
+      }
+    },
     {
       "id": "dell-inspiron-2650-compal-la-1271-rev-0-c1781c",
       "title": "Dell Inspiron 2650 Compal LA-1271 Rev 0.1 Schematics",
