@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:16Z",
+  "updated": "2026-12-23T10:38:26Z",
   "models": [
+    {
+      "id": "dam00-dam01-la-f541p-r20-3ph-mb-20180328-59a291",
+      "title": "DAM00 DAM01 LA-F541P R20_3PH MB-20180328 Coffee Lake-H",
+      "description": "",
+      "added": "2026-12-23T10:38:22Z",
+      "updated": "2026-12-23T10:38:22Z",
+      "release_id": 494412175,
+      "tag": "m-dam00-dam01-la-f541p-r20-3ph-mb-20180328-59a291",
+      "board": null,
+      "pdf": {
+        "name": "DAM00_DAM01_LA-F541P_R20_3PH_MB-20180328_Coffee_Lake-H.pdf",
+        "original_name": "DAM00 DAM01 LA-F541P R20_3PH MB-20180328 Coffee Lake-H.pdf",
+        "size": 5856549,
+        "sha256": "85c4a3f7e4d8f796670e9e96f19df3be48bc45706f2f1726f97626dcb41e092c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dam00-dam01-la-f541p-r20-3ph-mb-20180328-59a291/DAM00_DAM01_LA-F541P_R20_3PH_MB-20180328_Coffee_Lake-H.pdf",
+        "asset_id": 927380745
+      }
+    },
     {
       "id": "dam00-dam01-la-f541p-rev-1-0-a00-bdv-83cd1d",
       "title": "DAM00 DAM01 LA-F541P (REV 1.0) (A00) (BDV)",
