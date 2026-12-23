@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:35:56Z",
+  "updated": "2026-12-23T10:36:09Z",
   "models": [
+    {
+      "id": "compal-la-j171p-boardview-bdv-cad-45c03f",
+      "title": "COMPAL LA-J171P BOARDVIEW (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T10:36:02Z",
+      "updated": "2026-12-23T10:36:02Z",
+      "release_id": 494409358,
+      "tag": "m-compal-la-j171p-boardview-bdv-cad-45c03f",
+      "board": {
+        "name": "COMPAL_LA-J171P_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "COMPAL LA-J171P BOARDVIEW (BDV)(.CAD) .cad",
+        "size": 3616897,
+        "sha256": "660c5ebb5a6cef86341ac59cb477ee5699b98bbcc48d172dac64b4d335b562b3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-j171p-boardview-bdv-cad-45c03f/COMPAL_LA-J171P_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 927369786
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-e921p-acer-g3-571-boardview-018671",
       "title": "COMPAL LA-E921P ACER G3-571 (BOARDVIEW)",
