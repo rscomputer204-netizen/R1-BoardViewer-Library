@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:54:03Z",
+  "updated": "2026-12-23T10:54:13Z",
   "models": [
+    {
+      "id": "dell-inspiron-1427-compal-la-4841p-rev-1-8c7984",
+      "title": "Dell Inspiron 1427 Compal LA-4841P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:54:09Z",
+      "updated": "2026-12-23T10:54:09Z",
+      "release_id": 494431792,
+      "tag": "m-dell-inspiron-1427-compal-la-4841p-rev-1-8c7984",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1427_Compal_LA-4841P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 1427 Compal LA-4841P Rev 1.0 Schematics.pdf",
+        "size": 703995,
+        "sha256": "429564c56f21270feb71a34c76832d4d9a96cfac7410bc624e736a48c59ce768",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1427-compal-la-4841p-rev-1-8c7984/Dell_Inspiron_1427_Compal_LA-4841P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927459143
+      }
+    },
     {
       "id": "dell-inspiron-1420-elsa-lanai-uma-schema-a52567",
       "title": "Dell Inspiron 1420 ELSA LANAI UMA Schematics",
