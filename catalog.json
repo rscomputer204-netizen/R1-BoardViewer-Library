@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:11:00Z",
+  "updated": "2026-12-23T07:11:08Z",
   "models": [
+    {
+      "id": "asus-a3e-r2-2-sc-793e8c",
+      "title": "ASUS A3E R2.2 - SC",
+      "description": "",
+      "added": "2026-12-23T07:11:04Z",
+      "updated": "2026-12-23T07:11:04Z",
+      "release_id": 494162181,
+      "tag": "m-asus-a3e-r2-2-sc-793e8c",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A3E_R2.2_-_SC.pdf",
+        "original_name": "ASUS A3E R2.2 - SC.pdf",
+        "size": 862740,
+        "sha256": "f3dd14800644603adb263b72acdccadcd44edab60988819537fe105426c6f580",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3e-r2-2-sc-793e8c/ASUS_A3E_R2.2_-_SC.pdf",
+        "asset_id": 926428041
+      }
+    },
     {
       "id": "asus-1215t-rev1-0-schematic-f88c7c",
       "title": "Asus 1215T Rev1.0 schematic",
