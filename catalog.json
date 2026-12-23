@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:33:23Z",
+  "updated": "2026-12-23T10:33:32Z",
   "models": [
+    {
+      "id": "compal-la-7984p-qiwg5-qiwg6-dis-rev-0-1-0a0891",
+      "title": "COMPAL LA-7984P (QIWG5. QIWG6 DIS) REV 0.1",
+      "description": "",
+      "added": "2026-12-23T10:33:28Z",
+      "updated": "2026-12-23T10:33:28Z",
+      "release_id": 494405431,
+      "tag": "m-compal-la-7984p-qiwg5-qiwg6-dis-rev-0-1-0a0891",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7984P_QIWG5._QIWG6_DIS_REV_0.1.pdf",
+        "original_name": "COMPAL LA-7984P (QIWG5. QIWG6 DIS) REV 0.1.pdf",
+        "size": 1012024,
+        "sha256": "8613f4605fcda36582fa3e34761d7b031f2c5fb1a8152885feb3b890e041fe37",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7984p-qiwg5-qiwg6-dis-rev-0-1-0a0891/COMPAL_LA-7984P_QIWG5._QIWG6_DIS_REV_0.1.pdf",
+        "asset_id": 927355729
+      }
+    },
     {
       "id": "compal-la-7981p-qiwg5-qiwg6-dis-rev-1-0-9e05bf",
       "title": "COMPAL LA-7981P QIWG5 QIWG6 DIS REV. 1.0 (LENOVO G480)",
