@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:07:01Z",
+  "updated": "2026-12-23T12:07:14Z",
   "models": [
+    {
+      "id": "wistron-riya-amd-discrete-rev-a00-dell-i-7533c1",
+      "title": "WISTRON RIYA AMD DISCRETE - REV A00 (DELL INSPIRON 1546)",
+      "description": "",
+      "added": "2026-12-23T12:07:09Z",
+      "updated": "2026-12-23T12:07:09Z",
+      "release_id": 494522331,
+      "tag": "m-wistron-riya-amd-discrete-rev-a00-dell-i-7533c1",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_RIYA_AMD_DISCRETE_-_REV_A00_DELL_INSPIRON_1546.pdf",
+        "original_name": "WISTRON RIYA AMD DISCRETE - REV A00 (DELL INSPIRON  1546).pdf",
+        "size": 1291591,
+        "sha256": "de132a3255d2c971a7a39e948de80d0c85db14cfa599346c106407dc81dbfe16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-riya-amd-discrete-rev-a00-dell-i-7533c1/WISTRON_RIYA_AMD_DISCRETE_-_REV_A00_DELL_INSPIRON_1546.pdf",
+        "asset_id": 927808649
+      }
+    },
     {
       "id": "wistron-pinehill-13-3-kbl-r-17910-17910-08f480",
       "title": "Wistron Pinehill 13.3 KBL-R 17910 17910-1 PDF",
