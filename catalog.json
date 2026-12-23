@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:13:39Z",
+  "updated": "2026-12-23T11:13:53Z",
   "models": [
+    {
+      "id": "dell-latitude-7280-compal-caz10-la-e121p-28a74e",
+      "title": "Dell Latitude 7280 Compal CAZ10 LA-E121P r0.1",
+      "description": "",
+      "added": "2026-12-23T11:13:46Z",
+      "updated": "2026-12-23T11:13:46Z",
+      "release_id": 494456532,
+      "tag": "m-dell-latitude-7280-compal-caz10-la-e121p-28a74e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_7280_Compal_CAZ10_LA-E121P_r0.1.pdf",
+        "original_name": "Dell Latitude 7280 Compal CAZ10 LA-E121P r0.1.pdf",
+        "size": 2580676,
+        "sha256": "d9a09f0371fd6dabd8c8e61f64dfe0006a166660a757b3bb81f42277663ce83d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-7280-compal-caz10-la-e121p-28a74e/Dell_Latitude_7280_Compal_CAZ10_LA-E121P_r0.1.pdf",
+        "asset_id": 927556373
+      }
+    },
     {
       "id": "dell-latitude-7280-la-e121p-bdv-cad-fbf978",
       "title": "Dell Latitude 7280 - LA-E121P (BDV) (.CAD)",
