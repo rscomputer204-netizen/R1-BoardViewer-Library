@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:35:08Z",
+  "updated": "2026-12-23T18:35:20Z",
   "models": [
+    {
+      "id": "aspire-6930-6930g-6930z-6930zg-b127e9",
+      "title": "Aspire 6930,6930G,6930Z,6930ZG",
+      "description": "",
+      "added": "2026-12-23T18:35:15Z",
+      "updated": "2026-12-23T18:35:15Z",
+      "release_id": 495050505,
+      "tag": "m-aspire-6930-6930g-6930z-6930zg-b127e9",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_6930_6930G_6930Z_6930ZG.pdf",
+        "original_name": "Aspire 6930,6930G,6930Z,6930ZG.pdf",
+        "size": 765934,
+        "sha256": "ef68cf155441a60d8ce91f18932a5b914b9846c58a9aebd62a68c567517a6dbf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-6930-6930g-6930z-6930zg-b127e9/Aspire_6930_6930G_6930Z_6930ZG.pdf",
+        "asset_id": 929744024
+      }
+    },
     {
       "id": "aspire-5930-5930g-a0c9e9",
       "title": "Aspire 5930-5930G",
