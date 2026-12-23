@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:28:29Z",
+  "updated": "2026-12-23T10:28:41Z",
   "models": [
+    {
+      "id": "19861-1-pdf-03b456",
+      "title": "19861-1 PDF",
+      "description": "",
+      "added": "2026-12-23T10:28:35Z",
+      "updated": "2026-12-23T10:28:35Z",
+      "release_id": 494398612,
+      "tag": "m-19861-1-pdf-03b456",
+      "board": null,
+      "pdf": {
+        "name": "19861-1_PDF.pdf",
+        "original_name": "19861-1 PDF.pdf",
+        "size": 3810376,
+        "sha256": "c8b09e01b7216afd798298ef1cdb4e67106b6dff25a35dafb65c69660d91e9cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-19861-1-pdf-03b456/19861-1_PDF.pdf",
+        "asset_id": 927331054
+      }
+    },
     {
       "id": "19844-sa-cyborg-n5-h-eiv-20201113-gtx-1-23444b",
       "title": "19844-SA CYBORG N5-H_EIV_20201113_GTX_1 PDF",
