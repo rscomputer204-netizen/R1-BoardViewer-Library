@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:59:21Z",
+  "updated": "2026-12-23T17:59:34Z",
   "models": [
+    {
+      "id": "gb-300-all-map-e628f6",
+      "title": "GB-300_All Map",
+      "description": "",
+      "added": "2026-12-23T17:59:30Z",
+      "updated": "2026-12-23T17:59:30Z",
+      "release_id": 495003957,
+      "tag": "m-gb-300-all-map-e628f6",
+      "board": null,
+      "pdf": {
+        "name": "GB-300_All_Map.pdf",
+        "original_name": "GB-300_All Map.pdf",
+        "size": 222560,
+        "sha256": "25028494bcadf35696db3a5d6a7d7f19bc1bef722293698327278d5559168c98",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gb-300-all-map-e628f6/GB-300_All_Map.pdf",
+        "asset_id": 929572542
+      }
+    },
     {
       "id": "g800-sm-ff6316",
       "title": "G800_sm",
