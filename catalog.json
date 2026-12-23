@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:58:28Z",
+  "updated": "2026-12-23T15:58:41Z",
   "models": [
+    {
+      "id": "quanta-cosica-gilligan-uma-1855b6",
+      "title": "QUANTA COSICA GILLIGAN UMA",
+      "description": "",
+      "added": "2026-12-23T15:58:35Z",
+      "updated": "2026-12-23T15:58:35Z",
+      "release_id": 494844596,
+      "tag": "m-quanta-cosica-gilligan-uma-1855b6",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_COSICA_GILLIGAN_UMA.pdf",
+        "original_name": "QUANTA COSICA GILLIGAN UMA.pdf",
+        "size": 1636936,
+        "sha256": "4a4b3020687aa96bca67316d103c7592f8487208431e51f75f0b405fd9644df4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-cosica-gilligan-uma-1855b6/QUANTA_COSICA_GILLIGAN_UMA.pdf",
+        "asset_id": 928959453
+      }
+    },
     {
       "id": "quanta-casper-nl8k-danl8kmbaf0-rev-f-0b5c37",
       "title": "QUANTA CASPER NL8K DANL8KMBAF0 REV F",
