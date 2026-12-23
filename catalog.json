@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:07:25Z",
+  "updated": "2026-12-23T07:08:37Z",
   "models": [
+    {
+      "id": "aod255-aod255e-aod260-aohappy-ddr3-7012bd",
+      "title": "AOD255-AOD255e-AOD260-AOHAPPY(DDR3)",
+      "description": "",
+      "added": "2026-12-23T07:08:33Z",
+      "updated": "2026-12-23T07:08:33Z",
+      "release_id": 494158335,
+      "tag": "m-aod255-aod255e-aod260-aohappy-ddr3-7012bd",
+      "board": null,
+      "pdf": {
+        "name": "AOD255-AOD255e-AOD260-AOHAPPY_DDR3.pdf",
+        "original_name": "AOD255-AOD255e-AOD260-AOHAPPY(DDR3).pdf",
+        "size": 639840,
+        "sha256": "ce738eb88332108207ace2cc890f4746fb197620e9fca93df055e11f09de3143",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aod255-aod255e-aod260-aohappy-ddr3-7012bd/AOD255-AOD255e-AOD260-AOHAPPY_DDR3.pdf",
+        "asset_id": 926417035
+      }
+    },
     {
       "id": "a8t-m-ebbbe3",
       "title": "A8T.M",
