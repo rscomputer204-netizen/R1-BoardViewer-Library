@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:11Z",
+  "updated": "2026-12-23T15:45:24Z",
   "models": [
+    {
+      "id": "hp-440-g4-x81-da0x81mb6e0-x8b-da0x8bmb6f-31b957",
+      "title": "HP_440_G4_X81_DA0X81MB6E0_X8B_DA0X8BMB6F0_DA0X8BMB6G0_X8C_DA0X8CMB6E0 BOARDVIEW(BDV)(.BRD)",
+      "description": "",
+      "added": "2026-12-23T15:45:17Z",
+      "updated": "2026-12-23T15:45:17Z",
+      "release_id": 494825906,
+      "tag": "m-hp-440-g4-x81-da0x81mb6e0-x8b-da0x8bmb6f-31b957",
+      "board": {
+        "name": "HP_440_G4_X81_DA0X81MB6E0_X8B_DA0X8BMB6F0_DA0X8BMB6G0_X8C_DA0X8CMB6E0_BOARDVIEW_BDV_.BRD.brd",
+        "original_name": "HP_440_G4_X81_DA0X81MB6E0_X8B_DA0X8BMB6F0_DA0X8BMB6G0_X8C_DA0X8CMB6E0 BOARDVIEW(BDV)(.BRD) .brd",
+        "size": 312746,
+        "sha256": "dc9f0ac3a2153b739119cad75d9ca746eeb243ebb83937289ab33d8a20c71999",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-440-g4-x81-da0x81mb6e0-x8b-da0x8bmb6f-31b957/HP_440_G4_X81_DA0X81MB6E0_X8B_DA0X8BMB6F0_DA0X8BMB6G0_X8C_DA0X8CMB6E0_BOARDVIEW_BDV_.BRD.brd",
+        "asset_id": 928890625
+      },
+      "pdf": null
+    },
     {
       "id": "hp-17-an100-quanta-g3be-dag3bembcd0-rev-2bc93f",
       "title": "HP_17-an100_Quanta_G3BE_DAG3BEMBCD0_Rev_1A PDF",
