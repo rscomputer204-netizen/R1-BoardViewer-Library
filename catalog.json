@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:13:40Z",
+  "updated": "2026-12-23T08:13:49Z",
   "models": [
+    {
+      "id": "f9j-5a8fcc",
+      "title": "F9J",
+      "description": "",
+      "added": "2026-12-23T08:13:44Z",
+      "updated": "2026-12-23T08:13:44Z",
+      "release_id": 494229515,
+      "tag": "m-f9j-5a8fcc",
+      "board": null,
+      "pdf": {
+        "name": "F9J.pdf",
+        "original_name": "F9J.pdf",
+        "size": 1900408,
+        "sha256": "bd2a96d019bf29b97b81986d8e3da623e782968ab486d165a7f944814e02aea9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f9j-5a8fcc/F9J.pdf",
+        "asset_id": 926698807
+      }
+    },
     {
       "id": "f9e-7a408e",
       "title": "F9E",
