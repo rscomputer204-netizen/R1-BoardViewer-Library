@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:48:36Z",
+  "updated": "2026-12-23T16:48:48Z",
   "models": [
+    {
+      "id": "04-gt-e3210-plist-4-1-0342bd",
+      "title": "04-GT-E3210-PLIST-4[1]",
+      "description": "",
+      "added": "2026-12-23T16:48:44Z",
+      "updated": "2026-12-23T16:48:44Z",
+      "release_id": 494912602,
+      "tag": "m-04-gt-e3210-plist-4-1-0342bd",
+      "board": null,
+      "pdf": {
+        "name": "04-GT-E3210-PLIST-4_1.pdf",
+        "original_name": "04-GT-E3210-PLIST-4[1].pdf",
+        "size": 49582,
+        "sha256": "2fb8a23aa0ac0cf412a3c6ee7c7f91eb3ee0bae6b720bbb25f8675838eeb893d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-04-gt-e3210-plist-4-1-0342bd/04-GT-E3210-PLIST-4_1.pdf",
+        "asset_id": 929215493
+      }
+    },
     {
       "id": "04-gt-e3210-evapl-3-1-f316d9",
       "title": "04-GT-E3210-EVAPL-3[1]",
