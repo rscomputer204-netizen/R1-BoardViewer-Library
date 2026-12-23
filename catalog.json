@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:49:24Z",
+  "updated": "2026-12-23T16:49:34Z",
   "models": [
+    {
+      "id": "05-gt-c3510l-evapl-3-be089e",
+      "title": "05-GT-C3510L-EVAPL-3",
+      "description": "",
+      "added": "2026-12-23T16:49:29Z",
+      "updated": "2026-12-23T16:49:29Z",
+      "release_id": 494913616,
+      "tag": "m-05-gt-c3510l-evapl-3-be089e",
+      "board": null,
+      "pdf": {
+        "name": "05-GT-C3510L-EVAPL-3.pdf",
+        "original_name": "05-GT-C3510L-EVAPL-3.pdf",
+        "size": 2769276,
+        "sha256": "e69c9b85d9f54eb096d55ebedd3108586eda0461c8fd3b47f9644dd2fd53c8ed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-05-gt-c3510l-evapl-3-be089e/05-GT-C3510L-EVAPL-3.pdf",
+        "asset_id": 929219403
+      }
+    },
     {
       "id": "05-troubleshooting-788019",
       "title": "05_Troubleshooting",
