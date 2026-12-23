@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:56:35Z",
+  "updated": "2026-12-23T16:56:47Z",
   "models": [
+    {
+      "id": "309-p3-6cb816",
+      "title": "309主板原理图（P3）",
+      "description": "",
+      "added": "2026-12-23T16:56:43Z",
+      "updated": "2026-12-23T16:56:43Z",
+      "release_id": 494922949,
+      "tag": "m-309-p3-6cb816",
+      "board": null,
+      "pdf": {
+        "name": "309_P3.pdf",
+        "original_name": "309主板原理图（P3）.pdf",
+        "size": 201452,
+        "sha256": "392a01516d18af2f85a7eabb9865f48510df47d325e2babd58f4f10436fe8215",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-p3-6cb816/309_P3.pdf",
+        "asset_id": 929257205
+      }
+    },
     {
       "id": "309-p3-dc4646",
       "title": "309主板元件位号图（P3）",
