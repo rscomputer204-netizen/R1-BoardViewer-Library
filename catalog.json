@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:33:03Z",
+  "updated": "2026-12-23T18:33:17Z",
   "models": [
+    {
+      "id": "acer-spin-5-sp515-51n-16932-buzz-dis-169-994283",
+      "title": "Acer Spin 5 SP515-51N 16932 Buzz DIS 16932-1",
+      "description": "",
+      "added": "2026-12-23T18:33:13Z",
+      "updated": "2026-12-23T18:33:13Z",
+      "release_id": 495048097,
+      "tag": "m-acer-spin-5-sp515-51n-16932-buzz-dis-169-994283",
+      "board": {
+        "name": "Acer_Spin_5_SP515-51N_16932_Buzz_DIS_16932-1.brd",
+        "original_name": "Acer Spin 5 SP515-51N 16932 Buzz DIS 16932-1.brd",
+        "size": 320472,
+        "sha256": "0265a6eeead292601e7d4d8c2686f67302a5db26afb80f66bd8b6777619ccd08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-spin-5-sp515-51n-16932-buzz-dis-169-994283/Acer_Spin_5_SP515-51N_16932_Buzz_DIS_16932-1.brd",
+        "asset_id": 929734727
+      },
+      "pdf": null
+    },
     {
       "id": "acer-predator-helios-neo-16-phn16-71-qua-070e67",
       "title": "ACER Predator_Helios_Neo_16_PHN16_71_Quanta_ZGRC_DAZGRMB2AC0 BOARDVIEW(BDV)(.CAD)",
