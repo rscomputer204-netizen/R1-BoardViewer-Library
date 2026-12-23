@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:34:46Z",
+  "updated": "2026-12-23T14:34:56Z",
   "models": [
+    {
+      "id": "hp-17-ab-dag37dmbad0-quanta-g37d-64d6b3",
+      "title": "HP 17-AB DAG37DMBAD0 Quanta G37D",
+      "description": "",
+      "added": "2026-12-23T14:34:52Z",
+      "updated": "2026-12-23T14:34:52Z",
+      "release_id": 494724273,
+      "tag": "m-hp-17-ab-dag37dmbad0-quanta-g37d-64d6b3",
+      "board": null,
+      "pdf": {
+        "name": "HP_17-AB_DAG37DMBAD0_Quanta_G37D.pdf",
+        "original_name": "HP 17-AB DAG37DMBAD0 Quanta G37D.pdf",
+        "size": 1399694,
+        "sha256": "1c3469eef04498100300ed2877c18ba83878a76535801a52576a60ffdd97dba3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-17-ab-dag37dmbad0-quanta-g37d-64d6b3/HP_17-AB_DAG37DMBAD0_Quanta_G37D.pdf",
+        "asset_id": 928534949
+      }
+    },
     {
       "id": "hp-15-u483cl-quanta-y62p-y63p-day62pmb8e-4881de",
       "title": "HP 15-U483CL Quanta Y62P_Y63P DAY62PMB8E0 SKL PV 0520B Schematics",
