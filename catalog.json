@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:21:00Z",
+  "updated": "2026-12-23T17:21:16Z",
   "models": [
+    {
+      "id": "b5210u-service-manual-85c384",
+      "title": "B5210U_Service_Manual",
+      "description": "",
+      "added": "2026-12-23T17:21:06Z",
+      "updated": "2026-12-23T17:21:06Z",
+      "release_id": 494955257,
+      "tag": "m-b5210u-service-manual-85c384",
+      "board": null,
+      "pdf": {
+        "name": "B5210U_Service_Manual.pdf",
+        "original_name": "B5210U_Service_Manual.PDF",
+        "size": 8568546,
+        "sha256": "e63d12c9f07f9b10c5fd639d971cee620af0cb78b8d90b023f1b72dad7238cb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b5210u-service-manual-85c384/B5210U_Service_Manual.pdf",
+        "asset_id": 929384799
+      }
+    },
     {
       "id": "b3410w-service-manual-8876d4",
       "title": "B3410W Service Manual",
