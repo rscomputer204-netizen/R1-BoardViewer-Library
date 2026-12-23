@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:38:33Z",
+  "updated": "2026-12-23T11:38:58Z",
   "models": [
+    {
+      "id": "dell-vostro-16-5630-213230-2-bv-cad-cac48e",
+      "title": "dELL Vostro 16 5630 213230 -2 BV CAD",
+      "description": "",
+      "added": "2026-12-23T11:38:42Z",
+      "updated": "2026-12-23T11:38:42Z",
+      "release_id": 494487114,
+      "tag": "m-dell-vostro-16-5630-213230-2-bv-cad-cac48e",
+      "board": {
+        "name": "dELL_Vostro_16_5630_213230_-2_BV_CAD.cad",
+        "original_name": "dELL Vostro 16 5630 213230 -2 BV CAD.cad",
+        "size": 5590403,
+        "sha256": "62ab8bd37efb9f8e828b830424e02b61228aeefac09565cf1cd1e6854c580f29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-16-5630-213230-2-bv-cad-cac48e/dELL_Vostro_16_5630_213230_-2_BV_CAD.cad",
+        "asset_id": 927671508
+      },
+      "pdf": null
+    },
     {
       "id": "dell-studio-xps-1644-quanta-rm5-rev-d3a-725c66",
       "title": "Dell Studio XPS 1644 Quanta RM5 Rev D3A Schematics",
