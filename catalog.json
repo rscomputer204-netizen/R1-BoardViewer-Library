@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:18:24Z",
+  "updated": "2026-12-23T15:18:35Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv5-quanta-qt6-uma-rev-2a-sc-731f5b",
+      "title": "HP Pavilion dv5 Quanta QT6 UMA Rev 2A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:18:31Z",
+      "updated": "2026-12-23T15:18:31Z",
+      "release_id": 494787972,
+      "tag": "m-hp-pavilion-dv5-quanta-qt6-uma-rev-2a-sc-731f5b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv5_Quanta_QT6_UMA_Rev_2A_Schematics.pdf",
+        "original_name": "HP Pavilion dv5 Quanta QT6 UMA Rev 2A Schematics.pdf",
+        "size": 894500,
+        "sha256": "c5ee89f5907b5caef8ffb82ee8158430f4bdf902d82f36cbc1a181b9498695d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv5-quanta-qt6-uma-rev-2a-sc-731f5b/HP_Pavilion_dv5_Quanta_QT6_UMA_Rev_2A_Schematics.pdf",
+        "asset_id": 928754726
+      }
+    },
     {
       "id": "hp-pavilion-dv5-quanta-qt6-discrete-rev-2e390f",
       "title": "HP Pavilion dv5 Quanta QT6 Discrete Rev 1A Schematics",
