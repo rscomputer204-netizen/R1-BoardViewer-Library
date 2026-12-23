@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:28:57Z",
+  "updated": "2026-12-23T19:37:46Z",
   "models": [
+    {
+      "id": "asus-fx63v-dabklmb28a0-59646e",
+      "title": "ASUS FX63V DABKLMB28A0",
+      "description": "",
+      "added": "2026-12-23T19:37:41Z",
+      "updated": "2026-12-23T19:37:41Z",
+      "release_id": 495129334,
+      "tag": "m-asus-fx63v-dabklmb28a0-59646e",
+      "board": {
+        "name": "ASUS_FX63V_DABKLMB28A0.fz",
+        "original_name": "ASUS FX63V DABKLMB28A0.fz",
+        "size": 136017,
+        "sha256": "08b2d7ab319d54d9a5ca447d9400fc2e7e0f7856d6c4bf4338c8d7941e8086ee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-fx63v-dabklmb28a0-59646e/ASUS_FX63V_DABKLMB28A0.fz",
+        "asset_id": 930043241
+      },
+      "pdf": null
+    },
     {
       "id": "z77-pro4-m-r1-05-80-mxgm30-a1a11-bdv-fz-0d2f64",
       "title": "Z77 PRO4-M_R1.05 (80-MXGM30-A1A11) (BDV)(.FZ)",
