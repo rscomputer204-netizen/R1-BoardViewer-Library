@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:49:12Z",
+  "updated": "2026-12-23T10:49:22Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-series-4-compal-la-d071-3e3aab",
+      "title": "Dell Inspiron 15 series 4 Compal LA-D071P r1.0",
+      "description": "",
+      "added": "2026-12-23T10:49:17Z",
+      "updated": "2026-12-23T10:49:17Z",
+      "release_id": 494425693,
+      "tag": "m-dell-inspiron-15-series-4-compal-la-d071-3e3aab",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_series_4_Compal_LA-D071P_r1.0.pdf",
+        "original_name": "Dell Inspiron 15 series 4 Compal LA-D071P r1.0.pdf",
+        "size": 2306192,
+        "sha256": "acd2e7c185d88a0ece5eda437685341c7116d3502fd3f8b60c36fa43c6700bb0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-series-4-compal-la-d071-3e3aab/Dell_Inspiron_15_series_4_Compal_LA-D071P_r1.0.pdf",
+        "asset_id": 927434457
+      }
+    },
     {
       "id": "dell-inspiron-15-gaming-7567-bbv00-bbv10-1381d4",
       "title": "Dell Inspiron 15 Gaming 7567 BBV00 BBV10 LA-D993P r1.0",
