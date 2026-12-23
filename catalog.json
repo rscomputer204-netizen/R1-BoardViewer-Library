@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:31:46Z",
+  "updated": "2026-12-23T12:31:59Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-a3110-vb313aa-falcon-re-a5793d",
+      "title": "Fujitsu LifeBook A3110 VB313AA Falcon RevF schematic",
+      "description": "",
+      "added": "2026-12-23T12:31:54Z",
+      "updated": "2026-12-23T12:31:54Z",
+      "release_id": 494554006,
+      "tag": "m-fujitsu-lifebook-a3110-vb313aa-falcon-re-a5793d",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_A3110_VB313AA_Falcon_RevF_schematic.pdf",
+        "original_name": "Fujitsu LifeBook A3110 VB313AA Falcon RevF schematic.pdf",
+        "size": 1295242,
+        "sha256": "e90ee3f3ed7cd1003057d9cfe45d3f36df29d26aa554ddadd63ef3d5f3c08993",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-a3110-vb313aa-falcon-re-a5793d/Fujitsu_LifeBook_A3110_VB313AA_Falcon_RevF_schematic.pdf",
+        "asset_id": 927924018
+      }
+    },
     {
       "id": "fujitsu-lifebook-a532-dafh6cmb6d0-hm70-q-ca101f",
       "title": "Fujitsu LifeBook A532 DAFH6CMB6D0 hm70 Quanta FH6C rB",
