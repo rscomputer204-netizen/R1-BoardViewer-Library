@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:54:13Z",
+  "updated": "2026-12-23T10:54:23Z",
   "models": [
+    {
+      "id": "dell-inspiron-1440-alba-discrete-ati-092-ff5bfb",
+      "title": "Dell Inspiron 1440 Alba Discrete ATI 09207 91.4BK01.001 Rev SA Schematics",
+      "description": "",
+      "added": "2026-12-23T10:54:19Z",
+      "updated": "2026-12-23T10:54:19Z",
+      "release_id": 494431989,
+      "tag": "m-dell-inspiron-1440-alba-discrete-ati-092-ff5bfb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1440_Alba_Discrete_ATI_09207_91.4BK01.001_Rev_SA_Schematics.pdf",
+        "original_name": "Dell Inspiron 1440 Alba Discrete ATI 09207 91.4BK01.001 Rev SA Schematics.pdf",
+        "size": 1418578,
+        "sha256": "8ae3dd9c9318efaefb6a5c05a7a753f2b359aeead8f0dd16eab54a4ea52e2d2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1440-alba-discrete-ati-092-ff5bfb/Dell_Inspiron_1440_Alba_Discrete_ATI_09207_91.4BK01.001_Rev_SA_Schematics.pdf",
+        "asset_id": 927459870
+      }
+    },
     {
       "id": "dell-inspiron-1427-compal-la-4841p-rev-1-8c7984",
       "title": "Dell Inspiron 1427 Compal LA-4841P Rev 1.0 Schematics",
