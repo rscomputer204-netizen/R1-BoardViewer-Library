@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:55:46Z",
+  "updated": "2026-12-23T14:56:00Z",
   "models": [
+    {
+      "id": "hp-dv6-dv7-colossus-15-17-discrete-11254-39eb20",
+      "title": "HP DV6 DV7 Colossus 15 17 Discrete 11254-1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:55:55Z",
+      "updated": "2026-12-23T14:55:55Z",
+      "release_id": 494754981,
+      "tag": "m-hp-dv6-dv7-colossus-15-17-discrete-11254-39eb20",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6_DV7_Colossus_15_17_Discrete_11254-1_Schematics.pdf",
+        "original_name": "HP DV6 DV7 Colossus 15 17 Discrete 11254-1 Schematics.pdf",
+        "size": 2102608,
+        "sha256": "54b433a34f282d07a22de58f526b58d7a662bba3f729d2863ddf11e2d05a80d1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-dv7-colossus-15-17-discrete-11254-39eb20/HP_DV6_DV7_Colossus_15_17_Discrete_11254-1_Schematics.pdf",
+        "asset_id": 928637641
+      }
+    },
     {
       "id": "hp-dv6-dv7-amd-quanta-lx89-rev-1a-schema-27018e",
       "title": "HP DV6 DV7 AMD Quanta LX89 Rev 1A Schematics",
