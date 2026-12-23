@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:55:35Z",
+  "updated": "2026-12-23T18:55:48Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-intel-quad-core-i7-375e08",
+      "title": "Apple MacBook Pro 15 Intel Quad Core i7 2.7GHz 820-2915 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:55:43Z",
+      "updated": "2026-12-23T18:55:43Z",
+      "release_id": 495077743,
+      "tag": "m-apple-macbook-pro-15-intel-quad-core-i7-375e08",
+      "board": {
+        "name": "Apple_MacBook_Pro_15_Intel_Quad_Core_i7_2.7GHz_820-2915_BoardView.brd",
+        "original_name": "Apple MacBook Pro 15 Intel Quad Core i7 2.7GHz 820-2915 BoardView.brd",
+        "size": 782528,
+        "sha256": "8a3b36e04376809be54719ddd3af642d5310333bfe08b03363cca1e0ba0e06db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-intel-quad-core-i7-375e08/Apple_MacBook_Pro_15_Intel_Quad_Core_i7_2.7GHz_820-2915_BoardView.brd",
+        "asset_id": 929839670
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-15-a1707-820-00281-a-b-ab9a9f",
       "title": "Apple MacBook Pro 15 A1707 820-00281-A BoardView",
