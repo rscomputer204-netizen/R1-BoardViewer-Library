@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:30:30Z",
+  "updated": "2026-12-23T14:30:39Z",
   "models": [
+    {
+      "id": "hp-15-n-series-quanta-u87-u88-da0u87mb6c-aab595",
+      "title": "HP 15 N series Quanta U87_U88 DA0U87MB6C2 UMA Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:30:36Z",
+      "updated": "2026-12-23T14:30:36Z",
+      "release_id": 494718008,
+      "tag": "m-hp-15-n-series-quanta-u87-u88-da0u87mb6c-aab595",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_N_series_Quanta_U87_U88_DA0U87MB6C2_UMA_Rev_1A_Schematics.pdf",
+        "original_name": "HP 15 N series Quanta U87_U88 DA0U87MB6C2 UMA Rev 1A Schematics.pdf",
+        "size": 1085563,
+        "sha256": "9c73516d7a3ac591897cf2262a142f271ec363ac68d02b75fc2d15b2afeff847",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-n-series-quanta-u87-u88-da0u87mb6c-aab595/HP_15_N_series_Quanta_U87_U88_DA0U87MB6C2_UMA_Rev_1A_Schematics.pdf",
+        "asset_id": 928512582
+      }
+    },
     {
       "id": "hp-15-dag74amb8d0-quanta-g74a-8b9b5d",
       "title": "HP 15 DAG74AMB8D0 Quanta G74A",
