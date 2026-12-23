@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:40:51Z",
+  "updated": "2026-12-23T10:41:01Z",
   "models": [
+    {
+      "id": "dell-alienware-m11x-r3-compal-la-6961p-r-9e389e",
+      "title": "Dell Alienware M11x R3 Compal LA-6961P Rev0.4 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:40:57Z",
+      "updated": "2026-12-23T10:40:57Z",
+      "release_id": 494415208,
+      "tag": "m-dell-alienware-m11x-r3-compal-la-6961p-r-9e389e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M11x_R3_Compal_LA-6961P_Rev0.4_Schematics.pdf",
+        "original_name": "Dell Alienware M11x R3 Compal LA-6961P Rev0.4 Schematics.pdf",
+        "size": 1212092,
+        "sha256": "299f670e0349fe53be35a780881fdf4f891c96dc93a0410c4c099e4d0310a0f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m11x-r3-compal-la-6961p-r-9e389e/Dell_Alienware_M11x_R3_Compal_LA-6961P_Rev0.4_Schematics.pdf",
+        "asset_id": 927393697
+      }
+    },
     {
       "id": "dell-alienware-m11x-r2-compal-la-5812p-r-121a65",
       "title": "Dell Alienware M11X R2 Compal LA-5812P Rev1.0 Schematics",
