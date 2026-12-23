@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:28:41Z",
+  "updated": "2026-12-23T18:28:53Z",
   "models": [
+    {
+      "id": "acer-aspire-e1-530-e1-570-la-9535p-board-a7ebf5",
+      "title": "Acer Aspire E1-530 E1-570 LA-9535P BoardView",
+      "description": "",
+      "added": "2026-12-23T18:28:49Z",
+      "updated": "2026-12-23T18:28:49Z",
+      "release_id": 495042462,
+      "tag": "m-acer-aspire-e1-530-e1-570-la-9535p-board-a7ebf5",
+      "board": {
+        "name": "Acer_Aspire_E1-530_E1-570_LA-9535P_BoardView.bdv",
+        "original_name": "Acer Aspire E1-530 E1-570 LA-9535P BoardView.bdv",
+        "size": 911115,
+        "sha256": "db2a6ae47b1cafc56d4262d93cb69b92f7d3b7d524f0ee54b738df9a25e0721b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e1-530-e1-570-la-9535p-board-a7ebf5/Acer_Aspire_E1-530_E1-570_LA-9535P_BoardView.bdv",
+        "asset_id": 929712955
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e1-510-la-a621p-boardview-09cbc9",
       "title": "ACER ASPIRE E1-510 LA-A621P BoardView",
