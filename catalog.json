@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:38:58Z",
+  "updated": "2026-12-23T14:39:09Z",
   "models": [
+    {
+      "id": "hp-compaq-510-511-610-inventec-vulcain-r-5da715",
+      "title": "HP Compaq 510 511 610 Inventec VULCAIN Rev AX1 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:39:05Z",
+      "updated": "2026-12-23T14:39:05Z",
+      "release_id": 494730570,
+      "tag": "m-hp-compaq-510-511-610-inventec-vulcain-r-5da715",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_510_511_610_Inventec_VULCAIN_Rev_AX1_Schematic.pdf",
+        "original_name": "HP Compaq 510 511 610 Inventec VULCAIN Rev AX1 Schematic.pdf",
+        "size": 856232,
+        "sha256": "c8ca273fb84593c292085c86432db340a5625e60f538b30143cdb117abcd7165",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-510-511-610-inventec-vulcain-r-5da715/HP_Compaq_510_511_610_Inventec_VULCAIN_Rev_AX1_Schematic.pdf",
+        "asset_id": 928556529
+      }
+    },
     {
       "id": "hp-compaq-326-inventec-valima-vv1-0-amd-f26653",
       "title": "HP Compaq 326 Inventec VALIMA VV1.0-AMD-DIS Cycle2 Schematic",
