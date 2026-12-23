@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:41:57Z",
+  "updated": "2026-12-23T10:42:07Z",
   "models": [
+    {
+      "id": "dell-alienware-m17x-dell-flex-quicksilve-d23641",
+      "title": "Dell Alienware M17x DELL FLEX Quicksilver Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:42:02Z",
+      "updated": "2026-12-23T10:42:02Z",
+      "release_id": 494416523,
+      "tag": "m-dell-alienware-m17x-dell-flex-quicksilve-d23641",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M17x_DELL_FLEX_Quicksilver_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Alienware M17x DELL FLEX Quicksilver Rev A00 Schematics.pdf",
+        "size": 1298932,
+        "sha256": "99862c80e542b0322a26ef40996187d03bfa11bd6f523bc305e005be30ea32d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m17x-dell-flex-quicksilve-d23641/Dell_Alienware_M17x_DELL_FLEX_Quicksilver_Rev_A00_Schematics.pdf",
+        "asset_id": 927399285
+      }
+    },
     {
       "id": "dell-alienware-m15x-quanta-mx3-maddog2-5-3b1889",
       "title": "Dell Alienware M15x Quanta MX3 Maddog2.5 Rev3A Schematics",
