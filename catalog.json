@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:00:50Z",
+  "updated": "2026-12-23T12:01:01Z",
   "models": [
+    {
+      "id": "la-l761p-rev-1-0-schematic-9cb7a1",
+      "title": "la-L761p rev 1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T12:00:56Z",
+      "updated": "2026-12-23T12:00:56Z",
+      "release_id": 494514625,
+      "tag": "m-la-l761p-rev-1-0-schematic-9cb7a1",
+      "board": null,
+      "pdf": {
+        "name": "la-L761p_rev_1.0_schematic.pdf",
+        "original_name": "la-L761p rev 1.0 schematic.PDF",
+        "size": 3998784,
+        "sha256": "83c0c876ca7d8df01ffcfedb74ba8726393486d7daa28748301ba054ee806795",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l761p-rev-1-0-schematic-9cb7a1/la-L761p_rev_1.0_schematic.pdf",
+        "asset_id": 927779492
+      }
+    },
     {
       "id": "la-l611p-5ae7b0",
       "title": "la-l611p",
