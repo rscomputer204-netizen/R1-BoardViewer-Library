@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:40Z",
+  "updated": "2026-12-23T07:40:48Z",
   "models": [
+    {
+      "id": "asus-p5gc-mx-rev-2-0-b648ec",
+      "title": "ASUS P5GC-MX - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:40:44Z",
+      "updated": "2026-12-23T07:40:44Z",
+      "release_id": 494195247,
+      "tag": "m-asus-p5gc-mx-rev-2-0-b648ec",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5GC-MX_-_REV_2.0.pdf",
+        "original_name": "ASUS P5GC-MX - REV 2.0.pdf",
+        "size": 1508887,
+        "sha256": "de73a8975cb9b184542998d86ba75a8bc6d538ee171fc5bb41c1bf979c797934",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5gc-mx-rev-2-0-b648ec/ASUS_P5GC-MX_-_REV_2.0.pdf",
+        "asset_id": 926558952
+      }
+    },
     {
       "id": "asus-p5e-vm-do-rev-1-00g-8f2305",
       "title": "ASUS P5E-VM DO REV 1.00G",
