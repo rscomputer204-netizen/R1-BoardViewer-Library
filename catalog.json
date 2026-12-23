@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:51Z",
+  "updated": "2026-12-23T07:39:00Z",
   "models": [
+    {
+      "id": "asus-n73sv-rev1-0-schematic-diagram-a811f3",
+      "title": "ASUS N73SV Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:38:56Z",
+      "updated": "2026-12-23T07:38:56Z",
+      "release_id": 494193404,
+      "tag": "m-asus-n73sv-rev1-0-schematic-diagram-a811f3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N73SV_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS N73SV Rev1.0 Schematic Diagram.pdf",
+        "size": 1460942,
+        "sha256": "04279b2da4b466cf6572645562c6f25eaae4868b38b0589f671402b5946036b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n73sv-rev1-0-schematic-diagram-a811f3/ASUS_N73SV_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926551764
+      }
+    },
     {
       "id": "asus-n61jv-rev-2-0-35209b",
       "title": "ASUS N61JV REV 2.0",
