@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:52:29Z",
+  "updated": "2026-12-23T11:52:40Z",
   "models": [
+    {
+      "id": "dell-latitude-3550-la-b072p-la-b071p-boa-3c0cc9",
+      "title": "Dell_Latitude_3550_LA_B072P_LA_B071P_Boardview_CAD_BDV",
+      "description": "",
+      "added": "2026-12-23T11:52:35Z",
+      "updated": "2026-12-23T11:52:35Z",
+      "release_id": 494504221,
+      "tag": "m-dell-latitude-3550-la-b072p-la-b071p-boa-3c0cc9",
+      "board": {
+        "name": "Dell_Latitude_3550_LA_B072P_LA_B071P_Boardview_CAD_BDV.cad",
+        "original_name": "Dell_Latitude_3550_LA_B072P_LA_B071P_Boardview_CAD_BDV.cad",
+        "size": 1923234,
+        "sha256": "bfe60d849b57192ec68e11990a172bfb7fdd51605351ff99381f39d0ccc808e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3550-la-b072p-la-b071p-boa-3c0cc9/Dell_Latitude_3550_LA_B072P_LA_B071P_Boardview_CAD_BDV.cad",
+        "asset_id": 927740431
+      },
+      "pdf": null
+    },
     {
       "id": "dell-inspiron-3048-tigris-aio-mb-13048-1-d7ba09",
       "title": "Dell_Inspiron_3048_Tigris_AIO_MB_13048_1_Schematic_Dell_Inspiron",
