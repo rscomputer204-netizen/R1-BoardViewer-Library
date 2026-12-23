@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:31Z",
+  "updated": "2026-12-23T12:37:43Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-ah530-quanta-fh-6bf0ad",
+      "title": "Fujitsu Siemens LifeBook AH530 Quanta FH2 Intel UMA Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:37:39Z",
+      "updated": "2026-12-23T12:37:39Z",
+      "release_id": 494561453,
+      "tag": "m-fujitsu-siemens-lifebook-ah530-quanta-fh-6bf0ad",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_LifeBook_AH530_Quanta_FH2_Intel_UMA_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu Siemens LifeBook AH530 Quanta FH2 Intel UMA Rev1A Schematic.pdf",
+        "size": 821596,
+        "sha256": "96a53b5e4909ae95af3ba37f15a1f9295730f5a8c11754a73f7643ed3c3a837e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-ah530-quanta-fh-6bf0ad/Fujitsu_Siemens_LifeBook_AH530_Quanta_FH2_Intel_UMA_Rev1A_Schematic.pdf",
+        "asset_id": 927953349
+      }
+    },
     {
       "id": "fujitsu-siemens-li1818-1820-uniwill-l70i-3cce17",
       "title": "Fujitsu Siemens Li1818_1820 Uniwill L70II0 RevC schematic",
