@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:00Z",
+  "updated": "2026-12-23T07:09:10Z",
   "models": [
+    {
+      "id": "aspire-4750-4750g-eadf8c",
+      "title": "ASPIRE 4750, 4750G",
+      "description": "",
+      "added": "2026-12-23T07:09:05Z",
+      "updated": "2026-12-23T07:09:05Z",
+      "release_id": 494158848,
+      "tag": "m-aspire-4750-4750g-eadf8c",
+      "board": null,
+      "pdf": {
+        "name": "ASPIRE_4750_4750G.pdf",
+        "original_name": "ASPIRE 4750, 4750G.pdf",
+        "size": 1298567,
+        "sha256": "e1fdcf3498ba2a0a8bc8775329c1bc784adae396f05ec08c6390b1384b358624",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-4750-4750g-eadf8c/ASPIRE_4750_4750G.pdf",
+        "asset_id": 926419112
+      }
+    },
     {
       "id": "aspire-1700-b75a10",
       "title": "Aspire 1700",
