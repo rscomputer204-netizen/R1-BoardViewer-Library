@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:38Z",
+  "updated": "2026-12-23T14:42:48Z",
   "models": [
+    {
+      "id": "hp-compaq-6535b-inventec-tt2-0-rev-ax4-s-a28c19",
+      "title": "HP Compaq 6535b INVENTEC TT2.0 Rev AX4 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:42:43Z",
+      "updated": "2026-12-23T14:42:43Z",
+      "release_id": 494736035,
+      "tag": "m-hp-compaq-6535b-inventec-tt2-0-rev-ax4-s-a28c19",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6535b_INVENTEC_TT2.0_Rev_AX4_Schematic.pdf",
+        "original_name": "HP Compaq 6535b INVENTEC TT2.0 Rev AX4 Schematic.pdf",
+        "size": 894340,
+        "sha256": "4275b0580017907885b6e48552a31421b1623ac6f22f12040c93e8ffe1d8974c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6535b-inventec-tt2-0-rev-ax4-s-a28c19/HP_Compaq_6535b_INVENTEC_TT2.0_Rev_AX4_Schematic.pdf",
+        "asset_id": 928574397
+      }
+    },
     {
       "id": "hp-compaq-6531s-6820s-6830s-inventec-s-s-5606e5",
       "title": "HP Compaq 6531s 6820s 6830s Inventec S-series Zygo(D)&Zodiac(D)&Jkon PV Rev A01 Shematic",
