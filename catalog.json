@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:58:54Z",
+  "updated": "2026-12-23T15:59:08Z",
   "models": [
+    {
+      "id": "quanta-d13-dell-xps-13-l321x-da0d13mbcd1-bdd5f6",
+      "title": "QUANTA D13 (DELL XPS 13 L321X DA0D13MBCD1)",
+      "description": "",
+      "added": "2026-12-23T15:59:03Z",
+      "updated": "2026-12-23T15:59:03Z",
+      "release_id": 494845258,
+      "tag": "m-quanta-d13-dell-xps-13-l321x-da0d13mbcd1-bdd5f6",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_D13_DELL_XPS_13_L321X_DA0D13MBCD1.pdf",
+        "original_name": "QUANTA D13 (DELL XPS 13 L321X DA0D13MBCD1).pdf",
+        "size": 1126970,
+        "sha256": "d09a0f7edef7a9fb530b2236610ac770ded7a861cf2b555010e7eb5c03853ce2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-d13-dell-xps-13-l321x-da0d13mbcd1-bdd5f6/QUANTA_D13_DELL_XPS_13_L321X_DA0D13MBCD1.pdf",
+        "asset_id": 928961787
+      }
+    },
     {
       "id": "quanta-ct6-76a2fd",
       "title": "QUANTA CT6",
