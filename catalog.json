@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:35:29Z",
+  "updated": "2026-12-23T14:35:41Z",
   "models": [
+    {
+      "id": "hp-430-431-435-630-cq43-foxconn-chicago-2cbbaa",
+      "title": "HP 430 - 431 - 435 - 630 CQ43 FOXCONN CHICAGO MONTEVINA UMA TPN-F101TPN-F102 Rev 0.1 Schem",
+      "description": "",
+      "added": "2026-12-23T14:35:37Z",
+      "updated": "2026-12-23T14:35:37Z",
+      "release_id": 494725404,
+      "tag": "m-hp-430-431-435-630-cq43-foxconn-chicago-2cbbaa",
+      "board": null,
+      "pdf": {
+        "name": "HP_430_-_431_-_435_-_630_CQ43_FOXCONN_CHICAGO_MONTEVINA_UMA_TPN-F101TPN-F102_Rev_0.1_Schem.pdf",
+        "original_name": "HP 430 - 431 - 435 - 630 CQ43 FOXCONN CHICAGO MONTEVINA UMA TPN-F101TPN-F102 Rev 0.1 Schem.pdf",
+        "size": 1038878,
+        "sha256": "b9d8929d6ed726a0e28dac9257d31aca3f8bb3bb896cb5c7f2d1034c518595c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-430-431-435-630-cq43-foxconn-chicago-2cbbaa/HP_430_-_431_-_435_-_630_CQ43_FOXCONN_CHICAGO_MONTEVINA_UMA_TPN-F101TPN-F102_Rev_0.1_Schem.pdf",
+        "asset_id": 928538975
+      }
+    },
     {
       "id": "hp-250-g3-la-a994p-la-a993p-zso50-rev-1-8e22f4",
       "title": "HP 250 G3 LA-A994p LA-A993p ZSO50 REV 1.0-1",
