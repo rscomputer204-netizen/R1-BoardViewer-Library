@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:48Z",
+  "updated": "2026-12-23T12:01:59Z",
   "models": [
+    {
+      "id": "la-m551p-rev-1-0-pdf-a000bd",
+      "title": "LA-M551P REV 1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T12:01:54Z",
+      "updated": "2026-12-23T12:01:54Z",
+      "release_id": 494515840,
+      "tag": "m-la-m551p-rev-1-0-pdf-a000bd",
+      "board": null,
+      "pdf": {
+        "name": "LA-M551P_REV_1.0_PDF.pdf",
+        "original_name": "LA-M551P REV 1.0 PDF.pdf",
+        "size": 3642708,
+        "sha256": "c2b7604ae888cea89b24b0d60b06deb3d4e8681d01574ddf4d41e5638be4ad46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-m551p-rev-1-0-pdf-a000bd/LA-M551P_REV_1.0_PDF.pdf",
+        "asset_id": 927783852
+      }
+    },
     {
       "id": "la-m551p-rev-1-0-bv-71a069",
       "title": "LA-M551P REV 1.0 BV",
