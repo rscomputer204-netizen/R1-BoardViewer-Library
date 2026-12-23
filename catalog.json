@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:52:51Z",
+  "updated": "2026-12-23T07:52:59Z",
   "models": [
+    {
+      "id": "asus-x456uqk-repair-guide-91add6",
+      "title": "ASUS X456UQK Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:52:55Z",
+      "updated": "2026-12-23T07:52:55Z",
+      "release_id": 494207558,
+      "tag": "m-asus-x456uqk-repair-guide-91add6",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X456UQK_Repair_Guide.pdf",
+        "original_name": "ASUS X456UQK Repair Guide.pdf",
+        "size": 870754,
+        "sha256": "eb0ca6ebbf4920c9c0a962fe7b35f73af94a6b67744a7f984f1aea430f02a688",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x456uqk-repair-guide-91add6/ASUS_X456UQK_Repair_Guide.pdf",
+        "asset_id": 926610606
+      }
+    },
     {
       "id": "asus-x455ld-repair-guide-e96149",
       "title": "ASUS X455LD Repair Guide",
