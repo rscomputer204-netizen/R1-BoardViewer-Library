@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:53:50Z",
+  "updated": "2026-12-23T11:54:00Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-ab108ax-da0x22mb6d0-quant-4df885",
+      "title": "HP Pavilion 15-ab108AX DA0X22MB6D0 Quanta X22 Chocolate AMD Beema DIS UMA",
+      "description": "",
+      "added": "2026-12-23T11:53:56Z",
+      "updated": "2026-12-23T11:53:56Z",
+      "release_id": 494505863,
+      "tag": "m-hp-pavilion-15-ab108ax-da0x22mb6d0-quant-4df885",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15-ab108AX_DA0X22MB6D0_Quanta_X22_Chocolate_AMD_Beema_DIS_UMA.pdf",
+        "original_name": "HP Pavilion 15-ab108AX DA0X22MB6D0 Quanta X22 Chocolate AMD Beema DIS UMA.pdf",
+        "size": 826926,
+        "sha256": "e0df91f82c53fe2a2abd04309a9602e1f1817415d6ed6e9d3387c5bd1180c99c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-ab108ax-da0x22mb6d0-quant-4df885/HP_Pavilion_15-ab108AX_DA0X22MB6D0_Quanta_X22_Chocolate_AMD_Beema_DIS_UMA.pdf",
+        "asset_id": 927747002
+      }
+    },
     {
       "id": "hdl5a-la-l946p-rev-1-0-pdf-c84a45",
       "title": "HDL5A LA-L946P Rev 1.0С PDF",
