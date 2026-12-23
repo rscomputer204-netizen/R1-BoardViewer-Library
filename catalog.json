@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:25:28Z",
+  "updated": "2026-12-23T15:25:39Z",
   "models": [
+    {
+      "id": "hp-pavilion-g6-iinventec-rocky-amd-15-re-23d98b",
+      "title": "HP Pavilion G6 Iinventec Rocky AMD 15 Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:25:36Z",
+      "updated": "2026-12-23T15:25:36Z",
+      "release_id": 494798333,
+      "tag": "m-hp-pavilion-g6-iinventec-rocky-amd-15-re-23d98b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_G6_Iinventec_Rocky_AMD_15_Rev_X01_Schematics.pdf",
+        "original_name": "HP Pavilion G6 Iinventec Rocky AMD 15 Rev X01 Schematics.pdf",
+        "size": 628887,
+        "sha256": "3e3f1202b28eade10ab92b51a193c810c7351d47d876057dc828f6ac9ee8baab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g6-iinventec-rocky-amd-15-re-23d98b/HP_Pavilion_G6_Iinventec_Rocky_AMD_15_Rev_X01_Schematics.pdf",
+        "asset_id": 928790105
+      }
+    },
     {
       "id": "hp-pavilion-g6-1000-2000-series-6050a241-af5495",
       "title": "HP Pavilion G6 1000_2000 series 6050A2412701 Schematics",
