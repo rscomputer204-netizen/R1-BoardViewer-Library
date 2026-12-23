@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:16:51Z",
+  "updated": "2026-12-23T15:17:03Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-compaq-cq40-compal-la-41-a07a71",
+      "title": "HP Pavilion DV4 Compaq CQ40 Compal LA-4112P AMD Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T15:16:59Z",
+      "updated": "2026-12-23T15:16:59Z",
+      "release_id": 494785790,
+      "tag": "m-hp-pavilion-dv4-compaq-cq40-compal-la-41-a07a71",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV4_Compaq_CQ40_Compal_LA-4112P_AMD_Discrete_Schematics.pdf",
+        "original_name": "HP Pavilion DV4 Compaq CQ40 Compal LA-4112P AMD Discrete Schematics.pdf",
+        "size": 803306,
+        "sha256": "071c6ae6357b29db7d4bd412ebadb401f8f5c364c7d0117749d0da0c737edea7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-compaq-cq40-compal-la-41-a07a71/HP_Pavilion_DV4_Compaq_CQ40_Compal_LA-4112P_AMD_Discrete_Schematics.pdf",
+        "asset_id": 928747136
+      }
+    },
     {
       "id": "hp-pavilion-dv4-4000-inventec-6050a24245-69a890",
       "title": "HP Pavilion dv4 - 4000 inventec 6050A2424501-A01 UMA Schematics",
