@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:18:31Z",
+  "updated": "2026-12-23T16:18:44Z",
   "models": [
+    {
+      "id": "quanta-y0m-iris-hyn4g-nonvpro-skylake-bbb59d",
+      "title": "QUANTA Y0M IRIS HYN4G NONVPRO SKYLAKE",
+      "description": "",
+      "added": "2026-12-23T16:18:39Z",
+      "updated": "2026-12-23T16:18:39Z",
+      "release_id": 494872055,
+      "tag": "m-quanta-y0m-iris-hyn4g-nonvpro-skylake-bbb59d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y0M_IRIS_HYN4G_NONVPRO_SKYLAKE.pdf",
+        "original_name": "QUANTA Y0M IRIS HYN4G NONVPRO SKYLAKE.pdf",
+        "size": 1554235,
+        "sha256": "2373b08d29f2bf580da74b46f1ae372020fac3269a1da70c6eee84dfab5e32cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y0m-iris-hyn4g-nonvpro-skylake-bbb59d/QUANTA_Y0M_IRIS_HYN4G_NONVPRO_SKYLAKE.pdf",
+        "asset_id": 929063806
+      }
+    },
     {
       "id": "quanta-xw2-da0xw2mbag0-xw2-vortex-i-n-tl-e493c6",
       "title": "QUANTA XW2 DA0XW2MBAG0 XW2 Vortex_I+N_TLD2_0413_Final BOARDVIEW(BDV)(.CAD)",
