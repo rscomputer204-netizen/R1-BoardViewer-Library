@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:50:50Z",
+  "updated": "2026-12-23T14:51:01Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-2100-amd-quanta-kt3i-4f86f3",
+      "title": "HP Compaq Presario 2100(AMD) Quanta KT3I T2.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:50:57Z",
+      "updated": "2026-12-23T14:50:57Z",
+      "release_id": 494747908,
+      "tag": "m-hp-compaq-presario-2100-amd-quanta-kt3i-4f86f3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_2100_AMD_Quanta_KT3I_T2.2_Schematics.pdf",
+        "original_name": "HP Compaq Presario 2100(AMD) Quanta KT3I T2.2 Schematics.pdf",
+        "size": 736019,
+        "sha256": "4c17ff47c0dd21f91fdcd01daaabd4b2898fc694e4d8caa307585956f3e9eb5c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-2100-amd-quanta-kt3i-4f86f3/HP_Compaq_Presario_2100_AMD_Quanta_KT3I_T2.2_Schematics.pdf",
+        "asset_id": 928612822
+      }
+    },
     {
       "id": "hp-compaq-nx9420-nw9440-compal-eal80-ang-b5dc3b",
       "title": "HP Compaq nx9420-nw9440 Compal EAL80 AngleFire3.0 LA-2821P Schematics",
