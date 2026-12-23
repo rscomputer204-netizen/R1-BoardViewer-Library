@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:57:38Z",
+  "updated": "2026-12-23T17:57:52Z",
   "models": [
+    {
+      "id": "foxconn-v030-mb-mbx-273-f5208b",
+      "title": "Foxconn V030 MB MBX-273",
+      "description": "",
+      "added": "2026-12-23T17:57:46Z",
+      "updated": "2026-12-23T17:57:46Z",
+      "release_id": 495001729,
+      "tag": "m-foxconn-v030-mb-mbx-273-f5208b",
+      "board": null,
+      "pdf": {
+        "name": "Foxconn_V030_MB_MBX-273.pdf",
+        "original_name": "Foxconn V030 MB MBX-273.pdf",
+        "size": 2815222,
+        "sha256": "3c7ecd826915a2f30c389881e1f2c9a80d9197aaeea5eebb6e0d2a6d73d5eb47",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-v030-mb-mbx-273-f5208b/Foxconn_V030_MB_MBX-273.pdf",
+        "asset_id": 929563553
+      }
+    },
     {
       "id": "fit-pdf-user-manual-cb2ff7",
       "title": "FIT PDF User Manual",
