@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:12:27Z",
+  "updated": "2026-12-23T08:12:35Z",
   "models": [
+    {
+      "id": "f5r-a4f191",
+      "title": "F5R",
+      "description": "",
+      "added": "2026-12-23T08:12:31Z",
+      "updated": "2026-12-23T08:12:31Z",
+      "release_id": 494228225,
+      "tag": "m-f5r-a4f191",
+      "board": null,
+      "pdf": {
+        "name": "F5R.pdf",
+        "original_name": "F5R.pdf",
+        "size": 2936518,
+        "sha256": "79b7ec9cfb59901e42b5cd39cf0460b32959d17c8dfa79ec4184ebdc11b63485",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f5r-a4f191/F5R.pdf",
+        "asset_id": 926693695
+      }
+    },
     {
       "id": "emachines-d725-d95416",
       "title": "Emachines D725",
