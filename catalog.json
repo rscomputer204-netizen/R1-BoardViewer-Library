@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:41:40Z",
+  "updated": "2026-12-23T15:41:53Z",
   "models": [
+    {
+      "id": "hp-stream-8-5901-tablet-hp-stream-8-tabl-da6961",
+      "title": "HP Stream 8 5901 Tablet - HP Stream 8 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:41:48Z",
+      "updated": "2026-12-23T15:41:48Z",
+      "release_id": 494821199,
+      "tag": "m-hp-stream-8-5901-tablet-hp-stream-8-tabl-da6961",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_8_5901_Tablet_-_HP_Stream_8_Tablet_User_Guide.pdf",
+        "original_name": "HP Stream 8 5901 Tablet - HP Stream 8 Tablet User Guide.pdf",
+        "size": 178884,
+        "sha256": "e83a27e10cdcb05d1e3603bb8ccef59f6a34fc1db4a972ed02ca14762df79564",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-8-5901-tablet-hp-stream-8-tabl-da6961/HP_Stream_8_5901_Tablet_-_HP_Stream_8_Tablet_User_Guide.pdf",
+        "asset_id": 928874332
+      }
+    },
     {
       "id": "hp-stream-7-5701-tablet-hp-stream-7-tabl-e65816",
       "title": "HP Stream 7 5701 Tablet - HP Stream 7 Tablet User Guide",
