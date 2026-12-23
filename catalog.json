@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:21:31Z",
+  "updated": "2026-12-23T07:21:39Z",
   "models": [
+    {
+      "id": "asus-f3jv-rev2-0-schematic-025f76",
+      "title": "ASUS F3Jv Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:21:35Z",
+      "updated": "2026-12-23T07:21:35Z",
+      "release_id": 494175600,
+      "tag": "m-asus-f3jv-rev2-0-schematic-025f76",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3Jv_Rev2.0_Schematic.pdf",
+        "original_name": "ASUS F3Jv Rev2.0 Schematic.pdf",
+        "size": 3184966,
+        "sha256": "6c69289f53e05c2362ad0f4dce482a8bc40c45858b617af587f61e90680b14a5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3jv-rev2-0-schematic-025f76/ASUS_F3Jv_Rev2.0_Schematic.pdf",
+        "asset_id": 926472494
+      }
+    },
     {
       "id": "asus-f3jv-rev-2-0-346920",
       "title": "ASUS F3JV REV 2.0",
