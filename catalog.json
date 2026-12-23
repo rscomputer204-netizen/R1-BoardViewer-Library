@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:39:26Z",
+  "updated": "2026-12-23T15:39:40Z",
   "models": [
+    {
+      "id": "hp-slate-7-voice-tab-ultra-hp-slate-7-vo-790333",
+      "title": "HP Slate 7 Voice Tab Ultra - HP Slate 7 Voice Tab Ultra User Guide",
+      "description": "",
+      "added": "2026-12-23T15:39:35Z",
+      "updated": "2026-12-23T15:39:35Z",
+      "release_id": 494818007,
+      "tag": "m-hp-slate-7-voice-tab-ultra-hp-slate-7-vo-790333",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_7_Voice_Tab_Ultra_-_HP_Slate_7_Voice_Tab_Ultra_User_Guide.pdf",
+        "original_name": "HP Slate 7 Voice Tab Ultra - HP Slate 7 Voice Tab Ultra User Guide.pdf",
+        "size": 497348,
+        "sha256": "5396e2146d7d9253d3d2c2f55fafdb7a8cfcc0b5137710288dd98b053477221b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-7-voice-tab-ultra-hp-slate-7-vo-790333/HP_Slate_7_Voice_Tab_Ultra_-_HP_Slate_7_Voice_Tab_Ultra_User_Guide.pdf",
+        "asset_id": 928862739
+      }
+    },
     {
       "id": "hp-slate-7-voice-tab-hp-slate-7-voicetab-32b865",
       "title": "HP Slate 7 Voice Tab - HP Slate 7 Voicetab User Guide",
