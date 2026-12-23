@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:09:39Z",
+  "updated": "2026-12-23T12:09:51Z",
   "models": [
+    {
+      "id": "aaz80-la-c881p-rev-1-0-a00-bdv-047b0d",
+      "title": "AAZ80 LA-C881P (REV 1.0) (A00) (BDV)",
+      "description": "",
+      "added": "2026-12-23T12:09:46Z",
+      "updated": "2026-12-23T12:09:46Z",
+      "release_id": 494525539,
+      "tag": "m-aaz80-la-c881p-rev-1-0-a00-bdv-047b0d",
+      "board": {
+        "name": "AAZ80_LA-C881P_REV_1.0_A00_BDV.cad",
+        "original_name": "AAZ80 LA-C881P (REV 1.0) (A00) (BDV).cad",
+        "size": 2135428,
+        "sha256": "59a6bde6fdd908b55a44b55566674ccc8b8bb5dc041260cf4babd898d01d561a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aaz80-la-c881p-rev-1-0-a00-bdv-047b0d/AAZ80_LA-C881P_REV_1.0_A00_BDV.cad",
+        "asset_id": 927820527
+      },
+      "pdf": null
+    },
     {
       "id": "aam00-lsc362pr10-0724-ks-12c9fd",
       "title": "aam00_lsc362pr10-0724_KS",
