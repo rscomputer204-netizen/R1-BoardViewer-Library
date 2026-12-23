@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:19:34Z",
+  "updated": "2026-12-23T13:19:44Z",
   "models": [
+    {
+      "id": "gigabyte-8sr533-rev-2-0-a7553f",
+      "title": "GIGABYTE 8SR533 - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T13:19:40Z",
+      "updated": "2026-12-23T13:19:40Z",
+      "release_id": 494618705,
+      "tag": "m-gigabyte-8sr533-rev-2-0-a7553f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SR533_-_REV_2.0.pdf",
+        "original_name": "GIGABYTE 8SR533 - REV 2.0.pdf",
+        "size": 765772,
+        "sha256": "e4dd4222862ab5ff135b75b6c0955690c6170c78541a9aa0ae80952a5595f8b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8sr533-rev-2-0-a7553f/GIGABYTE_8SR533_-_REV_2.0.pdf",
+        "asset_id": 928152548
+      }
+    },
     {
       "id": "gigabyte-8sq800-rev-1-0-cd9de2",
       "title": "GIGABYTE 8SQ800 - REV 1.0",
