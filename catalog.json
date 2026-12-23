@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:21:06Z",
+  "updated": "2026-12-23T07:21:15Z",
   "models": [
+    {
+      "id": "asus-f3jr-rev-2-0-e297dc",
+      "title": "ASUS F3JR REV 2.0",
+      "description": "",
+      "added": "2026-12-23T07:21:11Z",
+      "updated": "2026-12-23T07:21:11Z",
+      "release_id": 494175227,
+      "tag": "m-asus-f3jr-rev-2-0-e297dc",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3JR_REV_2.0.pdf",
+        "original_name": "ASUS F3JR REV 2.0.pdf",
+        "size": 2562247,
+        "sha256": "3734d1d6acdb8d5c12a398d3cff374fccf04cf28b2e532922e6fcc4c2c48b16c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3jr-rev-2-0-e297dc/ASUS_F3JR_REV_2.0.pdf",
+        "asset_id": 926470676
+      }
+    },
     {
       "id": "asus-f3h-rev2-3-schematic-4cd8a7",
       "title": "ASUS F3H Rev2.3 Schematic",
