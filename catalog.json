@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:56Z",
+  "updated": "2026-12-23T07:16:05Z",
   "models": [
+    {
+      "id": "asus-a8sc-troubleshooting-guide-105b40",
+      "title": "ASUS A8Sc Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:16:01Z",
+      "updated": "2026-12-23T07:16:01Z",
+      "release_id": 494169822,
+      "tag": "m-asus-a8sc-troubleshooting-guide-105b40",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A8Sc_Troubleshooting_Guide.pdf",
+        "original_name": "ASUS A8Sc Troubleshooting Guide.pdf",
+        "size": 686607,
+        "sha256": "75432b8e81819680c9239c58f5138fbe2d22f55f88253f00b4ac52e55f6590b0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8sc-troubleshooting-guide-105b40/ASUS_A8Sc_Troubleshooting_Guide.pdf",
+        "asset_id": 926448856
+      }
+    },
     {
       "id": "asus-a8n-dc-mb-r11-77c008",
       "title": "ASUS A8N-DC_MB_R11",
