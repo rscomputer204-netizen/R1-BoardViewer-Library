@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:43:16Z",
+  "updated": "2026-12-23T14:43:25Z",
   "models": [
+    {
+      "id": "hp-compaq-8510p-8510w-inventec-vb1-0-mv-e3cac4",
+      "title": "HP Compaq 8510p 8510w Inventec VB1.0 MV Rev A04 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:43:21Z",
+      "updated": "2026-12-23T14:43:21Z",
+      "release_id": 494736948,
+      "tag": "m-hp-compaq-8510p-8510w-inventec-vb1-0-mv-e3cac4",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_8510p_8510w_Inventec_VB1.0_MV_Rev_A04_Schematics.pdf",
+        "original_name": "HP Compaq 8510p 8510w Inventec VB1.0 MV Rev A04 Schematics.pdf",
+        "size": 1071524,
+        "sha256": "ce0d700363324804385f2f3aa49fce5465e7adf9ca2c7e408a0ffb47566b228e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-8510p-8510w-inventec-vb1-0-mv-e3cac4/HP_Compaq_8510p_8510w_Inventec_VB1.0_MV_Rev_A04_Schematics.pdf",
+        "asset_id": 928577617
+      }
+    },
     {
       "id": "hp-compaq-6910p-compal-la-3262p-discrete-18ddff",
       "title": "HP Compaq 6910p Compal LA-3262P Discrete Rev 1A Schematic",
