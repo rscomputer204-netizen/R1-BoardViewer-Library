@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:58:04Z",
+  "updated": "2026-12-23T08:58:16Z",
   "models": [
+    {
+      "id": "compal-la-3631p-r1a-schematics-9d8f65",
+      "title": "COMPAL LA-3631P R1A SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:58:09Z",
+      "updated": "2026-12-23T08:58:09Z",
+      "release_id": 494282623,
+      "tag": "m-compal-la-3631p-r1a-schematics-9d8f65",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-3631P_R1A_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-3631P R1A SCHEMATICS.pdf",
+        "size": 1081742,
+        "sha256": "0506d83061116e30e75b6988250d2b6653223ee7d6d0fb37de2e87f0a000c731",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-3631p-r1a-schematics-9d8f65/COMPAL_LA-3631P_R1A_SCHEMATICS.pdf",
+        "asset_id": 926902719
+      }
+    },
     {
       "id": "compal-la-3571p-r0-1-schematics-03b87f",
       "title": "COMPAL LA-3571P R0.1 SCHEMATICS",
