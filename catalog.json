@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:04Z",
+  "updated": "2026-12-23T07:42:13Z",
   "models": [
+    {
+      "id": "asus-p901-rev1-3g-schematic-diagram-b5e1d5",
+      "title": "ASUS P901 Rev1.3G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:42:09Z",
+      "updated": "2026-12-23T07:42:09Z",
+      "release_id": 494196640,
+      "tag": "m-asus-p901-rev1-3g-schematic-diagram-b5e1d5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P901_Rev1.3G_Schematic_Diagram.pdf",
+        "original_name": "ASUS P901 Rev1.3G Schematic Diagram.pdf",
+        "size": 826265,
+        "sha256": "69ebb4c4fc08c5fdecd61292a6b357d00c31590691b15b73533ca7066758098f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p901-rev1-3g-schematic-diagram-b5e1d5/ASUS_P901_Rev1.3G_Schematic_Diagram.pdf",
+        "asset_id": 926564633
+      }
+    },
     {
       "id": "asus-p901-rev1-1g-schematic-diagram-05b5fb",
       "title": "ASUS P901 Rev1.1G Schematic Diagram",
