@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:55Z",
+  "updated": "2026-12-23T07:15:03Z",
   "models": [
+    {
+      "id": "asus-a8j-a8f-rev1-1-schematic-86f696",
+      "title": "Asus A8J_A8F Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:14:59Z",
+      "updated": "2026-12-23T07:14:59Z",
+      "release_id": 494168770,
+      "tag": "m-asus-a8j-a8f-rev1-1-schematic-86f696",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8J_A8F_Rev1.1_Schematic.pdf",
+        "original_name": "Asus A8J_A8F Rev1.1 Schematic.pdf",
+        "size": 792751,
+        "sha256": "89a7705a6072e22996954714fdf5a76a97ecf495f2f5b81a0c8f51f1e26f96a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8j-a8f-rev1-1-schematic-86f696/Asus_A8J_A8F_Rev1.1_Schematic.pdf",
+        "asset_id": 926444351
+      }
+    },
     {
       "id": "asus-a8h-troubleshooting-guide-3e85e5",
       "title": "Asus A8H Troubleshooting Guide",
