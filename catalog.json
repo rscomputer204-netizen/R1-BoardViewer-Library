@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:22:05Z",
+  "updated": "2026-12-23T14:22:16Z",
   "models": [
+    {
+      "id": "compal-nm-a043-nm-a044-rev-1a-d322e4",
+      "title": "COMPAL NM-A043, NM-A044_REV 1A",
+      "description": "",
+      "added": "2026-12-23T14:22:12Z",
+      "updated": "2026-12-23T14:22:12Z",
+      "release_id": 494706146,
+      "tag": "m-compal-nm-a043-nm-a044-rev-1a-d322e4",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_NM-A043_NM-A044_REV_1A.pdf",
+        "original_name": "COMPAL NM-A043, NM-A044_REV 1A.pdf",
+        "size": 1368635,
+        "sha256": "64b2d50cf2fcb66b11298c014bafe98fe8fe2872f4e2e9956552ed043deb1cef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-a043-nm-a044-rev-1a-d322e4/COMPAL_NM-A043_NM-A044_REV_1A.pdf",
+        "asset_id": 928468935
+      }
+    },
     {
       "id": "compal-la-j481p-rev-2-0-schematic-0456ab",
       "title": "Compal LA-J481P Rev 2.0 Schematic",
