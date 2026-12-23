@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:50:23Z",
+  "updated": "2026-12-23T10:50:32Z",
   "models": [
+    {
+      "id": "dell-inspiron-15r-5537-compal-la-9981p-r-664066",
+      "title": "Dell Inspiron 15R 5537 Compal LA-9981P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:50:27Z",
+      "updated": "2026-12-23T10:50:27Z",
+      "release_id": 494427121,
+      "tag": "m-dell-inspiron-15r-5537-compal-la-9981p-r-664066",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15R_5537_Compal_LA-9981P_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron 15R 5537 Compal LA-9981P Rev 0.2 Schematics.pdf",
+        "size": 2105397,
+        "sha256": "10b689747bfeb9bc053c535b2e3764ac45c79b69efcb652829a548e528e05445",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15r-5537-compal-la-9981p-r-664066/Dell_Inspiron_15R_5537_Compal_LA-9981P_Rev_0.2_Schematics.pdf",
+        "asset_id": 927440084
+      }
+    },
     {
       "id": "dell-inspiron-15r-5525-compal-la-8251p-r-52b6e8",
       "title": "Dell Inspiron 15R 5525 Compal LA-8251P Rev 1.0(A00) Schematics",
