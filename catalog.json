@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:06:50Z",
+  "updated": "2026-12-23T09:07:00Z",
   "models": [
+    {
+      "id": "compal-la-5332p-r1-0-schematics-5a9984",
+      "title": "COMPAL LA-5332P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:06:55Z",
+      "updated": "2026-12-23T09:06:55Z",
+      "release_id": 494293249,
+      "tag": "m-compal-la-5332p-r1-0-schematics-5a9984",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-5332P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-5332P R1.0 SCHEMATICS.pdf",
+        "size": 750123,
+        "sha256": "119d4bb33d21d0109114de660ce0e6982a40e9d2a19e0c6548641aad3d93e0f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-5332p-r1-0-schematics-5a9984/COMPAL_LA-5332P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 926941737
+      }
+    },
     {
       "id": "compal-la-5331p-r1-0-schematics-4f957c",
       "title": "COMPAL LA-5331P R1.0 SCHEMATICS",
