@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:07:35Z",
+  "updated": "2026-12-23T15:07:46Z",
   "models": [
+    {
+      "id": "hp-g62-compaq-cq62-amd-quanta-ax2-7-rev-1afad7",
+      "title": "HP G62 COMPAQ CQ62 AMD QUANTA AX2_7 REV 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:07:41Z",
+      "updated": "2026-12-23T15:07:41Z",
+      "release_id": 494772257,
+      "tag": "m-hp-g62-compaq-cq62-amd-quanta-ax2-7-rev-1afad7",
+      "board": null,
+      "pdf": {
+        "name": "HP_G62_COMPAQ_CQ62_AMD_QUANTA_AX2_7_REV_1A_Schematics.pdf",
+        "original_name": "HP G62 COMPAQ CQ62 AMD QUANTA AX2_7 REV 1A Schematics.pdf",
+        "size": 1007172,
+        "sha256": "059d7da72b8f551eeaf52821b483e8f1ca941f0cea7480f65435a08e6ca89a78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g62-compaq-cq62-amd-quanta-ax2-7-rev-1afad7/HP_G62_COMPAQ_CQ62_AMD_QUANTA_AX2_7_REV_1A_Schematics.pdf",
+        "asset_id": 928699146
+      }
+    },
     {
       "id": "hp-g60-compaq-cq60-wistron-09233-hbu16-1-4fa458",
       "title": "HP G60 Compaq CQ60 WISTRON 09233 HBU16-1.2 Intel UMA REV 1 Schematics",
