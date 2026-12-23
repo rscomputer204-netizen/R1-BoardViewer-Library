@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:12:21Z",
+  "updated": "2026-12-23T16:12:31Z",
   "models": [
+    {
+      "id": "quanta-r33-rev-1a-a336b1",
+      "title": "QUANTA R33 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:12:27Z",
+      "updated": "2026-12-23T16:12:27Z",
+      "release_id": 494863635,
+      "tag": "m-quanta-r33-rev-1a-a336b1",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R33_REV_1A.pdf",
+        "original_name": "QUANTA R33 REV 1A.pdf",
+        "size": 1579077,
+        "sha256": "889063fbe6df09c3cb940f2175abddeb7abf5bbfbeed9d47274d08b3a31b8b48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r33-rev-1a-a336b1/QUANTA_R33_REV_1A.pdf",
+        "asset_id": 929030232
+      }
+    },
     {
       "id": "quanta-r11-rev-1a-hp-r11-9c313b",
       "title": "QUANTA R11 REV 1A (HP R11)",
