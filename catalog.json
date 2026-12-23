@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:29:19Z",
+  "updated": "2026-12-23T15:29:30Z",
   "models": [
+    {
+      "id": "hp-probook-440-g2-la-b181p-rev0-5-d196b4",
+      "title": "HP ProBook 440 G2 LA-B181P Rev0.5",
+      "description": "",
+      "added": "2026-12-23T15:29:26Z",
+      "updated": "2026-12-23T15:29:26Z",
+      "release_id": 494803507,
+      "tag": "m-hp-probook-440-g2-la-b181p-rev0-5-d196b4",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_440_G2_LA-B181P_Rev0.5.pdf",
+        "original_name": "HP ProBook 440 G2 LA-B181P Rev0.5.pdf",
+        "size": 1118673,
+        "sha256": "e012acc1f53efe93759683961f8345095d4e9ed5b69b26100c3a8935f64a95d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g2-la-b181p-rev0-5-d196b4/HP_ProBook_440_G2_LA-B181P_Rev0.5.pdf",
+        "asset_id": 928811032
+      }
+    },
     {
       "id": "hp-probook-440-g1-da0u83mb6e0-bdv-ccd00a",
       "title": "HP ProBook 440 G1 DA0U83MB6E0 (BDV)",
