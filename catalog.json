@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:32Z",
+  "updated": "2026-12-23T08:15:41Z",
   "models": [
+    {
+      "id": "g533-6050a3250201-mb-a03-g533qs-rev2-0-p-8289bf",
+      "title": "G533-6050A3250201-MB-A03 G533QS REV2.0 PDF",
+      "description": "",
+      "added": "2026-12-23T08:15:36Z",
+      "updated": "2026-12-23T08:15:36Z",
+      "release_id": 494231598,
+      "tag": "m-g533-6050a3250201-mb-a03-g533qs-rev2-0-p-8289bf",
+      "board": null,
+      "pdf": {
+        "name": "G533-6050A3250201-MB-A03_G533QS_REV2.0_PDF.pdf",
+        "original_name": "G533-6050A3250201-MB-A03 G533QS REV2.0 PDF .pdf",
+        "size": 5250664,
+        "sha256": "8fd111b431c54eb71a7cbbb1f8a2c721b1c1c5de5ebda300814bb486d2fa49ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g533-6050a3250201-mb-a03-g533qs-rev2-0-p-8289bf/G533-6050A3250201-MB-A03_G533QS_REV2.0_PDF.pdf",
+        "asset_id": 926706961
+      }
+    },
     {
       "id": "g533-6050a3250201-6050a3250203-g533qs-re-6d34ef",
       "title": "G533-6050A3250201 6050A3250203 G533QS REV2.0 PDF",
