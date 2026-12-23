@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:04Z",
+  "updated": "2026-12-23T10:38:16Z",
   "models": [
+    {
+      "id": "dam00-dam01-la-f541p-rev-1-0-a00-bdv-83cd1d",
+      "title": "DAM00 DAM01 LA-F541P (REV 1.0) (A00) (BDV)",
+      "description": "",
+      "added": "2026-12-23T10:38:11Z",
+      "updated": "2026-12-23T10:38:11Z",
+      "release_id": 494411922,
+      "tag": "m-dam00-dam01-la-f541p-rev-1-0-a00-bdv-83cd1d",
+      "board": {
+        "name": "DAM00_DAM01_LA-F541P_REV_1.0_A00_BDV.cad",
+        "original_name": "DAM00 DAM01 LA-F541P (REV 1.0) (A00) (BDV).cad",
+        "size": 3410490,
+        "sha256": "d6a520c278cd18737812f9d23f405678c64ccdc9166b8985ee2e3855e160cda6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dam00-dam01-la-f541p-rev-1-0-a00-bdv-83cd1d/DAM00_DAM01_LA-F541P_REV_1.0_A00_BDV.cad",
+        "asset_id": 927379892
+      },
+      "pdf": null
+    },
     {
       "id": "cyborg-n15-mb-tgl-new-pd-213109-1-rev-a0-c6f5fc",
       "title": "CYBORG-N15 MB TGL NEW PD 213109-1 REV A00",
