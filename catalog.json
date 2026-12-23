@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:29:38Z",
+  "updated": "2026-12-23T07:29:46Z",
   "models": [
+    {
+      "id": "asus-k40aa-k50aa-k50ab-k70ab-rev1-2-sche-19fe84",
+      "title": "Asus K40AA K50AA K50AB K70AB Rev1.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:29:43Z",
+      "updated": "2026-12-23T07:29:43Z",
+      "release_id": 494183822,
+      "tag": "m-asus-k40aa-k50aa-k50ab-k70ab-rev1-2-sche-19fe84",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K40AA_K50AA_K50AB_K70AB_Rev1.2_schematic.pdf",
+        "original_name": "Asus K40AA K50AA K50AB K70AB Rev1.2 schematic.pdf",
+        "size": 937738,
+        "sha256": "8732cd0413e188fa3ac33b46d7d81dd6243afe3682db8524810e7b4225ade165",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40aa-k50aa-k50ab-k70ab-rev1-2-sche-19fe84/Asus_K40AA_K50AA_K50AB_K70AB_Rev1.2_schematic.pdf",
+        "asset_id": 926508501
+      }
+    },
     {
       "id": "asus-k8ae-la-754-rev-1-0-f8856c",
       "title": "ASUS K8AE-LA 754 REV 1.0",
