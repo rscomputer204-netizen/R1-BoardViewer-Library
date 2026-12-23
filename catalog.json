@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:44:26Z",
+  "updated": "2026-12-23T16:44:37Z",
   "models": [
+    {
+      "id": "phonelumi-com-sm-m107f-schematic-diagram-aff0e3",
+      "title": "[phonelumi.com]SM-M107F Schematic Diagram + pcb",
+      "description": "",
+      "added": "2026-12-23T16:44:33Z",
+      "updated": "2026-12-23T16:44:33Z",
+      "release_id": 494906939,
+      "tag": "m-phonelumi-com-sm-m107f-schematic-diagram-aff0e3",
+      "board": null,
+      "pdf": {
+        "name": "phonelumi.com_SM-M107F_Schematic_Diagram_pcb.pdf",
+        "original_name": "[phonelumi.com]SM-M107F Schematic Diagram + pcb.pdf",
+        "size": 833587,
+        "sha256": "fb757b310cabe03bd2eb941d31d21e0a164707e136cded4dbb568f12d7294440",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-phonelumi-com-sm-m107f-schematic-diagram-aff0e3/phonelumi.com_SM-M107F_Schematic_Diagram_pcb.pdf",
+        "asset_id": 929193810
+      }
+    },
     {
       "id": "sgh-a200-6235f8",
       "title": "(SGH-A200)",
