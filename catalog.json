@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:49:23Z",
+  "updated": "2026-12-23T13:49:34Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ep45-ud3-rev-1-61-pdf-boardv-325171",
+      "title": "GIGABYTE GA-EP45-UD3 REV 1.61 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:49:30Z",
+      "updated": "2026-12-23T13:49:30Z",
+      "release_id": 494660197,
+      "tag": "m-gigabyte-ga-ep45-ud3-rev-1-61-pdf-boardv-325171",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-EP45-UD3_REV_1.61_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-EP45-UD3 REV 1.61 (PDF BOARDVIEW).pdf",
+        "size": 135992,
+        "sha256": "570ff209c07408cd4dd5dd786c9bd11e8f2f1c36d8a25025be4481015c58bc11",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ep45-ud3-rev-1-61-pdf-boardv-325171/GIGABYTE_GA-EP45-UD3_REV_1.61_PDF_BOARDVIEW.pdf",
+        "asset_id": 928303242
+      }
+    },
     {
       "id": "gigabyte-ga-ep43-ud3-rev-1-0-894b26",
       "title": "GIGABYTE GA-EP43-UD3 REV. 1.0",
