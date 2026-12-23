@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:55Z",
+  "updated": "2026-12-23T07:38:03Z",
   "models": [
+    {
+      "id": "asus-maximus-viii-extreme-repair-guide-f2ba72",
+      "title": "Asus Maximus VIII Extreme Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:37:59Z",
+      "updated": "2026-12-23T07:37:59Z",
+      "release_id": 494192339,
+      "tag": "m-asus-maximus-viii-extreme-repair-guide-f2ba72",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Maximus_VIII_Extreme_Repair_Guide.pdf",
+        "original_name": "Asus Maximus VIII Extreme Repair Guide.pdf",
+        "size": 1841608,
+        "sha256": "f1137e0183be04085367a221f861e6b92fa43e3655be9542564e8b7bea6f56be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-maximus-viii-extreme-repair-guide-f2ba72/Asus_Maximus_VIII_Extreme_Repair_Guide.pdf",
+        "asset_id": 926547485
+      }
+    },
     {
       "id": "asus-maximus-vii-hero-rev-1-01a-repair-g-e91850",
       "title": "Asus Maximus VII Hero Rev 1.01A Repair Guide",
