@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:25:18Z",
+  "updated": "2026-12-23T14:25:30Z",
   "models": [
+    {
+      "id": "da0g3jmb8d0-pdf-2c4149",
+      "title": "DA0G3JMB8D0.pdf",
+      "description": "",
+      "added": "2026-12-23T14:25:24Z",
+      "updated": "2026-12-23T14:25:24Z",
+      "release_id": 494710718,
+      "tag": "m-da0g3jmb8d0-pdf-2c4149",
+      "board": null,
+      "pdf": {
+        "name": "DA0G3JMB8D0.pdf",
+        "original_name": "DA0G3JMB8D0.pdf",
+        "size": 1765645,
+        "sha256": "fcfc0e6f64ca3e90e82ecebd86e1eecc62c8df8baa7d1126b14ded248050c5c0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0g3jmb8d0-pdf-2c4149/DA0G3JMB8D0.pdf",
+        "asset_id": 928484848
+      }
+    },
     {
       "id": "da0g3jmb8d0-552bb8",
       "title": "DA0G3JMB8D0",
