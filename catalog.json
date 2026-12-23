@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:56:59Z",
+  "updated": "2026-12-23T17:57:12Z",
   "models": [
+    {
+      "id": "f700v-sm-c4becd",
+      "title": "F700V_sm",
+      "description": "",
+      "added": "2026-12-23T17:57:07Z",
+      "updated": "2026-12-23T17:57:07Z",
+      "release_id": 495000972,
+      "tag": "m-f700v-sm-c4becd",
+      "board": null,
+      "pdf": {
+        "name": "F700V_sm.pdf",
+        "original_name": "F700V_sm.pdf",
+        "size": 7424776,
+        "sha256": "d9841d3c686b80870968d5b7ab3701d13cca8960ed471ffd4dc539276fc19ddc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f700v-sm-c4becd/F700V_sm.pdf",
+        "asset_id": 929560690
+      }
+    },
     {
       "id": "f480l-service-schematics-rev0-1-efrcom-1ee867",
       "title": "F480L Service Schematics rev0.1_efrcom",
