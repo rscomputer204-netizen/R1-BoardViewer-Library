@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:02Z",
+  "updated": "2026-12-23T06:53:09Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-pb17-p84-74aa71",
+      "title": "scheme-apple-macbook-pb17_p84",
+      "description": "",
+      "added": "2026-12-23T06:53:06Z",
+      "updated": "2026-12-23T06:53:06Z",
+      "release_id": 494143777,
+      "tag": "m-scheme-apple-macbook-pb17-p84-74aa71",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-pb17_p84.pdf",
+        "original_name": "scheme-apple-macbook-pb17_p84.pdf",
+        "size": 1180832,
+        "sha256": "079205a6cb9cabef0ab0eee7b7eef9fcbcf021ab8ef503281013a8a3818e39db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-pb17-p84-74aa71/scheme-apple-macbook-pb17_p84.pdf",
+        "asset_id": 926350272
+      }
+    },
     {
       "id": "scheme-apple-macbook-p88-051-6403-schema-4b5348",
       "title": "scheme-apple-macbook-p88-051-6403-schematics.bak",
