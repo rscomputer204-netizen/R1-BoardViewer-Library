@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:03:30Z",
+  "updated": "2026-12-23T11:03:43Z",
   "models": [
+    {
+      "id": "dell-inspiron-9400-compal-la-2881p-rev-2-1f6f4f",
+      "title": "Dell Inspiron 9400 Compal LA-2881P Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:03:38Z",
+      "updated": "2026-12-23T11:03:38Z",
+      "release_id": 494443857,
+      "tag": "m-dell-inspiron-9400-compal-la-2881p-rev-2-1f6f4f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_9400_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 9400 Compal LA-2881P Rev 2.0 Schematics.pdf",
+        "size": 1036143,
+        "sha256": "fb3a475047f9d78e0d8176754eeeb8fe5a3bb3e0aecae30c70bf6563164155e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-9400-compal-la-2881p-rev-2-1f6f4f/Dell_Inspiron_9400_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "asset_id": 927507043
+      }
+    },
     {
       "id": "dell-inspiron-9400-compal-la-2861-rev-1-d171e2",
       "title": "Dell Inspiron 9400 Compal LA-2861 Rev 1.0 Schematics",
