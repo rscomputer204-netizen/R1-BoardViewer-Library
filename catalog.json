@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:33:55Z",
+  "updated": "2026-12-23T07:34:05Z",
   "models": [
+    {
+      "id": "asus-k70ij-rev1-0-811936",
+      "title": "ASUS K70IJ Rev1.0",
+      "description": "",
+      "added": "2026-12-23T07:33:59Z",
+      "updated": "2026-12-23T07:33:59Z",
+      "release_id": 494188453,
+      "tag": "m-asus-k70ij-rev1-0-811936",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K70IJ_Rev1.0.pdf",
+        "original_name": "ASUS K70IJ Rev1.0.pdf",
+        "size": 1487927,
+        "sha256": "2bf58cc3b5521609989a532a3aafa89d91ab1e4c4e9068991a40e49121147d4a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k70ij-rev1-0-811936/ASUS_K70IJ_Rev1.0.pdf",
+        "asset_id": 926528615
+      }
+    },
     {
       "id": "asus-k55vm-repair-guide-2ed394",
       "title": "ASUS K55VM (REPAIR GUIDE)",
