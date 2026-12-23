@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:32:35Z",
+  "updated": "2026-12-23T15:32:46Z",
   "models": [
+    {
+      "id": "hp-probook-650-g1-inventec-6050a2566402-613f15",
+      "title": "HP ProBook 650 G1 Inventec 6050A2566402-MB-A04 PDF",
+      "description": "",
+      "added": "2026-12-23T15:32:43Z",
+      "updated": "2026-12-23T15:32:43Z",
+      "release_id": 494808202,
+      "tag": "m-hp-probook-650-g1-inventec-6050a2566402-613f15",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_650_G1_Inventec_6050A2566402-MB-A04_PDF.pdf",
+        "original_name": "HP ProBook 650 G1 Inventec 6050A2566402-MB-A04 PDF.pdf",
+        "size": 1724959,
+        "sha256": "f01d88b766842ac0b78280fcd598788eb80414e1da72cb3ccfb1539837340631",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-650-g1-inventec-6050a2566402-613f15/HP_ProBook_650_G1_Inventec_6050A2566402-MB-A04_PDF.pdf",
+        "asset_id": 928828136
+      }
+    },
     {
       "id": "hp-probook-650-g1-inventec-6050a2566401-516118",
       "title": "HP ProBook 650 G1 Inventec 6050A2566401-MB-A03 Schematics",
