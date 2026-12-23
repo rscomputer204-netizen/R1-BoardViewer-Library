@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:13:03Z",
+  "updated": "2026-12-23T15:13:14Z",
   "models": [
+    {
+      "id": "hp-pavilion-14-15-n-series-quanta-u92-da-a1573d",
+      "title": "HP Pavilion 14 15 N series Quanta U92 DAOU92MB6D0 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:13:09Z",
+      "updated": "2026-12-23T15:13:09Z",
+      "release_id": 494780456,
+      "tag": "m-hp-pavilion-14-15-n-series-quanta-u92-da-a1573d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_14_15_N_series_Quanta_U92_DAOU92MB6D0_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion 14 15 N series Quanta U92 DAOU92MB6D0 Rev 1A Schematics.pdf",
+        "size": 1095488,
+        "sha256": "5b2d5b30ec9ebcaa767067815098504e0c06e39014f752a2a719f2e1024cd6a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-14-15-n-series-quanta-u92-da-a1573d/HP_Pavilion_14_15_N_series_Quanta_U92_DAOU92MB6D0_Rev_1A_Schematics.pdf",
+        "asset_id": 928728026
+      }
+    },
     {
       "id": "hp-pavilion-11-n010ea-x360-compal-zpt10-b8748d",
       "title": "HP Pavilion 11-N010EA X360 Compal ZPT10 LA-B151P Rev1.0 2014-01-14",
