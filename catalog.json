@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:39Z",
+  "updated": "2026-12-23T07:48:47Z",
   "models": [
+    {
+      "id": "asus-u47a-repair-guide-30c2d2",
+      "title": "ASUS U47A Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:48:43Z",
+      "updated": "2026-12-23T07:48:43Z",
+      "release_id": 494203424,
+      "tag": "m-asus-u47a-repair-guide-30c2d2",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_U47A_Repair_Guide.pdf",
+        "original_name": "ASUS U47A Repair Guide.pdf",
+        "size": 1529027,
+        "sha256": "3d89fe9bbf118f25a279296b6e6d7240fe2609152b982cfe23cf9ce1dc9c82b4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-u47a-repair-guide-30c2d2/ASUS_U47A_Repair_Guide.pdf",
+        "asset_id": 926593207
+      }
+    },
     {
       "id": "asus-u47a-repair-guide-8ab961",
       "title": "ASUS U47A (REPAIR GUIDE)",
