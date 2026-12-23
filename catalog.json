@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:27:54Z",
+  "updated": "2026-12-23T10:28:07Z",
   "models": [
+    {
+      "id": "19481-3-d11-beaver-seal-mte-rkl-a00-pdf-9f31c0",
+      "title": "19481-3 D11_Beaver Seal MTE_RKL_A00_PDF",
+      "description": "",
+      "added": "2026-12-23T10:28:00Z",
+      "updated": "2026-12-23T10:28:00Z",
+      "release_id": 494397941,
+      "tag": "m-19481-3-d11-beaver-seal-mte-rkl-a00-pdf-9f31c0",
+      "board": null,
+      "pdf": {
+        "name": "19481-3_D11_Beaver_Seal_MTE_RKL_A00_PDF.pdf",
+        "original_name": "19481-3 D11_Beaver Seal MTE_RKL_A00_PDF.pdf",
+        "size": 4012675,
+        "sha256": "9a79ba3feb71cebaa9c587617beb79b29630aeb0903403d8b1269ea6e10d157d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-19481-3-d11-beaver-seal-mte-rkl-a00-pdf-9f31c0/19481-3_D11_Beaver_Seal_MTE_RKL_A00_PDF.pdf",
+        "asset_id": 927328391
+      }
+    },
     {
       "id": "18827-1-bandon-nontbt-pdf-5e6a73",
       "title": "18827-1_BANDON_NONTBT_PDF",
