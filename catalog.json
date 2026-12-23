@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:07:52Z",
+  "updated": "2026-12-23T17:08:05Z",
   "models": [
+    {
+      "id": "acqua-04aece",
+      "title": "Acqua",
+      "description": "",
+      "added": "2026-12-23T17:08:00Z",
+      "updated": "2026-12-23T17:08:00Z",
+      "release_id": 494937986,
+      "tag": "m-acqua-04aece",
+      "board": null,
+      "pdf": {
+        "name": "Acqua.pdf",
+        "original_name": "Acqua.pdf",
+        "size": 2245882,
+        "sha256": "7f7e4905feece7d1f53110d7c6e96224f7eb922b26acf39b7b5cb7fb2291f5ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acqua-04aece/Acqua.pdf",
+        "asset_id": 929317538
+      }
+    },
     {
       "id": "acer-aspire-one-cloudbook-11-ao1-131-14-f4b0c3",
       "title": "ACER Aspire One Cloudbook 11 AO1-131 14 AO1-431 INVENTEC Caltech Oxford MB-AX1 (BRASWELL)",
