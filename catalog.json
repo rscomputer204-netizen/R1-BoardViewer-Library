@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:52Z",
+  "updated": "2026-12-23T07:51:01Z",
   "models": [
+    {
+      "id": "asus-x8as-k40c-333902",
+      "title": "ASUS X8AS-K40C",
+      "description": "",
+      "added": "2026-12-23T07:50:57Z",
+      "updated": "2026-12-23T07:50:57Z",
+      "release_id": 494205645,
+      "tag": "m-asus-x8as-k40c-333902",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X8AS-K40C.pdf",
+        "original_name": "ASUS X8AS-K40C.pdf",
+        "size": 1218859,
+        "sha256": "62536ec5849b82c098f11fba20e20ba72f6c6f614a3a8fc5afb6509f510d2878",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x8as-k40c-333902/ASUS_X8AS-K40C.pdf",
+        "asset_id": 926602773
+      }
+    },
     {
       "id": "asus-w7j-rev1-2-schematic-diagram-fcba0e",
       "title": "ASUS W7J Rev1.2 Schematic Diagram",
