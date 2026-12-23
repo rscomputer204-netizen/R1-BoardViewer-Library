@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:49:41Z",
+  "updated": "2026-12-23T10:49:52Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5565-bal23-la-d804p-rev-4b8167",
+      "title": "Dell Inspiron 15-5565 BAL23 LA-D804P Rev.1.0",
+      "description": "",
+      "added": "2026-12-23T10:49:47Z",
+      "updated": "2026-12-23T10:49:47Z",
+      "release_id": 494426293,
+      "tag": "m-dell-inspiron-15-5565-bal23-la-d804p-rev-4b8167",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15-5565_BAL23_LA-D804P_Rev.1.0.pdf",
+        "original_name": "Dell Inspiron 15-5565 BAL23 LA-D804P Rev.1.0.pdf",
+        "size": 2008256,
+        "sha256": "c7bba10cc7031cc12687d6db0f1523bb8e268a1946f1b4be9d0ba61e853a13e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5565-bal23-la-d804p-rev-4b8167/Dell_Inspiron_15-5565_BAL23_LA-D804P_Rev.1.0.pdf",
+        "asset_id": 927436845
+      }
+    },
     {
       "id": "dell-inspiron-15-5548-zavc1-la-b016p-r10-a63180",
       "title": "Dell Inspiron 15-5548 ZAVC1 LA-B016P R10(3D)_1024_for KS_DFB",
