@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:58:10Z",
+  "updated": "2026-12-23T14:58:23Z",
   "models": [
+    {
+      "id": "hp-elitebook-820-g2-snickers-6050a263570-99ce6e",
+      "title": "HP ELITEBOOK 820 G2 SNICKERS-6050A2635701-MB-A02 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:58:18Z",
+      "updated": "2026-12-23T14:58:18Z",
+      "release_id": 494758396,
+      "tag": "m-hp-elitebook-820-g2-snickers-6050a263570-99ce6e",
+      "board": null,
+      "pdf": {
+        "name": "HP_ELITEBOOK_820_G2_SNICKERS-6050A2635701-MB-A02_Schematic.pdf",
+        "original_name": "HP ELITEBOOK 820 G2 SNICKERS-6050A2635701-MB-A02 Schematic.pdf",
+        "size": 1404878,
+        "sha256": "6a6abfa532e79466ef96d654bd1b863e7e2e76b798713dfff7e57c24f82aeb46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-820-g2-snickers-6050a263570-99ce6e/HP_ELITEBOOK_820_G2_SNICKERS-6050A2635701-MB-A02_Schematic.pdf",
+        "asset_id": 928649101
+      }
+    },
     {
       "id": "hp-elitebook-745-g6-inventec-tenjin-6050-b0f7eb",
       "title": "HP EliteBook 745 G6 Inventec TENJIN 6050A3044201-MB-A01 (A1) Rev.X01",
