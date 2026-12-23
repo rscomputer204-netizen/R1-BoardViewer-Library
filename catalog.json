@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:06:41Z",
+  "updated": "2026-12-23T15:06:52Z",
   "models": [
+    {
+      "id": "hp-envy-x360-a-series-quanta-y61-da0y61m-43fa3a",
+      "title": "HP Envy x360-A Series Quanta Y61 DA0Y61MB6E0 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:06:48Z",
+      "updated": "2026-12-23T15:06:48Z",
+      "release_id": 494770993,
+      "tag": "m-hp-envy-x360-a-series-quanta-y61-da0y61m-43fa3a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_x360-A_Series_Quanta_Y61_DA0Y61MB6E0_Rev_1A_Schematics.pdf",
+        "original_name": "HP Envy x360-A Series Quanta Y61 DA0Y61MB6E0 Rev 1A Schematics.pdf",
+        "size": 2044094,
+        "sha256": "e670e54c1eff75f8b56aa7001499e8b33cfb1ab794eb3e9ca5ebb4dc263dc3cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-x360-a-series-quanta-y61-da0y61m-43fa3a/HP_Envy_x360-A_Series_Quanta_Y61_DA0Y61MB6E0_Rev_1A_Schematics.pdf",
+        "asset_id": 928694882
+      }
+    },
     {
       "id": "hp-envy-x360-13-bd-13m-bd-compal-gpt32-l-e97631",
       "title": "Hp Envy x360 13-BD_13M-BD Compal GPT32 LA-K261P BoardView",
