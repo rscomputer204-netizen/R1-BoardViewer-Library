@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:26:19Z",
+  "updated": "2026-12-23T14:26:29Z",
   "models": [
+    {
+      "id": "dax63cmb6d1-rev-d-x63c-pdf-ba7c26",
+      "title": "DAX63CMB6D1 REV D (X63C) PDF",
+      "description": "",
+      "added": "2026-12-23T14:26:25Z",
+      "updated": "2026-12-23T14:26:25Z",
+      "release_id": 494712090,
+      "tag": "m-dax63cmb6d1-rev-d-x63c-pdf-ba7c26",
+      "board": null,
+      "pdf": {
+        "name": "DAX63CMB6D1_REV_D_X63C_PDF.pdf",
+        "original_name": "DAX63CMB6D1 REV D (X63C) PDF .pdf",
+        "size": 1563609,
+        "sha256": "0f4b9817d06fe2b22ad0fa184e39724ce309a7c6de2278bd6180aa81f926c5ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dax63cmb6d1-rev-d-x63c-pdf-ba7c26/DAX63CMB6D1_REV_D_X63C_PDF.pdf",
+        "asset_id": 928490132
+      }
+    },
     {
       "id": "dag38dmbcc0-rev-c-pdf-7c0385",
       "title": "DAG38DMBCC0 REV.C PDF",
