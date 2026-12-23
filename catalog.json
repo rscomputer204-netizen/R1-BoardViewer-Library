@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:47:09Z",
+  "updated": "2026-12-23T13:47:20Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b85m-d3h-278470",
+      "title": "GIGABYTE GA-B85M-D3H",
+      "description": "",
+      "added": "2026-12-23T13:47:14Z",
+      "updated": "2026-12-23T13:47:14Z",
+      "release_id": 494657079,
+      "tag": "m-gigabyte-ga-b85m-d3h-278470",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B85M-D3H.pdf",
+        "original_name": "GIGABYTE GA-B85M-D3H.pdf",
+        "size": 11910990,
+        "sha256": "43de73130df665c79238c8f60d31adcaf66a109a067245fb061ec7def4ce327d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b85m-d3h-278470/GIGABYTE_GA-B85M-D3H.pdf",
+        "asset_id": 928290760
+      }
+    },
     {
       "id": "gigabyte-ga-b85-hd3-rev-2-1-d2fc52",
       "title": "Gigabyte GA-B85-HD3 Rev 2.1",
