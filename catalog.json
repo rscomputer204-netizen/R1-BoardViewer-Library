@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:06:35Z",
+  "updated": "2026-12-23T08:06:45Z",
   "models": [
+    {
+      "id": "asus-t100ta-20150320-repair-guide-b1bc21",
+      "title": "asus_t100ta_20150320_repair_guide",
+      "description": "",
+      "added": "2026-12-23T08:06:40Z",
+      "updated": "2026-12-23T08:06:40Z",
+      "release_id": 494221948,
+      "tag": "m-asus-t100ta-20150320-repair-guide-b1bc21",
+      "board": null,
+      "pdf": {
+        "name": "asus_t100ta_20150320_repair_guide.pdf",
+        "original_name": "asus_t100ta_20150320_repair_guide.pdf",
+        "size": 837899,
+        "sha256": "4aa5fc73364ed9acc004d0aaf8c49c3f1be08d81b42ca555cdbb734b79cff92a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t100ta-20150320-repair-guide-b1bc21/asus_t100ta_20150320_repair_guide.pdf",
+        "asset_id": 926667649
+      }
+    },
     {
       "id": "asus-t76s-eb733a",
       "title": "ASUS_T76S",
