@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:46:46Z",
+  "updated": "2026-12-23T10:46:58Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3531-compal-la-b481p-zb-098450",
+      "title": "Dell Inspiron 15 3531 Compal LA-B481P ZBW00 Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:46:53Z",
+      "updated": "2026-12-23T10:46:53Z",
+      "release_id": 494422696,
+      "tag": "m-dell-inspiron-15-3531-compal-la-b481p-zb-098450",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3531_Compal_LA-B481P_ZBW00_Rev_2.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 3531 Compal LA-B481P ZBW00 Rev 2.0 Schematics.pdf",
+        "size": 1795382,
+        "sha256": "877f4b5448ee581302e20610519235a78155e248eb05742110c5bb94c6eeb498",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3531-compal-la-b481p-zb-098450/Dell_Inspiron_15_3531_Compal_LA-B481P_ZBW00_Rev_2.0_Schematics.pdf",
+        "asset_id": 927423074
+      }
+    },
     {
       "id": "dell-inspiron-15-3521-compal-la-9104p-re-c71905",
       "title": "Dell Inspiron 15 3521 Compal LA-9104P Rev 1.0 Schematics",
