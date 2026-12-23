@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:37:25Z",
+  "updated": "2026-12-23T14:37:40Z",
   "models": [
+    {
+      "id": "hp-8470p-calvin-uma-6050a2466401-mb-a01-ed88ed",
+      "title": "HP 8470P Calvin UMA 6050A2466401-MB-A01 PV 2012-11-01 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:37:33Z",
+      "updated": "2026-12-23T14:37:33Z",
+      "release_id": 494728264,
+      "tag": "m-hp-8470p-calvin-uma-6050a2466401-mb-a01-ed88ed",
+      "board": null,
+      "pdf": {
+        "name": "HP_8470P_Calvin_UMA_6050A2466401-MB-A01_PV_2012-11-01_Schematics.pdf",
+        "original_name": "HP 8470P Calvin UMA 6050A2466401-MB-A01 PV 2012-11-01 Schematics.pdf",
+        "size": 3412964,
+        "sha256": "20a7fb3a50662239a4c97d74f29f741eecbdbd9fd4d549f6a0cee94d13371455",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-8470p-calvin-uma-6050a2466401-mb-a01-ed88ed/HP_8470P_Calvin_UMA_6050A2466401-MB-A01_PV_2012-11-01_Schematics.pdf",
+        "asset_id": 928548896
+      }
+    },
     {
       "id": "hp-6220-6050a0066801-mb-a02-schematics-a898b7",
       "title": "HP 6220 6050a0066801-mb-a02 Schematics",
