@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:36Z",
+  "updated": "2026-12-23T12:10:46Z",
   "models": [
+    {
+      "id": "compal-la-f292p-dda30-boardview-61a757",
+      "title": "Compal_LA-F292P_DDA30_boardview",
+      "description": "",
+      "added": "2026-12-23T12:10:42Z",
+      "updated": "2026-12-23T12:10:42Z",
+      "release_id": 494526693,
+      "tag": "m-compal-la-f292p-dda30-boardview-61a757",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-F292P_DDA30_boardview.pdf",
+        "original_name": "Compal_LA-F292P_DDA30_boardview.pdf",
+        "size": 661009,
+        "sha256": "91580a8dc48c4d4d4306b08f8a8f73e4d9534359c7419bdf5bf385cb2fa40896",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-f292p-dda30-boardview-61a757/Compal_LA-F292P_DDA30_boardview.pdf",
+        "asset_id": 927825125
+      }
+    },
     {
       "id": "compal-la-7782p-e7a480",
       "title": "Compal_LA-7782P",
