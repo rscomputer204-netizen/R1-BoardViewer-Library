@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:02:30Z",
+  "updated": "2026-12-23T15:02:42Z",
   "models": [
+    {
+      "id": "hp-elitebook-folio-9470m-6050a2514101-sc-d88944",
+      "title": "HP Elitebook folio 9470m 6050A2514101 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:02:37Z",
+      "updated": "2026-12-23T15:02:37Z",
+      "release_id": 494764921,
+      "tag": "m-hp-elitebook-folio-9470m-6050a2514101-sc-d88944",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_folio_9470m_6050A2514101_Schematics.pdf",
+        "original_name": "HP Elitebook folio 9470m 6050A2514101 Schematics.pdf",
+        "size": 1241942,
+        "sha256": "7374fa1bde671e40b570cca1e6882e22b8c5e6df2d356ba3552d0dd3f589ccdb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-folio-9470m-6050a2514101-sc-d88944/HP_Elitebook_folio_9470m_6050A2514101_Schematics.pdf",
+        "asset_id": 928672445
+      }
+    },
     {
       "id": "hp-elitebook-8730w-inventec-absolut-rev-d843b0",
       "title": "HP Elitebook 8730W INVENTEC ABSOLUT Rev AX1 Schematics",
