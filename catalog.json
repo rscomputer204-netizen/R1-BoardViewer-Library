@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:36:30Z",
+  "updated": "2026-12-23T10:36:40Z",
   "models": [
+    {
+      "id": "compal-la-e132p-caz20-r1-0-boardview-pdf-add179",
+      "title": "Compal_LA-E132P_CAZ20_r1.0_boardview PDF",
+      "description": "",
+      "added": "2026-12-23T10:36:37Z",
+      "updated": "2026-12-23T10:36:37Z",
+      "release_id": 494410059,
+      "tag": "m-compal-la-e132p-caz20-r1-0-boardview-pdf-add179",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-E132P_CAZ20_r1.0_boardview_PDF.pdf",
+        "original_name": "Compal_LA-E132P_CAZ20_r1.0_boardview PDF .pdf",
+        "size": 614971,
+        "sha256": "b1d8e273cc788e4f11c4fac50be7e183a96dc8f9c5bb832720bb5b8e7b2b4441",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-e132p-caz20-r1-0-boardview-pdf-add179/Compal_LA-E132P_CAZ20_r1.0_boardview_PDF.pdf",
+        "asset_id": 927372645
+      }
+    },
     {
       "id": "compal-ls-d671p-r10-boardview-56a632",
       "title": "COMPAL LS-D671P-R10 (BOARDVIEW)",
