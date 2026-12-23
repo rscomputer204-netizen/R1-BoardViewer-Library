@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:10:56Z",
+  "updated": "2026-12-23T08:11:06Z",
   "models": [
+    {
+      "id": "b150-plus-rg-pdf-66d57b",
+      "title": "B150-PLUS RG PDF",
+      "description": "",
+      "added": "2026-12-23T08:11:01Z",
+      "updated": "2026-12-23T08:11:01Z",
+      "release_id": 494226513,
+      "tag": "m-b150-plus-rg-pdf-66d57b",
+      "board": null,
+      "pdf": {
+        "name": "B150-PLUS_RG_PDF.pdf",
+        "original_name": "B150-PLUS RG PDF.pdf",
+        "size": 4736132,
+        "sha256": "cd78cf90f714e0a1f54229bac4e1be5fca961805ded9c96b054d3f87071d43eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b150-plus-rg-pdf-66d57b/B150-PLUS_RG_PDF.pdf",
+        "asset_id": 926686749
+      }
+    },
     {
       "id": "asus-z97v-unlocked-782d3e",
       "title": "asus-z97v-unlocked",
