@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:43:54Z",
+  "updated": "2026-12-23T10:44:05Z",
   "models": [
+    {
+      "id": "dell-anote-2-0-intel-06234-sc-schemetics-35eb08",
+      "title": "Dell Anote 2.0 INTEL 06234-SC Schemetics",
+      "description": "",
+      "added": "2026-12-23T10:44:00Z",
+      "updated": "2026-12-23T10:44:00Z",
+      "release_id": 494419066,
+      "tag": "m-dell-anote-2-0-intel-06234-sc-schemetics-35eb08",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Anote_2.0_INTEL_06234-SC_Schemetics.pdf",
+        "original_name": "Dell Anote 2.0 INTEL 06234-SC Schemetics.pdf",
+        "size": 1290457,
+        "sha256": "7a1db835d055a8c1c58a626115b75868ed6561054adde852912e693b62d5ef74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-anote-2-0-intel-06234-sc-schemetics-35eb08/Dell_Anote_2.0_INTEL_06234-SC_Schemetics.pdf",
+        "asset_id": 927409099
+      }
+    },
     {
       "id": "dell-alienware-x15-r2-compal-hds50-la-l6-ccd725",
       "title": "Dell Alienware x15 R2 Compal HDS50 LA-L611P Rev 1.0 BoardView",
