@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:11:33Z",
+  "updated": "2026-12-23T11:11:47Z",
   "models": [
+    {
+      "id": "dell-latitude-5289-caz30-caz40-la-e112p-c7acdb",
+      "title": "Dell Latitude 5289 - CAZ30 CAZ40 LA-E112P Rev 0.1(X00) SKCLAPPY.IN",
+      "description": "",
+      "added": "2026-12-23T11:11:39Z",
+      "updated": "2026-12-23T11:11:39Z",
+      "release_id": 494453886,
+      "tag": "m-dell-latitude-5289-caz30-caz40-la-e112p-c7acdb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5289_-_CAZ30_CAZ40_LA-E112P_Rev_0.1_X00_SKCLAPPY.IN.pdf",
+        "original_name": "Dell Latitude 5289 - CAZ30 CAZ40 LA-E112P Rev 0.1(X00) SKCLAPPY.IN.pdf",
+        "size": 12119947,
+        "sha256": "7b51e32fc9238e978247f972bceb18eff194d47e6886051508b3de6658d92337",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5289-caz30-caz40-la-e112p-c7acdb/Dell_Latitude_5289_-_CAZ30_CAZ40_LA-E112P_Rev_0.1_X00_SKCLAPPY.IN.pdf",
+        "asset_id": 927546862
+      }
+    },
     {
       "id": "dell-latitude-3550-zal50-zal60-la-b072p-2d78ec",
       "title": "Dell Latitude 3550 ZAL50 ZAL60 LA-B072P LA-B071P r0.1",
