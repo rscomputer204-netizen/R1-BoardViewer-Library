@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:55:31Z",
+  "updated": "2026-12-23T14:55:46Z",
   "models": [
+    {
+      "id": "hp-dv6-dv7-amd-quanta-lx89-rev-1a-schema-27018e",
+      "title": "HP DV6 DV7 AMD Quanta LX89 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:55:40Z",
+      "updated": "2026-12-23T14:55:40Z",
+      "release_id": 494754641,
+      "tag": "m-hp-dv6-dv7-amd-quanta-lx89-rev-1a-schema-27018e",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6_DV7_AMD_Quanta_LX89_Rev_1A_Schematics.pdf",
+        "original_name": "HP DV6 DV7 AMD Quanta LX89 Rev 1A Schematics.pdf",
+        "size": 1322758,
+        "sha256": "321e66f836e93739f08941d2a408c34521a4fa87a9066f602b9e0ed62b88ab9d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-dv7-amd-quanta-lx89-rev-1a-schema-27018e/HP_DV6_DV7_AMD_Quanta_LX89_Rev_1A_Schematics.pdf",
+        "asset_id": 928636302
+      }
+    },
     {
       "id": "hp-dv4-compaq-presario-cq41-compal-la-41-f74461",
       "title": "HP DV4 Compaq Presario CQ41 Compal LA-4107P DIS Rev 1.0 Schematics",
