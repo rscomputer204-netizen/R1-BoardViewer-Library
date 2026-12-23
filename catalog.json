@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:06:06Z",
+  "updated": "2026-12-23T07:06:14Z",
   "models": [
+    {
+      "id": "a6km-r10-080205-377974",
+      "title": "A6KM_R10_080205",
+      "description": "",
+      "added": "2026-12-23T07:06:10Z",
+      "updated": "2026-12-23T07:06:10Z",
+      "release_id": 494156201,
+      "tag": "m-a6km-r10-080205-377974",
+      "board": null,
+      "pdf": {
+        "name": "A6KM_R10_080205.pdf",
+        "original_name": "A6KM_R10_080205.pdf",
+        "size": 1422594,
+        "sha256": "4e97545b14705e5f6a1e0a5534576a47c50be09755c8f6dd8665a4444612c8df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a6km-r10-080205-377974/A6KM_R10_080205.pdf",
+        "asset_id": 926406868
+      }
+    },
     {
       "id": "a6g-78a254",
       "title": "A6G",
