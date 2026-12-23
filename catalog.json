@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:41:27Z",
+  "updated": "2026-12-23T18:41:39Z",
   "models": [
+    {
+      "id": "usb2-0-board-compal-ls-f953p-rev-1-0-boa-ff3f23",
+      "title": "USB2.0 board Compal LS-F953P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:41:35Z",
+      "updated": "2026-12-23T18:41:35Z",
+      "release_id": 495058147,
+      "tag": "m-usb2-0-board-compal-ls-f953p-rev-1-0-boa-ff3f23",
+      "board": {
+        "name": "USB2.0_board_Compal_LS-F953P_Rev_1.0_BoardView.brd",
+        "original_name": "USB2.0 board Compal LS-F953P Rev 1.0 BoardView.BRD",
+        "size": 7164,
+        "sha256": "4c025bfda7739eb8f5ee78bf2c84656528e9449e1acd29f141e76cf9ab9885f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-usb2-0-board-compal-ls-f953p-rev-1-0-boa-ff3f23/USB2.0_board_Compal_LS-F953P_Rev_1.0_BoardView.brd",
+        "asset_id": 929774178
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-zl6-8d8e85",
       "title": "Quanta_zl6",
