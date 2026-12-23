@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:02Z",
+  "updated": "2026-12-23T08:26:12Z",
   "models": [
+    {
+      "id": "z62jm-unlocked-d871b0",
+      "title": "z62jm-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:26:07Z",
+      "updated": "2026-12-23T08:26:07Z",
+      "release_id": 494243982,
+      "tag": "m-z62jm-unlocked-d871b0",
+      "board": null,
+      "pdf": {
+        "name": "z62jm-unlocked.pdf",
+        "original_name": "z62jm-unlocked.pdf",
+        "size": 973404,
+        "sha256": "a8cd045949f86e9ad4010a74b1fd3315d0d8b99ccb5993706db1102d3bba9b4f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z62jm-unlocked-d871b0/z62jm-unlocked.pdf",
+        "asset_id": 926756367
+      }
+    },
     {
       "id": "z62h-unlocked-2a8fb6",
       "title": "z62h-unlocked",
