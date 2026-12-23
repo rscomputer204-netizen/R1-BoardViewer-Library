@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:01:29Z",
+  "updated": "2026-12-23T10:01:40Z",
   "models": [
+    {
+      "id": "compal-la-a971p-r0-3-schematics-2fb6e7",
+      "title": "COMPAL LA-A971P R0.3 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:01:34Z",
+      "updated": "2026-12-23T10:01:34Z",
+      "release_id": 494361624,
+      "tag": "m-compal-la-a971p-r0-3-schematics-2fb6e7",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-A971P_R0.3_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-A971P R0.3 SCHEMATICS.pdf",
+        "size": 2615588,
+        "sha256": "ba8761573de708ba42a16a2d91af898f8aa934e649edceab47d43804b6fabb7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-a971p-r0-3-schematics-2fb6e7/COMPAL_LA-A971P_R0.3_SCHEMATICS.pdf",
+        "asset_id": 927200860
+      }
+    },
     {
       "id": "compal-la-a921p-r1-0-schematics-a5f4f7",
       "title": "COMPAL LA-A921P R1.0 SCHEMATICS",
