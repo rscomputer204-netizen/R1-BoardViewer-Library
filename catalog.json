@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:20:45Z",
+  "updated": "2026-12-23T19:28:57Z",
   "models": [
+    {
+      "id": "z77-pro4-m-r1-05-80-mxgm30-a1a11-bdv-fz-0d2f64",
+      "title": "Z77 PRO4-M_R1.05 (80-MXGM30-A1A11) (BDV)(.FZ)",
+      "description": "",
+      "added": "2026-12-23T19:28:53Z",
+      "updated": "2026-12-23T19:28:53Z",
+      "release_id": 495118900,
+      "tag": "m-z77-pro4-m-r1-05-80-mxgm30-a1a11-bdv-fz-0d2f64",
+      "board": {
+        "name": "Z77_PRO4-M_R1.05_80-MXGM30-A1A11_BDV_.FZ.fz",
+        "original_name": "Z77 PRO4-M_R1.05 (80-MXGM30-A1A11) (BDV)(.FZ).fz",
+        "size": 437653,
+        "sha256": "40b02837de94843c805432e5cf01ad05f043d3d6552de3f7232c6b090200ce7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z77-pro4-m-r1-05-80-mxgm30-a1a11-bdv-fz-0d2f64/Z77_PRO4-M_R1.05_80-MXGM30-A1A11_BDV_.FZ.fz",
+        "asset_id": 929999921
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h310m-hdv-m-2-1-02-70-mxb720-a01-1d7147",
       "title": "Asrock H310M-HDV M.2_1.02(70-MXB720-A01)",
