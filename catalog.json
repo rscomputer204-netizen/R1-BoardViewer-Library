@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:24:46Z",
+  "updated": "2026-12-23T15:24:56Z",
   "models": [
+    {
+      "id": "hp-pavilion-g4-g6-quanta-r18d-dar18dmb6d-0a33d3",
+      "title": "HP Pavilion G4 G6 Quanta R18D DAR18DMB6D0, DAR18DMB6D1 Intel UMA-DISCRETE Schematics",
+      "description": "",
+      "added": "2026-12-23T15:24:52Z",
+      "updated": "2026-12-23T15:24:52Z",
+      "release_id": 494797301,
+      "tag": "m-hp-pavilion-g4-g6-quanta-r18d-dar18dmb6d-0a33d3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_G4_G6_Quanta_R18D_DAR18DMB6D0_DAR18DMB6D1_Intel_UMA-DISCRETE_Schematics.pdf",
+        "original_name": "HP Pavilion G4 G6 Quanta R18D DAR18DMB6D0, DAR18DMB6D1 Intel UMA-DISCRETE Schematics.pdf",
+        "size": 1124953,
+        "sha256": "fa743d065e23c627b96c42f30165e56be628ff6b68747fe693d607cdc7724707",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g4-g6-quanta-r18d-dar18dmb6d-0a33d3/HP_Pavilion_G4_G6_Quanta_R18D_DAR18DMB6D0_DAR18DMB6D1_Intel_UMA-DISCRETE_Schematics.pdf",
+        "asset_id": 928786148
+      }
+    },
     {
       "id": "hp-pavilion-g4-g6-g7-quanta-r33-da0r33mb-6d2cfb",
       "title": "HP Pavilion G4 G6 G7 Quanta R33 DA0R33MB6E0, DA0R33MB6F0, DA0R33MB6F1 Schemaics",
