@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:17:41Z",
+  "updated": "2026-12-23T13:17:53Z",
   "models": [
+    {
+      "id": "gigabyte-8s650gxm-p-rev-2-0-6cd166",
+      "title": "GIGABYTE 8S650GXM-P - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T13:17:48Z",
+      "updated": "2026-12-23T13:17:48Z",
+      "release_id": 494616061,
+      "tag": "m-gigabyte-8s650gxm-p-rev-2-0-6cd166",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8S650GXM-P_-_REV_2.0.pdf",
+        "original_name": "GIGABYTE 8S650GXM-P - REV 2.0.pdf",
+        "size": 760955,
+        "sha256": "ae2c146d7ee7f65e33e3e2ae37d0bc4c78bfcc1e612d0599acc1f8567b2abb90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8s650gxm-p-rev-2-0-6cd166/GIGABYTE_8S650GXM-P_-_REV_2.0.pdf",
+        "asset_id": 928143292
+      }
+    },
     {
       "id": "gigabyte-8s650gxm-rev-1-0-23ce57",
       "title": "GIGABYTE 8S650GXM - REV 1.0",
