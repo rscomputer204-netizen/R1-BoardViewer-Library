@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:04:54Z",
+  "updated": "2026-12-23T11:05:04Z",
   "models": [
+    {
+      "id": "dell-inspiron-m4010-ansenal-dj1-amd-uma-14e6b7",
+      "title": "Dell Inspiron M4010 ANSENAL DJ1 AMD UMA 09940-sc Schematics",
+      "description": "",
+      "added": "2026-12-23T11:04:59Z",
+      "updated": "2026-12-23T11:04:59Z",
+      "release_id": 494445587,
+      "tag": "m-dell-inspiron-m4010-ansenal-dj1-amd-uma-14e6b7",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M4010_ANSENAL_DJ1_AMD_UMA_09940-sc_Schematics.pdf",
+        "original_name": "Dell Inspiron M4010 ANSENAL DJ1 AMD UMA 09940-sc Schematics.pdf",
+        "size": 1015837,
+        "sha256": "24fed800eae62963c03726a97ec85a950e3986d28fa2dea6c583bb2369010f04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m4010-ansenal-dj1-amd-uma-14e6b7/Dell_Inspiron_M4010_ANSENAL_DJ1_AMD_UMA_09940-sc_Schematics.pdf",
+        "asset_id": 927514429
+      }
+    },
     {
       "id": "dell-inspiron-m531r-5535-compal-la-9103p-d31cf2",
       "title": "Dell Inspiron M531R-5535 Compal LA-9103P Rev 0.2 Schematics",
