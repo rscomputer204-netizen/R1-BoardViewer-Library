@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:51:27Z",
+  "updated": "2026-12-23T13:51:39Z",
   "models": [
+    {
+      "id": "gigabyte-ga-gc330ud-rev-1-0-ed6fa9",
+      "title": "GIGABYTE GA-GC330UD REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:51:34Z",
+      "updated": "2026-12-23T13:51:34Z",
+      "release_id": 494663100,
+      "tag": "m-gigabyte-ga-gc330ud-rev-1-0-ed6fa9",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-GC330UD_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-GC330UD REV. 1.0.pdf",
+        "size": 1069567,
+        "sha256": "5c28b3d9437e7b039c2e0ef4e8325b8a08d4edbc8f85d19b7251b5f8d49b0e2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-gc330ud-rev-1-0-ed6fa9/GIGABYTE_GA-GC330UD_REV._1.0.pdf",
+        "asset_id": 928315440
+      }
+    },
     {
       "id": "gigabyte-ga-g41mt-s2pt-rev-2-12-ebf53a",
       "title": "GIGABYTE GA-G41MT-S2PT REV 2.12",
