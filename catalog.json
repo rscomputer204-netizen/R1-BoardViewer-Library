@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:23Z",
+  "updated": "2026-12-23T07:19:33Z",
   "models": [
+    {
+      "id": "asus-eee-pc-1101ha-rev1-2-schematic-8ade25",
+      "title": "Asus Eee PC 1101HA Rev1.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:19:29Z",
+      "updated": "2026-12-23T07:19:29Z",
+      "release_id": 494173369,
+      "tag": "m-asus-eee-pc-1101ha-rev1-2-schematic-8ade25",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Eee_PC_1101HA_Rev1.2_schematic.pdf",
+        "original_name": "Asus Eee PC 1101HA Rev1.2 schematic.pdf",
+        "size": 838444,
+        "sha256": "88ec8da2b35b4fe04669395567af065ab996bab0726758375c22673a545f99a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-1101ha-rev1-2-schematic-8ade25/Asus_Eee_PC_1101HA_Rev1.2_schematic.pdf",
+        "asset_id": 926463681
+      }
+    },
     {
       "id": "asus-eee-pc-1015pe-rev1-2g-schematic-eb539d",
       "title": "Asus Eee PC 1015PE Rev1.2G schematic",
