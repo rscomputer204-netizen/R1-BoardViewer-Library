@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:51:15Z",
+  "updated": "2026-12-23T14:51:27Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c500-compal-la-3341p-08fea2",
+      "title": "HP Compaq Presario C500 Compal LA-3341P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:51:22Z",
+      "updated": "2026-12-23T14:51:22Z",
+      "release_id": 494748565,
+      "tag": "m-hp-compaq-presario-c500-compal-la-3341p-08fea2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_C500_Compal_LA-3341P_Rev_0.2_Schematics.pdf",
+        "original_name": "HP Compaq Presario C500 Compal LA-3341P Rev 0.2 Schematics.pdf",
+        "size": 670226,
+        "sha256": "5e154b731b370dccd1419236d3334b87a9fde8e6d4582716ce8f1b2341007df9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c500-compal-la-3341p-08fea2/HP_Compaq_Presario_C500_Compal_LA-3341P_Rev_0.2_Schematics.pdf",
+        "asset_id": 928615268
+      }
+    },
     {
       "id": "hp-compaq-presario-c300-compal-la-3342p-7a6714",
       "title": "HP Compaq Presario C300 Compal LA-3342P Rev 1.0 Schematics",
