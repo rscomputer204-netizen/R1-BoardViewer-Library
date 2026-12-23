@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:44:36Z",
+  "updated": "2026-12-23T10:44:47Z",
   "models": [
+    {
+      "id": "dell-g3-3579-cal53-la-f611p-cad-9241c0",
+      "title": "Dell G3 3579 CAL53 LA-F611P (.cad)",
+      "description": "",
+      "added": "2026-12-23T10:44:41Z",
+      "updated": "2026-12-23T10:44:41Z",
+      "release_id": 494419952,
+      "tag": "m-dell-g3-3579-cal53-la-f611p-cad-9241c0",
+      "board": {
+        "name": "Dell_G3_3579_CAL53_LA-F611P_.cad.cad",
+        "original_name": "Dell G3 3579 CAL53 LA-F611P (.cad) .cad",
+        "size": 3094661,
+        "sha256": "d2286e1c876fbee929ec304f597e16ae48f8a57ec348aef28ec2af5de81285df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-g3-3579-cal53-la-f611p-cad-9241c0/Dell_G3_3579_CAL53_LA-F611P_.cad.cad",
+        "asset_id": 927412721
+      },
+      "pdf": null
+    },
     {
       "id": "dell-e6230-la-7731p-dalmore-12-uma-0830-2d693f",
       "title": "Dell E6230 LA-7731P DALMORE_12_UMA_0830_GERBER",
