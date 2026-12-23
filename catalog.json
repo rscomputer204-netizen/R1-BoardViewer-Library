@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:32:43Z",
+  "updated": "2026-12-23T17:32:57Z",
   "models": [
+    {
+      "id": "cat-s60-cat-s60-user-guide-e72d1b",
+      "title": "Cat S60 - Cat S60 User Guide",
+      "description": "",
+      "added": "2026-12-23T17:32:53Z",
+      "updated": "2026-12-23T17:32:53Z",
+      "release_id": 494970393,
+      "tag": "m-cat-s60-cat-s60-user-guide-e72d1b",
+      "board": null,
+      "pdf": {
+        "name": "Cat_S60_-_Cat_S60_User_Guide.pdf",
+        "original_name": "Cat S60 - Cat S60 User Guide.pdf",
+        "size": 1816673,
+        "sha256": "2f62c2e04f998701e08b3d6e53366f6f5f620d7fb9e14de32873f0c8f96f9223",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-s60-cat-s60-user-guide-e72d1b/Cat_S60_-_Cat_S60_User_Guide.pdf",
+        "asset_id": 929442667
+      }
+    },
     {
       "id": "cat-s50-c00c5c",
       "title": "CAT S50",
