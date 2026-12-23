@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:46Z",
+  "updated": "2026-12-23T08:22:56Z",
   "models": [
+    {
+      "id": "toshiba-satellite-pro-l40-asus-teresa-re-4ab3fa",
+      "title": "Toshiba Satellite Pro L40 ASUS TERESA Rev1.1 schematic",
+      "description": "",
+      "added": "2026-12-23T08:22:52Z",
+      "updated": "2026-12-23T08:22:52Z",
+      "release_id": 494239919,
+      "tag": "m-toshiba-satellite-pro-l40-asus-teresa-re-4ab3fa",
+      "board": null,
+      "pdf": {
+        "name": "Toshiba_Satellite_Pro_L40_ASUS_TERESA_Rev1.1_schematic.pdf",
+        "original_name": "Toshiba Satellite Pro L40 ASUS TERESA Rev1.1 schematic.pdf",
+        "size": 918246,
+        "sha256": "c150e24cd04e79f0fd43fea353ad9498a27ffaa5820eff27699a198e2c5a21f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-toshiba-satellite-pro-l40-asus-teresa-re-4ab3fa/Toshiba_Satellite_Pro_L40_ASUS_TERESA_Rev1.1_schematic.pdf",
+        "asset_id": 926741382
+      }
+    },
     {
       "id": "tm2420-13075c",
       "title": "TM2420",
