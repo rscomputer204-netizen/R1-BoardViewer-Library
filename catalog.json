@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:30:54Z",
+  "updated": "2026-12-23T17:31:06Z",
   "models": [
+    {
+      "id": "cat-b15q-e0bb84",
+      "title": "CAT B15Q",
+      "description": "",
+      "added": "2026-12-23T17:31:02Z",
+      "updated": "2026-12-23T17:31:02Z",
+      "release_id": 494967948,
+      "tag": "m-cat-b15q-e0bb84",
+      "board": null,
+      "pdf": {
+        "name": "CAT_B15Q.pdf",
+        "original_name": "CAT B15Q.pdf",
+        "size": 1159700,
+        "sha256": "9b5885574d5496bdd80865a65d0b7f56111939c91ddd5618c5d1cdb82ef21812",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-b15q-e0bb84/CAT_B15Q.pdf",
+        "asset_id": 929434108
+      }
+    },
     {
       "id": "cat-b15q-dual-sim-e14e94",
       "title": "CAT B15Q Dual sim",
