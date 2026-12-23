@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:34:31Z",
+  "updated": "2026-12-23T18:34:42Z",
   "models": [
+    {
+      "id": "aspire-5332-5732-5732z-7715-314214",
+      "title": "Aspire 5332-5732-5732Z-7715",
+      "description": "",
+      "added": "2026-12-23T18:34:38Z",
+      "updated": "2026-12-23T18:34:38Z",
+      "release_id": 495049766,
+      "tag": "m-aspire-5332-5732-5732z-7715-314214",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5332-5732-5732Z-7715.pdf",
+        "original_name": "Aspire 5332-5732-5732Z-7715.pdf",
+        "size": 670649,
+        "sha256": "251ce40c9a3e2e9c8fb3b757fb401f889201103e110eebf37b3bb0b57edcc383",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5332-5732-5732z-7715-314214/Aspire_5332-5732-5732Z-7715.pdf",
+        "asset_id": 929741402
+      }
+    },
     {
       "id": "aspire-1450-ferrari-3000-quanta-z13-33c706",
       "title": "Aspire 1450_Ferrari 3000_Quanta_Z13",
