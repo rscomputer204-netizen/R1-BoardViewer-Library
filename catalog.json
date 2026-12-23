@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:19:44Z",
+  "updated": "2026-12-23T13:19:56Z",
   "models": [
+    {
+      "id": "gigabyte-8sr533p-rev-3-0-f97be8",
+      "title": "GIGABYTE 8SR533P - REV 3.0",
+      "description": "",
+      "added": "2026-12-23T13:19:52Z",
+      "updated": "2026-12-23T13:19:52Z",
+      "release_id": 494618982,
+      "tag": "m-gigabyte-8sr533p-rev-3-0-f97be8",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SR533P_-_REV_3.0.pdf",
+        "original_name": "GIGABYTE 8SR533P - REV 3.0.pdf",
+        "size": 761395,
+        "sha256": "adcf0c43b6ec5454240e55e25a3b632f4c1cc81fa8f2b6e9691984918c990b51",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8sr533p-rev-3-0-f97be8/GIGABYTE_8SR533P_-_REV_3.0.pdf",
+        "asset_id": 928153571
+      }
+    },
     {
       "id": "gigabyte-8sr533-rev-2-0-a7553f",
       "title": "GIGABYTE 8SR533 - REV 2.0",
