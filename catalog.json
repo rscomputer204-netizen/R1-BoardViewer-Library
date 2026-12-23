@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:23:07Z",
+  "updated": "2026-12-23T17:23:20Z",
   "models": [
+    {
+      "id": "bd-u9-l3-c-a3-v1-0-92a5d8",
+      "title": "BD_U9_L3_C_A3_V1.0",
+      "description": "",
+      "added": "2026-12-23T17:23:16Z",
+      "updated": "2026-12-23T17:23:16Z",
+      "release_id": 494958093,
+      "tag": "m-bd-u9-l3-c-a3-v1-0-92a5d8",
+      "board": null,
+      "pdf": {
+        "name": "BD_U9_L3_C_A3_V1.0.pdf",
+        "original_name": "BD_U9_L3_C_A3_V1.0.pdf",
+        "size": 326716,
+        "sha256": "5e732078d5dcebd48daab921cb9b334b4ec47a241abf846399063abf51c3ef96",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bd-u9-l3-c-a3-v1-0-92a5d8/BD_U9_L3_C_A3_V1.0.pdf",
+        "asset_id": 929395481
+      }
+    },
     {
       "id": "band-2-pdf-um-468c1a",
       "title": "Band 2 PDF UM",
