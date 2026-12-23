@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:33:15Z",
+  "updated": "2026-12-23T11:33:27Z",
   "models": [
+    {
+      "id": "dell-schematic-inspiron-6400-1505-ea01e5",
+      "title": "Dell Schematic Inspiron 6400_1505",
+      "description": "",
+      "added": "2026-12-23T11:33:22Z",
+      "updated": "2026-12-23T11:33:22Z",
+      "release_id": 494480590,
+      "tag": "m-dell-schematic-inspiron-6400-1505-ea01e5",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Schematic_Inspiron_6400_1505.pdf",
+        "original_name": "Dell Schematic Inspiron 6400_1505.pdf",
+        "size": 1914505,
+        "sha256": "8618becdb40b3031f101b720bb9f5cc077ca6382b4fe5a51c73098ba405f20b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-schematic-inspiron-6400-1505-ea01e5/Dell_Schematic_Inspiron_6400_1505.pdf",
+        "asset_id": 927645766
+      }
+    },
     {
       "id": "dell-precision-m6500-xm2-da0xm2mbag-rev-bb652f",
       "title": "Dell Precision M6500 XM2 DA0XM2MBAG REV D Schematics",
