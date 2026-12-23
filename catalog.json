@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:35:41Z",
+  "updated": "2026-12-23T14:35:53Z",
   "models": [
+    {
+      "id": "hp-440-g2-la-b181p-rev-0-5-schematics-0a3bfc",
+      "title": "HP 440 G2 LA-B181P Rev 0.5 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:35:48Z",
+      "updated": "2026-12-23T14:35:48Z",
+      "release_id": 494725675,
+      "tag": "m-hp-440-g2-la-b181p-rev-0-5-schematics-0a3bfc",
+      "board": null,
+      "pdf": {
+        "name": "HP_440_G2_LA-B181P_Rev_0.5_Schematics.pdf",
+        "original_name": "HP 440 G2 LA-B181P Rev 0.5 Schematics.pdf",
+        "size": 973558,
+        "sha256": "9bdbf43e3967f3ebbfb3f59013f9ca42d89df17e914cadcbb32d2aed8408971a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-440-g2-la-b181p-rev-0-5-schematics-0a3bfc/HP_440_G2_LA-B181P_Rev_0.5_Schematics.pdf",
+        "asset_id": 928540070
+      }
+    },
     {
       "id": "hp-430-431-435-630-cq43-foxconn-chicago-2cbbaa",
       "title": "HP 430 - 431 - 435 - 630 CQ43 FOXCONN CHICAGO MONTEVINA UMA TPN-F101TPN-F102 Rev 0.1 Schem",
