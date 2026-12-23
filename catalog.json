@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:43:29Z",
+  "updated": "2026-12-23T17:43:43Z",
   "models": [
+    {
+      "id": "e1085t-service-manual-d64c28",
+      "title": "E1085T Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:43:37Z",
+      "updated": "2026-12-23T17:43:37Z",
+      "release_id": 494984166,
+      "tag": "m-e1085t-service-manual-d64c28",
+      "board": null,
+      "pdf": {
+        "name": "E1085T_Service_Manual.pdf",
+        "original_name": "E1085T Service Manual.pdf",
+        "size": 3044488,
+        "sha256": "9a6860a9ea20ba3246c1203b8a2033f4a1dc777761d4dad26996a5778a7111d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1085t-service-manual-d64c28/E1085T_Service_Manual.pdf",
+        "asset_id": 929493971
+      }
+    },
     {
       "id": "e1081-service-manual-6c5475",
       "title": "E1081 Service Manual",
