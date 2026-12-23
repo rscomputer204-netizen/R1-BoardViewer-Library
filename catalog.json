@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:10:02Z",
+  "updated": "2026-12-23T14:10:14Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z170x-ud3-ultra-rev-1-0-pdf-d8a87e",
+      "title": "GIGABYTE GA-Z170X-UD3 ULTRA REV. 1.0 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:10:09Z",
+      "updated": "2026-12-23T14:10:09Z",
+      "release_id": 494689163,
+      "tag": "m-gigabyte-ga-z170x-ud3-ultra-rev-1-0-pdf-d8a87e",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z170X-UD3_ULTRA_REV._1.0_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z170X-UD3 ULTRA REV. 1.0 (PDF BOARDVIEW).pdf",
+        "size": 2015013,
+        "sha256": "f50529ddfe70351825fd980adfcbcea78fa8f8eae4eeebe575b6d8f86f472784",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z170x-ud3-ultra-rev-1-0-pdf-d8a87e/GIGABYTE_GA-Z170X-UD3_ULTRA_REV._1.0_PDF_BOARDVIEW.pdf",
+        "asset_id": 928410117
+      }
+    },
     {
       "id": "gigabyte-ga-z170x-soc-force-rev-1-0-pdf-697610",
       "title": "GIGABYTE GA-Z170X-SOC FORCE REV. 1.0 (PDF BOARDVIEW)",
