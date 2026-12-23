@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:43:12Z",
+  "updated": "2026-12-23T18:43:26Z",
   "models": [
+    {
+      "id": "zq1-mb-c-16a436",
+      "title": "ZQ1-MB-C",
+      "description": "",
+      "added": "2026-12-23T18:43:21Z",
+      "updated": "2026-12-23T18:43:21Z",
+      "release_id": 495060187,
+      "tag": "m-zq1-mb-c-16a436",
+      "board": {
+        "name": "ZQ1-MB-C.brd",
+        "original_name": "ZQ1-MB-C.brd",
+        "size": 344640,
+        "sha256": "20950c1838369977b7fe14b9d78cb8aceb2d1e9b6cb4b3586fa00454f74f3902",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zq1-mb-c-16a436/ZQ1-MB-C.brd",
+        "asset_id": 929781768
+      },
+      "pdf": null
+    },
     {
       "id": "zh6-pb-fd4bb5",
       "title": "ZH6-PB",
