@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:28:41Z",
+  "updated": "2026-12-23T17:28:54Z",
   "models": [
+    {
+      "id": "c3530-service-schematics-rev0-8-efrcom-159c04",
+      "title": "C3530 Service Schematics rev0.8_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:28:50Z",
+      "updated": "2026-12-23T17:28:50Z",
+      "release_id": 494965077,
+      "tag": "m-c3530-service-schematics-rev0-8-efrcom-159c04",
+      "board": null,
+      "pdf": {
+        "name": "C3530_Service_Schematics_rev0.8_efrcom.pdf",
+        "original_name": "C3530 Service Schematics rev0.8_efrcom.pdf",
+        "size": 365754,
+        "sha256": "964f10212ce8cc47195e27f8274a008014cdddb98b11417f60db5a0ab5a313e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c3530-service-schematics-rev0-8-efrcom-159c04/C3530_Service_Schematics_rev0.8_efrcom.pdf",
+        "asset_id": 929423548
+      }
+    },
     {
       "id": "c3300k-c3303k-service-manual-1430c7",
       "title": "C3300K C3303K Service Manual",
