@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:20:26Z",
+  "updated": "2026-12-23T11:20:35Z",
   "models": [
+    {
+      "id": "dell-latitude-e5430-korbel-14-uma-compal-704128",
+      "title": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7903P Rev 1.0 (A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:20:31Z",
+      "updated": "2026-12-23T11:20:31Z",
+      "release_id": 494465124,
+      "tag": "m-dell-latitude-e5430-korbel-14-uma-compal-704128",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5430_Korbel_14_UMA_Compal_LA-7903P_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7903P Rev 1.0 (A00) Schematics.pdf",
+        "size": 945921,
+        "sha256": "7166cffaef5c50020fa0a7ee987f2c00721428a8d79cd19945e7ebbb28e122f5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5430-korbel-14-uma-compal-704128/Dell_Latitude_E5430_Korbel_14_UMA_Compal_LA-7903P_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927587453
+      }
+    },
     {
       "id": "dell-latitude-e5430-korbel-14-uma-compal-394df2",
       "title": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7901P Rev 1.0 Schematics",
