@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:29:55Z",
+  "updated": "2026-12-23T07:30:03Z",
   "models": [
+    {
+      "id": "asus-k40aa-rev1-2-schematic-diagram-4d5fe8",
+      "title": "Asus K40AA Rev1.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:29:59Z",
+      "updated": "2026-12-23T07:29:59Z",
+      "release_id": 494184090,
+      "tag": "m-asus-k40aa-rev1-2-schematic-diagram-4d5fe8",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K40AA_Rev1.2_Schematic_Diagram.pdf",
+        "original_name": "Asus K40AA Rev1.2 Schematic Diagram.pdf",
+        "size": 937770,
+        "sha256": "14f404ed76e6f22cca2d8c60411e66b56598b644732853a812282106e8dde975",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40aa-rev1-2-schematic-diagram-4d5fe8/Asus_K40AA_Rev1.2_Schematic_Diagram.pdf",
+        "asset_id": 926509603
+      }
+    },
     {
       "id": "asus-k40aa-rev-r1-0-38cab4",
       "title": "ASUS K40AA REV R1.0",
