@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:23:25Z",
+  "updated": "2026-12-23T13:23:36Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ge800-rev-1-1-dd4d9f",
+      "title": "GIGABYTE GA-8GE800 - REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:23:32Z",
+      "updated": "2026-12-23T13:23:32Z",
+      "release_id": 494624227,
+      "tag": "m-gigabyte-ga-8ge800-rev-1-1-dd4d9f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8GE800_-_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-8GE800 - REV 1.1.pdf",
+        "size": 1284857,
+        "sha256": "2d01b1cfa02bd720857135734cb7d3b90d44b71d67d7bb79f75370687ddf9778",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ge800-rev-1-1-dd4d9f/GIGABYTE_GA-8GE800_-_REV_1.1.pdf",
+        "asset_id": 928171751
+      }
+    },
     {
       "id": "gigabyte-ga-8ge667-rev-1-0-d8c1ab",
       "title": "GIGABYTE GA-8GE667 - REV 1.0",
