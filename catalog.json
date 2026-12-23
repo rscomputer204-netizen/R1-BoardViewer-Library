@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:58:54Z",
+  "updated": "2026-12-23T10:59:04Z",
   "models": [
+    {
+      "id": "dell-inspiron-3650-3250-wistron-tahoe-mt-aec4de",
+      "title": "Dell Inspiron 3650_3250 Wistron Tahoe_MT 14088-1 Rev -1",
+      "description": "",
+      "added": "2026-12-23T10:59:00Z",
+      "updated": "2026-12-23T10:59:00Z",
+      "release_id": 494437818,
+      "tag": "m-dell-inspiron-3650-3250-wistron-tahoe-mt-aec4de",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_3650_3250_Wistron_Tahoe_MT_14088-1_Rev_-1.pdf",
+        "original_name": "Dell Inspiron 3650_3250  Wistron Tahoe_MT 14088-1 Rev -1 .pdf",
+        "size": 1815068,
+        "sha256": "5c12020cd8c1933da3c9c334fce234339122ca242c3d04441aa8becb988f68bd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-3650-3250-wistron-tahoe-mt-aec4de/Dell_Inspiron_3650_3250_Wistron_Tahoe_MT_14088-1_Rev_-1.pdf",
+        "asset_id": 927482732
+      }
+    },
     {
       "id": "dell-inspiron-3520-10316-1-dv15-hr-48-4i-a25d83",
       "title": "Dell Inspiron 3520 10316-1 DV15 HR 48.4IP16.011 Schematics",
