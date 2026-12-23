@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:47:18Z",
+  "updated": "2026-12-23T16:47:28Z",
   "models": [
+    {
+      "id": "03-circuit-description-c0f7ef",
+      "title": "03_Circuit Description",
+      "description": "",
+      "added": "2026-12-23T16:47:25Z",
+      "updated": "2026-12-23T16:47:25Z",
+      "release_id": 494910774,
+      "tag": "m-03-circuit-description-c0f7ef",
+      "board": null,
+      "pdf": {
+        "name": "03_Circuit_Description.pdf",
+        "original_name": "03_Circuit Description.pdf",
+        "size": 45560,
+        "sha256": "661f1bb086ba1c61691642f06de80e723b024612bd189e91e302cd4ea35fb313",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-03-circuit-description-c0f7ef/03_Circuit_Description.pdf",
+        "asset_id": 929208666
+      }
+    },
     {
       "id": "2-67f686",
       "title": "2",
