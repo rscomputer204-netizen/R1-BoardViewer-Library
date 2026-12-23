@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:38:38Z",
+  "updated": "2026-12-23T12:38:49Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-pi1505-uniwill-l50ii0-re-a22f62",
+      "title": "Fujitsu Siemens Pi1505 Uniwill L50II0 RevB Schematic",
+      "description": "",
+      "added": "2026-12-23T12:38:45Z",
+      "updated": "2026-12-23T12:38:45Z",
+      "release_id": 494562920,
+      "tag": "m-fujitsu-siemens-pi1505-uniwill-l50ii0-re-a22f62",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Pi1505_Uniwill_L50II0_RevB_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Pi1505 Uniwill L50II0 RevB Schematic.pdf",
+        "size": 682213,
+        "sha256": "056ee7cd08ec8fb5fd35c77ee4f273d9cde12f170e3563c167286dad8c4215db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-pi1505-uniwill-l50ii0-re-a22f62/Fujitsu_Siemens_Pi1505_Uniwill_L50II0_RevB_Schematic.pdf",
+        "asset_id": 927958919
+      }
+    },
     {
       "id": "fujitsu-siemens-pa2510-uniwill-l53ri0-re-76ee94",
       "title": "Fujitsu Siemens Pa2510 Uniwill L53RI0 RevB0.0 Schematic",
