@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:37:28Z",
+  "updated": "2026-12-23T08:37:36Z",
   "models": [
+    {
+      "id": "compal-la-1381-r2b-schematics-fee6ce",
+      "title": "COMPAL LA-1381 R2B SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:37:32Z",
+      "updated": "2026-12-23T08:37:32Z",
+      "release_id": 494257579,
+      "tag": "m-compal-la-1381-r2b-schematics-fee6ce",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1381_R2B_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1381 R2B SCHEMATICS.pdf",
+        "size": 1000932,
+        "sha256": "2138132ec8df6f70d244afa6485317c8ab15b98903649f499e94d23822844bd3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1381-r2b-schematics-fee6ce/COMPAL_LA-1381_R2B_SCHEMATICS.pdf",
+        "asset_id": 926807618
+      }
+    },
     {
       "id": "compal-la-1371-r1b-schematics-4582f1",
       "title": "COMPAL LA-1371 R1B SCHEMATICS",
