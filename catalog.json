@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:08Z",
+  "updated": "2026-12-23T07:50:17Z",
   "models": [
+    {
+      "id": "asus-v6j-rev2-0-schematic-diagram-93399e",
+      "title": "ASUS V6J Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:50:12Z",
+      "updated": "2026-12-23T07:50:12Z",
+      "release_id": 494204909,
+      "tag": "m-asus-v6j-rev2-0-schematic-diagram-93399e",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_V6J_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS V6J Rev2.0 Schematic Diagram.pdf",
+        "size": 947981,
+        "sha256": "240d3d995ebc000af00f387cd944a9a4c774d1683d187ece1445ea90042d858e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-v6j-rev2-0-schematic-diagram-93399e/ASUS_V6J_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926599879
+      }
+    },
     {
       "id": "asus-ux560uq-ux560ux-repair-guide-868422",
       "title": "Asus UX560UQ UX560UX Repair Guide",
