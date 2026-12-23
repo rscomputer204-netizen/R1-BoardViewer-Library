@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:51:20Z",
+  "updated": "2026-12-23T06:51:27Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m38-dvt1-fcdef7",
+      "title": "scheme-apple-macbook-m38_dvt1",
+      "description": "",
+      "added": "2026-12-23T06:51:23Z",
+      "updated": "2026-12-23T06:51:23Z",
+      "release_id": 494142157,
+      "tag": "m-scheme-apple-macbook-m38-dvt1-fcdef7",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m38_dvt1.pdf",
+        "original_name": "scheme-apple-macbook-m38_dvt1.pdf",
+        "size": 1526905,
+        "sha256": "26d7b7bb74790e9cd48750deb11ce8756955c38fca07fd10ab40d9f063a2759b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m38-dvt1-fcdef7/scheme-apple-macbook-m38_dvt1.pdf",
+        "asset_id": 926341929
+      }
+    },
     {
       "id": "scheme-apple-macbook-m23-c98a37",
       "title": "scheme-apple-macbook-m23",
