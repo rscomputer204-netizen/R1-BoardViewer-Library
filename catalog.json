@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:31Z",
+  "updated": "2026-12-23T13:11:42Z",
   "models": [
+    {
+      "id": "gigabyte-8gpnxp-duo-rev-1-01-86f39b",
+      "title": "GIGABYTE 8GPNXP DUO - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:11:38Z",
+      "updated": "2026-12-23T13:11:38Z",
+      "release_id": 494607088,
+      "tag": "m-gigabyte-8gpnxp-duo-rev-1-01-86f39b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8GPNXP_DUO_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE 8GPNXP DUO - REV 1.01.pdf",
+        "size": 1775412,
+        "sha256": "2588429adde4f8598acfb8ae718569488e84a10b0b07a63afeafd0d6760185fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8gpnxp-duo-rev-1-01-86f39b/GIGABYTE_8GPNXP_DUO_-_REV_1.01.pdf",
+        "asset_id": 928114685
+      }
+    },
     {
       "id": "gigabyte-8gem800-rev-1-0-79b6eb",
       "title": "GIGABYTE 8GEM800 - REV 1.0",
