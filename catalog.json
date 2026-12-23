@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:54:17Z",
+  "updated": "2026-12-23T11:54:28Z",
   "models": [
+    {
+      "id": "ipkbl-sc-92f1df",
+      "title": "IPKBL-SC",
+      "description": "",
+      "added": "2026-12-23T11:54:23Z",
+      "updated": "2026-12-23T11:54:23Z",
+      "release_id": 494506437,
+      "tag": "m-ipkbl-sc-92f1df",
+      "board": null,
+      "pdf": {
+        "name": "IPKBL-SC.pdf",
+        "original_name": "IPKBL-SC.pdf",
+        "size": 2071483,
+        "sha256": "0c9b815fe91ba7d2ff245365a0a4bd154c29ebd7c1053e1d2555693d3059fb55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ipkbl-sc-92f1df/IPKBL-SC.pdf",
+        "asset_id": 927749274
+      }
+    },
     {
       "id": "ins-5420-213264-a00-2nd-pcb-ddr4-pdf-269211",
       "title": "Ins 5420 213264_A00_2ND PCB_DDR4 PDF",
