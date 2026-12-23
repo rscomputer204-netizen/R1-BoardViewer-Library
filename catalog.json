@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:49:38Z",
+  "updated": "2026-12-23T17:49:53Z",
   "models": [
+    {
+      "id": "e2370product-specification-c62877",
+      "title": "E2370Product Specification",
+      "description": "",
+      "added": "2026-12-23T17:49:47Z",
+      "updated": "2026-12-23T17:49:47Z",
+      "release_id": 494992028,
+      "tag": "m-e2370product-specification-c62877",
+      "board": null,
+      "pdf": {
+        "name": "E2370Product_Specification.pdf",
+        "original_name": "E2370Product Specification.pdf",
+        "size": 984387,
+        "sha256": "bb0fbba39c5c24993d8a97d18e6d5206fc7d6954ae9ff4cdb1c8694cdd76f6e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370product-specification-c62877/E2370Product_Specification.pdf",
+        "asset_id": 929525296
+      }
+    },
     {
       "id": "e2370part-list-526500",
       "title": "E2370Part List",
