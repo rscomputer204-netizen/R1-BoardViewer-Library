@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:35:41Z",
+  "updated": "2026-12-23T12:35:53Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pro-v3405-wistron-ac0f40",
+      "title": "Fujitsu Siemens Amilo Pro V3405 Wistron X40 Rev-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:35:48Z",
+      "updated": "2026-12-23T12:35:48Z",
+      "release_id": 494559031,
+      "tag": "m-fujitsu-siemens-amilo-pro-v3405-wistron-ac0f40",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pro_V3405_Wistron_X40_Rev-1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pro V3405 Wistron X40 Rev-1 Schematic.pdf",
+        "size": 743761,
+        "sha256": "d854ac218276352548afcdd83f9a04d15075fba40c216ab4c4612720ba1d48c3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pro-v3405-wistron-ac0f40/Fujitsu_Siemens_Amilo_Pro_V3405_Wistron_X40_Rev-1_Schematic.pdf",
+        "asset_id": 927944567
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pro-v3205-quanta-d-d8fbe1",
       "title": "Fujitsu Siemens Amilo Pro V3205 Quanta DW1 Rev1A Schematic",
