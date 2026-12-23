@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:21Z",
+  "updated": "2026-12-23T10:51:31Z",
   "models": [
+    {
+      "id": "dell-inspiron-17r-n7110-quanta-v03a-dis-c84b93",
+      "title": "Dell Inspiron 17R N7110 Quanta V03A DIS_UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:27Z",
+      "updated": "2026-12-23T10:51:27Z",
+      "release_id": 494428386,
+      "tag": "m-dell-inspiron-17r-n7110-quanta-v03a-dis-c84b93",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_17R_N7110_Quanta_V03A_DIS_UMA_Schematics.pdf",
+        "original_name": "Dell Inspiron 17R N7110 Quanta V03A DIS_UMA Schematics.pdf",
+        "size": 1111422,
+        "sha256": "1f11b0201880971c7b260c09dec2c252db9ed36e0d9d45f308f051a8148307e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-17r-n7110-quanta-v03a-dis-c84b93/Dell_Inspiron_17R_N7110_Quanta_V03A_DIS_UMA_Schematics.pdf",
+        "asset_id": 927445031
+      }
+    },
     {
       "id": "dell-inspiron-17r-n7110-quanta-r03-v03-u-083303",
       "title": "Dell Inspiron 17R N7110 Quanta R03_V03 UMA DAORO3MB6E0 Rev E Schematics",
