@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:35:36Z",
+  "updated": "2026-12-23T15:35:53Z",
   "models": [
+    {
+      "id": "hp-probook-4525s-wistron-patek-uma-schem-de1f90",
+      "title": "HP ProBook 4525S Wistron Patek UMA Schematic",
+      "description": "",
+      "added": "2026-12-23T15:35:46Z",
+      "updated": "2026-12-23T15:35:46Z",
+      "release_id": 494812603,
+      "tag": "m-hp-probook-4525s-wistron-patek-uma-schem-de1f90",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4525S_Wistron_Patek_UMA_Schematic.pdf",
+        "original_name": "HP ProBook 4525S Wistron Patek UMA Schematic.pdf",
+        "size": 1318287,
+        "sha256": "24999a4b660a61fd1d23bd644a1a040a3bce6f8b7f77957de6dd4602e5e64a25",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4525s-wistron-patek-uma-schem-de1f90/HP_ProBook_4525S_Wistron_Patek_UMA_Schematic.pdf",
+        "asset_id": 928843353
+      }
+    },
     {
       "id": "hp-probook-4525s-wistron-patek-dis-schem-ebd3d8",
       "title": "HP ProBook 4525S Wistron Patek DIS Schematics",
