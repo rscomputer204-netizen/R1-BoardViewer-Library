@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:59Z",
+  "updated": "2026-12-23T11:19:10Z",
   "models": [
+    {
+      "id": "dell-latitude-e5400-foose-14-intel-discr-db7239",
+      "title": "Dell Latitude E5400 FOOSE 14 INTEL Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:19:06Z",
+      "updated": "2026-12-23T11:19:06Z",
+      "release_id": 494463203,
+      "tag": "m-dell-latitude-e5400-foose-14-intel-discr-db7239",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5400_FOOSE_14_INTEL_Discrete_Schematics.pdf",
+        "original_name": "Dell Latitude E5400 FOOSE 14 INTEL Discrete Schematics.pdf",
+        "size": 2064473,
+        "sha256": "70f620cf7a35e0d7fce19bba7677f7ab09c8e2767768700ede8e3b06bfb99924",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5400-foose-14-intel-discr-db7239/Dell_Latitude_E5400_FOOSE_14_INTEL_Discrete_Schematics.pdf",
+        "asset_id": 927581189
+      }
+    },
     {
       "id": "dell-latitude-e4310-compal-la-5691p-sche-252d45",
       "title": "Dell Latitude E4310 Compal LA-5691P Schematics",
