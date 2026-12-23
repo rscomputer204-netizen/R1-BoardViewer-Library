@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:07Z",
+  "updated": "2026-12-23T07:20:16Z",
   "models": [
+    {
+      "id": "asus-eeebook-e402sa-repair-guide-d8c10a",
+      "title": "Asus EeeBook E402SA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:20:11Z",
+      "updated": "2026-12-23T07:20:11Z",
+      "release_id": 494174134,
+      "tag": "m-asus-eeebook-e402sa-repair-guide-d8c10a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_EeeBook_E402SA_Repair_Guide.pdf",
+        "original_name": "Asus EeeBook E402SA Repair Guide.pdf",
+        "size": 868644,
+        "sha256": "3235ea3786caddf9b34faf7553a36ed0007a881c4f8bd48dc440bc717422fbdb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eeebook-e402sa-repair-guide-d8c10a/Asus_EeeBook_E402SA_Repair_Guide.pdf",
+        "asset_id": 926466448
+      }
+    },
     {
       "id": "asus-eee-pc-t101mt-rev1-0g-schematic-f6e9c9",
       "title": "Asus Eee PC T101MT Rev1.0G schematic",
