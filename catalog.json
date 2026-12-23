@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:35:03Z",
+  "updated": "2026-12-23T10:35:17Z",
   "models": [
+    {
+      "id": "compal-la-c611p-r10-boardview-97036f",
+      "title": "COMPAL LA-C611P R10 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T10:35:12Z",
+      "updated": "2026-12-23T10:35:12Z",
+      "release_id": 494408407,
+      "tag": "m-compal-la-c611p-r10-boardview-97036f",
+      "board": {
+        "name": "COMPAL_LA-C611P_R10_BOARDVIEW.bdv",
+        "original_name": "COMPAL LA-C611P R10 (BOARDVIEW).bdv",
+        "size": 1053787,
+        "sha256": "a04bfe07f9af78686bfc671e8e45a87c82424dd45cd053a93d5b9b82988058d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-c611p-r10-boardview-97036f/COMPAL_LA-C611P_R10_BOARDVIEW.bdv",
+        "asset_id": 927365414
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-b921p-r10-lenovo-yoga3-aizy0-2a9f3a",
       "title": "COMPAL LA-B921P R10 (LENOVO YOGA3 AIZY0)",
