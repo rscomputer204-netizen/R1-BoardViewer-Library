@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:16:03Z",
+  "updated": "2026-12-23T11:16:12Z",
   "models": [
+    {
+      "id": "dell-latitude-d610-schematics-022b96",
+      "title": "Dell Latitude D610 schematics",
+      "description": "",
+      "added": "2026-12-23T11:16:09Z",
+      "updated": "2026-12-23T11:16:09Z",
+      "release_id": 494459454,
+      "tag": "m-dell-latitude-d610-schematics-022b96",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D610_schematics.pdf",
+        "original_name": "Dell Latitude D610 schematics.pdf",
+        "size": 848776,
+        "sha256": "5deb5bc7692f8da39e75e29fbd74aca2d6264ebcce21e48ee2aeda3cebb43965",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d610-schematics-022b96/Dell_Latitude_D610_schematics.pdf",
+        "asset_id": 927567730
+      }
+    },
     {
       "id": "dell-latitude-d600-quanta-jm2-schematic-95ce3c",
       "title": "Dell Latitude D600 Quanta JM2 Schematic",
