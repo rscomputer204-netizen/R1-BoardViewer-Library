@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:26:50Z",
+  "updated": "2026-12-23T07:26:58Z",
   "models": [
+    {
+      "id": "asus-g751jm-rg-4d118f",
+      "title": "ASUS G751JM RG",
+      "description": "",
+      "added": "2026-12-23T07:26:55Z",
+      "updated": "2026-12-23T07:26:55Z",
+      "release_id": 494180971,
+      "tag": "m-asus-g751jm-rg-4d118f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G751JM_RG.pdf",
+        "original_name": "ASUS G751JM RG.pdf",
+        "size": 1035353,
+        "sha256": "08c6fb0875de1328a28ab85719a239ab7054737bfb0ba18e01d4a98b9f42e625",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g751jm-rg-4d118f/ASUS_G751JM_RG.pdf",
+        "asset_id": 926496137
+      }
+    },
     {
       "id": "asus-g73sw-repair-guide-984ef7",
       "title": "ASUS G73SW (REPAIR GUIDE)",
