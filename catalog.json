@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:10:33Z",
+  "updated": "2026-12-23T15:10:44Z",
   "models": [
+    {
+      "id": "hp-mini-2140-inventec-galileo1-6-si-2-re-717088",
+      "title": "HP Mini 2140 Inventec Galileo1.6 SI-2 Rev AX2 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:10:40Z",
+      "updated": "2026-12-23T15:10:40Z",
+      "release_id": 494776725,
+      "tag": "m-hp-mini-2140-inventec-galileo1-6-si-2-re-717088",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_2140_Inventec_Galileo1.6_SI-2_Rev_AX2_Schematics.pdf",
+        "original_name": "HP Mini 2140 Inventec Galileo1.6 SI-2 Rev AX2 Schematics.pdf",
+        "size": 796133,
+        "sha256": "b39a6822366d8b5a38d2abf022a0ff4810f0e2203745240a0782cf66feac99c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-2140-inventec-galileo1-6-si-2-re-717088/HP_Mini_2140_Inventec_Galileo1.6_SI-2_Rev_AX2_Schematics.pdf",
+        "asset_id": 928715402
+      }
+    },
     {
       "id": "hp-mini-700-inventec-harbour-pv-2-rev-a0-9de479",
       "title": "HP Mini 700 Inventec HARBOUR PV-2 Rev A02 Schematics",
