@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:19:14Z",
+  "updated": "2026-12-23T13:19:23Z",
   "models": [
+    {
+      "id": "gigabyte-8skml-rev-1-0-ae3c9b",
+      "title": "GIGABYTE 8SKML - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:19:20Z",
+      "updated": "2026-12-23T13:19:20Z",
+      "release_id": 494618135,
+      "tag": "m-gigabyte-8skml-rev-1-0-ae3c9b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SKML_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8SKML - REV 1.0.pdf",
+        "size": 590288,
+        "sha256": "3114789b6ccb4c33fee54d47730b8cbc60d9068b810e8bfd97756d83462f3307",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8skml-rev-1-0-ae3c9b/GIGABYTE_8SKML_-_REV_1.0.pdf",
+        "asset_id": 928150807
+      }
+    },
     {
       "id": "gigabyte-8simlh-p-rev-4-0-5b0fe6",
       "title": "GIGABYTE 8SIMLH-P - REV 4.0",
