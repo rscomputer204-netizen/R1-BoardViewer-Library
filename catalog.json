@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:21:23Z",
+  "updated": "2026-12-23T13:21:34Z",
   "models": [
+    {
+      "id": "gigabyte-a520m-s2h-rev1-0-pdf-0efd9a",
+      "title": "GIGABYTE A520M S2H REV1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T13:21:30Z",
+      "updated": "2026-12-23T13:21:30Z",
+      "release_id": 494621376,
+      "tag": "m-gigabyte-a520m-s2h-rev1-0-pdf-0efd9a",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_A520M_S2H_REV1.0_PDF.pdf",
+        "original_name": "GIGABYTE A520M S2H REV1.0 PDF .pdf",
+        "size": 1277238,
+        "sha256": "10359b87c535e1c1ebba3c90c9a17e95cb420f65f8c368e806456cee19b7afba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-a520m-s2h-rev1-0-pdf-0efd9a/GIGABYTE_A520M_S2H_REV1.0_PDF.pdf",
+        "asset_id": 928162035
+      }
+    },
     {
       "id": "gigabyte-945gm-ds2-rev-2-0-d6f6da",
       "title": "GIGABYTE 945GM-DS2 - REV 2.0",
