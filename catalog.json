@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:21:55Z",
+  "updated": "2026-12-23T13:22:06Z",
   "models": [
+    {
+      "id": "gigabyte-b450m-ds3h-wifi-v2-y1-rev1-0-pd-37b58e",
+      "title": "GIGABYTE B450M DS3H WIFI V2 Y1 REV1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T13:22:01Z",
+      "updated": "2026-12-23T13:22:01Z",
+      "release_id": 494622100,
+      "tag": "m-gigabyte-b450m-ds3h-wifi-v2-y1-rev1-0-pd-37b58e",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_B450M_DS3H_WIFI_V2_Y1_REV1.0_PDF.pdf",
+        "original_name": "GIGABYTE B450M DS3H WIFI V2 Y1 REV1.0 PDF .pdf",
+        "size": 1234516,
+        "sha256": "7e02a3fda18aef9b53b0188eaba1a42d0d362ae9102286034e61256371895879",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-b450m-ds3h-wifi-v2-y1-rev1-0-pd-37b58e/GIGABYTE_B450M_DS3H_WIFI_V2_Y1_REV1.0_PDF.pdf",
+        "asset_id": 928164491
+      }
+    },
     {
       "id": "gigabyte-a520m-s2h-rev1-11-pdf-6a32a5",
       "title": "GIGABYTE A520M S2H REV1.11 PDF",
