@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:20:18Z",
+  "updated": "2026-12-23T13:20:29Z",
   "models": [
+    {
+      "id": "gigabyte-8vm533m-rz-rev-1-03-dcf86a",
+      "title": "GIGABYTE 8VM533M-RZ - REV 1.03",
+      "description": "",
+      "added": "2026-12-23T13:20:26Z",
+      "updated": "2026-12-23T13:20:26Z",
+      "release_id": 494619924,
+      "tag": "m-gigabyte-8vm533m-rz-rev-1-03-dcf86a",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8VM533M-RZ_-_REV_1.03.pdf",
+        "original_name": "GIGABYTE 8VM533M-RZ - REV 1.03.pdf",
+        "size": 768773,
+        "sha256": "990e5cc7d6f818b2702cf0e04692395e40719a0133b554e2cd9fcc6eff80011b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8vm533m-rz-rev-1-03-dcf86a/GIGABYTE_8VM533M-RZ_-_REV_1.03.pdf",
+        "asset_id": 928156702
+      }
+    },
     {
       "id": "gigabyte-8tx-rev-1-0-699643",
       "title": "GIGABYTE 8TX - REV 1.0",
