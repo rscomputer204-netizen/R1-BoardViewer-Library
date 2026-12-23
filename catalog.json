@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:50:07Z",
+  "updated": "2026-12-23T13:50:17Z",
   "models": [
+    {
+      "id": "gigabyte-ga-f2a68hm-h-rev-1-1-pdf-13f333",
+      "title": "GIGABYTE GA-F2A68HM-H REV 1.1 PDF",
+      "description": "",
+      "added": "2026-12-23T13:50:13Z",
+      "updated": "2026-12-23T13:50:13Z",
+      "release_id": 494661189,
+      "tag": "m-gigabyte-ga-f2a68hm-h-rev-1-1-pdf-13f333",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-F2A68HM-H_REV_1.1_PDF.pdf",
+        "original_name": "GIGABYTE GA-F2A68HM-H REV 1.1 PDF .pdf",
+        "size": 735095,
+        "sha256": "a8f62dbe59a08e04d09903dfe040e3a45374c936e98c6739dc580abdabb6a202",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-f2a68hm-h-rev-1-1-pdf-13f333/GIGABYTE_GA-F2A68HM-H_REV_1.1_PDF.pdf",
+        "asset_id": 928307671
+      }
+    },
     {
       "id": "gigabyte-ga-f2a68hm-ds2-rev-1-01-d2ec2c",
       "title": "GIGABYTE GA-F2A68HM-DS2 REV 1.01",
