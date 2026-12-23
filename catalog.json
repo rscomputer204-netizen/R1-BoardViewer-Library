@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:37:52Z",
+  "updated": "2026-12-23T15:38:06Z",
   "models": [
+    {
+      "id": "hp-slate-6-voice-tab-ii-6301ra-hp-slate-e7fc12",
+      "title": "HP Slate 6 Voice Tab II 6301ra - HP Slate 6 Voice Tab II User Guide",
+      "description": "",
+      "added": "2026-12-23T15:38:01Z",
+      "updated": "2026-12-23T15:38:01Z",
+      "release_id": 494815721,
+      "tag": "m-hp-slate-6-voice-tab-ii-6301ra-hp-slate-e7fc12",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_6_Voice_Tab_II_6301ra_-_HP_Slate_6_Voice_Tab_II_User_Guide.pdf",
+        "original_name": "HP Slate 6 Voice Tab II 6301ra - HP Slate 6 Voice Tab II User Guide.pdf",
+        "size": 559947,
+        "sha256": "5fb55ee19099013e1c2500553ecc26b798ebf4d2a00964abd6a043b89dbe6873",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-6-voice-tab-ii-6301ra-hp-slate-e7fc12/HP_Slate_6_Voice_Tab_II_6301ra_-_HP_Slate_6_Voice_Tab_II_User_Guide.pdf",
+        "asset_id": 928854750
+      }
+    },
     {
       "id": "hp-slate-6-voice-tab-slate6voicetabuserg-a33137",
       "title": "HP Slate 6 Voice Tab - Slate6VoiceTabUserGuide",
