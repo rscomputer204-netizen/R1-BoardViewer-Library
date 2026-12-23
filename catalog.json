@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:48Z",
+  "updated": "2026-12-23T11:47:55Z",
   "models": [
+    {
+      "id": "dell-xps-14-compal-qlm00-la-7841p-rev-1-761281",
+      "title": "Dell XPS 14 Compal QLM00 LA-7841P Rev 1.0(X04) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:47:51Z",
+      "updated": "2026-12-23T11:47:51Z",
+      "release_id": 494498208,
+      "tag": "m-dell-xps-14-compal-qlm00-la-7841p-rev-1-761281",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_14_Compal_QLM00_LA-7841P_Rev_1.0_X04_Schematics.pdf",
+        "original_name": "Dell XPS 14 Compal QLM00 LA-7841P Rev 1.0(X04) Schematics.pdf",
+        "size": 1256101,
+        "sha256": "d2e3ea75e73939c152f35cfffa32fa82e3548ae3532179e462fbbbbd1e80da72",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-14-compal-qlm00-la-7841p-rev-1-761281/Dell_XPS_14_Compal_QLM00_LA-7841P_Rev_1.0_X04_Schematics.pdf",
+        "asset_id": 927715345
+      }
+    },
     {
       "id": "dell-xps-13-l321x-quanta-d13-spyder-13-3-08d859",
       "title": "DELL XPS 13 L321X Quanta D13 Spyder 13.3 DA0D13MBCD1 UMA Schematics",
