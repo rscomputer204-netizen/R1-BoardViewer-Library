@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:12:21Z",
+  "updated": "2026-12-23T15:12:32Z",
   "models": [
+    {
+      "id": "hp-omnibook-xe3-compal-la-1012-schematic-74345e",
+      "title": "HP OmniBook XE3 COMPAL LA-1012 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:12:28Z",
+      "updated": "2026-12-23T15:12:28Z",
+      "release_id": 494779390,
+      "tag": "m-hp-omnibook-xe3-compal-la-1012-schematic-74345e",
+      "board": null,
+      "pdf": {
+        "name": "HP_OmniBook_XE3_COMPAL_LA-1012_Schematics.pdf",
+        "original_name": "HP OmniBook XE3 COMPAL LA-1012 Schematics.pdf",
+        "size": 1322910,
+        "sha256": "8a4c73946e20ac220e6f673db3b036224c13b7dcd4b6274015e37e6650e51af5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omnibook-xe3-compal-la-1012-schematic-74345e/HP_OmniBook_XE3_COMPAL_LA-1012_Schematics.pdf",
+        "asset_id": 928724562
+      }
+    },
     {
       "id": "hp-omnibook-6100-quanta-rt2-0-shematics-2cf07e",
       "title": "HP OmniBook 6100 Quanta RT2.0 Shematics",
