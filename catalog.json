@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:53:34Z",
+  "updated": "2026-12-23T14:53:45Z",
   "models": [
+    {
+      "id": "hp-cq40-alone-significant-la-4103p-schem-a34168",
+      "title": "HP CQ40 alone significant LA-4103p Schematics",
+      "description": "",
+      "added": "2026-12-23T14:53:41Z",
+      "updated": "2026-12-23T14:53:41Z",
+      "release_id": 494751863,
+      "tag": "m-hp-cq40-alone-significant-la-4103p-schem-a34168",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ40_alone_significant_LA-4103p_Schematics.pdf",
+        "original_name": "HP CQ40 alone significant LA-4103p Schematics.pdf",
+        "size": 832537,
+        "sha256": "179ba85a542be12345a911eecfe6896f54710daacb839b42f1c8ecd3a230feee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq40-alone-significant-la-4103p-schem-a34168/HP_CQ40_alone_significant_LA-4103p_Schematics.pdf",
+        "asset_id": 928626869
+      }
+    },
     {
       "id": "hp-compaq-v3706tx-wistron-viking-pamirs-c145ec",
       "title": "HP Compaq V3706TX Wistron Viking Pamirs-Discrete MV-5 Schematic",
