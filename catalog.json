@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:02Z",
+  "updated": "2026-12-23T12:37:12Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-esprimo-mobile-v5505-wis-c4acc9",
+      "title": "Fujitsu Siemens Esprimo Mobile V5505 Wistron C45_C46 Rev-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:37:07Z",
+      "updated": "2026-12-23T12:37:07Z",
+      "release_id": 494560773,
+      "tag": "m-fujitsu-siemens-esprimo-mobile-v5505-wis-c4acc9",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Esprimo_Mobile_V5505_Wistron_C45_C46_Rev-1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Esprimo Mobile V5505 Wistron C45_C46 Rev-1 Schematic.pdf",
+        "size": 957788,
+        "sha256": "dc7e3254a13d8f310f498da795fb122a11ea5b29da61505ef22e42d45bd12c67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-esprimo-mobile-v5505-wis-c4acc9/Fujitsu_Siemens_Esprimo_Mobile_V5505_Wistron_C45_C46_Rev-1_Schematic.pdf",
+        "asset_id": 927950618
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-xa3530-wistron-x17-142edb",
       "title": "Fujitsu Siemens Amilo Xa3530 Wistron X17 RevSB Schematic",
