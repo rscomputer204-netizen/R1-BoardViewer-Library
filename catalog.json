@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:01:19Z",
+  "updated": "2026-12-23T15:01:32Z",
   "models": [
+    {
+      "id": "hp-elitebook-8440w-8440p-compal-la-4901p-e74bc6",
+      "title": "HP Elitebook 8440W 8440P Compal LA-4901P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:01:27Z",
+      "updated": "2026-12-23T15:01:27Z",
+      "release_id": 494763127,
+      "tag": "m-hp-elitebook-8440w-8440p-compal-la-4901p-e74bc6",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_8440W_8440P_Compal_LA-4901P_Rev_1.0_Schematics.pdf",
+        "original_name": "HP Elitebook 8440W 8440P Compal LA-4901P Rev 1.0 Schematics.pdf",
+        "size": 1045152,
+        "sha256": "3e71d22e01d4c002b99c4cc5747cdc33c53b054e80c55f17a92e9022498cdc9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8440w-8440p-compal-la-4901p-e74bc6/HP_Elitebook_8440W_8440P_Compal_LA-4901P_Rev_1.0_Schematics.pdf",
+        "asset_id": 928665552
+      }
+    },
     {
       "id": "hp-elitebook-8440p-8840w-compal-la-4902p-822d6b",
       "title": "hp elitebook 8440p 8840W Compal LA-4902P UMA Rev 1.0 Schematics",
