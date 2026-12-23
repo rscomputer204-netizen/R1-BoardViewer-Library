@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:15:34Z",
+  "updated": "2026-12-23T12:15:45Z",
   "models": [
+    {
+      "id": "la-d751p-top-78cc8c",
+      "title": "LA-D751P TOP",
+      "description": "",
+      "added": "2026-12-23T12:15:41Z",
+      "updated": "2026-12-23T12:15:41Z",
+      "release_id": 494532721,
+      "tag": "m-la-d751p-top-78cc8c",
+      "board": null,
+      "pdf": {
+        "name": "LA-D751P_TOP.pdf",
+        "original_name": "LA-D751P TOP.pdf",
+        "size": 521221,
+        "sha256": "3eafee99c043a7155d38ff626f20844873a185bcae944c96f6dd3fe398096fbc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-d751p-top-78cc8c/LA-D751P_TOP.pdf",
+        "asset_id": 927848720
+      }
+    },
     {
       "id": "la-d751p-bottom-ac47f2",
       "title": "LA-D751P BOTTOM",
