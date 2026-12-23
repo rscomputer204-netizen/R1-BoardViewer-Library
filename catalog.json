@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:23:19Z",
+  "updated": "2026-12-23T11:23:31Z",
   "models": [
+    {
+      "id": "dell-latitude-e6410-compal-la-5472p-disc-f8cd74",
+      "title": "Dell Latitude E6410 Compal LA-5472P Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:23:26Z",
+      "updated": "2026-12-23T11:23:26Z",
+      "release_id": 494468496,
+      "tag": "m-dell-latitude-e6410-compal-la-5472p-disc-f8cd74",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6410_Compal_LA-5472P_Discrete_Schematics.pdf",
+        "original_name": "Dell Latitude E6410 Compal LA-5472P Discrete Schematics.pdf",
+        "size": 1603579,
+        "sha256": "9a9363dc99b7872f5fb6c66e4680b666478acc7d9dbf10ac36467e8cd7f16ed5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6410-compal-la-5472p-disc-f8cd74/Dell_Latitude_E6410_Compal_LA-5472P_Discrete_Schematics.pdf",
+        "asset_id": 927600329
+      }
+    },
     {
       "id": "dell-latitude-e6410-compal-la-5471p-uma-7473be",
       "title": "Dell Latitude E6410 Compal LA-5471P UMA Schematics",
