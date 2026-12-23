@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:54:34Z",
+  "updated": "2026-12-23T07:54:40Z",
   "models": [
+    {
+      "id": "asus-x555ld-repair-guide-f15246",
+      "title": "ASUS X555LD Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:54:37Z",
+      "updated": "2026-12-23T07:54:37Z",
+      "release_id": 494209263,
+      "tag": "m-asus-x555ld-repair-guide-f15246",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X555LD_Repair_Guide.pdf",
+        "original_name": "ASUS X555LD Repair Guide.pdf",
+        "size": 1356249,
+        "sha256": "6335190be1dcd15e4f68359c932bf2368a4be50cb95e5c4941ce94e2b4de567c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x555ld-repair-guide-f15246/ASUS_X555LD_Repair_Guide.pdf",
+        "asset_id": 926617462
+      }
+    },
     {
       "id": "asus-x555ld-repair-guide-59cfcb",
       "title": "ASUS X555LD (REPAIR GUIDE)",
