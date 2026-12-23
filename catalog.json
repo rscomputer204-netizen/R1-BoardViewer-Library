@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:55Z",
+  "updated": "2026-12-23T07:17:03Z",
   "models": [
+    {
+      "id": "asus-c90p-troubleshooting-guide-800d8d",
+      "title": "ASUS C90P Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:16:59Z",
+      "updated": "2026-12-23T07:16:59Z",
+      "release_id": 494170770,
+      "tag": "m-asus-c90p-troubleshooting-guide-800d8d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_C90P_Troubleshooting_Guide.pdf",
+        "original_name": "ASUS C90P Troubleshooting Guide.pdf",
+        "size": 502704,
+        "sha256": "21a89814b00da0e511fbdae50108fdf8e84520e9111bdd817a879daf863be937",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-c90p-troubleshooting-guide-800d8d/ASUS_C90P_Troubleshooting_Guide.pdf",
+        "asset_id": 926452781
+      }
+    },
     {
       "id": "asus-b150-pro-gaming-rev1-00-93684a",
       "title": "Asus B150 PRO GAMING Rev1.00",
