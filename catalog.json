@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:10Z",
+  "updated": "2026-12-23T13:11:20Z",
   "models": [
+    {
+      "id": "gigabyte-8aenxp-d-rev-1-01-6e41ea",
+      "title": "GIGABYTE 8AENXP-D - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:11:15Z",
+      "updated": "2026-12-23T13:11:15Z",
+      "release_id": 494606590,
+      "tag": "m-gigabyte-8aenxp-d-rev-1-01-6e41ea",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8AENXP-D_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE 8AENXP-D - REV 1.01.pdf",
+        "size": 1682415,
+        "sha256": "b6fc1f2702b5e5ef451188577217ed7c10e2abe7756da71c7f022eece1acc970",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8aenxp-d-rev-1-01-6e41ea/GIGABYTE_8AENXP-D_-_REV_1.01.pdf",
+        "asset_id": 928113019
+      }
+    },
     {
       "id": "gigabyte-7vt600p-rz-rev-1-0-4ce269",
       "title": "GIGABYTE 7VT600P-RZ - REV 1.0",
