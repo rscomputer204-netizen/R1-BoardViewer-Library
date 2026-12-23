@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:35Z",
+  "updated": "2026-12-23T07:42:43Z",
   "models": [
+    {
+      "id": "asus-prime-z390-a-rev1-02-60mb0yt0-mb0a0-c72fa9",
+      "title": "ASUS Prime Z390-A Rev1.02 (60MB0YT0-MB0A01)",
+      "description": "",
+      "added": "2026-12-23T07:42:40Z",
+      "updated": "2026-12-23T07:42:40Z",
+      "release_id": 494197162,
+      "tag": "m-asus-prime-z390-a-rev1-02-60mb0yt0-mb0a0-c72fa9",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Prime_Z390-A_Rev1.02_60MB0YT0-MB0A01.pdf",
+        "original_name": "ASUS Prime Z390-A Rev1.02 (60MB0YT0-MB0A01).pdf",
+        "size": 3321461,
+        "sha256": "7309676c67c6dff79ae67864d31bf49a85bbd1b53cf0804085a051accdcaa118",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-prime-z390-a-rev1-02-60mb0yt0-mb0a0-c72fa9/ASUS_Prime_Z390-A_Rev1.02_60MB0YT0-MB0A01.pdf",
+        "asset_id": 926566839
+      }
+    },
     {
       "id": "asus-phoenix-2-rev-x01-dc5535",
       "title": "ASUS PHOENIX 2 REV X01",
