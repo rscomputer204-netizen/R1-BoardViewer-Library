@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:39:10Z",
+  "updated": "2026-12-23T17:39:22Z",
   "models": [
+    {
+      "id": "e500-schematics-3dd14f",
+      "title": "E500_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:39:18Z",
+      "updated": "2026-12-23T17:39:18Z",
+      "release_id": 494978795,
+      "tag": "m-e500-schematics-3dd14f",
+      "board": null,
+      "pdf": {
+        "name": "E500_Schematics.pdf",
+        "original_name": "E500_Schematics.pdf",
+        "size": 313397,
+        "sha256": "d7bb7ae423eea1c5eae2f5c3dc553073eae1d0ac63defe8f8bcb07ed806753de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e500-schematics-3dd14f/E500_Schematics.pdf",
+        "asset_id": 929472733
+      }
+    },
     {
       "id": "e420-schematics-509f8d",
       "title": "E420_Schematics",
