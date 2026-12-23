@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:13:52Z",
+  "updated": "2026-12-23T16:14:04Z",
   "models": [
+    {
+      "id": "quanta-sa8-gateway-m-73xx-e4fcb2",
+      "title": "QUANTA SA8 (GATEWAY M-73XX)",
+      "description": "",
+      "added": "2026-12-23T16:13:59Z",
+      "updated": "2026-12-23T16:13:59Z",
+      "release_id": 494865678,
+      "tag": "m-quanta-sa8-gateway-m-73xx-e4fcb2",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SA8_GATEWAY_M-73XX.pdf",
+        "original_name": "QUANTA SA8 (GATEWAY M-73XX).pdf",
+        "size": 857885,
+        "sha256": "0ee8762ca765a1dcb9d6fddea9d68c3450d072a2c0a8c84c51a5e2b3a66bb5fa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sa8-gateway-m-73xx-e4fcb2/QUANTA_SA8_GATEWAY_M-73XX.pdf",
+        "asset_id": 929038622
+      }
+    },
     {
       "id": "quanta-sa1-rev-4a-3b4bee",
       "title": "QUANTA SA1 REV 4A",
