@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:23:59Z",
+  "updated": "2026-12-23T13:24:11Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i845g-rev-1-01-e60dfb",
+      "title": "GIGABYTE GA-8I845G - REV 1.01",
+      "description": "",
+      "added": "2026-12-23T13:24:05Z",
+      "updated": "2026-12-23T13:24:05Z",
+      "release_id": 494625017,
+      "tag": "m-gigabyte-ga-8i845g-rev-1-01-e60dfb",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I845G_-_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-8I845G - REV 1.01.pdf",
+        "size": 1463549,
+        "sha256": "cf8bf0231bb4ceaf2e8f412020ef8e51570137ddcc001974537bbfaaeb2792c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i845g-rev-1-01-e60dfb/GIGABYTE_GA-8I845G_-_REV_1.01.pdf",
+        "asset_id": 928174735
+      }
+    },
     {
       "id": "gigabyte-ga-8gem800-r1-0-651056",
       "title": "GIGABYTE GA-8GEM800 R1.0",
