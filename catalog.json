@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:37:14Z",
+  "updated": "2026-12-23T18:37:28Z",
   "models": [
+    {
+      "id": "dazhkdmb6e0-584b11",
+      "title": "Dazhkdmb6e0",
+      "description": "",
+      "added": "2026-12-23T18:37:23Z",
+      "updated": "2026-12-23T18:37:23Z",
+      "release_id": 495053075,
+      "tag": "m-dazhkdmb6e0-584b11",
+      "board": {
+        "name": "Dazhkdmb6e0.cad",
+        "original_name": "Dazhkdmb6e0.CAD",
+        "size": 332886,
+        "sha256": "347ac43ca16470626d344ef80ba2652375f39c1eb25b8d7cff2a17369e59ebfa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dazhkdmb6e0-584b11/Dazhkdmb6e0.cad",
+        "asset_id": 929754808
+      },
+      "pdf": null
+    },
     {
       "id": "d525-d725-0a7c7e",
       "title": "D525, D725",
