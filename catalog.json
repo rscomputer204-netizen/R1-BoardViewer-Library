@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:34:21Z",
+  "updated": "2026-12-23T10:34:31Z",
   "models": [
+    {
+      "id": "compal-la-b051p-zsj2v-r0-1-921e34",
+      "title": "COMPAL LA-B051P ZSJ2V R0.1",
+      "description": "",
+      "added": "2026-12-23T10:34:27Z",
+      "updated": "2026-12-23T10:34:27Z",
+      "release_id": 494407230,
+      "tag": "m-compal-la-b051p-zsj2v-r0-1-921e34",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B051P_ZSJ2V_R0.1.pdf",
+        "original_name": "COMPAL LA-B051P ZSJ2V R0.1.pdf",
+        "size": 942797,
+        "sha256": "4f0f9973d498cb34c4561a6fd2055de7f1404bfe9a163dcd7bdc87ada6b13d13",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b051p-zsj2v-r0-1-921e34/COMPAL_LA-B051P_ZSJ2V_R0.1.pdf",
+        "asset_id": 927360937
+      }
+    },
     {
       "id": "compal-la-b012p-zavc0-r10-dell-inspiron-a19439",
       "title": "COMPAL LA-B012P ZAVC0 R10 (DELL INSPIRON 15 5000)",
