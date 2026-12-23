@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:26:53Z",
+  "updated": "2026-12-23T15:27:06Z",
   "models": [
+    {
+      "id": "hp-pavilion-ze2000-compaq-presario-m2000-edbe81",
+      "title": "HP Pavilion ZE2000 Compaq Presario M2000(AMD) Quanta CT8 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:27:01Z",
+      "updated": "2026-12-23T15:27:01Z",
+      "release_id": 494800237,
+      "tag": "m-hp-pavilion-ze2000-compaq-presario-m2000-edbe81",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_ZE2000_Compaq_Presario_M2000_AMD_Quanta_CT8_Schematics.pdf",
+        "original_name": "HP Pavilion ZE2000 Compaq Presario M2000(AMD) Quanta CT8 Schematics.pdf",
+        "size": 818445,
+        "sha256": "add6bcd71dfec82fe9185580fad9c6732d5a7e8c5a22a3a28cabf430ecc007c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-ze2000-compaq-presario-m2000-edbe81/HP_Pavilion_ZE2000_Compaq_Presario_M2000_AMD_Quanta_CT8_Schematics.pdf",
+        "asset_id": 928797752
+      }
+    },
     {
       "id": "hp-pavilion-zd8000-quanta-nt2-rev-2b-sch-7ccff0",
       "title": "HP Pavilion zd8000 Quanta NT2 Rev 2B Schematics",
