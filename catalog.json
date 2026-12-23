@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:47:25Z",
+  "updated": "2026-12-23T17:47:38Z",
   "models": [
+    {
+      "id": "e2100b-service-manual-f17aea",
+      "title": "E2100B Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:47:33Z",
+      "updated": "2026-12-23T17:47:33Z",
+      "release_id": 494989127,
+      "tag": "m-e2100b-service-manual-f17aea",
+      "board": null,
+      "pdf": {
+        "name": "E2100B_Service_Manual.pdf",
+        "original_name": "E2100B Service Manual.pdf",
+        "size": 2290772,
+        "sha256": "adbc4f6a254cef080a9ef22842f32f26905d74919545b37aa918bd524745642f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2100b-service-manual-f17aea/E2100B_Service_Manual.pdf",
+        "asset_id": 929513695
+      }
+    },
     {
       "id": "e2100-manual-8f31ec",
       "title": "E2100_manual",
