@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:51:50Z",
+  "updated": "2026-12-23T17:52:03Z",
   "models": [
+    {
+      "id": "en-ax260-service-manual-final-2c8a84",
+      "title": "EN_AX260_Service_Manual(Final)",
+      "description": "",
+      "added": "2026-12-23T17:51:58Z",
+      "updated": "2026-12-23T17:51:58Z",
+      "release_id": 494994806,
+      "tag": "m-en-ax260-service-manual-final-2c8a84",
+      "board": null,
+      "pdf": {
+        "name": "EN_AX260_Service_Manual_Final.pdf",
+        "original_name": "EN_AX260_Service_Manual(Final).pdf",
+        "size": 5310441,
+        "sha256": "87e0e310c625a4461b35e51360f3dd4cd344a7ebdc5981c997a767137866f7f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-ax260-service-manual-final-2c8a84/EN_AX260_Service_Manual_Final.pdf",
+        "asset_id": 929535331
+      }
+    },
     {
       "id": "en-as740-svc-manual-101029-up-by-nasirah-1ddd54",
       "title": "EN_AS740 SVC Manual_101029[up.by.nasirahmed]",
