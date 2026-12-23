@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:12:22Z",
+  "updated": "2026-12-23T14:12:34Z",
   "models": [
+    {
+      "id": "gigabyte-xp-k8u-x-r1-0-0a2cb2",
+      "title": "GIGABYTE XP-K8U-X R1.0",
+      "description": "",
+      "added": "2026-12-23T14:12:29Z",
+      "updated": "2026-12-23T14:12:29Z",
+      "release_id": 494692501,
+      "tag": "m-gigabyte-xp-k8u-x-r1-0-0a2cb2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_XP-K8U-X_R1.0.pdf",
+        "original_name": "GIGABYTE XP-K8U-X R1.0 .pdf",
+        "size": 1002423,
+        "sha256": "d04fb7006287016f17f9edf571375c220c8b17da2870906451cd5edca4ce9467",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-xp-k8u-x-r1-0-0a2cb2/GIGABYTE_XP-K8U-X_R1.0.pdf",
+        "asset_id": 928421717
+      }
+    },
     {
       "id": "gigabyte-x299-aorus-gaming-7-rev-1-0-int-e7892c",
       "title": "GIGABYTE X299 AORUS GAMING 7 REV. 1.0 (INTRODUCTION)",
