@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:38:37Z",
+  "updated": "2026-12-23T13:38:48Z",
   "models": [
+    {
+      "id": "gigabyte-ga-78lmt-s2-rev-1-0-c812d2",
+      "title": "GIGABYTE GA-78LMT-S2 REV. 1.0",
+      "description": "",
+      "added": "2026-12-23T13:38:44Z",
+      "updated": "2026-12-23T13:38:44Z",
+      "release_id": 494645237,
+      "tag": "m-gigabyte-ga-78lmt-s2-rev-1-0-c812d2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-78LMT-S2_REV._1.0.pdf",
+        "original_name": "GIGABYTE GA-78LMT-S2 REV. 1.0.pdf",
+        "size": 834682,
+        "sha256": "500049a4fab01e509812ed512813799086dbe44d7d46e3b8784bdabc0ff745ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-78lmt-s2-rev-1-0-c812d2/GIGABYTE_GA-78LMT-S2_REV._1.0.pdf",
+        "asset_id": 928248367
+      }
+    },
     {
       "id": "gigabyte-ga-8vm800pmd-775-rev-1-0-27b32f",
       "title": "GIGABYTE GA-8VM800PMD-775 - REV 1.0",
