@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:14:40Z",
+  "updated": "2026-12-23T08:14:48Z",
   "models": [
+    {
+      "id": "f83vf-mb-r11-656ce9",
+      "title": "f83vf_mb_r11",
+      "description": "",
+      "added": "2026-12-23T08:14:45Z",
+      "updated": "2026-12-23T08:14:45Z",
+      "release_id": 494230590,
+      "tag": "m-f83vf-mb-r11-656ce9",
+      "board": null,
+      "pdf": {
+        "name": "f83vf_mb_r11.pdf",
+        "original_name": "f83vf_mb_r11.pdf",
+        "size": 1027654,
+        "sha256": "5b48f67abadf2ab12c728e000c8cd67b4dd012e36be83cf90dbe68e02975f270",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f83vf-mb-r11-656ce9/f83vf_mb_r11.pdf",
+        "asset_id": 926702902
+      }
+    },
     {
       "id": "f83vf-289aed",
       "title": "F83VF",
