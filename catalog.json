@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:19:43Z",
+  "updated": "2026-12-23T15:19:56Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv7-amd-compal-la-4091p-jbk0-505fa3",
+      "title": "HP Pavilion DV7 AMD Compal LA-4091P JBK00 UMA Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:19:52Z",
+      "updated": "2026-12-23T15:19:52Z",
+      "release_id": 494790016,
+      "tag": "m-hp-pavilion-dv7-amd-compal-la-4091p-jbk0-505fa3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV7_AMD_Compal_LA-4091P_JBK00_UMA_Rev_0.2_Schematics.pdf",
+        "original_name": "HP Pavilion DV7 AMD Compal LA-4091P JBK00 UMA Rev 0.2 Schematics.pdf",
+        "size": 896505,
+        "sha256": "8f281a8596225f85b5e6143003ae9cf780b071d7d3a0b8cb8d9a8378e97e5a95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv7-amd-compal-la-4091p-jbk0-505fa3/HP_Pavilion_DV7_AMD_Compal_LA-4091P_JBK00_UMA_Rev_0.2_Schematics.pdf",
+        "asset_id": 928761359
+      }
+    },
     {
       "id": "hp-pavilion-dv6-dv7-uma-quanta-ut3-ut5-j-841450",
       "title": "HP Pavilion dv6-dv7 UMA Quanta UT3-UT5 Jones-Cujo Schematics",
