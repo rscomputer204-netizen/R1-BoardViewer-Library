@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:18:04Z",
+  "updated": "2026-12-23T07:18:12Z",
   "models": [
+    {
+      "id": "asus-eee-pc-701-p701-rev1-2g-shematic-2aebb0",
+      "title": "ASUS Eee PC 701_P701 Rev1.2G Shematic",
+      "description": "",
+      "added": "2026-12-23T07:18:09Z",
+      "updated": "2026-12-23T07:18:09Z",
+      "release_id": 494171986,
+      "tag": "m-asus-eee-pc-701-p701-rev1-2g-shematic-2aebb0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Eee_PC_701_P701_Rev1.2G_Shematic.pdf",
+        "original_name": "ASUS Eee PC 701_P701 Rev1.2G Shematic.pdf",
+        "size": 760100,
+        "sha256": "b8f96d35b161a2f1b3b85f35991b9a6fdebb8c6bea73fd5bc44f74e5c5d11dcb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-701-p701-rev1-2g-shematic-2aebb0/ASUS_Eee_PC_701_P701_Rev1.2G_Shematic.pdf",
+        "asset_id": 926457989
+      }
+    },
     {
       "id": "asus-e7674-user-manual-1-79cf4c",
       "title": "Asus E7674 User Manual (1)",
