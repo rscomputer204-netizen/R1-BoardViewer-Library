@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:12:44Z",
+  "updated": "2026-12-23T16:12:58Z",
   "models": [
+    {
+      "id": "quanta-r53-rev-1a-da0r53mb6e1-8adc1a",
+      "title": "QUANTA R53 REV. 1A (DA0R53MB6E1)",
+      "description": "",
+      "added": "2026-12-23T16:12:53Z",
+      "updated": "2026-12-23T16:12:53Z",
+      "release_id": 494864192,
+      "tag": "m-quanta-r53-rev-1a-da0r53mb6e1-8adc1a",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R53_REV._1A_DA0R53MB6E1.pdf",
+        "original_name": "QUANTA R53 REV. 1A (DA0R53MB6E1).pdf",
+        "size": 1682459,
+        "sha256": "d3f82bb56ea4a333b3b4911d2d068d2999cf449803abb4b60c1acddf752c8ed2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r53-rev-1a-da0r53mb6e1-8adc1a/QUANTA_R53_REV._1A_DA0R53MB6E1.pdf",
+        "asset_id": 929032465
+      }
+    },
     {
       "id": "quanta-r52-da0r52mb6e0-rev-1a-hp-g6-2300-49d04c",
       "title": "QUANTA R52 DA0R52MB6E0 REV 1A (HP G6-2300ER)",
