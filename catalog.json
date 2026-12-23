@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:44:47Z",
+  "updated": "2026-12-23T10:45:03Z",
   "models": [
+    {
+      "id": "dell-g3-3590-wistron-selek-cfl-h-18225-1-f86f3c",
+      "title": "Dell G3 3590 Wistron Selek CFL-H 18225-1",
+      "description": "",
+      "added": "2026-12-23T10:44:53Z",
+      "updated": "2026-12-23T10:44:53Z",
+      "release_id": 494420201,
+      "tag": "m-dell-g3-3590-wistron-selek-cfl-h-18225-1-f86f3c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_G3_3590_Wistron_Selek_CFL-H_18225-1.pdf",
+        "original_name": "Dell G3 3590 Wistron Selek CFL-H 18225-1.pdf",
+        "size": 7766549,
+        "sha256": "3ee1de4998f1e74cb35c3989835df0e36ddb9995cb252140ce70907dabcb3fea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-g3-3590-wistron-selek-cfl-h-18225-1-f86f3c/Dell_G3_3590_Wistron_Selek_CFL-H_18225-1.pdf",
+        "asset_id": 927413589
+      }
+    },
     {
       "id": "dell-g3-3579-cal53-la-f611p-cad-9241c0",
       "title": "Dell G3 3579 CAL53 LA-F611P (.cad)",
