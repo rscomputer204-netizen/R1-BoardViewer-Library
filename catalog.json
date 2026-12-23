@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:11Z",
+  "updated": "2026-12-23T10:51:21Z",
   "models": [
+    {
+      "id": "dell-inspiron-17r-n7110-quanta-r03-v03-u-083303",
+      "title": "Dell Inspiron 17R N7110 Quanta R03_V03 UMA DAORO3MB6E0 Rev E Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:17Z",
+      "updated": "2026-12-23T10:51:17Z",
+      "release_id": 494428186,
+      "tag": "m-dell-inspiron-17r-n7110-quanta-r03-v03-u-083303",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_17R_N7110_Quanta_R03_V03_UMA_DAORO3MB6E0_Rev_E_Schematics.pdf",
+        "original_name": "Dell Inspiron 17R N7110 Quanta R03_V03 UMA DAORO3MB6E0 Rev E Schematics.pdf",
+        "size": 880367,
+        "sha256": "bf9c8153b3e162c166c72acd6a46d4c2cae84a1413a4cc6dd693e5035fc7ad9a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-17r-n7110-quanta-r03-v03-u-083303/Dell_Inspiron_17R_N7110_Quanta_R03_V03_UMA_DAORO3MB6E0_Rev_E_Schematics.pdf",
+        "asset_id": 927444201
+      }
+    },
     {
       "id": "dell-inspiron-17r-m731r-compal-la-a691p-bbecf7",
       "title": "Dell Inspiron 17R M731R Compal LA-A691P Rev 1.0 Schematics",
