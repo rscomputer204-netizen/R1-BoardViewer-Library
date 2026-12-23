@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:56:28Z",
+  "updated": "2026-12-23T12:56:39Z",
   "models": [
+    {
+      "id": "gateway-mt6728-6730-ml6700-6720-6731-qua-a46f41",
+      "title": "Gateway MT6728_6730_ML6700_6720_6731 Quanta MA8 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:56:35Z",
+      "updated": "2026-12-23T12:56:35Z",
+      "release_id": 494586484,
+      "tag": "m-gateway-mt6728-6730-ml6700-6720-6731-qua-a46f41",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MT6728_6730_ML6700_6720_6731_Quanta_MA8_Rev1A_Schematic.pdf",
+        "original_name": "Gateway MT6728_6730_ML6700_6720_6731 Quanta MA8 Rev1A Schematic.pdf",
+        "size": 777852,
+        "sha256": "9b8317912736223f20a6797371eec38bf3f1c6f04fa1a86169706bee323f7fbb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mt6728-6730-ml6700-6720-6731-qua-a46f41/Gateway_MT6728_6730_ML6700_6720_6731_Quanta_MA8_Rev1A_Schematic.pdf",
+        "asset_id": 928044884
+      }
+    },
     {
       "id": "gateway-mt6451-6485-6453-quanta-ma3f-b2-f1ff42",
       "title": "Gateway MT6451_6485_6453 Quanta MA3F B2 STAGE Rev1A Schematic",
