@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:46:38Z",
+  "updated": "2026-12-23T15:46:50Z",
   "models": [
+    {
+      "id": "la-b181p-rev-0-5-pdf-ef55ed",
+      "title": "LA-B181P Rev 0.5 PDF",
+      "description": "",
+      "added": "2026-12-23T15:46:45Z",
+      "updated": "2026-12-23T15:46:45Z",
+      "release_id": 494827871,
+      "tag": "m-la-b181p-rev-0-5-pdf-ef55ed",
+      "board": null,
+      "pdf": {
+        "name": "LA-B181P_Rev_0.5_PDF.pdf",
+        "original_name": "LA-B181P Rev 0.5 PDF .pdf",
+        "size": 2776125,
+        "sha256": "4718b2b518e8d1a270b10ebdd5177dea23c23d220353bc524d14e2093f506a8b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-b181p-rev-0-5-pdf-ef55ed/LA-B181P_Rev_0.5_PDF.pdf",
+        "asset_id": 928898730
+      }
+    },
     {
       "id": "lab161p-r03-d88a8b",
       "title": "LAB161P_r03",
