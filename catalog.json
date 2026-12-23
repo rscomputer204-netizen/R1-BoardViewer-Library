@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:00Z",
+  "updated": "2026-12-23T14:47:10Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6230-inventec-vail-si2-rev-a-87461b",
+      "title": "HP COMPAQ NC6230 INVENTEC VAIL SI2 REV AX2 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:47:05Z",
+      "updated": "2026-12-23T14:47:05Z",
+      "release_id": 494742281,
+      "tag": "m-hp-compaq-nc6230-inventec-vail-si2-rev-a-87461b",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_NC6230_INVENTEC_VAIL_SI2_REV_AX2_Schematic.pdf",
+        "original_name": "HP COMPAQ NC6230 INVENTEC VAIL SI2 REV AX2 Schematic.pdf",
+        "size": 1171217,
+        "sha256": "52c70b4515f8a26fb1c671c66df388aaf3cebe449cb8b1fb27c70705f50cfb5a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6230-inventec-vail-si2-rev-a-87461b/HP_COMPAQ_NC6230_INVENTEC_VAIL_SI2_REV_AX2_Schematic.pdf",
+        "asset_id": 928594871
+      }
+    },
     {
       "id": "hp-compaq-nc6230-a6050a0053201-mb-a03-sc-0faa36",
       "title": "Hp Compaq nc6230 A6050A0053201-MB-A03 Schematic",
