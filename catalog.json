@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:44:58Z",
+  "updated": "2026-12-23T07:45:07Z",
   "models": [
+    {
+      "id": "asus-s-e37e-rev2-0-schematic-diagram-8dea32",
+      "title": "ASUS S-E37E Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:45:03Z",
+      "updated": "2026-12-23T07:45:03Z",
+      "release_id": 494199574,
+      "tag": "m-asus-s-e37e-rev2-0-schematic-diagram-8dea32",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_S-E37E_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS S-E37E Rev2.0 Schematic Diagram.pdf",
+        "size": 1693382,
+        "sha256": "0d497ab515fe9aa5878a01820e67fbb0209b87850f3ef9d412dac42ab6cb6d84",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s-e37e-rev2-0-schematic-diagram-8dea32/ASUS_S-E37E_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926577145
+      }
+    },
     {
       "id": "asus-sabertooth-z97-mark-s-rg-c4d67e",
       "title": "ASUS SABERTOOTH Z97 MARK-S RG",
