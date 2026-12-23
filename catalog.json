@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:05:07Z",
+  "updated": "2026-12-23T10:05:20Z",
   "models": [
+    {
+      "id": "compal-la-b481p-r2-0-schematics-52a250",
+      "title": "COMPAL LA-B481P R2.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:05:15Z",
+      "updated": "2026-12-23T10:05:15Z",
+      "release_id": 494366911,
+      "tag": "m-compal-la-b481p-r2-0-schematics-52a250",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B481P_R2.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-B481P R2.0 SCHEMATICS.pdf",
+        "size": 1983335,
+        "sha256": "6f235f53b7cf8e388929112fd2396fa7579e126f148e177f054636d454b33b42",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b481p-r2-0-schematics-52a250/COMPAL_LA-B481P_R2.0_SCHEMATICS.pdf",
+        "asset_id": 927218434
+      }
+    },
     {
       "id": "compal-la-b301p-r1-0-schematics-c6352c",
       "title": "COMPAL LA-B301P R1.0 SCHEMATICS",
