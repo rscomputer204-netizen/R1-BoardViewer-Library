@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:53:46Z",
+  "updated": "2026-12-23T17:54:12Z",
   "models": [
+    {
+      "id": "en-lg-t385-svc-eng-120329-3f822c",
+      "title": "EN_LG-T385_SVC_ENG_120329",
+      "description": "",
+      "added": "2026-12-23T17:53:55Z",
+      "updated": "2026-12-23T17:53:55Z",
+      "release_id": 494997219,
+      "tag": "m-en-lg-t385-svc-eng-120329-3f822c",
+      "board": null,
+      "pdf": {
+        "name": "EN_LG-T385_SVC_ENG_120329.pdf",
+        "original_name": "EN_LG-T385_SVC_ENG_120329.pdf",
+        "size": 30786671,
+        "sha256": "d0e6cfc511e26ddd8efb5f45472b248b07f6318d683f504b2be27b02ba490fc0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-lg-t385-svc-eng-120329-3f822c/EN_LG-T385_SVC_ENG_120329.pdf",
+        "asset_id": 929544474
+      }
+    },
     {
       "id": "en-lg-p999dw-svc-eng-t-mobile-efb9e4",
       "title": "EN_LG-P999DW_SVC ENG_t-mobile",
