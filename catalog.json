@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:59Z",
+  "updated": "2026-12-23T08:25:09Z",
   "models": [
+    {
+      "id": "x51rl-b17688",
+      "title": "X51RL",
+      "description": "",
+      "added": "2026-12-23T08:25:04Z",
+      "updated": "2026-12-23T08:25:04Z",
+      "release_id": 494242534,
+      "tag": "m-x51rl-b17688",
+      "board": null,
+      "pdf": {
+        "name": "X51RL.pdf",
+        "original_name": "X51RL.pdf",
+        "size": 2696402,
+        "sha256": "ed1acdb16e37ae62f61b11e47cd2bb3657c9b446f45c15ca3fe448ec009acf5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x51rl-b17688/X51RL.pdf",
+        "asset_id": 926751370
+      }
+    },
     {
       "id": "x51c-t12c-6e402f",
       "title": "X51C_T12C",
