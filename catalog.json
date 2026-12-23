@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:11Z",
+  "updated": "2026-12-23T07:05:20Z",
   "models": [
+    {
+      "id": "1002-unlocked-2a8c61",
+      "title": "1002-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:05:16Z",
+      "updated": "2026-12-23T07:05:16Z",
+      "release_id": 494155368,
+      "tag": "m-1002-unlocked-2a8c61",
+      "board": null,
+      "pdf": {
+        "name": "1002-unlocked.pdf",
+        "original_name": "1002-unlocked.pdf",
+        "size": 694403,
+        "sha256": "c710de00fdfcd9071b9f50cc58314a5af9c071770aad55ad574443de2c35fde3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1002-unlocked-2a8c61/1002-unlocked.pdf",
+        "asset_id": 926402908
+      }
+    },
     {
       "id": "1000he-mb-unlocked-81662c",
       "title": "1000he_mb-unlocked",
