@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:19:41Z",
+  "updated": "2026-12-23T07:19:49Z",
   "models": [
+    {
+      "id": "asus-eee-pc-p700-rev2-3g-schematic-315d9c",
+      "title": "Asus Eee PC P700 Rev2.3G schematic",
+      "description": "",
+      "added": "2026-12-23T07:19:45Z",
+      "updated": "2026-12-23T07:19:45Z",
+      "release_id": 494173656,
+      "tag": "m-asus-eee-pc-p700-rev2-3g-schematic-315d9c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Eee_PC_P700_Rev2.3G_schematic.pdf",
+        "original_name": "Asus Eee PC P700 Rev2.3G schematic.pdf",
+        "size": 843959,
+        "sha256": "73532c87c79f77c2bbc036949b6193af8a5c895375378b8e5a615c7d81e73c00",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-p700-rev2-3g-schematic-315d9c/Asus_Eee_PC_P700_Rev2.3G_schematic.pdf",
+        "asset_id": 926464664
+      }
+    },
     {
       "id": "asus-eee-pc-p700-rev2-00g-schematic-058523",
       "title": "Asus Eee PC P700 Rev2.00G schematic",
