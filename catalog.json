@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:34:34Z",
+  "updated": "2026-12-23T14:34:46Z",
   "models": [
+    {
+      "id": "hp-15-u483cl-quanta-y62p-y63p-day62pmb8e-4881de",
+      "title": "HP 15-U483CL Quanta Y62P_Y63P DAY62PMB8E0 SKL PV 0520B Schematics",
+      "description": "",
+      "added": "2026-12-23T14:34:42Z",
+      "updated": "2026-12-23T14:34:42Z",
+      "release_id": 494724013,
+      "tag": "m-hp-15-u483cl-quanta-y62p-y63p-day62pmb8e-4881de",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-U483CL_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_PV_0520B_Schematics.pdf",
+        "original_name": "HP 15-U483CL Quanta Y62P_Y63P DAY62PMB8E0 SKL PV 0520B Schematics.pdf",
+        "size": 1598333,
+        "sha256": "4cf22fca1eb9c59b778bda3a83e136781f673ba2a6f0014348c3db3b3fa58a70",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-u483cl-quanta-y62p-y63p-day62pmb8e-4881de/HP_15-U483CL_Quanta_Y62P_Y63P_DAY62PMB8E0_SKL_PV_0520B_Schematics.pdf",
+        "asset_id": 928533888
+      }
+    },
     {
       "id": "hp-15-r157-compal-la-a992p-zs050-rev-1-0-8e4dd0",
       "title": "HP 15-R157 COMPAL LA-A992P (ZS050) Rev 1.0 Schematics",
