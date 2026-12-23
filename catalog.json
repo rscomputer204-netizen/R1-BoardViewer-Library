@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:20Z",
+  "updated": "2026-12-23T13:11:31Z",
   "models": [
+    {
+      "id": "gigabyte-8gem800-rev-1-0-79b6eb",
+      "title": "GIGABYTE 8GEM800 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:11:26Z",
+      "updated": "2026-12-23T13:11:26Z",
+      "release_id": 494606809,
+      "tag": "m-gigabyte-8gem800-rev-1-0-79b6eb",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8GEM800_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8GEM800 - REV 1.0.pdf",
+        "size": 1250054,
+        "sha256": "64d9ef1037ad569515f96ab96fc7af14a5a9f7ec9e19b4f56a2e0e293f6927da",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8gem800-rev-1-0-79b6eb/GIGABYTE_8GEM800_-_REV_1.0.pdf",
+        "asset_id": 928113840
+      }
+    },
     {
       "id": "gigabyte-8aenxp-d-rev-1-01-6e41ea",
       "title": "GIGABYTE 8AENXP-D - REV 1.01",
