@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:03:58Z",
+  "updated": "2026-12-23T16:04:19Z",
   "models": [
+    {
+      "id": "quanta-g3jc-dag3jcmbce0-boardview-bdv-ca-7243ff",
+      "title": "Quanta G3JC DAG3JCMBCE0 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T16:04:07Z",
+      "updated": "2026-12-23T16:04:07Z",
+      "release_id": 494852239,
+      "tag": "m-quanta-g3jc-dag3jcmbce0-boardview-bdv-ca-7243ff",
+      "board": {
+        "name": "Quanta_G3JC_DAG3JCMBCE0_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "Quanta G3JC DAG3JCMBCE0  BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 11029779,
+        "sha256": "9c54ca6cce33db65afa3137b71abb69127e2bc43c7301eb11a965d6689cb04df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g3jc-dag3jcmbce0-boardview-bdv-ca-7243ff/Quanta_G3JC_DAG3JCMBCE0_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 928989598
+      },
+      "pdf": null
+    },
     {
       "id": "quanta-g3hb-da0g3hmb8d0-cad-ef708e",
       "title": "QUANTA G3HB DA0G3HMB8D0 (.CAD)",
