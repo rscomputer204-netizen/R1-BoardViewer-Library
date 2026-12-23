@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:35Z",
+  "updated": "2026-12-23T07:38:43Z",
   "models": [
+    {
+      "id": "asus-n50tr-n50ta-rev1-00-schematic-diagr-e899bd",
+      "title": "ASUS N50Tr N50Ta Rev1.00 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:38:39Z",
+      "updated": "2026-12-23T07:38:39Z",
+      "release_id": 494193079,
+      "tag": "m-asus-n50tr-n50ta-rev1-00-schematic-diagr-e899bd",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N50Tr_N50Ta_Rev1.00_Schematic_Diagram.pdf",
+        "original_name": "ASUS N50Tr N50Ta Rev1.00 Schematic Diagram.pdf",
+        "size": 1433046,
+        "sha256": "63a4a45e3d5f09bd772c16a9ea3e12b4244e35e441830b437b5dadad7411aa5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n50tr-n50ta-rev1-00-schematic-diagr-e899bd/ASUS_N50Tr_N50Ta_Rev1.00_Schematic_Diagram.pdf",
+        "asset_id": 926550390
+      }
+    },
     {
       "id": "asus-n50a-n51a-rev1-0-schematic-diagram-b37d44",
       "title": "ASUS N50A N51A Rev1.0 Schematic Diagram",
