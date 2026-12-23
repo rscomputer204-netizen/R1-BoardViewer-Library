@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:19:32Z",
+  "updated": "2026-12-23T11:19:45Z",
   "models": [
+    {
+      "id": "dell-latitude-e5410-e5510-df3-14d-fonsec-8e2f97",
+      "title": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 09281-SB Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:19:40Z",
+      "updated": "2026-12-23T11:19:40Z",
+      "release_id": 494463963,
+      "tag": "m-dell-latitude-e5410-e5510-df3-14d-fonsec-8e2f97",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5410_E5510_DF3_14D_FONSECA14_09281-SB_Rev_X01_Schematics.pdf",
+        "original_name": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 09281-SB Rev X01 Schematics.pdf",
+        "size": 1895227,
+        "sha256": "f8287e998322d83bfc9a1b6804003baf611e5fe1740c120447e00dd0478e4bdd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5410-e5510-df3-14d-fonsec-8e2f97/Dell_Latitude_E5410_E5510_DF3_14D_FONSECA14_09281-SB_Rev_X01_Schematics.pdf",
+        "asset_id": 927583915
+      }
+    },
     {
       "id": "dell-latitude-e5410-e5510-df3-14d-fonsec-1c7c03",
       "title": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 0928-1 Rev 1 Schematics",
