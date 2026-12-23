@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:59:13Z",
+  "updated": "2026-12-23T10:59:23Z",
   "models": [
+    {
+      "id": "dell-inspiron-5150-compal-la-1682-rev-0-313f78",
+      "title": "Dell Inspiron 5150 Compal LA-1682 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:59:19Z",
+      "updated": "2026-12-23T10:59:19Z",
+      "release_id": 494438320,
+      "tag": "m-dell-inspiron-5150-compal-la-1682-rev-0-313f78",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_5150_Compal_LA-1682_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron 5150 Compal LA-1682 Rev 0.2 Schematics.pdf",
+        "size": 783685,
+        "sha256": "8a9ee246f704f7be245d2bcf9c24ccbc1272d94b555e3adbb2983de96a89a160",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-5150-compal-la-1682-rev-0-313f78/Dell_Inspiron_5150_Compal_LA-1682_Rev_0.2_Schematics.pdf",
+        "asset_id": 927484231
+      }
+    },
     {
       "id": "dell-inspiron-5100-compal-la-1452-rev-1c-09c4ca",
       "title": "Dell Inspiron 5100 Compal LA-1452 Rev 1C Schematics",
