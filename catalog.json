@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:12:26Z",
+  "updated": "2026-12-23T07:12:34Z",
   "models": [
+    {
+      "id": "asus-a3v-rev1-1-schematic-40ef95",
+      "title": "Asus A3V Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:12:30Z",
+      "updated": "2026-12-23T07:12:30Z",
+      "release_id": 494165519,
+      "tag": "m-asus-a3v-rev1-1-schematic-40ef95",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A3V_Rev1.1_Schematic.pdf",
+        "original_name": "Asus A3V Rev1.1 Schematic.pdf",
+        "size": 1216027,
+        "sha256": "d3724b761dc917e27449e2eb33c70fa95c93ed8edcaf0828bc0fccfe00d84cb3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3v-rev1-1-schematic-40ef95/Asus_A3V_Rev1.1_Schematic.pdf",
+        "asset_id": 926434166
+      }
+    },
     {
       "id": "asus-a3v-a3vp-rev-1-1-660686",
       "title": "ASUS A3V A3VP REV 1.1",
