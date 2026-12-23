@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:31:47Z",
+  "updated": "2026-12-23T14:31:56Z",
   "models": [
+    {
+      "id": "hp-15-ab108ax-quanta-x22-chocolate-amd-b-87d054",
+      "title": "HP 15-ab108AX Quanta X22 Chocolate AMD Beema DIS UMA",
+      "description": "",
+      "added": "2026-12-23T14:31:53Z",
+      "updated": "2026-12-23T14:31:53Z",
+      "release_id": 494719841,
+      "tag": "m-hp-15-ab108ax-quanta-x22-chocolate-amd-b-87d054",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-ab108AX_Quanta_X22_Chocolate_AMD_Beema_DIS_UMA.pdf",
+        "original_name": "HP 15-ab108AX Quanta X22 Chocolate AMD Beema DIS UMA.pdf",
+        "size": 826892,
+        "sha256": "5fb5d1fc9e0b6837c6552f80d10ca268ec0734171ce0733bbe2c72bc11ceacaa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ab108ax-quanta-x22-chocolate-amd-b-87d054/HP_15-ab108AX_Quanta_X22_Chocolate_AMD_Beema_DIS_UMA.pdf",
+        "asset_id": 928519002
+      }
+    },
     {
       "id": "hp-15-ab027tx-quanta-x11-dax11amb6d0-rev-3364ad",
       "title": "HP 15-Ab027tx Quanta X11 DAX11AMB6D0 Rev1a 01052015",
