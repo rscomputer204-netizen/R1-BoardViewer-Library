@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:01:45Z",
+  "updated": "2026-12-23T15:01:57Z",
   "models": [
+    {
+      "id": "hp-elitebook-8460p-inventec-6050a2398501-0fa15d",
+      "title": "HP Elitebook 8460P INVENTEC 6050A2398501-MB-A02 CLASH DISCRETE Schematics",
+      "description": "",
+      "added": "2026-12-23T15:01:52Z",
+      "updated": "2026-12-23T15:01:52Z",
+      "release_id": 494763810,
+      "tag": "m-hp-elitebook-8460p-inventec-6050a2398501-0fa15d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_8460P_INVENTEC_6050A2398501-MB-A02_CLASH_DISCRETE_Schematics.pdf",
+        "original_name": "HP Elitebook 8460P INVENTEC 6050A2398501-MB-A02 CLASH DISCRETE Schematics.pdf",
+        "size": 1084779,
+        "sha256": "44440991379fd470036b5d8b35ed10cd097b9543b78cf9fcca1f3d7ed0e3523b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8460p-inventec-6050a2398501-0fa15d/HP_Elitebook_8460P_INVENTEC_6050A2398501-MB-A02_CLASH_DISCRETE_Schematics.pdf",
+        "asset_id": 928668248
+      }
+    },
     {
       "id": "hp-elitebook-8460p-8640p-inventec-6050a2-f36e5f",
       "title": "HP Elitebook 8460p 8640P Inventec 6050A2398701 CLASH UMA Rev A02 Schematics",
