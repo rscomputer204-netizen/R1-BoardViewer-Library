@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:29Z",
+  "updated": "2026-12-23T08:25:37Z",
   "models": [
+    {
+      "id": "z61ae-390415",
+      "title": "z61ae",
+      "description": "",
+      "added": "2026-12-23T08:25:33Z",
+      "updated": "2026-12-23T08:25:33Z",
+      "release_id": 494243085,
+      "tag": "m-z61ae-390415",
+      "board": null,
+      "pdf": {
+        "name": "z61ae.pdf",
+        "original_name": "z61ae.pdf",
+        "size": 1362291,
+        "sha256": "c6fa830ba278a3903bd3cacf0c149079e9b7df89e85ff06fa7b814e99e3b2808",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z61ae-390415/z61ae.pdf",
+        "asset_id": 926753802
+      }
+    },
     {
       "id": "z37s-8dd067",
       "title": "Z37S",
