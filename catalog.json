@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:40:33Z",
+  "updated": "2026-12-23T13:40:43Z",
   "models": [
+    {
+      "id": "gigabyte-ga-945gcm-s2l-rev-1-03-pdf-boar-d3f614",
+      "title": "GIGABYTE GA-945GCM-S2L REV 1.03 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:40:40Z",
+      "updated": "2026-12-23T13:40:40Z",
+      "release_id": 494647932,
+      "tag": "m-gigabyte-ga-945gcm-s2l-rev-1-03-pdf-boar-d3f614",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-945GCM-S2L_REV_1.03_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-945GCM-S2L  REV 1.03 (PDF BOARDVIEW).pdf",
+        "size": 81801,
+        "sha256": "fe88f1723a6b1dad8989765e516382d0231cb27a555b970ff678a25695acad09",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-945gcm-s2l-rev-1-03-pdf-boar-d3f614/GIGABYTE_GA-945GCM-S2L_REV_1.03_PDF_BOARDVIEW.pdf",
+        "asset_id": 928258734
+      }
+    },
     {
       "id": "gigabyte-ga-880gm-d2h-rev-1-4-pdf-boardv-8bcb6c",
       "title": "GIGABYTE GA-880GM-D2H REV.1.4 (PDF BOARDVIEW)",
