@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:30:03Z",
+  "updated": "2026-12-23T07:30:11Z",
   "models": [
+    {
+      "id": "asus-k40ab-rev-r1-3-24162b",
+      "title": "ASUS K40AB REV R1.3",
+      "description": "",
+      "added": "2026-12-23T07:30:07Z",
+      "updated": "2026-12-23T07:30:07Z",
+      "release_id": 494184222,
+      "tag": "m-asus-k40ab-rev-r1-3-24162b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K40AB_REV_R1.3.pdf",
+        "original_name": "ASUS K40AB REV R1.3.pdf",
+        "size": 1224944,
+        "sha256": "0cd764eb744d9d93fcf5683705b1490fe9312887f9128b6d1e1e23152b52050e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40ab-rev-r1-3-24162b/ASUS_K40AB_REV_R1.3.pdf",
+        "asset_id": 926510264
+      }
+    },
     {
       "id": "asus-k40aa-rev1-2-schematic-diagram-4d5fe8",
       "title": "Asus K40AA Rev1.2 Schematic Diagram",
