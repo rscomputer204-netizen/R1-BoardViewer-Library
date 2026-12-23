@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:15:22Z",
+  "updated": "2026-12-23T16:15:33Z",
   "models": [
+    {
+      "id": "quanta-sy3-rev-1g-0c2491",
+      "title": "QUANTA SY3 REV 1G",
+      "description": "",
+      "added": "2026-12-23T16:15:29Z",
+      "updated": "2026-12-23T16:15:29Z",
+      "release_id": 494867736,
+      "tag": "m-quanta-sy3-rev-1g-0c2491",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_SY3_REV_1G.pdf",
+        "original_name": "QUANTA SY3 REV 1G.pdf",
+        "size": 548772,
+        "sha256": "2c8098e5f5eb8a858ee840899bd0a3ddc83cf3302e9f7c048c21c84b74d83a2e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sy3-rev-1g-0c2491/QUANTA_SY3_REV_1G.pdf",
+        "asset_id": 929046572
+      }
+    },
     {
       "id": "quanta-swh-uma-rev-1a-c351fe",
       "title": "QUANTA SWH UMA REV 1A",
