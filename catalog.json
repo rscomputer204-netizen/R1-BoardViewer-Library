@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:57:42Z",
+  "updated": "2026-12-23T14:57:57Z",
   "models": [
+    {
+      "id": "hp-elitbook-840-g2-6050a2637901-mb-a02-d18d0c",
+      "title": "HP ElitBook 840 G2 6050A2637901-MB-A02",
+      "description": "",
+      "added": "2026-12-23T14:57:49Z",
+      "updated": "2026-12-23T14:57:49Z",
+      "release_id": 494757712,
+      "tag": "m-hp-elitbook-840-g2-6050a2637901-mb-a02-d18d0c",
+      "board": null,
+      "pdf": {
+        "name": "HP_ElitBook_840_G2_6050A2637901-MB-A02.pdf",
+        "original_name": "HP ElitBook 840 G2 6050A2637901-MB-A02.pdf",
+        "size": 1312775,
+        "sha256": "c8eb055ccdb09858c044993ff7cc0f90772fa8aee0462f85aa51664e1e83e029",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitbook-840-g2-6050a2637901-mb-a02-d18d0c/HP_ElitBook_840_G2_6050A2637901-MB-A02.pdf",
+        "asset_id": 928646782
+      }
+    },
     {
       "id": "hp-dv4000-wistron-leopard-48-49q01-021-r-7ad045",
       "title": "HP DV4000 Wistron Leopard 48.49Q01.021 Rev 04216-4 Schematics",
