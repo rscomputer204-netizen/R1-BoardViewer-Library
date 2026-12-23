@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:00Z",
+  "updated": "2026-12-23T15:45:11Z",
   "models": [
+    {
+      "id": "hp-17-an100-quanta-g3be-dag3bembcd0-rev-2bc93f",
+      "title": "HP_17-an100_Quanta_G3BE_DAG3BEMBCD0_Rev_1A PDF",
+      "description": "",
+      "added": "2026-12-23T15:45:06Z",
+      "updated": "2026-12-23T15:45:06Z",
+      "release_id": 494825642,
+      "tag": "m-hp-17-an100-quanta-g3be-dag3bembcd0-rev-2bc93f",
+      "board": null,
+      "pdf": {
+        "name": "HP_17-an100_Quanta_G3BE_DAG3BEMBCD0_Rev_1A_PDF.pdf",
+        "original_name": "HP_17-an100_Quanta_G3BE_DAG3BEMBCD0_Rev_1A PDF .pdf",
+        "size": 3417227,
+        "sha256": "334fa1f65840fd35beab7c9f8848064737ef0cb2d78d7c1c6b95fa1ff7bc4b74",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-17-an100-quanta-g3be-dag3bembcd0-rev-2bc93f/HP_17-an100_Quanta_G3BE_DAG3BEMBCD0_Rev_1A_PDF.pdf",
+        "asset_id": 928889680
+      }
+    },
     {
       "id": "hp-zv6000-compal-la-2421-amd-k8-schemati-9098a7",
       "title": "HP ZV6000 COMPAL LA-2421 AMD K8 Schematics",
