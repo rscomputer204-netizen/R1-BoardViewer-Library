@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:38:54Z",
+  "updated": "2026-12-23T15:39:10Z",
   "models": [
+    {
+      "id": "hp-slate-7-plus-slate7plususerguide-13b58e",
+      "title": "HP Slate 7 Plus - Slate7PlusUserGuide",
+      "description": "",
+      "added": "2026-12-23T15:39:05Z",
+      "updated": "2026-12-23T15:39:05Z",
+      "release_id": 494817233,
+      "tag": "m-hp-slate-7-plus-slate7plususerguide-13b58e",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_7_Plus_-_Slate7PlusUserGuide.pdf",
+        "original_name": "HP Slate 7 Plus - Slate7PlusUserGuide.pdf",
+        "size": 491907,
+        "sha256": "521cfa02cbedb0faef8c5ce70a56e23bbcb3f668b62746678dfd590848d6d598",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-7-plus-slate7plususerguide-13b58e/HP_Slate_7_Plus_-_Slate7PlusUserGuide.pdf",
+        "asset_id": 928859870
+      }
+    },
     {
       "id": "hp-slate-7-extreme-slate7extremeuserguid-d63939",
       "title": "HP Slate 7 Extreme - Slate7ExtremeUserGuide",
