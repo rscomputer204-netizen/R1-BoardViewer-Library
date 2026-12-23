@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:56:24Z",
+  "updated": "2026-12-23T11:56:35Z",
   "models": [
+    {
+      "id": "la-e441p-cema-pdf-607617",
+      "title": "LA-E441P CEMA PDF",
+      "description": "",
+      "added": "2026-12-23T11:56:30Z",
+      "updated": "2026-12-23T11:56:30Z",
+      "release_id": 494509147,
+      "tag": "m-la-e441p-cema-pdf-607617",
+      "board": null,
+      "pdf": {
+        "name": "LA-E441P_CEMA_PDF.pdf",
+        "original_name": "LA-E441P CEMA PDF.pdf",
+        "size": 1552435,
+        "sha256": "60b5a74686d11a7b5625ab7caf2f496691c10e20333df49b39c5b97f259baaea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e441p-cema-pdf-607617/LA-E441P_CEMA_PDF.pdf",
+        "asset_id": 927759061
+      }
+    },
     {
       "id": "la-e131p-9f0dba",
       "title": "LA-E131P",
