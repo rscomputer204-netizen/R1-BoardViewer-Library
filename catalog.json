@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:28Z",
+  "updated": "2026-12-23T08:22:38Z",
   "models": [
+    {
+      "id": "teresa20-cc53ef",
+      "title": "TERESA20",
+      "description": "",
+      "added": "2026-12-23T08:22:33Z",
+      "updated": "2026-12-23T08:22:33Z",
+      "release_id": 494239568,
+      "tag": "m-teresa20-cc53ef",
+      "board": null,
+      "pdf": {
+        "name": "TERESA20.pdf",
+        "original_name": "TERESA20.pdf",
+        "size": 1800025,
+        "sha256": "d258895e374ba15aa78a61cd7f6c4d76bb42dee643fc2e48f977bd2d8c43df4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-teresa20-cc53ef/TERESA20.pdf",
+        "asset_id": 926739904
+      }
+    },
     {
       "id": "teresa-f4ee4d",
       "title": "TERESA",
