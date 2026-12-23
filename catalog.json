@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:02:07Z",
+  "updated": "2026-12-23T11:02:18Z",
   "models": [
+    {
+      "id": "dell-inspiron-8600-compal-la-1901-rev-a0-8119dc",
+      "title": "Dell Inspiron 8600 Compal LA-1901 Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:02:14Z",
+      "updated": "2026-12-23T11:02:14Z",
+      "release_id": 494442077,
+      "tag": "m-dell-inspiron-8600-compal-la-1901-rev-a0-8119dc",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_8600_Compal_LA-1901_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron 8600 Compal LA-1901 Rev A00 Schematics.pdf",
+        "size": 1000333,
+        "sha256": "77a41701ec12a8e4c670e32b8a112e02847b6fa4261452a18690a5818c210b0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-8600-compal-la-1901-rev-a0-8119dc/Dell_Inspiron_8600_Compal_LA-1901_Rev_A00_Schematics.pdf",
+        "asset_id": 927499409
+      }
+    },
     {
       "id": "dell-inspiron-8500-compal-la-1351-rev-x0-e983a3",
       "title": "Dell Inspiron 8500 Compal LA-1351 Rev X04 Schematics",
