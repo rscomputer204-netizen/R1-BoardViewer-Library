@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:06:11Z",
+  "updated": "2026-12-23T12:06:26Z",
   "models": [
+    {
+      "id": "wistron-kendo-4-ws-lenovo-thinkpad-t530-404a76",
+      "title": "WISTRON KENDO-4 WS (LENOVO THINKPAD T530)",
+      "description": "",
+      "added": "2026-12-23T12:06:21Z",
+      "updated": "2026-12-23T12:06:21Z",
+      "release_id": 494521355,
+      "tag": "m-wistron-kendo-4-ws-lenovo-thinkpad-t530-404a76",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_KENDO-4_WS_LENOVO_THINKPAD_T530.pdf",
+        "original_name": "WISTRON KENDO-4 WS (LENOVO THINKPAD T530).pdf",
+        "size": 1949011,
+        "sha256": "7b31cda606fd949e0287efdbef6a1c2917f868f99fb748430d90305f376496ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-kendo-4-ws-lenovo-thinkpad-t530-404a76/WISTRON_KENDO-4_WS_LENOVO_THINKPAD_T530.pdf",
+        "asset_id": 927804776
+      }
+    },
     {
       "id": "wistron-dellen-rsa-schematics-3eaab0",
       "title": "WISTRON DELLEN RSA SCHEMATICS",
