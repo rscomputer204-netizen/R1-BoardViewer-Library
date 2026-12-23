@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:04:34Z",
+  "updated": "2026-12-23T11:04:43Z",
   "models": [
+    {
+      "id": "dell-inspiron-m421r-quanta-r0aa-rev-b-sc-565793",
+      "title": "Dell Inspiron M421R Quanta R0AA Rev B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:04:40Z",
+      "updated": "2026-12-23T11:04:40Z",
+      "release_id": 494445162,
+      "tag": "m-dell-inspiron-m421r-quanta-r0aa-rev-b-sc-565793",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M421R_Quanta_R0AA_Rev_B_Schematics.pdf",
+        "original_name": "Dell Inspiron M421R Quanta R0AA Rev B Schematics.pdf",
+        "size": 923534,
+        "sha256": "b546485eee5afac98aa4a081e9f69e3aff4ae7c09931f5d21ef023c12ea0236b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m421r-quanta-r0aa-rev-b-sc-565793/Dell_Inspiron_M421R_Quanta_R0AA_Rev_B_Schematics.pdf",
+        "asset_id": 927512618
+      }
+    },
     {
       "id": "dell-inspiron-m102z-compal-la-7161p-rev-bbc4cf",
       "title": "Dell Inspiron M102z Compal LA-7161P Rev 1.0 Schematics",
