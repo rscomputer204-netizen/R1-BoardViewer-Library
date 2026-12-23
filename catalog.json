@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:50:35Z",
+  "updated": "2026-12-23T11:50:47Z",
   "models": [
+    {
+      "id": "dell-xps-m1530-wistron-hawke-07212-sa-in-3d3f28",
+      "title": "Dell XPS M1530 Wistron Hawke 07212-SA Intel Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:42Z",
+      "updated": "2026-12-23T11:50:42Z",
+      "release_id": 494501876,
+      "tag": "m-dell-xps-m1530-wistron-hawke-07212-sa-in-3d3f28",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1530_Wistron_Hawke_07212-SA_Intel_Discrete_Schematics.pdf",
+        "original_name": "Dell XPS M1530 Wistron Hawke 07212-SA Intel Discrete Schematics.pdf",
+        "size": 1097289,
+        "sha256": "a656ce6c245b51ff80592f00e0682c15b29456771ef29e854ff0139412bfd185",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1530-wistron-hawke-07212-sa-in-3d3f28/Dell_XPS_M1530_Wistron_Hawke_07212-SA_Intel_Discrete_Schematics.pdf",
+        "asset_id": 927730598
+      }
+    },
     {
       "id": "dell-xps-m1530-wistron-hawke-07212-1-int-7e13db",
       "title": "Dell XPS M1530 Wistron Hawke 07212-1 Intel Discrete Schematics",
