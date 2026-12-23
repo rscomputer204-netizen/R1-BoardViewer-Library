@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:40:10Z",
+  "updated": "2026-12-23T18:40:22Z",
   "models": [
+    {
+      "id": "lsh434p-r10-1660ti-io-b-7324e9",
+      "title": "LSH434P-R10-1660ti IO_B",
+      "description": "",
+      "added": "2026-12-23T18:40:18Z",
+      "updated": "2026-12-23T18:40:18Z",
+      "release_id": 495056630,
+      "tag": "m-lsh434p-r10-1660ti-io-b-7324e9",
+      "board": {
+        "name": "LSH434P-R10-1660ti_IO_B.brd",
+        "original_name": "LSH434P-R10-1660ti IO_B.brd",
+        "size": 10070,
+        "sha256": "c9905dcf90c8d527a954d996ff015354db49d95531d2159a8842f0991645bdd8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsh434p-r10-1660ti-io-b-7324e9/LSH434P-R10-1660ti_IO_B.brd",
+        "asset_id": 929768521
+      },
+      "pdf": null
+    },
     {
       "id": "lsh432p-r10-1660ti-hs-b-d8846e",
       "title": "LSH432P R10-1660ti HS_B",
