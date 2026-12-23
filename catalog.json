@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:51:51Z",
+  "updated": "2026-12-23T10:52:01Z",
   "models": [
+    {
+      "id": "dell-inspiron-630m-wistron-04242-91-4c40-032ce9",
+      "title": "Dell Inspiron 630M Wistron 04242 91.4C401.001 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:51:57Z",
+      "updated": "2026-12-23T10:51:57Z",
+      "release_id": 494429004,
+      "tag": "m-dell-inspiron-630m-wistron-04242-91-4c40-032ce9",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_630M_Wistron_04242_91.4C401.001_Schematics.pdf",
+        "original_name": "Dell Inspiron 630M Wistron 04242 91.4C401.001 Schematics.pdf",
+        "size": 770643,
+        "sha256": "f5c836b68860f1d36557b2cdfeec55e5cd26b888210dfe3f9ea8f13f7e36e463",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-630m-wistron-04242-91-4c40-032ce9/Dell_Inspiron_630M_Wistron_04242_91.4C401.001_Schematics.pdf",
+        "asset_id": 927447615
+      }
+    },
     {
       "id": "dell-inspiron-600m-quanta-jm2-schematics-ae1da3",
       "title": "Dell Inspiron 600M Quanta JM2 Schematics",
