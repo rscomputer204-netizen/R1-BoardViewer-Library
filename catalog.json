@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:40Z",
+  "updated": "2026-12-23T07:41:48Z",
   "models": [
+    {
+      "id": "asus-p900-rev1-2g-shematic-diagram-1eedcf",
+      "title": "ASUS P900 Rev1.2G Shematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:41:45Z",
+      "updated": "2026-12-23T07:41:45Z",
+      "release_id": 494196255,
+      "tag": "m-asus-p900-rev1-2g-shematic-diagram-1eedcf",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P900_Rev1.2G_Shematic_Diagram.pdf",
+        "original_name": "ASUS P900 Rev1.2G Shematic Diagram.pdf",
+        "size": 822722,
+        "sha256": "bfe8d3682f2819dccf759fea894b05907c84dc674e41b7a36542288d50d0a06c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p900-rev1-2g-shematic-diagram-1eedcf/ASUS_P900_Rev1.2G_Shematic_Diagram.pdf",
+        "asset_id": 926562997
+      }
+    },
     {
       "id": "asus-p704-rev1-0g-schematic-diagram-332d59",
       "title": "ASUS P704 Rev1.0G Schematic Diagram",
