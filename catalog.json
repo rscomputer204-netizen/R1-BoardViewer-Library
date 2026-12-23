@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:28:29Z",
+  "updated": "2026-12-23T12:28:39Z",
   "models": [
+    {
+      "id": "foxconn-m760-irx-4370-mbx-189-r1-0-schem-5fad78",
+      "title": "FOXCONN M760 IRX-4370 MBX-189 R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:28:35Z",
+      "updated": "2026-12-23T12:28:35Z",
+      "release_id": 494549623,
+      "tag": "m-foxconn-m760-irx-4370-mbx-189-r1-0-schem-5fad78",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_M760_IRX-4370_MBX-189_R1.0_SCHEMATICS.pdf",
+        "original_name": "FOXCONN M760 IRX-4370 MBX-189 R1.0 SCHEMATICS.pdf",
+        "size": 2161469,
+        "sha256": "a285858257265115a0bc496c4a9c23d8ff1dd80dce615499a07b4e392974518f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-m760-irx-4370-mbx-189-r1-0-schem-5fad78/FOXCONN_M760_IRX-4370_MBX-189_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927907814
+      }
+    },
     {
       "id": "foxconn-915a01-schematics-9d4d3b",
       "title": "FOXCONN 915A01 SCHEMATICS",
