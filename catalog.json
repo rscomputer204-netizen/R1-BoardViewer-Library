@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:36:13Z",
+  "updated": "2026-12-23T13:36:22Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8knxp-rev-2-0-935589",
+      "title": "GIGABYTE GA-8KNXP - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T13:36:19Z",
+      "updated": "2026-12-23T13:36:19Z",
+      "release_id": 494641986,
+      "tag": "m-gigabyte-ga-8knxp-rev-2-0-935589",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8KNXP_-_REV_2.0.pdf",
+        "original_name": "GIGABYTE GA-8KNXP - REV 2.0.pdf",
+        "size": 1083786,
+        "sha256": "ce3c911e1a8f1f972a4bfc1b88494ae21569c762a7a219d5b9399c82c61314c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8knxp-rev-2-0-935589/GIGABYTE_GA-8KNXP_-_REV_2.0.pdf",
+        "asset_id": 928235980
+      }
+    },
     {
       "id": "gigabyte-ga-8irxrr-rev-1-0-f65f21",
       "title": "GIGABYTE GA-8IRXRR - REV 1.0",
