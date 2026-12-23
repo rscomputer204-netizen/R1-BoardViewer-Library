@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:13:04Z",
+  "updated": "2026-12-23T07:13:12Z",
   "models": [
+    {
+      "id": "asus-a6k-rev2-0-schematic-e97a22",
+      "title": "Asus A6K Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:13:09Z",
+      "updated": "2026-12-23T07:13:09Z",
+      "release_id": 494166847,
+      "tag": "m-asus-a6k-rev2-0-schematic-e97a22",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A6K_Rev2.0_Schematic.pdf",
+        "original_name": "Asus A6K Rev2.0 Schematic.pdf",
+        "size": 1140390,
+        "sha256": "d9d96845e018e0e2c7a7c5b4bc3220172817cec66bb04bdaf4c598371bb6cc55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6k-rev2-0-schematic-e97a22/Asus_A6K_Rev2.0_Schematic.pdf",
+        "asset_id": 926437025
+      }
+    },
     {
       "id": "asus-a6jc-a6jm-rev2-1-schematic-12c3c6",
       "title": "Asus A6Jc_A6Jm Rev2.1 schematic",
