@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:26:57Z",
+  "updated": "2026-12-23T17:27:10Z",
   "models": [
+    {
+      "id": "c210-schematics-rev1-8-0960b6",
+      "title": "C210_Schematics_rev1_8",
+      "description": "",
+      "added": "2026-12-23T17:27:06Z",
+      "updated": "2026-12-23T17:27:06Z",
+      "release_id": 494962857,
+      "tag": "m-c210-schematics-rev1-8-0960b6",
+      "board": null,
+      "pdf": {
+        "name": "C210_Schematics_rev1_8.pdf",
+        "original_name": "C210_Schematics_rev1_8.pdf",
+        "size": 358074,
+        "sha256": "1c94a56bba0d8f0fce867a30094f4437d48a242c53e751cc39a92cdd73bdd698",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c210-schematics-rev1-8-0960b6/C210_Schematics_rev1_8.pdf",
+        "asset_id": 929415397
+      }
+    },
     {
       "id": "c180-service-manuals-ba1e41",
       "title": "C180_Service Manuals",
