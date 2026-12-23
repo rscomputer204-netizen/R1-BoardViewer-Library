@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:49:11Z",
+  "updated": "2026-12-23T17:49:24Z",
   "models": [
+    {
+      "id": "e2370exploded-view-0d01f1",
+      "title": "E2370Exploded View",
+      "description": "",
+      "added": "2026-12-23T17:49:19Z",
+      "updated": "2026-12-23T17:49:19Z",
+      "release_id": 494991408,
+      "tag": "m-e2370exploded-view-0d01f1",
+      "board": null,
+      "pdf": {
+        "name": "E2370Exploded_View.pdf",
+        "original_name": "E2370Exploded View.pdf",
+        "size": 1512563,
+        "sha256": "1f6139ef3600d602c0e9b4dfc26b1d52d53dc2fd06b40583f5312554ed016662",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370exploded-view-0d01f1/E2370Exploded_View.pdf",
+        "asset_id": 929522697
+      }
+    },
     {
       "id": "e2370electrical-part-list-9d8d80",
       "title": "E2370Electrical Part List",
