@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:46:48Z",
+  "updated": "2026-12-23T17:47:00Z",
   "models": [
+    {
+      "id": "e1390-service-schematics-rev0-0-efrcom-04a67f",
+      "title": "E1390 Service Schematics rev0.0_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:46:56Z",
+      "updated": "2026-12-23T17:46:56Z",
+      "release_id": 494988345,
+      "tag": "m-e1390-service-schematics-rev0-0-efrcom-04a67f",
+      "board": null,
+      "pdf": {
+        "name": "E1390_Service_Schematics_rev0.0_efrcom.pdf",
+        "original_name": "E1390 Service Schematics rev0.0_efrcom.pdf",
+        "size": 621608,
+        "sha256": "de3646553510aff68bcc7443e131b843adfa7b53264e698a2578d456b68aa9f2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1390-service-schematics-rev0-0-efrcom-04a67f/E1390_Service_Schematics_rev0.0_efrcom.pdf",
+        "asset_id": 929510814
+      }
+    },
     {
       "id": "e1360c-service-manual-4e6783",
       "title": "E1360C Service Manual",
