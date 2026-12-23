@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:22Z",
+  "updated": "2026-12-23T14:47:31Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6400-compal-la-2951p-discret-bf480c",
+      "title": "HP Compaq nc6400 Compal LA-2951P Discrete Rev 1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:47:27Z",
+      "updated": "2026-12-23T14:47:27Z",
+      "release_id": 494742792,
+      "tag": "m-hp-compaq-nc6400-compal-la-2951p-discret-bf480c",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc6400_Compal_LA-2951P_Discrete_Rev_1.0_Schematic.pdf",
+        "original_name": "HP Compaq nc6400 Compal LA-2951P Discrete Rev 1.0 Schematic.pdf",
+        "size": 945762,
+        "sha256": "fe7bc032088e7475158cd438c87de769ca014fd23e0787522203fa41d0b7e804",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6400-compal-la-2951p-discret-bf480c/HP_Compaq_nc6400_Compal_LA-2951P_Discrete_Rev_1.0_Schematic.pdf",
+        "asset_id": 928596500
+      }
+    },
     {
       "id": "hp-compaq-nc6400-compal-la-2952p-schemat-1dd949",
       "title": "HP Compaq NC6400 (Compal LA-2952P) schematics",
