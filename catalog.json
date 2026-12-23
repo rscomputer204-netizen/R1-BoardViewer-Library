@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:42:40Z",
+  "updated": "2026-12-23T10:42:50Z",
   "models": [
+    {
+      "id": "dell-alienware-m18-r1-wistron-213259-1-s-cf7e3b",
+      "title": "Dell Alienware M18 R1 Wistron 213259-1 schematic",
+      "description": "",
+      "added": "2026-12-23T10:42:46Z",
+      "updated": "2026-12-23T10:42:46Z",
+      "release_id": 494417416,
+      "tag": "m-dell-alienware-m18-r1-wistron-213259-1-s-cf7e3b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M18_R1_Wistron_213259-1_schematic.pdf",
+        "original_name": "Dell Alienware M18 R1 Wistron 213259-1  schematic.pdf",
+        "size": 6366342,
+        "sha256": "ecaf495f943b0215f8a667fbda22b9c5f905fdd8ef85aa0d0988b5b9a5cc1a6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m18-r1-wistron-213259-1-s-cf7e3b/Dell_Alienware_M18_R1_Wistron_213259-1_schematic.pdf",
+        "asset_id": 927403184
+      }
+    },
     {
       "id": "dell-alienware-m17x-r5-compal-la-9331p-r-09d216",
       "title": "Dell Alienware M17x R5 Compal LA-9331P Rev X00 Schematics",
