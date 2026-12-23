@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:38:04Z",
+  "updated": "2026-12-23T14:38:14Z",
   "models": [
+    {
+      "id": "hp-8470p-calvin-uma-6050a2466401-mb-ax1-1dce04",
+      "title": "HP 8470P Calvin UMA 6050A2466401-MB-AX1 SI 2012-08-03 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:38:10Z",
+      "updated": "2026-12-23T14:38:10Z",
+      "release_id": 494729102,
+      "tag": "m-hp-8470p-calvin-uma-6050a2466401-mb-ax1-1dce04",
+      "board": null,
+      "pdf": {
+        "name": "HP_8470P_Calvin_UMA_6050A2466401-MB-AX1_SI_2012-08-03_Schematics.pdf",
+        "original_name": "HP 8470P Calvin UMA 6050A2466401-MB-AX1 SI 2012-08-03 Schematics.pdf",
+        "size": 1078014,
+        "sha256": "e28f151dfbcb86457d061601157647a87196ad53ec40dc21eb1ba885ab195413",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-8470p-calvin-uma-6050a2466401-mb-ax1-1dce04/HP_8470P_Calvin_UMA_6050A2466401-MB-AX1_SI_2012-08-03_Schematics.pdf",
+        "asset_id": 928551678
+      }
+    },
     {
       "id": "hp-8470p-calvin-uma-6050a2466401-mb-ax1-d1af0d",
       "title": "HP 8470P Calvin UMA 6050A2466401-MB-AX1 SI 2012-07-01 Schematics",
