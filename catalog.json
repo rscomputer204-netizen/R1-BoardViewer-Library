@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:58:22Z",
+  "updated": "2026-12-23T11:58:34Z",
   "models": [
+    {
+      "id": "la-k461p-024be7",
+      "title": "LA-K461P",
+      "description": "",
+      "added": "2026-12-23T11:58:29Z",
+      "updated": "2026-12-23T11:58:29Z",
+      "release_id": 494511616,
+      "tag": "m-la-k461p-024be7",
+      "board": {
+        "name": "LA-K461P.cad",
+        "original_name": "LA-K461P.cad",
+        "size": 3098862,
+        "sha256": "f9cf9a73fa22449fd60bbfd73f8c5de6f8a6785eb6d811e21ec67acb4f86261d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-k461p-024be7/LA-K461P.cad",
+        "asset_id": 927767661
+      },
+      "pdf": null
+    },
     {
       "id": "la-k037p-rev10-a00-2b43b9",
       "title": "LA-K037P Rev10(A00)",
