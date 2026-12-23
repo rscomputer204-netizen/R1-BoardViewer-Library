@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:56Z",
+  "updated": "2026-12-23T08:06:05Z",
   "models": [
+    {
+      "id": "asus-me370t-r1-0-schematics-c74c07",
+      "title": "asus_me370t_r1.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:06:00Z",
+      "updated": "2026-12-23T08:06:00Z",
+      "release_id": 494221269,
+      "tag": "m-asus-me370t-r1-0-schematics-c74c07",
+      "board": null,
+      "pdf": {
+        "name": "asus_me370t_r1.0_schematics.pdf",
+        "original_name": "asus_me370t_r1.0_schematics.pdf",
+        "size": 1918424,
+        "sha256": "3995a32d7220abbdfabf110d6f91df777d619f74bd7896ea584d3eae8e80f516",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-me370t-r1-0-schematics-c74c07/asus_me370t_r1.0_schematics.pdf",
+        "asset_id": 926664649
+      }
+    },
     {
       "id": "asus-m50vm-r1-0-schematics-4f33b9",
       "title": "asus_m50vm_r1.0_schematics",
