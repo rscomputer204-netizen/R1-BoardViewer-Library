@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:42:20Z",
+  "updated": "2026-12-23T07:42:28Z",
   "models": [
+    {
+      "id": "asus-p1000-aab19b",
+      "title": "ASUS P1000",
+      "description": "",
+      "added": "2026-12-23T07:42:24Z",
+      "updated": "2026-12-23T07:42:24Z",
+      "release_id": 494196889,
+      "tag": "m-asus-p1000-aab19b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P1000.pdf",
+        "original_name": "ASUS P1000.pdf",
+        "size": 648364,
+        "sha256": "bb527e9edb0f05aa23cadd0e6c205e5024a9f6a0a19211b8c421ecedb454abda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p1000-aab19b/ASUS_P1000.pdf",
+        "asset_id": 926565727
+      }
+    },
     {
       "id": "asus-p1000-rev1-2g-schematic-diagram-ce668a",
       "title": "ASUS P1000 Rev1.2G Schematic diagram",
