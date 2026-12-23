@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:13:20Z",
+  "updated": "2026-12-23T07:13:27Z",
   "models": [
+    {
+      "id": "asus-a6r-rev1-1-schematic-286183",
+      "title": "Asus A6R Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:13:23Z",
+      "updated": "2026-12-23T07:13:23Z",
+      "release_id": 494167214,
+      "tag": "m-asus-a6r-rev1-1-schematic-286183",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A6R_Rev1.1_Schematic.pdf",
+        "original_name": "Asus A6R Rev1.1 Schematic.pdf",
+        "size": 792669,
+        "sha256": "7c0dfbfa35f03058c950dc3ce573eb276b42c33afd28b12377595e364e05e403",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6r-rev1-1-schematic-286183/Asus_A6R_Rev1.1_Schematic.pdf",
+        "asset_id": 926438004
+      }
+    },
     {
       "id": "asus-a6ne-rev2-0-schematic-1c6c31",
       "title": "Asus A6Ne Rev2.0 Schematic",
