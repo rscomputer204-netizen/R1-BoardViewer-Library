@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:52:04Z",
+  "updated": "2026-12-23T13:52:18Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h57m-usb3-rev-2-01-aef5dd",
+      "title": "GIGABYTE GA-H57M-USB3 REV. 2.01",
+      "description": "",
+      "added": "2026-12-23T13:52:14Z",
+      "updated": "2026-12-23T13:52:14Z",
+      "release_id": 494663955,
+      "tag": "m-gigabyte-ga-h57m-usb3-rev-2-01-aef5dd",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H57M-USB3_REV._2.01.pdf",
+        "original_name": "GIGABYTE GA-H57M-USB3 REV. 2.01.pdf",
+        "size": 1988630,
+        "sha256": "0efeaee209dd93d999b13cbda9b73f6a514c0c785c3ffa3f303885f56bff4b4d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h57m-usb3-rev-2-01-aef5dd/GIGABYTE_GA-H57M-USB3_REV._2.01.pdf",
+        "asset_id": 928318785
+      }
+    },
     {
       "id": "gigabyte-ga-h57m-usb3-rev-1-01-e99f96",
       "title": "GIGABYTE GA-H57M-USB3 REV. 1.01",
