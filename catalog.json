@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:23Z",
+  "updated": "2026-12-23T12:54:31Z",
   "models": [
+    {
+      "id": "gateway-ec49c-inventec-sjm40-discrete-bg-9f1940",
+      "title": "Gateway EC49C Inventec SJM40 DISCRETE-BGA RevX01 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:54:27Z",
+      "updated": "2026-12-23T12:54:27Z",
+      "release_id": 494583630,
+      "tag": "m-gateway-ec49c-inventec-sjm40-discrete-bg-9f1940",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_EC49C_Inventec_SJM40_DISCRETE-BGA_RevX01_Schematic.pdf",
+        "original_name": "Gateway EC49C Inventec SJM40 DISCRETE-BGA RevX01 Schematic.pdf",
+        "size": 998252,
+        "sha256": "56e50bf0d5efca4e113f74bec9ad85832c029a97df742b3deb9dfc15fabb3ee5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-ec49c-inventec-sjm40-discrete-bg-9f1940/Gateway_EC49C_Inventec_SJM40_DISCRETE-BGA_RevX01_Schematic.pdf",
+        "asset_id": 928034227
+      }
+    },
     {
       "id": "gateway-ec39c-wistron-sjm30-cs-rev2-sche-fb9392",
       "title": "Gateway EC39C Wistron SJM30-CS Rev2 Schematic",
