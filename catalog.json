@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:34:52Z",
+  "updated": "2026-12-23T10:35:03Z",
   "models": [
+    {
+      "id": "compal-la-b921p-r10-lenovo-yoga3-aizy0-2a9f3a",
+      "title": "COMPAL LA-B921P R10 (LENOVO YOGA3 AIZY0)",
+      "description": "",
+      "added": "2026-12-23T10:34:59Z",
+      "updated": "2026-12-23T10:34:59Z",
+      "release_id": 494408067,
+      "tag": "m-compal-la-b921p-r10-lenovo-yoga3-aizy0-2a9f3a",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B921P_R10_LENOVO_YOGA3_AIZY0.pdf",
+        "original_name": "COMPAL LA-B921P R10 (LENOVO YOGA3 AIZY0).pdf",
+        "size": 979932,
+        "sha256": "71d4004f6a6d6aa5e4da612e6bc8471824f502633602b6da636207c1f57ff11b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b921p-r10-lenovo-yoga3-aizy0-2a9f3a/COMPAL_LA-B921P_R10_LENOVO_YOGA3_AIZY0.pdf",
+        "asset_id": 927364033
+      }
+    },
     {
       "id": "compal-la-b751p-la-b753p-b2d394",
       "title": "COMPAL LA-b751p la-b753p",
