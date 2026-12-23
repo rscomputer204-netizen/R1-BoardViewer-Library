@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:26:21Z",
+  "updated": "2026-12-23T08:26:32Z",
   "models": [
+    {
+      "id": "z84f-200dda",
+      "title": "Z84F",
+      "description": "",
+      "added": "2026-12-23T08:26:27Z",
+      "updated": "2026-12-23T08:26:27Z",
+      "release_id": 494244352,
+      "tag": "m-z84f-200dda",
+      "board": null,
+      "pdf": {
+        "name": "Z84F.pdf",
+        "original_name": "Z84F.pdf",
+        "size": 1076552,
+        "sha256": "b1e2a786c881459fce655953fa1898cb036c11665ccb83e74fbd775f1ea69c04",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z84f-200dda/Z84F.pdf",
+        "asset_id": 926757813
+      }
+    },
     {
       "id": "z65-ea1bef",
       "title": "Z65",
