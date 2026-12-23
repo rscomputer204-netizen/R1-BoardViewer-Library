@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:05:53Z",
+  "updated": "2026-12-23T16:06:05Z",
   "models": [
+    {
+      "id": "quanta-g72e-kblu-r17m-m1-70-mv-0324-949fd6",
+      "title": "QUANTA G72E KBLU R17M M1 70 MV 0324",
+      "description": "",
+      "added": "2026-12-23T16:06:00Z",
+      "updated": "2026-12-23T16:06:00Z",
+      "release_id": 494854775,
+      "tag": "m-quanta-g72e-kblu-r17m-m1-70-mv-0324-949fd6",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_G72E_KBLU_R17M_M1_70_MV_0324.pdf",
+        "original_name": "QUANTA G72E KBLU R17M M1 70 MV 0324.pdf",
+        "size": 2057479,
+        "sha256": "2084e97ed741c76b0ab877a83114399b855ab75c9ccd2034eee2d24def08dafd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g72e-kblu-r17m-m1-70-mv-0324-949fd6/QUANTA_G72E_KBLU_R17M_M1_70_MV_0324.pdf",
+        "asset_id": 928999059
+      }
+    },
     {
       "id": "quanta-g72e-boardview-6a8ff9",
       "title": "QUANTA G72E (BOARDVIEW)",
