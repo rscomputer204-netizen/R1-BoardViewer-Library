@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:16:07Z",
+  "updated": "2026-12-23T08:16:16Z",
   "models": [
+    {
+      "id": "h110m-d-d3-1-01-schematic-90d6d3",
+      "title": "H110M-D D3 1.01 schematic",
+      "description": "",
+      "added": "2026-12-23T08:16:12Z",
+      "updated": "2026-12-23T08:16:12Z",
+      "release_id": 494232190,
+      "tag": "m-h110m-d-d3-1-01-schematic-90d6d3",
+      "board": null,
+      "pdf": {
+        "name": "H110M-D_D3_1.01_schematic.pdf",
+        "original_name": "H110M-D D3 1.01 schematic .pdf",
+        "size": 1948950,
+        "sha256": "c59501f9c54d440095239611e8a22e72254f64b53f112d5c903d6d0e1a5b414b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-h110m-d-d3-1-01-schematic-90d6d3/H110M-D_D3_1.01_schematic.pdf",
+        "asset_id": 926709508
+      }
+    },
     {
       "id": "gl504gw-mb-4-x-schematic-30fb1a",
       "title": "GL504GW_MB 4.x schematic",
