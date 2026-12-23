@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:14:50Z",
+  "updated": "2026-12-23T15:15:03Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-quanta-u93-da0u93mb6d0-g-112e09",
+      "title": "HP Pavilion 15 Quanta U93 DA0U93MB6D0 G_AMD KABINI DIS UMA Rev1a",
+      "description": "",
+      "added": "2026-12-23T15:14:59Z",
+      "updated": "2026-12-23T15:14:59Z",
+      "release_id": 494782969,
+      "tag": "m-hp-pavilion-15-quanta-u93-da0u93mb6d0-g-112e09",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15_Quanta_U93_DA0U93MB6D0_G_AMD_KABINI_DIS_UMA_Rev1a.pdf",
+        "original_name": "HP Pavilion 15 Quanta U93 DA0U93MB6D0 G_AMD KABINI DIS UMA Rev1a.pdf",
+        "size": 896267,
+        "sha256": "fe06de834172f0f8684d4389522c7e0f1eecab9d163bac750a6427ede0fc749b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-quanta-u93-da0u93mb6d0-g-112e09/HP_Pavilion_15_Quanta_U93_DA0U93MB6D0_G_AMD_KABINI_DIS_UMA_Rev1a.pdf",
+        "asset_id": 928736628
+      }
+    },
     {
       "id": "hp-pavilion-15-n-series-quanta-u82-r1a-d-9abdef",
       "title": "HP Pavilion 15 N Series Quanta U82 R1A DA0U82MB6D0 REV D Schematics",
