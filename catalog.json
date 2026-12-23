@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:58Z",
+  "updated": "2026-12-23T12:05:10Z",
   "models": [
+    {
+      "id": "schematic-dell-vostro-5480-dajw8gmb8c1-r-060967",
+      "title": "SCHEMATIC Dell Vostro 5480 DAJW8GMB8C1 REVC1",
+      "description": "",
+      "added": "2026-12-23T12:05:04Z",
+      "updated": "2026-12-23T12:05:04Z",
+      "release_id": 494519663,
+      "tag": "m-schematic-dell-vostro-5480-dajw8gmb8c1-r-060967",
+      "board": null,
+      "pdf": {
+        "name": "SCHEMATIC_Dell_Vostro_5480_DAJW8GMB8C1_REVC1.pdf",
+        "original_name": "SCHEMATIC Dell Vostro 5480 DAJW8GMB8C1 REVC1.pdf",
+        "size": 1103575,
+        "sha256": "11f86ce3d4b22e0e57306f5bf1e8397b4ee744aabc47a11fb547354e6ba285de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-schematic-dell-vostro-5480-dajw8gmb8c1-r-060967/SCHEMATIC_Dell_Vostro_5480_DAJW8GMB8C1_REVC1.pdf",
+        "asset_id": 927798136
+      }
+    },
     {
       "id": "schematic-dell-15-3537-la-9981p-f3fed1",
       "title": "schematic dell 15-3537 LA-9981P",
