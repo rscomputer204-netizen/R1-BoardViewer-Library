@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:12:10Z",
+  "updated": "2026-12-23T08:12:19Z",
   "models": [
+    {
+      "id": "emachine-e627-compal-la-5481p-rev-1-0sec-dad64d",
+      "title": "Emachine E627 - COMPAL_LA-5481P_-_REV_1.0Sec",
+      "description": "",
+      "added": "2026-12-23T08:12:15Z",
+      "updated": "2026-12-23T08:12:15Z",
+      "release_id": 494227929,
+      "tag": "m-emachine-e627-compal-la-5481p-rev-1-0sec-dad64d",
+      "board": null,
+      "pdf": {
+        "name": "Emachine_E627_-_COMPAL_LA-5481P_-_REV_1.0Sec.pdf",
+        "original_name": "Emachine E627 - COMPAL_LA-5481P_-_REV_1.0Sec.PDF",
+        "size": 698881,
+        "sha256": "d5b1e75452530e4d338530393582414863ca9caf4fa8315d2063091588a6069c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-emachine-e627-compal-la-5481p-rev-1-0sec-dad64d/Emachine_E627_-_COMPAL_LA-5481P_-_REV_1.0Sec.pdf",
+        "asset_id": 926692666
+      }
+    },
     {
       "id": "eeepc-1215t-unlocked-462157",
       "title": "eeepc-1215t-unlocked",
