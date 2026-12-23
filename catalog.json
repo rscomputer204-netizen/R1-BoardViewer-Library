@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:42Z",
+  "updated": "2026-12-23T13:11:51Z",
   "models": [
+    {
+      "id": "gigabyte-8i845ge-rz-rev-1-02-3965c5",
+      "title": "GIGABYTE 8I845GE-RZ - REV 1.02",
+      "description": "",
+      "added": "2026-12-23T13:11:48Z",
+      "updated": "2026-12-23T13:11:48Z",
+      "release_id": 494607338,
+      "tag": "m-gigabyte-8i845ge-rz-rev-1-02-3965c5",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I845GE-RZ_-_REV_1.02.pdf",
+        "original_name": "GIGABYTE 8I845GE-RZ - REV 1.02.pdf",
+        "size": 1326457,
+        "sha256": "8a245b76c6337bbb3f00be1a747ad310b77146c53be0352adfa68cbd3574720d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i845ge-rz-rev-1-02-3965c5/GIGABYTE_8I845GE-RZ_-_REV_1.02.pdf",
+        "asset_id": 928115464
+      }
+    },
     {
       "id": "gigabyte-8gpnxp-duo-rev-1-01-86f39b",
       "title": "GIGABYTE 8GPNXP DUO - REV 1.01",
