@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:20Z",
+  "updated": "2026-12-23T07:36:28Z",
   "models": [
+    {
+      "id": "asus-m50s-x55s-rev-2-0sec-da3d4b",
+      "title": "asus m50s x55s - rev 2.0sec",
+      "description": "",
+      "added": "2026-12-23T07:36:25Z",
+      "updated": "2026-12-23T07:36:25Z",
+      "release_id": 494190879,
+      "tag": "m-asus-m50s-x55s-rev-2-0sec-da3d4b",
+      "board": null,
+      "pdf": {
+        "name": "asus_m50s_x55s_-_rev_2.0sec.pdf",
+        "original_name": "asus m50s x55s - rev 2.0sec.pdf",
+        "size": 2937898,
+        "sha256": "5fb983bb3d45a13091e20e84f3617a0ed05a260992d88c71811263f0226a928e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m50s-x55s-rev-2-0sec-da3d4b/asus_m50s_x55s_-_rev_2.0sec.pdf",
+        "asset_id": 926540903
+      }
+    },
     {
       "id": "asus-m50-series-8d99d8",
       "title": "ASUS M50 series",
