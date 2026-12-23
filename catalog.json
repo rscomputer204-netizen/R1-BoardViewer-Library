@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:01:32Z",
+  "updated": "2026-12-23T15:01:45Z",
   "models": [
+    {
+      "id": "hp-elitebook-8460p-8640p-inventec-6050a2-f36e5f",
+      "title": "HP Elitebook 8460p 8640P Inventec 6050A2398701 CLASH UMA Rev A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:01:39Z",
+      "updated": "2026-12-23T15:01:39Z",
+      "release_id": 494763452,
+      "tag": "m-hp-elitebook-8460p-8640p-inventec-6050a2-f36e5f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Elitebook_8460p_8640P_Inventec_6050A2398701_CLASH_UMA_Rev_A02_Schematics.pdf",
+        "original_name": "HP Elitebook 8460p 8640P Inventec 6050A2398701 CLASH UMA Rev A02 Schematics.pdf",
+        "size": 859017,
+        "sha256": "5643c03d8ca994a2f0a3198e7b8eb6fc0476203737aad0a4f5b2695273f19574",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8460p-8640p-inventec-6050a2-f36e5f/HP_Elitebook_8460p_8640P_Inventec_6050A2398701_CLASH_UMA_Rev_A02_Schematics.pdf",
+        "asset_id": 928666856
+      }
+    },
     {
       "id": "hp-elitebook-8440w-8440p-compal-la-4901p-e74bc6",
       "title": "HP Elitebook 8440W 8440P Compal LA-4901P Rev 1.0 Schematics",
