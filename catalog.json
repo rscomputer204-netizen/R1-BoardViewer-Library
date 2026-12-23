@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:27:42Z",
+  "updated": "2026-12-23T13:27:53Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i945aef-rh-ae-r1-1-eff6b1",
+      "title": "GIGABYTE GA-8I945AEF-RH-AE R1.1",
+      "description": "",
+      "added": "2026-12-23T13:27:49Z",
+      "updated": "2026-12-23T13:27:49Z",
+      "release_id": 494630075,
+      "tag": "m-gigabyte-ga-8i945aef-rh-ae-r1-1-eff6b1",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I945AEF-RH-AE_R1.1.pdf",
+        "original_name": "GIGABYTE GA-8I945AEF-RH-AE R1.1 .pdf",
+        "size": 910987,
+        "sha256": "be39de811049da98e404bc636ed808e35605eb026709c7a7eb98d3e5ca0a9db8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i945aef-rh-ae-r1-1-eff6b1/GIGABYTE_GA-8I945AEF-RH-AE_R1.1.pdf",
+        "asset_id": 928193204
+      }
+    },
     {
       "id": "gigabyte-ga-8i945aef-ae-r1-1-f45143",
       "title": "GIGABYTE GA-8I945AEF-AE R1.1",
