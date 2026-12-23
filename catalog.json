@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:23:43Z",
+  "updated": "2026-12-23T11:23:53Z",
   "models": [
+    {
+      "id": "dell-latitude-e6420-compal-la-6591p-la-6-e7e1b1",
+      "title": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T11:23:49Z",
+      "updated": "2026-12-23T11:23:49Z",
+      "release_id": 494468974,
+      "tag": "m-dell-latitude-e6420-compal-la-6591p-la-6-e7e1b1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6420_Compal_LA-6591P_LA-6593P_Rev_1.0.pdf",
+        "original_name": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0.pdf",
+        "size": 1130035,
+        "sha256": "d2833c86613b72fbf4c10e754cb90a5cd34de7861191e17d959bf286840abc64",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6420-compal-la-6591p-la-6-e7e1b1/Dell_Latitude_E6420_Compal_LA-6591P_LA-6593P_Rev_1.0.pdf",
+        "asset_id": 927601896
+      }
+    },
     {
       "id": "dell-latitude-e6420-compal-la-6591p-la-6-cfcf97",
       "title": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0 Schematics",
