@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:17:30Z",
+  "updated": "2026-12-23T14:17:42Z",
   "models": [
+    {
+      "id": "compal-la-7985p-qiwg5-qiwg6-uma-rev-0-1-be438d",
+      "title": "COMPAL LA-7985P QIWG5. QIWG6 UMA REV. 0.1 (LENOVO G580)",
+      "description": "",
+      "added": "2026-12-23T14:17:38Z",
+      "updated": "2026-12-23T14:17:38Z",
+      "release_id": 494699819,
+      "tag": "m-compal-la-7985p-qiwg5-qiwg6-uma-rev-0-1-be438d",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7985P_QIWG5._QIWG6_UMA_REV._0.1_LENOVO_G580.pdf",
+        "original_name": "COMPAL LA-7985P QIWG5. QIWG6 UMA REV. 0.1 (LENOVO G580).pdf",
+        "size": 782807,
+        "sha256": "4fb87d1e0a2ee42193f13878b76af1b3c825d7f69f972c859b367e9c76a1d305",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7985p-qiwg5-qiwg6-uma-rev-0-1-be438d/COMPAL_LA-7985P_QIWG5._QIWG6_UMA_REV._0.1_LENOVO_G580.pdf",
+        "asset_id": 928446156
+      }
+    },
     {
       "id": "compal-a740-a540-la-b031p-r0-1-5d5360",
       "title": "COMPAL A740 A540 LA-B031P R0.1",
