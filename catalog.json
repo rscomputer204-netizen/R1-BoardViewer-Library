@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:59Z",
+  "updated": "2026-12-23T10:31:08Z",
   "models": [
+    {
+      "id": "acer-aspire-vn7-592g-wistron-rayleigh-sl-44a74d",
+      "title": "Acer Aspire VN7-592G Wistron Rayleigh_SLS 14302-1M BoardView",
+      "description": "",
+      "added": "2026-12-23T10:31:04Z",
+      "updated": "2026-12-23T10:31:04Z",
+      "release_id": 494401692,
+      "tag": "m-acer-aspire-vn7-592g-wistron-rayleigh-sl-44a74d",
+      "board": {
+        "name": "Acer_Aspire_VN7-592G_Wistron_Rayleigh_SLS_14302-1M_BoardView.brd",
+        "original_name": "Acer Aspire VN7-592G Wistron Rayleigh_SLS 14302-1M BoardView.brd",
+        "size": 352201,
+        "sha256": "f8315c4fe89ce5a535626444159ccbf41678cc9b9e6e79240a45c6efca597cf2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-vn7-592g-wistron-rayleigh-sl-44a74d/Acer_Aspire_VN7-592G_Wistron_Rayleigh_SLS_14302-1M_BoardView.brd",
+        "asset_id": 927342989
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-es1-571-wistron-domino-bh-15-f155e4",
       "title": "Acer Aspire ES1-571 Wistron Domino_BH 15300-1 BoardView",
