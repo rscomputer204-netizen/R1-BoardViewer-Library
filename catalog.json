@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:59:57Z",
+  "updated": "2026-12-23T13:00:09Z",
   "models": [
+    {
+      "id": "gateway-nv77h-compal-la-6911p-rev-0-3-sc-5331ae",
+      "title": "Gateway NV77H Compal LA-6911P Rev 0.3 Schematic",
+      "description": "",
+      "added": "2026-12-23T13:00:04Z",
+      "updated": "2026-12-23T13:00:04Z",
+      "release_id": 494591195,
+      "tag": "m-gateway-nv77h-compal-la-6911p-rev-0-3-sc-5331ae",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV77H_Compal_LA-6911P_Rev_0.3_Schematic.pdf",
+        "original_name": "Gateway NV77H Compal LA-6911P Rev 0.3 Schematic.pdf",
+        "size": 1138257,
+        "sha256": "2c61830fc0a34f3a817f52871c6d1187c6b7889bcda3fb1d3703e308c4c8eca9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv77h-compal-la-6911p-rev-0-3-sc-5331ae/Gateway_NV77H_Compal_LA-6911P_Rev_0.3_Schematic.pdf",
+        "asset_id": 928060681
+      }
+    },
     {
       "id": "gateway-nv59c-compal-la-5893p-rev1-0-sch-cb8006",
       "title": "Gateway NV59C Compal LA-5893P Rev1.0 Schematic",
