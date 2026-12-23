@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:12:29Z",
+  "updated": "2026-12-23T17:12:41Z",
   "models": [
+    {
+      "id": "apc-640-7732h-smart-ups-1500-632560",
+      "title": "APC 640-7732H SMART-UPS 1500",
+      "description": "",
+      "added": "2026-12-23T17:12:38Z",
+      "updated": "2026-12-23T17:12:38Z",
+      "release_id": 494943874,
+      "tag": "m-apc-640-7732h-smart-ups-1500-632560",
+      "board": null,
+      "pdf": {
+        "name": "APC_640-7732H_SMART-UPS_1500.pdf",
+        "original_name": "APC 640-7732H SMART-UPS 1500.pdf",
+        "size": 537809,
+        "sha256": "2d412675552b4e9327b15b6b605e68fa58004c1f801172dbb0e2653689344694",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-640-7732h-smart-ups-1500-632560/APC_640-7732H_SMART-UPS_1500.pdf",
+        "asset_id": 929341262
+      }
+    },
     {
       "id": "an-mv-8ef280",
       "title": "AN-MV",
