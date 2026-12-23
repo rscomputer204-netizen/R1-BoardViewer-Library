@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:41:07Z",
+  "updated": "2026-12-23T11:41:17Z",
   "models": [
+    {
+      "id": "dell-vostro-1320-compal-la-4232p-rev-1-0-b54191",
+      "title": "Dell Vostro 1320 Compal LA-4232P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:41:13Z",
+      "updated": "2026-12-23T11:41:13Z",
+      "release_id": 494490110,
+      "tag": "m-dell-vostro-1320-compal-la-4232p-rev-1-0-b54191",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1320_Compal_LA-4232P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Vostro 1320 Compal LA-4232P Rev 1.0 Schematics.pdf",
+        "size": 819651,
+        "sha256": "9461d561b1e6ee205b5e9424607d18242fbfede054a7ccc642f3f19aa691a7f1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1320-compal-la-4232p-rev-1-0-b54191/Dell_Vostro_1320_Compal_LA-4232P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927684298
+      }
+    },
     {
       "id": "dell-vostro-1310-compal-la-4231p-rev-0-2-b6f99f",
       "title": "Dell Vostro 1310 Compal LA-4231P Rev 0.2 Schematics",
