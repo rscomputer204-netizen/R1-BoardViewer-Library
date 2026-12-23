@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:40:51Z",
+  "updated": "2026-12-23T15:41:04Z",
   "models": [
+    {
+      "id": "hp-spectre-x360-13-a-quanta-y0d-da0y0dmb-b4567a",
+      "title": "HP SPECTRE X360 13-A QUANTA Y0D DA0Y0DMBAF0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:40:59Z",
+      "updated": "2026-12-23T15:40:59Z",
+      "release_id": 494820048,
+      "tag": "m-hp-spectre-x360-13-a-quanta-y0d-da0y0dmb-b4567a",
+      "board": null,
+      "pdf": {
+        "name": "HP_SPECTRE_X360_13-A_QUANTA_Y0D_DA0Y0DMBAF0_Schematics.pdf",
+        "original_name": "HP SPECTRE X360 13-A QUANTA Y0D DA0Y0DMBAF0 Schematics.pdf",
+        "size": 1321945,
+        "sha256": "6a25944c12905690c39f5ede99141a2233485bf28d0eff39846bfed58c9c754a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-spectre-x360-13-a-quanta-y0d-da0y0dmb-b4567a/HP_SPECTRE_X360_13-A_QUANTA_Y0D_DA0Y0DMBAF0_Schematics.pdf",
+        "asset_id": 928870111
+      }
+    },
     {
       "id": "hp-spectre-x2-quanta-yb1-da0yb1mbai0-ra-7b07ec",
       "title": "HP Spectre X2 Quanta YB1 DA0YB1MBAI0 RA 0828",
