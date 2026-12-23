@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:38:37Z",
+  "updated": "2026-12-23T15:38:54Z",
   "models": [
+    {
+      "id": "hp-slate-7-extreme-slate7extremeuserguid-d63939",
+      "title": "HP Slate 7 Extreme - Slate7ExtremeUserGuide",
+      "description": "",
+      "added": "2026-12-23T15:38:48Z",
+      "updated": "2026-12-23T15:38:48Z",
+      "release_id": 494816828,
+      "tag": "m-hp-slate-7-extreme-slate7extremeuserguid-d63939",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_7_Extreme_-_Slate7ExtremeUserGuide.pdf",
+        "original_name": "HP Slate 7 Extreme - Slate7ExtremeUserGuide.pdf",
+        "size": 491907,
+        "sha256": "521cfa02cbedb0faef8c5ce70a56e23bbcb3f668b62746678dfd590848d6d598",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-7-extreme-slate7extremeuserguid-d63939/HP_Slate_7_Extreme_-_Slate7ExtremeUserGuide.pdf",
+        "asset_id": 928858482
+      }
+    },
     {
       "id": "hp-slate-7-beats-special-edition-hp-slat-96df3e",
       "title": "HP Slate 7 Beats Special Edition - HP Slate 7 Beats Special Edition User Guide",
