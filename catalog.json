@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:01:03Z",
+  "updated": "2026-12-23T08:01:15Z",
   "models": [
+    {
+      "id": "asus-zenfone-go-zb500kl-asus-zenfone-go-26d1b1",
+      "title": "Asus ZenFone Go ZB500KL - Asus ZenFone Go ZB500KL User Guide",
+      "description": "",
+      "added": "2026-12-23T08:01:10Z",
+      "updated": "2026-12-23T08:01:10Z",
+      "release_id": 494215993,
+      "tag": "m-asus-zenfone-go-zb500kl-asus-zenfone-go-26d1b1",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_Go_ZB500KL_-_Asus_ZenFone_Go_ZB500KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone Go ZB500KL - Asus ZenFone Go ZB500KL User Guide.pdf",
+        "size": 4914417,
+        "sha256": "c588f312655bed939f5647acfc36d0490e00d4689633dd35202d03f8cb788649",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-go-zb500kl-asus-zenfone-go-26d1b1/Asus_ZenFone_Go_ZB500KL_-_Asus_ZenFone_Go_ZB500KL_User_Guide.pdf",
+        "asset_id": 926643557
+      }
+    },
     {
       "id": "asus-zenfone-go-zb500kg-asus-zenfone-go-5c2377",
       "title": "Asus ZenFone Go ZB500KG - Asus ZenFone Go ZB500KG User Guide",
