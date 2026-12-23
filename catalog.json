@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:55:41Z",
+  "updated": "2026-12-23T15:55:53Z",
   "models": [
+    {
+      "id": "quanta-0pak-schematic-da0pakmb6f0-pdf-4a016b",
+      "title": "Quanta 0PAK Schematic Da0pakmb6f0 PDF",
+      "description": "",
+      "added": "2026-12-23T15:55:49Z",
+      "updated": "2026-12-23T15:55:49Z",
+      "release_id": 494840814,
+      "tag": "m-quanta-0pak-schematic-da0pakmb6f0-pdf-4a016b",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_0PAK_Schematic_Da0pakmb6f0_PDF.pdf",
+        "original_name": "Quanta 0PAK Schematic Da0pakmb6f0 PDF.pdf",
+        "size": 1719342,
+        "sha256": "0b01783bbd6c72053bb58dd6482c5e6254934c01cc1c93aae2aefaa3dc4abddf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-0pak-schematic-da0pakmb6f0-pdf-4a016b/Quanta_0PAK_Schematic_Da0pakmb6f0_PDF.pdf",
+        "asset_id": 928945340
+      }
+    },
     {
       "id": "quanta-0p9-da0p9mb16d0-rev-1a-hp-stream-4a7024",
       "title": "QUANTA 0P9 DA0P9MB16D0 REV 1A (HP STREAM 14-AX)",
