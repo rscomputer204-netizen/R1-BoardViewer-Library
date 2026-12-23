@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:06Z",
+  "updated": "2026-12-23T14:45:14Z",
   "models": [
+    {
+      "id": "hp-compaq-f700-quanta-at8-daoat8mb8h6-sc-c937f9",
+      "title": "HP Compaq F700 Quanta AT8 DAOAT8MB8H6 schematics",
+      "description": "",
+      "added": "2026-12-23T14:45:11Z",
+      "updated": "2026-12-23T14:45:11Z",
+      "release_id": 494739604,
+      "tag": "m-hp-compaq-f700-quanta-at8-daoat8mb8h6-sc-c937f9",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_F700_Quanta_AT8_DAOAT8MB8H6_schematics.pdf",
+        "original_name": "HP Compaq F700 Quanta AT8 DAOAT8MB8H6 schematics.pdf",
+        "size": 759414,
+        "sha256": "813f595bb381bc37ac7d459b3a6d918e5ba2dc2205d41968c55dfe1e325a53dc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-f700-quanta-at8-daoat8mb8h6-sc-c937f9/HP_Compaq_F700_Quanta_AT8_DAOAT8MB8H6_schematics.pdf",
+        "asset_id": 928586178
+      }
+    },
     {
       "id": "hp-compaq-cq516-inventec-6050a2258801-re-a86146",
       "title": "HP Compaq CQ516 Inventec 6050A2258801 REV A03 AMD Discrete Schematics",
