@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:32:07Z",
+  "updated": "2026-12-23T14:32:19Z",
   "models": [
+    {
+      "id": "hp-15-ab225ur-quanta-x12-x12a-dax12amb6d-f2de51",
+      "title": "HP 15-ab225ur Quanta X12 X12A DAX12AMB6D0 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:32:14Z",
+      "updated": "2026-12-23T14:32:14Z",
+      "release_id": 494720365,
+      "tag": "m-hp-15-ab225ur-quanta-x12-x12a-dax12amb6d-f2de51",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-ab225ur_Quanta_X12_X12A_DAX12AMB6D0_Rev_1A_Schematics.pdf",
+        "original_name": "HP 15-ab225ur Quanta X12 X12A DAX12AMB6D0 Rev 1A Schematics.pdf",
+        "size": 1171014,
+        "sha256": "30e4c96edb129148f1bbce74cdbf2c4c9d6dc421a251be95ef5c46fa728772ab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ab225ur-quanta-x12-x12a-dax12amb6d-f2de51/HP_15-ab225ur_Quanta_X12_X12A_DAX12AMB6D0_Rev_1A_Schematics.pdf",
+        "asset_id": 928520979
+      }
+    },
     {
       "id": "hp-15-ab225ur-quanta-x12-x12a-dax12amb6d-4c3f3a",
       "title": "HP 15-ab225ur Quanta X12 X12A DAX12AMB6D0 PDF",
