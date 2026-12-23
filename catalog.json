@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:19:10Z",
+  "updated": "2026-12-23T11:19:23Z",
   "models": [
+    {
+      "id": "dell-latitude-e5400-foose-15-uma-schemat-38dba0",
+      "title": "Dell Latitude E5400 FOOSE 15 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:19:18Z",
+      "updated": "2026-12-23T11:19:18Z",
+      "release_id": 494463461,
+      "tag": "m-dell-latitude-e5400-foose-15-uma-schemat-38dba0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5400_FOOSE_15_UMA_Schematics.pdf",
+        "original_name": "Dell Latitude E5400 FOOSE 15 UMA Schematics.pdf",
+        "size": 3148753,
+        "sha256": "e91bda1ea9c2bd4123b170bcf8db683286ff0c95b8fb312d1c65b065fd0241e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5400-foose-15-uma-schemat-38dba0/Dell_Latitude_E5400_FOOSE_15_UMA_Schematics.pdf",
+        "asset_id": 927582158
+      }
+    },
     {
       "id": "dell-latitude-e5400-foose-14-intel-discr-db7239",
       "title": "Dell Latitude E5400 FOOSE 14 INTEL Discrete Schematics",
