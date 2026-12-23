@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:43:33Z",
+  "updated": "2026-12-23T15:43:46Z",
   "models": [
+    {
+      "id": "hp-touchsmart-tm2-inventec-jixi-db-intel-505a74",
+      "title": "HP TouchSmart TM2 Inventec JIXI DB Intel M93 Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:43:40Z",
+      "updated": "2026-12-23T15:43:40Z",
+      "release_id": 494823708,
+      "tag": "m-hp-touchsmart-tm2-inventec-jixi-db-intel-505a74",
+      "board": null,
+      "pdf": {
+        "name": "HP_TouchSmart_TM2_Inventec_JIXI_DB_Intel_M93_Rev_X01_Schematics.pdf",
+        "original_name": "HP TouchSmart TM2 Inventec JIXI DB Intel M93 Rev X01 Schematics.pdf",
+        "size": 1425497,
+        "sha256": "89470bbe78c3d115d28b4d01166dd87d9f9147a7e5fe427480ef2dba15c56933",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-touchsmart-tm2-inventec-jixi-db-intel-505a74/HP_TouchSmart_TM2_Inventec_JIXI_DB_Intel_M93_Rev_X01_Schematics.pdf",
+        "asset_id": 928883294
+      }
+    },
     {
       "id": "hp-touchsmart-610-quanta-zn9-daozn9mb6h0-f66e68",
       "title": "HP Touchsmart 610 QUANTA ZN9 DAOZN9MB6H0 Rev F Schematics",
