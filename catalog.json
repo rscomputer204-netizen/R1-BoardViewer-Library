@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:12:19Z",
+  "updated": "2026-12-23T08:12:27Z",
   "models": [
+    {
+      "id": "emachines-d725-d95416",
+      "title": "Emachines D725",
+      "description": "",
+      "added": "2026-12-23T08:12:24Z",
+      "updated": "2026-12-23T08:12:24Z",
+      "release_id": 494228084,
+      "tag": "m-emachines-d725-d95416",
+      "board": null,
+      "pdf": {
+        "name": "Emachines_D725.pdf",
+        "original_name": "Emachines D725.pdf",
+        "size": 1862231,
+        "sha256": "565de45d7a9d077a51eca50b1f0dfc73e863554e6fe23c435e68c3731c848775",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-emachines-d725-d95416/Emachines_D725.pdf",
+        "asset_id": 926693215
+      }
+    },
     {
       "id": "emachine-e627-compal-la-5481p-rev-1-0sec-dad64d",
       "title": "Emachine E627 - COMPAL_LA-5481P_-_REV_1.0Sec",
