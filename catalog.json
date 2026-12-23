@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:01Z",
+  "updated": "2026-12-23T08:07:11Z",
   "models": [
+    {
+      "id": "asus-z84fm-c5daf0",
+      "title": "ASUS_Z84FM",
+      "description": "",
+      "added": "2026-12-23T08:07:07Z",
+      "updated": "2026-12-23T08:07:07Z",
+      "release_id": 494222420,
+      "tag": "m-asus-z84fm-c5daf0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z84FM.pdf",
+        "original_name": "ASUS_Z84FM.pdf",
+        "size": 2131747,
+        "sha256": "1411ddbe71d9cd88b73a66743e1596128cf10be025b9a3f57eda15bcc693824f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z84fm-c5daf0/ASUS_Z84FM.pdf",
+        "asset_id": 926669687
+      }
+    },
     {
       "id": "asus-z62ha-9a1b08",
       "title": "ASUS_Z62HA",
