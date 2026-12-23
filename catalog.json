@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:37:01Z",
+  "updated": "2026-12-23T10:37:10Z",
   "models": [
+    {
+      "id": "cottonwood13321-1-pdf-d8f0c4",
+      "title": "Cottonwood13321-1 PDF",
+      "description": "",
+      "added": "2026-12-23T10:37:06Z",
+      "updated": "2026-12-23T10:37:06Z",
+      "release_id": 494410630,
+      "tag": "m-cottonwood13321-1-pdf-d8f0c4",
+      "board": null,
+      "pdf": {
+        "name": "Cottonwood13321-1_PDF.pdf",
+        "original_name": "Cottonwood13321-1 PDF.pdf",
+        "size": 1435181,
+        "sha256": "e86c0637fae1d8e04464c05d5f66f41c36b02048db01af871e7fbd6f96b51714",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cottonwood13321-1-pdf-d8f0c4/Cottonwood13321-1_PDF.pdf",
+        "asset_id": 927375006
+      }
+    },
     {
       "id": "core-combo-b2-a00-schematic-ebb631",
       "title": "CORE_COMBO_B2_A00 Schematic",
