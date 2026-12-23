@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:00Z",
+  "updated": "2026-12-23T07:50:08Z",
   "models": [
+    {
+      "id": "asus-ux560uq-ux560ux-repair-guide-868422",
+      "title": "Asus UX560UQ UX560UX Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:50:04Z",
+      "updated": "2026-12-23T07:50:04Z",
+      "release_id": 494204765,
+      "tag": "m-asus-ux560uq-ux560ux-repair-guide-868422",
+      "board": null,
+      "pdf": {
+        "name": "Asus_UX560UQ_UX560UX_Repair_Guide.pdf",
+        "original_name": "Asus UX560UQ UX560UX Repair Guide.pdf",
+        "size": 1562503,
+        "sha256": "7d942ffba0c930b456eb4a5c101e13d2322b8d2e002250b4ba0762f5b3186611",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux560uq-ux560ux-repair-guide-868422/Asus_UX560UQ_UX560UX_Repair_Guide.pdf",
+        "asset_id": 926599274
+      }
+    },
     {
       "id": "asus-ux360ca-repair-guide-35c0ec",
       "title": "Asus UX360CA Repair Guide",
