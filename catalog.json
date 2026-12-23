@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:24Z",
+  "updated": "2026-12-23T10:45:35Z",
   "models": [
+    {
+      "id": "dell-inspiron-14-3421-wistron-dne40-cr-1-35d19a",
+      "title": "Dell Inspiron 14 3421 WISTRON DNE40-CR 12204-1 (A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T10:45:30Z",
+      "updated": "2026-12-23T10:45:30Z",
+      "release_id": 494420983,
+      "tag": "m-dell-inspiron-14-3421-wistron-dne40-cr-1-35d19a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_14_3421_WISTRON_DNE40-CR_12204-1_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron 14 3421 WISTRON DNE40-CR 12204-1 (A00) Schematics.pdf",
+        "size": 1696650,
+        "sha256": "e54f67d2af000c41bfad1c839a321fce165ec5576c7316a238296456cace1fae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-14-3421-wistron-dne40-cr-1-35d19a/Dell_Inspiron_14_3421_WISTRON_DNE40-CR_12204-1_A00_Schematics.pdf",
+        "asset_id": 927416651
+      }
+    },
     {
       "id": "dell-inspiron-13z-5323-schematics-2f2272",
       "title": "Dell Inspiron 13z 5323 Schematics",
