@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:01Z",
+  "updated": "2026-12-23T12:29:12Z",
   "models": [
+    {
+      "id": "foxconn-m960-m970-h-model-rsa-schematics-70c1e3",
+      "title": "FOXCONN M960, M970 H MODEL RSA SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:29:08Z",
+      "updated": "2026-12-23T12:29:08Z",
+      "release_id": 494550365,
+      "tag": "m-foxconn-m960-m970-h-model-rsa-schematics-70c1e3",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_M960_M970_H_MODEL_RSA_SCHEMATICS.pdf",
+        "original_name": "FOXCONN M960, M970 H MODEL RSA SCHEMATICS.pdf",
+        "size": 1034041,
+        "sha256": "aebc0f06cfb9956cdde5a80c1ece367df3f330787af824282f502ece851983fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-m960-m970-h-model-rsa-schematics-70c1e3/FOXCONN_M960_M970_H_MODEL_RSA_SCHEMATICS.pdf",
+        "asset_id": 927910386
+      }
+    },
     {
       "id": "foxconn-m851-mbx-217-r1-0-schematics-2bb2b2",
       "title": "FOXCONN M851 MBX-217 R1.0 SCHEMATICS",
