@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:29Z",
+  "updated": "2026-12-23T07:28:42Z",
   "models": [
+    {
+      "id": "asus-gx701lxs-rev1-3-pdf-a6cdd4",
+      "title": "ASUS GX701LXS REV1.3 PDF",
+      "description": "",
+      "added": "2026-12-23T07:28:37Z",
+      "updated": "2026-12-23T07:28:37Z",
+      "release_id": 494182668,
+      "tag": "m-asus-gx701lxs-rev1-3-pdf-a6cdd4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GX701LXS_REV1.3_PDF.pdf",
+        "original_name": "ASUS GX701LXS REV1.3 PDF .pdf",
+        "size": 12293953,
+        "sha256": "e3245de85f218a149cfc2523854fb3318496ffc581354ca42a1976e0db104bfc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gx701lxs-rev1-3-pdf-a6cdd4/ASUS_GX701LXS_REV1.3_PDF.pdf",
+        "asset_id": 926503559
+      }
+    },
     {
       "id": "asus-gl753vd-repair-guide-c12990",
       "title": "ASUS GL753VD (REPAIR GUIDE)",
