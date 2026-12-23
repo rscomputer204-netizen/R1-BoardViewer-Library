@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:17:54Z",
+  "updated": "2026-12-23T08:18:03Z",
   "models": [
+    {
+      "id": "m60j-a19bb0",
+      "title": "M60J",
+      "description": "",
+      "added": "2026-12-23T08:17:59Z",
+      "updated": "2026-12-23T08:17:59Z",
+      "release_id": 494234221,
+      "tag": "m-m60j-a19bb0",
+      "board": null,
+      "pdf": {
+        "name": "M60J.pdf",
+        "original_name": "M60J.pdf",
+        "size": 1137365,
+        "sha256": "313872f3f8459d4377f42a81a2fe8537158dbdb70033bbbf28e118765b49a5a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m60j-a19bb0/M60J.pdf",
+        "asset_id": 926717636
+      }
+    },
     {
       "id": "m9v-272a28",
       "title": "M9V",
