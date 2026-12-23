@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:29:56Z",
+  "updated": "2026-12-23T14:30:07Z",
   "models": [
+    {
+      "id": "hp-15-ae019tx-abw50-la-c501p-rev-10-sche-dc8dce",
+      "title": "HP 15 ae019TX ABW50 LA-C501P Rev 10 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:30:03Z",
+      "updated": "2026-12-23T14:30:03Z",
+      "release_id": 494717205,
+      "tag": "m-hp-15-ae019tx-abw50-la-c501p-rev-10-sche-dc8dce",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_ae019TX_ABW50_LA-C501P_Rev_10_Schematics.pdf",
+        "original_name": "HP 15 ae019TX ABW50 LA-C501P Rev 10 Schematics.pdf",
+        "size": 2318055,
+        "sha256": "10a5e5dfcaa9fea8f9ee8df6275c45a14d71db6be8ef4868121859f37ad70386",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ae019tx-abw50-la-c501p-rev-10-sche-dc8dce/HP_15_ae019TX_ABW50_LA-C501P_Rev_10_Schematics.pdf",
+        "asset_id": 928509939
+      }
+    },
     {
       "id": "hp-14-bw053au-quanta-0p2-0p2a-da00p2mb6d-965573",
       "title": "HP 14-bw053au Quanta 0P2 0P2A DA00P2MB6D0",
