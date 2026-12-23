@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:09Z",
+  "updated": "2026-12-23T07:40:17Z",
   "models": [
+    {
+      "id": "asus-p4i45gl-rev-1-00-3dbadd",
+      "title": "ASUS P4I45GL REV 1.00",
+      "description": "",
+      "added": "2026-12-23T07:40:13Z",
+      "updated": "2026-12-23T07:40:13Z",
+      "release_id": 494194748,
+      "tag": "m-asus-p4i45gl-rev-1-00-3dbadd",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P4I45GL_REV_1.00.pdf",
+        "original_name": "ASUS P4I45GL REV 1.00 .pdf",
+        "size": 558475,
+        "sha256": "144c62c989dd7a0470973636530e639c950bcd87ce511b11ba0850cb24b836a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p4i45gl-rev-1-00-3dbadd/ASUS_P4I45GL_REV_1.00.pdf",
+        "asset_id": 926556848
+      }
+    },
     {
       "id": "asus-obi-wan-rev2-0-schematic-diagram-1d9bf7",
       "title": "ASUS Obi-Wan Rev2.0 Schematic Diagram",
