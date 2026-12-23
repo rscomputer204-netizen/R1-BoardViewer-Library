@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:31:48Z",
+  "updated": "2026-12-23T18:32:04Z",
   "models": [
+    {
+      "id": "acer-es1-532g-b5v1l-la-d921p-boardview-4bfa65",
+      "title": "Acer ES1-532G B5V1L LA-D921P BoardView",
+      "description": "",
+      "added": "2026-12-23T18:31:59Z",
+      "updated": "2026-12-23T18:31:59Z",
+      "release_id": 495046638,
+      "tag": "m-acer-es1-532g-b5v1l-la-d921p-boardview-4bfa65",
+      "board": {
+        "name": "Acer_ES1-532G_B5V1L_LA-D921P_BoardView.bdv",
+        "original_name": "Acer ES1-532G B5V1L LA-D921P BoardView.bdv",
+        "size": 865851,
+        "sha256": "cc54ef4cc59913bb53b3d7c4b2f18d513b1657dfbea614c002e30e377e8d6efe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-es1-532g-b5v1l-la-d921p-boardview-4bfa65/Acer_ES1-532G_B5V1L_LA-D921P_BoardView.bdv",
+        "asset_id": 929729652
+      },
+      "pdf": null
+    },
     {
       "id": "acer-es1-131-dazhkdmb6e0-586c16",
       "title": "Acer ES1-131 DAZHKDMB6E0",
