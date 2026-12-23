@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:53:52Z",
+  "updated": "2026-12-23T10:54:03Z",
   "models": [
+    {
+      "id": "dell-inspiron-1420-elsa-lanai-uma-schema-a52567",
+      "title": "Dell Inspiron 1420 ELSA LANAI UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T10:53:58Z",
+      "updated": "2026-12-23T10:53:58Z",
+      "release_id": 494431539,
+      "tag": "m-dell-inspiron-1420-elsa-lanai-uma-schema-a52567",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1420_ELSA_LANAI_UMA_Schematics.pdf",
+        "original_name": "Dell Inspiron 1420 ELSA LANAI UMA Schematics.pdf",
+        "size": 963446,
+        "sha256": "05f38087033f649a663627c03219a15b024b198f4ca5ef7885dde4c130bdff44",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1420-elsa-lanai-uma-schema-a52567/Dell_Inspiron_1420_ELSA_LANAI_UMA_Schematics.pdf",
+        "asset_id": 927458303
+      }
+    },
     {
       "id": "dell-inspiron-1420-elsa-lanai-discrete-s-fe5634",
       "title": "Dell Inspiron 1420 ELSA LANAI DISCRETE Schematics",
