@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:15:03Z",
+  "updated": "2026-12-23T15:15:16Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-ab-series-quanta-x1bd-dax-c58bd0",
+      "title": "HP Pavilion 15-AB series Quanta X1BD DAX1BDMB6F0 Rev F Schematics",
+      "description": "",
+      "added": "2026-12-23T15:15:10Z",
+      "updated": "2026-12-23T15:15:10Z",
+      "release_id": 494783246,
+      "tag": "m-hp-pavilion-15-ab-series-quanta-x1bd-dax-c58bd0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15-AB_series_Quanta_X1BD_DAX1BDMB6F0_Rev_F_Schematics.pdf",
+        "original_name": "HP Pavilion 15-AB series Quanta X1BD DAX1BDMB6F0 Rev F Schematics.pdf",
+        "size": 1499415,
+        "sha256": "856290b5f9dc769414d61622ebc21a2ebcbfe6a607a6dab27bae73d703231eb4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-ab-series-quanta-x1bd-dax-c58bd0/HP_Pavilion_15-AB_series_Quanta_X1BD_DAX1BDMB6F0_Rev_F_Schematics.pdf",
+        "asset_id": 928737677
+      }
+    },
     {
       "id": "hp-pavilion-15-quanta-u93-da0u93mb6d0-g-112e09",
       "title": "HP Pavilion 15 Quanta U93 DA0U93MB6D0 G_AMD KABINI DIS UMA Rev1a",
