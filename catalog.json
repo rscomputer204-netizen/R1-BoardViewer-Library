@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:37:04Z",
+  "updated": "2026-12-23T13:37:17Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8pe800-rev-1-1-751240",
+      "title": "GIGABYTE GA-8PE800 - REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:37:12Z",
+      "updated": "2026-12-23T13:37:12Z",
+      "release_id": 494643191,
+      "tag": "m-gigabyte-ga-8pe800-rev-1-1-751240",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8PE800_-_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-8PE800 - REV 1.1.pdf",
+        "size": 746970,
+        "sha256": "43f50d0376b700da8f1c06638ec088d34696c96722e9593ca9c9bbb6df7d4bc0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8pe800-rev-1-1-751240/GIGABYTE_GA-8PE800_-_REV_1.1.pdf",
+        "asset_id": 928240356
+      }
+    },
     {
       "id": "gigabyte-ga-8pe667-ultra2-rev-1-01-c26105",
       "title": "GIGABYTE GA-8PE667 ULTRA2 - REV 1.01",
