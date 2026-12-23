@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:34Z",
+  "updated": "2026-12-23T11:05:44Z",
   "models": [
+    {
+      "id": "dell-inspiron-m5030-m5020-n5020-wistron-70b30b",
+      "title": "Dell Inspiron M5030_M5020_N5020 Wistron Chelsea DJ2 AMD UMA Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:05:40Z",
+      "updated": "2026-12-23T11:05:40Z",
+      "release_id": 494446431,
+      "tag": "m-dell-inspiron-m5030-m5020-n5020-wistron-70b30b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M5030_M5020_N5020_Wistron_Chelsea_DJ2_AMD_UMA_Rev_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron M5030_M5020_N5020 Wistron Chelsea DJ2 AMD UMA Rev A00 Schematics.pdf",
+        "size": 1403633,
+        "sha256": "44393f41b340eef8f73db7f1c916382f0a29b4d11babd3f285b6645f9fcca0cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m5030-m5020-n5020-wistron-70b30b/Dell_Inspiron_M5030_M5020_N5020_Wistron_Chelsea_DJ2_AMD_UMA_Rev_A00_Schematics.pdf",
+        "asset_id": 927517796
+      }
+    },
     {
       "id": "dell-inspiron-m5030-wistron-dj2-montevin-d24696",
       "title": "Dell Inspiron M5030 Wistron DJ2 Montevina UMA 10240-SA 48.4EM25.0SA Schematics",
