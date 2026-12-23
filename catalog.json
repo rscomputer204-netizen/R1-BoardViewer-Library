@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:41:12Z",
+  "updated": "2026-12-23T12:41:25Z",
   "models": [
+    {
+      "id": "strike-ms14-ax01-6dfc44",
+      "title": "STRIKE MS14_AX01",
+      "description": "",
+      "added": "2026-12-23T12:41:19Z",
+      "updated": "2026-12-23T12:41:19Z",
+      "release_id": 494566776,
+      "tag": "m-strike-ms14-ax01-6dfc44",
+      "board": null,
+      "pdf": {
+        "name": "STRIKE_MS14_AX01.pdf",
+        "original_name": "STRIKE MS14_AX01.pdf",
+        "size": 3861973,
+        "sha256": "3040c95bc9b261559851d3fb14d498581ea05742cbaad03fac50f46a6805b557",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-strike-ms14-ax01-6dfc44/STRIKE_MS14_AX01.pdf",
+        "asset_id": 927970858
+      }
+    },
     {
       "id": "strike-ms14-a02-93720a",
       "title": "STRIKE MS14_A02",
