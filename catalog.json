@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:00:40Z",
+  "updated": "2026-12-23T18:00:52Z",
   "models": [
+    {
+      "id": "gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-2-45c899",
+      "title": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 2.0 PDF",
+      "description": "",
+      "added": "2026-12-23T18:00:48Z",
+      "updated": "2026-12-23T18:00:48Z",
+      "release_id": 495005788,
+      "tag": "m-gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-2-45c899",
+      "board": null,
+      "pdf": {
+        "name": "GT720_NVG_GK208_DDR3_64BIT_MS-V313_REV_2.0_PDF.pdf",
+        "original_name": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 2.0 PDF .pdf",
+        "size": 307190,
+        "sha256": "e7c99d8901e8fd36f6d0bc2a1dfb6fabff7742f393385867055808224cb796d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-2-45c899/GT720_NVG_GK208_DDR3_64BIT_MS-V313_REV_2.0_PDF.pdf",
+        "asset_id": 929579757
+      }
+    },
     {
       "id": "gt-e1125-959582",
       "title": "GT_E1125_Äí¡«ó½Ñ¡¿Ñ ÅÄ",
