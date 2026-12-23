@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:42:48Z",
+  "updated": "2026-12-23T17:43:03Z",
   "models": [
+    {
+      "id": "e1075l-service-manual-af3e69",
+      "title": "E1075L Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:42:55Z",
+      "updated": "2026-12-23T17:42:55Z",
+      "release_id": 494983308,
+      "tag": "m-e1075l-service-manual-af3e69",
+      "board": null,
+      "pdf": {
+        "name": "E1075L_Service_Manual.pdf",
+        "original_name": "E1075L Service Manual.PDF",
+        "size": 4774988,
+        "sha256": "d2acb390d81997c7d9b8b9b54755ec86992fad7213f1e38ce9b4ddf4b428d270",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1075l-service-manual-af3e69/E1075L_Service_Manual.pdf",
+        "asset_id": 929490527
+      }
+    },
     {
       "id": "e1070-service-schematics-rev0-5-efrcom-2b3aee",
       "title": "E1070 Service Schematics rev0.5_efrcom",
