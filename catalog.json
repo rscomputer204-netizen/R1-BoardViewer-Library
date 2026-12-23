@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:12:18Z",
+  "updated": "2026-12-23T17:12:29Z",
   "models": [
+    {
+      "id": "an-mv-8ef280",
+      "title": "AN-MV",
+      "description": "",
+      "added": "2026-12-23T17:12:25Z",
+      "updated": "2026-12-23T17:12:25Z",
+      "release_id": 494943615,
+      "tag": "m-an-mv-8ef280",
+      "board": null,
+      "pdf": {
+        "name": "AN-MV.pdf",
+        "original_name": "AN-MV.pdf",
+        "size": 85055,
+        "sha256": "8117b93325a2298c2f8f742ff22b957c09e22607c72def17592a76db7402d419",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-an-mv-8ef280/AN-MV.pdf",
+        "asset_id": 929340130
+      }
+    },
     {
       "id": "an-mv-pv1-0-ba41-00926a-ba41-00927a-2008-e56f54",
       "title": "AN-MV PV1.0 BA41-00926A BA41-00927A 20080429 NP-R458 SKCLAPPY.IN",
