@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:38:18Z",
+  "updated": "2026-12-23T19:38:29Z",
   "models": [
+    {
+      "id": "dabklgmb8d0-47e7f9",
+      "title": "DABKLGMB8D0",
+      "description": "",
+      "added": "2026-12-23T19:38:24Z",
+      "updated": "2026-12-23T19:38:24Z",
+      "release_id": 495130148,
+      "tag": "m-dabklgmb8d0-47e7f9",
+      "board": {
+        "name": "DABKLGMB8D0.fz",
+        "original_name": "DABKLGMB8D0.fz",
+        "size": 132161,
+        "sha256": "e4298c969b2efe3f6a5b6ee59aaa5aa97e81b4995443dd74400e7ec07b4ab8be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dabklgmb8d0-47e7f9/DABKLGMB8D0.fz",
+        "asset_id": 930046254
+      },
+      "pdf": null
+    },
     {
       "id": "asus-x542uq-x542uqr-rev2-0-cff467",
       "title": "Asus X542UQ X542UQR Rev2.0",
