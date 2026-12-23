@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:10Z",
+  "updated": "2026-12-23T08:24:21Z",
   "models": [
+    {
+      "id": "ux50-unlocked-1edbd8",
+      "title": "ux50-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:24:16Z",
+      "updated": "2026-12-23T08:24:16Z",
+      "release_id": 494241492,
+      "tag": "m-ux50-unlocked-1edbd8",
+      "board": null,
+      "pdf": {
+        "name": "ux50-unlocked.pdf",
+        "original_name": "ux50-unlocked.pdf",
+        "size": 965296,
+        "sha256": "862484f053ddc3d988b039f24011ea4a9d4ead841b11303c4a6c381fca3dd348",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ux50-unlocked-1edbd8/ux50-unlocked.pdf",
+        "asset_id": 926747853
+      }
+    },
     {
       "id": "ux50-ab0a10",
       "title": "UX50",
