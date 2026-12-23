@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:12Z",
+  "updated": "2026-12-23T08:04:20Z",
   "models": [
+    {
+      "id": "asus-eee-pc-1015p-rev-1-2g-5afd5f",
+      "title": "Asus_eee_pc_1015p_rev_1.2g",
+      "description": "",
+      "added": "2026-12-23T08:04:16Z",
+      "updated": "2026-12-23T08:04:16Z",
+      "release_id": 494219419,
+      "tag": "m-asus-eee-pc-1015p-rev-1-2g-5afd5f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_eee_pc_1015p_rev_1.2g.pdf",
+        "original_name": "Asus_eee_pc_1015p_rev_1.2g.pdf",
+        "size": 530398,
+        "sha256": "4a9a827d47e89f639356de1914af95e86c0c278fdbd282e967e32c096dd26318",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-1015p-rev-1-2g-5afd5f/Asus_eee_pc_1015p_rev_1.2g.pdf",
+        "asset_id": 926656847
+      }
+    },
     {
       "id": "asus-a6vc-r2-0-schematics-430cc5",
       "title": "asus_a6vc_r2.0_schematics",
