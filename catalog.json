@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:15:46Z",
+  "updated": "2026-12-23T14:16:00Z",
   "models": [
+    {
+      "id": "aso56-la-b972p-rev-1-0-b7e075",
+      "title": "ASO56 LA-B972P (REV 1.0)",
+      "description": "",
+      "added": "2026-12-23T14:15:53Z",
+      "updated": "2026-12-23T14:15:53Z",
+      "release_id": 494697391,
+      "tag": "m-aso56-la-b972p-rev-1-0-b7e075",
+      "board": null,
+      "pdf": {
+        "name": "ASO56_LA-B972P_REV_1.0.pdf",
+        "original_name": "ASO56 LA-B972P (REV 1.0).pdf",
+        "size": 5718321,
+        "sha256": "d2b656425e6fc0631290e5ddc09654255b793b67ff98f8816929ce00b5965000",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aso56-la-b972p-rev-1-0-b7e075/ASO56_LA-B972P_REV_1.0.pdf",
+        "asset_id": 928438312
+      }
+    },
     {
       "id": "apw50-la-c382p-la-c381p-schematic-ff4169",
       "title": "APW50 LA-C382P LA-C381P Schematic",
