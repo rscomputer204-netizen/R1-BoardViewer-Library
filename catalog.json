@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:47:06Z",
+  "updated": "2026-12-23T16:47:18Z",
   "models": [
+    {
+      "id": "2-67f686",
+      "title": "2",
+      "description": "",
+      "added": "2026-12-23T16:47:14Z",
+      "updated": "2026-12-23T16:47:14Z",
+      "release_id": 494910542,
+      "tag": "m-2-67f686",
+      "board": null,
+      "pdf": {
+        "name": "2.pdf",
+        "original_name": "2.pdf",
+        "size": 396989,
+        "sha256": "1fae47e8a93b33330ee6e2007c965b8bebd3bbbf8ea1472f2a4d89582d94dd09",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-2-67f686/2.pdf",
+        "asset_id": 929207705
+      }
+    },
     {
       "id": "02-gt-e3210-pspec-2-1-d6cfee",
       "title": "02-GT-E3210-PSPEC-2[1]",
