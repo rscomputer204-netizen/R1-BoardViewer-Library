@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:32:23Z",
+  "updated": "2026-12-23T12:32:34Z",
   "models": [
+    {
+      "id": "fujitsu-lifebook-lh520-quanta-fk1-rev1a-d9fd10",
+      "title": "Fujitsu LifeBook LH520 Quanta FK1 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:32:30Z",
+      "updated": "2026-12-23T12:32:30Z",
+      "release_id": 494554764,
+      "tag": "m-fujitsu-lifebook-lh520-quanta-fk1-rev1a-d9fd10",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_LifeBook_LH520_Quanta_FK1_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu LifeBook LH520 Quanta FK1 Rev1A Schematic.pdf",
+        "size": 669495,
+        "sha256": "510e3f4afa15b8a804770b8da9adcbe8ed6d3d1791be09106707a3a29defea39",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-lifebook-lh520-quanta-fk1-rev1a-d9fd10/Fujitsu_LifeBook_LH520_Quanta_FK1_Rev1A_Schematic.pdf",
+        "asset_id": 927927352
+      }
+    },
     {
       "id": "fujitsu-lifebook-ce55m7-wistron-j361y-sb-ecf2e3",
       "title": "Fujitsu LifeBook CE55M7 Wistron J361Y-SB RevV3.06 schematic",
