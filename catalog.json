@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:12:06Z",
+  "updated": "2026-12-23T17:12:18Z",
   "models": [
+    {
+      "id": "an-mv-pv1-0-ba41-00926a-ba41-00927a-2008-e56f54",
+      "title": "AN-MV PV1.0 BA41-00926A BA41-00927A 20080429 NP-R458 SKCLAPPY.IN",
+      "description": "",
+      "added": "2026-12-23T17:12:13Z",
+      "updated": "2026-12-23T17:12:13Z",
+      "release_id": 494943388,
+      "tag": "m-an-mv-pv1-0-ba41-00926a-ba41-00927a-2008-e56f54",
+      "board": null,
+      "pdf": {
+        "name": "AN-MV_PV1.0_BA41-00926A_BA41-00927A_20080429_NP-R458_SKCLAPPY.IN.pdf",
+        "original_name": "AN-MV PV1.0 BA41-00926A BA41-00927A 20080429 NP-R458 SKCLAPPY.IN.pdf",
+        "size": 1087021,
+        "sha256": "96901d8ef4e0daf66566d4b37b106547b4c27740dfd71e97f74dcce2a863efb3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-an-mv-pv1-0-ba41-00926a-ba41-00927a-2008-e56f54/AN-MV_PV1.0_BA41-00926A_BA41-00927A_20080429_NP-R458_SKCLAPPY.IN.pdf",
+        "asset_id": 929339222
+      }
+    },
     {
       "id": "amd-nb2770-pcb-mb-mb-v4-a-b5b399",
       "title": "AMD_华勤_NB2770_PCB_MB_器件位号图_MB_V4_A",
