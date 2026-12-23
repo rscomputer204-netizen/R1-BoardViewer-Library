@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:47:20Z",
+  "updated": "2026-12-23T13:47:27Z",
   "models": [
+    {
+      "id": "gigabyte-ga-b85m-d3v-rev-1-11-pdf-boardv-858429",
+      "title": "GIGABYTE GA-B85M-D3V REV 1.11 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:47:24Z",
+      "updated": "2026-12-23T13:47:24Z",
+      "release_id": 494657308,
+      "tag": "m-gigabyte-ga-b85m-d3v-rev-1-11-pdf-boardv-858429",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-B85M-D3V_REV_1.11_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-B85M-D3V REV 1.11 (PDF BOARDVIEW).pdf",
+        "size": 81663,
+        "sha256": "dd36bc969ae42825b20d9c286d2c688f1c1b577e55c5676e2b36cc06202f2796",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-b85m-d3v-rev-1-11-pdf-boardv-858429/GIGABYTE_GA-B85M-D3V_REV_1.11_PDF_BOARDVIEW.pdf",
+        "asset_id": 928291677
+      }
+    },
     {
       "id": "gigabyte-ga-b85m-d3h-278470",
       "title": "GIGABYTE GA-B85M-D3H",
