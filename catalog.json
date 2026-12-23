@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:54:28Z",
+  "updated": "2026-12-23T11:54:39Z",
   "models": [
+    {
+      "id": "ipkbl-sc-alienware-aurora-r6-119556",
+      "title": "IPKBL-SC_Alienware Aurora R6",
+      "description": "",
+      "added": "2026-12-23T11:54:34Z",
+      "updated": "2026-12-23T11:54:34Z",
+      "release_id": 494506652,
+      "tag": "m-ipkbl-sc-alienware-aurora-r6-119556",
+      "board": {
+        "name": "IPKBL-SC_Alienware_Aurora_R6.cad",
+        "original_name": "IPKBL-SC_Alienware Aurora R6.cad",
+        "size": 1268196,
+        "sha256": "3d24b6e2bba3d93f7436e0ce9804c443530f00de2ccb82c27a00f429c00aecfb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ipkbl-sc-alienware-aurora-r6-119556/IPKBL-SC_Alienware_Aurora_R6.cad",
+        "asset_id": 927750202
+      },
+      "pdf": null
+    },
     {
       "id": "ipkbl-sc-92f1df",
       "title": "IPKBL-SC",
