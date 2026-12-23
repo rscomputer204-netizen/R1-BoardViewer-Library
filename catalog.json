@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:49:54Z",
+  "updated": "2026-12-23T11:50:04Z",
   "models": [
+    {
+      "id": "dell-xps-m170-compal-la-2171-rev-0-2-sch-09f0ad",
+      "title": "Dell XPS M170 Compal LA-2171 Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:00Z",
+      "updated": "2026-12-23T11:50:00Z",
+      "release_id": 494500941,
+      "tag": "m-dell-xps-m170-compal-la-2171-rev-0-2-sch-09f0ad",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M170_Compal_LA-2171_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell XPS M170 Compal LA-2171 Rev 0.2 Schematics.pdf",
+        "size": 759234,
+        "sha256": "66f6d6b44e6accad4a87f7604377e69b14f4806abb01c4f2a42e5f37b060c1a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m170-compal-la-2171-rev-0-2-sch-09f0ad/Dell_XPS_M170_Compal_LA-2171_Rev_0.2_Schematics.pdf",
+        "asset_id": 927727129
+      }
+    },
     {
       "id": "dell-xps-m140-wistron-04242-db1-schemati-08b776",
       "title": "Dell XPS M140 Wistron 04242 DB1 Schematic",
