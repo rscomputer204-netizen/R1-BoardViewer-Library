@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:13:02Z",
+  "updated": "2026-12-23T11:13:14Z",
   "models": [
+    {
+      "id": "dell-latitude-5500-edc50-la-g901p-schema-e21a1f",
+      "title": "Dell Latitude 5500 EDC50 LA-G901P Schematic",
+      "description": "",
+      "added": "2026-12-23T11:13:08Z",
+      "updated": "2026-12-23T11:13:08Z",
+      "release_id": 494455705,
+      "tag": "m-dell-latitude-5500-edc50-la-g901p-schema-e21a1f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5500_EDC50_LA-G901P_Schematic.pdf",
+        "original_name": "Dell Latitude 5500 EDC50 LA-G901P Schematic.pdf",
+        "size": 2395743,
+        "sha256": "5f3fc7dcad021a4f464d872066428fb0fbc42063357bf6ac7b22e83c89a721a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5500-edc50-la-g901p-schema-e21a1f/Dell_Latitude_5500_EDC50_LA-G901P_Schematic.pdf",
+        "asset_id": 927553472
+      }
+    },
     {
       "id": "dell-latitude-5491-5591-precision-3530-l-7fc8e8",
       "title": "Dell Latitude 5491, 5591 Precision 3530 LA-F711P",
