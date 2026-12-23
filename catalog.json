@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:50:50Z",
+  "updated": "2026-12-23T10:51:00Z",
   "models": [
+    {
+      "id": "dell-inspiron-17r-5735-compal-la-a691p-r-d0c405",
+      "title": "Dell Inspiron 17R 5735 Compal LA-A691P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:50:56Z",
+      "updated": "2026-12-23T10:50:56Z",
+      "release_id": 494427695,
+      "tag": "m-dell-inspiron-17r-5735-compal-la-a691p-r-d0c405",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_17R_5735_Compal_LA-A691P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 17R 5735 Compal LA-A691P Rev 1.0 Schematics.pdf",
+        "size": 1496997,
+        "sha256": "8f9e3028c5371632c8a25a34c05c8275c04136139638aa30ce931ea656292e32",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-17r-5735-compal-la-a691p-r-d0c405/Dell_Inspiron_17R_5735_Compal_LA-A691P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927442428
+      }
+    },
     {
       "id": "dell-inspiron-17-5455-5555-5755-la-c142p-e944ab",
       "title": "Dell Inspiron 17 5455_5555_5755 LA-C142P r1.0 AMD PDF",
