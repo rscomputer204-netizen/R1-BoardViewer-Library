@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:31:53Z",
+  "updated": "2026-12-23T17:32:06Z",
   "models": [
+    {
+      "id": "cat-s31-cat-s31-user-guide-a7fe95",
+      "title": "Cat S31 - Cat S31 User Guide",
+      "description": "",
+      "added": "2026-12-23T17:32:02Z",
+      "updated": "2026-12-23T17:32:02Z",
+      "release_id": 494969308,
+      "tag": "m-cat-s31-cat-s31-user-guide-a7fe95",
+      "board": null,
+      "pdf": {
+        "name": "Cat_S31_-_Cat_S31_User_Guide.pdf",
+        "original_name": "Cat S31 - Cat S31 User Guide.pdf",
+        "size": 454606,
+        "sha256": "420dd617c1a9bb413dab81c735673f35725a71f919fc81e1aa44358346f51118",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-s31-cat-s31-user-guide-a7fe95/Cat_S31_-_Cat_S31_User_Guide.pdf",
+        "asset_id": 929438517
+      }
+    },
     {
       "id": "cat-caterpillar-t20-tablet-cat-caterpill-88c26d",
       "title": "Cat Caterpillar T20 Tablet - Cat Caterpillar T20 Tablet User Guide",
