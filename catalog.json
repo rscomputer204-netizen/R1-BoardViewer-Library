@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:53Z",
+  "updated": "2026-12-23T07:20:59Z",
   "models": [
+    {
+      "id": "asus-f3f-rev2-1-schematic-c54643",
+      "title": "ASUS F3F Rev2.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:20:56Z",
+      "updated": "2026-12-23T07:20:56Z",
+      "release_id": 494175009,
+      "tag": "m-asus-f3f-rev2-1-schematic-c54643",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3F_Rev2.1_Schematic.pdf",
+        "original_name": "ASUS F3F Rev2.1 Schematic.pdf",
+        "size": 1878736,
+        "sha256": "16e36915e72fab557ba0029b94ba29cc5dc0f88ff7f8302149f164f6e8e15c1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3f-rev2-1-schematic-c54643/ASUS_F3F_Rev2.1_Schematic.pdf",
+        "asset_id": 926469669
+      }
+    },
     {
       "id": "asus-f3e-troubleshooting-guide-3866c5",
       "title": "ASUS f3e troubleshooting guide",
