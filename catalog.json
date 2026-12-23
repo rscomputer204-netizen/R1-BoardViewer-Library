@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:34Z",
+  "updated": "2026-12-23T07:32:41Z",
   "models": [
+    {
+      "id": "asus-k53-u-drawings-la-7322pr10-0217d-pb-e88061",
+      "title": "ASUS K53 U drawings la-7322pr10_0217d--PBL60",
+      "description": "",
+      "added": "2026-12-23T07:32:38Z",
+      "updated": "2026-12-23T07:32:38Z",
+      "release_id": 494187030,
+      "tag": "m-asus-k53-u-drawings-la-7322pr10-0217d-pb-e88061",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K53_U_drawings_la-7322pr10_0217d--PBL60.pdf",
+        "original_name": "ASUS K53 U drawings la-7322pr10_0217d--PBL60.pdf",
+        "size": 1389579,
+        "sha256": "f9b1f737c77464af08d88a82bdc7ec987ddde2fad8d53136ac46748085bfbbe9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53-u-drawings-la-7322pr10-0217d-pb-e88061/ASUS_K53_U_drawings_la-7322pr10_0217d--PBL60.pdf",
+        "asset_id": 926522279
+      }
+    },
     {
       "id": "asus-k52n-x52n-rev1-0-schematic-diagram-020e5c",
       "title": "Asus K52N X52N Rev1.0 Schematic Diagram",
