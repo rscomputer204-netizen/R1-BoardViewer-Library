@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:25:57Z",
+  "updated": "2026-12-23T10:26:11Z",
   "models": [
+    {
+      "id": "13-5379-17810-starlord-ror-l-a00-pdf-4204f2",
+      "title": "13-5379 17810 Starlord ROR-L A00.pdf",
+      "description": "",
+      "added": "2026-12-23T10:26:02Z",
+      "updated": "2026-12-23T10:26:02Z",
+      "release_id": 494395356,
+      "tag": "m-13-5379-17810-starlord-ror-l-a00-pdf-4204f2",
+      "board": null,
+      "pdf": {
+        "name": "13-5379_17810_Starlord_ROR-L_A00.pdf.pdf",
+        "original_name": "13-5379 17810 Starlord ROR-L A00.pdf.pdf",
+        "size": 6001022,
+        "sha256": "37c871de0207fb1103e50a80c08bd9edf8d2cf8d6f08667c1dbbb1af2f32cb0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-13-5379-17810-starlord-ror-l-a00-pdf-4204f2/13-5379_17810_Starlord_ROR-L_A00.pdf.pdf",
+        "asset_id": 927319626
+      }
+    },
     {
       "id": "roundrock-mlk-15203-1-jm7hc-rev-a00-pdf-2b18a0",
       "title": ".ROUNDROCK MLK (15203-1 JM7HC) (REV A00) PDF",
