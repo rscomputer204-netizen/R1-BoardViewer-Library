@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:27:11Z",
+  "updated": "2026-12-23T14:27:24Z",
   "models": [
+    {
+      "id": "faroe-dis-x32-mb-mv-18742-1-0gg02-bdv-c89c92",
+      "title": "FAROE DIS X32 MB MV (18742-1 0GG02) (BDV)",
+      "description": "",
+      "added": "2026-12-23T14:27:19Z",
+      "updated": "2026-12-23T14:27:19Z",
+      "release_id": 494713394,
+      "tag": "m-faroe-dis-x32-mb-mv-18742-1-0gg02-bdv-c89c92",
+      "board": {
+        "name": "FAROE_DIS_X32_MB_MV_18742-1_0GG02_BDV.cad",
+        "original_name": "FAROE DIS X32 MB MV (18742-1 0GG02) (BDV).cad",
+        "size": 2615343,
+        "sha256": "aa3002bbb6404da55f847d6e51f323c660851e1c04e9bd9b1588371e55988dbf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-faroe-dis-x32-mb-mv-18742-1-0gg02-bdv-c89c92/FAROE_DIS_X32_MB_MV_18742-1_0GG02_BDV.cad",
+        "asset_id": 928494996
+      },
+      "pdf": null
+    },
     {
       "id": "epw50-la-h323p-rev-1-0-pdf-b007b8",
       "title": "EPW50 LA-H323P (REV 1.0) PDF",
