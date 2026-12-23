@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:00:53Z",
+  "updated": "2026-12-23T16:01:09Z",
   "models": [
+    {
+      "id": "quanta-fi3-rev-1c-da0fi3mb8d0-b77c41",
+      "title": "QUANTA FI3 REV. 1C DA0FI3MB8D0",
+      "description": "",
+      "added": "2026-12-23T16:01:03Z",
+      "updated": "2026-12-23T16:01:03Z",
+      "release_id": 494848050,
+      "tag": "m-quanta-fi3-rev-1c-da0fi3mb8d0-b77c41",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FI3_REV._1C_DA0FI3MB8D0.pdf",
+        "original_name": "QUANTA FI3 REV. 1C DA0FI3MB8D0.pdf",
+        "size": 2304046,
+        "sha256": "2b43edb15dbe718b8957d7779785359d0c32da3982275805195840c788d7ec91",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fi3-rev-1c-da0fi3mb8d0-b77c41/QUANTA_FI3_REV._1C_DA0FI3MB8D0.pdf",
+        "asset_id": 928972365
+      }
+    },
     {
       "id": "quanta-ed3-ver-b3b-eed78f",
       "title": "QUANTA ED3 VER B3B",
