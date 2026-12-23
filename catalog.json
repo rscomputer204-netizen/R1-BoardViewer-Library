@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:54:25Z",
+  "updated": "2026-12-23T17:54:36Z",
   "models": [
+    {
+      "id": "eng-tym762-401-100-d0011-0ece1e",
+      "title": "ENG_TYM762_401_100_D0011原理图_次渠",
+      "description": "",
+      "added": "2026-12-23T17:54:33Z",
+      "updated": "2026-12-23T17:54:33Z",
+      "release_id": 494997938,
+      "tag": "m-eng-tym762-401-100-d0011-0ece1e",
+      "board": null,
+      "pdf": {
+        "name": "ENG_TYM762_401_100_D0011.pdf",
+        "original_name": "ENG_TYM762_401_100_D0011原理图_次渠.pdf",
+        "size": 235405,
+        "sha256": "7e498b0b61adf211010d13035d5ec8150991ed08387f8c0fbd19ebaf1a7b22ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-eng-tym762-401-100-d0011-0ece1e/ENG_TYM762_401_100_D0011.pdf",
+        "asset_id": 929547826
+      }
+    },
     {
       "id": "eng-tym762-401-100-d0002-1ff0fb",
       "title": "ENG_TYM762_401_100_D0002维修指导书",
