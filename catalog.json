@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:04:01Z",
+  "updated": "2026-12-23T15:04:16Z",
   "models": [
+    {
+      "id": "hp-envy-15-quanta-sp7-nikita-rev-1a-sche-fc2d63",
+      "title": "HP ENVY 15 Quanta SP7 Nikita Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:04:11Z",
+      "updated": "2026-12-23T15:04:11Z",
+      "release_id": 494767091,
+      "tag": "m-hp-envy-15-quanta-sp7-nikita-rev-1a-sche-fc2d63",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_15_Quanta_SP7_Nikita_Rev_1A_Schematics.pdf",
+        "original_name": "HP ENVY 15 Quanta SP7 Nikita Rev 1A Schematics.pdf",
+        "size": 1176202,
+        "sha256": "9ca54814737fb6f3fd01f9ffee8147e168b75351010c615f4792e1bb2daec079",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-15-quanta-sp7-nikita-rev-1a-sche-fc2d63/HP_ENVY_15_Quanta_SP7_Nikita_Rev_1A_Schematics.pdf",
+        "asset_id": 928680504
+      }
+    },
     {
       "id": "hp-envy-14-quanta-spj-rev-1a-schematics-c5b8e3",
       "title": "HP ENVY 14 Quanta SPJ Rev 1A schematics",
