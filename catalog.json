@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:25Z",
+  "updated": "2026-12-23T12:04:35Z",
   "models": [
+    {
+      "id": "quanta-v07-da0v07mbad1-rev-1a-dell-a15bdb",
+      "title": "Quanta_V07_DA0V07MBAD1_Rev_1A_Dell",
+      "description": "",
+      "added": "2026-12-23T12:04:31Z",
+      "updated": "2026-12-23T12:04:31Z",
+      "release_id": 494519008,
+      "tag": "m-quanta-v07-da0v07mbad1-rev-1a-dell-a15bdb",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_V07_DA0V07MBAD1_Rev_1A_Dell.pdf",
+        "original_name": "Quanta_V07_DA0V07MBAD1_Rev_1A_Dell.pdf",
+        "size": 719205,
+        "sha256": "759bfb58a826cfdfc273dbabeab8065f3521c90df755cc294b31acb20fa0ea61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-v07-da0v07mbad1-rev-1a-dell-a15bdb/Quanta_V07_DA0V07MBAD1_Rev_1A_Dell.pdf",
+        "asset_id": 927795640
+      }
+    },
     {
       "id": "quanta-am8-da0am8mb8d0-rev1a-4ce901",
       "title": "Quanta AM8 DA0AM8MB8D0 Rev1A",
