@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:10Z",
+  "updated": "2026-12-23T08:21:18Z",
   "models": [
+    {
+      "id": "t13f-unlocked-67fa6b",
+      "title": "t13f-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:21:15Z",
+      "updated": "2026-12-23T08:21:15Z",
+      "release_id": 494237952,
+      "tag": "m-t13f-unlocked-67fa6b",
+      "board": null,
+      "pdf": {
+        "name": "t13f-unlocked.pdf",
+        "original_name": "t13f-unlocked.pdf",
+        "size": 744976,
+        "sha256": "570194a54eab28ed65da4de61a15ab074e4506a78398e282cf791f05ede0ee80",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t13f-unlocked-67fa6b/t13f-unlocked.pdf",
+        "asset_id": 926733447
+      }
+    },
     {
       "id": "t12r-unlocked-d0a17c",
       "title": "t12r-unlocked",
