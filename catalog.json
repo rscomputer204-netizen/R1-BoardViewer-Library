@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:43:44Z",
+  "updated": "2026-12-23T10:43:54Z",
   "models": [
+    {
+      "id": "dell-alienware-x15-r2-compal-hds50-la-l6-ccd725",
+      "title": "Dell Alienware x15 R2 Compal HDS50 LA-L611P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T10:43:50Z",
+      "updated": "2026-12-23T10:43:50Z",
+      "release_id": 494418845,
+      "tag": "m-dell-alienware-x15-r2-compal-hds50-la-l6-ccd725",
+      "board": {
+        "name": "Dell_Alienware_x15_R2_Compal_HDS50_LA-L611P_Rev_1.0_BoardView.cad",
+        "original_name": "Dell Alienware x15 R2 Compal HDS50 LA-L611P Rev 1.0 BoardView.cad",
+        "size": 1729021,
+        "sha256": "ac0e4a5cafbda266b25a4e6c1ef51570fa7ce07f1ffc0128704d498563e02edb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-x15-r2-compal-hds50-la-l6-ccd725/Dell_Alienware_x15_R2_Compal_HDS50_LA-L611P_Rev_1.0_BoardView.cad",
+        "asset_id": 927408199
+      },
+      "pdf": null
+    },
     {
       "id": "dell-alienware-m9700-arima-w830dax-rev-d-6f5b36",
       "title": "Dell Alienware M9700 Arima W830DAx Rev D Schematics",
