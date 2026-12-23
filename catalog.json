@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:23Z",
+  "updated": "2026-12-23T14:45:32Z",
   "models": [
+    {
+      "id": "hp-compaq-nc4000-inventec-sapphire-schem-09f3cc",
+      "title": "HP Compaq nc4000 INVENTEC Sapphire Schematic",
+      "description": "",
+      "added": "2026-12-23T14:45:28Z",
+      "updated": "2026-12-23T14:45:28Z",
+      "release_id": 494740004,
+      "tag": "m-hp-compaq-nc4000-inventec-sapphire-schem-09f3cc",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc4000_INVENTEC_Sapphire_Schematic.pdf",
+        "original_name": "HP Compaq nc4000 INVENTEC Sapphire Schematic.pdf",
+        "size": 1103312,
+        "sha256": "959cc6c10232407ecd47aa214d4c680c11eb55f9ea587ec30a6c46b47c0ae428",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc4000-inventec-sapphire-schem-09f3cc/HP_Compaq_nc4000_INVENTEC_Sapphire_Schematic.pdf",
+        "asset_id": 928587593
+      }
+    },
     {
       "id": "hp-compaq-mini-cq10-inventec-bixby2-0-re-101593",
       "title": "HP Compaq Mini CQ10 Inventec BIXBY2.0 Rev A Schematics",
