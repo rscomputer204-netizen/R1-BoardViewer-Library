@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:25Z",
+  "updated": "2026-12-23T07:24:33Z",
   "models": [
+    {
+      "id": "asus-f8tr-a8z-x80z-rev1-0-schematic-022802",
+      "title": "ASUS F8Tr-A8Z-X80Z Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:24:29Z",
+      "updated": "2026-12-23T07:24:29Z",
+      "release_id": 494178494,
+      "tag": "m-asus-f8tr-a8z-x80z-rev1-0-schematic-022802",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F8Tr-A8Z-X80Z_Rev1.0_Schematic.pdf",
+        "original_name": "ASUS F8Tr-A8Z-X80Z Rev1.0 Schematic.pdf",
+        "size": 2308932,
+        "sha256": "95a6f3e0ea3495aec2afc2c82086a8e2ea4b054e73fec7cc7dc4072d2e0cc710",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f8tr-a8z-x80z-rev1-0-schematic-022802/ASUS_F8Tr-A8Z-X80Z_Rev1.0_Schematic.pdf",
+        "asset_id": 926485336
+      }
+    },
     {
       "id": "asus-f8p-rev2-3-schematic-diagram-41b977",
       "title": "ASUS F8P Rev2.3 Schematic diagram",
