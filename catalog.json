@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:50:30Z",
+  "updated": "2026-12-23T13:50:42Z",
   "models": [
+    {
+      "id": "gigabyte-ga-g31m-s2c-r1-11-83710d",
+      "title": "GIGABYTE GA-G31M-S2C R1.11",
+      "description": "",
+      "added": "2026-12-23T13:50:37Z",
+      "updated": "2026-12-23T13:50:37Z",
+      "release_id": 494661716,
+      "tag": "m-gigabyte-ga-g31m-s2c-r1-11-83710d",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-G31M-S2C_R1.11.pdf",
+        "original_name": "GIGABYTE GA-G31M-S2C R1.11.pdf",
+        "size": 1267233,
+        "sha256": "9ed857bdb55d0dd729e08f850912ec72145420710e4959675f13c9bacd6fa1dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-g31m-s2c-r1-11-83710d/GIGABYTE_GA-G31M-S2C_R1.11.pdf",
+        "asset_id": 928309738
+      }
+    },
     {
       "id": "gigabyte-ga-f2a88xm-hd3-rev-3-03-1fab5f",
       "title": "GIGABYTE GA-F2A88XM-HD3 REV. 3.03",
