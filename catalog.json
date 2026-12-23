@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:43:52Z",
+  "updated": "2026-12-23T11:44:04Z",
   "models": [
+    {
+      "id": "dell-vostro-3460-inspiron-n5420-n7420-qu-700dda",
+      "title": "Dell Vostro 3460 Inspiron N5420 N7420 (Quanta R08 V08) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:43:59Z",
+      "updated": "2026-12-23T11:43:59Z",
+      "release_id": 494493459,
+      "tag": "m-dell-vostro-3460-inspiron-n5420-n7420-qu-700dda",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3460_Inspiron_N5420_N7420_Quanta_R08_V08_Schematics.pdf",
+        "original_name": "Dell Vostro 3460 Inspiron N5420 N7420 (Quanta R08 V08) Schematics.pdf",
+        "size": 1036759,
+        "sha256": "27487690ba6a7241474ba672c80c5414619ac3df1078505e17d2a84baa98e06c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3460-inspiron-n5420-n7420-qu-700dda/Dell_Vostro_3460_Inspiron_N5420_N7420_Quanta_R08_V08_Schematics.pdf",
+        "asset_id": 927697114
+      }
+    },
     {
       "id": "dell-vostro-3450-quanta-v02a-r01a-dis-re-48b041",
       "title": "Dell Vostro 3450 Quanta V02A_R01A DIS Rev 1A Schematics",
