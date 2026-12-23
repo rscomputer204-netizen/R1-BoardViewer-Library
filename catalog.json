@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:14Z",
+  "updated": "2026-12-23T14:45:23Z",
   "models": [
+    {
+      "id": "hp-compaq-mini-cq10-inventec-bixby2-0-re-101593",
+      "title": "HP Compaq Mini CQ10 Inventec BIXBY2.0 Rev A Schematics",
+      "description": "",
+      "added": "2026-12-23T14:45:20Z",
+      "updated": "2026-12-23T14:45:20Z",
+      "release_id": 494739830,
+      "tag": "m-hp-compaq-mini-cq10-inventec-bixby2-0-re-101593",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Mini_CQ10_Inventec_BIXBY2.0_Rev_A_Schematics.pdf",
+        "original_name": "HP Compaq Mini CQ10 Inventec BIXBY2.0 Rev A Schematics.pdf",
+        "size": 725319,
+        "sha256": "d1a555b171ca8019bf4935ec30f3b10739b9954503044794157cf70c0ba344f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-mini-cq10-inventec-bixby2-0-re-101593/HP_Compaq_Mini_CQ10_Inventec_BIXBY2.0_Rev_A_Schematics.pdf",
+        "asset_id": 928586924
+      }
+    },
     {
       "id": "hp-compaq-f700-quanta-at8-daoat8mb8h6-sc-c937f9",
       "title": "HP Compaq F700 Quanta AT8 DAOAT8MB8H6 schematics",
