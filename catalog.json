@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:38:04Z",
+  "updated": "2026-12-23T12:38:16Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-s710-quanta-fj6-a1bcf9",
+      "title": "Fujitsu Siemens Lifebook S710 Quanta FJ6 schematic",
+      "description": "",
+      "added": "2026-12-23T12:38:10Z",
+      "updated": "2026-12-23T12:38:10Z",
+      "release_id": 494562172,
+      "tag": "m-fujitsu-siemens-lifebook-s710-quanta-fj6-a1bcf9",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Lifebook_S710_Quanta_FJ6_schematic.pdf",
+        "original_name": "Fujitsu Siemens Lifebook S710 Quanta FJ6 schematic.pdf",
+        "size": 999113,
+        "sha256": "bc63199f14cf0a61e4e0f42174814de1b85212d99130742f474fd6b92db9beb9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-s710-quanta-fj6-a1bcf9/Fujitsu_Siemens_Lifebook_S710_Quanta_FJ6_schematic.pdf",
+        "asset_id": 927956130
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-p7230-inventec-49959e",
       "title": "Fujitsu Siemens Lifebook P7230 Inventec PORTLAND10 10G MP RevA02 schematic",
