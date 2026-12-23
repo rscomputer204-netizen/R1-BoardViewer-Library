@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:10Z",
+  "updated": "2026-12-23T07:09:18Z",
   "models": [
+    {
+      "id": "aspire-5034wxmi-eabcfb",
+      "title": "Aspire 5034WXMi",
+      "description": "",
+      "added": "2026-12-23T07:09:14Z",
+      "updated": "2026-12-23T07:09:14Z",
+      "release_id": 494159006,
+      "tag": "m-aspire-5034wxmi-eabcfb",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_5034WXMi.pdf",
+        "original_name": "Aspire 5034WXMi.pdf",
+        "size": 695098,
+        "sha256": "f497a0b0d9353972db6018e5ce4ea56a63a0c34f5d03a6ddb1adad7aa57995ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5034wxmi-eabcfb/Aspire_5034WXMi.pdf",
+        "asset_id": 926419757
+      }
+    },
     {
       "id": "aspire-4750-4750g-eadf8c",
       "title": "ASPIRE 4750, 4750G",
