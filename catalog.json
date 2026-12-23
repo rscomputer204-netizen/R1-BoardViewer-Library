@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:43Z",
+  "updated": "2026-12-23T07:47:51Z",
   "models": [
+    {
+      "id": "asus-t76s-rev2-0-schematic-diagram-8bdfd1",
+      "title": "ASUS T76S Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:47:48Z",
+      "updated": "2026-12-23T07:47:48Z",
+      "release_id": 494202420,
+      "tag": "m-asus-t76s-rev2-0-schematic-diagram-8bdfd1",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T76S_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS T76S Rev2.0 Schematic Diagram.pdf",
+        "size": 1055322,
+        "sha256": "b07198b38511455d6fa7960a2d1120290dda2109a97091b6cfca2b7925fae9ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t76s-rev2-0-schematic-diagram-8bdfd1/ASUS_T76S_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926589046
+      }
+    },
     {
       "id": "asus-t76j-w7j-rev2-0-schematic-diagram-7bec54",
       "title": "ASUS T76J W7J Rev2.0 Schematic Diagram",
