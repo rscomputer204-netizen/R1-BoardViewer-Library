@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:52:11Z",
+  "updated": "2026-12-23T10:52:20Z",
   "models": [
+    {
+      "id": "dell-inspiron-700m-710m-schematic-cab861",
+      "title": "Dell Inspiron 700M 710M Schematic",
+      "description": "",
+      "added": "2026-12-23T10:52:17Z",
+      "updated": "2026-12-23T10:52:17Z",
+      "release_id": 494429384,
+      "tag": "m-dell-inspiron-700m-710m-schematic-cab861",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_700M_710M_Schematic.pdf",
+        "original_name": "Dell Inspiron 700M 710M Schematic.pdf",
+        "size": 645188,
+        "sha256": "f4898777ff4fb8cf7d70b838e3062ce5d4a306734b20e90950bcc4ec927fef1b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-700m-710m-schematic-cab861/Dell_Inspiron_700M_710M_Schematic.pdf",
+        "asset_id": 927449441
+      }
+    },
     {
       "id": "dell-inspiron-640m-wistron-bermuda-05224-81d872",
       "title": "Dell Inspiron 640M wistron Bermuda 05224 91.4E201.001 Rev a00 Schematics",
