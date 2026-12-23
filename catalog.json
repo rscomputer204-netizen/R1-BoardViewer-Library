@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:40:24Z",
+  "updated": "2026-12-23T17:40:36Z",
   "models": [
+    {
+      "id": "e715-pcb-diagram-295b4b",
+      "title": "E715_PCB Diagram",
+      "description": "",
+      "added": "2026-12-23T17:40:32Z",
+      "updated": "2026-12-23T17:40:32Z",
+      "release_id": 494980355,
+      "tag": "m-e715-pcb-diagram-295b4b",
+      "board": null,
+      "pdf": {
+        "name": "E715_PCB_Diagram.pdf",
+        "original_name": "E715_PCB Diagram.pdf",
+        "size": 99935,
+        "sha256": "fb1c00e4e402070ef30d843878071e8da89ff072adcae2fbef1a3f1f02366469",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e715-pcb-diagram-295b4b/E715_PCB_Diagram.pdf",
+        "asset_id": 929478893
+      }
+    },
     {
       "id": "e715-block-diagram-997728",
       "title": "E715_Block Diagram",
