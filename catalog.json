@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:26:27Z",
+  "updated": "2026-12-23T11:26:42Z",
   "models": [
+    {
+      "id": "dell-latitude-e7240-compal-la-9431p-sche-6e328f",
+      "title": "Dell Latitude E7240 Compal LA-9431P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:26:37Z",
+      "updated": "2026-12-23T11:26:37Z",
+      "release_id": 494472356,
+      "tag": "m-dell-latitude-e7240-compal-la-9431p-sche-6e328f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
+        "original_name": "Dell Latitude E7240 Compal LA-9431P Schematics.pdf",
+        "size": 1212694,
+        "sha256": "33df008aaeaca0a1de702e279ccc1cc7757dd34307dd7630240b8ad256b2d18c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7240-compal-la-9431p-sche-6e328f/Dell_Latitude_E7240_Compal_LA-9431P_Schematics.pdf",
+        "asset_id": 927614797
+      }
+    },
     {
       "id": "dell-latitude-e6540-vala0-la-9411p-78f55a",
       "title": "Dell Latitude E6540 VALA0 la-9411p",
