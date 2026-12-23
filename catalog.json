@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:33:36Z",
+  "updated": "2026-12-23T15:33:49Z",
   "models": [
+    {
+      "id": "hp-probook-4325s-4326s-4425s-amd-quanta-7ce99a",
+      "title": "HP ProBook 4325s 4326s 4425s AMD Quanta SX7 Rev 3A Schematic",
+      "description": "",
+      "added": "2026-12-23T15:33:44Z",
+      "updated": "2026-12-23T15:33:44Z",
+      "release_id": 494809716,
+      "tag": "m-hp-probook-4325s-4326s-4425s-amd-quanta-7ce99a",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4325s_4326s_4425s_AMD_Quanta_SX7_Rev_3A_Schematic.pdf",
+        "original_name": "HP ProBook 4325s 4326s 4425s AMD Quanta SX7 Rev 3A Schematic.pdf",
+        "size": 1049106,
+        "sha256": "a55691196c6211d0d959eda954b3a7ee94135c7f2a02f80b6b2bc8b143d96612",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4325s-4326s-4425s-amd-quanta-7ce99a/HP_ProBook_4325s_4326s_4425s_AMD_Quanta_SX7_Rev_3A_Schematic.pdf",
+        "asset_id": 928833364
+      }
+    },
     {
       "id": "hp-probook-4320s-4321s-quanta-sx6-discre-9c3e71",
       "title": "HP ProBook 4320s 4321s Quanta SX6 Discrete Rev 2B Schematics",
