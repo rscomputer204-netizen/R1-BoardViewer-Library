@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:14Z",
+  "updated": "2026-12-23T12:14:24Z",
   "models": [
+    {
+      "id": "hdl5a-la-l946p-rev-1-0-boardview-968388",
+      "title": "HDL5A LA-L946P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T12:14:21Z",
+      "updated": "2026-12-23T12:14:21Z",
+      "release_id": 494531085,
+      "tag": "m-hdl5a-la-l946p-rev-1-0-boardview-968388",
+      "board": {
+        "name": "HDL5A_LA-L946P_Rev_1.0_BoardView.cad",
+        "original_name": "HDL5A LA-L946P Rev 1.0 BoardView.cad",
+        "size": 750070,
+        "sha256": "58d1e7ec5e11cb2fc3303c70a57a51498d7780c676d6135ede84bf096dc37cfb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hdl5a-la-l946p-rev-1-0-boardview-968388/HDL5A_LA-L946P_Rev_1.0_BoardView.cad",
+        "asset_id": 927842149
+      },
+      "pdf": null
+    },
     {
       "id": "e6420-pal50-la-6591p-boardview-631a1d",
       "title": "E6420-PAL50-LA-6591P Boardview",
