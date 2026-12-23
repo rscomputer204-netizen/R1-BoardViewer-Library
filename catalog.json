@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:52:34Z",
+  "updated": "2026-12-23T09:52:45Z",
   "models": [
+    {
+      "id": "compal-la-9865p-r2-0-schematics-ba88aa",
+      "title": "COMPAL LA-9865P R2.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:52:41Z",
+      "updated": "2026-12-23T09:52:41Z",
+      "release_id": 494350040,
+      "tag": "m-compal-la-9865p-r2-0-schematics-ba88aa",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-9865P_R2.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-9865P R2.0 SCHEMATICS.pdf",
+        "size": 1713972,
+        "sha256": "01cf20c0ff1ca4b50be3573d37598458845069c6a164128675072441ee754072",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-9865p-r2-0-schematics-ba88aa/COMPAL_LA-9865P_R2.0_SCHEMATICS.pdf",
+        "asset_id": 927155808
+      }
+    },
     {
       "id": "compal-la-9865p-r1-0-schematics-672858",
       "title": "COMPAL LA-9865P R1.0 SCHEMATICS",
