@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:08:49Z",
+  "updated": "2026-12-23T14:09:02Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z97x-gaming-g1-wifi-bk-rev-1-c63693",
+      "title": "GIGABYTE GA-Z97X GAMING G1 WIFI BK REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:08:56Z",
+      "updated": "2026-12-23T14:08:56Z",
+      "release_id": 494687389,
+      "tag": "m-gigabyte-ga-z97x-gaming-g1-wifi-bk-rev-1-c63693",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z97X_GAMING_G1_WIFI_BK_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-Z97X GAMING G1 WIFI BK REV 1.0.pdf",
+        "size": 10070914,
+        "sha256": "1b7894f9bc768d8bd49e89c0a523618f14e2eacb5956693d363bc5e78c21e716",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z97x-gaming-g1-wifi-bk-rev-1-c63693/GIGABYTE_GA-Z97X_GAMING_G1_WIFI_BK_REV_1.0.pdf",
+        "asset_id": 928403348
+      }
+    },
     {
       "id": "gigabyte-ga-z97x-gaming-g1-rev-1-0-fd6bb8",
       "title": "GIGABYTE GA-Z97X GAMING G1 REV 1.0",
