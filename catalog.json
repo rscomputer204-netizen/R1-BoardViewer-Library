@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:18Z",
+  "updated": "2026-12-23T07:41:26Z",
   "models": [
+    {
+      "id": "asus-p80vc-p80va-p80vq-rev1-1-gerber-sch-568ab4",
+      "title": "ASUS P80VC P80VA P80VQ Rev1.1 GERBER Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:41:22Z",
+      "updated": "2026-12-23T07:41:22Z",
+      "release_id": 494195908,
+      "tag": "m-asus-p80vc-p80va-p80vq-rev1-1-gerber-sch-568ab4",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P80VC_P80VA_P80VQ_Rev1.1_GERBER_Schematic_Diagram.pdf",
+        "original_name": "ASUS P80VC P80VA P80VQ Rev1.1 GERBER Schematic Diagram.pdf",
+        "size": 880841,
+        "sha256": "e1bfda62b576ce2bc0e03dbc7c9c56f783f53f95bab96013361cad03f71df193",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p80vc-p80va-p80vq-rev1-1-gerber-sch-568ab4/ASUS_P80VC_P80VA_P80VQ_Rev1.1_GERBER_Schematic_Diagram.pdf",
+        "asset_id": 926561504
+      }
+    },
     {
       "id": "asus-p08b1-rev-sa-47e1d5",
       "title": "ASUS P08B1 REV SA",
