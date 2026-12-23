@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:09:15Z",
+  "updated": "2026-12-23T14:09:26Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z170-gaming-k3-1-0-boardview-d84569",
+      "title": "GIGABYTE GA-Z170 GAMING K3-1.0 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T14:09:22Z",
+      "updated": "2026-12-23T14:09:22Z",
+      "release_id": 494687993,
+      "tag": "m-gigabyte-ga-z170-gaming-k3-1-0-boardview-d84569",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z170_GAMING_K3-1.0_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-Z170 GAMING K3-1.0 (BOARDVIEW).pdf",
+        "size": 120700,
+        "sha256": "5d378dcbe84b15e99be8dd85f8c2fc14ecc2b2c8109f8cc8930206f97088c6f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z170-gaming-k3-1-0-boardview-d84569/GIGABYTE_GA-Z170_GAMING_K3-1.0_BOARDVIEW.pdf",
+        "asset_id": 928405788
+      }
+    },
     {
       "id": "gigabyte-ga-z97x-gaming-7-r1-0-bb291f",
       "title": "Gigabyte GA-Z97X-GAMING 7 r1.0",
