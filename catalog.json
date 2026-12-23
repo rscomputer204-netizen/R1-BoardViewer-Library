@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:42:55Z",
+  "updated": "2026-12-23T11:43:06Z",
   "models": [
+    {
+      "id": "dell-vostro-1720-kml60-la-4671p-rev-1-0-e74c7b",
+      "title": "Dell Vostro 1720 KML60 LA-4671P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:43:02Z",
+      "updated": "2026-12-23T11:43:02Z",
+      "release_id": 494492296,
+      "tag": "m-dell-vostro-1720-kml60-la-4671p-rev-1-0-e74c7b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1720_KML60_LA-4671P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Vostro 1720 KML60 LA-4671P Rev 1.0 Schematics.pdf",
+        "size": 1273966,
+        "sha256": "8ffe7ff0409b355e1df1770da50443f61bcfa4ea577dd5ec342de7342f3196af",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1720-kml60-la-4671p-rev-1-0-e74c7b/Dell_Vostro_1720_KML60_LA-4671P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927692467
+      }
+    },
     {
       "id": "dell-vostro-1520-compal-la-4596p-kml50-r-9f1edb",
       "title": "Dell Vostro 1520 Compal LA-4596P KML50 REV 1.0 Schematics",
