@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:07:38Z",
+  "updated": "2026-12-23T16:07:51Z",
   "models": [
+    {
+      "id": "quanta-jm7c-256mb-rev-a2a-71ad51",
+      "title": "QUANTA JM7C (256MB) REV A2A",
+      "description": "",
+      "added": "2026-12-23T16:07:46Z",
+      "updated": "2026-12-23T16:07:46Z",
+      "release_id": 494857170,
+      "tag": "m-quanta-jm7c-256mb-rev-a2a-71ad51",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_JM7C_256MB_REV_A2A.pdf",
+        "original_name": "QUANTA JM7C (256MB) REV A2A.pdf",
+        "size": 1335416,
+        "sha256": "e342e2f8b3fb18cf9cee11316349e95ade0de99c94863d7190d47c1f3fa37d27",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-jm7c-256mb-rev-a2a-71ad51/QUANTA_JM7C_256MB_REV_A2A.pdf",
+        "asset_id": 929007608
+      }
+    },
     {
       "id": "quanta-jm5b-rev-3a-8cbcc0",
       "title": "QUANTA JM5B - REV 3A",
