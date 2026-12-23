@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:25:02Z",
+  "updated": "2026-12-23T17:25:14Z",
   "models": [
+    {
+      "id": "board-view-silktop-1-d6aabb",
+      "title": "Board View-SILKTOP (1)",
+      "description": "",
+      "added": "2026-12-23T17:25:09Z",
+      "updated": "2026-12-23T17:25:09Z",
+      "release_id": 494960433,
+      "tag": "m-board-view-silktop-1-d6aabb",
+      "board": null,
+      "pdf": {
+        "name": "Board_View-SILKTOP_1.pdf",
+        "original_name": "Board View-SILKTOP (1).pdf",
+        "size": 55765,
+        "sha256": "81ede5828b54ce674ea8e35edc618e61a62f338449b4bca691bf103ac445dfc9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-board-view-silktop-1-d6aabb/Board_View-SILKTOP_1.pdf",
+        "asset_id": 929405644
+      }
+    },
     {
       "id": "board-view-silkbot-1-78dadb",
       "title": "Board View-SILKBOT (1)",
