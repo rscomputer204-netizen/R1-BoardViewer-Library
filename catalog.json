@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:21:14Z",
+  "updated": "2026-12-23T14:21:25Z",
   "models": [
+    {
+      "id": "compal-la-e061p-la-e061p-1-0-la-d671p-5ff8de",
+      "title": "COMPAL LA-E061P LA-E061P 1.0-LA-D671P",
+      "description": "",
+      "added": "2026-12-23T14:21:21Z",
+      "updated": "2026-12-23T14:21:21Z",
+      "release_id": 494704934,
+      "tag": "m-compal-la-e061p-la-e061p-1-0-la-d671p-5ff8de",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-E061P_LA-E061P_1.0-LA-D671P.pdf",
+        "original_name": "COMPAL LA-E061P LA-E061P 1.0-LA-D671P.pdf",
+        "size": 1752779,
+        "sha256": "272977113f3dfb16427cd606ee3ce9e31424c90edabc1aa0912e3d2dd0bde070",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-e061p-la-e061p-1-0-la-d671p-5ff8de/COMPAL_LA-E061P_LA-E061P_1.0-LA-D671P.pdf",
+        "asset_id": 928465002
+      }
+    },
     {
       "id": "compal-la-d821p-r1-0-dell-inspiron-7460-8c7d79",
       "title": "COMPAL LA-D821P R1.0 (DELL INSPIRON 7460)",
