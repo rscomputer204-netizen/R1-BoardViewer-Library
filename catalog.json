@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:19:46Z",
+  "updated": "2026-12-23T16:19:58Z",
   "models": [
+    {
+      "id": "quanta-yb3a-dayb3ambad0-rev-1a-hp-pavili-06d591",
+      "title": "QUANTA YB3A DAYB3AMBAD0 REV 1A (HP PAVILION X2 10)",
+      "description": "",
+      "added": "2026-12-23T16:19:53Z",
+      "updated": "2026-12-23T16:19:53Z",
+      "release_id": 494873837,
+      "tag": "m-quanta-yb3a-dayb3ambad0-rev-1a-hp-pavili-06d591",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_YB3A_DAYB3AMBAD0_REV_1A_HP_PAVILION_X2_10.pdf",
+        "original_name": "QUANTA YB3A DAYB3AMBAD0 REV 1A (HP PAVILION X2 10).pdf",
+        "size": 742352,
+        "sha256": "42b28eb4ad2150452a470cc7f40a65a2034b04076a97f19eff9259b6d863c265",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-yb3a-dayb3ambad0-rev-1a-hp-pavili-06d591/QUANTA_YB3A_DAYB3AMBAD0_REV_1A_HP_PAVILION_X2_10.pdf",
+        "asset_id": 929070269
+      }
+    },
     {
       "id": "quanta-y73-rev-2a-hp-napa-amd-kaveri-c93c86",
       "title": "QUANTA Y73 REV 2A (HP NAPA AMD KAVERI)",
