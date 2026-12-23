@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:53:57Z",
+  "updated": "2026-12-23T18:54:10Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1237-820-2179-boaedvi-5b7391",
+      "title": "Apple Macbook Air A1237 820-2179 BoaedView",
+      "description": "",
+      "added": "2026-12-23T18:54:05Z",
+      "updated": "2026-12-23T18:54:05Z",
+      "release_id": 495075669,
+      "tag": "m-apple-macbook-air-a1237-820-2179-boaedvi-5b7391",
+      "board": {
+        "name": "Apple_Macbook_Air_A1237_820-2179_BoaedView.brd",
+        "original_name": "Apple Macbook Air A1237 820-2179 BoaedView.brd",
+        "size": 497157,
+        "sha256": "48b04925a80a29fc00e338585285e375a9a6cb1a3a65f188027eacd6d2ce8114",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1237-820-2179-boaedvi-5b7391/Apple_Macbook_Air_A1237_820-2179_BoaedView.brd",
+        "asset_id": 929831441
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-13-a1466-820-3437-b-bo-39805a",
       "title": "Apple Macbook Air 13 A1466 820-3437-B BoardView",
