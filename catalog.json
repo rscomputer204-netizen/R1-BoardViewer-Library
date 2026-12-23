@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:28:09Z",
+  "updated": "2026-12-23T07:28:17Z",
   "models": [
+    {
+      "id": "asus-gl752vw-rg-06852d",
+      "title": "ASUS GL752VW RG",
+      "description": "",
+      "added": "2026-12-23T07:28:14Z",
+      "updated": "2026-12-23T07:28:14Z",
+      "release_id": 494182287,
+      "tag": "m-asus-gl752vw-rg-06852d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GL752VW_RG.pdf",
+        "original_name": "ASUS GL752VW RG.pdf",
+        "size": 1265527,
+        "sha256": "e7a04144814e457a5f64e8be4c6db2dccdbd38aea7bffd6db5079aeb4b059fc5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-gl752vw-rg-06852d/ASUS_GL752VW_RG.pdf",
+        "asset_id": 926501800
+      }
+    },
     {
       "id": "asus-gl752vw-repair-guide-4e81c2",
       "title": "Asus GL752VW Repair Guide",
