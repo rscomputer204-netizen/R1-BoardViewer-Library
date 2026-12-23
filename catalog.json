@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:12Z",
+  "updated": "2026-12-23T07:36:20Z",
   "models": [
+    {
+      "id": "asus-m50-series-8d99d8",
+      "title": "ASUS M50 series",
+      "description": "",
+      "added": "2026-12-23T07:36:16Z",
+      "updated": "2026-12-23T07:36:16Z",
+      "release_id": 494190733,
+      "tag": "m-asus-m50-series-8d99d8",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M50_series.pdf",
+        "original_name": "ASUS M50 series.pdf",
+        "size": 871067,
+        "sha256": "2a6b19ef589af6ee24ab37d57f2ffa6419989b29476f4f7bba153914541b81fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m50-series-8d99d8/ASUS_M50_series.pdf",
+        "asset_id": 926540215
+      }
+    },
     {
       "id": "asus-m10-user-manual-bdb606",
       "title": "Asus M10 User Manual",
