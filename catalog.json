@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:54:00Z",
+  "updated": "2026-12-23T16:54:14Z",
   "models": [
+    {
+      "id": "8-94e219",
+      "title": "8",
+      "description": "",
+      "added": "2026-12-23T16:54:09Z",
+      "updated": "2026-12-23T16:54:09Z",
+      "release_id": 494919548,
+      "tag": "m-8-94e219",
+      "board": null,
+      "pdf": {
+        "name": "8.pdf",
+        "original_name": "8.pdf",
+        "size": 39802,
+        "sha256": "d09c7085444eb4271bae47afa8ac7e2c5fae5bd314d12cedcd32ca5b8aaeb9fc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-8-94e219/8.pdf",
+        "asset_id": 929244366
+      }
+    },
     {
       "id": "08-gt-e3210-tshoo-7-1-8b2c46",
       "title": "08-GT-E3210-TSHOO-7[1]",
