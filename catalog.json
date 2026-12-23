@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:06:39Z",
+  "updated": "2026-12-23T07:06:46Z",
   "models": [
+    {
+      "id": "a8e-a8s-e935d4",
+      "title": "A8E-A8S",
+      "description": "",
+      "added": "2026-12-23T07:06:43Z",
+      "updated": "2026-12-23T07:06:43Z",
+      "release_id": 494156650,
+      "tag": "m-a8e-a8s-e935d4",
+      "board": null,
+      "pdf": {
+        "name": "A8E-A8S.pdf",
+        "original_name": "A8E-A8S.pdf",
+        "size": 1703095,
+        "sha256": "bcbc21cfb91a0c47ee959d3bff5f19aebd36e5bc6ef899d1b27bba10d6c08ade",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a8e-a8s-e935d4/A8E-A8S.pdf",
+        "asset_id": 926409397
+      }
+    },
     {
       "id": "a7t-a7m-60a8b5",
       "title": "A7T, A7M",
