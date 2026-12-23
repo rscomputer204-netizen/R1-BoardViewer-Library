@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:22Z",
+  "updated": "2026-12-23T07:59:31Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-max-5-5-zc553kl-asus-zenf-eb6261",
+      "title": "Asus ZenFone 3 Max 5.5 ZC553KL - Asus ZenFone 3 Max 5.5 ZC553KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:59:27Z",
+      "updated": "2026-12-23T07:59:27Z",
+      "release_id": 494214134,
+      "tag": "m-asus-zenfone-3-max-5-5-zc553kl-asus-zenf-eb6261",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Max_5.5_ZC553KL_-_Asus_ZenFone_3_Max_5.5_ZC553KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Max 5.5 ZC553KL - Asus ZenFone 3 Max 5.5 ZC553KL User Guide.pdf",
+        "size": 2086088,
+        "sha256": "dd0f51bfad7a778b944559a0d753db0356ba0f26ce03801f155c805585cb0925",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-max-5-5-zc553kl-asus-zenf-eb6261/Asus_ZenFone_3_Max_5.5_ZC553KL_-_Asus_ZenFone_3_Max_5.5_ZC553KL_User_Guide.pdf",
+        "asset_id": 926636414
+      }
+    },
     {
       "id": "asus-zenfone-3-laser-5-5-zc551kl-asus-ze-187cff",
       "title": "Asus ZenFone 3 Laser 5.5 ZC551KL - Asus ZenFone 3 Laser 5.5 ZC551KL User Guide",
