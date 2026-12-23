@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:19:45Z",
+  "updated": "2026-12-23T11:19:56Z",
   "models": [
+    {
+      "id": "dell-latitude-e5410-fonseca14-uma-09276-089cca",
+      "title": "Dell Latitude E5410 FONSECA14 UMA 09276-SC Rev X02 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:19:52Z",
+      "updated": "2026-12-23T11:19:52Z",
+      "release_id": 494464233,
+      "tag": "m-dell-latitude-e5410-fonseca14-uma-09276-089cca",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5410_FONSECA14_UMA_09276-SC_Rev_X02_Schematics.pdf",
+        "original_name": "Dell Latitude E5410 FONSECA14 UMA 09276-SC Rev X02 Schematics.pdf",
+        "size": 1614871,
+        "sha256": "518e3b3ac450d3f0557916af3966782bf9c6f257d93b608f21b15dde674c65f8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5410-fonseca14-uma-09276-089cca/Dell_Latitude_E5410_FONSECA14_UMA_09276-SC_Rev_X02_Schematics.pdf",
+        "asset_id": 927584790
+      }
+    },
     {
       "id": "dell-latitude-e5410-e5510-df3-14d-fonsec-8e2f97",
       "title": "Dell Latitude E5410 E5510 DF3 14D FONSECA14 09281-SB Rev X01 Schematics",
