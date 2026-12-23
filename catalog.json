@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:57:36Z",
+  "updated": "2026-12-23T16:57:48Z",
   "models": [
+    {
+      "id": "309-7f8ae7",
+      "title": "309按键板原理图",
+      "description": "",
+      "added": "2026-12-23T16:57:44Z",
+      "updated": "2026-12-23T16:57:44Z",
+      "release_id": 494924442,
+      "tag": "m-309-7f8ae7",
+      "board": null,
+      "pdf": {
+        "name": "309.pdf",
+        "original_name": "309按键板原理图.pdf",
+        "size": 46084,
+        "sha256": "36a77a70904f4f99868deb9adaee61df5eeefaf533ff8cf7ff1c242f4480be3c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-7f8ae7/309.pdf",
+        "asset_id": 929262632
+      }
+    },
     {
       "id": "309-c20062",
       "title": "309按键板元件位号图",
