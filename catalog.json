@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:50:01Z",
+  "updated": "2026-12-23T15:50:32Z",
   "models": [
+    {
+      "id": "llarga-6050a3044101-mb-a01-a1-pdf-f0f60a",
+      "title": "LLARGA 6050A3044101-MB-A01 (A1) PDF",
+      "description": "",
+      "added": "2026-12-23T15:50:16Z",
+      "updated": "2026-12-23T15:50:16Z",
+      "release_id": 494833053,
+      "tag": "m-llarga-6050a3044101-mb-a01-a1-pdf-f0f60a",
+      "board": null,
+      "pdf": {
+        "name": "LLARGA_6050A3044101-MB-A01_A1_PDF.pdf",
+        "original_name": "LLARGA 6050A3044101-MB-A01 (A1) PDF .pdf",
+        "size": 2248080,
+        "sha256": "81700908e5b4dfc562f8834a327ce2ce0d083b01d467d1817ffec6bbbef6681f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-llarga-6050a3044101-mb-a01-a1-pdf-f0f60a/LLARGA_6050A3044101-MB-A01_A1_PDF.pdf",
+        "asset_id": 928917499
+      }
+    },
     {
       "id": "llarga-6050a3044101-mb-a01-a1-boardview-5b4691",
       "title": "LLARGA 6050A3044101-MB-A01 (A1) BOARDVIEW(BDV)(.CAD)",
