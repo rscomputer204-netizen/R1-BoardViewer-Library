@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:55:16Z",
+  "updated": "2026-12-23T14:55:31Z",
   "models": [
+    {
+      "id": "hp-dv4-compaq-presario-cq41-compal-la-41-f74461",
+      "title": "HP DV4 Compaq Presario CQ41 Compal LA-4107P DIS Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:55:25Z",
+      "updated": "2026-12-23T14:55:25Z",
+      "release_id": 494754294,
+      "tag": "m-hp-dv4-compaq-presario-cq41-compal-la-41-f74461",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4_Compaq_Presario_CQ41_Compal_LA-4107P_DIS_Rev_1.0_Schematics.pdf",
+        "original_name": "HP DV4 Compaq Presario CQ41 Compal LA-4107P DIS Rev 1.0 Schematics.pdf",
+        "size": 1965356,
+        "sha256": "a927bb3c2c1f8858ec2108eb90021d2b7d1c94469eab8112e570fbc32bbf8a2f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4-compaq-presario-cq41-compal-la-41-f74461/HP_DV4_Compaq_Presario_CQ41_Compal_LA-4107P_DIS_Rev_1.0_Schematics.pdf",
+        "asset_id": 928635097
+      }
+    },
     {
       "id": "hp-dv4-compaq-cq40-compal-la-4117p-nbw20-804d5f",
       "title": "HP DV4 COMPAQ CQ40 Compal LA-4117P NBW20 Rev 0.3 AMD Schematics",
