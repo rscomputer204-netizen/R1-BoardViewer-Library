@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:54:05Z",
+  "updated": "2026-12-23T07:54:17Z",
   "models": [
+    {
+      "id": "asus-x552mj-x550md-rev-1-3-4469a7",
+      "title": "ASUS X552MJ ( X550MD REV 1.3 )",
+      "description": "",
+      "added": "2026-12-23T07:54:11Z",
+      "updated": "2026-12-23T07:54:11Z",
+      "release_id": 494208803,
+      "tag": "m-asus-x552mj-x550md-rev-1-3-4469a7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X552MJ_X550MD_REV_1.3.pdf",
+        "original_name": "ASUS X552MJ ( X550MD REV 1.3 ).PDF",
+        "size": 10143396,
+        "sha256": "05c74ce6a91f9bac9bb21ed40d64657412424fa6037bd3ca76551ed5cf968aa9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x552mj-x550md-rev-1-3-4469a7/ASUS_X552MJ_X550MD_REV_1.3.pdf",
+        "asset_id": 926615385
+      }
+    },
     {
       "id": "asus-x550ld-repair-guide-929b2c",
       "title": "Asus X550LD repair guide",
