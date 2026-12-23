@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:59:49Z",
+  "updated": "2026-12-23T18:00:01Z",
   "models": [
+    {
+      "id": "gf200-all-map-c644ac",
+      "title": "gf200_all_map",
+      "description": "",
+      "added": "2026-12-23T17:59:57Z",
+      "updated": "2026-12-23T17:59:57Z",
+      "release_id": 495004611,
+      "tag": "m-gf200-all-map-c644ac",
+      "board": null,
+      "pdf": {
+        "name": "gf200_all_map.pdf",
+        "original_name": "gf200_all_map.pdf",
+        "size": 238620,
+        "sha256": "deb6e2a11a3883aeb714cb8523e6f3eac8b58c566a892033894bc75090863657",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gf200-all-map-c644ac/gf200_all_map.pdf",
+        "asset_id": 929575089
+      }
+    },
     {
       "id": "generic-user-guide-for-miui-14-ea72e0",
       "title": "Generic User Guide for MIUI 14",
