@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:51Z",
+  "updated": "2026-12-23T10:30:59Z",
   "models": [
+    {
+      "id": "acer-aspire-es1-571-wistron-domino-bh-15-f155e4",
+      "title": "Acer Aspire ES1-571 Wistron Domino_BH 15300-1 BoardView",
+      "description": "",
+      "added": "2026-12-23T10:30:56Z",
+      "updated": "2026-12-23T10:30:56Z",
+      "release_id": 494401498,
+      "tag": "m-acer-aspire-es1-571-wistron-domino-bh-15-f155e4",
+      "board": {
+        "name": "Acer_Aspire_ES1-571_Wistron_Domino_BH_15300-1_BoardView.brd",
+        "original_name": "Acer Aspire ES1-571 Wistron Domino_BH 15300-1 BoardView.brd",
+        "size": 151128,
+        "sha256": "27d797c0872f4276107f2d0f915c561845c9be18fa901048993fed3e66b9e813",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-es1-571-wistron-domino-bh-15-f155e4/Acer_Aspire_ES1-571_Wistron_Domino_BH_15300-1_BoardView.brd",
+        "asset_id": 927342249
+      },
+      "pdf": null
+    },
     {
       "id": "223032-1-arches-15-rtl-u-ddr4-cus-e625dc",
       "title": "223032-1_arches_15_rtl-u_ddr4(CUS)",
