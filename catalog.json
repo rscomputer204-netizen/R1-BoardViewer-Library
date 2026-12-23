@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:00:09Z",
+  "updated": "2026-12-23T14:00:19Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ma74gm-s2h-rs740-customer-re-6681b7",
+      "title": "GIGABYTE GA-MA74GM-S2H RS740 CUSTOMER REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:00:16Z",
+      "updated": "2026-12-23T14:00:16Z",
+      "release_id": 494674971,
+      "tag": "m-gigabyte-ga-ma74gm-s2h-rs740-customer-re-6681b7",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-MA74GM-S2H_RS740_CUSTOMER_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-MA74GM-S2H RS740 CUSTOMER REV 1.0.pdf",
+        "size": 671654,
+        "sha256": "80205e8d220d8e87387cf24809e74e71cd4374ad9d710b91be30d0b2e911d905",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ma74gm-s2h-rs740-customer-re-6681b7/GIGABYTE_GA-MA74GM-S2H_RS740_CUSTOMER_REV_1.0.pdf",
+        "asset_id": 928356266
+      }
+    },
     {
       "id": "gigabyte-ga-ma74gm-s2h-rev-4-11-44f341",
       "title": "GIGABYTE GA-MA74GM-S2H REV 4.11",
