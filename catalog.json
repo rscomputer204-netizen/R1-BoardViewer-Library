@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:32:24Z",
+  "updated": "2026-12-23T08:32:33Z",
   "models": [
+    {
+      "id": "compal-la-736-r1f-schematics-e38a50",
+      "title": "COMPAL LA-736 R1F SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:32:29Z",
+      "updated": "2026-12-23T08:32:29Z",
+      "release_id": 494251648,
+      "tag": "m-compal-la-736-r1f-schematics-e38a50",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-736_R1F_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-736 R1F SCHEMATICS.pdf",
+        "size": 926525,
+        "sha256": "1f714994fab99bf89f1864d2556a21747ebfdb57cc3ae9822fe1f7d744e9d2b0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-736-r1f-schematics-e38a50/COMPAL_LA-736_R1F_SCHEMATICS.pdf",
+        "asset_id": 926785012
+      }
+    },
     {
       "id": "compal-la-733-r4c-schematics-9181e0",
       "title": "COMPAL LA-733 R4C SCHEMATICS",
