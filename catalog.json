@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:22:40Z",
+  "updated": "2026-12-23T14:22:55Z",
   "models": [
+    {
+      "id": "compal-nm-b301-dg424-dg524-rev-1-0-lenov-bf4369",
+      "title": "COMPAL NM-B301 DG424_DG524 REV 1.0 (LENOVO IDEAPAD 320-15IAP)",
+      "description": "",
+      "added": "2026-12-23T14:22:47Z",
+      "updated": "2026-12-23T14:22:47Z",
+      "release_id": 494706972,
+      "tag": "m-compal-nm-b301-dg424-dg524-rev-1-0-lenov-bf4369",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_NM-B301_DG424_DG524_REV_1.0_LENOVO_IDEAPAD_320-15IAP.pdf",
+        "original_name": "COMPAL NM-B301 DG424_DG524 REV 1.0 (LENOVO IDEAPAD 320-15IAP).pdf",
+        "size": 4647848,
+        "sha256": "671c7af365ae464d7a374c0c3776b471e1e612c1a503b7bdc5b5a52a7eee55ab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-b301-dg424-dg524-rev-1-0-lenov-bf4369/COMPAL_NM-B301_DG424_DG524_REV_1.0_LENOVO_IDEAPAD_320-15IAP.pdf",
+        "asset_id": 928471903
+      }
+    },
     {
       "id": "compal-nm-a981-cg413-cg513-discrete-rev-4edcbf",
       "title": "COMPAL NM-A981 CG413 CG513 DISCRETE REV. 1.0 (LENOVO IDEAPAD 310-15IKB)",
