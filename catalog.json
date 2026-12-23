@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:14:49Z",
+  "updated": "2026-12-23T17:15:01Z",
   "models": [
+    {
+      "id": "apple-ipad-air-092478",
+      "title": "Apple ipad Air",
+      "description": "",
+      "added": "2026-12-23T17:14:56Z",
+      "updated": "2026-12-23T17:14:56Z",
+      "release_id": 494946907,
+      "tag": "m-apple-ipad-air-092478",
+      "board": null,
+      "pdf": {
+        "name": "Apple_ipad_Air.pdf",
+        "original_name": "Apple ipad Air.pdf",
+        "size": 1184812,
+        "sha256": "6b62585c248e1ee7abf34ea0d264e56fd62ea71565fefafc877cceeada938ef0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-ipad-air-092478/Apple_ipad_Air.pdf",
+        "asset_id": 929352427
+      }
+    },
     {
       "id": "apc-smart-ups-su2200-3000-d7ead4",
       "title": "APC SMART-UPS SU2200 3000",
