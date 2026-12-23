@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:07:09Z",
+  "updated": "2026-12-23T14:07:21Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z77m-d3h-re1-0-boardview-pdf-755260",
+      "title": "Gigabyte GA-Z77M-D3H Re1.0 boardview(PDF)",
+      "description": "",
+      "added": "2026-12-23T14:07:16Z",
+      "updated": "2026-12-23T14:07:16Z",
+      "release_id": 494685001,
+      "tag": "m-gigabyte-ga-z77m-d3h-re1-0-boardview-pdf-755260",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-Z77M-D3H_Re1.0_boardview_PDF.pdf",
+        "original_name": "Gigabyte GA-Z77M-D3H Re1.0 boardview(PDF).pdf",
+        "size": 82653,
+        "sha256": "d4a98971ef5861fb48fab0f70d67b3c247f20a6801c8aa510a1e60c5288810cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z77m-d3h-re1-0-boardview-pdf-755260/Gigabyte_GA-Z77M-D3H_Re1.0_boardview_PDF.pdf",
+        "asset_id": 928393493
+      }
+    },
     {
       "id": "gigabyte-ga-z77m-d3h-rev1-01-e41f36",
       "title": "Gigabyte GA-Z77M-D3H Rev1.01",
