@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:20Z",
+  "updated": "2026-12-23T14:41:29Z",
   "models": [
+    {
+      "id": "hp-compaq-6320-quanta-ot1-schematics-514b51",
+      "title": "HP Compaq 6320 (Quanta OT1) schematics",
+      "description": "",
+      "added": "2026-12-23T14:41:25Z",
+      "updated": "2026-12-23T14:41:25Z",
+      "release_id": 494734080,
+      "tag": "m-hp-compaq-6320-quanta-ot1-schematics-514b51",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6320_Quanta_OT1_schematics.pdf",
+        "original_name": "HP Compaq 6320 (Quanta OT1) schematics.pdf",
+        "size": 1089870,
+        "sha256": "8d06fdaceff40449e868c41c335477dabf7a624c3de5b67d4fd30286b256ff18",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6320-quanta-ot1-schematics-514b51/HP_Compaq_6320_Quanta_OT1_schematics.pdf",
+        "asset_id": 928568157
+      }
+    },
     {
       "id": "hp-compaq-6230-8230-evo-n410c-inventec-v-28c4f2",
       "title": "HP Compaq 6230 8230 EVO N410c Inventec Vail schematics",
