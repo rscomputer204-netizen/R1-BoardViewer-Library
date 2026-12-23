@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:27:30Z",
+  "updated": "2026-12-23T10:27:42Z",
   "models": [
+    {
+      "id": "18717-1-bandon-tbt-whl-xb-mb-5535f6",
+      "title": "18717-1_BANDON_TBT_WHL_XB_MB",
+      "description": "",
+      "added": "2026-12-23T10:27:35Z",
+      "updated": "2026-12-23T10:27:35Z",
+      "release_id": 494397440,
+      "tag": "m-18717-1-bandon-tbt-whl-xb-mb-5535f6",
+      "board": null,
+      "pdf": {
+        "name": "18717-1_BANDON_TBT_WHL_XB_MB.pdf",
+        "original_name": "18717-1_BANDON_TBT_WHL_XB_MB.pdf",
+        "size": 5141218,
+        "sha256": "e6462b8fa5943ee6789c4ffade5050f2d132cc0c9bbd561fe59750c6f0114342",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-18717-1-bandon-tbt-whl-xb-mb-5535f6/18717-1_BANDON_TBT_WHL_XB_MB.pdf",
+        "asset_id": 927326499
+      }
+    },
     {
       "id": "18717-1-boardview-cad-c576bc",
       "title": "18717-1 Boardview (.CAD)",
