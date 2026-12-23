@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:36:51Z",
+  "updated": "2026-12-23T10:37:01Z",
   "models": [
+    {
+      "id": "core-combo-b2-a00-schematic-ebb631",
+      "title": "CORE_COMBO_B2_A00 Schematic",
+      "description": "",
+      "added": "2026-12-23T10:36:57Z",
+      "updated": "2026-12-23T10:36:57Z",
+      "release_id": 494410437,
+      "tag": "m-core-combo-b2-a00-schematic-ebb631",
+      "board": null,
+      "pdf": {
+        "name": "CORE_COMBO_B2_A00_Schematic.pdf",
+        "original_name": "CORE_COMBO_B2_A00 Schematic.pdf",
+        "size": 2060130,
+        "sha256": "435cb7fd5b0f9a665d0932403903eab6afbba79c2d4b9bac3a0f53f14fbca7e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-core-combo-b2-a00-schematic-ebb631/CORE_COMBO_B2_A00_Schematic.pdf",
+        "asset_id": 927374247
+      }
+    },
     {
       "id": "compal-la-m401p-schematic-35ce12",
       "title": "Compal-la-m401p-schematic",
