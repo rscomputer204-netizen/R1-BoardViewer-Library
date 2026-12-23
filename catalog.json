@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:45Z",
+  "updated": "2026-12-23T14:52:57Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq50-amd-wistron-astr-7a7da1",
+      "title": "HP COMPAQ PRESARIO CQ50 AMD WISTRON ASTROSPHERE Schematics",
+      "description": "",
+      "added": "2026-12-23T14:52:54Z",
+      "updated": "2026-12-23T14:52:54Z",
+      "release_id": 494750745,
+      "tag": "m-hp-compaq-presario-cq50-amd-wistron-astr-7a7da1",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_CQ50_AMD_WISTRON_ASTROSPHERE_Schematics.pdf",
+        "original_name": "HP COMPAQ PRESARIO CQ50 AMD WISTRON ASTROSPHERE Schematics.pdf",
+        "size": 801733,
+        "sha256": "c9ddc92ff74aaf4c0a53f39065dae3327ea9e0bbb7a6ef95c62279dac826400c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq50-amd-wistron-astr-7a7da1/HP_COMPAQ_PRESARIO_CQ50_AMD_WISTRON_ASTROSPHERE_Schematics.pdf",
+        "asset_id": 928622900
+      }
+    },
     {
       "id": "hp-compaq-presario-cq40-compal-la-4111p-15559a",
       "title": "HP Compaq Presario CQ40 Compal LA-4111P Rev 0.4 UMA AMD Schematics",
