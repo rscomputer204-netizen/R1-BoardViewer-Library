@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:37:10Z",
+  "updated": "2026-12-23T10:37:25Z",
   "models": [
+    {
+      "id": "cyborg-tgl-rev-a00-pdf-1e3f99",
+      "title": "Cyborg_TGL REV A00 PDF",
+      "description": "",
+      "added": "2026-12-23T10:37:16Z",
+      "updated": "2026-12-23T10:37:16Z",
+      "release_id": 494410819,
+      "tag": "m-cyborg-tgl-rev-a00-pdf-1e3f99",
+      "board": null,
+      "pdf": {
+        "name": "Cyborg_TGL_REV_A00_PDF.pdf",
+        "original_name": "Cyborg_TGL REV A00 PDF .pdf",
+        "size": 5791206,
+        "sha256": "cae71eb0e30a9eebeaf4d25c5a65efe19656c3f1ab05d64478199aa488e2b1d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cyborg-tgl-rev-a00-pdf-1e3f99/Cyborg_TGL_REV_A00_PDF.pdf",
+        "asset_id": 927375744
+      }
+    },
     {
       "id": "cottonwood13321-1-pdf-d8f0c4",
       "title": "Cottonwood13321-1 PDF",
