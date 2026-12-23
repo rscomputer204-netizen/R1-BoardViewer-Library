@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:55:15Z",
+  "updated": "2026-12-23T17:55:28Z",
   "models": [
+    {
+      "id": "ezp2019-user-manual-9bb742",
+      "title": "EZP2019 - User Manual",
+      "description": "",
+      "added": "2026-12-23T17:55:23Z",
+      "updated": "2026-12-23T17:55:23Z",
+      "release_id": 494998955,
+      "tag": "m-ezp2019-user-manual-9bb742",
+      "board": null,
+      "pdf": {
+        "name": "EZP2019_-_User_Manual.pdf",
+        "original_name": "EZP2019 - User Manual.pdf",
+        "size": 615856,
+        "sha256": "7ee45f6497f3dc2ab17dd478ccefd72d521ee8b5106dab8b3b8179ae49c298c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ezp2019-user-manual-9bb742/EZP2019_-_User_Manual.pdf",
+        "asset_id": 929551805
+      }
+    },
     {
       "id": "exploded-view-2f3826",
       "title": "Exploded View",
