@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:13:21Z",
+  "updated": "2026-12-23T08:13:31Z",
   "models": [
+    {
+      "id": "f8va-8fb7f7",
+      "title": "F8Va",
+      "description": "",
+      "added": "2026-12-23T08:13:25Z",
+      "updated": "2026-12-23T08:13:25Z",
+      "release_id": 494229175,
+      "tag": "m-f8va-8fb7f7",
+      "board": null,
+      "pdf": {
+        "name": "F8Va.pdf",
+        "original_name": "F8Va.pdf",
+        "size": 1921116,
+        "sha256": "6d2082df200b12d4dfe283d76e72019381d93c54d3c4b3cc92bf1c4b8c183d26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f8va-8fb7f7/F8Va.pdf",
+        "asset_id": 926697513
+      }
+    },
     {
       "id": "f8tr-a8z-x80z-bf8fbf",
       "title": "F8Tr-A8Z-X80Z",
