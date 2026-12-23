@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:59:20Z",
+  "updated": "2026-12-23T13:59:32Z",
   "models": [
+    {
+      "id": "gigabyte-ga-m52l-s3-r1-0-be1303",
+      "title": "GIGABYTE GA-M52L-S3 R1.0",
+      "description": "",
+      "added": "2026-12-23T13:59:27Z",
+      "updated": "2026-12-23T13:59:27Z",
+      "release_id": 494673821,
+      "tag": "m-gigabyte-ga-m52l-s3-r1-0-be1303",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-M52L-S3_R1.0.pdf",
+        "original_name": "GIGABYTE GA-M52L-S3 R1.0 .pdf",
+        "size": 1594196,
+        "sha256": "daedb6873326dfb87fb28a835dcf5a2a3390063214e7bdad00b5c70755f86680",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-m52l-s3-r1-0-be1303/GIGABYTE_GA-M52L-S3_R1.0.pdf",
+        "asset_id": 928352231
+      }
+    },
     {
       "id": "gigabyte-ga-h270-gaming-3-rev-1-0-boardv-ee85bc",
       "title": "GIGABYTE GA-H270 GAMING 3 REV 1.0 (BOARDVIEW)",
