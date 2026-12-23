@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:47:19Z",
+  "updated": "2026-12-23T10:47:31Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3542-wistron-cedar-1326-584601",
+      "title": "Dell Inspiron 15 3542 wistron cedar 13269 1 fx3mc Schematics",
+      "description": "",
+      "added": "2026-12-23T10:47:26Z",
+      "updated": "2026-12-23T10:47:26Z",
+      "release_id": 494423370,
+      "tag": "m-dell-inspiron-15-3542-wistron-cedar-1326-584601",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3542_wistron_cedar_13269_1_fx3mc_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 3542 wistron cedar 13269 1 fx3mc Schematics.pdf",
+        "size": 2022980,
+        "sha256": "199eec21eefe74347ddf9b5134be69d4970f18afc63c47520e15ff2df0464104",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3542-wistron-cedar-1326-584601/Dell_Inspiron_15_3542_wistron_cedar_13269_1_fx3mc_Schematics.pdf",
+        "asset_id": 927425845
+      }
+    },
     {
       "id": "dell-inspiron-15-3537-compal-la-9982p-re-1450a2",
       "title": "Dell Inspiron 15 3537 Compal LA-9982P Rev 3.0 Schematics",
