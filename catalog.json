@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:45:14Z",
+  "updated": "2026-12-23T11:45:23Z",
   "models": [
+    {
+      "id": "dell-vostro-5460-quanta-jw8b-jw8c-rev-a-ea8d3a",
+      "title": "Dell Vostro 5460 Quanta JW8B_JW8C Rev A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:45:20Z",
+      "updated": "2026-12-23T11:45:20Z",
+      "release_id": 494495129,
+      "tag": "m-dell-vostro-5460-quanta-jw8b-jw8c-rev-a-ea8d3a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_5460_Quanta_JW8B_JW8C_Rev_A_Schematics.pdf",
+        "original_name": "Dell Vostro 5460 Quanta JW8B_JW8C Rev A Schematics.pdf",
+        "size": 966808,
+        "sha256": "b732b9185ee92e9542bc37e3abf396a68c599b0e7cc10ada2c591451fe816687",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-5460-quanta-jw8b-jw8c-rev-a-ea8d3a/Dell_Vostro_5460_Quanta_JW8B_JW8C_Rev_A_Schematics.pdf",
+        "asset_id": 927703116
+      }
+    },
     {
       "id": "dell-vostro-5460-jw8-daojw8mb6e0-schemat-6b846a",
       "title": "Dell Vostro 5460 JW8 DAOJW8MB6E0 Schematics",
