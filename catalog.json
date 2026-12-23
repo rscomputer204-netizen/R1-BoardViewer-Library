@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:45:00Z",
+  "updated": "2026-12-23T17:45:14Z",
   "models": [
+    {
+      "id": "e1150-service-manual-8a1b02",
+      "title": "E1150_Service_Manual",
+      "description": "",
+      "added": "2026-12-23T17:45:08Z",
+      "updated": "2026-12-23T17:45:08Z",
+      "release_id": 494986090,
+      "tag": "m-e1150-service-manual-8a1b02",
+      "board": null,
+      "pdf": {
+        "name": "E1150_Service_Manual.pdf",
+        "original_name": "E1150_Service_Manual.PDF",
+        "size": 4770362,
+        "sha256": "219acd2184a76634990bbee9b7fe3f01aca3a7dbf9574d47bd492973fbe6e8f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1150-service-manual-8a1b02/E1150_Service_Manual.pdf",
+        "asset_id": 929501925
+      }
+    },
     {
       "id": "e1117l-service-manual-179705",
       "title": "E1117L Service Manual",
