@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:07:57Z",
+  "updated": "2026-12-23T11:08:07Z",
   "models": [
+    {
+      "id": "dell-inspiron-z-amd-inspiron-m301z-flex-9d4150",
+      "title": "Dell Inspiron Z AMD Inspiron M301Z FLEX H320UA REV A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:08:03Z",
+      "updated": "2026-12-23T11:08:03Z",
+      "release_id": 494449438,
+      "tag": "m-dell-inspiron-z-amd-inspiron-m301z-flex-9d4150",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_Z_AMD_Inspiron_M301Z_FLEX_H320UA_REV_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron Z AMD Inspiron M301Z FLEX H320UA REV A00 Schematics.pdf",
+        "size": 840544,
+        "sha256": "7eeadfed1035beee52616512e871e93e5ea94ba45bc80aa9fe1e0fb8311c3206",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-z-amd-inspiron-m301z-flex-9d4150/Dell_Inspiron_Z_AMD_Inspiron_M301Z_FLEX_H320UA_REV_A00_Schematics.pdf",
+        "asset_id": 927528826
+      }
+    },
     {
       "id": "dell-inspiron-n5520-n7520-compal-la-8241-8ebd2a",
       "title": "Dell Inspiron N5520 - N7520 Compal LA-8241P Rev 1.0 Schematics",
