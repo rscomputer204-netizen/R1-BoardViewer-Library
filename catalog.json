@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:11:03Z",
+  "updated": "2026-12-23T14:11:14Z",
   "models": [
+    {
+      "id": "gigabyte-ga-z270x-gaming-7-rev-1-0-62e46b",
+      "title": "GIGABYTE GA-Z270X GAMING 7 REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:11:09Z",
+      "updated": "2026-12-23T14:11:09Z",
+      "release_id": 494690536,
+      "tag": "m-gigabyte-ga-z270x-gaming-7-rev-1-0-62e46b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Z270X_GAMING_7_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-Z270X GAMING 7 REV 1.0.pdf",
+        "size": 1688795,
+        "sha256": "de4fbef5455428616001fdb6356beac1738d9b0255a52514518b1e2762dee3ad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-z270x-gaming-7-rev-1-0-62e46b/GIGABYTE_GA-Z270X_GAMING_7_REV_1.0.pdf",
+        "asset_id": 928415311
+      }
+    },
     {
       "id": "gigabyte-ga-z270x-boardview-300e4a",
       "title": "GIGABYTE GA-Z270X BOARDVIEW",
