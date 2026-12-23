@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:46:22Z",
+  "updated": "2026-12-23T17:46:34Z",
   "models": [
+    {
+      "id": "e1310s-service-schematics-rev0-2-efrcom-80f36f",
+      "title": "E1310S Service Schematics rev0.2_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:46:30Z",
+      "updated": "2026-12-23T17:46:30Z",
+      "release_id": 494987831,
+      "tag": "m-e1310s-service-schematics-rev0-2-efrcom-80f36f",
+      "board": null,
+      "pdf": {
+        "name": "E1310S_Service_Schematics_rev0.2_efrcom.pdf",
+        "original_name": "E1310S Service Schematics rev0.2_efrcom.pdf",
+        "size": 394762,
+        "sha256": "4e3370d31fdeaeb99e9b50c000250887ddc6520fcb15436752c9969aacfbafd0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1310s-service-schematics-rev0-2-efrcom-80f36f/E1310S_Service_Schematics_rev0.2_efrcom.pdf",
+        "asset_id": 929508726
+      }
+    },
     {
       "id": "e1225f-service-manual-8cbdce",
       "title": "E1225F Service Manual",
