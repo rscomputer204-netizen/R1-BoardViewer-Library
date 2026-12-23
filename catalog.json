@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:09:51Z",
+  "updated": "2026-12-23T12:10:02Z",
   "models": [
+    {
+      "id": "bal60-la-d871p-rev-1-0-a00-bdv-6fcfd7",
+      "title": "BAL60 LA-D871P (REV 1.0) (A00) (BDV)",
+      "description": "",
+      "added": "2026-12-23T12:09:57Z",
+      "updated": "2026-12-23T12:09:57Z",
+      "release_id": 494525729,
+      "tag": "m-bal60-la-d871p-rev-1-0-a00-bdv-6fcfd7",
+      "board": {
+        "name": "BAL60_LA-D871P_REV_1.0_A00_BDV.cad",
+        "original_name": "BAL60 LA-D871P (REV 1.0) (A00) (BDV).cad",
+        "size": 2254325,
+        "sha256": "b38c4d439fa1084fdba3197ef43271c3f9ef4ad9e6e414a7bab672355b452b80",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bal60-la-d871p-rev-1-0-a00-bdv-6fcfd7/BAL60_LA-D871P_REV_1.0_A00_BDV.cad",
+        "asset_id": 927821307
+      },
+      "pdf": null
+    },
     {
       "id": "aaz80-la-c881p-rev-1-0-a00-bdv-047b0d",
       "title": "AAZ80 LA-C881P (REV 1.0) (A00) (BDV)",
