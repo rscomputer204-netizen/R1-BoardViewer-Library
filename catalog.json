@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:50:18Z",
+  "updated": "2026-12-23T14:50:29Z",
   "models": [
+    {
+      "id": "hp-compaq-nx9000-nx9030-nx9040-presario-faf656",
+      "title": "HP Compaq nx9000 nx9030 nx9040 Presario 2200 Pavilion ez4900 Quanta KT2 Rev C Schematics",
+      "description": "",
+      "added": "2026-12-23T14:50:25Z",
+      "updated": "2026-12-23T14:50:25Z",
+      "release_id": 494747100,
+      "tag": "m-hp-compaq-nx9000-nx9030-nx9040-presario-faf656",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx9000_nx9030_nx9040_Presario_2200_Pavilion_ez4900_Quanta_KT2_Rev_C_Schematics.pdf",
+        "original_name": "HP Compaq nx9000 nx9030 nx9040 Presario 2200 Pavilion ez4900 Quanta KT2 Rev C Schematics.pdf",
+        "size": 744046,
+        "sha256": "245c320c0d269a209d81b21aacc2ca953f04aed427d18c059c7209110ab4dd24",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx9000-nx9030-nx9040-presario-faf656/HP_Compaq_nx9000_nx9030_nx9040_Presario_2200_Pavilion_ez4900_Quanta_KT2_Rev_C_Schematics.pdf",
+        "asset_id": 928609958
+      }
+    },
     {
       "id": "hp-compaq-nx9000-nx9030-nx9040-compaq-pr-21c9db",
       "title": "HP Compaq nx9000 nx9030 nx9040 Compaq Presario 2100 Quanta KT7I Rev 3A Schematics",
