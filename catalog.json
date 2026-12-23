@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:24:39Z",
+  "updated": "2026-12-23T16:24:53Z",
   "models": [
+    {
+      "id": "wistron-6050a2569401-mb-a02-pdf-25a4a0",
+      "title": "WISTRON 6050A2569401-MB-A02 PDF",
+      "description": "",
+      "added": "2026-12-23T16:24:48Z",
+      "updated": "2026-12-23T16:24:48Z",
+      "release_id": 494880574,
+      "tag": "m-wistron-6050a2569401-mb-a02-pdf-25a4a0",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_6050A2569401-MB-A02_PDF.pdf",
+        "original_name": "WISTRON 6050A2569401-MB-A02 PDF .pdf",
+        "size": 1116741,
+        "sha256": "30b75c73620a17acc9cba4f040414317fff7af8fbde3d3d59c402945876b1c6b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-6050a2569401-mb-a02-pdf-25a4a0/WISTRON_6050A2569401-MB-A02_PDF.pdf",
+        "asset_id": 929094535
+      }
+    },
     {
       "id": "vsip-info-quanta-bd1-r3b-schematics-da0w-42c353",
       "title": "vsip.info_quanta-bd1-r3b-schematics-da0wj1mb6f0-pdf-free",
