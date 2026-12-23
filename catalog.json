@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:30:17Z",
+  "updated": "2026-12-23T15:30:28Z",
   "models": [
+    {
+      "id": "hp-probook-440-g4-quanta-x81-da0x81mb6e0-7cd9be",
+      "title": "HP ProBook 440 G4 Quanta X81 DA0X81MB6E0 Rev E",
+      "description": "",
+      "added": "2026-12-23T15:30:24Z",
+      "updated": "2026-12-23T15:30:24Z",
+      "release_id": 494804952,
+      "tag": "m-hp-probook-440-g4-quanta-x81-da0x81mb6e0-7cd9be",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_440_G4_Quanta_X81_DA0X81MB6E0_Rev_E.pdf",
+        "original_name": "HP ProBook 440 G4 Quanta X81 DA0X81MB6E0 Rev E.pdf",
+        "size": 1236520,
+        "sha256": "7de7bb8fad6cf46abbb8dce9f34b72a53b2f5d0ec2d178f2bee5a968a8e5d7d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g4-quanta-x81-da0x81mb6e0-7cd9be/HP_ProBook_440_G4_Quanta_X81_DA0X81MB6E0_Rev_E.pdf",
+        "asset_id": 928816323
+      }
+    },
     {
       "id": "hp-probook-440-g4-quanta-x81-da0x81mb6e0-17dcc9",
       "title": "HP PROBOOK 440 G4 Quanta X81 DA0X81MB6E0 _0520 PDF",
