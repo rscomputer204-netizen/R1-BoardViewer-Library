@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:11:13Z",
+  "updated": "2026-12-23T11:11:23Z",
   "models": [
+    {
+      "id": "dell-latitude-3540-compal-la-a491p-rev-0-e923cf",
+      "title": "Dell Latitude 3540 Compal LA-A491P Rev 0.3",
+      "description": "",
+      "added": "2026-12-23T11:11:19Z",
+      "updated": "2026-12-23T11:11:19Z",
+      "release_id": 494453491,
+      "tag": "m-dell-latitude-3540-compal-la-a491p-rev-0-e923cf",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_3540_Compal_LA-A491P_Rev_0.3.pdf",
+        "original_name": "Dell Latitude 3540 Compal LA-A491P Rev 0.3.pdf",
+        "size": 1194674,
+        "sha256": "e78307dd0a0f008a02baf3cd3b6227e53550e1cc19dbfc53062c5ef9ed2f6225",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3540-compal-la-a491p-rev-0-e923cf/Dell_Latitude_3540_Compal_LA-A491P_Rev_0.3.pdf",
+        "asset_id": 927545196
+      }
+    },
     {
       "id": "dell-latitude-3520-cyborg-l15-icl-203074-477e58",
       "title": "Dell Latitude 3520 Cyborg L15 ICL 203074-1 Schematic",
