@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:14:51Z",
+  "updated": "2026-12-23T11:15:01Z",
   "models": [
+    {
+      "id": "dell-latitude-d400-wistron-91-42y01-001-adb5cd",
+      "title": "Dell Latitude D400 Wistron 91.42Y01.001 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:14:57Z",
+      "updated": "2026-12-23T11:14:57Z",
+      "release_id": 494458017,
+      "tag": "m-dell-latitude-d400-wistron-91-42y01-001-adb5cd",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D400_Wistron_91.42Y01.001_Schematics.pdf",
+        "original_name": "Dell Latitude D400 Wistron 91.42Y01.001 Schematics.pdf",
+        "size": 743636,
+        "sha256": "71efd678547a0d3ff0543039e8babfcecdf9fba486f62703c5aae15aa3fc55d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d400-wistron-91-42y01-001-adb5cd/Dell_Latitude_D400_Wistron_91.42Y01.001_Schematics.pdf",
+        "asset_id": 927561978
+      }
+    },
     {
       "id": "dell-latitude-c600-schematics-3f384c",
       "title": "Dell Latitude C600 schematics",
