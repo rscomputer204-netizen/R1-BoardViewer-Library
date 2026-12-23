@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:11:56Z",
+  "updated": "2026-12-23T12:12:08Z",
   "models": [
+    {
+      "id": "dell-latitude-e6440-compal-la-9932p-val9-6ef8b6",
+      "title": "Dell Latitude E6440 Compal LA-9932P VAL91 R10",
+      "description": "",
+      "added": "2026-12-23T12:12:02Z",
+      "updated": "2026-12-23T12:12:02Z",
+      "release_id": 494528350,
+      "tag": "m-dell-latitude-e6440-compal-la-9932p-val9-6ef8b6",
+      "board": {
+        "name": "Dell_Latitude_E6440_Compal_LA-9932P_VAL91_R10.cad",
+        "original_name": "Dell Latitude E6440 Compal LA-9932P VAL91 R10.cad",
+        "size": 2564665,
+        "sha256": "a88e69225533c60d8bfe5aca7e5b541fca82e38011383931077d1e3960a98a78",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6440-compal-la-9932p-val9-6ef8b6/Dell_Latitude_E6440_Compal_LA-9932P_VAL91_R10.cad",
+        "asset_id": 927831639
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e5540-la-a101p-boardview-c-940e83",
       "title": "Dell Latitude E5540 - LA-A101P Boardview (.CAD)",
