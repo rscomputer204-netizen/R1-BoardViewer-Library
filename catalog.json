@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:29:07Z",
+  "updated": "2026-12-23T11:29:19Z",
   "models": [
+    {
+      "id": "dell-m5010-dg15-amd-09913-1-berry-discre-b8fd19",
+      "title": "Dell M5010 DG15 AMD 09913-1 Berry Discrete_UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:29:14Z",
+      "updated": "2026-12-23T11:29:14Z",
+      "release_id": 494475576,
+      "tag": "m-dell-m5010-dg15-amd-09913-1-berry-discre-b8fd19",
+      "board": null,
+      "pdf": {
+        "name": "Dell_M5010_DG15_AMD_09913-1_Berry_Discrete_UMA_Schematics.pdf",
+        "original_name": "Dell M5010 DG15 AMD 09913-1 Berry Discrete_UMA Schematics.pdf",
+        "size": 1554500,
+        "sha256": "e1537ae94d6dff762ca44cb23b2ae5da90008c635102c9fe851dd02a0c65856f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-m5010-dg15-amd-09913-1-berry-discre-b8fd19/Dell_M5010_DG15_AMD_09913-1_Berry_Discrete_UMA_Schematics.pdf",
+        "asset_id": 927626565
+      }
+    },
     {
       "id": "dell-m4040-dv14-amd-brazos-4iu01-10265-1-5073fe",
       "title": "Dell M4040 DV14 AMD Brazos 4IU01 10265-1 Schematics",
