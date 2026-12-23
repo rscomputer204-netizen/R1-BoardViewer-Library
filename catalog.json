@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:17:28Z",
+  "updated": "2026-12-23T12:17:38Z",
   "models": [
+    {
+      "id": "lsg882pr10-63a053",
+      "title": "LSG882PR10",
+      "description": "",
+      "added": "2026-12-23T12:17:34Z",
+      "updated": "2026-12-23T12:17:34Z",
+      "release_id": 494535066,
+      "tag": "m-lsg882pr10-63a053",
+      "board": null,
+      "pdf": {
+        "name": "LSG882PR10.pdf",
+        "original_name": "LSG882PR10.pdf",
+        "size": 569777,
+        "sha256": "d99344f1b55ab24fe14044e1846c6fa624dfdb9587fee319be77a6efc6e91e88",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lsg882pr10-63a053/LSG882PR10.pdf",
+        "asset_id": 927857571
+      }
+    },
     {
       "id": "lsg88bpr20-serenity-hdi-dgff-3b6505",
       "title": "LSG88BPR20-Serenity HDI DGFF",
