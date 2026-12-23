@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:32Z",
+  "updated": "2026-12-23T07:40:40Z",
   "models": [
+    {
+      "id": "asus-p5e-vm-do-rev-1-00g-8f2305",
+      "title": "ASUS P5E-VM DO REV 1.00G",
+      "description": "",
+      "added": "2026-12-23T07:40:37Z",
+      "updated": "2026-12-23T07:40:37Z",
+      "release_id": 494195119,
+      "tag": "m-asus-p5e-vm-do-rev-1-00g-8f2305",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5E-VM_DO_REV_1.00G.pdf",
+        "original_name": "ASUS P5E-VM DO REV 1.00G .pdf",
+        "size": 1784193,
+        "sha256": "d6ee4495535bdbb95004af5884946a9c002c3abb77e082c2561f7f00c4eee238",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5e-vm-do-rev-1-00g-8f2305/ASUS_P5E-VM_DO_REV_1.00G.pdf",
+        "asset_id": 926558492
+      }
+    },
     {
       "id": "asus-p4sd-la-stringray-rev-1-04-5e77cb",
       "title": "ASUS P4SD-LA STRINGRAY REV 1.04",
