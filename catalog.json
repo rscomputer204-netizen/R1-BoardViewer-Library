@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:51:00Z",
+  "updated": "2026-12-23T06:51:10Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-k36-schematic-b3c4b8",
+      "title": "scheme-apple-macbook-k36 schematic",
+      "description": "",
+      "added": "2026-12-23T06:51:06Z",
+      "updated": "2026-12-23T06:51:06Z",
+      "release_id": 494141861,
+      "tag": "m-scheme-apple-macbook-k36-schematic-b3c4b8",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-k36_schematic.pdf",
+        "original_name": "scheme-apple-macbook-k36 schematic.pdf",
+        "size": 1489510,
+        "sha256": "8d0e2aed1db34c32d95b8d421505c51b5fd2d10a9f2b32151d3c0687b7c296e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-k36-schematic-b3c4b8/scheme-apple-macbook-k36_schematic.pdf",
+        "asset_id": 926340241
+      }
+    },
     {
       "id": "scheme-apple-macbook-k19-bak-3518e2",
       "title": "scheme-apple-macbook-k19.bak",
