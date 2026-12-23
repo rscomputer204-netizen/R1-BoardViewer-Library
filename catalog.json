@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:01:27Z",
+  "updated": "2026-12-23T14:01:46Z",
   "models": [
+    {
+      "id": "gigabyte-ga-q77m-d2h-b9dec1",
+      "title": "GIGABYTE GA-Q77M-D2H",
+      "description": "",
+      "added": "2026-12-23T14:01:35Z",
+      "updated": "2026-12-23T14:01:35Z",
+      "release_id": 494676816,
+      "tag": "m-gigabyte-ga-q77m-d2h-b9dec1",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Q77M-D2H.pdf",
+        "original_name": "GIGABYTE GA-Q77M-D2H.pdf",
+        "size": 13869551,
+        "sha256": "bb470de7e716840fcf2afde76f912826ece29d16d9fcf684ba05d6492b11d7ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-q77m-d2h-b9dec1/GIGABYTE_GA-Q77M-D2H.pdf",
+        "asset_id": 928363066
+      }
+    },
     {
       "id": "gigabyte-ga-q77m-d2h-rev-1-01-571e9b",
       "title": "GIGABYTE GA-Q77M-D2H REV 1.01",
