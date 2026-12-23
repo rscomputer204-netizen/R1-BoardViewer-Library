@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:39:44Z",
+  "updated": "2026-12-23T13:39:55Z",
   "models": [
+    {
+      "id": "gigabyte-ga-770t-d3l-rev-1-4-pdf-boardvi-e62f5c",
+      "title": "GIGABYTE GA-770T-D3L REV 1.4 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:39:51Z",
+      "updated": "2026-12-23T13:39:51Z",
+      "release_id": 494646763,
+      "tag": "m-gigabyte-ga-770t-d3l-rev-1-4-pdf-boardvi-e62f5c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-770T-D3L_REV_1.4_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-770T-D3L REV 1.4 (PDF BOARDVIEW).pdf",
+        "size": 121694,
+        "sha256": "e6dd08bc8d9461b1352a6f3d4c15f6ea813ca06cbf4e971ce91413a6c82094ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-770t-d3l-rev-1-4-pdf-boardvi-e62f5c/GIGABYTE_GA-770T-D3L_REV_1.4_PDF_BOARDVIEW.pdf",
+        "asset_id": 928254320
+      }
+    },
     {
       "id": "gigabyte-ga-78lmt-s2p-rev-4-0-266a73",
       "title": "GIGABYTE GA-78LMT-S2P REV. 4.0",
