@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:09:30Z",
+  "updated": "2026-12-23T17:09:42Z",
   "models": [
+    {
+      "id": "all-in-one-lenovo-ideacentre-b520-compal-011b41",
+      "title": "All-in-One Lenovo IdeaCentre B520 compal LA-6951p Rev1.A schematic",
+      "description": "",
+      "added": "2026-12-23T17:09:37Z",
+      "updated": "2026-12-23T17:09:37Z",
+      "release_id": 494940034,
+      "tag": "m-all-in-one-lenovo-ideacentre-b520-compal-011b41",
+      "board": null,
+      "pdf": {
+        "name": "All-in-One_Lenovo_IdeaCentre_B520_compal_LA-6951p_Rev1.A_schematic.pdf",
+        "original_name": "All-in-One Lenovo IdeaCentre B520 compal LA-6951p Rev1.A schematic.pdf",
+        "size": 1645137,
+        "sha256": "e81741b040f971e688ab31297439a3ebf4e2302ff2900c09a65e0c439dc0aef4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-all-in-one-lenovo-ideacentre-b520-compal-011b41/All-in-One_Lenovo_IdeaCentre_B520_compal_LA-6951p_Rev1.A_schematic.pdf",
+        "asset_id": 929325866
+      }
+    },
     {
       "id": "all-in-one-lenovo-ideacentre-b520-compal-96cbbf",
       "title": "All-in-One Lenovo IdeaCentre B520 compal LA-6951p Rev0.3 schematic",
