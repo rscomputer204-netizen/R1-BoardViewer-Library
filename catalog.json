@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:16:29Z",
+  "updated": "2026-12-23T12:16:41Z",
   "models": [
+    {
+      "id": "la-f391p-r10-0920-brd-60a1d0",
+      "title": "LA-F391P R10-0920.brd",
+      "description": "",
+      "added": "2026-12-23T12:16:35Z",
+      "updated": "2026-12-23T12:16:35Z",
+      "release_id": 494533868,
+      "tag": "m-la-f391p-r10-0920-brd-60a1d0",
+      "board": {
+        "name": "LA-F391P_R10-0920.brd.cad",
+        "original_name": "LA-F391P R10-0920.brd.cad",
+        "size": 2466102,
+        "sha256": "4a0a81102076bbdc3097a6bd52be565932004b9ba23cfd547a395189db894b4d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f391p-r10-0920-brd-60a1d0/LA-F391P_R10-0920.brd.cad",
+        "asset_id": 927852906
+      },
+      "pdf": null
+    },
     {
       "id": "la-f391p-brmlk12u-uma-mb-a00-20170925-9d52f3",
       "title": "LA-F391P BRMLK12U_UMA_MB_A00_20170925",
