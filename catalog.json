@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:59:12Z",
+  "updated": "2026-12-23T11:59:24Z",
   "models": [
+    {
+      "id": "la-l382p-boardview-c4670e",
+      "title": "LA-L382P boardview",
+      "description": "",
+      "added": "2026-12-23T11:59:18Z",
+      "updated": "2026-12-23T11:59:18Z",
+      "release_id": 494512574,
+      "tag": "m-la-l382p-boardview-c4670e",
+      "board": {
+        "name": "LA-L382P_boardview.cad",
+        "original_name": "LA-L382P boardview.cad",
+        "size": 3756206,
+        "sha256": "de3f07c320e31cd4bbd4da0d35c94cb2062fa3b5c4eb689f23d901c86c28fd83",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l382p-boardview-c4670e/LA-L382P_boardview.cad",
+        "asset_id": 927771602
+      },
+      "pdf": null
+    },
     {
       "id": "la-l246p-pdf-df0111",
       "title": "LA-L246P.pdf",
