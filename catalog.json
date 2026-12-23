@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:12:32Z",
+  "updated": "2026-12-23T10:12:42Z",
   "models": [
+    {
+      "id": "compal-ls-8864p-r1-0-schematics-829e74",
+      "title": "COMPAL LS-8864P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:12:38Z",
+      "updated": "2026-12-23T10:12:38Z",
+      "release_id": 494377246,
+      "tag": "m-compal-ls-8864p-r1-0-schematics-829e74",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-8864P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-8864P R1.0 SCHEMATICS.pdf",
+        "size": 101293,
+        "sha256": "91383eba45ed4d5150858573e59d2092319c701a3d0b4ac2df6b2a0807391edc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-8864p-r1-0-schematics-829e74/COMPAL_LS-8864P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927254342
+      }
+    },
     {
       "id": "compal-ls-8863p-r1-0-schematics-b91cb5",
       "title": "COMPAL LS-8863P R1.0 SCHEMATICS",
