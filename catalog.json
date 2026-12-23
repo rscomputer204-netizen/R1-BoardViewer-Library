@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:09:09Z",
+  "updated": "2026-12-23T11:09:19Z",
   "models": [
+    {
+      "id": "dell-latitude-15-e5550-zam80-zam81-compa-2438fc",
+      "title": "Dell Latitude 15 E5550 ZAM80 ZAM81 Compal LA-A913P Rev0.1",
+      "description": "",
+      "added": "2026-12-23T11:09:14Z",
+      "updated": "2026-12-23T11:09:14Z",
+      "release_id": 494451014,
+      "tag": "m-dell-latitude-15-e5550-zam80-zam81-compa-2438fc",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_15_E5550_ZAM80_ZAM81_Compal_LA-A913P_Rev0.1.pdf",
+        "original_name": "Dell Latitude 15 E5550 ZAM80 ZAM81 Compal LA-A913P Rev0.1.pdf",
+        "size": 1175704,
+        "sha256": "b8ef228ea58f509bfd90823f2d465d312a153af70c26aef7e4f156a4b57fa8d0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-15-e5550-zam80-zam81-compa-2438fc/Dell_Latitude_15_E5550_ZAM80_ZAM81_Compal_LA-A913P_Rev0.1.pdf",
+        "asset_id": 927534607
+      }
+    },
     {
       "id": "dell-la-l242p-rev-1-0-a00-386487",
       "title": "DELL LA-L242P REV 1.0(A00)",
