@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:49:33Z",
+  "updated": "2026-12-23T11:49:43Z",
   "models": [
+    {
+      "id": "dell-xps-l501-l502-l502x-gm6c-discrete-u-7b4777",
+      "title": "Dell XPS L501 L502 L502X GM6C Discrete & UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:49:40Z",
+      "updated": "2026-12-23T11:49:40Z",
+      "release_id": 494500515,
+      "tag": "m-dell-xps-l501-l502-l502x-gm6c-discrete-u-7b4777",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_L501_L502_L502X_GM6C_Discrete_UMA_Schematics.pdf",
+        "original_name": "Dell XPS L501 L502 L502X GM6C Discrete & UMA Schematics.pdf",
+        "size": 1111498,
+        "sha256": "3eae342cf73516f1c43388f8b6c26dea854800b784e04ba98084afefdd0cf73c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-l501-l502-l502x-gm6c-discrete-u-7b4777/Dell_XPS_L501_L502_L502X_GM6C_Discrete_UMA_Schematics.pdf",
+        "asset_id": 927725384
+      }
+    },
     {
       "id": "dell-xps-17-quanta-gm7c-rev-c-schematics-5a83a4",
       "title": "Dell XPS 17 Quanta GM7C Rev C Schematics",
