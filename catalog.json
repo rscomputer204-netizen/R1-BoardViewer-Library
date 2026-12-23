@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:39Z",
+  "updated": "2026-12-23T07:37:47Z",
   "models": [
+    {
+      "id": "asus-maximus-vi-formula-rev-1-01a-repair-f86b38",
+      "title": "Asus Maximus VI Formula Rev 1.01A Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:37:43Z",
+      "updated": "2026-12-23T07:37:43Z",
+      "release_id": 494192068,
+      "tag": "m-asus-maximus-vi-formula-rev-1-01a-repair-f86b38",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Maximus_VI_Formula_Rev_1.01A_Repair_Guide.pdf",
+        "original_name": "Asus Maximus VI Formula Rev 1.01A Repair Guide.pdf",
+        "size": 1139316,
+        "sha256": "42f8b9a2ebce3babefe45893940ad394de581760a5fb2e498e46a3c8e57e9dd2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-maximus-vi-formula-rev-1-01a-repair-f86b38/Asus_Maximus_VI_Formula_Rev_1.01A_Repair_Guide.pdf",
+        "asset_id": 926546284
+      }
+    },
     {
       "id": "asus-maximus-iv-extreme-repair-guide-d9c639",
       "title": "Asus Maximus IV Extreme Repair Guide",
