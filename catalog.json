@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:04Z",
+  "updated": "2026-12-23T07:36:12Z",
   "models": [
+    {
+      "id": "asus-m10-user-manual-bdb606",
+      "title": "Asus M10 User Manual",
+      "description": "",
+      "added": "2026-12-23T07:36:08Z",
+      "updated": "2026-12-23T07:36:08Z",
+      "release_id": 494190609,
+      "tag": "m-asus-m10-user-manual-bdb606",
+      "board": null,
+      "pdf": {
+        "name": "Asus_M10_User_Manual.pdf",
+        "original_name": "Asus M10 User Manual.pdf",
+        "size": 3839336,
+        "sha256": "4c0825a98143b233e2899032fb9962aac2314bf0d508c67a0b4a5d9c7bf0376a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m10-user-manual-bdb606/Asus_M10_User_Manual.pdf",
+        "asset_id": 926539513
+      }
+    },
     {
       "id": "asus-m9f-m9j-rev2-0-schematic-diagram-46b70a",
       "title": "ASUS M9F M9J Rev2.0 schematic diagram",
