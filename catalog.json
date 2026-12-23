@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:18:52Z",
+  "updated": "2026-12-23T17:19:09Z",
   "models": [
+    {
+      "id": "axon-10-pro-english-6c72a3",
+      "title": "Axon_10_Pro_English",
+      "description": "",
+      "added": "2026-12-23T17:19:01Z",
+      "updated": "2026-12-23T17:19:01Z",
+      "release_id": 494952453,
+      "tag": "m-axon-10-pro-english-6c72a3",
+      "board": null,
+      "pdf": {
+        "name": "Axon_10_Pro_English.pdf",
+        "original_name": "Axon_10_Pro_English.pdf",
+        "size": 7409003,
+        "sha256": "14e1b0f74cb397dc745662dcbb7b738514e6095ed491c4b0b73e1cc660a04671",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-axon-10-pro-english-6c72a3/Axon_10_Pro_English.pdf",
+        "asset_id": 929372707
+      }
+    },
     {
       "id": "axon-7-mini-manual-en-5b1da8",
       "title": "AXON_7_mini_manual_EN",
