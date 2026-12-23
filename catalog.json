@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:31:29Z",
+  "updated": "2026-12-23T10:31:38Z",
   "models": [
+    {
+      "id": "compal-a5wah-mb-la-b991p-1-0-ff7a62",
+      "title": "COMPAL A5WAH MB LA-B991P 1.0",
+      "description": "",
+      "added": "2026-12-23T10:31:34Z",
+      "updated": "2026-12-23T10:31:34Z",
+      "release_id": 494402384,
+      "tag": "m-compal-a5wah-mb-la-b991p-1-0-ff7a62",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_A5WAH_MB_LA-B991P_1.0.pdf",
+        "original_name": "COMPAL A5WAH MB LA-B991P 1.0.pdf",
+        "size": 1599830,
+        "sha256": "6a3d362978818aacaee6e23021537899ffd040228c2cdd7d70918cbc1a7b5340",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-a5wah-mb-la-b991p-1-0-ff7a62/COMPAL_A5WAH_MB_LA-B991P_1.0.pdf",
+        "asset_id": 927345677
+      }
+    },
     {
       "id": "cedar-amd-13283-1-beema-a001-b6f6e6",
       "title": "CEDAR AMD 13283-1 Beema_A001",
