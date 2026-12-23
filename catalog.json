@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:42:21Z",
+  "updated": "2026-12-23T18:42:33Z",
   "models": [
+    {
+      "id": "zh6-4in1cr-audio-lan-1a-final-f594a8",
+      "title": "zh6_ 4in1cr_audio_lan_1a_final",
+      "description": "",
+      "added": "2026-12-23T18:42:28Z",
+      "updated": "2026-12-23T18:42:28Z",
+      "release_id": 495059145,
+      "tag": "m-zh6-4in1cr-audio-lan-1a-final-f594a8",
+      "board": null,
+      "pdf": {
+        "name": "zh6_4in1cr_audio_lan_1a_final.pdf",
+        "original_name": "zh6_ 4in1cr_audio_lan_1a_final.pdf",
+        "size": 126142,
+        "sha256": "a89e5f89447678d4d4a039cd982416dd7cbdbf93c1136e8825744337e92f3d06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zh6-4in1cr-audio-lan-1a-final-f594a8/zh6_4in1cr_audio_lan_1a_final.pdf",
+        "asset_id": 929777888
+      }
+    },
     {
       "id": "wistron-woody-kbl-16924-2-e191f7",
       "title": "WISTRON WOODY_KBL 16924-2",
