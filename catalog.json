@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:09:22Z",
+  "updated": "2026-12-23T08:09:31Z",
   "models": [
+    {
+      "id": "asus-s96f-unlocked-467f0b",
+      "title": "asus-s96f-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:09:27Z",
+      "updated": "2026-12-23T08:09:27Z",
+      "release_id": 494224823,
+      "tag": "m-asus-s96f-unlocked-467f0b",
+      "board": null,
+      "pdf": {
+        "name": "asus-s96f-unlocked.pdf",
+        "original_name": "asus-s96f-unlocked.pdf",
+        "size": 724062,
+        "sha256": "1b20ea7d1c40455d221349490e2984194ecb68942797ee7f5b8a7234c683b32e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s96f-unlocked-467f0b/asus-s96f-unlocked.pdf",
+        "asset_id": 926679861
+      }
+    },
     {
       "id": "asuspro-p452sj-sa-repair-guide-1045ba",
       "title": "ASUSPRO P452SJ SA Repair Guide",
