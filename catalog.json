@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:51:18Z",
+  "updated": "2026-12-23T17:51:32Z",
   "models": [
+    {
+      "id": "en-an430-svc-100617-up-by-nasirahmed-da932b",
+      "title": "EN_AN430_SVC_100617[up.by.nasirahmed]",
+      "description": "",
+      "added": "2026-12-23T17:51:27Z",
+      "updated": "2026-12-23T17:51:27Z",
+      "release_id": 494994130,
+      "tag": "m-en-an430-svc-100617-up-by-nasirahmed-da932b",
+      "board": null,
+      "pdf": {
+        "name": "EN_AN430_SVC_100617_up.by.nasirahmed.pdf",
+        "original_name": "EN_AN430_SVC_100617[up.by.nasirahmed].pdf",
+        "size": 11271769,
+        "sha256": "2e7d56edb36f0dc5c8055e7158926b7367c9544f722f2ca3ce7506041fa76eff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-an430-svc-100617-up-by-nasirahmed-da932b/EN_AN430_SVC_100617_up.by.nasirahmed.pdf",
+        "asset_id": 929533258
+      }
+    },
     {
       "id": "electrical-part-list-92dc0c",
       "title": "Electrical Part List",
