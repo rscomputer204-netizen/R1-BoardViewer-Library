@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:36:44Z",
+  "updated": "2026-12-23T13:36:54Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8pe667-rev-1-0-417cc9",
+      "title": "GIGABYTE GA-8PE667 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:36:50Z",
+      "updated": "2026-12-23T13:36:50Z",
+      "release_id": 494642663,
+      "tag": "m-gigabyte-ga-8pe667-rev-1-0-417cc9",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8PE667_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8PE667 - REV 1.0.pdf",
+        "size": 686892,
+        "sha256": "e10f028dadc814cc91e065dedc384f3a18bdd42e47f612553a0c669dff32efa2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8pe667-rev-1-0-417cc9/GIGABYTE_GA-8PE667_-_REV_1.0.pdf",
+        "asset_id": 928238246
+      }
+    },
     {
       "id": "gigabyte-ga-8ls533-rev-1-0-18e409",
       "title": "GIGABYTE GA-8LS533 - REV 1.0",
