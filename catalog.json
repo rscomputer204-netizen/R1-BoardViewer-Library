@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:01:57Z",
+  "updated": "2026-12-23T16:02:12Z",
   "models": [
+    {
+      "id": "quanta-fp6-dafp6gmb8b0-rev-1b-hp-mini-31-9f412c",
+      "title": "QUANTA FP6 DAFP6GMB8B0 REV 1B (HP MINI 311C-1110ER)",
+      "description": "",
+      "added": "2026-12-23T16:02:06Z",
+      "updated": "2026-12-23T16:02:06Z",
+      "release_id": 494849523,
+      "tag": "m-quanta-fp6-dafp6gmb8b0-rev-1b-hp-mini-31-9f412c",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FP6_DAFP6GMB8B0_REV_1B_HP_MINI_311C-1110ER.pdf",
+        "original_name": "QUANTA FP6 DAFP6GMB8B0 REV 1B (HP MINI 311C-1110ER).pdf",
+        "size": 693549,
+        "sha256": "9c5bb1723dee0939b066869cbcd518d68f6558f1c3a424ca87b7b252392513a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fp6-dafp6gmb8b0-rev-1b-hp-mini-31-9f412c/QUANTA_FP6_DAFP6GMB8B0_REV_1B_HP_MINI_311C-1110ER.pdf",
+        "asset_id": 928978376
+      }
+    },
     {
       "id": "quanta-fm7-ver-d3b-7d8a42",
       "title": "QUANTA FM7 VER D3B",
