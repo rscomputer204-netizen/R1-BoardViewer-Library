@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:22:54Z",
+  "updated": "2026-12-23T07:23:02Z",
   "models": [
+    {
+      "id": "asus-f5z-rev2-0-schematic-diagram-1d37d1",
+      "title": "ASUS F5Z Rev2.0 schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:22:59Z",
+      "updated": "2026-12-23T07:22:59Z",
+      "release_id": 494176980,
+      "tag": "m-asus-f5z-rev2-0-schematic-diagram-1d37d1",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F5Z_Rev2.0_schematic_Diagram.pdf",
+        "original_name": "ASUS F5Z Rev2.0 schematic Diagram.pdf",
+        "size": 1019242,
+        "sha256": "0925b823a0f9ce294006efc7306784facf0a830ca340332c48d7d2582dfc06cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f5z-rev2-0-schematic-diagram-1d37d1/ASUS_F5Z_Rev2.0_schematic_Diagram.pdf",
+        "asset_id": 926478389
+      }
+    },
     {
       "id": "asus-f5z-rev-2-0-d2a09f",
       "title": "Asus F5Z - REV 2.0",
