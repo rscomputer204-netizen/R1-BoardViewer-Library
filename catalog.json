@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:16:52Z",
+  "updated": "2026-12-23T12:17:03Z",
   "models": [
+    {
+      "id": "la-f391p-top-343b40",
+      "title": "LA-F391P TOP",
+      "description": "",
+      "added": "2026-12-23T12:16:59Z",
+      "updated": "2026-12-23T12:16:59Z",
+      "release_id": 494534355,
+      "tag": "m-la-f391p-top-343b40",
+      "board": null,
+      "pdf": {
+        "name": "LA-F391P_TOP.pdf",
+        "original_name": "LA-F391P TOP.pdf",
+        "size": 151221,
+        "sha256": "aaa4d9a81a7c0c2a27f9ec4ff78244af20c42a5ea3d2bd78a10b330d655e69ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f391p-top-343b40/LA-F391P_TOP.pdf",
+        "asset_id": 927854837
+      }
+    },
     {
       "id": "la-f391p-r10-0920-ddb0f9",
       "title": "LA-F391P R10-0920",
