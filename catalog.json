@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:12:44Z",
+  "updated": "2026-12-23T08:12:53Z",
   "models": [
+    {
+      "id": "f7k-44796b",
+      "title": "F7K",
+      "description": "",
+      "added": "2026-12-23T08:12:49Z",
+      "updated": "2026-12-23T08:12:49Z",
+      "release_id": 494228528,
+      "tag": "m-f7k-44796b",
+      "board": null,
+      "pdf": {
+        "name": "F7K.pdf",
+        "original_name": "F7K.pdf",
+        "size": 3021593,
+        "sha256": "73ff017c8f05064f452f6c31b211656fc7cd07cd39f63bb10deafe1f82746d5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f7k-44796b/F7K.pdf",
+        "asset_id": 926694847
+      }
+    },
     {
       "id": "f7f-1b5252",
       "title": "F7F",
