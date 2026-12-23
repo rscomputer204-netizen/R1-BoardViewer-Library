@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:12:41Z",
+  "updated": "2026-12-23T17:12:52Z",
   "models": [
+    {
+      "id": "apc-ap2200-ap2200xl-ap2300-44552f",
+      "title": "APC AP2200 AP2200XL AP2300",
+      "description": "",
+      "added": "2026-12-23T17:12:47Z",
+      "updated": "2026-12-23T17:12:47Z",
+      "release_id": 494944084,
+      "tag": "m-apc-ap2200-ap2200xl-ap2300-44552f",
+      "board": null,
+      "pdf": {
+        "name": "APC_AP2200_AP2200XL_AP2300.pdf",
+        "original_name": "APC AP2200 AP2200XL AP2300.pdf",
+        "size": 150241,
+        "sha256": "e20c98e4172a17fd01649f568430757231affcb37dc0a29b3cf60f8a7137b90f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-ap2200-ap2200xl-ap2300-44552f/APC_AP2200_AP2200XL_AP2300.pdf",
+        "asset_id": 929342115
+      }
+    },
     {
       "id": "apc-640-7732h-smart-ups-1500-632560",
       "title": "APC 640-7732H SMART-UPS 1500",
