@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:19:23Z",
+  "updated": "2026-12-23T13:19:34Z",
   "models": [
+    {
+      "id": "gigabyte-8sq800-rev-1-0-cd9de2",
+      "title": "GIGABYTE 8SQ800 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:19:29Z",
+      "updated": "2026-12-23T13:19:29Z",
+      "release_id": 494618395,
+      "tag": "m-gigabyte-8sq800-rev-1-0-cd9de2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SQ800_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8SQ800 - REV 1.0.pdf",
+        "size": 994214,
+        "sha256": "ce66ab73996ba656f4cceb7534e01657663ef5639e753fc405d46a65fdeaec1e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8sq800-rev-1-0-cd9de2/GIGABYTE_8SQ800_-_REV_1.0.pdf",
+        "asset_id": 928151545
+      }
+    },
     {
       "id": "gigabyte-8skml-rev-1-0-ae3c9b",
       "title": "GIGABYTE 8SKML - REV 1.0",
