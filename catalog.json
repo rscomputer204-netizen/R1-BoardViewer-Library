@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:18:51Z",
+  "updated": "2026-12-23T19:20:32Z",
   "models": [
+    {
+      "id": "asrock-h310cm-hdv-m-2-1-01-70-mxb8m0-a01-32b5af",
+      "title": "Asrock H310CM-HDV M.2_1.01(70-MXB8M0-A01)",
+      "description": "",
+      "added": "2026-12-23T19:20:27Z",
+      "updated": "2026-12-23T19:20:27Z",
+      "release_id": 495108678,
+      "tag": "m-asrock-h310cm-hdv-m-2-1-01-70-mxb8m0-a01-32b5af",
+      "board": {
+        "name": "Asrock_H310CM-HDV_M.2_1.01_70-MXB8M0-A01.fz",
+        "original_name": "Asrock H310CM-HDV M.2_1.01(70-MXB8M0-A01).fz",
+        "size": 313915,
+        "sha256": "698af13897f4e4eb81a824a94cf17a7923c721743c52d726b0aa313bcf7fbad1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h310cm-hdv-m-2-1-01-70-mxb8m0-a01-32b5af/Asrock_H310CM-HDV_M.2_1.01_70-MXB8M0-A01.fz",
+        "asset_id": 929958892
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-b450m-steel-legend-70-mxb9y0-a01-688836",
       "title": "ASRock B450M STEEL LEGEND 70-MXB9Y0-A01 Rev 1.01 BOARDVIEW(BDV)(.FZ)",
