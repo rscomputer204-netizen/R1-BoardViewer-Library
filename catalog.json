@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:44:09Z",
+  "updated": "2026-12-23T17:44:22Z",
   "models": [
+    {
+      "id": "e1100t-service-manual-eb1be9",
+      "title": "E1100T Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:44:17Z",
+      "updated": "2026-12-23T17:44:17Z",
+      "release_id": 494984955,
+      "tag": "m-e1100t-service-manual-eb1be9",
+      "board": null,
+      "pdf": {
+        "name": "E1100T_Service_Manual.pdf",
+        "original_name": "E1100T Service Manual.pdf",
+        "size": 4031833,
+        "sha256": "c2a90c8d6984f59a939bc5ec7e8c79c6ffabdc940eb06414cfc625c8a7efaee4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1100t-service-manual-eb1be9/E1100T_Service_Manual.pdf",
+        "asset_id": 929497435
+      }
+    },
     {
       "id": "e1100c-service-manual-d10f7b",
       "title": "E1100C Service Manual",
