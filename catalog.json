@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:24:07Z",
+  "updated": "2026-12-23T17:24:20Z",
   "models": [
+    {
+      "id": "bm5104-ver1-5-d08cfb",
+      "title": "bm5104 ver1.5位置图",
+      "description": "",
+      "added": "2026-12-23T17:24:16Z",
+      "updated": "2026-12-23T17:24:16Z",
+      "release_id": 494959301,
+      "tag": "m-bm5104-ver1-5-d08cfb",
+      "board": null,
+      "pdf": {
+        "name": "bm5104_ver1.5.pdf",
+        "original_name": "bm5104 ver1.5位置图.pdf",
+        "size": 426417,
+        "sha256": "f24d0afdac389cfa245a98d640c4352634fe18fe9bb38d29b2b947b015810ce3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bm5104-ver1-5-d08cfb/bm5104_ver1.5.pdf",
+        "asset_id": 929400821
+      }
+    },
     {
       "id": "block-diagram-28bcf1",
       "title": "Block Diagram",
