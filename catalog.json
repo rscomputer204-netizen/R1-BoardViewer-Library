@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:39Z",
+  "updated": "2026-12-23T07:34:48Z",
   "models": [
+    {
+      "id": "asus-k75d-k75de-qml70-la-8371p-rev0-2-sc-2a1507",
+      "title": "Asus K75D K75DE QML70 LA-8371P Rev0.2 schematic",
+      "description": "",
+      "added": "2026-12-23T07:34:44Z",
+      "updated": "2026-12-23T07:34:44Z",
+      "release_id": 494189219,
+      "tag": "m-asus-k75d-k75de-qml70-la-8371p-rev0-2-sc-2a1507",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K75D_K75DE_QML70_LA-8371P_Rev0.2_schematic.pdf",
+        "original_name": "Asus K75D K75DE QML70 LA-8371P Rev0.2 schematic.pdf",
+        "size": 1272708,
+        "sha256": "9fe92bb2d8670a1e7b74c6757d3d23e8a80eed01e04d64f42f5d2ca819bf3218",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k75d-k75de-qml70-la-8371p-rev0-2-sc-2a1507/Asus_K75D_K75DE_QML70_LA-8371P_Rev0.2_schematic.pdf",
+        "asset_id": 926532097
+      }
+    },
     {
       "id": "asus-k73t-k73ta-k73tk-qbl70-compal-la-75-b63ac4",
       "title": "Asus K73T K73TA K73TK QBL70 Compal LA-7553P AMD Sabine Rev0.2 schematic",
