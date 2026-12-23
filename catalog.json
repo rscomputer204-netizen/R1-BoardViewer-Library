@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:29:21Z",
+  "updated": "2026-12-23T17:29:32Z",
   "models": [
+    {
+      "id": "c5212-service-schematics-rev0-6-efrcom-c3b37a",
+      "title": "C5212 Service Schematics rev0.6_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:29:29Z",
+      "updated": "2026-12-23T17:29:29Z",
+      "release_id": 494965922,
+      "tag": "m-c5212-service-schematics-rev0-6-efrcom-c3b37a",
+      "board": null,
+      "pdf": {
+        "name": "C5212_Service_Schematics_rev0.6_efrcom.pdf",
+        "original_name": "C5212 Service Schematics rev0.6_efrcom.pdf",
+        "size": 314465,
+        "sha256": "06ee99d939f80579702b2d8cf6b96f88c61c7ad13addc29b79caffc83d3546f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5212-service-schematics-rev0-6-efrcom-c3b37a/C5212_Service_Schematics_rev0.6_efrcom.pdf",
+        "asset_id": 929426444
+      }
+    },
     {
       "id": "c5130-service-schematics-rev0-7u-efrcom-fb1290",
       "title": "C5130 Service Schematics rev0.7u_efrcom",
