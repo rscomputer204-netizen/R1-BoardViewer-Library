@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:12:12Z",
+  "updated": "2026-12-23T10:12:22Z",
   "models": [
+    {
+      "id": "compal-ls-8714p-r0-2-schematics-aabefa",
+      "title": "COMPAL LS-8714P R0.2 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:12:18Z",
+      "updated": "2026-12-23T10:12:18Z",
+      "release_id": 494376814,
+      "tag": "m-compal-ls-8714p-r0-2-schematics-aabefa",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-8714P_R0.2_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-8714P R0.2 SCHEMATICS.pdf",
+        "size": 135362,
+        "sha256": "aa576c323d26a538c1eccc9eb9c6025f6957e5afde5218e8322883614fbe3f35",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-8714p-r0-2-schematics-aabefa/COMPAL_LS-8714P_R0.2_SCHEMATICS.pdf",
+        "asset_id": 927252715
+      }
+    },
     {
       "id": "compal-ls-8713p-r0-2-schematics-f3c531",
       "title": "COMPAL LS-8713P R0.2 SCHEMATICS",
