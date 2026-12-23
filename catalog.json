@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:35Z",
+  "updated": "2026-12-23T12:29:47Z",
   "models": [
+    {
+      "id": "foxconn-tpn-f101-tpn-f102-r0-1-schematic-a53553",
+      "title": "FOXCONN TPN-F101, TPN-F102 R0.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:29:41Z",
+      "updated": "2026-12-23T12:29:41Z",
+      "release_id": 494551061,
+      "tag": "m-foxconn-tpn-f101-tpn-f102-r0-1-schematic-a53553",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_TPN-F101_TPN-F102_R0.1_SCHEMATICS.pdf",
+        "original_name": "FOXCONN TPN-F101, TPN-F102 R0.1 SCHEMATICS.pdf",
+        "size": 2393988,
+        "sha256": "569fa9fb3dd8652e5d81dd95083a01c8721b7e82d6dff6caa2db3d3cd92f0689",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-tpn-f101-tpn-f102-r0-1-schematic-a53553/FOXCONN_TPN-F101_TPN-F102_R0.1_SCHEMATICS.pdf",
+        "asset_id": 927913048
+      }
+    },
     {
       "id": "foxconn-star-r1-1-schematics-b0f31b",
       "title": "FOXCONN STAR R1.1 SCHEMATICS",
