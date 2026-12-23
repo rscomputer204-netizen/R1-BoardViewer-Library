@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:55:28Z",
+  "updated": "2026-12-23T13:55:39Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-ds2v-r10-pdf-12038d",
+      "title": "GIGABYTE GA-H81M-DS2V_R10 PDF",
+      "description": "",
+      "added": "2026-12-23T13:55:34Z",
+      "updated": "2026-12-23T13:55:34Z",
+      "release_id": 494668520,
+      "tag": "m-gigabyte-ga-h81m-ds2v-r10-pdf-12038d",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H81M-DS2V_R10_PDF.pdf",
+        "original_name": "GIGABYTE GA-H81M-DS2V_R10 PDF .pdf",
+        "size": 621218,
+        "sha256": "503d94db1bbb30b0c52625182a99419ca09f78f53fb69bf7ac25e7fc0fb79952",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-ds2v-r10-pdf-12038d/GIGABYTE_GA-H81M-DS2V_R10_PDF.pdf",
+        "asset_id": 928334338
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-ds2v-wp-r20-pdf-819936",
       "title": "GIGABYTE GA-H81M-DS2V WP_R20 PDF",
