@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:24:26Z",
+  "updated": "2026-12-23T14:24:37Z",
   "models": [
+    {
+      "id": "compaq-evo-n600c-compal-la-1691-schemati-b60c98",
+      "title": "Compaq Evo N600c COMPAL LA-1691 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:24:32Z",
+      "updated": "2026-12-23T14:24:32Z",
+      "release_id": 494709491,
+      "tag": "m-compaq-evo-n600c-compal-la-1691-schemati-b60c98",
+      "board": null,
+      "pdf": {
+        "name": "Compaq_Evo_N600c_COMPAL_LA-1691_Schematics.pdf",
+        "original_name": "Compaq Evo N600c COMPAL LA-1691 Schematics.pdf",
+        "size": 794786,
+        "sha256": "d12d36f80ccced246fb6eebcbd0f3f425d05537b945a40174f7cc578d4cfa486",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compaq-evo-n600c-compal-la-1691-schemati-b60c98/Compaq_Evo_N600c_COMPAL_LA-1691_Schematics.pdf",
+        "asset_id": 928480446
+      }
+    },
     {
       "id": "compaq-evo-620-schematics-b86ef7",
       "title": "Compaq Evo 620 Schematics",
