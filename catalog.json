@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:11:58Z",
+  "updated": "2026-12-23T16:12:09Z",
   "models": [
+    {
+      "id": "quanta-r08-v08-rev-1a-dell-vostro-v3460-69d719",
+      "title": "QUANTA R08 V08 REV 1A (DELL VOSTRO V3460 INSPIRON N5420)",
+      "description": "",
+      "added": "2026-12-23T16:12:05Z",
+      "updated": "2026-12-23T16:12:05Z",
+      "release_id": 494863114,
+      "tag": "m-quanta-r08-v08-rev-1a-dell-vostro-v3460-69d719",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R08_V08_REV_1A_DELL_VOSTRO_V3460_INSPIRON_N5420.pdf",
+        "original_name": "QUANTA R08 V08 REV 1A (DELL VOSTRO V3460 INSPIRON N5420).pdf",
+        "size": 1482730,
+        "sha256": "a2109c89723f5a4e29f6c18e050ed3893c705585ca015ff95fbba228674cf581",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r08-v08-rev-1a-dell-vostro-v3460-69d719/QUANTA_R08_V08_REV_1A_DELL_VOSTRO_V3460_INSPIRON_N5420.pdf",
+        "asset_id": 929028200
+      }
+    },
     {
       "id": "quanta-r7x-rev-1a-hp-pavilion-17-f56574",
       "title": "QUANTA R7X REV 1A (HP PAVILION 17)",
