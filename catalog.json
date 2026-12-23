@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:18:48Z",
+  "updated": "2026-12-23T11:18:59Z",
   "models": [
+    {
+      "id": "dell-latitude-e4310-compal-la-5691p-sche-252d45",
+      "title": "Dell Latitude E4310 Compal LA-5691P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:18:55Z",
+      "updated": "2026-12-23T11:18:55Z",
+      "release_id": 494462962,
+      "tag": "m-dell-latitude-e4310-compal-la-5691p-sche-252d45",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E4310_Compal_LA-5691P_Schematics.pdf",
+        "original_name": "Dell Latitude E4310 Compal LA-5691P Schematics.pdf",
+        "size": 1172354,
+        "sha256": "61690133d86c588c2c59aa1eed1f6af69de76e16abed04451f1bcdedcc08c231",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e4310-compal-la-5691p-sche-252d45/Dell_Latitude_E4310_Compal_LA-5691P_Schematics.pdf",
+        "asset_id": 927580262
+      }
+    },
     {
       "id": "dell-latitude-e4300-jal10-compal-la-4151-5d63fa",
       "title": "Dell Latitude E4300 JAL10 Compal LA-4151P Schematics",
