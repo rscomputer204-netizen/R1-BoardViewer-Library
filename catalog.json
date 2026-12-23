@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:06:14Z",
+  "updated": "2026-12-23T08:06:24Z",
   "models": [
+    {
+      "id": "asus-p5kpl-vm-7553d6",
+      "title": "ASUS_P5KPL-VM",
+      "description": "",
+      "added": "2026-12-23T08:06:19Z",
+      "updated": "2026-12-23T08:06:19Z",
+      "release_id": 494221591,
+      "tag": "m-asus-p5kpl-vm-7553d6",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P5KPL-VM.pdf",
+        "original_name": "ASUS_P5KPL-VM.pdf",
+        "size": 2165164,
+        "sha256": "ba03a59488134e071f1d4c219cefbc15eef86bffa03e7b4587e1d0a0ee15255d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p5kpl-vm-7553d6/ASUS_P5KPL-VM.pdf",
+        "asset_id": 926666093
+      }
+    },
     {
       "id": "asus-n55sl-20111208-repair-guide-5745e7",
       "title": "asus_n55sl_20111208_repair_guide",
