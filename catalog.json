@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:32:31Z",
+  "updated": "2026-12-23T18:32:44Z",
   "models": [
+    {
+      "id": "acer-nitro-an515-52-m-b-compal-la-f951p-98c918",
+      "title": "Acer Nitro AN515-52 M_B Compal LA-F951P Rev 1A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:32:40Z",
+      "updated": "2026-12-23T18:32:40Z",
+      "release_id": 495047469,
+      "tag": "m-acer-nitro-an515-52-m-b-compal-la-f951p-98c918",
+      "board": {
+        "name": "Acer_Nitro_AN515-52_M_B_Compal_LA-F951P_Rev_1A_BoardView.brd",
+        "original_name": "Acer Nitro AN515-52 M_B Compal LA-F951P Rev 1A BoardView.BRD",
+        "size": 343169,
+        "sha256": "46a9ed253cab5a9a8858872f3619f4bd554244ac7f14bd3dbe925b2ceda53875",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-nitro-an515-52-m-b-compal-la-f951p-98c918/Acer_Nitro_AN515-52_M_B_Compal_LA-F951P_Rev_1A_BoardView.brd",
+        "asset_id": 929732224
+      },
+      "pdf": null
+    },
     {
       "id": "acer-extensa-5235-5635-5635z-quanta-zr6-b04d2d",
       "title": "ACER EXTENSA 5235 5635 5635Z QUANTA ZR6 ZR6E MB-B",
