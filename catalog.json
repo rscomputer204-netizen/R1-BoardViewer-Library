@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:09:47Z",
+  "updated": "2026-12-23T08:09:55Z",
   "models": [
+    {
+      "id": "asus-t91-r12g-unlocked-efa026",
+      "title": "asus-t91_r12g-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:09:52Z",
+      "updated": "2026-12-23T08:09:52Z",
+      "release_id": 494225232,
+      "tag": "m-asus-t91-r12g-unlocked-efa026",
+      "board": null,
+      "pdf": {
+        "name": "asus-t91_r12g-unlocked.pdf",
+        "original_name": "asus-t91_r12g-unlocked.pdf",
+        "size": 603080,
+        "sha256": "909eae390986932971fb5b335f2b0090fb6018e6b6a05f3cf22e0d74fc958323",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t91-r12g-unlocked-efa026/asus-t91_r12g-unlocked.pdf",
+        "asset_id": 926681704
+      }
+    },
     {
       "id": "asus-t11s-unlocked-40cf91",
       "title": "asus-t11s-unlocked",
