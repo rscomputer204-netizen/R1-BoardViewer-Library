@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:58:03Z",
+  "updated": "2026-12-23T15:58:15Z",
   "models": [
+    {
+      "id": "quanta-bu5-rev-3a-eda4e3",
+      "title": "QUANTA BU5 REV 3A",
+      "description": "",
+      "added": "2026-12-23T15:58:10Z",
+      "updated": "2026-12-23T15:58:10Z",
+      "release_id": 494844046,
+      "tag": "m-quanta-bu5-rev-3a-eda4e3",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_BU5_REV_3A.pdf",
+        "original_name": "QUANTA BU5 REV 3A.pdf",
+        "size": 1142683,
+        "sha256": "3cfbcd2be308a0b450aa8dcc78bf41e3f5cf52ce17ec318ba442714be0d41761",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-bu5-rev-3a-eda4e3/QUANTA_BU5_REV_3A.pdf",
+        "asset_id": 928957492
+      }
+    },
     {
       "id": "quanta-bh2-rev-1a-touchpad-board-691562",
       "title": "Quanta BH2 REV 1A - TOUCHPAD BOARD",
