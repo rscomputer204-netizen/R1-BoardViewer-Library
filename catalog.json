@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:26:02Z",
+  "updated": "2026-12-23T15:26:13Z",
   "models": [
+    {
+      "id": "hp-pavilion-tx1000-tx1320-tablet-pc-quan-a089f0",
+      "title": "HP Pavilion tx1000-tx1320 Tablet PC Quanta TT8 Sputnic Schematics",
+      "description": "",
+      "added": "2026-12-23T15:26:09Z",
+      "updated": "2026-12-23T15:26:09Z",
+      "release_id": 494799106,
+      "tag": "m-hp-pavilion-tx1000-tx1320-tablet-pc-quan-a089f0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_tx1000-tx1320_Tablet_PC_Quanta_TT8_Sputnic_Schematics.pdf",
+        "original_name": "HP Pavilion tx1000-tx1320 Tablet PC Quanta TT8 Sputnic Schematics.pdf",
+        "size": 707401,
+        "sha256": "12c57ab6fea442034a4153209f4b6e82df114004268fb960f4001011db332fc1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-tx1000-tx1320-tablet-pc-quan-a089f0/HP_Pavilion_tx1000-tx1320_Tablet_PC_Quanta_TT8_Sputnic_Schematics.pdf",
+        "asset_id": 928793058
+      }
+    },
     {
       "id": "hp-pavilion-m6-qcl51-la-8712p-rev-0-1-sc-10bc57",
       "title": "HP Pavilion M6 QCL51 LA-8712P Rev 0.1 Schematics",
