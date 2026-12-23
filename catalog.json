@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:11:27Z",
+  "updated": "2026-12-23T16:11:39Z",
   "models": [
+    {
+      "id": "quanta-qlc-daoqlcmb8do-rev-d-lg-p420-49f8ca",
+      "title": "QUANTA QLC DAOQLCMB8DO REV.D (LG P420)",
+      "description": "",
+      "added": "2026-12-23T16:11:34Z",
+      "updated": "2026-12-23T16:11:34Z",
+      "release_id": 494862376,
+      "tag": "m-quanta-qlc-daoqlcmb8do-rev-d-lg-p420-49f8ca",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_QLC_DAOQLCMB8DO_REV.D_LG_P420.pdf",
+        "original_name": "QUANTA QLC DAOQLCMB8DO REV.D (LG P420).pdf",
+        "size": 1540174,
+        "sha256": "30205c998e8bcbee26960816be7988d75fe173ddb8a019110600317222ab0b71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-qlc-daoqlcmb8do-rev-d-lg-p420-49f8ca/QUANTA_QLC_DAOQLCMB8DO_REV.D_LG_P420.pdf",
+        "asset_id": 929025907
+      }
+    },
     {
       "id": "quanta-ql5-4893ca",
       "title": "QUANTA QL5",
