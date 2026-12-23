@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:44:57Z",
+  "updated": "2026-12-23T13:45:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-ab350-gaming-3-r101-fdb94f",
+      "title": "GIGABYTE GA-AB350 GAMING 3 R101",
+      "description": "",
+      "added": "2026-12-23T13:45:03Z",
+      "updated": "2026-12-23T13:45:03Z",
+      "release_id": 494653992,
+      "tag": "m-gigabyte-ga-ab350-gaming-3-r101-fdb94f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-AB350_GAMING_3_R101.pdf",
+        "original_name": "GIGABYTE GA-AB350 GAMING 3 R101.pdf",
+        "size": 1421935,
+        "sha256": "c9a0fab17ece53faf4ad5aa346aeb0312ca90fd3dc3019f5ed12fbd298cd4e09",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-ab350-gaming-3-r101-fdb94f/GIGABYTE_GA-AB350_GAMING_3_R101.pdf",
+        "asset_id": 928280352
+      }
+    },
     {
       "id": "gigabyte-ga-a55m-ds2-rev-2-0-pdf-boardvi-08d835",
       "title": "GIGABYTE GA-A55M-DS2 REV 2.0 (PDF BOARDVIEW)",
