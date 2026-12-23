@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:07:12Z",
+  "updated": "2026-12-23T17:07:24Z",
   "models": [
+    {
+      "id": "acer-aspire-e3-112-v3-112-e11-quanta-zhk-bd097f",
+      "title": "Acer Aspire E3-112 V3-112 E11 Quanta ZHK DA0ZHKMB6C0 REV.C schematic",
+      "description": "",
+      "added": "2026-12-23T17:07:19Z",
+      "updated": "2026-12-23T17:07:19Z",
+      "release_id": 494937040,
+      "tag": "m-acer-aspire-e3-112-v3-112-e11-quanta-zhk-bd097f",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E3-112_V3-112_E11_Quanta_ZHK_DA0ZHKMB6C0_REV.C_schematic.pdf",
+        "original_name": "Acer Aspire E3-112 V3-112 E11 Quanta ZHK DA0ZHKMB6C0 REV.C schematic.pdf",
+        "size": 576942,
+        "sha256": "4f73925be42a916dc17c99486f14d913c24c6369ec853009590721c743d3fa2f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e3-112-v3-112-e11-quanta-zhk-bd097f/Acer_Aspire_E3-112_V3-112_E11_Quanta_ZHK_DA0ZHKMB6C0_REV.C_schematic.pdf",
+        "asset_id": 929314192
+      }
+    },
     {
       "id": "a7150-schematics-e6de2b",
       "title": "A7150_Schematics",
