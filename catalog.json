@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:07:28Z",
+  "updated": "2026-12-23T13:07:41Z",
   "models": [
+    {
+      "id": "b460-hd3-1-0-16eb3e",
+      "title": "B460 HD3_1.0",
+      "description": "",
+      "added": "2026-12-23T13:07:34Z",
+      "updated": "2026-12-23T13:07:34Z",
+      "release_id": 494601452,
+      "tag": "m-b460-hd3-1-0-16eb3e",
+      "board": {
+        "name": "B460_HD3_1.0.tvw",
+        "original_name": "B460 HD3_1.0.tvw",
+        "size": 4933675,
+        "sha256": "6d610cc868d57b73c882e9e4736c45b0c76dd65cb5f6257b80eacf31537de1ab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b460-hd3-1-0-16eb3e/B460_HD3_1.0.tvw",
+        "asset_id": 928095741
+      },
+      "pdf": null
+    },
     {
       "id": "b460-aorus-pro-ac-1-02-1-1-b8ff0e",
       "title": "B460 AORUS PRO AC-1.02-1.1",
