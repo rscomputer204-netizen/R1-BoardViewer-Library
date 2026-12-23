@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:56Z",
+  "updated": "2026-12-23T07:33:05Z",
   "models": [
+    {
+      "id": "asus-k53t-x53t-qbl60-la-7552-amd-sabina-c56ca3",
+      "title": "Asus K53T X53T QBL60 LA-7552 AMD Sabina Rev1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:33:02Z",
+      "updated": "2026-12-23T07:33:02Z",
+      "release_id": 494187472,
+      "tag": "m-asus-k53t-x53t-qbl60-la-7552-amd-sabina-c56ca3",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K53T_X53T_QBL60_LA-7552_AMD_Sabina_Rev1.0_schematic.pdf",
+        "original_name": "Asus K53T X53T QBL60 LA-7552 AMD Sabina Rev1.0 schematic.pdf",
+        "size": 1145857,
+        "sha256": "1924a0360577f4e1eae11827c07d48f681c872069c0956fcab0a02317acff4ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k53t-x53t-qbl60-la-7552-amd-sabina-c56ca3/Asus_K53T_X53T_QBL60_LA-7552_AMD_Sabina_Rev1.0_schematic.pdf",
+        "asset_id": 926524100
+      }
+    },
     {
       "id": "asus-k53sv-repair-guide-1aa134",
       "title": "Asus K53SV Repair Guide",
