@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:05:07Z",
+  "updated": "2026-12-23T15:05:18Z",
   "models": [
+    {
+      "id": "hp-envy-m6-compal-la-9315p-rev-1-0-schem-0da2c6",
+      "title": "HP Envy m6 Compal LA-9315P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:05:14Z",
+      "updated": "2026-12-23T15:05:14Z",
+      "release_id": 494768683,
+      "tag": "m-hp-envy-m6-compal-la-9315p-rev-1-0-schem-0da2c6",
+      "board": null,
+      "pdf": {
+        "name": "HP_Envy_m6_Compal_LA-9315P_Rev_1.0_Schematics.pdf",
+        "original_name": "HP Envy m6 Compal LA-9315P Rev 1.0 Schematics.pdf",
+        "size": 632242,
+        "sha256": "05b966ffde573a44fd10871a3d02f353236d325dfa0145153f9aa6f68d38da52",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-m6-compal-la-9315p-rev-1-0-schem-0da2c6/HP_Envy_m6_Compal_LA-9315P_Rev_1.0_Schematics.pdf",
+        "asset_id": 928685988
+      }
+    },
     {
       "id": "hp-envy-m6-1105dx-qcl51-amd-la-8714p-rev-571b5d",
       "title": "HP ENVY M6 1105dx QCL51 AMD LA-8714p Rev 0.1 Schematics",
