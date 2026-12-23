@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:11:48Z",
+  "updated": "2026-12-23T07:11:55Z",
   "models": [
+    {
+      "id": "asus-a3g-rev1-2-schematic-0f3e47",
+      "title": "Asus A3G Rev1.2 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:11:52Z",
+      "updated": "2026-12-23T07:11:52Z",
+      "release_id": 494164126,
+      "tag": "m-asus-a3g-rev1-2-schematic-0f3e47",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A3G_Rev1.2_Schematic.pdf",
+        "original_name": "Asus A3G Rev1.2 Schematic.pdf",
+        "size": 930745,
+        "sha256": "3752a03046ab46f183459068278c066647c5797ffd1ecbea22e6f805d1b9e933",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3g-rev1-2-schematic-0f3e47/Asus_A3G_Rev1.2_Schematic.pdf",
+        "asset_id": 926431641
+      }
+    },
     {
       "id": "asus-a3g-rev-2-0-c87879",
       "title": "ASUS A3G REV 2.0",
