@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:51:21Z",
+  "updated": "2026-12-23T08:51:33Z",
   "models": [
+    {
+      "id": "compal-la-2792-r1-0-schematics-31e495",
+      "title": "COMPAL LA-2792 R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:51:27Z",
+      "updated": "2026-12-23T08:51:27Z",
+      "release_id": 494274023,
+      "tag": "m-compal-la-2792-r1-0-schematics-31e495",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-2792_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-2792 R1.0 SCHEMATICS.pdf",
+        "size": 1352690,
+        "sha256": "fabf03348ba400e7c848baf23ea566d22bf67c68d7c87929995e4a45e1935da3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-2792-r1-0-schematics-31e495/COMPAL_LA-2792_R1.0_SCHEMATICS.pdf",
+        "asset_id": 926871564
+      }
+    },
     {
       "id": "compal-la-2771-r0-8-schematics-471675",
       "title": "COMPAL LA-2771 R0.8 SCHEMATICS",
