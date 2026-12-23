@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:11Z",
+  "updated": "2026-12-23T08:07:19Z",
   "models": [
+    {
+      "id": "asus-701sdx-unlocked-c1285a",
+      "title": "asus-701sdx-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:07:15Z",
+      "updated": "2026-12-23T08:07:15Z",
+      "release_id": 494222553,
+      "tag": "m-asus-701sdx-unlocked-c1285a",
+      "board": null,
+      "pdf": {
+        "name": "asus-701sdx-unlocked.pdf",
+        "original_name": "asus-701sdx-unlocked.pdf",
+        "size": 762200,
+        "sha256": "3e6b1a6999cd4368f3a6ee5fb41518768fc441402ffdf24aa53d9430744744a7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-701sdx-unlocked-c1285a/asus-701sdx-unlocked.pdf",
+        "asset_id": 926670284
+      }
+    },
     {
       "id": "asus-z84fm-c5daf0",
       "title": "ASUS_Z84FM",
