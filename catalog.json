@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:06:30Z",
+  "updated": "2026-12-23T07:06:39Z",
   "models": [
+    {
+      "id": "a7t-a7m-60a8b5",
+      "title": "A7T, A7M",
+      "description": "",
+      "added": "2026-12-23T07:06:34Z",
+      "updated": "2026-12-23T07:06:34Z",
+      "release_id": 494156536,
+      "tag": "m-a7t-a7m-60a8b5",
+      "board": null,
+      "pdf": {
+        "name": "A7T_A7M.pdf",
+        "original_name": "A7T, A7M.pdf",
+        "size": 3134700,
+        "sha256": "b06894d35ca990aa137ee0ad67cc009931f9e73cdac958b635eefccdd58cfd15",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a7t-a7m-60a8b5/A7T_A7M.pdf",
+        "asset_id": 926408861
+      }
+    },
     {
       "id": "a7s-034af1",
       "title": "A7S",
