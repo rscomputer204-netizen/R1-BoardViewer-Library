@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:40:13Z",
+  "updated": "2026-12-23T09:40:24Z",
   "models": [
+    {
+      "id": "compal-la-8381p-rx01-schematics-6c6ed8",
+      "title": "COMPAL LA-8381P RX01 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:40:20Z",
+      "updated": "2026-12-23T09:40:20Z",
+      "release_id": 494334351,
+      "tag": "m-compal-la-8381p-rx01-schematics-6c6ed8",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-8381P_RX01_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-8381P RX01 SCHEMATICS.pdf",
+        "size": 1795193,
+        "sha256": "48cab629eb7572baa70e06ece17d7aecba24dddaa01b838095388e123033a9bf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8381p-rx01-schematics-6c6ed8/COMPAL_LA-8381P_RX01_SCHEMATICS.pdf",
+        "asset_id": 927098415
+      }
+    },
     {
       "id": "compal-la-8371p-r0-2-schematics-6f4172",
       "title": "COMPAL LA-8371P R0.2 SCHEMATICS",
