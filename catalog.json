@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:03:10Z",
+  "updated": "2026-12-23T14:03:21Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x48-dq6-rev-1-3-boardview-pd-fed6b1",
+      "title": "Gigabyte GA-X48-DQ6 Rev.1.3 BoardView PDF",
+      "description": "",
+      "added": "2026-12-23T14:03:17Z",
+      "updated": "2026-12-23T14:03:17Z",
+      "release_id": 494679280,
+      "tag": "m-gigabyte-ga-x48-dq6-rev-1-3-boardview-pd-fed6b1",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X48-DQ6_Rev.1.3_BoardView_PDF.pdf",
+        "original_name": "Gigabyte GA-X48-DQ6 Rev.1.3 BoardView PDF.pdf",
+        "size": 170633,
+        "sha256": "9b71fa1b2f6b9881b4e2ac7afb9a84f8e3b01ad3f8264e013f1498d45d07e32a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x48-dq6-rev-1-3-boardview-pd-fed6b1/Gigabyte_GA-X48-DQ6_Rev.1.3_BoardView_PDF.pdf",
+        "asset_id": 928371802
+      }
+    },
     {
       "id": "gigabyte-ga-x48-dq6-rev-1-11-cc032b",
       "title": "GIGABYTE GA-X48-DQ6 REV. 1.11",
