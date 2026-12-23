@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:01Z",
+  "updated": "2026-12-23T11:15:12Z",
   "models": [
+    {
+      "id": "dell-latitude-d410-schematics-c3d447",
+      "title": "DELL Latitude D410 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:15:08Z",
+      "updated": "2026-12-23T11:15:08Z",
+      "release_id": 494458264,
+      "tag": "m-dell-latitude-d410-schematics-c3d447",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_D410_Schematics.pdf",
+        "original_name": "DELL Latitude D410 Schematics.pdf",
+        "size": 1349110,
+        "sha256": "b65e95e0631217dcef118d1bc3f7743fd684e5ff7d85a4aee0b82c2594bb195a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d410-schematics-c3d447/DELL_Latitude_D410_Schematics.pdf",
+        "asset_id": 927562820
+      }
+    },
     {
       "id": "dell-latitude-d400-wistron-91-42y01-001-adb5cd",
       "title": "Dell Latitude D400 Wistron 91.42Y01.001 Schematics",
