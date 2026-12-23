@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:44Z",
+  "updated": "2026-12-23T11:15:54Z",
   "models": [
+    {
+      "id": "dell-latitude-d520-quanta-dm5-shelby-int-25a502",
+      "title": "DELL Latitude D520 QUANTA DM5 - SHELBY-INTEGRATED - SC Schematics",
+      "description": "",
+      "added": "2026-12-23T11:15:50Z",
+      "updated": "2026-12-23T11:15:50Z",
+      "release_id": 494459109,
+      "tag": "m-dell-latitude-d520-quanta-dm5-shelby-int-25a502",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_D520_QUANTA_DM5_-_SHELBY-INTEGRATED_-_SC_Schematics.pdf",
+        "original_name": "DELL Latitude D520 QUANTA DM5 - SHELBY-INTEGRATED - SC Schematics.pdf",
+        "size": 875716,
+        "sha256": "6d6e7bf9b0714c7df9e854fbd4100a2a18427b066d3037670236e28c9b89d2a2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d520-quanta-dm5-shelby-int-25a502/DELL_Latitude_D520_QUANTA_DM5_-_SHELBY-INTEGRATED_-_SC_Schematics.pdf",
+        "asset_id": 927566156
+      }
+    },
     {
       "id": "dell-latitude-d510-quanta-tahiti-dm3l-sc-2c2887",
       "title": "Dell Latitude D510 QUANTA Tahiti(DM3L) Schematic",
