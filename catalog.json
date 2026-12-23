@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:47:41Z",
+  "updated": "2026-12-23T19:47:55Z",
   "models": [
+    {
+      "id": "dell-latitude-e5410-wistron-df3-09276-sb-e09d4f",
+      "title": "Dell Latitude E5410 WISTRON DF3 09276-sb boardview",
+      "description": "",
+      "added": "2026-12-23T19:47:50Z",
+      "updated": "2026-12-23T19:47:50Z",
+      "release_id": 495141756,
+      "tag": "m-dell-latitude-e5410-wistron-df3-09276-sb-e09d4f",
+      "board": {
+        "name": "Dell_Latitude_E5410_WISTRON_DF3_09276-sb_boardview.brd",
+        "original_name": "Dell Latitude E5410 WISTRON DF3 09276-sb boardview.brd",
+        "size": 342620,
+        "sha256": "119e3bca8d68740cd400062fe64835f4860c22e1255efa911f8de14c1db052e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5410-wistron-df3-09276-sb-e09d4f/Dell_Latitude_E5410_WISTRON_DF3_09276-sb_boardview.brd",
+        "asset_id": 930090609
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-e5410-e5510-wistron-df3-09-ac3ce3",
       "title": "Dell Latitude E5410 E5510 Wistron DF3 09276-1 boardview",
