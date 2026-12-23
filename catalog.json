@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:46Z",
+  "updated": "2026-12-23T12:55:56Z",
   "models": [
+    {
+      "id": "gateway-m-7301u-m-7315u-m-7317u-quanta-s-094220",
+      "title": "Gateway M-7301U_M-7315U_M-7317U Quanta SA6 Rev3B Schematic",
+      "description": "",
+      "added": "2026-12-23T12:55:53Z",
+      "updated": "2026-12-23T12:55:53Z",
+      "release_id": 494585570,
+      "tag": "m-gateway-m-7301u-m-7315u-m-7317u-quanta-s-094220",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_M-7301U_M-7315U_M-7317U_Quanta_SA6_Rev3B_Schematic.pdf",
+        "original_name": "Gateway M-7301U_M-7315U_M-7317U Quanta SA6 Rev3B Schematic.pdf",
+        "size": 872742,
+        "sha256": "5e1bd6d9c11f0db5a36c3b661244f2201b6583c0fcbf5668028afd7d72351fb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-m-7301u-m-7315u-m-7317u-quanta-s-094220/Gateway_M-7301U_M-7315U_M-7317U_Quanta_SA6_Rev3B_Schematic.pdf",
+        "asset_id": 928041118
+      }
+    },
     {
       "id": "gateway-m1412-m1600-quanta-sa1a-rev4a-sc-ccb1b6",
       "title": "Gateway M1412_M1600 Quanta SA1A Rev4A Schematic",
