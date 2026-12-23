@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:33:49Z",
+  "updated": "2026-12-23T15:34:00Z",
   "models": [
+    {
+      "id": "hp-probook-4340s-11241-1-s-series-richie-a3b94b",
+      "title": "HP ProBook 4340S 11241-1 S-Series Richie schematics",
+      "description": "",
+      "added": "2026-12-23T15:33:56Z",
+      "updated": "2026-12-23T15:33:56Z",
+      "release_id": 494809989,
+      "tag": "m-hp-probook-4340s-11241-1-s-series-richie-a3b94b",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4340S_11241-1_S-Series_Richie_schematics.pdf",
+        "original_name": "HP ProBook 4340S 11241-1 S-Series Richie schematics.pdf",
+        "size": 2121330,
+        "sha256": "04da5fb428d4373913d921c81925d590b989dca8c5d2b411bcb5fa8e2606b5e9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4340s-11241-1-s-series-richie-a3b94b/HP_ProBook_4340S_11241-1_S-Series_Richie_schematics.pdf",
+        "asset_id": 928834551
+      }
+    },
     {
       "id": "hp-probook-4325s-4326s-4425s-amd-quanta-7ce99a",
       "title": "HP ProBook 4325s 4326s 4425s AMD Quanta SX7 Rev 3A Schematic",
