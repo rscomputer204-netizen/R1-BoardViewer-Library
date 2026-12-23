@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:25:08Z",
+  "updated": "2026-12-23T14:25:18Z",
   "models": [
+    {
+      "id": "da0g3jmb8d0-552bb8",
+      "title": "DA0G3JMB8D0",
+      "description": "",
+      "added": "2026-12-23T14:25:13Z",
+      "updated": "2026-12-23T14:25:13Z",
+      "release_id": 494710478,
+      "tag": "m-da0g3jmb8d0-552bb8",
+      "board": {
+        "name": "DA0G3JMB8D0.cad",
+        "original_name": "DA0G3JMB8D0.cad",
+        "size": 6035465,
+        "sha256": "e24bae75ee9ae6eef1870f7e8b45f2ea71d3ca9a50f4c8d0f9f313805fc15f59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-da0g3jmb8d0-552bb8/DA0G3JMB8D0.cad",
+        "asset_id": 928483978
+      },
+      "pdf": null
+    },
     {
       "id": "csl50-la-e791p-rev-1-0-pdf-dbc621",
       "title": "CSL50 LA-E791P (REV 1.0) PDF",
