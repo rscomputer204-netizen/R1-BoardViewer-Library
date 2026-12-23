@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:34:43Z",
+  "updated": "2026-12-23T12:34:54Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pa2548-fic-ptt50-r-e7f609",
+      "title": "Fujitsu Siemens Amilo Pa2548 FIC PTT50 Rev0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:34:49Z",
+      "updated": "2026-12-23T12:34:49Z",
+      "release_id": 494557755,
+      "tag": "m-fujitsu-siemens-amilo-pa2548-fic-ptt50-r-e7f609",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pa2548_FIC_PTT50_Rev0.1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pa2548 FIC PTT50 Rev0.1 Schematic.pdf",
+        "size": 942084,
+        "sha256": "30a6ec195636ed289f6e48f66cdedd41a4a60073faf9f74a8ffa5fcc5803c88f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pa2548-fic-ptt50-r-e7f609/Fujitsu_Siemens_Amilo_Pa2548_FIC_PTT50_Rev0.1_Schematic.pdf",
+        "asset_id": 927939626
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pa2510-ecs-l53ri0-0029a5",
       "title": "Fujitsu Siemens Amilo Pa2510 ECS L53RI0 RevBF.1 Schematic",
