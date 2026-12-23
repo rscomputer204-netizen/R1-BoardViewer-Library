@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:22:27Z",
+  "updated": "2026-12-23T14:22:40Z",
   "models": [
+    {
+      "id": "compal-nm-a981-cg413-cg513-discrete-rev-4edcbf",
+      "title": "COMPAL NM-A981 CG413 CG513 DISCRETE REV. 1.0 (LENOVO IDEAPAD 310-15IKB)",
+      "description": "",
+      "added": "2026-12-23T14:22:34Z",
+      "updated": "2026-12-23T14:22:34Z",
+      "release_id": 494706657,
+      "tag": "m-compal-nm-a981-cg413-cg513-discrete-rev-4edcbf",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_NM-A981_CG413_CG513_DISCRETE_REV._1.0_LENOVO_IDEAPAD_310-15IKB.pdf",
+        "original_name": "COMPAL NM-A981 CG413 CG513 DISCRETE REV. 1.0 (LENOVO IDEAPAD 310-15IKB).pdf",
+        "size": 3502455,
+        "sha256": "42f5d6606b49d9b4d8c766372f07ab1a8bfd63c2419b65e3ce73bdf64527e6f9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-a981-cg413-cg513-discrete-rev-4edcbf/COMPAL_NM-A981_CG413_CG513_DISCRETE_REV._1.0_LENOVO_IDEAPAD_310-15IKB.pdf",
+        "asset_id": 928470836
+      }
+    },
     {
       "id": "compal-nm-a841-lcfc-nano-g-acl-cg521-rev-cbba57",
       "title": "COMPAL NM-A841 LCFC NANO G ACL CG521 REV. 1.0 (LENOVO IDEAPAD 110-15xxx SERIES)",
