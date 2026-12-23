@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:51Z",
+  "updated": "2026-12-23T07:47:59Z",
   "models": [
+    {
+      "id": "asus-t101mt-rev1-0g-schematic-diagram-8f48a3",
+      "title": "ASUS T101MT Rev1.0G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:47:55Z",
+      "updated": "2026-12-23T07:47:55Z",
+      "release_id": 494202570,
+      "tag": "m-asus-t101mt-rev1-0g-schematic-diagram-8f48a3",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T101MT_Rev1.0G_Schematic_Diagram.pdf",
+        "original_name": "ASUS T101MT Rev1.0G Schematic Diagram.pdf",
+        "size": 915044,
+        "sha256": "05f9184c045216e32893523fd061da3f0b92fa2ad1ca556dd7505209decd80a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t101mt-rev1-0g-schematic-diagram-8f48a3/ASUS_T101MT_Rev1.0G_Schematic_Diagram.pdf",
+        "asset_id": 926589625
+      }
+    },
     {
       "id": "asus-t76s-rev2-0-schematic-diagram-8bdfd1",
       "title": "ASUS T76S Rev2.0 Schematic Diagram",
