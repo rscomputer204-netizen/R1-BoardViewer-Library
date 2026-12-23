@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:37:09Z",
+  "updated": "2026-12-23T11:37:34Z",
   "models": [
+    {
+      "id": "dell-studio-xps-1340-quanta-im3-rev-1b-s-dddd8a",
+      "title": "Dell Studio XPS 1340 Quanta IM3 Rev 1B Schematics",
+      "description": "",
+      "added": "2026-12-23T11:37:23Z",
+      "updated": "2026-12-23T11:37:23Z",
+      "release_id": 494485513,
+      "tag": "m-dell-studio-xps-1340-quanta-im3-rev-1b-s-dddd8a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_XPS_1340_Quanta_IM3_Rev_1B_Schematics.pdf",
+        "original_name": "Dell Studio XPS 1340 Quanta IM3 Rev 1B Schematics.pdf",
+        "size": 1388734,
+        "sha256": "541c696fe33613922b5e89e0d48cfe0275a4cda331d186d4b5c5230f64133699",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-xps-1340-quanta-im3-rev-1b-s-dddd8a/Dell_Studio_XPS_1340_Quanta_IM3_Rev_1B_Schematics.pdf",
+        "asset_id": 927665000
+      }
+    },
     {
       "id": "dell-studio-1749-compal-la-5155p-rev-0-1-5e7b8e",
       "title": "Dell Studio 1749 Compal LA-5155P Rev 0.1 Schematics",
