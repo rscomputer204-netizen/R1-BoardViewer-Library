@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:44:12Z",
+  "updated": "2026-12-23T16:44:26Z",
   "models": [
+    {
+      "id": "sgh-a200-6235f8",
+      "title": "(SGH-A200)",
+      "description": "",
+      "added": "2026-12-23T16:44:21Z",
+      "updated": "2026-12-23T16:44:21Z",
+      "release_id": 494906712,
+      "tag": "m-sgh-a200-6235f8",
+      "board": null,
+      "pdf": {
+        "name": "SGH-A200.pdf",
+        "original_name": "(SGH-A200).pdf",
+        "size": 794513,
+        "sha256": "55e2732354920ddaf18b3855559ae53b810779042ef1d3d31997ea14ddaf8e33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-sgh-a200-6235f8/SGH-A200.pdf",
+        "asset_id": 929192965
+      }
+    },
     {
       "id": "lava-a51-f6bb2f",
       "title": "(Lava A51)",
