@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:44:05Z",
+  "updated": "2026-12-23T10:44:14Z",
   "models": [
+    {
+      "id": "dell-compal-la-g711p-edi73-rev1-0-b4dfa1",
+      "title": "Dell Compal LA-G711P EDI73 Rev1.0",
+      "description": "",
+      "added": "2026-12-23T10:44:10Z",
+      "updated": "2026-12-23T10:44:10Z",
+      "release_id": 494419299,
+      "tag": "m-dell-compal-la-g711p-edi73-rev1-0-b4dfa1",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Compal_LA-G711P_EDI73_Rev1.0.pdf",
+        "original_name": "Dell Compal LA-G711P EDI73 Rev1.0.pdf",
+        "size": 2865756,
+        "sha256": "677b42873a492aa8e3f67b5ab72c1f96cee7499286a026bcd34406097316cb9b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-compal-la-g711p-edi73-rev1-0-b4dfa1/Dell_Compal_LA-G711P_EDI73_Rev1.0.pdf",
+        "asset_id": 927410065
+      }
+    },
     {
       "id": "dell-anote-2-0-intel-06234-sc-schemetics-35eb08",
       "title": "Dell Anote 2.0 INTEL 06234-SC Schemetics",
