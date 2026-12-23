@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:10:25Z",
+  "updated": "2026-12-23T13:10:34Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-s2pv-r30-pdf-0d7aa6",
+      "title": "GIGABYTE GA-H81M-S2PV_R30 PDF",
+      "description": "",
+      "added": "2026-12-23T13:10:30Z",
+      "updated": "2026-12-23T13:10:30Z",
+      "release_id": 494605558,
+      "tag": "m-gigabyte-ga-h81m-s2pv-r30-pdf-0d7aa6",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H81M-S2PV_R30_PDF.pdf",
+        "original_name": "GIGABYTE  GA-H81M-S2PV_R30 PDF .pdf",
+        "size": 749099,
+        "sha256": "b66f2ac92f216fab643a948fd7fde5110b18819e64445829b912534b8882b69a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-s2pv-r30-pdf-0d7aa6/GIGABYTE_GA-H81M-S2PV_R30_PDF.pdf",
+        "asset_id": 928109650
+      }
+    },
     {
       "id": "gigabyte-ga-ep45-ud3p-rev-1-6-boardview-4db93f",
       "title": "GIGABYTE GA-EP45-UD3P REV 1.6 (BOARDVIEW)",
