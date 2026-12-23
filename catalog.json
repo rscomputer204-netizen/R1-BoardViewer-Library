@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:16:13Z",
+  "updated": "2026-12-23T17:16:26Z",
   "models": [
+    {
+      "id": "aspire-a515-54-da0zawmb8c0-quanta-zaw-sc-c0e5cf",
+      "title": "Aspire A515-54 DA0ZAWMB8C0 Quanta ZAW schematic",
+      "description": "",
+      "added": "2026-12-23T17:16:21Z",
+      "updated": "2026-12-23T17:16:21Z",
+      "release_id": 494948809,
+      "tag": "m-aspire-a515-54-da0zawmb8c0-quanta-zaw-sc-c0e5cf",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_A515-54_DA0ZAWMB8C0_Quanta_ZAW_schematic.pdf",
+        "original_name": "Aspire A515-54 DA0ZAWMB8C0 Quanta ZAW schematic.pdf",
+        "size": 1892626,
+        "sha256": "bad55b54bac8a82c4238ca60d3fd71c3a289d2738620cc9ff74aa793106a5ec7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-a515-54-da0zawmb8c0-quanta-zaw-sc-c0e5cf/Aspire_A515-54_DA0ZAWMB8C0_Quanta_ZAW_schematic.pdf",
+        "asset_id": 929359332
+      }
+    },
     {
       "id": "aspire-a315-31-quanta-zaj-z8p-z8pa-2017-9ba369",
       "title": "Aspire A315-31 QUANTA ZAJ Z8P Z8PA 2017-03-24",
