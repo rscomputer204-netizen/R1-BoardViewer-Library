@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:17:29Z",
+  "updated": "2026-12-23T08:17:38Z",
   "models": [
+    {
+      "id": "m7v-4cb1ff",
+      "title": "M7V",
+      "description": "",
+      "added": "2026-12-23T08:17:34Z",
+      "updated": "2026-12-23T08:17:34Z",
+      "release_id": 494233743,
+      "tag": "m-m7v-4cb1ff",
+      "board": null,
+      "pdf": {
+        "name": "M7V.pdf",
+        "original_name": "M7V.pdf",
+        "size": 1354159,
+        "sha256": "ba1f0a0a589111863ecab08cac32f1031c2f5a3dbccb46b89ec585ec00d0b596",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-m7v-4cb1ff/M7V.pdf",
+        "asset_id": 926715566
+      }
+    },
     {
       "id": "la-7092p-401a76",
       "title": "LA-7092P",
