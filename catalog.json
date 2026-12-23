@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:04:03Z",
+  "updated": "2026-12-23T12:04:15Z",
   "models": [
+    {
+      "id": "qrqy00001063-schematic-5cfebb",
+      "title": "QRQY00001063 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:04:10Z",
+      "updated": "2026-12-23T12:04:10Z",
+      "release_id": 494518619,
+      "tag": "m-qrqy00001063-schematic-5cfebb",
+      "board": null,
+      "pdf": {
+        "name": "QRQY00001063_Schematic.pdf",
+        "original_name": "QRQY00001063 Schematic.pdf",
+        "size": 545122,
+        "sha256": "eb61d443677079d9d31877e4cda92eb0b995c0e5df5af6a20f2617ae8727cfae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-qrqy00001063-schematic-5cfebb/QRQY00001063_Schematic.pdf",
+        "asset_id": 927794229
+      }
+    },
     {
       "id": "pegatron-ipcfl-cg-ra00-pdf-e47252",
       "title": "Pegatron IPCFL-CG rA00 PDF",
