@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:39:33Z",
+  "updated": "2026-12-23T07:39:43Z",
   "models": [
+    {
+      "id": "asus-n551jm-rev2-0-repair-guide-04f03f",
+      "title": "Asus N551JM REV2.0 Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:39:38Z",
+      "updated": "2026-12-23T07:39:38Z",
+      "release_id": 494194070,
+      "tag": "m-asus-n551jm-rev2-0-repair-guide-04f03f",
+      "board": null,
+      "pdf": {
+        "name": "Asus_N551JM_REV2.0_Repair_Guide.pdf",
+        "original_name": "Asus N551JM REV2.0 Repair Guide.pdf",
+        "size": 786263,
+        "sha256": "e376946f916d5c15efbb84004c2baf77f664cb38d5772ce47b983b3be25c6a4f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n551jm-rev2-0-repair-guide-04f03f/Asus_N551JM_REV2.0_Repair_Guide.pdf",
+        "asset_id": 926554222
+      }
+    },
     {
       "id": "asus-n551jm-rev-2-0-repair-guide-81f959",
       "title": "ASUS N551JM REV 2.0 (REPAIR GUIDE)",
