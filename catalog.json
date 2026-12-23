@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:12Z",
+  "updated": "2026-12-23T12:13:23Z",
   "models": [
+    {
+      "id": "dell-vostro-14-5459-quanta-am8-da0am8mb8-2841f7",
+      "title": "Dell Vostro 14-5459 Quanta AM8 (DA0AM8MB8D0) Boardview",
+      "description": "",
+      "added": "2026-12-23T12:13:19Z",
+      "updated": "2026-12-23T12:13:19Z",
+      "release_id": 494529922,
+      "tag": "m-dell-vostro-14-5459-quanta-am8-da0am8mb8-2841f7",
+      "board": {
+        "name": "Dell_Vostro_14-5459_Quanta_AM8_DA0AM8MB8D0_Boardview.brd",
+        "original_name": "Dell Vostro 14-5459 Quanta AM8 (DA0AM8MB8D0) Boardview.brd",
+        "size": 242883,
+        "sha256": "dd522fcaecdd7dfce22092dbd11d70c2a53296d662993d8bb93c19c43e7d27e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-14-5459-quanta-am8-da0am8mb8-2841f7/Dell_Vostro_14-5459_Quanta_AM8_DA0AM8MB8D0_Boardview.brd",
+        "asset_id": 927837902
+      },
+      "pdf": null
+    },
     {
       "id": "dell-precision-7730-dap20-la-f601p-rev1-eb9895",
       "title": "DELL PRECISION 7730 - DAP20 LA-F601P REV1.0 BoardView",
