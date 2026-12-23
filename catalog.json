@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:38Z",
+  "updated": "2026-12-23T07:17:46Z",
   "models": [
+    {
+      "id": "asus-e502na-repair-guide-c0f3bb",
+      "title": "ASUS E502NA (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:17:41Z",
+      "updated": "2026-12-23T07:17:41Z",
+      "release_id": 494171531,
+      "tag": "m-asus-e502na-repair-guide-c0f3bb",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_E502NA_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS E502NA (REPAIR GUIDE).pdf",
+        "size": 662367,
+        "sha256": "59991c595648adaa140f65b84d92f393733d39d75c659dfff801bf579011e2e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-e502na-repair-guide-c0f3bb/ASUS_E502NA_REPAIR_GUIDE.pdf",
+        "asset_id": 926455786
+      }
+    },
     {
       "id": "asus-dual-gtx1060-06g-cg410plm-1-01-67ec38",
       "title": "ASUS DUAL-GTX1060-06G - CG410PLM 1.01",
