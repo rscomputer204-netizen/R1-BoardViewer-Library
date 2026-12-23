@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:09:25Z",
+  "updated": "2026-12-23T16:09:39Z",
   "models": [
+    {
+      "id": "quanta-lz9a-dis-14-optimus-intel-shark-b-3d1d5d",
+      "title": "QUANTA LZ9A DIS 14 OPTIMUS INTEL SHARK BAY ULT REV 1A (LENOVO IDEAPAD U430 TOUCH 14)",
+      "description": "",
+      "added": "2026-12-23T16:09:32Z",
+      "updated": "2026-12-23T16:09:32Z",
+      "release_id": 494859593,
+      "tag": "m-quanta-lz9a-dis-14-optimus-intel-shark-b-3d1d5d",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_LZ9A_DIS_14_OPTIMUS_INTEL_SHARK_BAY_ULT_REV_1A_LENOVO_IDEAPAD_U430_TOUCH_14.pdf",
+        "original_name": "QUANTA LZ9A DIS 14 OPTIMUS INTEL SHARK BAY ULT REV 1A (LENOVO IDEAPAD U430 TOUCH 14).pdf",
+        "size": 893314,
+        "sha256": "774494e3e2f7c7c73440c3ebd9f5eb10fa8361677fc2ff41d3a73d85eb36b0de",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-lz9a-dis-14-optimus-intel-shark-b-3d1d5d/QUANTA_LZ9A_DIS_14_OPTIMUS_INTEL_SHARK_BAY_ULT_REV_1A_LENOVO_IDEAPAD_U430_TOUCH_14.pdf",
+        "asset_id": 929016265
+      }
+    },
     {
       "id": "quanta-lx89-rev-1a-1631f0",
       "title": "QUANTA LX89 REV 1A",
