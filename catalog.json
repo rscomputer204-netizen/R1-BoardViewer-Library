@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:04:20Z",
+  "updated": "2026-12-23T09:04:30Z",
   "models": [
+    {
+      "id": "compal-la-5082p-r0-4-schematics-3f031b",
+      "title": "COMPAL LA-5082P R0.4 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:04:26Z",
+      "updated": "2026-12-23T09:04:26Z",
+      "release_id": 494290236,
+      "tag": "m-compal-la-5082p-r0-4-schematics-3f031b",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-5082P_R0.4_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-5082P R0.4 SCHEMATICS.pdf",
+        "size": 3103172,
+        "sha256": "e526db0f752d2aba77c27870fa16931fc0671f72f13e24e38dc86275b7233ada",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-5082p-r0-4-schematics-3f031b/COMPAL_LA-5082P_R0.4_SCHEMATICS.pdf",
+        "asset_id": 926931422
+      }
+    },
     {
       "id": "compal-la-5081p-r1-0-schematics-d23448",
       "title": "COMPAL LA-5081P R1.0 SCHEMATICS",
