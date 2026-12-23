@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:41:10Z",
+  "updated": "2026-12-23T07:41:18Z",
   "models": [
+    {
+      "id": "asus-p08b1-rev-sa-47e1d5",
+      "title": "ASUS P08B1 REV SA",
+      "description": "",
+      "added": "2026-12-23T07:41:15Z",
+      "updated": "2026-12-23T07:41:15Z",
+      "release_id": 494195772,
+      "tag": "m-asus-p08b1-rev-sa-47e1d5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_P08B1_REV_SA.pdf",
+        "original_name": "ASUS P08B1 REV SA .pdf",
+        "size": 879411,
+        "sha256": "031ddda3b01ac15ef165b0ea23b1dcfe5e93db956c84b919e49e7b7cf53d2ebc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p08b1-rev-sa-47e1d5/ASUS_P08B1_REV_SA.pdf",
+        "asset_id": 926560955
+      }
+    },
     {
       "id": "asus-p5vd2-mx-rev-1-03g-98ea20",
       "title": "ASUS P5VD2-MX REV 1.03G",
