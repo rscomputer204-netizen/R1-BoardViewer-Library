@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:24:37Z",
+  "updated": "2026-12-23T11:24:49Z",
   "models": [
+    {
+      "id": "dell-latitude-e6440-val90-la-9931p-schem-8f4d5f",
+      "title": "Dell Latitude E6440 VAL90 LA-9931P Schematics",
+      "description": "",
+      "added": "2026-12-23T11:24:44Z",
+      "updated": "2026-12-23T11:24:44Z",
+      "release_id": 494470073,
+      "tag": "m-dell-latitude-e6440-val90-la-9931p-schem-8f4d5f",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6440_VAL90_LA-9931P_Schematics.pdf",
+        "original_name": "Dell Latitude E6440 VAL90 LA-9931P Schematics.pdf",
+        "size": 955687,
+        "sha256": "143559c77a75ac6bd7fb0f34438ff6db7147097ad3b911a7456d37865334abcc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6440-val90-la-9931p-schem-8f4d5f/Dell_Latitude_E6440_VAL90_LA-9931P_Schematics.pdf",
+        "asset_id": 927606218
+      }
+    },
     {
       "id": "dell-latitude-e6440-salado-14-hsw-dsc-co-19ff13",
       "title": "DELL Latitude E6440 salado_14_hsw_dsc Compal VAL91 LA-9932P r1.0 PDF",
