@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:39:36Z",
+  "updated": "2026-12-23T17:39:48Z",
   "models": [
+    {
+      "id": "e620-pcb-cf7a78",
+      "title": "E620_PCB",
+      "description": "",
+      "added": "2026-12-23T17:39:44Z",
+      "updated": "2026-12-23T17:39:44Z",
+      "release_id": 494979303,
+      "tag": "m-e620-pcb-cf7a78",
+      "board": null,
+      "pdf": {
+        "name": "E620_PCB.pdf",
+        "original_name": "E620_PCB.pdf",
+        "size": 36426,
+        "sha256": "7c2d6b6d0df4156d46a9ec5329915fb2971a959f9bcbf8c65b15a45dd98da787",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e620-pcb-cf7a78/E620_PCB.pdf",
+        "asset_id": 929474843
+      }
+    },
     {
       "id": "e530-schematics-rev09b-050310-b32a96",
       "title": "E530_Schematics_Rev09B_050310",
