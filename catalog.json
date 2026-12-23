@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:55:18Z",
+  "updated": "2026-12-23T11:55:29Z",
   "models": [
+    {
+      "id": "la-b441p-r10-pdf-b75ec8",
+      "title": "LA-B441P R10 PDF",
+      "description": "",
+      "added": "2026-12-23T11:55:25Z",
+      "updated": "2026-12-23T11:55:25Z",
+      "release_id": 494507835,
+      "tag": "m-la-b441p-r10-pdf-b75ec8",
+      "board": null,
+      "pdf": {
+        "name": "LA-B441P_R10_PDF.pdf",
+        "original_name": "LA-B441P R10 PDF .pdf",
+        "size": 1143909,
+        "sha256": "e39e9002af867915ec52c4d67ae6b129f7ab2013e1383221e8712d3f40e92512",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-b441p-r10-pdf-b75ec8/LA-B441P_R10_PDF.pdf",
+        "asset_id": 927753902
+      }
+    },
     {
       "id": "la-b016p-r10-1020b-cad-bdv-de43b4",
       "title": "LA-B016P R10-1020B CAD BDV",
