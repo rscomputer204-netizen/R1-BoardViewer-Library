@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:04:55Z",
+  "updated": "2026-12-23T15:05:07Z",
   "models": [
+    {
+      "id": "hp-envy-m6-1105dx-qcl51-amd-la-8714p-rev-571b5d",
+      "title": "HP ENVY M6 1105dx QCL51 AMD LA-8714p Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:05:03Z",
+      "updated": "2026-12-23T15:05:03Z",
+      "release_id": 494768398,
+      "tag": "m-hp-envy-m6-1105dx-qcl51-amd-la-8714p-rev-571b5d",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_M6_1105dx_QCL51_AMD_LA-8714p_Rev_0.1_Schematics.pdf",
+        "original_name": "HP ENVY M6 1105dx QCL51 AMD LA-8714p Rev 0.1 Schematics.pdf",
+        "size": 1408167,
+        "sha256": "fff47e548a5dfc66b625c82c41472c2145ecaf121b4e3795cc82959c5acc074f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-m6-1105dx-qcl51-amd-la-8714p-rev-571b5d/HP_ENVY_M6_1105dx_QCL51_AMD_LA-8714p_Rev_0.1_Schematics.pdf",
+        "asset_id": 928685038
+      }
+    },
     {
       "id": "hp-envy-17-k-series-quanta-y33-day33amb6-0dd006",
       "title": "HP ENVY 17-K Series Quanta Y33 DAY33AMB6E0 Schematics",
