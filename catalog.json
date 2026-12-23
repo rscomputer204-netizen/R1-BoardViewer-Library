@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:27:30Z",
+  "updated": "2026-12-23T17:27:47Z",
   "models": [
+    {
+      "id": "c450-sm-2521ae",
+      "title": "C450_sm",
+      "description": "",
+      "added": "2026-12-23T17:27:39Z",
+      "updated": "2026-12-23T17:27:39Z",
+      "release_id": 494963550,
+      "tag": "m-c450-sm-2521ae",
+      "board": null,
+      "pdf": {
+        "name": "C450_sm.pdf",
+        "original_name": "C450_sm.pdf",
+        "size": 4517989,
+        "sha256": "171616ed28035b194a67f4726e31a1a3d5fe693d514dab14eab1118621c9f0cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c450-sm-2521ae/C450_sm.pdf",
+        "asset_id": 929418149
+      }
+    },
     {
       "id": "c270-svcm-final-anyservice-090209-c73778",
       "title": "C270_SVCM_final_Anyservice_090209",
