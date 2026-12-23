@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:57:21Z",
+  "updated": "2026-12-23T11:57:33Z",
   "models": [
+    {
+      "id": "la-f601p-pdf-549c79",
+      "title": "LA-F601P pdf",
+      "description": "",
+      "added": "2026-12-23T11:57:27Z",
+      "updated": "2026-12-23T11:57:27Z",
+      "release_id": 494510388,
+      "tag": "m-la-f601p-pdf-549c79",
+      "board": null,
+      "pdf": {
+        "name": "LA-F601P_pdf.pdf",
+        "original_name": "LA-F601P pdf.pdf",
+        "size": 2081374,
+        "sha256": "4bdd99c8ee2d1cddbb4355c5431498244a883de05cca546b0b14aad7dc5d9ac2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f601p-pdf-549c79/LA-F601P_pdf.pdf",
+        "asset_id": 927763158
+      }
+    },
     {
       "id": "la-f411p-rev-1-0-schematic-16342e",
       "title": "LA-F411P REV 1.0 SCHEMATIC",
