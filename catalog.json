@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:35:30Z",
+  "updated": "2026-12-23T07:35:38Z",
   "models": [
+    {
+      "id": "asus-l5g-l5h-rev-1-0-3d0d95",
+      "title": "ASUS L5G L5H REV 1.0",
+      "description": "",
+      "added": "2026-12-23T07:35:35Z",
+      "updated": "2026-12-23T07:35:35Z",
+      "release_id": 494190039,
+      "tag": "m-asus-l5g-l5h-rev-1-0-3d0d95",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_L5G_L5H_REV_1.0.pdf",
+        "original_name": "ASUS L5G L5H REV 1.0 .pdf",
+        "size": 827823,
+        "sha256": "7be505a50c236fc123a2528297afd26c55e18a180d60c96d8e66b48b42e35a0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-l5g-l5h-rev-1-0-3d0d95/ASUS_L5G_L5H_REV_1.0.pdf",
+        "asset_id": 926536523
+      }
+    },
     {
       "id": "asus-l3c-rev-3-3-0e79a6",
       "title": "ASUS L3C REV 3.3",
