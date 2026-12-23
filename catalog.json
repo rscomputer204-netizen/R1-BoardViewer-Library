@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:31Z",
+  "updated": "2026-12-23T12:54:41Z",
   "models": [
+    {
+      "id": "gateway-id43-id43a-nela5-compal-la-6141p-cd1593",
+      "title": "Gateway ID43_ID43A NELA5 Compal LA-6141P Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:54:36Z",
+      "updated": "2026-12-23T12:54:36Z",
+      "release_id": 494583825,
+      "tag": "m-gateway-id43-id43a-nela5-compal-la-6141p-cd1593",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_ID43_ID43A_NELA5_Compal_LA-6141P_Rev1.0_Schematic.pdf",
+        "original_name": "Gateway ID43_ID43A NELA5 Compal LA-6141P Rev1.0 Schematic.pdf",
+        "size": 1145720,
+        "sha256": "020c723b3e2f2ab4ae94fa374f5bd6a980f1e76251fcf38e99be8e76e4dbd39c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-id43-id43a-nela5-compal-la-6141p-cd1593/Gateway_ID43_ID43A_NELA5_Compal_LA-6141P_Rev1.0_Schematic.pdf",
+        "asset_id": 928034929
+      }
+    },
     {
       "id": "gateway-ec49c-inventec-sjm40-discrete-bg-9f1940",
       "title": "Gateway EC49C Inventec SJM40 DISCRETE-BGA RevX01 Schematic",
