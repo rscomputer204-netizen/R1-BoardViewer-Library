@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:35:53Z",
+  "updated": "2026-12-23T14:36:05Z",
   "models": [
+    {
+      "id": "hp-500-510-compal-la-3361p-rev-1-0-schem-4bdf45",
+      "title": "hp 500 510 Compal LA-3361p Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:36:01Z",
+      "updated": "2026-12-23T14:36:01Z",
+      "release_id": 494725946,
+      "tag": "m-hp-500-510-compal-la-3361p-rev-1-0-schem-4bdf45",
+      "board": null,
+      "pdf": {
+        "name": "hp_500_510_Compal_LA-3361p_Rev_1.0_Schematics.pdf",
+        "original_name": "hp 500 510 Compal LA-3361p Rev 1.0 Schematics.pdf",
+        "size": 644622,
+        "sha256": "c7d79891904ab2026f5f7695f6454de2522892bb3e6f63e47d7998d774112590",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-500-510-compal-la-3361p-rev-1-0-schem-4bdf45/hp_500_510_Compal_LA-3361p_Rev_1.0_Schematics.pdf",
+        "asset_id": 928541010
+      }
+    },
     {
       "id": "hp-440-g2-la-b181p-rev-0-5-schematics-0a3bfc",
       "title": "HP 440 G2 LA-B181P Rev 0.5 Schematics",
