@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:52:20Z",
+  "updated": "2026-12-23T17:52:35Z",
   "models": [
+    {
+      "id": "en-ax8575-service-manual-091008-up-by-na-19688a",
+      "title": "EN_AX8575_Service_Manual_091008[up.by.nasirahmed]",
+      "description": "",
+      "added": "2026-12-23T17:52:27Z",
+      "updated": "2026-12-23T17:52:27Z",
+      "release_id": 494995373,
+      "tag": "m-en-ax8575-service-manual-091008-up-by-na-19688a",
+      "board": null,
+      "pdf": {
+        "name": "EN_AX8575_Service_Manual_091008_up.by.nasirahmed.pdf",
+        "original_name": "EN_AX8575_Service_Manual_091008[up.by.nasirahmed].pdf",
+        "size": 24841704,
+        "sha256": "a349a646107819445a7fa962a0449ba998ff7cb8efe67ba403ba5bee3342aeee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-ax8575-service-manual-091008-up-by-na-19688a/EN_AX8575_Service_Manual_091008_up.by.nasirahmed.pdf",
+        "asset_id": 929537323
+      }
+    },
     {
       "id": "en-ax300-service-manual-4dcc14",
       "title": "EN_AX300_Service Manual",
