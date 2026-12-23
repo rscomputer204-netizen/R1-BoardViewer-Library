@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:35:34Z",
+  "updated": "2026-12-23T18:35:49Z",
   "models": [
+    {
+      "id": "aspire-a315-31-quanta-z8p-bv-709554",
+      "title": "Aspire A315-31 Quanta Z8P BV",
+      "description": "",
+      "added": "2026-12-23T18:35:44Z",
+      "updated": "2026-12-23T18:35:44Z",
+      "release_id": 495051110,
+      "tag": "m-aspire-a315-31-quanta-z8p-bv-709554",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_A315-31_Quanta_Z8P_BV.pdf",
+        "original_name": "Aspire A315-31 Quanta Z8P BV.pdf",
+        "size": 2440000,
+        "sha256": "7df63f6628ab54b8e1b798b710a6d29f8f6979e21c7f3dd47dabf1230c5f8ffd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-a315-31-quanta-z8p-bv-709554/Aspire_A315-31_Quanta_Z8P_BV.pdf",
+        "asset_id": 929746273
+      }
+    },
     {
       "id": "aspire-8730-8730z-cb3805",
       "title": "Aspire 8730,8730Z",
