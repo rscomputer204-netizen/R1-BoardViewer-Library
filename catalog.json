@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:55:16Z",
+  "updated": "2026-12-23T15:55:29Z",
   "models": [
+    {
+      "id": "quanta-0p5h-da0p5hmb8j0-pdf-fb99c0",
+      "title": "Quanta 0P5H DA0P5HMB8J0 PDF",
+      "description": "",
+      "added": "2026-12-23T15:55:23Z",
+      "updated": "2026-12-23T15:55:23Z",
+      "release_id": 494840284,
+      "tag": "m-quanta-0p5h-da0p5hmb8j0-pdf-fb99c0",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_0P5H_DA0P5HMB8J0_PDF.pdf",
+        "original_name": "Quanta 0P5H DA0P5HMB8J0 PDF .pdf",
+        "size": 1291172,
+        "sha256": "1a7e430b872bb11399fc8811bc7b6502877bccc4419ac1087fbe41c8c840654c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-0p5h-da0p5hmb8j0-pdf-fb99c0/Quanta_0P5H_DA0P5HMB8J0_PDF.pdf",
+        "asset_id": 928943502
+      }
+    },
     {
       "id": "quanta-0p5h-da0p5hmb8j0-boardview-cad-8d4bce",
       "title": "Quanta 0P5H DA0P5HMB8J0 Boardview(CAD)",
