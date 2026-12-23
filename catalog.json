@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:58:49Z",
+  "updated": "2026-12-23T19:18:51Z",
   "models": [
+    {
+      "id": "asrock-b450m-steel-legend-70-mxb9y0-a01-688836",
+      "title": "ASRock B450M STEEL LEGEND 70-MXB9Y0-A01 Rev 1.01 BOARDVIEW(BDV)(.FZ)",
+      "description": "",
+      "added": "2026-12-23T19:18:47Z",
+      "updated": "2026-12-23T19:18:47Z",
+      "release_id": 495106750,
+      "tag": "m-asrock-b450m-steel-legend-70-mxb9y0-a01-688836",
+      "board": {
+        "name": "ASRock_B450M_STEEL_LEGEND_70-MXB9Y0-A01_Rev_1.01_BOARDVIEW_BDV_.FZ.fz",
+        "original_name": "ASRock B450M STEEL LEGEND 70-MXB9Y0-A01 Rev 1.01 BOARDVIEW(BDV)(.FZ) .fz",
+        "size": 422850,
+        "sha256": "1f87b4f5596eb0ca39cd8417a54baf3e29e34662c58557922bdad5f6967d848c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-b450m-steel-legend-70-mxb9y0-a01-688836/ASRock_B450M_STEEL_LEGEND_70-MXB9Y0-A01_Rev_1.01_BOARDVIEW_BDV_.FZ.fz",
+        "asset_id": 929951399
+      },
+      "pdf": null
+    },
     {
       "id": "macbook-pro-15-retina-a1398-emc-2910-820-1639cd",
       "title": "Macbook Pro 15 Retina A1398 EMC 2910 820-00426 Board View",
