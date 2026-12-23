@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:52:33Z",
+  "updated": "2026-12-23T07:52:41Z",
   "models": [
+    {
+      "id": "asus-x455lb-repair-guide-774f0c",
+      "title": "Asus X455LB Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:52:36Z",
+      "updated": "2026-12-23T07:52:36Z",
+      "release_id": 494207262,
+      "tag": "m-asus-x455lb-repair-guide-774f0c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X455LB_Repair_Guide.pdf",
+        "original_name": "Asus X455LB Repair Guide.pdf",
+        "size": 1557731,
+        "sha256": "536cba0d3fd9185d77727374f8b8650d1781087c9cc41b14858c786be72153e9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x455lb-repair-guide-774f0c/Asus_X455LB_Repair_Guide.pdf",
+        "asset_id": 926609390
+      }
+    },
     {
       "id": "asus-x455lb-repair-guide-2be294",
       "title": "ASUS X455LB (REPAIR GUIDE)",
