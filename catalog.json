@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:05:56Z",
+  "updated": "2026-12-23T17:06:08Z",
   "models": [
+    {
+      "id": "a1002-mb-wsch-v2-01-130712-iris-505-be816f",
+      "title": "A1002_MB_WSCH_V2.01_130712(iris 505)",
+      "description": "",
+      "added": "2026-12-23T17:06:04Z",
+      "updated": "2026-12-23T17:06:04Z",
+      "release_id": 494935342,
+      "tag": "m-a1002-mb-wsch-v2-01-130712-iris-505-be816f",
+      "board": null,
+      "pdf": {
+        "name": "A1002_MB_WSCH_V2.01_130712_iris_505.pdf",
+        "original_name": "A1002_MB_WSCH_V2.01_130712(iris 505).pdf",
+        "size": 275633,
+        "sha256": "87ffee2b45dd7b6df8aef659caa34b9ab4a0aa50fd6b9cda055d05c3f1952524",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a1002-mb-wsch-v2-01-130712-iris-505-be816f/A1002_MB_WSCH_V2.01_130712_iris_505.pdf",
+        "asset_id": 929307391
+      }
+    },
     {
       "id": "a800-schematics-12fe45",
       "title": "A800 Schematics",
