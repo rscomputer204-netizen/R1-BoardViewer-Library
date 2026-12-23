@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:54:32Z",
+  "updated": "2026-12-23T10:54:41Z",
   "models": [
+    {
+      "id": "dell-inspiron-1464-1564-1764-quanta-um3-b0ac43",
+      "title": "Dell Inspiron 1464 1564 1764 Quanta UM3 UM6 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T10:54:38Z",
+      "updated": "2026-12-23T10:54:38Z",
+      "release_id": 494432390,
+      "tag": "m-dell-inspiron-1464-1564-1764-quanta-um3-b0ac43",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1464_1564_1764_Quanta_UM3_UM6_Discrete_Schematics.pdf",
+        "original_name": "Dell Inspiron 1464 1564 1764 Quanta UM3 UM6 Discrete Schematics.pdf",
+        "size": 1131244,
+        "sha256": "51e7dc53dcb742d306a70f4db7c75711ac3fd1535d9a7a963c1ccbfdfeb4a1e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1464-1564-1764-quanta-um3-b0ac43/Dell_Inspiron_1464_1564_1764_Quanta_UM3_UM6_Discrete_Schematics.pdf",
+        "asset_id": 927461295
+      }
+    },
     {
       "id": "dell-inspiron-1440-wistron-alba-uma-0824-3d4634",
       "title": "Dell Inspiron 1440 Wistron Alba UMA 08243 91.4BK01.001 Rev 1 Schematics",
