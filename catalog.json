@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:59:36Z",
+  "updated": "2026-12-23T11:59:49Z",
   "models": [
+    {
+      "id": "la-l402p-schematic-pdf-ff562a",
+      "title": "LA-L402p schematic pdf",
+      "description": "",
+      "added": "2026-12-23T11:59:43Z",
+      "updated": "2026-12-23T11:59:43Z",
+      "release_id": 494513087,
+      "tag": "m-la-l402p-schematic-pdf-ff562a",
+      "board": null,
+      "pdf": {
+        "name": "LA-L402p_schematic_pdf.pdf",
+        "original_name": "LA-L402p schematic pdf.pdf",
+        "size": 5687884,
+        "sha256": "01e088bb751581cbbbf43156049f6bfc7a6f500401106a20161ecf1fbfe813ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l402p-schematic-pdf-ff562a/LA-L402p_schematic_pdf.pdf",
+        "asset_id": 927773629
+      }
+    },
     {
       "id": "la-l382p-schematic-84a092",
       "title": "LA-L382P Schematic",
