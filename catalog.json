@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:03Z",
+  "updated": "2026-12-23T07:49:12Z",
   "models": [
+    {
+      "id": "asus-ux20-s121-rev2-0-schematic-diagram-c04ad0",
+      "title": "ASUS UX20 S121 Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:49:08Z",
+      "updated": "2026-12-23T07:49:08Z",
+      "release_id": 494203897,
+      "tag": "m-asus-ux20-s121-rev2-0-schematic-diagram-c04ad0",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_UX20_S121_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS UX20 S121 Rev2.0 Schematic Diagram.pdf",
+        "size": 978753,
+        "sha256": "a06608fe86122ff97bcf0f490f90349cede86d32e6d88f1a7700069b724e6330",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux20-s121-rev2-0-schematic-diagram-c04ad0/ASUS_UX20_S121_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926595272
+      }
+    },
     {
       "id": "asus-ul50at-rev2-0-schematic-diagram-bc0acc",
       "title": "ASUS UL50AT Rev2.0 Schematic Diagram",
