@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:24:05Z",
+  "updated": "2026-12-23T15:24:16Z",
   "models": [
+    {
+      "id": "hp-pavilion-dx6600-quanta-at3u-rev-2a-sc-1b9973",
+      "title": "HP Pavilion DX6600 QUANTA AT3U Rev 2A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:24:12Z",
+      "updated": "2026-12-23T15:24:12Z",
+      "release_id": 494796319,
+      "tag": "m-hp-pavilion-dx6600-quanta-at3u-rev-2a-sc-1b9973",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DX6600_QUANTA_AT3U_Rev_2A_Schematics.pdf",
+        "original_name": "HP Pavilion DX6600 QUANTA AT3U Rev 2A Schematics.pdf",
+        "size": 919896,
+        "sha256": "77eda6079d0c9694134b888a75afde81c75b2d5cbfb50d2a434f4db4f43afe73",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dx6600-quanta-at3u-rev-2a-sc-1b9973/HP_Pavilion_DX6600_QUANTA_AT3U_Rev_2A_Schematics.pdf",
+        "asset_id": 928782722
+      }
+    },
     {
       "id": "hp-pavilion-dv9260-intel-quanta-at5-rev-de64cc",
       "title": "HP Pavilion DV9260 Intel Quanta AT5 REV 1A Schematics",
