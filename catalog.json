@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:35:48Z",
+  "updated": "2026-12-23T13:36:00Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8irxr-a-rev-1-0-6b568b",
+      "title": "GIGABYTE GA-8IRXR-A - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:35:55Z",
+      "updated": "2026-12-23T13:35:55Z",
+      "release_id": 494641289,
+      "tag": "m-gigabyte-ga-8irxr-a-rev-1-0-6b568b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IRXR-A_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8IRXR-A - REV 1.0.pdf",
+        "size": 999880,
+        "sha256": "9d8eca59e730d616ee5344553b4d044f61298fe2411fccfd334cad169ce8529d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8irxr-a-rev-1-0-6b568b/GIGABYTE_GA-8IRXR-A_-_REV_1.0.pdf",
+        "asset_id": 928234027
+      }
+    },
     {
       "id": "gigabyte-ga-8irx-rev-2-0-28e96e",
       "title": "GIGABYTE GA-8IRX - REV 2.0",
