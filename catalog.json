@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:04:32Z",
+  "updated": "2026-12-23T16:04:45Z",
   "models": [
+    {
+      "id": "quanta-g34a-skl-u-n16s-2603c8",
+      "title": "QUANTA G34A SKL U N16S",
+      "description": "",
+      "added": "2026-12-23T16:04:39Z",
+      "updated": "2026-12-23T16:04:39Z",
+      "release_id": 494852979,
+      "tag": "m-quanta-g34a-skl-u-n16s-2603c8",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_G34A_SKL_U_N16S.pdf",
+        "original_name": "QUANTA G34A SKL U N16S.pdf",
+        "size": 1959294,
+        "sha256": "a36a26ae443dc19bff9c67e38258ddbfd0a93804d54f65b6f1e0dd8a8cc27ff4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g34a-skl-u-n16s-2603c8/QUANTA_G34A_SKL_U_N16S.pdf",
+        "asset_id": 928992603
+      }
+    },
     {
       "id": "quanta-g3jc-dag3jcmbce0-pdf-2d91ff",
       "title": "Quanta G3JC DAG3JCMBCE0 PDF",
