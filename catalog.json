@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:12:32Z",
+  "updated": "2026-12-23T15:12:50Z",
   "models": [
+    {
+      "id": "hp-pavilion-envy-14-15-17-quanta-y11-y11-127f46",
+      "title": "HP Pavilion _Envy 14 15 17 Quanta Y11 Y11A Y11C DAY11AMB6E0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:12:46Z",
+      "updated": "2026-12-23T15:12:46Z",
+      "release_id": 494779854,
+      "tag": "m-hp-pavilion-envy-14-15-17-quanta-y11-y11-127f46",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_Envy_14_15_17_Quanta_Y11_Y11A_Y11C_DAY11AMB6E0_Schematics.pdf",
+        "original_name": "HP Pavilion _Envy 14 15 17 Quanta Y11 Y11A Y11C DAY11AMB6E0 Schematics.pdf",
+        "size": 1296496,
+        "sha256": "5e66086952f69a7f464a98f5d0d59a429c62976f0df27e11e509a84b26c6043a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-envy-14-15-17-quanta-y11-y11-127f46/HP_Pavilion_Envy_14_15_17_Quanta_Y11_Y11A_Y11C_DAY11AMB6E0_Schematics.pdf",
+        "asset_id": 928725990
+      }
+    },
     {
       "id": "hp-omnibook-xe3-compal-la-1012-schematic-74345e",
       "title": "HP OmniBook XE3 COMPAL LA-1012 Schematics",
