@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:46:51Z",
+  "updated": "2026-12-23T11:47:00Z",
   "models": [
+    {
+      "id": "dell-xps-13-9350-aaz80-la-c881p-dino2-mb-63fccc",
+      "title": "DELL XPS 13 9350 AAZ80 LA-C881P DINO2 MB Rev 1.0(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T11:46:56Z",
+      "updated": "2026-12-23T11:46:56Z",
+      "release_id": 494497020,
+      "tag": "m-dell-xps-13-9350-aaz80-la-c881p-dino2-mb-63fccc",
+      "board": null,
+      "pdf": {
+        "name": "DELL_XPS_13_9350_AAZ80_LA-C881P_DINO2_MB_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "DELL XPS 13 9350 AAZ80 LA-C881P DINO2 MB Rev 1.0(A00) Schematics.pdf",
+        "size": 2035086,
+        "sha256": "62e16481fa15c5850c12301876cc839dbdff5bb6ba6cdebb36330d8bc8311208",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-9350-aaz80-la-c881p-dino2-mb-63fccc/DELL_XPS_13_9350_AAZ80_LA-C881P_DINO2_MB_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927711045
+      }
+    },
     {
       "id": "dell-xps-12-compal-la-9262p-rev-1-0-sche-5bb4e0",
       "title": "Dell XPS 12 Compal LA-9262P Rev 1.0 Schematics",
