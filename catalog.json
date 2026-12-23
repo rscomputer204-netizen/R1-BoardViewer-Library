@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:46:30Z",
+  "updated": "2026-12-23T14:46:39Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6220-inventec-aspen-uma-mv-r-776b46",
+      "title": "HP Compaq NC6220 INVENTEC ASPEN UMA MV REV AX1 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:46:34Z",
+      "updated": "2026-12-23T14:46:34Z",
+      "release_id": 494741539,
+      "tag": "m-hp-compaq-nc6220-inventec-aspen-uma-mv-r-776b46",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_NC6220_INVENTEC_ASPEN_UMA_MV_REV_AX1_Schematic.pdf",
+        "original_name": "HP Compaq NC6220 INVENTEC ASPEN UMA MV REV AX1 Schematic.pdf",
+        "size": 1005705,
+        "sha256": "2b0902bb36dae96b65c406f4b21335c05c4514212720afdaaeacfbf72d768a1c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6220-inventec-aspen-uma-mv-r-776b46/HP_Compaq_NC6220_INVENTEC_ASPEN_UMA_MV_REV_AX1_Schematic.pdf",
+        "asset_id": 928592748
+      }
+    },
     {
       "id": "hp-compaq-nc6220-inventec-aspen-discrete-bec381",
       "title": "HP Compaq nc6220 Inventec Aspen Discrete Si2 Shematic Rev X02",
