@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:20:51Z",
+  "updated": "2026-12-23T13:21:01Z",
   "models": [
+    {
+      "id": "gigabyte-945gcm-s2c-rev-1-02-60e754",
+      "title": "GIGABYTE 945GCM-S2C - REV 1.02",
+      "description": "",
+      "added": "2026-12-23T13:20:56Z",
+      "updated": "2026-12-23T13:20:56Z",
+      "release_id": 494620599,
+      "tag": "m-gigabyte-945gcm-s2c-rev-1-02-60e754",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_945GCM-S2C_-_REV_1.02.pdf",
+        "original_name": "GIGABYTE 945GCM-S2C - REV 1.02.pdf",
+        "size": 1499793,
+        "sha256": "f3ba0a4a1328d78488eda894f575c02a12149813c6d6e91d88ed57557ffce7b8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-945gcm-s2c-rev-1-02-60e754/GIGABYTE_945GCM-S2C_-_REV_1.02.pdf",
+        "asset_id": 928159223
+      }
+    },
     {
       "id": "gigabyte-945gcm-s2-rev-3-0-fed8cb",
       "title": "GIGABYTE 945GCM-S2 - REV 3.0",
