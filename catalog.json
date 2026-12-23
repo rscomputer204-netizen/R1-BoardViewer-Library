@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:24:11Z",
+  "updated": "2026-12-23T16:24:24Z",
   "models": [
+    {
+      "id": "snickers-6050a2635701-mb-a02-pdf-6da7d0",
+      "title": "SNICKERS_6050A2635701_MB_A02 PDF",
+      "description": "",
+      "added": "2026-12-23T16:24:20Z",
+      "updated": "2026-12-23T16:24:20Z",
+      "release_id": 494879931,
+      "tag": "m-snickers-6050a2635701-mb-a02-pdf-6da7d0",
+      "board": null,
+      "pdf": {
+        "name": "SNICKERS_6050A2635701_MB_A02_PDF.pdf",
+        "original_name": "SNICKERS_6050A2635701_MB_A02 PDF .pdf",
+        "size": 986585,
+        "sha256": "eb57b2bad361d6dba5f53c36d75733e62f3599a2d4a96c6e5c188e067b6642ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-snickers-6050a2635701-mb-a02-pdf-6da7d0/SNICKERS_6050A2635701_MB_A02_PDF.pdf",
+        "asset_id": 929091687
+      }
+    },
     {
       "id": "snickers-6050a2635701-mb-a02-boardview-83693b",
       "title": "SNICKERS 6050A2635701-MB-A02 Boardview",
