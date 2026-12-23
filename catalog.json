@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:23:07Z",
+  "updated": "2026-12-23T15:23:19Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6000-dv6700-quanta-at3-sch-dde226",
+      "title": "HP Pavilion DV6000_DV6700 Quanta AT3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:23:15Z",
+      "updated": "2026-12-23T15:23:15Z",
+      "release_id": 494795026,
+      "tag": "m-hp-pavilion-dv6000-dv6700-quanta-at3-sch-dde226",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV6000_DV6700_Quanta_AT3_Schematics.pdf",
+        "original_name": "HP Pavilion DV6000_DV6700 Quanta AT3 Schematics.pdf",
+        "size": 959096,
+        "sha256": "0c8032d07640172ec3e1a917b51f76a50d984cd072917850addd5740055e6554",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6000-dv6700-quanta-at3-sch-dde226/HP_Pavilion_DV6000_DV6700_Quanta_AT3_Schematics.pdf",
+        "asset_id": 928778539
+      }
+    },
     {
       "id": "hp-pavilion-dv6000-quanta-at6-intel-sche-1ab7eb",
       "title": "HP Pavilion DV6000 Quanta AT6 Intel Schematics",
