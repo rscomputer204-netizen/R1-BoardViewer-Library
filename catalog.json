@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:30:59Z",
+  "updated": "2026-12-23T11:31:13Z",
   "models": [
+    {
+      "id": "dell-n5110-m5110-wistron-queen-15-discre-435f15",
+      "title": "Dell N5110 M5110 Wistron Queen 15 Discrete UMA Rev A00 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:31:08Z",
+      "updated": "2026-12-23T11:31:08Z",
+      "release_id": 494477843,
+      "tag": "m-dell-n5110-m5110-wistron-queen-15-discre-435f15",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N5110_M5110_Wistron_Queen_15_Discrete_UMA_Rev_A00_Schematics.pdf",
+        "original_name": "Dell N5110 M5110 Wistron Queen 15 Discrete UMA Rev A00 Schematics.pdf",
+        "size": 1690709,
+        "sha256": "e586ed26de20fccef48f08fbea88d66613c9d0ab36b381a37cf9769a9ad90671",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5110-m5110-wistron-queen-15-discre-435f15/Dell_N5110_M5110_Wistron_Queen_15_Discrete_UMA_Rev_A00_Schematics.pdf",
+        "asset_id": 927635686
+      }
+    },
     {
       "id": "dell-n5050-dv15-uma-caruso15-hr-h00rx-re-ec41cb",
       "title": "Dell N5050 DV15 UMA Caruso15 HR H00RX Rev A00 MB 10316-1 Schematics",
