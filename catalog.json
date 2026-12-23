@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:40:29Z",
+  "updated": "2026-12-23T15:40:40Z",
   "models": [
+    {
+      "id": "hp-slate-12-pro-tablet-hp-pro-slate-12-t-aaee95",
+      "title": "HP Slate 12 Pro Tablet - HP Pro Slate 12 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:40:36Z",
+      "updated": "2026-12-23T15:40:36Z",
+      "release_id": 494819524,
+      "tag": "m-hp-slate-12-pro-tablet-hp-pro-slate-12-t-aaee95",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_12_Pro_Tablet_-_HP_Pro_Slate_12_Tablet_User_Guide.pdf",
+        "original_name": "HP Slate 12 Pro Tablet - HP Pro Slate 12 Tablet User Guide.pdf",
+        "size": 677260,
+        "sha256": "99b9665f2b8962ca62598eb9016cd456c2d367f341a8010a067fc406e59e4a90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-12-pro-tablet-hp-pro-slate-12-t-aaee95/HP_Slate_12_Pro_Tablet_-_HP_Pro_Slate_12_Tablet_User_Guide.pdf",
+        "asset_id": 928868353
+      }
+    },
     {
       "id": "hp-slate-10-plus-3700-tablet-hp-slate-10-069f69",
       "title": "HP Slate 10 Plus 3700 Tablet - HP Slate 10 Plus 3700 Tablet User Guide",
