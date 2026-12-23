@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:56:25Z",
+  "updated": "2026-12-23T16:56:35Z",
   "models": [
+    {
+      "id": "309-p3-dc4646",
+      "title": "309主板元件位号图（P3）",
+      "description": "",
+      "added": "2026-12-23T16:56:32Z",
+      "updated": "2026-12-23T16:56:32Z",
+      "release_id": 494922724,
+      "tag": "m-309-p3-dc4646",
+      "board": null,
+      "pdf": {
+        "name": "309_P3.pdf",
+        "original_name": "309主板元件位号图（P3）.pdf",
+        "size": 110113,
+        "sha256": "06c0c66b51bae9d09af6e0f7a157f7fadac78383a3f443dda3277a3cb8110bfd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-p3-dc4646/309_P3.pdf",
+        "asset_id": 929256357
+      }
+    },
     {
       "id": "309-p2-afaf7a",
       "title": "309主板元件位号图（P2）",
