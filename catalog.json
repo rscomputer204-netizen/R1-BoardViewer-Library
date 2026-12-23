@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:55Z",
+  "updated": "2026-12-23T12:15:10Z",
   "models": [
+    {
+      "id": "la-9934p-496e54",
+      "title": "LA-9934P",
+      "description": "",
+      "added": "2026-12-23T12:15:03Z",
+      "updated": "2026-12-23T12:15:03Z",
+      "release_id": 494531923,
+      "tag": "m-la-9934p-496e54",
+      "board": null,
+      "pdf": {
+        "name": "LA-9934P.pdf",
+        "original_name": "LA-9934P.pdf",
+        "size": 3933998,
+        "sha256": "15531471b6f8e2a53ef30076ced2d10df492ad3069911c0123634e8359a3b543",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-9934p-496e54/LA-9934P.pdf",
+        "asset_id": 927845544
+      }
+    },
     {
       "id": "la-9104p-la-9101p-top-aa32cd",
       "title": "LA-9104P LA-9101P TOP",
