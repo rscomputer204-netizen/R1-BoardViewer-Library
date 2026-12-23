@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:10:59Z",
+  "updated": "2026-12-23T12:11:11Z",
   "models": [
+    {
+      "id": "dell-alienwarem-15-r2-compal-edq51-la-h3-183639",
+      "title": "Dell Alienwarem 15 R2 Compal EDQ51 LA-H351P LA-F552P LA-F553P 1.0 (XA00)",
+      "description": "",
+      "added": "2026-12-23T12:11:04Z",
+      "updated": "2026-12-23T12:11:04Z",
+      "release_id": 494527130,
+      "tag": "m-dell-alienwarem-15-r2-compal-edq51-la-h3-183639",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienwarem_15_R2_Compal_EDQ51_LA-H351P_LA-F552P_LA-F553P_1.0_XA00.pdf",
+        "original_name": "Dell Alienwarem 15 R2 Compal EDQ51 LA-H351P LA-F552P LA-F553P 1.0 (XA00).pdf",
+        "size": 4743922,
+        "sha256": "08cbdc10080b13dee93325da6890ee30314328045eaed0856b1b210d225dcae5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienwarem-15-r2-compal-edq51-la-h3-183639/Dell_Alienwarem_15_R2_Compal_EDQ51_LA-H351P_LA-F552P_LA-F553P_1.0_XA00.pdf",
+        "asset_id": 927827057
+      }
+    },
     {
       "id": "cyborg-tgl-203067-1-rev-a00-2f46b6",
       "title": "Cyborg_TGL 203067-1 REV A00",
