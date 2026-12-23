@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:13:39Z",
+  "updated": "2026-12-23T15:13:51Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-17-quanta-r63-da0r63mb6f1-0740e2",
+      "title": "HP Pavilion 15 17 Quanta R63 DA0R63MB6F1 Schematic",
+      "description": "",
+      "added": "2026-12-23T15:13:46Z",
+      "updated": "2026-12-23T15:13:46Z",
+      "release_id": 494781318,
+      "tag": "m-hp-pavilion-15-17-quanta-r63-da0r63mb6f1-0740e2",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15_17_Quanta_R63_DA0R63MB6F1_Schematic.pdf",
+        "original_name": "HP Pavilion 15 17 Quanta R63 DA0R63MB6F1 Schematic.pdf",
+        "size": 1227978,
+        "sha256": "2f9e341ea6083262a0bfcd40e9ad20631aa2e1f0fcdbeef8a62a2af0c15c9fa1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-17-quanta-r63-da0r63mb6f1-0740e2/HP_Pavilion_15_17_Quanta_R63_DA0R63MB6F1_Schematic.pdf",
+        "asset_id": 928730742
+      }
+    },
     {
       "id": "hp-pavilion-14-quanta-u33-da0u33mb6d0-vo-1e430e",
       "title": "HP Pavilion 14 Quanta U33 DA0U33MB6D0 VOLKS PV schematics",
