@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:20:35Z",
+  "updated": "2026-12-23T11:20:45Z",
   "models": [
+    {
+      "id": "dell-latitude-e5440-compal-la-9832p-sche-b6eb04",
+      "title": "Dell Latitude E5440 Compal LA-9832p Schematics",
+      "description": "",
+      "added": "2026-12-23T11:20:40Z",
+      "updated": "2026-12-23T11:20:40Z",
+      "release_id": 494465304,
+      "tag": "m-dell-latitude-e5440-compal-la-9832p-sche-b6eb04",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5440_Compal_LA-9832p_Schematics.pdf",
+        "original_name": "Dell Latitude E5440 Compal LA-9832p Schematics.pdf",
+        "size": 1301014,
+        "sha256": "dd9f76a4184a20befc91b464d6f43784cf13432bc667bd6d3e0a43106a196bb3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5440-compal-la-9832p-sche-b6eb04/Dell_Latitude_E5440_Compal_LA-9832p_Schematics.pdf",
+        "asset_id": 927588200
+      }
+    },
     {
       "id": "dell-latitude-e5430-korbel-14-uma-compal-704128",
       "title": "Dell Latitude E5430 Korbel 14 UMA Compal LA-7903P Rev 1.0 (A00) Schematics",
