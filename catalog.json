@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:24:24Z",
+  "updated": "2026-12-23T16:24:39Z",
   "models": [
+    {
+      "id": "vsip-info-quanta-bd1-r3b-schematics-da0w-42c353",
+      "title": "vsip.info_quanta-bd1-r3b-schematics-da0wj1mb6f0-pdf-free",
+      "description": "",
+      "added": "2026-12-23T16:24:33Z",
+      "updated": "2026-12-23T16:24:33Z",
+      "release_id": 494880235,
+      "tag": "m-vsip-info-quanta-bd1-r3b-schematics-da0w-42c353",
+      "board": null,
+      "pdf": {
+        "name": "vsip.info_quanta-bd1-r3b-schematics-da0wj1mb6f0-pdf-free.pdf",
+        "original_name": "vsip.info_quanta-bd1-r3b-schematics-da0wj1mb6f0-pdf-free.pdf",
+        "size": 1928320,
+        "sha256": "cfb3aceda3bc4599513eb245827de1da68956e097f3397e8c3148e6aea8ca441",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vsip-info-quanta-bd1-r3b-schematics-da0w-42c353/vsip.info_quanta-bd1-r3b-schematics-da0wj1mb6f0-pdf-free.pdf",
+        "asset_id": 929093136
+      }
+    },
     {
       "id": "snickers-6050a2635701-mb-a02-pdf-6da7d0",
       "title": "SNICKERS_6050A2635701_MB_A02 PDF",
