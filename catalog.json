@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:29Z",
+  "updated": "2026-12-23T11:47:38Z",
   "models": [
+    {
+      "id": "dell-xps-13-9380-la-e672p-schematic-11e480",
+      "title": "Dell XPS 13 9380 LA-E672P Schematic",
+      "description": "",
+      "added": "2026-12-23T11:47:34Z",
+      "updated": "2026-12-23T11:47:34Z",
+      "release_id": 494497823,
+      "tag": "m-dell-xps-13-9380-la-e672p-schematic-11e480",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_13_9380_LA-E672P_Schematic.pdf",
+        "original_name": "Dell XPS 13 9380 LA-E672P Schematic.pdf",
+        "size": 2354276,
+        "sha256": "2c7290fed8d10b5f63468d80d0216a6ca55d786f7aa9d328dff18b0ca5738c3f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-9380-la-e672p-schematic-11e480/Dell_XPS_13_9380_LA-E672P_Schematic.pdf",
+        "asset_id": 927714172
+      }
+    },
     {
       "id": "dell-xps-13-9365-baz80-caz80-la-d781p-sc-5cb8be",
       "title": "DELL XPS 13 9365 BAZ80 CAZ80 LA-D781P Schematic",
