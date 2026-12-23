@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:10:22Z",
+  "updated": "2026-12-23T15:10:33Z",
   "models": [
+    {
+      "id": "hp-mini-700-inventec-harbour-pv-2-rev-a0-9de479",
+      "title": "HP Mini 700 Inventec HARBOUR PV-2 Rev A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:10:29Z",
+      "updated": "2026-12-23T15:10:29Z",
+      "release_id": 494776473,
+      "tag": "m-hp-mini-700-inventec-harbour-pv-2-rev-a0-9de479",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_700_Inventec_HARBOUR_PV-2_Rev_A02_Schematics.pdf",
+        "original_name": "HP Mini 700 Inventec HARBOUR PV-2 Rev A02 Schematics.pdf",
+        "size": 682548,
+        "sha256": "8c2f44f33a3b70cac79a7b7930f61c28de06e138c59d140a4f91ab7488deeff1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-700-inventec-harbour-pv-2-rev-a0-9de479/HP_Mini_700_Inventec_HARBOUR_PV-2_Rev_A02_Schematics.pdf",
+        "asset_id": 928714530
+      }
+    },
     {
       "id": "hp-mini-311-pavilion-dm1-quanta-fp7-culv-2fb4b7",
       "title": "HP Mini 311 Pavilion DM1 Quanta FP7 CULV Rev 1A Schematics",
