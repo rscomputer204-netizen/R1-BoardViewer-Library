@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:31:29Z",
+  "updated": "2026-12-23T17:31:41Z",
   "models": [
+    {
+      "id": "cat-b100-9178e4",
+      "title": "CAT B100",
+      "description": "",
+      "added": "2026-12-23T17:31:37Z",
+      "updated": "2026-12-23T17:31:37Z",
+      "release_id": 494968784,
+      "tag": "m-cat-b100-9178e4",
+      "board": null,
+      "pdf": {
+        "name": "CAT_B100.pdf",
+        "original_name": "CAT B100.pdf",
+        "size": 750229,
+        "sha256": "b258b933c5335bc8fa338c57447dbf6fc7d19377a756301b6fd59bc953bd2a7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-b100-9178e4/CAT_B100.pdf",
+        "asset_id": 929436764
+      }
+    },
     {
       "id": "cat-b30-a6210b",
       "title": "CAT B30",
