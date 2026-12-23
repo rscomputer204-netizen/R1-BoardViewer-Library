@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:20:57Z",
+  "updated": "2026-12-23T15:21:08Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv8-quanta-ut8a-v2-0-morpheu-93b332",
+      "title": "HP Pavilion DV8 Quanta UT8A V2.0 Morpheus Rev 3A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:21:04Z",
+      "updated": "2026-12-23T15:21:04Z",
+      "release_id": 494791891,
+      "tag": "m-hp-pavilion-dv8-quanta-ut8a-v2-0-morpheu-93b332",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV8_Quanta_UT8A_V2.0_Morpheus_Rev_3A_Schematics.pdf",
+        "original_name": "HP Pavilion DV8 Quanta UT8A V2.0 Morpheus Rev 3A Schematics.pdf",
+        "size": 1202314,
+        "sha256": "ca241e23c54e88465a9e9350b2d780e3108ab4fe08d24fee7b081b7290a88513",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv8-quanta-ut8a-v2-0-morpheu-93b332/HP_Pavilion_DV8_Quanta_UT8A_V2.0_Morpheus_Rev_3A_Schematics.pdf",
+        "asset_id": 928767349
+      }
+    },
     {
       "id": "hp-pavilion-dv7-quanta-sa1-rev-2a-schema-709a8f",
       "title": "HP Pavilion DV7 QUANTA SA1 Rev 2A Schematics",
