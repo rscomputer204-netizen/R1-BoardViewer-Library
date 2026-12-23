@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:54:45Z",
+  "updated": "2026-12-23T18:54:58Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-a1278-820-2530-boar-256360",
+      "title": "Apple Macbook Pro 13 A1278 820-2530 BoardView",
+      "description": "",
+      "added": "2026-12-23T18:54:53Z",
+      "updated": "2026-12-23T18:54:53Z",
+      "release_id": 495076724,
+      "tag": "m-apple-macbook-pro-13-a1278-820-2530-boar-256360",
+      "board": {
+        "name": "Apple_Macbook_Pro_13_A1278_820-2530_BoardView.brd",
+        "original_name": "Apple Macbook Pro 13 A1278 820-2530 BoardView.brd",
+        "size": 465874,
+        "sha256": "1f93798e62dc735b6ae082dc58817263249ac5c9375be837c5699a06b044f68f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-a1278-820-2530-boar-256360/Apple_Macbook_Pro_13_A1278_820-2530_BoardView.brd",
+        "asset_id": 929835489
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-13-a1278-2-4ghz-intel-ab7876",
       "title": "Apple MacBook Pro 13 A1278 2.4ghz Intel 820-2936-A BoardView",
