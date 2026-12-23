@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:18:37Z",
+  "updated": "2026-12-23T12:18:53Z",
   "models": [
+    {
+      "id": "wistron-broadmoor-15-qn20-p1-203061-1-pd-759187",
+      "title": "Wistron BROADMOOR 15 QN20-P1 203061 -1 PDF",
+      "description": "",
+      "added": "2026-12-23T12:18:45Z",
+      "updated": "2026-12-23T12:18:45Z",
+      "release_id": 494536629,
+      "tag": "m-wistron-broadmoor-15-qn20-p1-203061-1-pd-759187",
+      "board": null,
+      "pdf": {
+        "name": "Wistron_BROADMOOR_15_QN20-P1_203061_-1_PDF.pdf",
+        "original_name": "Wistron BROADMOOR 15 QN20-P1 203061 -1 PDF .pdf",
+        "size": 7349369,
+        "sha256": "7b78c214201d7a2aecbd2aaf570b6198b7c4623e5dbd2dd7782bf295dc3775c2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-broadmoor-15-qn20-p1-203061-1-pd-759187/Wistron_BROADMOOR_15_QN20-P1_203061_-1_PDF.pdf",
+        "asset_id": 927863124
+      }
+    },
     {
       "id": "vegas-turis-skl-kbl-15341-1-91n85-bdv-10e493",
       "title": "VEGAS TURIS SKL-KBL 15341-1 91N85 BDV",
