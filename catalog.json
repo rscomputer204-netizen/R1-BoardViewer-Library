@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:29:59Z",
+  "updated": "2026-12-23T18:30:10Z",
   "models": [
+    {
+      "id": "acer-aspire-es1-572-compal-b5w1s-la-d671-4c4f32",
+      "title": "Acer Aspire ES1-572 Compal B5W1S LA-D671P",
+      "description": "",
+      "added": "2026-12-23T18:30:06Z",
+      "updated": "2026-12-23T18:30:06Z",
+      "release_id": 495044226,
+      "tag": "m-acer-aspire-es1-572-compal-b5w1s-la-d671-4c4f32",
+      "board": {
+        "name": "Acer_Aspire_ES1-572_Compal_B5W1S_LA-D671P.bdv",
+        "original_name": "Acer Aspire ES1-572 Compal B5W1S LA-D671P.bdv",
+        "size": 705666,
+        "sha256": "081f1476a44d49acf2a1903c9f5d359434a4409bef64933895e076e94362cb3d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-es1-572-compal-b5w1s-la-d671-4c4f32/Acer_Aspire_ES1-572_Compal_B5W1S_LA-D671P.bdv",
+        "asset_id": 929719152
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-es1-531-wistron-domino-ba-14-ae93ee",
       "title": "Acer Aspire ES1-531 WISTRON Domino_BA 14285-1",
