@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:21:20Z",
+  "updated": "2026-12-23T15:21:32Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv2000-965gm-wistron-pamirs-343cac",
+      "title": "HP Pavilion DV2000 (965GM) WISTRON PAMIRS UMA 06228 REV SB Schematics",
+      "description": "",
+      "added": "2026-12-23T15:21:28Z",
+      "updated": "2026-12-23T15:21:28Z",
+      "release_id": 494792460,
+      "tag": "m-hp-pavilion-dv2000-965gm-wistron-pamirs-343cac",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV2000_965GM_WISTRON_PAMIRS_UMA_06228_REV_SB_Schematics.pdf",
+        "original_name": "HP Pavilion DV2000 (965GM) WISTRON PAMIRS UMA 06228 REV SB Schematics.pdf",
+        "size": 845730,
+        "sha256": "b399590a5cf37a43fd227144ddd5862e2c77396c18aaca09acdabd139f48526f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv2000-965gm-wistron-pamirs-343cac/HP_Pavilion_DV2000_965GM_WISTRON_PAMIRS_UMA_06228_REV_SB_Schematics.pdf",
+        "asset_id": 928769117
+      }
+    },
     {
       "id": "hp-pavilion-dv1600-dv1700-quanta-ct6-rev-1a9819",
       "title": "HP Pavilion dv1600 dv1700 Quanta CT6 Rev 1B Schematics",
