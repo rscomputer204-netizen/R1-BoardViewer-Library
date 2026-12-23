@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:42:32Z",
+  "updated": "2026-12-23T13:42:43Z",
   "models": [
+    {
+      "id": "gigabyte-ga-970a-ds3p-r1-0-boardview-b06691",
+      "title": "Gigabyte GA-970A-DS3P r1.0 boardview",
+      "description": "",
+      "added": "2026-12-23T13:42:39Z",
+      "updated": "2026-12-23T13:42:39Z",
+      "release_id": 494650734,
+      "tag": "m-gigabyte-ga-970a-ds3p-r1-0-boardview-b06691",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-970A-DS3P_r1.0_boardview.pdf",
+        "original_name": "Gigabyte GA-970A-DS3P r1.0 boardview.pdf",
+        "size": 107591,
+        "sha256": "02f5260fb6b05db8155d0c96ea9c1c84ffa9bbedea3473c329f0093832828624",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-970a-ds3p-r1-0-boardview-b06691/Gigabyte_GA-970A-DS3P_r1.0_boardview.pdf",
+        "asset_id": 928268729
+      }
+    },
     {
       "id": "gigabyte-ga-970a-ds3-rev-1-0-pdf-boardvi-48d4f9",
       "title": "GIGABYTE GA-970A-DS3 REV 1.0 (PDF BOARDVIEW)",
