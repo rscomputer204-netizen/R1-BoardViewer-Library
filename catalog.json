@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:35:49Z",
+  "updated": "2026-12-23T18:36:02Z",
   "models": [
+    {
+      "id": "aspire-e1-572-acer-compal-la-b161p-board-11d8c6",
+      "title": "Aspire E1-572 Acer Compal LA-B161P boardview",
+      "description": "",
+      "added": "2026-12-23T18:35:57Z",
+      "updated": "2026-12-23T18:35:57Z",
+      "release_id": 495051351,
+      "tag": "m-aspire-e1-572-acer-compal-la-b161p-board-11d8c6",
+      "board": {
+        "name": "Aspire_E1-572_Acer_Compal_LA-B161P_boardview.bdv",
+        "original_name": "Aspire E1-572 Acer Compal LA-B161P boardview.bdv",
+        "size": 591204,
+        "sha256": "d93b9f06fb1dcfc2dee1caa965685c0437d986c7e13daaaaefbdde38da3b35be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-e1-572-acer-compal-la-b161p-board-11d8c6/Aspire_E1-572_Acer_Compal_LA-B161P_boardview.bdv",
+        "asset_id": 929747216
+      },
+      "pdf": null
+    },
     {
       "id": "aspire-a315-31-quanta-z8p-bv-709554",
       "title": "Aspire A315-31 Quanta Z8P BV",
