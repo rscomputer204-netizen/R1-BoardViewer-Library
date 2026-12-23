@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:54:32Z",
+  "updated": "2026-12-23T15:54:49Z",
   "models": [
+    {
+      "id": "quanta-0p5d-bdv-4949e3",
+      "title": "QUANTA 0P5D (BDV)",
+      "description": "",
+      "added": "2026-12-23T15:54:39Z",
+      "updated": "2026-12-23T15:54:39Z",
+      "release_id": 494839291,
+      "tag": "m-quanta-0p5d-bdv-4949e3",
+      "board": {
+        "name": "QUANTA_0P5D_BDV.cad",
+        "original_name": "QUANTA 0P5D (BDV).cad",
+        "size": 1764519,
+        "sha256": "28c115ae60d5a5bdf08d0e49375e249fd0e6c9d4ffe194e6b6ea526177bf1e16",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-0p5d-bdv-4949e3/QUANTA_0P5D_BDV.cad",
+        "asset_id": 928940072
+      },
+      "pdf": null
+    },
     {
       "id": "qu-anta-ql8-642c9e",
       "title": "QU ANTA QL8",
