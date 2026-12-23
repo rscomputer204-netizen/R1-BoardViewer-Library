@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:11:51Z",
+  "updated": "2026-12-23T13:12:05Z",
   "models": [
+    {
+      "id": "gigabyte-8i845gvm-rz-rev-1-0-361d8e",
+      "title": "GIGABYTE 8I845GVM-RZ - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:11:59Z",
+      "updated": "2026-12-23T13:11:59Z",
+      "release_id": 494607604,
+      "tag": "m-gigabyte-8i845gvm-rz-rev-1-0-361d8e",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8I845GVM-RZ_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8I845GVM-RZ - REV 1.0.pdf",
+        "size": 1291253,
+        "sha256": "2ca6193f41786a495596d6fa49eef051a5d9e212cbfc8be178ae7574a3cec5ef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8i845gvm-rz-rev-1-0-361d8e/GIGABYTE_8I845GVM-RZ_-_REV_1.0.pdf",
+        "asset_id": 928116332
+      }
+    },
     {
       "id": "gigabyte-8i845ge-rz-rev-1-02-3965c5",
       "title": "GIGABYTE 8I845GE-RZ - REV 1.02",
