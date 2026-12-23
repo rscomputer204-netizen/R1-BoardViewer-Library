@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:07:24Z",
+  "updated": "2026-12-23T16:07:38Z",
   "models": [
+    {
+      "id": "quanta-jm5b-rev-3a-8cbcc0",
+      "title": "QUANTA JM5B - REV 3A",
+      "description": "",
+      "added": "2026-12-23T16:07:32Z",
+      "updated": "2026-12-23T16:07:32Z",
+      "release_id": 494856880,
+      "tag": "m-quanta-jm5b-rev-3a-8cbcc0",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_JM5B_-_REV_3A.pdf",
+        "original_name": "QUANTA JM5B - REV 3A.pdf",
+        "size": 1246084,
+        "sha256": "8879a06f74f9bde29e2e558951b4e2de956bc215c7bd0a80142609f1c096693f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-jm5b-rev-3a-8cbcc0/QUANTA_JM5B_-_REV_3A.pdf",
+        "asset_id": 929006428
+      }
+    },
     {
       "id": "quanta-jm3-rev-0-2-power-sequence-1c9489",
       "title": "QUANTA JM3 REV 0.2 (POWER SEQUENCE)",
