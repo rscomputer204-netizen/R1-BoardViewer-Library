@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:11:55Z",
+  "updated": "2026-12-23T17:12:06Z",
   "models": [
+    {
+      "id": "amd-nb2770-pcb-mb-mb-v4-a-b5b399",
+      "title": "AMD_华勤_NB2770_PCB_MB_器件位号图_MB_V4_A",
+      "description": "",
+      "added": "2026-12-23T17:12:02Z",
+      "updated": "2026-12-23T17:12:02Z",
+      "release_id": 494943183,
+      "tag": "m-amd-nb2770-pcb-mb-mb-v4-a-b5b399",
+      "board": null,
+      "pdf": {
+        "name": "AMD_NB2770_PCB_MB_MB_V4_A.pdf",
+        "original_name": "AMD_华勤_NB2770_PCB_MB_器件位号图_MB_V4_A.pdf",
+        "size": 648228,
+        "sha256": "b74e54a9f58f08d0d324c8f50f52d9d0bd837dddb2b54949c63e342e898a17f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-amd-nb2770-pcb-mb-mb-v4-a-b5b399/AMD_NB2770_PCB_MB_MB_V4_A.pdf",
+        "asset_id": 929338376
+      }
+    },
     {
       "id": "amd-nb2770-pcb-mb-xma2007-bb-5-227cd5",
       "title": "AMD_华勤_NB2770_PCB_MB(小米XMA2007-BB)锐龙5",
