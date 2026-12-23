@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:44:20Z",
+  "updated": "2026-12-23T13:44:33Z",
   "models": [
+    {
+      "id": "gigabyte-ga-990fxa-ud3-rev-3-02-53da3e",
+      "title": "Gigabyte GA-990FXA-UD3 Rev 3.02",
+      "description": "",
+      "added": "2026-12-23T13:44:27Z",
+      "updated": "2026-12-23T13:44:27Z",
+      "release_id": 494653184,
+      "tag": "m-gigabyte-ga-990fxa-ud3-rev-3-02-53da3e",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-990FXA-UD3_Rev_3.02.pdf",
+        "original_name": "Gigabyte GA-990FXA-UD3 Rev 3.02.pdf",
+        "size": 1007518,
+        "sha256": "6e3105122b9bc892d9abf9fbfc7fa43e850e71daa661b98d227f3804d9644277",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-990fxa-ud3-rev-3-02-53da3e/Gigabyte_GA-990FXA-UD3_Rev_3.02.pdf",
+        "asset_id": 928277514
+      }
+    },
     {
       "id": "gigabyte-ga-990fxa-ud3-rev-1-2-7040ee",
       "title": "Gigabyte GA-990FXA-UD3 Rev 1.2",
