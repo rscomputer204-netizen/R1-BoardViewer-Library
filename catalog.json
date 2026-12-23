@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:29:42Z",
+  "updated": "2026-12-23T15:29:53Z",
   "models": [
+    {
+      "id": "hp-probook-440-g3-quanta-x61c-dax61cmb6c-6dc67d",
+      "title": "HP Probook 440 G3 Quanta X61C DAX61CMB6C0 REV C PDF",
+      "description": "",
+      "added": "2026-12-23T15:29:49Z",
+      "updated": "2026-12-23T15:29:49Z",
+      "release_id": 494804058,
+      "tag": "m-hp-probook-440-g3-quanta-x61c-dax61cmb6c-6dc67d",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_440_G3_Quanta_X61C_DAX61CMB6C0_REV_C_PDF.pdf",
+        "original_name": "HP Probook 440 G3 Quanta X61C DAX61CMB6C0 REV C PDF .pdf",
+        "size": 1131082,
+        "sha256": "ae26b3d8d2fffb1976e272ac0725b6b2d3d282eb96f1b4b585323ba5a3af7df7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g3-quanta-x61c-dax61cmb6c-6dc67d/HP_Probook_440_G3_Quanta_X61C_DAX61CMB6C0_REV_C_PDF.pdf",
+        "asset_id": 928812955
+      }
+    },
     {
       "id": "hp-probook-440-g3-dax61cmb6c0-x61c-mb-c-bb1b3d",
       "title": "HP Probook 440 G3 DAX61CMB6C0 X61C-MB-C BOARDVIEW (BDV)",
