@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:47:35Z",
+  "updated": "2026-12-23T07:47:43Z",
   "models": [
+    {
+      "id": "asus-t76j-w7j-rev2-0-schematic-diagram-7bec54",
+      "title": "ASUS T76J W7J Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:47:40Z",
+      "updated": "2026-12-23T07:47:40Z",
+      "release_id": 494202261,
+      "tag": "m-asus-t76j-w7j-rev2-0-schematic-diagram-7bec54",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T76J_W7J_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS T76J W7J Rev2.0 Schematic Diagram.pdf",
+        "size": 3231313,
+        "sha256": "7238b09705da415b96dbcb1f9ea5a4be8ecbc57ed8b2ebab9278e7fb60e95607",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t76j-w7j-rev2-0-schematic-diagram-7bec54/ASUS_T76J_W7J_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926588360
+      }
+    },
     {
       "id": "asus-t75al2-rev-6-0-bb638a",
       "title": "ASUS T75AL2 REV 6.0",
