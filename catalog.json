@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:52:20Z",
+  "updated": "2026-12-23T18:52:30Z",
   "models": [
+    {
+      "id": "apple-macbook-air-11-a1465-820-3435-b-bo-a4f418",
+      "title": "Apple MacBook Air 11 A1465 820-3435-B BoardView",
+      "description": "",
+      "added": "2026-12-23T18:52:27Z",
+      "updated": "2026-12-23T18:52:27Z",
+      "release_id": 495073564,
+      "tag": "m-apple-macbook-air-11-a1465-820-3435-b-bo-a4f418",
+      "board": {
+        "name": "Apple_MacBook_Air_11_A1465_820-3435-B_BoardView.brd",
+        "original_name": "Apple MacBook Air 11 A1465 820-3435-B BoardView.brd",
+        "size": 530462,
+        "sha256": "598f9c9e2da6439872bd9bd25920c32fcb7acc514db10e224e1794dcfe589182",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-11-a1465-820-3435-b-bo-a4f418/Apple_MacBook_Air_11_A1465_820-3435-B_BoardView.brd",
+        "asset_id": 929823975
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-11-a1465-820-3208-a-bo-b331fe",
       "title": "Apple Macbook Air 11 A1465 820-3208-A BoardView",
