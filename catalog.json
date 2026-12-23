@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:54:20Z",
+  "updated": "2026-12-23T15:54:32Z",
   "models": [
+    {
+      "id": "qu-anta-ql8-642c9e",
+      "title": "QU ANTA QL8",
+      "description": "",
+      "added": "2026-12-23T15:54:27Z",
+      "updated": "2026-12-23T15:54:27Z",
+      "release_id": 494839010,
+      "tag": "m-qu-anta-ql8-642c9e",
+      "board": null,
+      "pdf": {
+        "name": "QU_ANTA_QL8.pdf",
+        "original_name": "QU ANTA QL8.pdf",
+        "size": 781510,
+        "sha256": "114f5610e29fb31046aedfd0f12ee04f2739a1b0e52a2180762f1922467beb4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-qu-anta-ql8-642c9e/QU_ANTA_QL8.pdf",
+        "asset_id": 928938942
+      }
+    },
     {
       "id": "qd-y0de-mb-1497dc",
       "title": "QD-Y0DE-MB",
