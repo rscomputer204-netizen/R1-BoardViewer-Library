@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:11Z",
+  "updated": "2026-12-23T08:15:19Z",
   "models": [
+    {
+      "id": "g60j-unlocked-48434d",
+      "title": "g60j-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:15:15Z",
+      "updated": "2026-12-23T08:15:15Z",
+      "release_id": 494231234,
+      "tag": "m-g60j-unlocked-48434d",
+      "board": null,
+      "pdf": {
+        "name": "g60j-unlocked.pdf",
+        "original_name": "g60j-unlocked.pdf",
+        "size": 1152638,
+        "sha256": "7a30ff5cdec049d1660a87df3a34033eca6b0447d78c0456f846e8c7a2d9d790",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g60j-unlocked-48434d/g60j-unlocked.pdf",
+        "asset_id": 926705181
+      }
+    },
     {
       "id": "g1s-unlocked-d36e10",
       "title": "g1s-unlocked",
