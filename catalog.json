@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:15Z",
+  "updated": "2026-12-23T08:11:23Z",
   "models": [
+    {
+      "id": "compal-la-4494p-0904-as4736-cae4bf",
+      "title": "Compal LA-4494P_0904(As4736)",
+      "description": "",
+      "added": "2026-12-23T08:11:19Z",
+      "updated": "2026-12-23T08:11:19Z",
+      "release_id": 494226841,
+      "tag": "m-compal-la-4494p-0904-as4736-cae4bf",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-4494P_0904_As4736.pdf",
+        "original_name": "Compal LA-4494P_0904(As4736).pdf",
+        "size": 2942895,
+        "sha256": "a123e917ecf8d48f5da8b1eaece1e8dae06e20444f57950d73668e8c8cd8af90",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-4494p-0904-as4736-cae4bf/Compal_LA-4494P_0904_As4736.pdf",
+        "asset_id": 926688188
+      }
+    },
     {
       "id": "c90s-110c45",
       "title": "C90S",
