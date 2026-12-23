@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:10Z",
+  "updated": "2026-12-23T14:47:22Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6400-compal-la-2952p-schemat-1dd949",
+      "title": "HP Compaq NC6400 (Compal LA-2952P) schematics",
+      "description": "",
+      "added": "2026-12-23T14:47:17Z",
+      "updated": "2026-12-23T14:47:17Z",
+      "release_id": 494742584,
+      "tag": "m-hp-compaq-nc6400-compal-la-2952p-schemat-1dd949",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_NC6400_Compal_LA-2952P_schematics.pdf",
+        "original_name": "HP Compaq NC6400 (Compal LA-2952P) schematics.pdf",
+        "size": 1275383,
+        "sha256": "d493c50b9f95e25381cc86dca547ccfc058efbc38307598a851a36ef720f2107",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6400-compal-la-2952p-schemat-1dd949/HP_Compaq_NC6400_Compal_LA-2952P_schematics.pdf",
+        "asset_id": 928595868
+      }
+    },
     {
       "id": "hp-compaq-nc6230-inventec-vail-si2-rev-a-87461b",
       "title": "HP COMPAQ NC6230 INVENTEC VAIL SI2 REV AX2 Schematic",
