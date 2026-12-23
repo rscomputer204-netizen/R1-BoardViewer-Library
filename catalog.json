@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:42:45Z",
+  "updated": "2026-12-23T15:42:56Z",
   "models": [
+    {
+      "id": "hp-tablet-7-g2-1311nf-hp-7-g2-tablet-use-f79f45",
+      "title": "HP Tablet 7 G2 1311nf - HP 7 G2 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:42:52Z",
+      "updated": "2026-12-23T15:42:52Z",
+      "release_id": 494822565,
+      "tag": "m-hp-tablet-7-g2-1311nf-hp-7-g2-tablet-use-f79f45",
+      "board": null,
+      "pdf": {
+        "name": "HP_Tablet_7_G2_1311nf_-_HP_7_G2_Tablet_User_Guide.pdf",
+        "original_name": "HP Tablet 7 G2 1311nf - HP 7 G2 Tablet User Guide.pdf",
+        "size": 121161,
+        "sha256": "f0016f53dae000887eb9fc6e3f5580fbfbe2846afffe80399b472039472c796e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-tablet-7-g2-1311nf-hp-7-g2-tablet-use-f79f45/HP_Tablet_7_G2_1311nf_-_HP_7_G2_Tablet_User_Guide.pdf",
+        "asset_id": 928879337
+      }
+    },
     {
       "id": "hp-stream-notebook-11-da0y0hmb6f0-quanta-24bfb3",
       "title": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H",
