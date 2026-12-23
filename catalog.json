@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:01:42Z",
+  "updated": "2026-12-23T16:01:57Z",
   "models": [
+    {
+      "id": "quanta-fm7-ver-d3b-7d8a42",
+      "title": "QUANTA FM7 VER D3B",
+      "description": "",
+      "added": "2026-12-23T16:01:51Z",
+      "updated": "2026-12-23T16:01:51Z",
+      "release_id": 494849186,
+      "tag": "m-quanta-fm7-ver-d3b-7d8a42",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FM7_VER_D3B.pdf",
+        "original_name": "QUANTA FM7 VER D3B.pdf",
+        "size": 964038,
+        "sha256": "70ca2b8af58a886a8b41952db1b64d29dfbc1772f88e3165dd036e570dfa1bab",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fm7-ver-d3b-7d8a42/QUANTA_FM7_VER_D3B.pdf",
+        "asset_id": 928976997
+      }
+    },
     {
       "id": "quanta-fl5-mariana-3-0-rev-1a-lenovo-ide-13fefd",
       "title": "QUANTA FL5 MARIANA 3.0 REV 1A (LENOVO IDEAPAD S10-3)",
