@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:38:57Z",
+  "updated": "2026-12-23T10:39:06Z",
   "models": [
+    {
+      "id": "dell-1450-h830-l-uma-schematics-bec750",
+      "title": "Dell 1450 H830-L UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T10:39:02Z",
+      "updated": "2026-12-23T10:39:02Z",
+      "release_id": 494412975,
+      "tag": "m-dell-1450-h830-l-uma-schematics-bec750",
+      "board": null,
+      "pdf": {
+        "name": "Dell_1450_H830-L_UMA_Schematics.pdf",
+        "original_name": "Dell 1450 H830-L UMA Schematics.pdf",
+        "size": 746712,
+        "sha256": "be08fce827659b4c9a55eed0ddcb1c5837d0977e05ec9d64d6e1cabf5da651ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1450-h830-l-uma-schematics-bec750/Dell_1450_H830-L_UMA_Schematics.pdf",
+        "asset_id": 927383652
+      }
+    },
     {
       "id": "dell-1000-1501-kirin-fx2-quanta-schemati-4ee2e6",
       "title": "Dell 1000 1501 Kirin FX2 Quanta Schematics",
