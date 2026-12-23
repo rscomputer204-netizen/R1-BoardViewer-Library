@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:35:23Z",
+  "updated": "2026-12-23T11:35:37Z",
   "models": [
+    {
+      "id": "dell-studio-1735-quanta-gm3-b-rev-2a-sch-72eef0",
+      "title": "Dell Studio 1735 Quanta GM3(B) Rev 2A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:35:30Z",
+      "updated": "2026-12-23T11:35:30Z",
+      "release_id": 494483307,
+      "tag": "m-dell-studio-1735-quanta-gm3-b-rev-2a-sch-72eef0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Studio_1735_Quanta_GM3_B_Rev_2A_Schematics.pdf",
+        "original_name": "Dell Studio 1735 Quanta GM3(B) Rev 2A Schematics.pdf",
+        "size": 1461389,
+        "sha256": "94b0d2cc26199a2fca04858f2204df1911ebfc0e59aeb47301caf43828bdc4fd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-studio-1735-quanta-gm3-b-rev-2a-sch-72eef0/Dell_Studio_1735_Quanta_GM3_B_Rev_2A_Schematics.pdf",
+        "asset_id": 927655918
+      }
+    },
     {
       "id": "dell-studio-1569-quamta-rm6-intel-uma-an-e57470",
       "title": "Dell Studio 1569 Quamta RM6 Intel UMA and Discrete GFX Rev 1A Schematics",
