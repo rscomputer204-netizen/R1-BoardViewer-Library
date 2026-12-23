@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:30:50Z",
+  "updated": "2026-12-23T14:31:01Z",
   "models": [
+    {
+      "id": "hp-15-r-series-hp-250-g3-compal-zso4050-752288",
+      "title": "HP 15 R Series HP 250 G3 Compal ZSO4050 LA-A998P LA-A999p Ver 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:30:57Z",
+      "updated": "2026-12-23T14:30:57Z",
+      "release_id": 494718486,
+      "tag": "m-hp-15-r-series-hp-250-g3-compal-zso4050-752288",
+      "board": null,
+      "pdf": {
+        "name": "HP_15_R_Series_HP_250_G3_Compal_ZSO4050_LA-A998P_LA-A999p_Ver_0.1_Schematics.pdf",
+        "original_name": "HP 15 R Series HP 250 G3 Compal ZSO4050 LA-A998P LA-A999p Ver 0.1 Schematics.pdf",
+        "size": 1220806,
+        "sha256": "47c879e3041f7087d7f81f03964557fe631c6bde8034d295059997fc6622ec0e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-r-series-hp-250-g3-compal-zso4050-752288/HP_15_R_Series_HP_250_G3_Compal_ZSO4050_LA-A998P_LA-A999p_Ver_0.1_Schematics.pdf",
+        "asset_id": 928514357
+      }
+    },
     {
       "id": "hp-15-quanta-y19c-y11a-vine-y33-pv-day11-20ea1b",
       "title": "HP 15 Quanta Y19C Y11A VINE Y33 PV DAY11AMB6E0 IT8987E Schematics",
