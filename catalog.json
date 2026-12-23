@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:40:03Z",
+  "updated": "2026-12-23T08:40:12Z",
   "models": [
+    {
+      "id": "compal-la-1591-r2-0-schematics-150367",
+      "title": "COMPAL LA-1591 R2.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:40:09Z",
+      "updated": "2026-12-23T08:40:09Z",
+      "release_id": 494260481,
+      "tag": "m-compal-la-1591-r2-0-schematics-150367",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1591_R2.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1591 R2.0 SCHEMATICS.pdf",
+        "size": 1023150,
+        "sha256": "33925055e734d06efd27ddc6cbfb06c3541bb14f7d1d50ca30e7f4ce9f7d0cd9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1591-r2-0-schematics-150367/COMPAL_LA-1591_R2.0_SCHEMATICS.pdf",
+        "asset_id": 926819080
+      }
+    },
     {
       "id": "compal-la-1571-r1-0-schematics-5400a2",
       "title": "COMPAL LA-1571 R1.0 SCHEMATICS",
