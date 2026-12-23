@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:26:40Z",
+  "updated": "2026-12-23T18:26:50Z",
   "models": [
+    {
+      "id": "acer-5750-5755-la-6901p-boardview-1f54ff",
+      "title": "Acer 5750 5755 LA-6901P boardview",
+      "description": "",
+      "added": "2026-12-23T18:26:46Z",
+      "updated": "2026-12-23T18:26:46Z",
+      "release_id": 495039652,
+      "tag": "m-acer-5750-5755-la-6901p-boardview-1f54ff",
+      "board": {
+        "name": "Acer_5750_5755_LA-6901P_boardview.bdv",
+        "original_name": "Acer 5750 5755 LA-6901P boardview.bdv",
+        "size": 1317224,
+        "sha256": "4ce68d4f7082d669363e0c4f9b5fa9c25af07c4022c32c2c3cb21f22f048490a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-5750-5755-la-6901p-boardview-1f54ff/Acer_5750_5755_LA-6901P_boardview.bdv",
+        "asset_id": 929703126
+      },
+      "pdf": null
+    },
     {
       "id": "acer-4750g-je40-hr-uma-discrete-10267-1m-ec7008",
       "title": "Acer 4750G JE40-HR UMA Discrete 10267-1M",
