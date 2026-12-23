@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:40:03Z",
+  "updated": "2026-12-23T15:40:16Z",
   "models": [
+    {
+      "id": "hp-slate-10-hd-slate10hduserguide-8c1740",
+      "title": "HP Slate 10 HD - Slate10HDUserGuide",
+      "description": "",
+      "added": "2026-12-23T15:40:12Z",
+      "updated": "2026-12-23T15:40:12Z",
+      "release_id": 494818893,
+      "tag": "m-hp-slate-10-hd-slate10hduserguide-8c1740",
+      "board": null,
+      "pdf": {
+        "name": "HP_Slate_10_HD_-_Slate10HDUserGuide.pdf",
+        "original_name": "HP Slate 10 HD - Slate10HDUserGuide.pdf",
+        "size": 491907,
+        "sha256": "521cfa02cbedb0faef8c5ce70a56e23bbcb3f668b62746678dfd590848d6d598",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-slate-10-hd-slate10hduserguide-8c1740/HP_Slate_10_HD_-_Slate10HDUserGuide.pdf",
+        "asset_id": 928865882
+      }
+    },
     {
       "id": "hp-slate-8-pro-slate8prouserguide-11de9f",
       "title": "HP Slate 8 Pro - Slate8ProUserGuide",
