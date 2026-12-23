@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:10:31Z",
+  "updated": "2026-12-23T16:10:46Z",
   "models": [
+    {
+      "id": "quanta-pl3-rev-a-b224cb",
+      "title": "QUANTA PL3 REV A",
+      "description": "",
+      "added": "2026-12-23T16:10:39Z",
+      "updated": "2026-12-23T16:10:39Z",
+      "release_id": 494861101,
+      "tag": "m-quanta-pl3-rev-a-b224cb",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_PL3_REV_A.pdf",
+        "original_name": "QUANTA PL3  REV A.pdf",
+        "size": 967765,
+        "sha256": "c75fff9a004c0865b464e94dbc699aa2deebcbcddc4422cd5d96b94d8e439686",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-pl3-rev-a-b224cb/QUANTA_PL3_REV_A.pdf",
+        "asset_id": 929021422
+      }
+    },
     {
       "id": "quanta-n91-d-boardview-a7bbeb",
       "title": "QUANTA N91-D (BOARDVIEW)",
