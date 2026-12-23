@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:40:01Z",
+  "updated": "2026-12-23T10:40:11Z",
   "models": [
+    {
+      "id": "dell-alienware-13-r2-compal-la-c901p-rev-acd7a0",
+      "title": "Dell Alienware 13 R2 Compal LA-C901P Rev1.0(A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T10:40:07Z",
+      "updated": "2026-12-23T10:40:07Z",
+      "release_id": 494414193,
+      "tag": "m-dell-alienware-13-r2-compal-la-c901p-rev-acd7a0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_13_R2_Compal_LA-C901P_Rev1.0_A00_Schematics.pdf",
+        "original_name": "Dell Alienware 13 R2 Compal LA-C901P Rev1.0(A00) Schematics.pdf",
+        "size": 1459308,
+        "sha256": "3da89fdade13bd759a9b59459e0f44abd7b0435813b478d3201b3826815b085f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-13-r2-compal-la-c901p-rev-acd7a0/Dell_Alienware_13_R2_Compal_LA-C901P_Rev1.0_A00_Schematics.pdf",
+        "asset_id": 927389267
+      }
+    },
     {
       "id": "dell-5400-edc41-la-g891p-3dc4d2",
       "title": "Dell 5400 EDC41 LA-G891P",
