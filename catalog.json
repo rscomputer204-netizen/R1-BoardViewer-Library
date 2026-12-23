@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:13:50Z",
+  "updated": "2026-12-23T10:13:59Z",
   "models": [
+    {
+      "id": "compal-ls-a481p-r1-0-schematics-a75def",
+      "title": "COMPAL LS-A481P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:13:55Z",
+      "updated": "2026-12-23T10:13:55Z",
+      "release_id": 494378945,
+      "tag": "m-compal-ls-a481p-r1-0-schematics-a75def",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-A481P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-A481P R1.0 SCHEMATICS.pdf",
+        "size": 81738,
+        "sha256": "ba717b10298627fbff1e2fb793f083808a42e1c3709dfa8cebde65b93d802528",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-a481p-r1-0-schematics-a75def/COMPAL_LS-A481P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927260520
+      }
+    },
     {
       "id": "compal-ls-a481p-r0-3-schematics-9c578a",
       "title": "COMPAL LS-A481P R0.3 SCHEMATICS",
