@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:47:51Z",
+  "updated": "2026-12-23T17:48:05Z",
   "models": [
+    {
+      "id": "e2130-service-schematics-rev0-5-efrcom-c835d7",
+      "title": "E2130 Service Schematics rev0.5_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:47:58Z",
+      "updated": "2026-12-23T17:47:58Z",
+      "release_id": 494989679,
+      "tag": "m-e2130-service-schematics-rev0-5-efrcom-c835d7",
+      "board": null,
+      "pdf": {
+        "name": "E2130_Service_Schematics_rev0.5_efrcom.pdf",
+        "original_name": "E2130 Service Schematics rev0.5_efrcom.pdf",
+        "size": 1673111,
+        "sha256": "669a76cf399b7f45d87f261a9618c098ae6822dca916690438fd2b854918e6f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2130-service-schematics-rev0-5-efrcom-c835d7/E2130_Service_Schematics_rev0.5_efrcom.pdf",
+        "asset_id": 929516049
+      }
+    },
     {
       "id": "e2120-service-schematics-rev0-4-efrcom-a4ba1f",
       "title": "E2120 Service Schematics rev0.4_efrcom",
