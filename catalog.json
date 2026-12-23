@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:34:05Z",
+  "updated": "2026-12-23T18:34:17Z",
   "models": [
+    {
+      "id": "acer-vn7-571g-wistron-hades-840m-14205-1-6b9133",
+      "title": "Acer VN7-571G WISTRON Hades 840M 14205-1 boardview",
+      "description": "",
+      "added": "2026-12-23T18:34:13Z",
+      "updated": "2026-12-23T18:34:13Z",
+      "release_id": 495049308,
+      "tag": "m-acer-vn7-571g-wistron-hades-840m-14205-1-6b9133",
+      "board": {
+        "name": "Acer_VN7-571G_WISTRON_Hades_840M_14205-1_boardview.brd",
+        "original_name": "Acer VN7-571G WISTRON Hades 840M 14205-1 boardview.brd",
+        "size": 242739,
+        "sha256": "c373b6906b520c13297815ae8ec3a434f4e88d0e22f5cb1ee640c023c863a0e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-vn7-571g-wistron-hades-840m-14205-1-6b9133/Acer_VN7-571G_WISTRON_Hades_840M_14205-1_boardview.brd",
+        "asset_id": 929739352
+      },
+      "pdf": null
+    },
     {
       "id": "acer-v7-581-compal-la-a001p-r1-0-6f4e46",
       "title": "Acer V7-581 Compal LA-A001P R1.0",
