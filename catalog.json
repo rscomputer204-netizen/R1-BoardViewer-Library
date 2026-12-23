@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:26:27Z",
+  "updated": "2026-12-23T15:26:40Z",
   "models": [
+    {
+      "id": "hp-pavilion-zd7000-quanta-nt1-rev-1a-sch-72b926",
+      "title": "HP Pavilion zd7000 Quanta NT1 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:26:35Z",
+      "updated": "2026-12-23T15:26:35Z",
+      "release_id": 494799671,
+      "tag": "m-hp-pavilion-zd7000-quanta-nt1-rev-1a-sch-72b926",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_zd7000_Quanta_NT1_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion zd7000 Quanta NT1 Rev 1A Schematics.pdf",
+        "size": 966264,
+        "sha256": "4ee6103f822433c03265dc11aeeeaac7a120bf548b0b0b79f2793e84e02ae232",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-zd7000-quanta-nt1-rev-1a-sch-72b926/HP_Pavilion_zd7000_Quanta_NT1_Rev_1A_Schematics.pdf",
+        "asset_id": 928795443
+      }
+    },
     {
       "id": "hp-pavilion-tx2000-tx2500-quanta-tt9-soy-f542dd",
       "title": "HP Pavilion tx2000-tx2500 Quanta TT9 Soyuz2.0 Schematics",
