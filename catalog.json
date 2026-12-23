@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:31:27Z",
+  "updated": "2026-12-23T13:31:37Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ig1000-rev-3-1-20c124",
+      "title": "GIGABYTE GA-8IG1000 - REV 3.1",
+      "description": "",
+      "added": "2026-12-23T13:31:33Z",
+      "updated": "2026-12-23T13:31:33Z",
+      "release_id": 494635186,
+      "tag": "m-gigabyte-ga-8ig1000-rev-3-1-20c124",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IG1000_-_REV_3.1.pdf",
+        "original_name": "GIGABYTE GA-8IG1000 - REV 3.1.pdf",
+        "size": 983007,
+        "sha256": "a1bb9815bb38b912d562a8597f7e7caf24621621aa7c54dce8fc9f63708a6c75",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ig1000-rev-3-1-20c124/GIGABYTE_GA-8IG1000_-_REV_3.1.pdf",
+        "asset_id": 928211652
+      }
+    },
     {
       "id": "gigabyte-ga-8ie2004p-l-rev-1-0-7869c9",
       "title": "GIGABYTE GA-8IE2004P-L - REV 1.0",
