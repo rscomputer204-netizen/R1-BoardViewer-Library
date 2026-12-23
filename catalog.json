@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:35:53Z",
+  "updated": "2026-12-23T15:36:06Z",
   "models": [
+    {
+      "id": "hp-probook-4530s-4730s-hm65-ddr3-6050a24-06ae4f",
+      "title": "HP Probook 4530s 4730s HM65 DDR3 6050A2465501 Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:36:00Z",
+      "updated": "2026-12-23T15:36:00Z",
+      "release_id": 494812904,
+      "tag": "m-hp-probook-4530s-4730s-hm65-ddr3-6050a24-06ae4f",
+      "board": null,
+      "pdf": {
+        "name": "HP_Probook_4530s_4730s_HM65_DDR3_6050A2465501_Rev_X01_Schematics.pdf",
+        "original_name": "HP Probook 4530s 4730s HM65 DDR3 6050A2465501 Rev X01 Schematics.pdf",
+        "size": 1040946,
+        "sha256": "4c7fec8acf60df3bdad429cbe0a31375f8d4b9ef4c11be6cf219d5010ea09ed2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4530s-4730s-hm65-ddr3-6050a24-06ae4f/HP_Probook_4530s_4730s_HM65_DDR3_6050A2465501_Rev_X01_Schematics.pdf",
+        "asset_id": 928844663
+      }
+    },
     {
       "id": "hp-probook-4525s-wistron-patek-uma-schem-de1f90",
       "title": "HP ProBook 4525S Wistron Patek UMA Schematic",
