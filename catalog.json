@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:36:32Z",
+  "updated": "2026-12-23T13:36:44Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ls533-rev-1-0-18e409",
+      "title": "GIGABYTE GA-8LS533 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:36:39Z",
+      "updated": "2026-12-23T13:36:39Z",
+      "release_id": 494642416,
+      "tag": "m-gigabyte-ga-8ls533-rev-1-0-18e409",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8LS533_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8LS533 - REV 1.0.pdf",
+        "size": 597278,
+        "sha256": "3cc1d9cd8e54f15fbc26d43c98caf609c56626a3d7359a9f8d0adec0573a6ca3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ls533-rev-1-0-18e409/GIGABYTE_GA-8LS533_-_REV_1.0.pdf",
+        "asset_id": 928237338
+      }
+    },
     {
       "id": "gigabyte-ga-8ld533-rev-1-0-f39797",
       "title": "GIGABYTE GA-8LD533 - REV 1.0",
