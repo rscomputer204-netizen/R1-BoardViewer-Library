@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:42Z",
+  "updated": "2026-12-23T14:45:51Z",
   "models": [
+    {
+      "id": "hp-compaq-nc4400-compal-la-3031p-shemati-bbea54",
+      "title": "HP Compaq nc4400 Compal LA-3031P Shematic",
+      "description": "",
+      "added": "2026-12-23T14:45:46Z",
+      "updated": "2026-12-23T14:45:46Z",
+      "release_id": 494740413,
+      "tag": "m-hp-compaq-nc4400-compal-la-3031p-shemati-bbea54",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nc4400_Compal_LA-3031P_Shematic.pdf",
+        "original_name": "HP Compaq nc4400 Compal LA-3031P Shematic.pdf",
+        "size": 1055087,
+        "sha256": "306d736e8d2954d0134f5f57363b0752fa5e88469fcd13085420e26eacc35eda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc4400-compal-la-3031p-shemati-bbea54/HP_Compaq_nc4400_Compal_LA-3031P_Shematic.pdf",
+        "asset_id": 928589056
+      }
+    },
     {
       "id": "hp-compaq-nc4200-tc4200-compal-la-2211-s-250597",
       "title": "HP Compaq NC4200 TC4200 Compal LA-2211 Shematic",
