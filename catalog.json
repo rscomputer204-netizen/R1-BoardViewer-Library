@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:22:11Z",
+  "updated": "2026-12-23T11:22:21Z",
   "models": [
+    {
+      "id": "dell-latitude-e6320-compal-la-6611p-pal7-c48b32",
+      "title": "Dell Latitude E6320 Compal LA-6611P PAL70 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:22:17Z",
+      "updated": "2026-12-23T11:22:17Z",
+      "release_id": 494467073,
+      "tag": "m-dell-latitude-e6320-compal-la-6611p-pal7-c48b32",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6320_Compal_LA-6611P_PAL70_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E6320 Compal LA-6611P PAL70 Rev 1.0 Schematics.pdf",
+        "size": 1501845,
+        "sha256": "d652eb5f7d5a3fdd197a4a66d2832d5f0dd4b454b2b65cb5d9bc58ec12c35247",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6320-compal-la-6611p-pal7-c48b32/Dell_Latitude_E6320_Compal_LA-6611P_PAL70_Rev_1.0_Schematics.pdf",
+        "asset_id": 927595378
+      }
+    },
     {
       "id": "dell-latitude-e6320-compal-la-6611p-lapt-e62eb8",
       "title": "Dell Latitude E6320 (Compal LA-6611P) laptop schematics",
