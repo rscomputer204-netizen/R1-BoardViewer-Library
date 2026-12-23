@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:39:16Z",
+  "updated": "2026-12-23T18:39:29Z",
   "models": [
+    {
+      "id": "lad301p-r10-4c987e",
+      "title": "LAD301P-R10",
+      "description": "",
+      "added": "2026-12-23T18:39:24Z",
+      "updated": "2026-12-23T18:39:24Z",
+      "release_id": 495055519,
+      "tag": "m-lad301p-r10-4c987e",
+      "board": {
+        "name": "LAD301P-R10.bdv",
+        "original_name": "LAD301P-R10.bdv",
+        "size": 1219962,
+        "sha256": "fd97a06a3c886cd06ab85bc17830d9192d9eb0fbad17511ce877ec1e6e69c2f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-lad301p-r10-4c987e/LAD301P-R10.bdv",
+        "asset_id": 929764871
+      },
+      "pdf": null
+    },
     {
       "id": "la-b731p-0331bc",
       "title": "LA-B731P",
