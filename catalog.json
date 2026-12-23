@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:58:34Z",
+  "updated": "2026-12-23T11:58:48Z",
   "models": [
+    {
+      "id": "la-k461p-pdf-94c1bb",
+      "title": "LA-K461P.pdf",
+      "description": "",
+      "added": "2026-12-23T11:58:42Z",
+      "updated": "2026-12-23T11:58:42Z",
+      "release_id": 494511873,
+      "tag": "m-la-k461p-pdf-94c1bb",
+      "board": null,
+      "pdf": {
+        "name": "LA-K461P.pdf",
+        "original_name": "LA-K461P.PDF",
+        "size": 3039523,
+        "sha256": "bc2429ec2689e69fe04209cb67f116f36920cfbd7778752c57f69c4f54867b67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-k461p-pdf-94c1bb/LA-K461P.pdf",
+        "asset_id": 927768709
+      }
+    },
     {
       "id": "la-k461p-024be7",
       "title": "LA-K461P",
