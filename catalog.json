@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:30:51Z",
+  "updated": "2026-12-23T07:30:59Z",
   "models": [
+    {
+      "id": "asus-k42jr-21b80a",
+      "title": "Asus K42Jr",
+      "description": "",
+      "added": "2026-12-23T07:30:55Z",
+      "updated": "2026-12-23T07:30:55Z",
+      "release_id": 494185088,
+      "tag": "m-asus-k42jr-21b80a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K42Jr.pdf",
+        "original_name": "Asus K42Jr.pdf",
+        "size": 2411018,
+        "sha256": "34c269b41b29c513d77139c478e17f3ab86a8c9404f4f63a4c9691b8bdca2a26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k42jr-21b80a/Asus_K42Jr.pdf",
+        "asset_id": 926514271
+      }
+    },
     {
       "id": "asus-k42jr-rev2-0-schematic-diagram-722cc6",
       "title": "ASUS K42JR Rev2.0 Schematic Diagram",
