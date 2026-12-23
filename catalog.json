@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:06:57Z",
+  "updated": "2026-12-23T17:07:12Z",
   "models": [
+    {
+      "id": "a7150-schematics-e6de2b",
+      "title": "A7150_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:07:07Z",
+      "updated": "2026-12-23T17:07:07Z",
+      "release_id": 494936784,
+      "tag": "m-a7150-schematics-e6de2b",
+      "board": null,
+      "pdf": {
+        "name": "A7150_Schematics.pdf",
+        "original_name": "A7150_Schematics.pdf",
+        "size": 758061,
+        "sha256": "12c0690d7539fdd250ac6f55ac7c794b3012723596a2b9155be4c0e3e3a41045",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a7150-schematics-e6de2b/A7150_Schematics.pdf",
+        "asset_id": 929312976
+      }
+    },
     {
       "id": "a1005c-mb-wsch-v2-0-130910-e12bcc",
       "title": "A1005C_MB_WSCH_V2.0_130910",
