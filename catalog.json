@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:08:54Z",
+  "updated": "2026-12-23T17:09:05Z",
   "models": [
+    {
+      "id": "alignment-adjustment-b5a669",
+      "title": "Alignment & Adjustment",
+      "description": "",
+      "added": "2026-12-23T17:09:02Z",
+      "updated": "2026-12-23T17:09:02Z",
+      "release_id": 494939329,
+      "tag": "m-alignment-adjustment-b5a669",
+      "board": null,
+      "pdf": {
+        "name": "Alignment_Adjustment.pdf",
+        "original_name": "Alignment & Adjustment.pdf",
+        "size": 148953,
+        "sha256": "92e5e12c01e05162c7770aa5e9968bf88ebfee1e0b223ab5a47daca2db6cc404",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-alignment-adjustment-b5a669/Alignment_Adjustment.pdf",
+        "asset_id": 929322991
+      }
+    },
     {
       "id": "aiuu3nm-a341-rev-1-0-bdv-tvw-953f8b",
       "title": "AIUU3NM-A341 REV 1.0 (BDV)(.TVW)",
