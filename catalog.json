@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:18:27Z",
+  "updated": "2026-12-23T17:18:40Z",
   "models": [
+    {
+      "id": "axon-7-mini-manual-en-1-3670e3",
+      "title": "AXON_7_mini_manual_EN (1)",
+      "description": "",
+      "added": "2026-12-23T17:18:35Z",
+      "updated": "2026-12-23T17:18:35Z",
+      "release_id": 494951864,
+      "tag": "m-axon-7-mini-manual-en-1-3670e3",
+      "board": null,
+      "pdf": {
+        "name": "AXON_7_mini_manual_EN_1.pdf",
+        "original_name": "AXON_7_mini_manual_EN (1).pdf",
+        "size": 1748069,
+        "sha256": "6d78a5b05406583c630d212a5dacf82a4af6a5528fb47ef2d442d37cdf1dd43c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-axon-7-mini-manual-en-1-3670e3/AXON_7_mini_manual_EN_1.pdf",
+        "asset_id": 929370536
+      }
+    },
     {
       "id": "ax830-sm-l2-5c47dc",
       "title": "AX830_SM_L2",
