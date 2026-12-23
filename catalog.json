@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:17:54Z",
+  "updated": "2026-12-23T07:18:04Z",
   "models": [
+    {
+      "id": "asus-e7674-user-manual-1-79cf4c",
+      "title": "Asus E7674 User Manual (1)",
+      "description": "",
+      "added": "2026-12-23T07:17:59Z",
+      "updated": "2026-12-23T07:17:59Z",
+      "release_id": 494171838,
+      "tag": "m-asus-e7674-user-manual-1-79cf4c",
+      "board": null,
+      "pdf": {
+        "name": "Asus_E7674_User_Manual_1.pdf",
+        "original_name": "Asus E7674 User Manual (1).pdf",
+        "size": 653340,
+        "sha256": "1751ef34ef46db3aabcaae29420e7c559b7bb2cec0e60cae8c4d8d4c82834772",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-e7674-user-manual-1-79cf4c/Asus_E7674_User_Manual_1.pdf",
+        "asset_id": 926457223
+      }
+    },
     {
       "id": "asus-e502na-repair-guide-f98a1f",
       "title": "Asus E502NA Repair Guide",
