@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:27:18Z",
+  "updated": "2026-12-23T15:27:31Z",
   "models": [
+    {
+      "id": "hp-pavilion-zt1000-compal-888z3-la-1044-cfc2b9",
+      "title": "HP Pavilion ZT1000 Compal 888Z3 LA-1044 Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:27:26Z",
+      "updated": "2026-12-23T15:27:26Z",
+      "release_id": 494800852,
+      "tag": "m-hp-pavilion-zt1000-compal-888z3-la-1044-cfc2b9",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_ZT1000_Compal_888Z3_LA-1044_Rev_2.0_Schematics.pdf",
+        "original_name": "HP Pavilion ZT1000 Compal 888Z3 LA-1044 Rev 2.0 Schematics.pdf",
+        "size": 703467,
+        "sha256": "c8e596f6d8c292c3bcde58076c47bbd1ba204a438de37b2deaa3e5bb6506aa08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-zt1000-compal-888z3-la-1044-cfc2b9/HP_Pavilion_ZT1000_Compal_888Z3_LA-1044_Rev_2.0_Schematics.pdf",
+        "asset_id": 928800290
+      }
+    },
     {
       "id": "hp-pavilion-ze4600-quanta-kt3d-rev-a3-sc-a5c45a",
       "title": "HP Pavilion ZE4600 Quanta KT3D Rev A3 Schematics",
