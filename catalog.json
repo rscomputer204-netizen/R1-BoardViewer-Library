@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:25:30Z",
+  "updated": "2026-12-23T17:25:40Z",
   "models": [
+    {
+      "id": "bottom-d6774a",
+      "title": "BOTTOM",
+      "description": "",
+      "added": "2026-12-23T17:25:36Z",
+      "updated": "2026-12-23T17:25:36Z",
+      "release_id": 494961005,
+      "tag": "m-bottom-d6774a",
+      "board": null,
+      "pdf": {
+        "name": "BOTTOM.pdf",
+        "original_name": "BOTTOM.PDF",
+        "size": 91525,
+        "sha256": "f35ea43c8d51702aad573ed31315b9ad2e2c2fa5c12b0e5a3c79ff6698b858df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-bottom-d6774a/BOTTOM.pdf",
+        "asset_id": 929407938
+      }
+    },
     {
       "id": "boardview-nm-e091-rev1-0-bdv-tvw-b3a653",
       "title": "BOARDVIEW NM-E091 REV1.0 (BDV)(.TVW)",
