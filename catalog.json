@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:43:23Z",
+  "updated": "2026-12-23T16:43:36Z",
   "models": [
+    {
+      "id": "10-24-emp-imei-writing-guide-booster-rev-5b69aa",
+      "title": "(10-24)EMP IMEI writing Guide (Booster)_rev1.1",
+      "description": "",
+      "added": "2026-12-23T16:43:32Z",
+      "updated": "2026-12-23T16:43:32Z",
+      "release_id": 494905580,
+      "tag": "m-10-24-emp-imei-writing-guide-booster-rev-5b69aa",
+      "board": null,
+      "pdf": {
+        "name": "10-24_EMP_IMEI_writing_Guide_Booster_rev1.1.pdf",
+        "original_name": "(10-24)EMP IMEI writing Guide (Booster)_rev1.1.pdf",
+        "size": 164047,
+        "sha256": "03a37bc115d8de3fc77af05bb645de0289f87010a816e34e60c5cca658ae790f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-10-24-emp-imei-writing-guide-booster-rev-5b69aa/10-24_EMP_IMEI_writing_Guide_Booster_rev1.1.pdf",
+        "asset_id": 929188904
+      }
+    },
     {
       "id": "09-99-gt-m7500-imei-writing-guide-rev1-1-37ba8f",
       "title": "(09-99)GT-M7500 IMEI(writing) guide_rev1[1].1",
