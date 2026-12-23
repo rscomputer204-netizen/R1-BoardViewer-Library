@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:56:03Z",
+  "updated": "2026-12-23T18:56:16Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-17-a1297-820-2914-a-bo-9af0b4",
+      "title": "Apple MacBook Pro 17 A1297 820-2914-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:56:12Z",
+      "updated": "2026-12-23T18:56:12Z",
+      "release_id": 495078304,
+      "tag": "m-apple-macbook-pro-17-a1297-820-2914-a-bo-9af0b4",
+      "board": {
+        "name": "Apple_MacBook_Pro_17_A1297_820-2914-A_BoardView.brd",
+        "original_name": "Apple MacBook Pro 17 A1297 820-2914-A BoardView.brd",
+        "size": 822729,
+        "sha256": "fe56524fec2ce2a628459b7f5a9ccbd99c1d9122708614e7e49c4ea2e73d45f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-17-a1297-820-2914-a-bo-9af0b4/Apple_MacBook_Pro_17_A1297_820-2914-A_BoardView.brd",
+        "asset_id": 929841970
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-15-touch-bar-2018-x119-47f915",
       "title": "APPLE MACBOOK PRO 15 TOUCH BAR 2018 X1190 MLB 820-01041 A 051-02643 REV4.0.0",
