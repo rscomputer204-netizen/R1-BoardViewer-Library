@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:01:25Z",
+  "updated": "2026-12-23T11:01:36Z",
   "models": [
+    {
+      "id": "dell-inspiron-7490-fdi50-la-g717p-uma-727a12",
+      "title": "Dell inspiron 7490 FDI50 LA-G717P UMA",
+      "description": "",
+      "added": "2026-12-23T11:01:31Z",
+      "updated": "2026-12-23T11:01:31Z",
+      "release_id": 494441163,
+      "tag": "m-dell-inspiron-7490-fdi50-la-g717p-uma-727a12",
+      "board": null,
+      "pdf": {
+        "name": "Dell_inspiron_7490_FDI50_LA-G717P_UMA.pdf",
+        "original_name": "Dell inspiron 7490 FDI50 LA-G717P UMA.pdf",
+        "size": 1956390,
+        "sha256": "5deeebc40124a96f67e9e1786bf745b47e95f12e4254ebc291b5b77123452b30",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-7490-fdi50-la-g717p-uma-727a12/Dell_inspiron_7490_FDI50_LA-G717P_UMA.pdf",
+        "asset_id": 927495918
+      }
+    },
     {
       "id": "dell-inspiron-7460-la-d821p-r1-0-2a0ca1",
       "title": "Dell Inspiron 7460 LA-D821P R1.0",
