@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:41:53Z",
+  "updated": "2026-12-23T15:42:07Z",
   "models": [
+    {
+      "id": "hp-stream-13-quanta-y0bc-day0bcmb6d0-r1a-649491",
+      "title": "HP Stream 13 Quanta Y0BC DAY0BCMB6D0 R1A",
+      "description": "",
+      "added": "2026-12-23T15:42:03Z",
+      "updated": "2026-12-23T15:42:03Z",
+      "release_id": 494821504,
+      "tag": "m-hp-stream-13-quanta-y0bc-day0bcmb6d0-r1a-649491",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_13_Quanta_Y0BC_DAY0BCMB6D0_R1A.pdf",
+        "original_name": "HP Stream 13 Quanta Y0BC DAY0BCMB6D0 R1A.pdf",
+        "size": 1368178,
+        "sha256": "f3d7c50e8b70f028f47dc155bf3c2870e6b4261a213ee488f54006a939c22dd6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-13-quanta-y0bc-day0bcmb6d0-r1a-649491/HP_Stream_13_Quanta_Y0BC_DAY0BCMB6D0_R1A.pdf",
+        "asset_id": 928875493
+      }
+    },
     {
       "id": "hp-stream-8-5901-tablet-hp-stream-8-tabl-da6961",
       "title": "HP Stream 8 5901 Tablet - HP Stream 8 Tablet User Guide",
