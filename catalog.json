@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:38:32Z",
+  "updated": "2026-12-23T18:38:48Z",
   "models": [
+    {
+      "id": "jv50-8dfeb2",
+      "title": "JV50",
+      "description": "",
+      "added": "2026-12-23T18:38:42Z",
+      "updated": "2026-12-23T18:38:42Z",
+      "release_id": 495054650,
+      "tag": "m-jv50-8dfeb2",
+      "board": null,
+      "pdf": {
+        "name": "JV50.pdf",
+        "original_name": "JV50 .pdf",
+        "size": 1068264,
+        "sha256": "59f46a0a272b56a493083081c4e780496bcc706e2dfaadcd26190442e19a687f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-jv50-8dfeb2/JV50.pdf",
+        "asset_id": 929761837
+      }
+    },
     {
       "id": "hm42-cp-0122-b08c28",
       "title": "HM42_CP_0122",
