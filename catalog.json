@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:57:07Z",
+  "updated": "2026-12-23T11:57:21Z",
   "models": [
+    {
+      "id": "la-f411p-rev-1-0-schematic-16342e",
+      "title": "LA-F411P REV 1.0 SCHEMATIC",
+      "description": "",
+      "added": "2026-12-23T11:57:14Z",
+      "updated": "2026-12-23T11:57:14Z",
+      "release_id": 494510091,
+      "tag": "m-la-f411p-rev-1-0-schematic-16342e",
+      "board": null,
+      "pdf": {
+        "name": "LA-F411P_REV_1.0_SCHEMATIC.pdf",
+        "original_name": "LA-F411P REV 1.0 SCHEMATIC.pdf",
+        "size": 4984195,
+        "sha256": "b3c8eddae452cd0feb0047556776db7590493b551033421fe2858494233d6813",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-f411p-rev-1-0-schematic-16342e/LA-F411P_REV_1.0_SCHEMATIC.pdf",
+        "asset_id": 927762157
+      }
+    },
     {
       "id": "la-f391p-brmlk12u-uma-mb-a00-20170925-pd-ef758c",
       "title": "LA-F391P BRMLK12U_UMA_MB_A00_20170925 PDF",
