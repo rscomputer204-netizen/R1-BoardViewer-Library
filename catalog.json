@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:46:01Z",
+  "updated": "2026-12-23T14:46:19Z",
   "models": [
+    {
+      "id": "hp-compaq-nc6220-inventec-aspen-dis-pv-r-6c10ee",
+      "title": "HP COMPAQ NC6220 INVENTEC ASPEN DIS PV REV A01 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:46:06Z",
+      "updated": "2026-12-23T14:46:06Z",
+      "release_id": 494740868,
+      "tag": "m-hp-compaq-nc6220-inventec-aspen-dis-pv-r-6c10ee",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_NC6220_INVENTEC_ASPEN_DIS_PV_REV_A01_Schematic.pdf",
+        "original_name": "HP COMPAQ NC6220 INVENTEC ASPEN DIS PV REV A01 Schematic.pdf",
+        "size": 1100451,
+        "sha256": "e68a876eda1e8a054208f3cda0d5ef3378801bc87d5b7195da4733372371f967",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc6220-inventec-aspen-dis-pv-r-6c10ee/HP_COMPAQ_NC6220_INVENTEC_ASPEN_DIS_PV_REV_A01_Schematic.pdf",
+        "asset_id": 928591369
+      }
+    },
     {
       "id": "hp-compaq-nc6000-inventec-schematics-438b9c",
       "title": "HP Compaq NC6000 Inventec Schematics",
