@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:04:11Z",
+  "updated": "2026-12-23T17:04:25Z",
   "models": [
+    {
+      "id": "a350tv-schematic-diagram-4955eb",
+      "title": "A350TV Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T17:04:18Z",
+      "updated": "2026-12-23T17:04:18Z",
+      "release_id": 494933077,
+      "tag": "m-a350tv-schematic-diagram-4955eb",
+      "board": null,
+      "pdf": {
+        "name": "A350TV_Schematic_diagram.pdf",
+        "original_name": "A350TV Schematic diagram .pdf",
+        "size": 2128421,
+        "sha256": "b13af314d1b9cc219bd4061d2ded14f771bcb7d5db6968450695a99134bb8595",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a350tv-schematic-diagram-4955eb/A350TV_Schematic_diagram.pdf",
+        "asset_id": 929297510
+      }
+    },
     {
       "id": "a350tv-location-diagram-e61e26",
       "title": "A350TV Location diagram",
