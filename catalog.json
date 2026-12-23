@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:30:19Z",
+  "updated": "2026-12-23T07:30:27Z",
   "models": [
+    {
+      "id": "asus-k40ij-k50ij-rev-1-1-e7df00",
+      "title": "ASUS K40IJ K50IJ REV 1.1",
+      "description": "",
+      "added": "2026-12-23T07:30:23Z",
+      "updated": "2026-12-23T07:30:23Z",
+      "release_id": 494184531,
+      "tag": "m-asus-k40ij-k50ij-rev-1-1-e7df00",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K40IJ_K50IJ_REV_1.1.pdf",
+        "original_name": "ASUS K40IJ K50IJ REV 1.1.pdf",
+        "size": 1442179,
+        "sha256": "6d8171c9168820ffe2fc659a3a51a592ccd950aa80043405aa8d5afe1843f6c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k40ij-k50ij-rev-1-1-e7df00/ASUS_K40IJ_K50IJ_REV_1.1.pdf",
+        "asset_id": 926511830
+      }
+    },
     {
       "id": "asus-k40ij-k50ij-mb-rev2-0-schematic-f2fdd9",
       "title": "ASUS K40ij k50ij MB Rev2.0 schematic",
