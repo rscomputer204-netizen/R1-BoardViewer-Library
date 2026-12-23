@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:56:34Z",
+  "updated": "2026-12-23T15:56:48Z",
   "models": [
+    {
+      "id": "quanta-at6-rev-1a-ab7307",
+      "title": "QUANTA AT6 - REV 1A",
+      "description": "",
+      "added": "2026-12-23T15:56:43Z",
+      "updated": "2026-12-23T15:56:43Z",
+      "release_id": 494842053,
+      "tag": "m-quanta-at6-rev-1a-ab7307",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_AT6_-_REV_1A.pdf",
+        "original_name": "QUANTA AT6 - REV 1A.pdf",
+        "size": 1673398,
+        "sha256": "1f8d988e2a722c9c33e59aff7aa59dbba8703f3fbc501ca365236b55f4228f32",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-at6-rev-1a-ab7307/QUANTA_AT6_-_REV_1A.pdf",
+        "asset_id": 928950205
+      }
+    },
     {
       "id": "quanta-at3u-rev-2a-hp-v6500-96c746",
       "title": "QUANTA AT3U REV 2A (HP V6500)",
