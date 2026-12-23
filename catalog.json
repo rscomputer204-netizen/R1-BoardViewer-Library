@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:06:04Z",
+  "updated": "2026-12-23T14:06:16Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-ud4p-rev1-0-2ea23e",
+      "title": "Gigabyte GA-X99-UD4P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:06:11Z",
+      "updated": "2026-12-23T14:06:11Z",
+      "release_id": 494683484,
+      "tag": "m-gigabyte-ga-x99-ud4p-rev1-0-2ea23e",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-UD4P_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-X99-UD4P Rev1.0.pdf",
+        "size": 1691424,
+        "sha256": "5dca0e38532e49811b5949bdd0d4fc19df856edafedc72cfd43645e70548abb5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-ud4p-rev1-0-2ea23e/Gigabyte_GA-X99-UD4P_Rev1.0.pdf",
+        "asset_id": 928387516
+      }
+    },
     {
       "id": "gigabyte-ga-x99-ud4-rev2-0-boardview-pdf-5f9b09",
       "title": "Gigabyte GA-X99-UD4 Rev2.0 Boardview(PDF)",
