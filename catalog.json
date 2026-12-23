@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:18:20Z",
+  "updated": "2026-12-23T07:18:29Z",
   "models": [
+    {
+      "id": "asus-eee-pc-904h-rev1-1g-schematic-01ce61",
+      "title": "ASUS Eee PC 904H Rev1.1G schematic",
+      "description": "",
+      "added": "2026-12-23T07:18:25Z",
+      "updated": "2026-12-23T07:18:25Z",
+      "release_id": 494172247,
+      "tag": "m-asus-eee-pc-904h-rev1-1g-schematic-01ce61",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Eee_PC_904H_Rev1.1G_schematic.pdf",
+        "original_name": "ASUS Eee PC 904H Rev1.1G schematic.pdf",
+        "size": 831525,
+        "sha256": "1dd88a81a57c9cb9d31bfd5d5e9f483f66f0a4b6e412b71677e80dee93346e71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-904h-rev1-1g-schematic-01ce61/ASUS_Eee_PC_904H_Rev1.1G_schematic.pdf",
+        "asset_id": 926459282
+      }
+    },
     {
       "id": "asus-eee-pc-900-900sd-rev1-0g-schematic-d84eed",
       "title": "ASUS Eee PC 900_900SD Rev1.0G schematic",
