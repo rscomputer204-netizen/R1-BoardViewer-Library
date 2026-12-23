@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:33:52Z",
+  "updated": "2026-12-23T17:34:03Z",
   "models": [
+    {
+      "id": "compal-la-m062p-rev1a-lenovo-thinkbook-1-00ec2e",
+      "title": "COMPAL LA-M062P REV1A Lenovo Thinkbook 14s yoga gen2 PDF",
+      "description": "",
+      "added": "2026-12-23T17:33:59Z",
+      "updated": "2026-12-23T17:33:59Z",
+      "release_id": 494971796,
+      "tag": "m-compal-la-m062p-rev1a-lenovo-thinkbook-1-00ec2e",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-M062P_REV1A_Lenovo_Thinkbook_14s_yoga_gen2_PDF.pdf",
+        "original_name": "COMPAL LA-M062P REV1A Lenovo Thinkbook 14s yoga gen2 PDF.pdf",
+        "size": 2984850,
+        "sha256": "ed1038f4fb41a3c44f88598efb68e0daab458d87b75c06f07ba2e012f7058201",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-m062p-rev1a-lenovo-thinkbook-1-00ec2e/COMPAL_LA-M062P_REV1A_Lenovo_Thinkbook_14s_yoga_gen2_PDF.pdf",
+        "asset_id": 929448534
+      }
+    },
     {
       "id": "compal-la-k321p-boardview-bdv-cad-f25bc1",
       "title": "COMPAL LA-K321P BOARDVIEW (BDV)(.CAD)",
