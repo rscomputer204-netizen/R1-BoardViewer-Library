@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:46:10Z",
+  "updated": "2026-12-23T10:46:24Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3467-3567-15341-1-91n85-72b402",
+      "title": "Dell Inspiron 15 3467 3567 15341-1 91N85 VEGAS_Turis SKL_KBL",
+      "description": "",
+      "added": "2026-12-23T10:46:17Z",
+      "updated": "2026-12-23T10:46:17Z",
+      "release_id": 494421947,
+      "tag": "m-dell-inspiron-15-3467-3567-15341-1-91n85-72b402",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3467_3567_15341-1_91N85_VEGAS_Turis_SKL_KBL.pdf",
+        "original_name": "Dell Inspiron 15 3467 3567 15341-1 91N85 VEGAS_Turis SKL_KBL.pdf",
+        "size": 2978300,
+        "sha256": "7b042ff62cad183f70042391256a7dea9e3cfd97a403e05eb6abcd811d00b98a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3467-3567-15341-1-91n85-72b402/Dell_Inspiron_15_3467_3567_15341-1_91N85_VEGAS_Turis_SKL_KBL.pdf",
+        "asset_id": 927420301
+      }
+    },
     {
       "id": "dell-inspiron-14z-5423-wistron-dmb40-bmw-1aa7e3",
       "title": "Dell Inspiron 14z-5423 Wistron DMB40 (BMW-Z4-DIS) 11289-1 Schematics",
