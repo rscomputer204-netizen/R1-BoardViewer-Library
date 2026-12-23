@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:51:27Z",
+  "updated": "2026-12-23T14:51:37Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c700-compal-la-4031-r-cc6419",
+      "title": "HP COMPAQ PRESARIO C700 COMPAL LA-4031 REV 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:51:33Z",
+      "updated": "2026-12-23T14:51:33Z",
+      "release_id": 494748834,
+      "tag": "m-hp-compaq-presario-c700-compal-la-4031-r-cc6419",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_PRESARIO_C700_COMPAL_LA-4031_REV_1.0_Schematics.pdf",
+        "original_name": "HP COMPAQ PRESARIO C700 COMPAL LA-4031 REV 1.0 Schematics.pdf",
+        "size": 654605,
+        "sha256": "1b749389492285ef74b4a10a4ec2bba9e99b8728b62393293e44e748fc178f6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c700-compal-la-4031-r-cc6419/HP_COMPAQ_PRESARIO_C700_COMPAL_LA-4031_REV_1.0_Schematics.pdf",
+        "asset_id": 928616321
+      }
+    },
     {
       "id": "hp-compaq-presario-c500-compal-la-3341p-08fea2",
       "title": "HP Compaq Presario C500 Compal LA-3341P Rev 0.2 Schematics",
