@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:51:01Z",
+  "updated": "2026-12-23T14:51:15Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-c300-compal-la-3342p-7a6714",
+      "title": "HP Compaq Presario C300 Compal LA-3342P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:51:09Z",
+      "updated": "2026-12-23T14:51:09Z",
+      "release_id": 494748239,
+      "tag": "m-hp-compaq-presario-c300-compal-la-3342p-7a6714",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_C300_Compal_LA-3342P_Rev_1.0_Schematics.pdf",
+        "original_name": "HP Compaq Presario C300 Compal LA-3342P Rev 1.0 Schematics.pdf",
+        "size": 679831,
+        "sha256": "b57637b1e73c83e3eff45c3906ed65e6bfaa21dc3bc0df453581d73a469ab432",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-c300-compal-la-3342p-7a6714/HP_Compaq_Presario_C300_Compal_LA-3342P_Rev_1.0_Schematics.pdf",
+        "asset_id": 928613970
+      }
+    },
     {
       "id": "hp-compaq-presario-2100-amd-quanta-kt3i-4f86f3",
       "title": "HP Compaq Presario 2100(AMD) Quanta KT3I T2.2 Schematics",
