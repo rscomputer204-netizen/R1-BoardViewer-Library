@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:02:51Z",
+  "updated": "2026-12-23T08:03:00Z",
   "models": [
+    {
+      "id": "asus-a3h-sc-255f63",
+      "title": "ASUS_A3H_-_SC",
+      "description": "",
+      "added": "2026-12-23T08:02:55Z",
+      "updated": "2026-12-23T08:02:55Z",
+      "release_id": 494217879,
+      "tag": "m-asus-a3h-sc-255f63",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A3H_-_SC.pdf",
+        "original_name": "ASUS_A3H_-_SC.pdf",
+        "size": 1125198,
+        "sha256": "27834f5965c3fe9f6e8b73be07d507f89dd425e1dc7154b6b1794b3869a62839",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a3h-sc-255f63/ASUS_A3H_-_SC.pdf",
+        "asset_id": 926651341
+      }
+    },
     {
       "id": "asus-1001px-unlocked-62c660",
       "title": "asus_1001px-unlocked",
