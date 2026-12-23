@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:26:29Z",
+  "updated": "2026-12-23T14:26:40Z",
   "models": [
+    {
+      "id": "epk50-la-g07cp-rev-1-0-pdf-7ca58a",
+      "title": "EPK50 LA-G07CP (REV 1.0)_ PDF",
+      "description": "",
+      "added": "2026-12-23T14:26:35Z",
+      "updated": "2026-12-23T14:26:35Z",
+      "release_id": 494712320,
+      "tag": "m-epk50-la-g07cp-rev-1-0-pdf-7ca58a",
+      "board": null,
+      "pdf": {
+        "name": "EPK50_LA-G07CP_REV_1.0_PDF.pdf",
+        "original_name": "EPK50 LA-G07CP (REV 1.0)_ PDF.pdf",
+        "size": 16329386,
+        "sha256": "4a7bf661906880c456665b5b8d06e562913f0ec163ffb7d98427c5f478f30953",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-epk50-la-g07cp-rev-1-0-pdf-7ca58a/EPK50_LA-G07CP_REV_1.0_PDF.pdf",
+        "asset_id": 928491027
+      }
+    },
     {
       "id": "dax63cmb6d1-rev-d-x63c-pdf-ba7c26",
       "title": "DAX63CMB6D1 REV D (X63C) PDF",
