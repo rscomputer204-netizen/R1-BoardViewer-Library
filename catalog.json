@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:06:37Z",
+  "updated": "2026-12-23T12:06:48Z",
   "models": [
+    {
+      "id": "wistron-mocha-3-lenovo-thinkpad-x201-a0e422",
+      "title": "WISTRON MOCHA-3 (LENOVO THINKPAD X201)",
+      "description": "",
+      "added": "2026-12-23T12:06:44Z",
+      "updated": "2026-12-23T12:06:44Z",
+      "release_id": 494521828,
+      "tag": "m-wistron-mocha-3-lenovo-thinkpad-x201-a0e422",
+      "board": null,
+      "pdf": {
+        "name": "WISTRON_MOCHA-3_LENOVO_THINKPAD_X201.pdf",
+        "original_name": "WISTRON MOCHA-3 (LENOVO THINKPAD X201).pdf",
+        "size": 1478624,
+        "sha256": "76316f7ae32ee8e5e35587898c3ea0c49d489d992392048ee1c575d71261fdbf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-wistron-mocha-3-lenovo-thinkpad-x201-a0e422/WISTRON_MOCHA-3_LENOVO_THINKPAD_X201.pdf",
+        "asset_id": 927806457
+      }
+    },
     {
       "id": "wistron-ls20-via-lenovo-ideadpad-s12-f0bc4f",
       "title": "WISTRON LS20-VIA (LENOVO IDEADPAD S12)",
