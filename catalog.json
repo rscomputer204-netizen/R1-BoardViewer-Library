@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:51:51Z",
+  "updated": "2026-12-23T08:52:03Z",
   "models": [
+    {
+      "id": "compal-la-2821p-r1-0-schematics-4ff61b",
+      "title": "COMPAL LA-2821P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:51:58Z",
+      "updated": "2026-12-23T08:51:58Z",
+      "release_id": 494275321,
+      "tag": "m-compal-la-2821p-r1-0-schematics-4ff61b",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-2821P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-2821P R1.0 SCHEMATICS.pdf",
+        "size": 1068188,
+        "sha256": "e3b963dd002c45ac9abc4a675b962c5b28cf30e1a9d09ab256404f3af3029caf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-2821p-r1-0-schematics-4ff61b/COMPAL_LA-2821P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 926873999
+      }
+    },
     {
       "id": "compal-la-2821p-r0-5-schematics-b4d619",
       "title": "COMPAL LA-2821P R0.5 SCHEMATICS",
