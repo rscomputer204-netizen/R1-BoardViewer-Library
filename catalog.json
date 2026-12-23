@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:59:48Z",
+  "updated": "2026-12-23T11:00:06Z",
   "models": [
+    {
+      "id": "dell-inspiron-5620-odin-mx-adl-p-203128-3da140",
+      "title": "Dell inspiron 5620 Odin MX ADL-P 203128-1 Schematic",
+      "description": "",
+      "added": "2026-12-23T10:59:54Z",
+      "updated": "2026-12-23T10:59:54Z",
+      "release_id": 494439065,
+      "tag": "m-dell-inspiron-5620-odin-mx-adl-p-203128-3da140",
+      "board": null,
+      "pdf": {
+        "name": "Dell_inspiron_5620_Odin_MX_ADL-P_203128-1_Schematic.pdf",
+        "original_name": "Dell inspiron 5620 Odin MX ADL-P 203128-1 Schematic.pdf",
+        "size": 11548921,
+        "sha256": "1435390ce5cccc1a58063870be02daf90943605a0875d97d2ce8e7b6abd258d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-5620-odin-mx-adl-p-203128-3da140/Dell_inspiron_5620_Odin_MX_ADL-P_203128-1_Schematic.pdf",
+        "asset_id": 927487146
+      }
+    },
     {
       "id": "dell-inspiron-5379-5579-7773-16888-1-sta-2e74a5",
       "title": "Dell Inspiron 5379 5579 7773 16888-1 Starlord ROR-L A00",
