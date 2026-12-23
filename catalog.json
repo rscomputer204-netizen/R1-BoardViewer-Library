@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:59:07Z",
+  "updated": "2026-12-23T13:59:20Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h270-gaming-3-rev-1-0-boardv-ee85bc",
+      "title": "GIGABYTE GA-H270 GAMING 3 REV 1.0 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:59:15Z",
+      "updated": "2026-12-23T13:59:15Z",
+      "release_id": 494673555,
+      "tag": "m-gigabyte-ga-h270-gaming-3-rev-1-0-boardv-ee85bc",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H270_GAMING_3_REV_1.0_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-H270 GAMING 3 REV  1.0 (BOARDVIEW).pdf",
+        "size": 1564620,
+        "sha256": "aadc9c132485eaa6c9a08e759bf6ed19ba68d75877fcaa31cb0a610468d00496",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h270-gaming-3-rev-1-0-boardv-ee85bc/GIGABYTE_GA-H270_GAMING_3_REV_1.0_BOARDVIEW.pdf",
+        "asset_id": 928351303
+      }
+    },
     {
       "id": "gigabyte-ga-h110m-s2h-ddr3-1-0-pdf-board-d8e600",
       "title": "GIGABYTE GA-H110M-S2H-DDR3-1.0 (PDF BOARDVIEW)",
