@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:41Z",
+  "updated": "2026-12-23T12:54:52Z",
   "models": [
+    {
+      "id": "gateway-id47h-sjm40-hr-compal-la-241p-re-9725e3",
+      "title": "Gateway ID47H SJM40-HR Compal LA-241P Rev0.2 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:54:46Z",
+      "updated": "2026-12-23T12:54:46Z",
+      "release_id": 494584080,
+      "tag": "m-gateway-id47h-sjm40-hr-compal-la-241p-re-9725e3",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_ID47H_SJM40-HR_Compal_LA-241P_Rev0.2_Schematic.pdf",
+        "original_name": "Gateway ID47H SJM40-HR Compal LA-241P Rev0.2 Schematic.pdf",
+        "size": 1451836,
+        "sha256": "33362587dc44309768f896b435c85eeb7292d95db0769455caaba3d099aaf660",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-id47h-sjm40-hr-compal-la-241p-re-9725e3/Gateway_ID47H_SJM40-HR_Compal_LA-241P_Rev0.2_Schematic.pdf",
+        "asset_id": 928035734
+      }
+    },
     {
       "id": "gateway-id43-id43a-nela5-compal-la-6141p-cd1593",
       "title": "Gateway ID43_ID43A NELA5 Compal LA-6141P Rev1.0 Schematic",
