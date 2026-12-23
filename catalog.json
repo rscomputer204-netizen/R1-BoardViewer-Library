@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:48:23Z",
+  "updated": "2026-12-23T07:48:31Z",
   "models": [
+    {
+      "id": "asus-u35jc-rev1-0-schematic-diagram-218803",
+      "title": "ASUS U35JC Rev1.0 Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:48:28Z",
+      "updated": "2026-12-23T07:48:28Z",
+      "release_id": 494203162,
+      "tag": "m-asus-u35jc-rev1-0-schematic-diagram-218803",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_U35JC_Rev1.0_Schematic_diagram.pdf",
+        "original_name": "ASUS U35JC Rev1.0 Schematic diagram.pdf",
+        "size": 1463011,
+        "sha256": "7b6aac3186ba71f7b531a60d5e895909f8a3a52852f0c94eaf1ae698f53e63d4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-u35jc-rev1-0-schematic-diagram-218803/ASUS_U35JC_Rev1.0_Schematic_diagram.pdf",
+        "asset_id": 926591965
+      }
+    },
     {
       "id": "asus-u6v-rev2-0-schematic-diagram-324952",
       "title": "ASUS U6V Rev2.0 Schematic Diagram",
