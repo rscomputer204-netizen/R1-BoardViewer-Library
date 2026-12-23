@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:55:50Z",
+  "updated": "2026-12-23T13:56:02Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-ds2v-r103-pdf-a8c388",
+      "title": "GIGABYTE GA-H81M-DS2V_R103 PDF",
+      "description": "",
+      "added": "2026-12-23T13:55:57Z",
+      "updated": "2026-12-23T13:55:57Z",
+      "release_id": 494669041,
+      "tag": "m-gigabyte-ga-h81m-ds2v-r103-pdf-a8c388",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H81M-DS2V_R103_PDF.pdf",
+        "original_name": "GIGABYTE GA-H81M-DS2V_R103 PDF .pdf",
+        "size": 623303,
+        "sha256": "c7f47de9dc80dbf7a927cf9424eb35b3ef288f7c625942eef8faa98ba1bf2700",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-ds2v-r103-pdf-a8c388/GIGABYTE_GA-H81M-DS2V_R103_PDF.pdf",
+        "asset_id": 928336053
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-ds2v-r102-pdf-1cd15b",
       "title": "GIGABYTE GA-H81M-DS2V_R102 PDF",
