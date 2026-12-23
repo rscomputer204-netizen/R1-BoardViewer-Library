@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:23:20Z",
+  "updated": "2026-12-23T17:23:32Z",
   "models": [
+    {
+      "id": "blade-g-en-b1f43a",
+      "title": "Blade_G_EN",
+      "description": "",
+      "added": "2026-12-23T17:23:28Z",
+      "updated": "2026-12-23T17:23:28Z",
+      "release_id": 494958335,
+      "tag": "m-blade-g-en-b1f43a",
+      "board": null,
+      "pdf": {
+        "name": "Blade_G_EN.pdf",
+        "original_name": "Blade_G_EN.pdf",
+        "size": 1670722,
+        "sha256": "186db6522abf97dd9f04b08cee64796d96f4d977263815549547cd38689712a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-blade-g-en-b1f43a/Blade_G_EN.pdf",
+        "asset_id": 929396500
+      }
+    },
     {
       "id": "bd-u9-l3-c-a3-v1-0-92a5d8",
       "title": "BD_U9_L3_C_A3_V1.0",
