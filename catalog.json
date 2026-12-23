@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:24Z",
+  "updated": "2026-12-23T06:53:32Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-pro-a1278-k24-65390e",
+      "title": "scheme-apple-macbook-pro-a1278-k24",
+      "description": "",
+      "added": "2026-12-23T06:53:28Z",
+      "updated": "2026-12-23T06:53:28Z",
+      "release_id": 494144128,
+      "tag": "m-scheme-apple-macbook-pro-a1278-k24-65390e",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-pro-a1278-k24.pdf",
+        "original_name": "scheme-apple-macbook-pro-a1278-k24.pdf",
+        "size": 2518629,
+        "sha256": "93dd4ab983a48ffb05e2d8938970ff17ee5341fe60dda5b7b46b2a8821933ae0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-pro-a1278-k24-65390e/scheme-apple-macbook-pro-a1278-k24.pdf",
+        "asset_id": 926352049
+      }
+    },
     {
       "id": "scheme-apple-macbook-pro-a1229-17-mb-sch-95228e",
       "title": "scheme-apple-macbook-pro-a1229-17-mb-schemmantarom76",
