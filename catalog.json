@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:10:13Z",
+  "updated": "2026-12-23T08:10:22Z",
   "models": [
+    {
+      "id": "asus-z96fm-unlocked-67696a",
+      "title": "asus-z96fm-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:10:17Z",
+      "updated": "2026-12-23T08:10:17Z",
+      "release_id": 494225726,
+      "tag": "m-asus-z96fm-unlocked-67696a",
+      "board": null,
+      "pdf": {
+        "name": "asus-z96fm-unlocked.pdf",
+        "original_name": "asus-z96fm-unlocked.pdf",
+        "size": 3586121,
+        "sha256": "3ed4aef8ccbdaf349e697ff95eb8716994e1dee1c598bbc558cd2c4dffddbd34",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z96fm-unlocked-67696a/asus-z96fm-unlocked.pdf",
+        "asset_id": 926683511
+      }
+    },
     {
       "id": "asus-u35jc-unlocked-3176a0",
       "title": "asus-u35jc-unlocked",
