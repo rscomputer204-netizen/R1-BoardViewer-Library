@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:15:41Z",
+  "updated": "2026-12-23T08:15:49Z",
   "models": [
+    {
+      "id": "g533qs-g733qs-inventec-g533-6050a3250201-b9acda",
+      "title": "G533QS_G733QS Inventec G533-6050A3250201,6050A3250203 Rev 2.0 boardview PDF",
+      "description": "",
+      "added": "2026-12-23T08:15:45Z",
+      "updated": "2026-12-23T08:15:45Z",
+      "release_id": 494231757,
+      "tag": "m-g533qs-g733qs-inventec-g533-6050a3250201-b9acda",
+      "board": null,
+      "pdf": {
+        "name": "G533QS_G733QS_Inventec_G533-6050A3250201_6050A3250203_Rev_2.0_boardview_PDF.pdf",
+        "original_name": "G533QS_G733QS Inventec G533-6050A3250201,6050A3250203  Rev 2.0 boardview PDF .pdf",
+        "size": 1619385,
+        "sha256": "834e7299d6b20bd9846d715e0b8185ddb532e75a4b242234b7b220aebb054ade",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-g533qs-g733qs-inventec-g533-6050a3250201-b9acda/G533QS_G733QS_Inventec_G533-6050A3250201_6050A3250203_Rev_2.0_boardview_PDF.pdf",
+        "asset_id": 926707703
+      }
+    },
     {
       "id": "g533-6050a3250201-mb-a03-g533qs-rev2-0-p-8289bf",
       "title": "G533-6050A3250201-MB-A03 G533QS REV2.0 PDF",
