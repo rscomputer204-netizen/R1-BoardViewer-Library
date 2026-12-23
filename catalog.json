@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:56:23Z",
+  "updated": "2026-12-23T17:56:34Z",
   "models": [
+    {
+      "id": "f250l-service-schematics-rev0-1-efrcom-b8892d",
+      "title": "F250L Service Schematics rev0.1_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:56:30Z",
+      "updated": "2026-12-23T17:56:30Z",
+      "release_id": 495000272,
+      "tag": "m-f250l-service-schematics-rev0-1-efrcom-b8892d",
+      "board": null,
+      "pdf": {
+        "name": "F250L_Service_Schematics_rev0.1_efrcom.pdf",
+        "original_name": "F250L Service Schematics rev0.1_efrcom.pdf",
+        "size": 438084,
+        "sha256": "a8563933b12b996e9f96c11e1f104ce0de1c42abd13d6c89e560b1bcbe94ebf9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f250l-service-schematics-rev0-1-efrcom-b8892d/F250L_Service_Schematics_rev0.1_efrcom.pdf",
+        "asset_id": 929557563
+      }
+    },
     {
       "id": "f250-sm-5b2f3f",
       "title": "F250_sm",
