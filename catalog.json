@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:48:57Z",
+  "updated": "2026-12-23T14:49:09Z",
   "models": [
+    {
+      "id": "hp-compaq-nx6320-quanta-ot1-rev-1a-schem-7f3039",
+      "title": "HP Compaq nx6320 Quanta OT1 Rev 1A Schematic",
+      "description": "",
+      "added": "2026-12-23T14:49:05Z",
+      "updated": "2026-12-23T14:49:05Z",
+      "release_id": 494745144,
+      "tag": "m-hp-compaq-nx6320-quanta-ot1-rev-1a-schem-7f3039",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx6320_Quanta_OT1_Rev_1A_Schematic.pdf",
+        "original_name": "HP Compaq nx6320 Quanta OT1 Rev 1A Schematic.pdf",
+        "size": 654578,
+        "sha256": "9a29a9cc1cd27d331045476c565a67914d7a6aa9f3cdcad7c9b144bfd10efad8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx6320-quanta-ot1-rev-1a-schem-7f3039/HP_Compaq_nx6320_Quanta_OT1_Rev_1A_Schematic.pdf",
+        "asset_id": 928603788
+      }
+    },
     {
       "id": "hp-compaq-nx6320-nx6310-inventec-davos-3-8782dc",
       "title": "HP Compaq nx6320 nx6310 INVENTEC DAVOS 3.0 REV AX2 Schematic",
