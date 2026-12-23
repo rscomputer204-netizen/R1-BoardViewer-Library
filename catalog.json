@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:01:19Z",
+  "updated": "2026-12-23T18:01:31Z",
   "models": [
+    {
+      "id": "gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-6-b377b9",
+      "title": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 6.0 PDF",
+      "description": "",
+      "added": "2026-12-23T18:01:26Z",
+      "updated": "2026-12-23T18:01:26Z",
+      "release_id": 495006632,
+      "tag": "m-gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-6-b377b9",
+      "board": null,
+      "pdf": {
+        "name": "GT720_NVG_GK208_DDR3_64BIT_MS-V313_REV_6.0_PDF.pdf",
+        "original_name": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 6.0 PDF .pdf",
+        "size": 296396,
+        "sha256": "c20d15833eab5efe20492bbcc2a8500d766f59d8a98055a01a7cb04720decc51",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-6-b377b9/GT720_NVG_GK208_DDR3_64BIT_MS-V313_REV_6.0_PDF.pdf",
+        "asset_id": 929583275
+      }
+    },
     {
       "id": "gt720-nvg-gk208-ddr3-64bit-ms-v313-rev-5-693a57",
       "title": "GT720 NVG GK208 DDR3 64BIT MS-V313 REV 5.0 PDF",
