@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:52:03Z",
+  "updated": "2026-12-23T16:52:16Z",
   "models": [
+    {
+      "id": "07-gt-e1200m-direy-6-4b8df7",
+      "title": "07-GT-E1200M-Direy-6",
+      "description": "",
+      "added": "2026-12-23T16:52:11Z",
+      "updated": "2026-12-23T16:52:11Z",
+      "release_id": 494917093,
+      "tag": "m-07-gt-e1200m-direy-6-4b8df7",
+      "board": null,
+      "pdf": {
+        "name": "07-GT-E1200M-Direy-6.pdf",
+        "original_name": "07-GT-E1200M-Direy-6.pdf",
+        "size": 210643,
+        "sha256": "df52735fce4cdaf1b0cf42dbfb46ce59f49f404d5ccd13be5dada1d73ad6790d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-07-gt-e1200m-direy-6-4b8df7/07-GT-E1200M-Direy-6.pdf",
+        "asset_id": 929234093
+      }
+    },
     {
       "id": "07-gt-c3782-direy-7-a05c24",
       "title": "07-GT-C3782-Direy-7",
