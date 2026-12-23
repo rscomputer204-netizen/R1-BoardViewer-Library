@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:26:05Z",
+  "updated": "2026-12-23T17:26:17Z",
   "models": [
+    {
+      "id": "c139-pcb-signal-trace-a3-c-l3-1-0-636384",
+      "title": "C139_PCB & signal trace_A3_C_L3_1.0",
+      "description": "",
+      "added": "2026-12-23T17:26:12Z",
+      "updated": "2026-12-23T17:26:12Z",
+      "release_id": 494961760,
+      "tag": "m-c139-pcb-signal-trace-a3-c-l3-1-0-636384",
+      "board": null,
+      "pdf": {
+        "name": "C139_PCB_signal_trace_A3_C_L3_1.0.pdf",
+        "original_name": "C139_PCB & signal trace_A3_C_L3_1.0.pdf",
+        "size": 166272,
+        "sha256": "6c631693b4017875f4141e793199f5946fc43f54fd368d8120815adbca9fe2e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c139-pcb-signal-trace-a3-c-l3-1-0-636384/C139_PCB_signal_trace_A3_C_L3_1.0.pdf",
+        "asset_id": 929410846
+      }
+    },
     {
       "id": "c130-schematics-89c6c4",
       "title": "C130_Schematics",
