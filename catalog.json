@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:35:24Z",
+  "updated": "2026-12-23T09:35:36Z",
   "models": [
+    {
+      "id": "compal-la-7811p-r0-1-schematics-a6c4af",
+      "title": "COMPAL LA-7811P R0.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:35:30Z",
+      "updated": "2026-12-23T09:35:30Z",
+      "release_id": 494328333,
+      "tag": "m-compal-la-7811p-r0-1-schematics-a6c4af",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7811P_R0.1_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-7811P R0.1 SCHEMATICS.pdf",
+        "size": 2010965,
+        "sha256": "b3d167142ef00e863992646d47f5f352c7212968e6c35f7c3bcc25a1f79eee21",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7811p-r0-1-schematics-a6c4af/COMPAL_LA-7811P_R0.1_SCHEMATICS.pdf",
+        "asset_id": 927075886
+      }
+    },
     {
       "id": "compal-la-7782p-r0-1-schematics-990ba8",
       "title": "COMPAL LA-7782P R0.1 SCHEMATICS",
