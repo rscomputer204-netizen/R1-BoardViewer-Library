@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:32:33Z",
+  "updated": "2026-12-23T08:32:43Z",
   "models": [
+    {
+      "id": "compal-la-854-r0-1-schematics-c12516",
+      "title": "COMPAL LA-854 R0.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:32:38Z",
+      "updated": "2026-12-23T08:32:38Z",
+      "release_id": 494251799,
+      "tag": "m-compal-la-854-r0-1-schematics-c12516",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-854_R0.1_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-854 R0.1 SCHEMATICS.pdf",
+        "size": 811267,
+        "sha256": "421a2eb6502547d71c6cd9a079e90580661b0daef1b195eb64dc93a207684b08",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-854-r0-1-schematics-c12516/COMPAL_LA-854_R0.1_SCHEMATICS.pdf",
+        "asset_id": 926785679
+      }
+    },
     {
       "id": "compal-la-736-r1f-schematics-e38a50",
       "title": "COMPAL LA-736 R1F SCHEMATICS",
