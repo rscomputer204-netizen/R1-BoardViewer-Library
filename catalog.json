@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:15:47Z",
+  "updated": "2026-12-23T17:16:00Z",
   "models": [
+    {
+      "id": "aspire-a315-31-quanta-zaj-z8p-z8pa-2017-b5b6dc",
+      "title": "Aspire A315-31 QUANTA ZAJ Z8P Z8PA 2017-03-03",
+      "description": "",
+      "added": "2026-12-23T17:15:55Z",
+      "updated": "2026-12-23T17:15:55Z",
+      "release_id": 494948235,
+      "tag": "m-aspire-a315-31-quanta-zaj-z8p-z8pa-2017-b5b6dc",
+      "board": null,
+      "pdf": {
+        "name": "Aspire_A315-31_QUANTA_ZAJ_Z8P_Z8PA_2017-03-03.pdf",
+        "original_name": "Aspire A315-31 QUANTA ZAJ Z8P Z8PA 2017-03-03.pdf",
+        "size": 1415895,
+        "sha256": "cc24d5d93fe07fe6f163f75c35e2fe27bee407bc523812b04e2e223e648970ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-a315-31-quanta-zaj-z8p-z8pa-2017-b5b6dc/Aspire_A315-31_QUANTA_ZAJ_Z8P_Z8PA_2017-03-03.pdf",
+        "asset_id": 929357224
+      }
+    },
     {
       "id": "apple-iphone-8-plus-d21-mlb-dvt-ok2fab-0-12d4e7",
       "title": "Apple_iPhone 8 PLUS_D21_MLB_DVT_(OK2FAB)_051-02159_820-00846_(ENGINEERING RELEASED)",
