@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:44:37Z",
+  "updated": "2026-12-23T16:44:50Z",
   "models": [
+    {
+      "id": "00-gt-e2121b-cover-1-1-46cd24",
+      "title": "00-GT-E2121B-COVER-1[1]",
+      "description": "",
+      "added": "2026-12-23T16:44:46Z",
+      "updated": "2026-12-23T16:44:46Z",
+      "release_id": 494907214,
+      "tag": "m-00-gt-e2121b-cover-1-1-46cd24",
+      "board": null,
+      "pdf": {
+        "name": "00-GT-E2121B-COVER-1_1.pdf",
+        "original_name": "00-GT-E2121B-COVER-1[1].pdf",
+        "size": 210919,
+        "sha256": "dd86e8f1ef9bf6fcdda58087b1ecdbf1777874d74268e43e3110306b900d8964",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-00-gt-e2121b-cover-1-1-46cd24/00-GT-E2121B-COVER-1_1.pdf",
+        "asset_id": 929194959
+      }
+    },
     {
       "id": "phonelumi-com-sm-m107f-schematic-diagram-aff0e3",
       "title": "[phonelumi.com]SM-M107F Schematic Diagram + pcb",
