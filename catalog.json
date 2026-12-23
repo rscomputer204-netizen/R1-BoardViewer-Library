@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:32:56Z",
+  "updated": "2026-12-23T14:33:09Z",
   "models": [
+    {
+      "id": "hp-15-da-series-compal-epk50-la-g07dp-la-995c42",
+      "title": "HP 15-DA Series- Compal EPK50 LA-G07DP LA-G07EP",
+      "description": "",
+      "added": "2026-12-23T14:33:03Z",
+      "updated": "2026-12-23T14:33:03Z",
+      "release_id": 494721587,
+      "tag": "m-hp-15-da-series-compal-epk50-la-g07dp-la-995c42",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-DA_Series-_Compal_EPK50_LA-G07DP_LA-G07EP.pdf",
+        "original_name": "HP 15-DA Series- Compal EPK50 LA-G07DP LA-G07EP.pdf",
+        "size": 2774529,
+        "sha256": "12f446f34e128f4230c48c4561717301065b5cbb138250b189a3538ccafee705",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-da-series-compal-epk50-la-g07dp-la-995c42/HP_15-DA_Series-_Compal_EPK50_LA-G07DP_LA-G07EP.pdf",
+        "asset_id": 928525242
+      }
+    },
     {
       "id": "hp-15-da-series-epk50-la-g07dp-la-g07ep-6c25f1",
       "title": "HP 15-DA Series EPK50 LA-G07DP LA-G07EP Schematic Diagram",
