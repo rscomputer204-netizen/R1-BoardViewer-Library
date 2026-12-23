@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:45:46Z",
+  "updated": "2026-12-23T10:45:57Z",
   "models": [
+    {
+      "id": "dell-inspiron-14-n4050-dv14-hr-mb-uma-10-4bfb64",
+      "title": "Dell Inspiron 14 N4050 DV14_HR_MB UMA 10315-SC Schematics",
+      "description": "",
+      "added": "2026-12-23T10:45:52Z",
+      "updated": "2026-12-23T10:45:52Z",
+      "release_id": 494421446,
+      "tag": "m-dell-inspiron-14-n4050-dv14-hr-mb-uma-10-4bfb64",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_14_N4050_DV14_HR_MB_UMA_10315-SC_Schematics.pdf",
+        "original_name": "Dell Inspiron 14 N4050 DV14_HR_MB UMA 10315-SC Schematics.pdf",
+        "size": 1940127,
+        "sha256": "da47678d18ecf233b2f934fabfc9dea657f6506aee58478a9f6c43bec2ba502a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-14-n4050-dv14-hr-mb-uma-10-4bfb64/Dell_Inspiron_14_N4050_DV14_HR_MB_UMA_10315-SC_Schematics.pdf",
+        "asset_id": 927418270
+      }
+    },
     {
       "id": "dell-inspiron-14-5452-la-c571p-rev1-0-a0-8fa69b",
       "title": "Dell Inspiron 14 5452 LA-C571P REV1.0(A00) R10-BSW 0616",
