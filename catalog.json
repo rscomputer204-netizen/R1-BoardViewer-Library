@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:51:09Z",
+  "updated": "2026-12-23T16:51:21Z",
   "models": [
+    {
+      "id": "06-gt-e1070-eplis-11-625536",
+      "title": "06-GT-E1070-EPLIS-11",
+      "description": "",
+      "added": "2026-12-23T16:51:17Z",
+      "updated": "2026-12-23T16:51:17Z",
+      "release_id": 494915979,
+      "tag": "m-06-gt-e1070-eplis-11-625536",
+      "board": null,
+      "pdf": {
+        "name": "06-GT-E1070-EPLIS-11.pdf",
+        "original_name": "06-GT-E1070-EPLIS-11.pdf",
+        "size": 98317,
+        "sha256": "ec1711700b04171313ee27cbe909b1d4ace05e4c9e9b9be32ddd51efbfdb4ca0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-06-gt-e1070-eplis-11-625536/06-GT-E1070-EPLIS-11.pdf",
+        "asset_id": 929229176
+      }
+    },
     {
       "id": "06-electrical-part-list-b4b0c6",
       "title": "06_Electrical Part List",
