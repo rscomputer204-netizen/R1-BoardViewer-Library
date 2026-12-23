@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:35:38Z",
+  "updated": "2026-12-23T17:35:50Z",
   "models": [
+    {
+      "id": "d520-schematics-gh68-10734a-tshoo-9-45d7e9",
+      "title": "D520_Schematics_GH68-10734A-TSHOO-9",
+      "description": "",
+      "added": "2026-12-23T17:35:45Z",
+      "updated": "2026-12-23T17:35:45Z",
+      "release_id": 494973994,
+      "tag": "m-d520-schematics-gh68-10734a-tshoo-9-45d7e9",
+      "board": null,
+      "pdf": {
+        "name": "D520_Schematics_GH68-10734A-TSHOO-9.pdf",
+        "original_name": "D520_Schematics_GH68-10734A-TSHOO-9.pdf",
+        "size": 577637,
+        "sha256": "2cbad03a7de17fed36b643ea4206f95c4a9d632a28a7827300ff8cbae55739ed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d520-schematics-gh68-10734a-tshoo-9-45d7e9/D520_Schematics_GH68-10734A-TSHOO-9.pdf",
+        "asset_id": 929456590
+      }
+    },
     {
       "id": "d520-pcb-gh68-10734a-pdiag-14-085060",
       "title": "D520_PCB_GH68-10734A-PDIAG-14",
