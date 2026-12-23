@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:34:47Z",
+  "updated": "2026-12-23T15:35:03Z",
   "models": [
+    {
+      "id": "hp-probook-4510s-inventec-6050a2297401-z-91d182",
+      "title": "HP ProBook 4510s Inventec 6050A2297401 Zenith UMA DDR3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:34:58Z",
+      "updated": "2026-12-23T15:34:58Z",
+      "release_id": 494811404,
+      "tag": "m-hp-probook-4510s-inventec-6050a2297401-z-91d182",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4510s_Inventec_6050A2297401_Zenith_UMA_DDR3_Schematics.pdf",
+        "original_name": "HP ProBook 4510s Inventec 6050A2297401 Zenith UMA DDR3 Schematics.pdf",
+        "size": 597939,
+        "sha256": "d864a108ba81f063e006105a85bbe212ee02a36e5acbdcc893b533ae9b6a17cd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4510s-inventec-6050a2297401-z-91d182/HP_ProBook_4510s_Inventec_6050A2297401_Zenith_UMA_DDR3_Schematics.pdf",
+        "asset_id": 928839663
+      }
+    },
     {
       "id": "hp-probook-4415s-4416s-inventec-piaget-6-08f0ee",
       "title": "HP ProBook 4415s 4416s INVENTEC PIAGET 6050A2268301 REV A02 Schematics",
