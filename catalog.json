@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:53:17Z",
+  "updated": "2026-12-23T07:53:26Z",
   "models": [
+    {
+      "id": "asus-x530fn-2-2-pdf-535476",
+      "title": "ASUS X530FN_2.2 PDF",
+      "description": "",
+      "added": "2026-12-23T07:53:21Z",
+      "updated": "2026-12-23T07:53:21Z",
+      "release_id": 494207972,
+      "tag": "m-asus-x530fn-2-2-pdf-535476",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X530FN_2.2_PDF.pdf",
+        "original_name": "ASUS X530FN_2.2 PDF.pdf",
+        "size": 2642113,
+        "sha256": "a061cfe347a7e5dd8a4d635cb84509b7cc2492fd1aa30fd57eb628e3344835b6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x530fn-2-2-pdf-535476/ASUS_X530FN_2.2_PDF.pdf",
+        "asset_id": 926612117
+      }
+    },
     {
       "id": "asus-x510unr-x510ua-x510uq-rev3-0-be9cdd",
       "title": "ASUS X510UNR X510UA X510UQ REV3.0",
