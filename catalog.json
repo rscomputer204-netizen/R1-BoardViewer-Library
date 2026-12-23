@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:38:46Z",
+  "updated": "2026-12-23T14:38:58Z",
   "models": [
+    {
+      "id": "hp-compaq-326-inventec-valima-vv1-0-amd-f26653",
+      "title": "HP Compaq 326 Inventec VALIMA VV1.0-AMD-DIS Cycle2 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:38:53Z",
+      "updated": "2026-12-23T14:38:53Z",
+      "release_id": 494730218,
+      "tag": "m-hp-compaq-326-inventec-valima-vv1-0-amd-f26653",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_326_Inventec_VALIMA_VV1.0-AMD-DIS_Cycle2_Schematic.pdf",
+        "original_name": "HP Compaq 326 Inventec VALIMA VV1.0-AMD-DIS Cycle2 Schematic.pdf",
+        "size": 898535,
+        "sha256": "e9dba330cdf55e755b1d7c6464047769000cb8cac7211b86525745fff88f7718",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-326-inventec-valima-vv1-0-amd-f26653/HP_Compaq_326_Inventec_VALIMA_VV1.0-AMD-DIS_Cycle2_Schematic.pdf",
+        "asset_id": 928555321
+      }
+    },
     {
       "id": "hp-all-in-one-20-c001la-dan91amb6d0-revd-a3ec14",
       "title": "HP All-in-One 20-c001la DAN91AMB6D0 RevD",
