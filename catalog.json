@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:03:17Z",
+  "updated": "2026-12-23T18:25:49Z",
   "models": [
+    {
+      "id": "12201-2-84a84c",
+      "title": "12201-2",
+      "description": "",
+      "added": "2026-12-23T18:25:45Z",
+      "updated": "2026-12-23T18:25:45Z",
+      "release_id": 495038353,
+      "tag": "m-12201-2-84a84c",
+      "board": {
+        "name": "12201-2.brd",
+        "original_name": "12201-2.brd",
+        "size": 155584,
+        "sha256": "5d3e8573a59362855d0a104a2600dc719a11cf139dbc638effa1e8c78fa717a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-12201-2-84a84c/12201-2.brd",
+        "asset_id": 929698973
+      },
+      "pdf": null
+    },
     {
       "id": "gt-b3310i-svcm-final-anyservice-101022-fb1179",
       "title": "GT-B3310i_SVCM_final_Anyservice_101022",
