@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:28:13Z",
+  "updated": "2026-12-23T11:28:25Z",
   "models": [
+    {
+      "id": "dell-latitude-xt-tablet-06240-1-48-4s701-41fc3e",
+      "title": "Dell Latitude XT Tablet 06240-1 48.4S701.001 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:28:20Z",
+      "updated": "2026-12-23T11:28:20Z",
+      "release_id": 494474477,
+      "tag": "m-dell-latitude-xt-tablet-06240-1-48-4s701-41fc3e",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_XT_Tablet_06240-1_48.4S701.001_Schematics.pdf",
+        "original_name": "Dell Latitude XT Tablet 06240-1 48.4S701.001 Schematics.pdf",
+        "size": 1028499,
+        "sha256": "ff2160c1a5e68216e0b85c04f4fb513ae27835b6a6faf1f75d61027e7367e292",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-xt-tablet-06240-1-48-4s701-41fc3e/Dell_Latitude_XT_Tablet_06240-1_48.4S701.001_Schematics.pdf",
+        "asset_id": 927622527
+      }
+    },
     {
       "id": "dell-latitude-g3-loki-g-15-17-la-f611p-r-0b3e3f",
       "title": "Dell Latitude G3 Loki-G 15-17 la-f611p r10",
