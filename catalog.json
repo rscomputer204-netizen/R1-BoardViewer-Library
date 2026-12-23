@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:41:19Z",
+  "updated": "2026-12-23T13:41:30Z",
   "models": [
+    {
+      "id": "gigabyte-ga-965p-ds3-r3-3-3dcff3",
+      "title": "GIGABYTE GA-965P-DS3 R3.3",
+      "description": "",
+      "added": "2026-12-23T13:41:25Z",
+      "updated": "2026-12-23T13:41:25Z",
+      "release_id": 494648977,
+      "tag": "m-gigabyte-ga-965p-ds3-r3-3-3dcff3",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-965P-DS3_R3.3.pdf",
+        "original_name": "GIGABYTE GA-965P-DS3 R3.3 .pdf",
+        "size": 1558043,
+        "sha256": "1601f29e62cccb277e73172a5c999357d81bcb831d94609c22c0d5fbeca31381",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-965p-ds3-r3-3-3dcff3/GIGABYTE_GA-965P-DS3_R3.3.pdf",
+        "asset_id": 928262546
+      }
+    },
     {
       "id": "gigabyte-ga-965p-dq6-r1-01f-254ef5",
       "title": "GIGABYTE GA-965P-DQ6 R1.01F",
