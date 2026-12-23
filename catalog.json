@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:56:17Z",
+  "updated": "2026-12-23T12:56:28Z",
   "models": [
+    {
+      "id": "gateway-mt6451-6485-6453-quanta-ma3f-b2-f1ff42",
+      "title": "Gateway MT6451_6485_6453 Quanta MA3F B2 STAGE Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:56:24Z",
+      "updated": "2026-12-23T12:56:24Z",
+      "release_id": 494586246,
+      "tag": "m-gateway-mt6451-6485-6453-quanta-ma3f-b2-f1ff42",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MT6451_6485_6453_Quanta_MA3F_B2_STAGE_Rev1A_Schematic.pdf",
+        "original_name": "Gateway MT6451_6485_6453 Quanta MA3F B2 STAGE Rev1A Schematic.pdf",
+        "size": 664818,
+        "sha256": "644ecf4b45a6c4e008eeea1b19f956fdd7163f93d45ee8820525e248ba7b6923",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mt6451-6485-6453-quanta-ma3f-b2-f1ff42/Gateway_MT6451_6485_6453_Quanta_MA3F_B2_STAGE_Rev1A_Schematic.pdf",
+        "asset_id": 928043984
+      }
+    },
     {
       "id": "gateway-md2601u-md2614u-quanta-aj6-rev1a-734763",
       "title": "Gateway MD2601U_MD2614U Quanta AJ6 Rev1A Schematic",
