@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:32Z",
+  "updated": "2026-12-23T06:53:41Z",
   "models": [
+    {
+      "id": "scheme-apple-macbookpro-a1502-x304-dvt-0-523353",
+      "title": "scheme-apple-macbookpro-a1502-x304-dvt-051-1573-820-4924-r8.0.0",
+      "description": "",
+      "added": "2026-12-23T06:53:36Z",
+      "updated": "2026-12-23T06:53:36Z",
+      "release_id": 494144278,
+      "tag": "m-scheme-apple-macbookpro-a1502-x304-dvt-0-523353",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbookpro-a1502-x304-dvt-051-1573-820-4924-r8.0.0.pdf",
+        "original_name": "scheme-apple-macbookpro-a1502-x304-dvt-051-1573-820-4924-r8.0.0.pdf",
+        "size": 1485244,
+        "sha256": "2c555a6b8cda2fa44bd7b0f8c8869de60630e79c5468e4ee770c5b1514ff24f0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbookpro-a1502-x304-dvt-0-523353/scheme-apple-macbookpro-a1502-x304-dvt-051-1573-820-4924-r8.0.0.pdf",
+        "asset_id": 926352683
+      }
+    },
     {
       "id": "scheme-apple-macbook-pro-a1278-k24-65390e",
       "title": "scheme-apple-macbook-pro-a1278-k24",
