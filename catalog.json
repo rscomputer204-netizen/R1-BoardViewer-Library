@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:10Z",
+  "updated": "2026-12-23T07:38:18Z",
   "models": [
+    {
+      "id": "asus-n10i-rev-1-0-5152a7",
+      "title": "ASUS N10I REV 1.0",
+      "description": "",
+      "added": "2026-12-23T07:38:15Z",
+      "updated": "2026-12-23T07:38:15Z",
+      "release_id": 494192616,
+      "tag": "m-asus-n10i-rev-1-0-5152a7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_N10I_REV_1.0.pdf",
+        "original_name": "ASUS N10I REV 1.0 .pdf",
+        "size": 2710467,
+        "sha256": "7056f09708f9610516e9f0112f59a802c8198def9844dece8a3bd40a948a88e1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-n10i-rev-1-0-5152a7/ASUS_N10I_REV_1.0.pdf",
+        "asset_id": 926548467
+      }
+    },
     {
       "id": "asus-maximus-viii-impact-repair-guide-a20b28",
       "title": "Asus Maximus VIII Impact Repair Guide",
