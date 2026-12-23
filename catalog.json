@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:59:32Z",
+  "updated": "2026-12-23T16:59:44Z",
   "models": [
+    {
+      "id": "1457-msi-ms-7519-rev-a1371c",
+      "title": "1457_MSI_MS-7519_REV",
+      "description": "",
+      "added": "2026-12-23T16:59:40Z",
+      "updated": "2026-12-23T16:59:40Z",
+      "release_id": 494926908,
+      "tag": "m-1457-msi-ms-7519-rev-a1371c",
+      "board": {
+        "name": "1457_MSI_MS-7519_REV.cad",
+        "original_name": "1457_MSI_MS-7519_REV.cad",
+        "size": 4214990,
+        "sha256": "78e827c1cec0fcffdef461af8823856ca52e6ed065ed183f8200fab156327b0d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1457-msi-ms-7519-rev-a1371c/1457_MSI_MS-7519_REV.cad",
+        "asset_id": 929272210
+      },
+      "pdf": null
+    },
     {
       "id": "925-fc0857",
       "title": "925主板原理图",
