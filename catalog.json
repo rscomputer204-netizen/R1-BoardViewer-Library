@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:48:38Z",
+  "updated": "2026-12-23T10:48:50Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5567-bal20-la-d801p-rev-c7f13d",
+      "title": "Dell Inspiron 15 5567 BAL20 LA-D801P Rev 1.0 (A00) Schematics",
+      "description": "",
+      "added": "2026-12-23T10:48:46Z",
+      "updated": "2026-12-23T10:48:46Z",
+      "release_id": 494424988,
+      "tag": "m-dell-inspiron-15-5567-bal20-la-d801p-rev-c7f13d",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_5567_BAL20_LA-D801P_Rev_1.0_A00_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 5567 BAL20 LA-D801P Rev 1.0 (A00) Schematics.pdf",
+        "size": 1832360,
+        "sha256": "aff1fb73e8091b0d919a066d8ebace1bead2745cfdf1eff4db94bbce87ae8045",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5567-bal20-la-d801p-rev-c7f13d/Dell_Inspiron_15_5567_BAL20_LA-D801P_Rev_1.0_A00_Schematics.pdf",
+        "asset_id": 927432150
+      }
+    },
     {
       "id": "dell-inspiron-15-5565-la-d804p-boardview-634fde",
       "title": "Dell Inspiron 15 5565 LA-D804P Boardview (.CAD)",
