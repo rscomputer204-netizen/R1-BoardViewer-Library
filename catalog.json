@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:31:57Z",
+  "updated": "2026-12-23T08:32:07Z",
   "models": [
+    {
+      "id": "compal-ga-316-schematics-rbd-ce9383",
+      "title": "COMPAL GA-316 SCHEMATICS RBD",
+      "description": "",
+      "added": "2026-12-23T08:32:02Z",
+      "updated": "2026-12-23T08:32:02Z",
+      "release_id": 494251190,
+      "tag": "m-compal-ga-316-schematics-rbd-ce9383",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_GA-316_SCHEMATICS_RBD.pdf",
+        "original_name": "COMPAL GA-316 SCHEMATICS RBD.pdf",
+        "size": 4030875,
+        "sha256": "e1a1caf3ecf41024ae01ab4dfd9555034fad9f15bc028bbcc059fe3b1915a146",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ga-316-schematics-rbd-ce9383/COMPAL_GA-316_SCHEMATICS_RBD.pdf",
+        "asset_id": 926783020
+      }
+    },
     {
       "id": "compal-ga-037-r0c-schematics-b6c911",
       "title": "COMPAL GA-037 R0C SCHEMATICS",
