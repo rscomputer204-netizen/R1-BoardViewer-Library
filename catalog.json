@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:40:00Z",
+  "updated": "2026-12-23T07:40:09Z",
   "models": [
+    {
+      "id": "asus-obi-wan-rev2-0-schematic-diagram-1d9bf7",
+      "title": "ASUS Obi-Wan Rev2.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:40:05Z",
+      "updated": "2026-12-23T07:40:05Z",
+      "release_id": 494194576,
+      "tag": "m-asus-obi-wan-rev2-0-schematic-diagram-1d9bf7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Obi-Wan_Rev2.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS Obi-Wan Rev2.0 Schematic Diagram.pdf",
+        "size": 965243,
+        "sha256": "556111c441dac6eb01a4aa6c60dba0df1573207f46fcf4654cb895bd672babda",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-obi-wan-rev2-0-schematic-diagram-1d9bf7/ASUS_Obi-Wan_Rev2.0_Schematic_Diagram.pdf",
+        "asset_id": 926556118
+      }
+    },
     {
       "id": "asus-n750jv-repair-guide-658331",
       "title": "Asus N750JV Repair Guide",
