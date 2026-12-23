@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:44:22Z",
+  "updated": "2026-12-23T17:44:33Z",
   "models": [
+    {
+      "id": "e1100t-service-schematics-rev0-1-efrcom-fec332",
+      "title": "E1100T Service Schematics rev0.1_efrcom",
+      "description": "",
+      "added": "2026-12-23T17:44:30Z",
+      "updated": "2026-12-23T17:44:30Z",
+      "release_id": 494985231,
+      "tag": "m-e1100t-service-schematics-rev0-1-efrcom-fec332",
+      "board": null,
+      "pdf": {
+        "name": "E1100T_Service_Schematics_rev0.1_efrcom.pdf",
+        "original_name": "E1100T Service Schematics rev0.1_efrcom.pdf",
+        "size": 356560,
+        "sha256": "a01683b5557fda2dba9b76e385f340fe8d489a668319ab7a90d810c728255d23",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1100t-service-schematics-rev0-1-efrcom-fec332/E1100T_Service_Schematics_rev0.1_efrcom.pdf",
+        "asset_id": 929498419
+      }
+    },
     {
       "id": "e1100t-service-manual-eb1be9",
       "title": "E1100T Service Manual",
