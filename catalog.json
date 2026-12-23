@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:22:28Z",
+  "updated": "2026-12-23T17:22:43Z",
   "models": [
+    {
+      "id": "b7722i-service-manual-e71007",
+      "title": "B7722i Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:22:35Z",
+      "updated": "2026-12-23T17:22:35Z",
+      "release_id": 494957169,
+      "tag": "m-b7722i-service-manual-e71007",
+      "board": null,
+      "pdf": {
+        "name": "B7722i_Service_Manual.pdf",
+        "original_name": "B7722i Service Manual.pdf",
+        "size": 4481287,
+        "sha256": "00d7d9c4161a4293ec4602277be1fca8efbeca10a013c90835cb5147697b892a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b7722i-service-manual-e71007/B7722i_Service_Manual.pdf",
+        "asset_id": 929392168
+      }
+    },
     {
       "id": "b7620-b7620u-service-manual-086df3",
       "title": "B7620 B7620U Service Manual",
