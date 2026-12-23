@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:23:53Z",
+  "updated": "2026-12-23T11:24:04Z",
   "models": [
+    {
+      "id": "dell-latitude-e6420-compal-la-6592p-rev-98b83b",
+      "title": "Dell Latitude E6420 Compal LA-6592P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:23:59Z",
+      "updated": "2026-12-23T11:23:59Z",
+      "release_id": 494469213,
+      "tag": "m-dell-latitude-e6420-compal-la-6592p-rev-98b83b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6420_Compal_LA-6592P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E6420 Compal LA-6592P Rev 1.0 Schematics.pdf",
+        "size": 1546702,
+        "sha256": "f22d30b47e13e6de0df12391e21a40d8176b0d9b3c2c791e50ac34df687c830a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6420-compal-la-6592p-rev-98b83b/Dell_Latitude_E6420_Compal_LA-6592P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927602653
+      }
+    },
     {
       "id": "dell-latitude-e6420-compal-la-6591p-la-6-e7e1b1",
       "title": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0",
