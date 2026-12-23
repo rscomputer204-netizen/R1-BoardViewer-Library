@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:18:26Z",
+  "updated": "2026-12-23T13:18:38Z",
   "models": [
+    {
+      "id": "gigabyte-8sg667-rev-1-0-b63952",
+      "title": "GIGABYTE 8SG667 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:18:34Z",
+      "updated": "2026-12-23T13:18:34Z",
+      "release_id": 494617076,
+      "tag": "m-gigabyte-8sg667-rev-1-0-b63952",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SG667_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE 8SG667 - REV 1.0.pdf",
+        "size": 737890,
+        "sha256": "b061b9572af9674aa908b76b5535fff7d9d264211313ebfdc93f465a92f04635",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8sg667-rev-1-0-b63952/GIGABYTE_8SG667_-_REV_1.0.pdf",
+        "asset_id": 928146805
+      }
+    },
     {
       "id": "gigabyte-8s651m-rz-rev-1-1-82b960",
       "title": "GIGABYTE 8S651M-RZ - REV 1.1",
