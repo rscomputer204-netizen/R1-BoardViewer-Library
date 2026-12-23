@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:54:07Z",
+  "updated": "2026-12-23T15:54:20Z",
   "models": [
+    {
+      "id": "qd-y0de-mb-1497dc",
+      "title": "QD-Y0DE-MB",
+      "description": "",
+      "added": "2026-12-23T15:54:16Z",
+      "updated": "2026-12-23T15:54:16Z",
+      "release_id": 494838741,
+      "tag": "m-qd-y0de-mb-1497dc",
+      "board": {
+        "name": "QD-Y0DE-MB.brd",
+        "original_name": "QD-Y0DE-MB.brd",
+        "size": 222235,
+        "sha256": "df4b834e28b2c686dd53efb78e779ca158a3f58e9c81bc6ecf30a86207f3bc55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-qd-y0de-mb-1497dc/QD-Y0DE-MB.brd",
+        "asset_id": 928937727
+      },
+      "pdf": null
+    },
     {
       "id": "qd-n83c-ac8d9a",
       "title": "QD-N83C",
