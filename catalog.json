@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:49:53Z",
+  "updated": "2026-12-23T17:50:09Z",
   "models": [
+    {
+      "id": "e2370troubleshooting-0e2298",
+      "title": "E2370Troubleshooting",
+      "description": "",
+      "added": "2026-12-23T17:50:01Z",
+      "updated": "2026-12-23T17:50:01Z",
+      "release_id": 494992305,
+      "tag": "m-e2370troubleshooting-0e2298",
+      "board": null,
+      "pdf": {
+        "name": "E2370Troubleshooting.pdf",
+        "original_name": "E2370Troubleshooting.pdf",
+        "size": 3722205,
+        "sha256": "a00d0209c481dc4bc93793fb734bd7003df51b81fa837e62857946f9880552d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370troubleshooting-0e2298/E2370Troubleshooting.pdf",
+        "asset_id": 929526283
+      }
+    },
     {
       "id": "e2370product-specification-c62877",
       "title": "E2370Product Specification",
