@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:48Z",
+  "updated": "2026-12-23T10:55:59Z",
   "models": [
+    {
+      "id": "dell-inspiron-1535-1537-quanta-fm7-ver-d-727efc",
+      "title": "Dell Inspiron 1535 1537 Quanta FM7 VER D3B Schematics",
+      "description": "",
+      "added": "2026-12-23T10:55:54Z",
+      "updated": "2026-12-23T10:55:54Z",
+      "release_id": 494433931,
+      "tag": "m-dell-inspiron-1535-1537-quanta-fm7-ver-d-727efc",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1535_1537_Quanta_FM7_VER_D3B_Schematics.pdf",
+        "original_name": "Dell Inspiron 1535 1537 Quanta FM7 VER D3B Schematics.pdf",
+        "size": 1384757,
+        "sha256": "9888e8fd09cbdeaf140bb458ef0143977fbf2b07eb79f3daceb64fd27562dd33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1535-1537-quanta-fm7-ver-d-727efc/Dell_Inspiron_1535_1537_Quanta_FM7_VER_D3B_Schematics.pdf",
+        "asset_id": 927467013
+      }
+    },
     {
       "id": "dell-inspiron-1530-dh3-07212-sa-48-4w101-0a0713",
       "title": "Dell Inspiron 1530 dh3 07212-SA 48.4W101.0SA Discrete Schematics",
