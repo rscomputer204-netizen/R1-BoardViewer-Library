@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:55:37Z",
+  "updated": "2026-12-23T10:55:48Z",
   "models": [
+    {
+      "id": "dell-inspiron-1530-dh3-07212-sa-48-4w101-0a0713",
+      "title": "Dell Inspiron 1530 dh3 07212-SA 48.4W101.0SA Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T10:55:43Z",
+      "updated": "2026-12-23T10:55:43Z",
+      "release_id": 494433701,
+      "tag": "m-dell-inspiron-1530-dh3-07212-sa-48-4w101-0a0713",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1530_dh3_07212-SA_48.4W101.0SA_Discrete_Schematics.pdf",
+        "original_name": "Dell Inspiron 1530 dh3 07212-SA 48.4W101.0SA Discrete Schematics.pdf",
+        "size": 1097289,
+        "sha256": "a656ce6c245b51ff80592f00e0682c15b29456771ef29e854ff0139412bfd185",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1530-dh3-07212-sa-48-4w101-0a0713/Dell_Inspiron_1530_dh3_07212-SA_48.4W101.0SA_Discrete_Schematics.pdf",
+        "asset_id": 927466063
+      }
+    },
     {
       "id": "dell-inspiron-1525-wistron-07211-schemat-53fb73",
       "title": "Dell Inspiron 1525 Wistron 07211 Schematics",
