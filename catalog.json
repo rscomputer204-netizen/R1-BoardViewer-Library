@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:04:25Z",
+  "updated": "2026-12-23T17:04:38Z",
   "models": [
+    {
+      "id": "a351-exploded-view-18fd79",
+      "title": "A351 Exploded View",
+      "description": "",
+      "added": "2026-12-23T17:04:33Z",
+      "updated": "2026-12-23T17:04:33Z",
+      "release_id": 494933407,
+      "tag": "m-a351-exploded-view-18fd79",
+      "board": null,
+      "pdf": {
+        "name": "A351_Exploded_View.pdf",
+        "original_name": "A351 Exploded View.pdf",
+        "size": 747165,
+        "sha256": "4dbd2fb67fab4b923ccbab08459a9e2e54cb9662a059cb4adcee9e15eff9f11a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a351-exploded-view-18fd79/A351_Exploded_View.pdf",
+        "asset_id": 929298925
+      }
+    },
     {
       "id": "a350tv-schematic-diagram-4955eb",
       "title": "A350TV Schematic diagram",
