@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:12:31Z",
+  "updated": "2026-12-23T11:12:41Z",
   "models": [
+    {
+      "id": "dell-latitude-5480-5488-cdm70-la-e082p-r-d45837",
+      "title": "Dell Latitude 5480 5488 CDM70 LA-E082P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T11:12:37Z",
+      "updated": "2026-12-23T11:12:37Z",
+      "release_id": 494455007,
+      "tag": "m-dell-latitude-5480-5488-cdm70-la-e082p-r-d45837",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_5480_5488_CDM70_LA-E082P_Rev1.0.pdf",
+        "original_name": "Dell Latitude 5480 5488 CDM70 LA-E082P Rev1.0.pdf",
+        "size": 1652180,
+        "sha256": "74b9dee42b90123d75edaf417920d797e730749f13631b7ae4e93aa739e2f27e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-5480-5488-cdm70-la-e082p-r-d45837/Dell_Latitude_5480_5488_CDM70_LA-E082P_Rev1.0.pdf",
+        "asset_id": 927551131
+      }
+    },
     {
       "id": "dell-latitude-5450-compal-jdb41-la-n381p-41d7ea",
       "title": "Dell Latitude 5450 Compal JDB41 LA-N381P Rev 1.0",
