@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:36:17Z",
+  "updated": "2026-12-23T14:36:30Z",
   "models": [
+    {
+      "id": "hp-1000-inventec-6050a2493101-mb-a02-uma-a12541",
+      "title": "HP 1000 Inventec 6050A2493101-MB-A02 UMA DIS Rev X01 Pavilion G4-2000 Presario CQ35-701tu",
+      "description": "",
+      "added": "2026-12-23T14:36:25Z",
+      "updated": "2026-12-23T14:36:25Z",
+      "release_id": 494726538,
+      "tag": "m-hp-1000-inventec-6050a2493101-mb-a02-uma-a12541",
+      "board": null,
+      "pdf": {
+        "name": "HP_1000_Inventec_6050A2493101-MB-A02_UMA_DIS_Rev_X01_Pavilion_G4-2000_Presario_CQ35-701tu.pdf",
+        "original_name": "HP 1000 Inventec 6050A2493101-MB-A02 UMA DIS Rev X01 Pavilion G4-2000 Presario CQ35-701tu.pdf",
+        "size": 1050117,
+        "sha256": "e324de250757370843b88f3b261e5488ec19bf33af2ee95d7c10d360841fb481",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-1000-inventec-6050a2493101-mb-a02-uma-a12541/HP_1000_Inventec_6050A2493101-MB-A02_UMA_DIS_Rev_X01_Pavilion_G4-2000_Presario_CQ35-701tu.pdf",
+        "asset_id": 928543258
+      }
+    },
     {
       "id": "hp-540-dv2-quanta-ql6-rev-2a-schematics-e73da2",
       "title": "HP 540 DV2 Quanta QL6 Rev 2A Schematics",
