@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:03:25Z",
+  "updated": "2026-12-23T15:03:36Z",
   "models": [
+    {
+      "id": "hp-envy-6-qau30-compal-la-8661p-rev-0-1-5798eb",
+      "title": "HP ENVY 6 QAU30 COMPAL LA-8661P Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:03:32Z",
+      "updated": "2026-12-23T15:03:32Z",
+      "release_id": 494766170,
+      "tag": "m-hp-envy-6-qau30-compal-la-8661p-rev-0-1-5798eb",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_6_QAU30_COMPAL_LA-8661P_Rev_0.1_Schematics.pdf",
+        "original_name": "HP ENVY 6 QAU30 COMPAL LA-8661P Rev 0.1 Schematics.pdf",
+        "size": 1296052,
+        "sha256": "506da20e3015735cdc1dc5cc1404d9db4ba043af5c84a96bad11730a9b41ebf3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-6-qau30-compal-la-8661p-rev-0-1-5798eb/HP_ENVY_6_QAU30_COMPAL_LA-8661P_Rev_0.1_Schematics.pdf",
+        "asset_id": 928676858
+      }
+    },
     {
       "id": "hp-elitepad-1000-g2-tablet-hpelitepad100-d6a641",
       "title": "HP Elitepad 1000 G2 Tablet - HPElitePad1000G2Tablet",
