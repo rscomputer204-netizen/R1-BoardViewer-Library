@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:02Z",
+  "updated": "2026-12-23T12:14:14Z",
   "models": [
+    {
+      "id": "e6420-pal50-la-6591p-boardview-631a1d",
+      "title": "E6420-PAL50-LA-6591P Boardview",
+      "description": "",
+      "added": "2026-12-23T12:14:09Z",
+      "updated": "2026-12-23T12:14:09Z",
+      "release_id": 494530851,
+      "tag": "m-e6420-pal50-la-6591p-boardview-631a1d",
+      "board": {
+        "name": "E6420-PAL50-LA-6591P_Boardview.cad",
+        "original_name": "E6420-PAL50-LA-6591P Boardview.cad",
+        "size": 2608125,
+        "sha256": "1d3f6023a3eac0d387ca4749011382fc3803cc769611fe78d34f11ddc19e4b3e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e6420-pal50-la-6591p-boardview-631a1d/E6420-PAL50-LA-6591P_Boardview.cad",
+        "asset_id": 927841388
+      },
+      "pdf": null
+    },
     {
       "id": "dell-xps13-la-b441p-boardview-bdv-cad-67e14f",
       "title": "DELL XPS13 LA B441P BOARDVIEW(BDV)(.CAD)",
