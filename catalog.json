@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:06:19Z",
+  "updated": "2026-12-23T17:06:32Z",
   "models": [
+    {
+      "id": "a1002a-kb-layout-v2-01-130613-7377b5",
+      "title": "A1002A_KB_LAYOUT_V2.01_130613",
+      "description": "",
+      "added": "2026-12-23T17:06:28Z",
+      "updated": "2026-12-23T17:06:28Z",
+      "release_id": 494935857,
+      "tag": "m-a1002a-kb-layout-v2-01-130613-7377b5",
+      "board": null,
+      "pdf": {
+        "name": "A1002A_KB_LAYOUT_V2.01_130613.pdf",
+        "original_name": "A1002A_KB_LAYOUT_V2.01_130613.pdf",
+        "size": 16674,
+        "sha256": "ac3840f774a9388aca705e4d70777e530a02312d75cee3a35fa5901416095342",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a1002a-kb-layout-v2-01-130613-7377b5/A1002A_KB_LAYOUT_V2.01_130613.pdf",
+        "asset_id": 929309260
+      }
+    },
     {
       "id": "a1002-mb-wsch-v2-01-130712-eb9227",
       "title": "A1002_MB_WSCH_V2.01_130712",
