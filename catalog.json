@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:01:09Z",
+  "updated": "2026-12-23T16:01:30Z",
   "models": [
+    {
+      "id": "quanta-fj1-rev-1a-2f496f",
+      "title": "QUANTA FJ1 REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:01:22Z",
+      "updated": "2026-12-23T16:01:22Z",
+      "release_id": 494848484,
+      "tag": "m-quanta-fj1-rev-1a-2f496f",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FJ1_REV_1A.pdf",
+        "original_name": "QUANTA FJ1 REV 1A.PDF",
+        "size": 1406077,
+        "sha256": "9cc8c17f748da25f98f5907341161ade7313004323bb5dc1940ae3cabd7c8ed0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fj1-rev-1a-2f496f/QUANTA_FJ1_REV_1A.pdf",
+        "asset_id": 928974127
+      }
+    },
     {
       "id": "quanta-fi3-rev-1c-da0fi3mb8d0-b77c41",
       "title": "QUANTA FI3 REV. 1C DA0FI3MB8D0",
