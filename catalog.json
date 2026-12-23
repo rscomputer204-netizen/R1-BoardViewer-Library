@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:35Z",
+  "updated": "2026-12-23T07:05:43Z",
   "models": [
+    {
+      "id": "1201t-r2-unlocked-5c3538",
+      "title": "1201t_r2-unlocked",
+      "description": "",
+      "added": "2026-12-23T07:05:40Z",
+      "updated": "2026-12-23T07:05:40Z",
+      "release_id": 494155753,
+      "tag": "m-1201t-r2-unlocked-5c3538",
+      "board": null,
+      "pdf": {
+        "name": "1201t_r2-unlocked.pdf",
+        "original_name": "1201t_r2-unlocked.pdf",
+        "size": 678858,
+        "sha256": "329da9df528d5ffffff97b54e681a6cffe87302e9ddafa75460fdafcb3c8c927",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-1201t-r2-unlocked-5c3538/1201t_r2-unlocked.pdf",
+        "asset_id": 926404864
+      }
+    },
     {
       "id": "1008ha-unlocked-893646",
       "title": "1008ha-unlocked",
