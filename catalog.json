@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:15:39Z",
+  "updated": "2026-12-23T15:15:50Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-p-quanta-y23-day23amb6f0-c0ce1b",
+      "title": "HP Pavilion 15-P Quanta Y23 DAY23AMB6F0 DAY23AMB6C0 Rev 1A",
+      "description": "",
+      "added": "2026-12-23T15:15:46Z",
+      "updated": "2026-12-23T15:15:46Z",
+      "release_id": 494784106,
+      "tag": "m-hp-pavilion-15-p-quanta-y23-day23amb6f0-c0ce1b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15-P_Quanta_Y23_DAY23AMB6F0_DAY23AMB6C0_Rev_1A.pdf",
+        "original_name": "HP Pavilion 15-P Quanta Y23 DAY23AMB6F0 DAY23AMB6C0 Rev 1A.pdf",
+        "size": 1174236,
+        "sha256": "f5d9e2f4436e5970f438524d11f7df36ae80b3067604e8b44256171677bf6238",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-p-quanta-y23-day23amb6f0-c0ce1b/HP_Pavilion_15-P_Quanta_Y23_DAY23AMB6F0_DAY23AMB6C0_Rev_1A.pdf",
+        "asset_id": 928740626
+      }
+    },
     {
       "id": "hp-pavilion-15b-quanta-u36-da0u36mb6d0-r-881d3f",
       "title": "HP Pavilion 15b Quanta U36 DA0U36MB6D0 Rev D Schematics",
