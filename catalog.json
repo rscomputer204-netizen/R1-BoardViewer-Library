@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:37:56Z",
+  "updated": "2026-12-23T19:38:07Z",
   "models": [
+    {
+      "id": "asus-rog-gl702vmk-mb-0m-r2-60nb0dq0-mb22-8f78b5",
+      "title": "ASUS ROG GL702VMK MB._0M_R2(60NB0DQ0-MB2200)",
+      "description": "",
+      "added": "2026-12-23T19:38:03Z",
+      "updated": "2026-12-23T19:38:03Z",
+      "release_id": 495129738,
+      "tag": "m-asus-rog-gl702vmk-mb-0m-r2-60nb0dq0-mb22-8f78b5",
+      "board": {
+        "name": "ASUS_ROG_GL702VMK_MB._0M_R2_60NB0DQ0-MB2200.fz",
+        "original_name": "ASUS ROG GL702VMK MB._0M_R2(60NB0DQ0-MB2200).fz",
+        "size": 184665,
+        "sha256": "8168e2f8f9a19b10398c8e2f751b1abf1e127cecb309eba1a80d7f57f590ddd2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-rog-gl702vmk-mb-0m-r2-60nb0dq0-mb22-8f78b5/ASUS_ROG_GL702VMK_MB._0M_R2_60NB0DQ0-MB2200.fz",
+        "asset_id": 930044796
+      },
+      "pdf": null
+    },
     {
       "id": "asus-fx506l-fx706l-dabkxdmb8e0-boardview-58c9fe",
       "title": "ASUS FX506L-FX706L DABKXDMB8E0 BoardView PDF",
