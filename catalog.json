@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:08:37Z",
+  "updated": "2026-12-23T07:08:45Z",
   "models": [
+    {
+      "id": "as-6920-kilimanjaro-a3c010",
+      "title": "AS_6920_Kilimanjaro",
+      "description": "",
+      "added": "2026-12-23T07:08:41Z",
+      "updated": "2026-12-23T07:08:41Z",
+      "release_id": 494158465,
+      "tag": "m-as-6920-kilimanjaro-a3c010",
+      "board": null,
+      "pdf": {
+        "name": "AS_6920_Kilimanjaro.pdf",
+        "original_name": "AS_6920_Kilimanjaro.pdf",
+        "size": 1454679,
+        "sha256": "785925fed3bdeb519e69203a48697fc65723d4d796dce0fffe1b305a2024b0b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as-6920-kilimanjaro-a3c010/AS_6920_Kilimanjaro.pdf",
+        "asset_id": 926417502
+      }
+    },
     {
       "id": "aod255-aod255e-aod260-aohappy-ddr3-7012bd",
       "title": "AOD255-AOD255e-AOD260-AOHAPPY(DDR3)",
