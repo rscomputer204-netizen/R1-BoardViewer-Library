@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:38:27Z",
+  "updated": "2026-12-23T13:38:37Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8vm800pmd-775-rev-1-0-27b32f",
+      "title": "GIGABYTE GA-8VM800PMD-775 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:38:33Z",
+      "updated": "2026-12-23T13:38:33Z",
+      "release_id": 494645000,
+      "tag": "m-gigabyte-ga-8vm800pmd-775-rev-1-0-27b32f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8VM800PMD-775_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8VM800PMD-775 - REV 1.0.pdf",
+        "size": 755749,
+        "sha256": "e9d21719b110e64b89eeda9812d1c8e3421c12a32f6a0b590dcad6637034c879",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8vm800pmd-775-rev-1-0-27b32f/GIGABYTE_GA-8VM800PMD-775_-_REV_1.0.pdf",
+        "asset_id": 928247406
+      }
+    },
     {
       "id": "gigabyte-ga-8vm800m-775-rev-1-0-1d26d2",
       "title": "GIGABYTE GA-8VM800M-775 - REV 1.0",
