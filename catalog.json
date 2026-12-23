@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:08:42Z",
+  "updated": "2026-12-23T17:08:54Z",
   "models": [
+    {
+      "id": "aiuu3nm-a341-rev-1-0-bdv-tvw-953f8b",
+      "title": "AIUU3NM-A341 REV 1.0 (BDV)(.TVW)",
+      "description": "",
+      "added": "2026-12-23T17:08:50Z",
+      "updated": "2026-12-23T17:08:50Z",
+      "release_id": 494939054,
+      "tag": "m-aiuu3nm-a341-rev-1-0-bdv-tvw-953f8b",
+      "board": {
+        "name": "AIUU3NM-A341_REV_1.0_BDV_.TVW.tvw",
+        "original_name": "AIUU3NM-A341 REV 1.0 (BDV)(.TVW) .tvw",
+        "size": 1705486,
+        "sha256": "fc89b846f6d7a10e102f23c1fd45ff6274517c87941bdf8beeb87aa34cbb78b0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aiuu3nm-a341-rev-1-0-bdv-tvw-953f8b/AIUU3NM-A341_REV_1.0_BDV_.TVW.tvw",
+        "asset_id": 929321886
+      },
+      "pdf": null
+    },
     {
       "id": "gt-e1125-96c393",
       "title": "Äí½«ª¬á_GT_E1125",
