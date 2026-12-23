@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:11:49Z",
+  "updated": "2026-12-23T16:11:58Z",
   "models": [
+    {
+      "id": "quanta-r7x-rev-1a-hp-pavilion-17-f56574",
+      "title": "QUANTA R7X REV 1A (HP PAVILION 17)",
+      "description": "",
+      "added": "2026-12-23T16:11:55Z",
+      "updated": "2026-12-23T16:11:55Z",
+      "release_id": 494862867,
+      "tag": "m-quanta-r7x-rev-1a-hp-pavilion-17-f56574",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_R7X_REV_1A_HP_PAVILION_17.pdf",
+        "original_name": "QUANTA R7X REV 1A (HP PAVILION 17).pdf",
+        "size": 963327,
+        "sha256": "4270d2598e0c976ea2dec70ced889c3239ab0d64fed542f621fceb4c49ed4116",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-r7x-rev-1a-hp-pavilion-17-f56574/QUANTA_R7X_REV_1A_HP_PAVILION_17.pdf",
+        "asset_id": 929027472
+      }
+    },
     {
       "id": "quanta-qu2-rev-b-lenovo-c300-3a8596",
       "title": "QUANTA QU2 REV B (LENOVO C300)",
