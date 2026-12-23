@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:03:44Z",
+  "updated": "2026-12-23T14:03:56Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-gaming-5p-rev1-0-boardvi-04e760",
+      "title": "Gigabyte GA-X99-Gaming 5P Rev1.0 BoardView PDF",
+      "description": "",
+      "added": "2026-12-23T14:03:52Z",
+      "updated": "2026-12-23T14:03:52Z",
+      "release_id": 494680149,
+      "tag": "m-gigabyte-ga-x99-gaming-5p-rev1-0-boardvi-04e760",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-Gaming_5P_Rev1.0_BoardView_PDF.pdf",
+        "original_name": "Gigabyte GA-X99-Gaming 5P Rev1.0 BoardView PDF.pdf",
+        "size": 381419,
+        "sha256": "e257638d69a67ecbe3f6c41b27ea943fb3d13b51e8b8ed77bd7abe3c40b65f7a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-gaming-5p-rev1-0-boardvi-04e760/Gigabyte_GA-X99-Gaming_5P_Rev1.0_BoardView_PDF.pdf",
+        "asset_id": 928375175
+      }
+    },
     {
       "id": "gigabyte-ga-x58-usb3-rev-1-01-0d8425",
       "title": "GIGABYTE GA-X58-USB3 REV. 1.01",
