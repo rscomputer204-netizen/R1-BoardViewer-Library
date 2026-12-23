@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:49:52Z",
+  "updated": "2026-12-23T07:50:00Z",
   "models": [
+    {
+      "id": "asus-ux360ca-repair-guide-35c0ec",
+      "title": "Asus UX360CA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:49:56Z",
+      "updated": "2026-12-23T07:49:56Z",
+      "release_id": 494204661,
+      "tag": "m-asus-ux360ca-repair-guide-35c0ec",
+      "board": null,
+      "pdf": {
+        "name": "Asus_UX360CA_Repair_Guide.pdf",
+        "original_name": "Asus UX360CA Repair Guide.pdf",
+        "size": 1335643,
+        "sha256": "ca556cd3fc5e7702a9bcb00ee41be650dc257f290c0eec34200e89d14ecdd4a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ux360ca-repair-guide-35c0ec/Asus_UX360CA_Repair_Guide.pdf",
+        "asset_id": 926598809
+      }
+    },
     {
       "id": "asus-ux305fa-repair-guide-57ef4e",
       "title": "Asus UX305FA Repair Guide",
