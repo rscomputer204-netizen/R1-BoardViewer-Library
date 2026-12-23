@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:24Z",
+  "updated": "2026-12-23T12:14:35Z",
   "models": [
+    {
+      "id": "io-board-dell-vostro-3450-insprion-14r-n-76921e",
+      "title": "IO Board Dell Vostro 3450 Insprion 14R (N4110)",
+      "description": "",
+      "added": "2026-12-23T12:14:31Z",
+      "updated": "2026-12-23T12:14:31Z",
+      "release_id": 494531300,
+      "tag": "m-io-board-dell-vostro-3450-insprion-14r-n-76921e",
+      "board": null,
+      "pdf": {
+        "name": "IO_Board_Dell_Vostro_3450_Insprion_14R_N4110.pdf",
+        "original_name": "IO Board Dell Vostro 3450 Insprion 14R (N4110) .pdf",
+        "size": 192716,
+        "sha256": "bf37ae560c1f4af7a69aa74173fe4a872c1b25b2a9a870013daf12436d94ef0c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-io-board-dell-vostro-3450-insprion-14r-n-76921e/IO_Board_Dell_Vostro_3450_Insprion_14R_N4110.pdf",
+        "asset_id": 927842876
+      }
+    },
     {
       "id": "hdl5a-la-l946p-rev-1-0-boardview-968388",
       "title": "HDL5A LA-L946P Rev 1.0 BoardView",
