@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:23:19Z",
+  "updated": "2026-12-23T15:23:32Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv8000-amd-compal-la-2771-sc-2bc413",
+      "title": "HP Pavilion dv8000 AMD Compal LA-2771 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:23:27Z",
+      "updated": "2026-12-23T15:23:27Z",
+      "release_id": 494795268,
+      "tag": "m-hp-pavilion-dv8000-amd-compal-la-2771-sc-2bc413",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv8000_AMD_Compal_LA-2771_Schematics.pdf",
+        "original_name": "HP Pavilion dv8000 AMD Compal LA-2771 Schematics.pdf",
+        "size": 889998,
+        "sha256": "c3904fd531ce351ecc23c9c046b9476fd8a8a142ba6f713872f86afae0f1e7e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv8000-amd-compal-la-2771-sc-2bc413/HP_Pavilion_dv8000_AMD_Compal_LA-2771_Schematics.pdf",
+        "asset_id": 928779410
+      }
+    },
     {
       "id": "hp-pavilion-dv6000-dv6700-quanta-at3-sch-dde226",
       "title": "HP Pavilion DV6000_DV6700 Quanta AT3 Schematics",
