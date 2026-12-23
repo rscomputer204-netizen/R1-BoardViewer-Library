@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T09:19:46Z",
+  "updated": "2026-12-23T09:19:56Z",
   "models": [
+    {
+      "id": "compal-la-6591p-la-6593p-r1-0-schematics-ed0a00",
+      "title": "COMPAL LA-6591P, LA-6593P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T09:19:52Z",
+      "updated": "2026-12-23T09:19:52Z",
+      "release_id": 494309163,
+      "tag": "m-compal-la-6591p-la-6593p-r1-0-schematics-ed0a00",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-6591P_LA-6593P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-6591P, LA-6593P R1.0 SCHEMATICS.pdf",
+        "size": 1307269,
+        "sha256": "7aca75df52eb1c5b2487689274b573987e6a067bd66ebfb84d0353f02ec48f01",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-6591p-la-6593p-r1-0-schematics-ed0a00/COMPAL_LA-6591P_LA-6593P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 927000559
+      }
+    },
     {
       "id": "compal-la-6582p-r1-0-schematics-c6ac49",
       "title": "COMPAL LA-6582P R1.0 SCHEMATICS",
