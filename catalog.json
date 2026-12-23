@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:12Z",
+  "updated": "2026-12-23T11:15:23Z",
   "models": [
+    {
+      "id": "dell-latitude-d420-compal-la-3071p-rev-1-faa22c",
+      "title": "DELL Latitude D420 COMPAL LA-3071P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:15:19Z",
+      "updated": "2026-12-23T11:15:19Z",
+      "release_id": 494458514,
+      "tag": "m-dell-latitude-d420-compal-la-3071p-rev-1-faa22c",
+      "board": null,
+      "pdf": {
+        "name": "DELL_Latitude_D420_COMPAL_LA-3071P_Rev_1.0_Schematics.pdf",
+        "original_name": "DELL Latitude D420 COMPAL LA-3071P Rev 1.0 Schematics.pdf",
+        "size": 1084141,
+        "sha256": "8a9c10626f17eeb0795b3b179c0a5106cb4184797c9ff80766cca31aedbd069b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d420-compal-la-3071p-rev-1-faa22c/DELL_Latitude_D420_COMPAL_LA-3071P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927563584
+      }
+    },
     {
       "id": "dell-latitude-d410-schematics-c3d447",
       "title": "DELL Latitude D410 Schematics",
