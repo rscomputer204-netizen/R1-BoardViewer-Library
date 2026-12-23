@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:35:06Z",
+  "updated": "2026-12-23T14:35:18Z",
   "models": [
+    {
+      "id": "hp-250-epb50-la-g074p-rev-1-0-boardview-44f306",
+      "title": "HP 250 EPB50 LA-G074P REV 1.0 BoardView File",
+      "description": "",
+      "added": "2026-12-23T14:35:14Z",
+      "updated": "2026-12-23T14:35:14Z",
+      "release_id": 494724806,
+      "tag": "m-hp-250-epb50-la-g074p-rev-1-0-boardview-44f306",
+      "board": {
+        "name": "HP_250_EPB50_LA-G074P_REV_1.0_BoardView_File.cad",
+        "original_name": "HP 250 EPB50 LA-G074P REV 1.0 BoardView File.cad",
+        "size": 1468336,
+        "sha256": "e4a2a1c66a2fbd04737449db41efd07e89d9040ea3720ddeb056dca55553323d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-250-epb50-la-g074p-rev-1-0-boardview-44f306/HP_250_EPB50_LA-G074P_REV_1.0_BoardView_File.cad",
+        "asset_id": 928536836
+      },
+      "pdf": null
+    },
     {
       "id": "hp-245-g3-zso41-la-a997p-r1-0-3c33d3",
       "title": "HP 245 G3 ZSO41 LA-A997P r1.0",
