@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:13:10Z",
+  "updated": "2026-12-23T14:15:10Z",
   "models": [
+    {
+      "id": "01-quanta-xw3e-daxw3embad0-boardview-62817e",
+      "title": "01 Quanta XW3E DAXW3EMBAD0 Boardview",
+      "description": "",
+      "added": "2026-12-23T14:14:59Z",
+      "updated": "2026-12-23T14:14:59Z",
+      "release_id": 494696093,
+      "tag": "m-01-quanta-xw3e-daxw3embad0-boardview-62817e",
+      "board": {
+        "name": "01_Quanta_XW3E_DAXW3EMBAD0_Boardview.cad",
+        "original_name": "01 Quanta XW3E DAXW3EMBAD0 Boardview.cad",
+        "size": 10119358,
+        "sha256": "c8039a76303bc2cd5ad979bd8920e287c9edd743d2d60fd2262a1ab14a2e545e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-01-quanta-xw3e-daxw3embad0-boardview-62817e/01_Quanta_XW3E_DAXW3EMBAD0_Boardview.cad",
+        "asset_id": 928433723
+      },
+      "pdf": null
+    },
     {
       "id": "www-teknisi-indonesia-com-gigabyte-ga-m6-8b27d0",
       "title": "www.teknisi-indonesia.com.Gigabyte GA-M68MT-S2 r1.35",
