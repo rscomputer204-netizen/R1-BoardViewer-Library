@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:54:14Z",
+  "updated": "2026-12-23T12:54:23Z",
   "models": [
+    {
+      "id": "gateway-ec39c-wistron-sjm30-cs-rev2-sche-fb9392",
+      "title": "Gateway EC39C Wistron SJM30-CS Rev2 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:54:19Z",
+      "updated": "2026-12-23T12:54:19Z",
+      "release_id": 494583439,
+      "tag": "m-gateway-ec39c-wistron-sjm30-cs-rev2-sche-fb9392",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_EC39C_Wistron_SJM30-CS_Rev2_Schematic.pdf",
+        "original_name": "Gateway EC39C Wistron SJM30-CS Rev2 Schematic.pdf",
+        "size": 1303568,
+        "sha256": "f9cfd472138bc3dd6f8c7dd36abbb06251fe110fd4644e8d0b2eeb17241715e4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-ec39c-wistron-sjm30-cs-rev2-sche-fb9392/Gateway_EC39C_Wistron_SJM30-CS_Rev2_Schematic.pdf",
+        "asset_id": 928033407
+      }
+    },
     {
       "id": "gateway-ec14-ec14d-compal-la-5631p-rev0-796258",
       "title": "Gateway EC14_EC14D Compal LA-5631P Rev0.4 Schemmatic",
