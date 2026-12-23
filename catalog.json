@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:24:36Z",
+  "updated": "2026-12-23T15:24:46Z",
   "models": [
+    {
+      "id": "hp-pavilion-g4-g6-g7-quanta-r33-da0r33mb-6d2cfb",
+      "title": "HP Pavilion G4 G6 G7 Quanta R33 DA0R33MB6E0, DA0R33MB6F0, DA0R33MB6F1 Schemaics",
+      "description": "",
+      "added": "2026-12-23T15:24:43Z",
+      "updated": "2026-12-23T15:24:43Z",
+      "release_id": 494797093,
+      "tag": "m-hp-pavilion-g4-g6-g7-quanta-r33-da0r33mb-6d2cfb",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_G4_G6_G7_Quanta_R33_DA0R33MB6E0_DA0R33MB6F0_DA0R33MB6F1_Schemaics.pdf",
+        "original_name": "HP Pavilion G4 G6 G7 Quanta R33 DA0R33MB6E0, DA0R33MB6F0, DA0R33MB6F1 Schemaics.pdf",
+        "size": 1163858,
+        "sha256": "489d702535b23242c499393434275e7371be9fff6533d54f424163c09888ff85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-g4-g6-g7-quanta-r33-da0r33mb-6d2cfb/HP_Pavilion_G4_G6_G7_Quanta_R33_DA0R33MB6E0_DA0R33MB6F0_DA0R33MB6F1_Schemaics.pdf",
+        "asset_id": 928785388
+      }
+    },
     {
       "id": "hp-pavilion-g4-g6-g7-quanta-r13-da0r13mb-624f77",
       "title": "Hp Pavilion G4 G6 G7 Quanta R13 DA0R13MB6E0, DA0R13MB6E1 REV E UMA-DIS Schematics",
