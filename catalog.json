@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:40:08Z",
+  "updated": "2026-12-23T13:40:20Z",
   "models": [
+    {
+      "id": "gigabyte-ga-880gm-d2h-rev-4-0-2a7e65",
+      "title": "GIGABYTE GA-880GM-D2H REV. 4.0",
+      "description": "",
+      "added": "2026-12-23T13:40:14Z",
+      "updated": "2026-12-23T13:40:14Z",
+      "release_id": 494647334,
+      "tag": "m-gigabyte-ga-880gm-d2h-rev-4-0-2a7e65",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-880GM-D2H_REV._4.0.pdf",
+        "original_name": "GIGABYTE GA-880GM-D2H REV. 4.0.pdf",
+        "size": 2006547,
+        "sha256": "11e13ee255787f0b8bbc8da9b68ef01b9f3d79a3b0db2f64aa1f8ac11da72a6d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-880gm-d2h-rev-4-0-2a7e65/GIGABYTE_GA-880GM-D2H_REV._4.0.pdf",
+        "asset_id": 928256478
+      }
+    },
     {
       "id": "gigabyte-ga-880gm-d2h-rev-1-32-8f3f0d",
       "title": "GIGABYTE GA-880GM-D2H REV. 1.32",
