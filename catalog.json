@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:57:24Z",
+  "updated": "2026-12-23T16:57:36Z",
   "models": [
+    {
+      "id": "309-c20062",
+      "title": "309按键板元件位号图",
+      "description": "",
+      "added": "2026-12-23T16:57:32Z",
+      "updated": "2026-12-23T16:57:32Z",
+      "release_id": 494924139,
+      "tag": "m-309-c20062",
+      "board": null,
+      "pdf": {
+        "name": "309.pdf",
+        "original_name": "309按键板元件位号图.pdf",
+        "size": 23746,
+        "sha256": "dcf24b805a906f4a814cc33c7dde8b4b8dd0476de512018c4de0e518ef2af1b2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-309-c20062/309.pdf",
+        "asset_id": 929261582
+      }
+    },
     {
       "id": "309-176071",
       "title": "309屏组件板原理图",
