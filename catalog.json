@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:57:44Z",
+  "updated": "2026-12-23T11:57:56Z",
   "models": [
+    {
+      "id": "la-j321p-72a908",
+      "title": "LA-J321P",
+      "description": "",
+      "added": "2026-12-23T11:57:51Z",
+      "updated": "2026-12-23T11:57:51Z",
+      "release_id": 494510859,
+      "tag": "m-la-j321p-72a908",
+      "board": null,
+      "pdf": {
+        "name": "LA-J321P.pdf",
+        "original_name": "LA-J321P.PDF",
+        "size": 3736224,
+        "sha256": "289eb0f834ac4a6a51c8eadd8dd84a8c1a9cda1afedc0ec0664e008f0a4f53e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-j321p-72a908/LA-J321P.pdf",
+        "asset_id": 927764901
+      }
+    },
     {
       "id": "la-g871p-r10-delll-atitude-7300-7400-mer-535dae",
       "title": "LA-G871P R10 DELLL atitude 7300 7400 MERION 14ARMB A00",
