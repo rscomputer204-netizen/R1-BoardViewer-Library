@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:06Z",
+  "updated": "2026-12-23T07:27:14Z",
   "models": [
+    {
+      "id": "asus-g752vsk-rev-2-0-f8a639",
+      "title": "ASUS G752VSK REV. 2.0",
+      "description": "",
+      "added": "2026-12-23T07:27:10Z",
+      "updated": "2026-12-23T07:27:10Z",
+      "release_id": 494181185,
+      "tag": "m-asus-g752vsk-rev-2-0-f8a639",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_G752VSK_REV._2.0.pdf",
+        "original_name": "ASUS G752VSK REV. 2.0.pdf",
+        "size": 3479289,
+        "sha256": "bdf6b75d16946e16300bb7876ab521ab3bfc0bc3d6798b531b35927670dd13db",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g752vsk-rev-2-0-f8a639/ASUS_G752VSK_REV._2.0.pdf",
+        "asset_id": 926497129
+      }
+    },
     {
       "id": "asus-g751jt-rg-564767",
       "title": "ASUS G751JT RG",
