@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:42:33Z",
+  "updated": "2026-12-23T18:42:46Z",
   "models": [
+    {
+      "id": "zh6-mb-ramp-200908242100-7ed8e5",
+      "title": "zh6_mb_ramp_200908242100",
+      "description": "",
+      "added": "2026-12-23T18:42:40Z",
+      "updated": "2026-12-23T18:42:40Z",
+      "release_id": 495059413,
+      "tag": "m-zh6-mb-ramp-200908242100-7ed8e5",
+      "board": null,
+      "pdf": {
+        "name": "zh6_mb_ramp_200908242100.pdf",
+        "original_name": "zh6_mb_ramp_200908242100.pdf",
+        "size": 963074,
+        "sha256": "873b55e920c2a7d96764fbb3280420e455e750a44241d851165adb0354943fc5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-zh6-mb-ramp-200908242100-7ed8e5/zh6_mb_ramp_200908242100.pdf",
+        "asset_id": 929778767
+      }
+    },
     {
       "id": "zh6-4in1cr-audio-lan-1a-final-f594a8",
       "title": "zh6_ 4in1cr_audio_lan_1a_final",
