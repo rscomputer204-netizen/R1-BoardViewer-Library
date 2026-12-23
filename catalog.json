@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:53:48Z",
+  "updated": "2026-12-23T06:53:56Z",
   "models": [
+    {
+      "id": "toshiba-satellite-a100-a105-inventec-san-66a8f1",
+      "title": "Toshiba Satellite A100_A105 Inventec San Antonio VP RevA03",
+      "description": "",
+      "added": "2026-12-23T06:53:53Z",
+      "updated": "2026-12-23T06:53:53Z",
+      "release_id": 494144546,
+      "tag": "m-toshiba-satellite-a100-a105-inventec-san-66a8f1",
+      "board": null,
+      "pdf": {
+        "name": "Toshiba_Satellite_A100_A105_Inventec_San_Antonio_VP_RevA03.pdf",
+        "original_name": "Toshiba Satellite A100_A105 Inventec San Antonio VP RevA03.pdf",
+        "size": 1095388,
+        "sha256": "fb66ac79d95fcaa21cb84255bf1658a2213b7829454c520396ef7af3b488a33a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-toshiba-satellite-a100-a105-inventec-san-66a8f1/Toshiba_Satellite_A100_A105_Inventec_San_Antonio_VP_RevA03.pdf",
+        "asset_id": 926353779
+      }
+    },
     {
       "id": "scheme-apple-macbook-q59v13-14f879",
       "title": "scheme-apple-macbook-q59v13",
