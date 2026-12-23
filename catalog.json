@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:23:44Z",
+  "updated": "2026-12-23T15:23:55Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv9000-amd-quanta-at1-mv-pha-ffe624",
+      "title": "HP Pavilion dv9000 AMD Quanta AT1 MV-PHASE Schematics",
+      "description": "",
+      "added": "2026-12-23T15:23:51Z",
+      "updated": "2026-12-23T15:23:51Z",
+      "release_id": 494795847,
+      "tag": "m-hp-pavilion-dv9000-amd-quanta-at1-mv-pha-ffe624",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv9000_AMD_Quanta_AT1_MV-PHASE_Schematics.pdf",
+        "original_name": "HP Pavilion dv9000 AMD Quanta AT1 MV-PHASE Schematics.pdf",
+        "size": 1025553,
+        "sha256": "6bea2bc776d875121ab21e4f37659ef086480aa10d12dea8dfe7d7e27c87e769",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv9000-amd-quanta-at1-mv-pha-ffe624/HP_Pavilion_dv9000_AMD_Quanta_AT1_MV-PHASE_Schematics.pdf",
+        "asset_id": 928781119
+      }
+    },
     {
       "id": "hp-pavilion-dv9000-amd-at8-rev-1a-schema-93be8a",
       "title": "HP Pavilion DV9000 AMD AT8 Rev 1A Schematics",
