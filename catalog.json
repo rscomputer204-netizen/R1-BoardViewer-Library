@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:34:42Z",
+  "updated": "2026-12-23T18:34:54Z",
   "models": [
+    {
+      "id": "aspire-5742g-la-5893p-rev1-0-1f6b5c",
+      "title": "Aspire 5742G LA-5893P Rev1.0",
+      "description": "",
+      "added": "2026-12-23T18:34:49Z",
+      "updated": "2026-12-23T18:34:49Z",
+      "release_id": 495049947,
+      "tag": "m-aspire-5742g-la-5893p-rev1-0-1f6b5c",
+      "board": {
+        "name": "Aspire_5742G_LA-5893P_Rev1.0.bdv",
+        "original_name": "Aspire 5742G LA-5893P Rev1.0.bdv",
+        "size": 821513,
+        "sha256": "034af8e474dfdb10f5e86187112770a1b83f2596559860bbf38eaad6c7da27aa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aspire-5742g-la-5893p-rev1-0-1f6b5c/Aspire_5742G_LA-5893P_Rev1.0.bdv",
+        "asset_id": 929742131
+      },
+      "pdf": null
+    },
     {
       "id": "aspire-5332-5732-5732z-7715-314214",
       "title": "Aspire 5332-5732-5732Z-7715",
