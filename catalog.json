@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:32:19Z",
+  "updated": "2026-12-23T14:32:32Z",
   "models": [
+    {
+      "id": "hp-15-ay001nx-bdl50-la-d702p-7675c7",
+      "title": "HP 15-ay001nx BDL50 LA-D702P",
+      "description": "",
+      "added": "2026-12-23T14:32:27Z",
+      "updated": "2026-12-23T14:32:27Z",
+      "release_id": 494720680,
+      "tag": "m-hp-15-ay001nx-bdl50-la-d702p-7675c7",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-ay001nx_BDL50_LA-D702P.pdf",
+        "original_name": "HP 15-ay001nx BDL50 LA-D702P.pdf",
+        "size": 1632149,
+        "sha256": "f7abb38a7a5a6103b5ddf3e148679b11af3f690682515357da6bd7b3051cac4a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-ay001nx-bdl50-la-d702p-7675c7/HP_15-ay001nx_BDL50_LA-D702P.pdf",
+        "asset_id": 928522184
+      }
+    },
     {
       "id": "hp-15-ab225ur-quanta-x12-x12a-dax12amb6d-f2de51",
       "title": "HP 15-ab225ur Quanta X12 X12A DAX12AMB6D0 Rev 1A Schematics",
