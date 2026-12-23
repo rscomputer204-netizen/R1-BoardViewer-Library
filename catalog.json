@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:29:30Z",
+  "updated": "2026-12-23T15:29:42Z",
   "models": [
+    {
+      "id": "hp-probook-440-g3-dax61cmb6c0-x61c-mb-c-bb1b3d",
+      "title": "HP Probook 440 G3 DAX61CMB6C0 X61C-MB-C BOARDVIEW (BDV)",
+      "description": "",
+      "added": "2026-12-23T15:29:37Z",
+      "updated": "2026-12-23T15:29:37Z",
+      "release_id": 494803785,
+      "tag": "m-hp-probook-440-g3-dax61cmb6c0-x61c-mb-c-bb1b3d",
+      "board": {
+        "name": "HP_Probook_440_G3_DAX61CMB6C0_X61C-MB-C_BOARDVIEW_BDV.bdv",
+        "original_name": "HP Probook 440 G3 DAX61CMB6C0  X61C-MB-C BOARDVIEW (BDV).bdv",
+        "size": 1084562,
+        "sha256": "d5111ca6b0bbc22e6296aba43b9164ccb252b65beb19bce81a525d91fe70c7f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-440-g3-dax61cmb6c0-x61c-mb-c-bb1b3d/HP_Probook_440_G3_DAX61CMB6C0_X61C-MB-C_BOARDVIEW_BDV.bdv",
+        "asset_id": 928811943
+      },
+      "pdf": null
+    },
     {
       "id": "hp-probook-440-g2-la-b181p-rev0-5-d196b4",
       "title": "HP ProBook 440 G2 LA-B181P Rev0.5",
