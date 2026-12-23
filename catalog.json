@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:41:16Z",
+  "updated": "2026-12-23T15:41:28Z",
   "models": [
+    {
+      "id": "hp-spectre-x360-quanta-y0de-day0dembab0-4a7682",
+      "title": "HP Spectre X360 Quanta Y0DE DAY0DEMBAB0 REV.B Schematic",
+      "description": "",
+      "added": "2026-12-23T15:41:24Z",
+      "updated": "2026-12-23T15:41:24Z",
+      "release_id": 494820660,
+      "tag": "m-hp-spectre-x360-quanta-y0de-day0dembab0-4a7682",
+      "board": null,
+      "pdf": {
+        "name": "HP_Spectre_X360_Quanta_Y0DE_DAY0DEMBAB0_REV.B_Schematic.pdf",
+        "original_name": "HP Spectre X360 Quanta Y0DE DAY0DEMBAB0 REV.B Schematic.pdf",
+        "size": 884296,
+        "sha256": "d5c8e6e39d97801fa45443583df491a6bcb01b17e3692c44a6b66c0b6d9855df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-spectre-x360-quanta-y0de-day0dembab0-4a7682/HP_Spectre_X360_Quanta_Y0DE_DAY0DEMBAB0_REV.B_Schematic.pdf",
+        "asset_id": 928872123
+      }
+    },
     {
       "id": "hp-spectre-x360-quanta-y0de-day0dembab0-e4622c",
       "title": "HP Spectre X360 Quanta Y0DE DAY0DEMBAB0 REV.B PDF",
