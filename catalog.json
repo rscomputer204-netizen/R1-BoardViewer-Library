@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:31:58Z",
+  "updated": "2026-12-23T15:32:10Z",
   "models": [
+    {
+      "id": "hp-probook-450-g7-da0x8mmb6d0-quanta-x8m-0f92e1",
+      "title": "HP ProBook 450 G7 DA0X8MMB6D0 Quanta X8M Rev D BV (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T15:32:05Z",
+      "updated": "2026-12-23T15:32:05Z",
+      "release_id": 494807342,
+      "tag": "m-hp-probook-450-g7-da0x8mmb6d0-quanta-x8m-0f92e1",
+      "board": {
+        "name": "HP_ProBook_450_G7_DA0X8MMB6D0_Quanta_X8M_Rev_D_BV_BDV_.CAD.cad",
+        "original_name": "HP ProBook 450 G7 DA0X8MMB6D0  Quanta X8M Rev D BV (BDV)(.CAD) .cad",
+        "size": 2365982,
+        "sha256": "76efb20c501328bf01690176922f4fbf81e8d3771b5cf7dde8ba683b2fff2b26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g7-da0x8mmb6d0-quanta-x8m-0f92e1/HP_ProBook_450_G7_DA0X8MMB6D0_Quanta_X8M_Rev_D_BV_BDV_.CAD.cad",
+        "asset_id": 928824995
+      },
+      "pdf": null
+    },
     {
       "id": "hp-probook-450-g6-dax8jmb16e0-x8j-sumatr-74d362",
       "title": "HP PROBOOK 450 G6 DAX8JMB16E0 X8J (SUMATRA PDF) PDF",
