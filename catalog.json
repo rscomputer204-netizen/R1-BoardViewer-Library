@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:54:51Z",
+  "updated": "2026-12-23T10:55:03Z",
   "models": [
+    {
+      "id": "dell-inspiron-1501-quanta-fx2-da0fx2mbad-ad9edd",
+      "title": "Dell Inspiron 1501 Quanta FX2 DA0FX2MBAD7 Rev D Schematics",
+      "description": "",
+      "added": "2026-12-23T10:54:58Z",
+      "updated": "2026-12-23T10:54:58Z",
+      "release_id": 494432786,
+      "tag": "m-dell-inspiron-1501-quanta-fx2-da0fx2mbad-ad9edd",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1501_Quanta_FX2_DA0FX2MBAD7_Rev_D_Schematics.pdf",
+        "original_name": "Dell Inspiron 1501 Quanta FX2 DA0FX2MBAD7 Rev D Schematics.pdf",
+        "size": 1091200,
+        "sha256": "9c285d64f83904a3422a781088a5c573440300b5c343434a6f8c48c40131b41a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1501-quanta-fx2-da0fx2mbad-ad9edd/Dell_Inspiron_1501_Quanta_FX2_DA0FX2MBAD7_Rev_D_Schematics.pdf",
+        "asset_id": 927462885
+      }
+    },
     {
       "id": "dell-inspiron-1464-1564-1764-quanta-um3b-63d235",
       "title": "Dell Inspiron 1464 1564 1764 Quanta UM3B UM6B UMA Schematics",
