@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:54:21Z",
+  "updated": "2026-12-23T18:54:33Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1370-820-2796-a-board-65f1c4",
+      "title": "Apple Macbook Air A1370 820-2796-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:54:29Z",
+      "updated": "2026-12-23T18:54:29Z",
+      "release_id": 495076168,
+      "tag": "m-apple-macbook-air-a1370-820-2796-a-board-65f1c4",
+      "board": {
+        "name": "Apple_Macbook_Air_A1370_820-2796-A_BoardView.brd",
+        "original_name": "Apple Macbook Air A1370 820-2796-A BoardView.brd",
+        "size": 410982,
+        "sha256": "a55e4ef0478dbbf656211b903934e067d835793399deec0b7ec4bf8633ce1581",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1370-820-2796-a-board-65f1c4/Apple_Macbook_Air_A1370_820-2796-A_BoardView.brd",
+        "asset_id": 929833462
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-a1304-820-2375-820-237-722be4",
       "title": "Apple MacBook Air A1304 820-2375, 820-2375-A, 820-2375-B BoardView",
