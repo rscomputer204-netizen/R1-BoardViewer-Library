@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:48:04Z",
+  "updated": "2026-12-23T11:48:15Z",
   "models": [
+    {
+      "id": "dell-xps-15-9530-la-9941p-rev-0-1-schema-13a498",
+      "title": "Dell XPS 15 9530 LA-9941p Rev 0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:48:11Z",
+      "updated": "2026-12-23T11:48:11Z",
+      "release_id": 494498627,
+      "tag": "m-dell-xps-15-9530-la-9941p-rev-0-1-schema-13a498",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_15_9530_LA-9941p_Rev_0.1_Schematic.pdf",
+        "original_name": "Dell XPS 15 9530 LA-9941p Rev 0.1 Schematic.pdf",
+        "size": 1481159,
+        "sha256": "cc96c41d8bb6d49e74486e432aa601da235593ab072ac468c11dcdd336d806cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-15-9530-la-9941p-rev-0-1-schema-13a498/Dell_XPS_15_9530_LA-9941p_Rev_0.1_Schematic.pdf",
+        "asset_id": 927717103
+      }
+    },
     {
       "id": "dell-xps-14z-compal-la-7451p-rev-1-0-sch-caa8be",
       "title": "Dell XPS 14z Compal LA-7451P Rev 1.0 Schematics",
