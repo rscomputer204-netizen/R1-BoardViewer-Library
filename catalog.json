@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:14:48Z",
+  "updated": "2026-12-23T08:15:02Z",
   "models": [
+    {
+      "id": "fx516-rev1-0-b747f3",
+      "title": "FX516 REV1.0",
+      "description": "",
+      "added": "2026-12-23T08:14:54Z",
+      "updated": "2026-12-23T08:14:54Z",
+      "release_id": 494230782,
+      "tag": "m-fx516-rev1-0-b747f3",
+      "board": null,
+      "pdf": {
+        "name": "FX516_REV1.0.pdf",
+        "original_name": "FX516 REV1.0.pdf",
+        "size": 11884264,
+        "sha256": "8941d5d10ea0fb3f3182ede1f2803de605e07a5e6909be7836e79b60e5f2a35c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fx516-rev1-0-b747f3/FX516_REV1.0.pdf",
+        "asset_id": 926703593
+      }
+    },
     {
       "id": "f83vf-mb-r11-656ce9",
       "title": "f83vf_mb_r11",
