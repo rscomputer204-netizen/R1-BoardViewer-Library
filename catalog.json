@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:38:04Z",
+  "updated": "2026-12-23T13:38:16Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8vd667-rev-1-1-6f7f27",
+      "title": "GIGABYTE GA-8VD667 - REV 1.1",
+      "description": "",
+      "added": "2026-12-23T13:38:11Z",
+      "updated": "2026-12-23T13:38:11Z",
+      "release_id": 494644502,
+      "tag": "m-gigabyte-ga-8vd667-rev-1-1-6f7f27",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8VD667_-_REV_1.1.pdf",
+        "original_name": "GIGABYTE GA-8VD667 - REV 1.1.pdf",
+        "size": 664723,
+        "sha256": "b9b1420d8106bcda4a3cb6c6ba6554d8f9b261ab4d07088f12c57345e2072c6c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8vd667-rev-1-1-6f7f27/GIGABYTE_GA-8VD667_-_REV_1.1.pdf",
+        "asset_id": 928245439
+      }
+    },
     {
       "id": "gigabyte-ga-8s661fxm-775-rev-1-0-c4127e",
       "title": "GIGABYTE GA-8S661FXM-775 - REV 1.0",
