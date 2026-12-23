@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:50:17Z",
+  "updated": "2026-12-23T13:50:30Z",
   "models": [
+    {
+      "id": "gigabyte-ga-f2a88xm-hd3-rev-3-03-1fab5f",
+      "title": "GIGABYTE GA-F2A88XM-HD3 REV. 3.03",
+      "description": "",
+      "added": "2026-12-23T13:50:24Z",
+      "updated": "2026-12-23T13:50:24Z",
+      "release_id": 494661415,
+      "tag": "m-gigabyte-ga-f2a88xm-hd3-rev-3-03-1fab5f",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-F2A88XM-HD3_REV._3.03.pdf",
+        "original_name": "GIGABYTE GA-F2A88XM-HD3 REV.  3.03.pdf",
+        "size": 1297359,
+        "sha256": "0770feff759aa94b3542dd9a1f7ec344da0e3e025ad183d1b1a3f9d1c8c95420",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-f2a88xm-hd3-rev-3-03-1fab5f/GIGABYTE_GA-F2A88XM-HD3_REV._3.03.pdf",
+        "asset_id": 928308580
+      }
+    },
     {
       "id": "gigabyte-ga-f2a68hm-h-rev-1-1-pdf-13f333",
       "title": "GIGABYTE GA-F2A68HM-H REV 1.1 PDF",
