@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:59Z",
+  "updated": "2026-12-23T07:21:06Z",
   "models": [
+    {
+      "id": "asus-f3h-rev2-3-schematic-4cd8a7",
+      "title": "ASUS F3H Rev2.3 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:21:03Z",
+      "updated": "2026-12-23T07:21:03Z",
+      "release_id": 494175116,
+      "tag": "m-asus-f3h-rev2-3-schematic-4cd8a7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F3H_Rev2.3_Schematic.pdf",
+        "original_name": "ASUS F3H Rev2.3 Schematic.pdf",
+        "size": 3082519,
+        "sha256": "29f759301c7a0f95120df511a459bb2099e2afee3dbd8fc5ea1874de1656d48a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3h-rev2-3-schematic-4cd8a7/ASUS_F3H_Rev2.3_Schematic.pdf",
+        "asset_id": 926470097
+      }
+    },
     {
       "id": "asus-f3f-rev2-1-schematic-c54643",
       "title": "ASUS F3F Rev2.1 Schematic",
