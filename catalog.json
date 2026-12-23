@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:48Z",
+  "updated": "2026-12-23T07:24:56Z",
   "models": [
+    {
+      "id": "asus-f9dc-rev-2-1-0ce29f",
+      "title": "ASUS F9DC REV 2.1",
+      "description": "",
+      "added": "2026-12-23T07:24:53Z",
+      "updated": "2026-12-23T07:24:53Z",
+      "release_id": 494178896,
+      "tag": "m-asus-f9dc-rev-2-1-0ce29f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F9DC_REV_2.1.pdf",
+        "original_name": "ASUS F9DC REV 2.1.pdf",
+        "size": 3096957,
+        "sha256": "4bca9656f08142b280757cf81121f3f9dabb5050e43c5cba3f7212a7b0e4d43b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f9dc-rev-2-1-0ce29f/ASUS_F9DC_REV_2.1.pdf",
+        "asset_id": 926486945
+      }
+    },
     {
       "id": "asus-f9dc-rev-2-0-d054cd",
       "title": "ASUS F9DC REV 2.0",
