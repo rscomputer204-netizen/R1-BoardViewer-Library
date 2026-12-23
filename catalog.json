@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:26:54Z",
+  "updated": "2026-12-23T10:27:06Z",
   "models": [
+    {
+      "id": "15341-1-vegas-skl-u-a00-0627-1-b51864",
+      "title": "15341-1 VEGAS_SKL-U_A00_0627_1",
+      "description": "",
+      "added": "2026-12-23T10:26:59Z",
+      "updated": "2026-12-23T10:26:59Z",
+      "release_id": 494396728,
+      "tag": "m-15341-1-vegas-skl-u-a00-0627-1-b51864",
+      "board": null,
+      "pdf": {
+        "name": "15341-1_VEGAS_SKL-U_A00_0627_1.pdf",
+        "original_name": "15341-1 VEGAS_SKL-U_A00_0627_1.pdf",
+        "size": 5794210,
+        "sha256": "db5869d25ecfe01b52c640e38416bd2936e22a3ed78fe60a0df3da4e940bcf85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-15341-1-vegas-skl-u-a00-0627-1-b51864/15341-1_VEGAS_SKL-U_A00_0627_1.pdf",
+        "asset_id": 927323953
+      }
+    },
     {
       "id": "15141-1-vostro-3668-3669-3268-3667-3660-5e2df3",
       "title": "15141-1 Vostro_3668_3669_3268_3667_3660_3267 MLK 15141-1 PDF",
