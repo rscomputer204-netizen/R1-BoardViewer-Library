@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:41:28Z",
+  "updated": "2026-12-23T15:41:40Z",
   "models": [
+    {
+      "id": "hp-stream-7-5701-tablet-hp-stream-7-tabl-e65816",
+      "title": "HP Stream 7 5701 Tablet - HP Stream 7 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T15:41:36Z",
+      "updated": "2026-12-23T15:41:36Z",
+      "release_id": 494820936,
+      "tag": "m-hp-stream-7-5701-tablet-hp-stream-7-tabl-e65816",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_7_5701_Tablet_-_HP_Stream_7_Tablet_User_Guide.pdf",
+        "original_name": "HP Stream 7 5701 Tablet - HP Stream 7 Tablet User Guide.pdf",
+        "size": 178889,
+        "sha256": "e3101312cc364f2f695e0181f7f015d053abcdbe7d00ead0d91f3af948842f14",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-7-5701-tablet-hp-stream-7-tabl-e65816/HP_Stream_7_5701_Tablet_-_HP_Stream_7_Tablet_User_Guide.pdf",
+        "asset_id": 928873242
+      }
+    },
     {
       "id": "hp-spectre-x360-quanta-y0de-day0dembab0-4a7682",
       "title": "HP Spectre X360 Quanta Y0DE DAY0DEMBAB0 REV.B Schematic",
