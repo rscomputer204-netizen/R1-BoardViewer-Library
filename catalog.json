@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:19Z",
+  "updated": "2026-12-23T08:07:28Z",
   "models": [
+    {
+      "id": "asus-1003ha-unlocked-1bc14d",
+      "title": "asus-1003ha-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:07:24Z",
+      "updated": "2026-12-23T08:07:24Z",
+      "release_id": 494222700,
+      "tag": "m-asus-1003ha-unlocked-1bc14d",
+      "board": null,
+      "pdf": {
+        "name": "asus-1003ha-unlocked.pdf",
+        "original_name": "asus-1003ha-unlocked.pdf",
+        "size": 815281,
+        "sha256": "e89b85467ba169589e0d11ebab7d2e95391e0d1aa41c20b059b0b7a5a7d7d32f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1003ha-unlocked-1bc14d/asus-1003ha-unlocked.pdf",
+        "asset_id": 926670903
+      }
+    },
     {
       "id": "asus-701sdx-unlocked-c1285a",
       "title": "asus-701sdx-unlocked",
