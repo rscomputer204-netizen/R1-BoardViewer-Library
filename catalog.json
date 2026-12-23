@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:17Z",
+  "updated": "2026-12-23T08:22:28Z",
   "models": [
+    {
+      "id": "teresa-f4ee4d",
+      "title": "TERESA",
+      "description": "",
+      "added": "2026-12-23T08:22:23Z",
+      "updated": "2026-12-23T08:22:23Z",
+      "release_id": 494239338,
+      "tag": "m-teresa-f4ee4d",
+      "board": null,
+      "pdf": {
+        "name": "TERESA.pdf",
+        "original_name": "TERESA.pdf",
+        "size": 1719045,
+        "sha256": "4f665f6a45c5ba9e700ca496c4151ed48436d3295b7520e9df59dc4850dc2fa4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-teresa-f4ee4d/TERESA.pdf",
+        "asset_id": 926738995
+      }
+    },
     {
       "id": "t91-unlocked-9c7af5",
       "title": "t91-unlocked",
