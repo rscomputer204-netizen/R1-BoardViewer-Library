@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:27:24Z",
+  "updated": "2026-12-23T14:27:37Z",
   "models": [
+    {
+      "id": "faroe-dis-x32-mb-mv-18742-1-0gg02-pdf-ecafec",
+      "title": "FAROE DIS X32 MB MV (18742-1 0GG02) PDF",
+      "description": "",
+      "added": "2026-12-23T14:27:31Z",
+      "updated": "2026-12-23T14:27:31Z",
+      "release_id": 494713718,
+      "tag": "m-faroe-dis-x32-mb-mv-18742-1-0gg02-pdf-ecafec",
+      "board": null,
+      "pdf": {
+        "name": "FAROE_DIS_X32_MB_MV_18742-1_0GG02_PDF.pdf",
+        "original_name": "FAROE DIS X32 MB MV (18742-1 0GG02) PDF .pdf",
+        "size": 5045581,
+        "sha256": "71d67601c7fd810a19e1bcf6a4eabec0cccc84ccf361c7976a00dbd5c02ec7fe",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-faroe-dis-x32-mb-mv-18742-1-0gg02-pdf-ecafec/FAROE_DIS_X32_MB_MV_18742-1_0GG02_PDF.pdf",
+        "asset_id": 928496205
+      }
+    },
     {
       "id": "faroe-dis-x32-mb-mv-18742-1-0gg02-bdv-c89c92",
       "title": "FAROE DIS X32 MB MV (18742-1 0GG02) (BDV)",
