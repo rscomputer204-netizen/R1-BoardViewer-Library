@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:44:27Z",
+  "updated": "2026-12-23T11:44:40Z",
   "models": [
+    {
+      "id": "dell-vostro-3583-compal-la-g711p-la-g712-320062",
+      "title": "Dell Vostro 3583 - Compal LA-G711P LA-G712P r1.0 PDF",
+      "description": "",
+      "added": "2026-12-23T11:44:33Z",
+      "updated": "2026-12-23T11:44:33Z",
+      "release_id": 494494170,
+      "tag": "m-dell-vostro-3583-compal-la-g711p-la-g712-320062",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3583_-_Compal_LA-G711P_LA-G712P_r1.0_PDF.pdf",
+        "original_name": "Dell Vostro 3583 - Compal LA-G711P LA-G712P r1.0 PDF .pdf",
+        "size": 2235101,
+        "sha256": "d71dfcbecdbc7c4ba37dfa27c8b46e899420c84f5f4c1e729d34f91cdbac43e3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3583-compal-la-g711p-la-g712-320062/Dell_Vostro_3583_-_Compal_LA-G711P_LA-G712P_r1.0_PDF.pdf",
+        "asset_id": 927699564
+      }
+    },
     {
       "id": "dell-vostro-3560-compal-la-8241p-rev-1-0-5f5560",
       "title": "Dell Vostro 3560 Compal LA-8241P Rev 1.0 Schematics",
