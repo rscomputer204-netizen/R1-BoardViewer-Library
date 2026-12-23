@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:34:18Z",
+  "updated": "2026-12-23T12:34:30Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-amilo-pa1538-fic-ptb50-x-79ec6e",
+      "title": "Fujitsu Siemens Amilo Pa1538 FIC PTB50 XBT70 Rev0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:34:25Z",
+      "updated": "2026-12-23T12:34:25Z",
+      "release_id": 494557272,
+      "tag": "m-fujitsu-siemens-amilo-pa1538-fic-ptb50-x-79ec6e",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Amilo_Pa1538_FIC_PTB50_XBT70_Rev0.1_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Amilo Pa1538 FIC PTB50 XBT70 Rev0.1 Schematic.pdf",
+        "size": 1119804,
+        "sha256": "2a9caabe641fba917d5fa835c6270f17e2fc938f5df2f703f87328f5c5bc0e3a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-amilo-pa1538-fic-ptb50-x-79ec6e/Fujitsu_Siemens_Amilo_Pa1538_FIC_PTB50_XBT70_Rev0.1_Schematic.pdf",
+        "asset_id": 927937844
+      }
+    },
     {
       "id": "fujitsu-siemens-amilo-pa1510-uniwill-l50-8587e6",
       "title": "Fujitsu Siemens Amilo Pa1510 Uniwill L50RI0 RevA Schematic",
