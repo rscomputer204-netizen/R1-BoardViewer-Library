@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:44:55Z",
+  "updated": "2026-12-23T14:45:06Z",
   "models": [
+    {
+      "id": "hp-compaq-cq516-inventec-6050a2258801-re-a86146",
+      "title": "HP Compaq CQ516 Inventec 6050A2258801 REV A03 AMD Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T14:45:01Z",
+      "updated": "2026-12-23T14:45:01Z",
+      "release_id": 494739362,
+      "tag": "m-hp-compaq-cq516-inventec-6050a2258801-re-a86146",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_CQ516_Inventec_6050A2258801_REV_A03_AMD_Discrete_Schematics.pdf",
+        "original_name": "HP Compaq CQ516 Inventec 6050A2258801 REV A03 AMD Discrete Schematics.pdf",
+        "size": 783404,
+        "sha256": "9cc471c15dd7847fab7fab86ed21987f64435fba030a0bd96d6596fc7eae3ea9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-cq516-inventec-6050a2258801-re-a86146/HP_Compaq_CQ516_Inventec_6050A2258801_REV_A03_AMD_Discrete_Schematics.pdf",
+        "asset_id": 928585416
+      }
+    },
     {
       "id": "hp-compaq-cq515-cq615-inventec-6050a2258-b2d138",
       "title": "HP Compaq CQ515-CQ615 Inventec 6050A2258701 REV AX1 AMD-UMA Schematics",
