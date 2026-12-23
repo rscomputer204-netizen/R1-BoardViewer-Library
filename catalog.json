@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:06:45Z",
+  "updated": "2026-12-23T17:06:57Z",
   "models": [
+    {
+      "id": "a1005c-mb-wsch-v2-0-130910-e12bcc",
+      "title": "A1005C_MB_WSCH_V2.0_130910",
+      "description": "",
+      "added": "2026-12-23T17:06:52Z",
+      "updated": "2026-12-23T17:06:52Z",
+      "release_id": 494936393,
+      "tag": "m-a1005c-mb-wsch-v2-0-130910-e12bcc",
+      "board": null,
+      "pdf": {
+        "name": "A1005C_MB_WSCH_V2.0_130910.pdf",
+        "original_name": "A1005C_MB_WSCH_V2.0_130910.pdf",
+        "size": 2179916,
+        "sha256": "780b91ece5fa4068d8f065ba5812170a56a710230cf8db4d4e6b693718bbd7c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a1005c-mb-wsch-v2-0-130910-e12bcc/A1005C_MB_WSCH_V2.0_130910.pdf",
+        "asset_id": 929311541
+      }
+    },
     {
       "id": "a1005c-mb-location-v2-0-130830-23b680",
       "title": "A1005C_MB_Location_V2.0_130830",
