@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:13Z",
+  "updated": "2026-12-23T07:16:21Z",
   "models": [
+    {
+      "id": "asus-a50-user-manual-6f7f6d",
+      "title": "Asus A50 User Manual",
+      "description": "",
+      "added": "2026-12-23T07:16:17Z",
+      "updated": "2026-12-23T07:16:17Z",
+      "release_id": 494170062,
+      "tag": "m-asus-a50-user-manual-6f7f6d",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A50_User_Manual.pdf",
+        "original_name": "Asus A50 User Manual.pdf",
+        "size": 3811927,
+        "sha256": "49666fdfd6922d8f4a07edb43f01814054b34261c487edda8c311b30fe678164",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a50-user-manual-6f7f6d/Asus_A50_User_Manual.pdf",
+        "asset_id": 926449857
+      }
+    },
     {
       "id": "asus-a45v-a45vd-compal-la-8224p-rev0-2-s-5c19a1",
       "title": "Asus A45V_A45VD Compal LA-8224P Rev0.2 schematic",
