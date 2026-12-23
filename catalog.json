@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:04:20Z",
+  "updated": "2026-12-23T08:04:28Z",
   "models": [
+    {
+      "id": "asus-eee-pc-t91-r12g-c675c5",
+      "title": "ASUS_eee_pc_T91_R12G",
+      "description": "",
+      "added": "2026-12-23T08:04:24Z",
+      "updated": "2026-12-23T08:04:24Z",
+      "release_id": 494219571,
+      "tag": "m-asus-eee-pc-t91-r12g-c675c5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_eee_pc_T91_R12G.pdf",
+        "original_name": "ASUS_eee_pc_T91_R12G.pdf",
+        "size": 611678,
+        "sha256": "cd15415bbd29ab88770dd505646d6c1014db78a78670b7de123e7afc2585b6a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-t91-r12g-c675c5/ASUS_eee_pc_T91_R12G.pdf",
+        "asset_id": 926657358
+      }
+    },
     {
       "id": "asus-eee-pc-1015p-rev-1-2g-5afd5f",
       "title": "Asus_eee_pc_1015p_rev_1.2g",
