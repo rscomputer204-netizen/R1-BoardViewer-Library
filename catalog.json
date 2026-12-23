@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:23Z",
+  "updated": "2026-12-23T12:13:33Z",
   "models": [
+    {
+      "id": "dell-vostro-3450-insprion-14r-n4110-quan-518c75",
+      "title": "Dell Vostro 3450 Insprion 14R N4110 quanta v02a r01a",
+      "description": "",
+      "added": "2026-12-23T12:13:29Z",
+      "updated": "2026-12-23T12:13:29Z",
+      "release_id": 494530083,
+      "tag": "m-dell-vostro-3450-insprion-14r-n4110-quan-518c75",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3450_Insprion_14R_N4110_quanta_v02a_r01a.pdf",
+        "original_name": "Dell Vostro 3450 Insprion 14R N4110 quanta v02a r01a.pdf",
+        "size": 901174,
+        "sha256": "125e85d15604e9737dbbf165654c31c4f40dced23f04f1f49b6bed39cf7bf273",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3450-insprion-14r-n4110-quan-518c75/Dell_Vostro_3450_Insprion_14R_N4110_quanta_v02a_r01a.pdf",
+        "asset_id": 927838570
+      }
+    },
     {
       "id": "dell-vostro-14-5459-quanta-am8-da0am8mb8-2841f7",
       "title": "Dell Vostro 14-5459 Quanta AM8 (DA0AM8MB8D0) Boardview",
