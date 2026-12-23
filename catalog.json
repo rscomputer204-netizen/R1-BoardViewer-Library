@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:59:21Z",
+  "updated": "2026-12-23T15:59:34Z",
   "models": [
+    {
+      "id": "quanta-da0x8mmb6d0-x8m-revd-pdf-5fa533",
+      "title": "Quanta DA0X8MMB6D0 X8M RevD PDF",
+      "description": "",
+      "added": "2026-12-23T15:59:29Z",
+      "updated": "2026-12-23T15:59:29Z",
+      "release_id": 494845814,
+      "tag": "m-quanta-da0x8mmb6d0-x8m-revd-pdf-5fa533",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_DA0X8MMB6D0_X8M_RevD_PDF.pdf",
+        "original_name": "Quanta DA0X8MMB6D0 X8M RevD PDF .pdf",
+        "size": 2282972,
+        "sha256": "a39d4fdeee529d42e0501a39578009ccc5d8b063b8ef1d2df06d601b3eb7b4c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-da0x8mmb6d0-x8m-revd-pdf-5fa533/Quanta_DA0X8MMB6D0_X8M_RevD_PDF.pdf",
+        "asset_id": 928963858
+      }
+    },
     {
       "id": "quanta-d91a-dad91amb6e0-rev-1a-hp-pavili-b5e239",
       "title": "QUANTA D91A DAD91AMB6E0 REV 1A (HP PAVILION X2 10-P)",
