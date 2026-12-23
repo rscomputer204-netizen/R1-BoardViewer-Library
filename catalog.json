@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:56:41Z",
+  "updated": "2026-12-23T07:56:50Z",
   "models": [
+    {
+      "id": "asus-z87-a-repair-guide-68f488",
+      "title": "ASUS Z87-A (REPAIR GUIDE)",
+      "description": "",
+      "added": "2026-12-23T07:56:46Z",
+      "updated": "2026-12-23T07:56:46Z",
+      "release_id": 494211316,
+      "tag": "m-asus-z87-a-repair-guide-68f488",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z87-A_REPAIR_GUIDE.pdf",
+        "original_name": "ASUS Z87-A (REPAIR GUIDE).pdf",
+        "size": 1082491,
+        "sha256": "21ed737e1bbffdad71cc0f4345a6bcdc1ea5ae73cbb4f15d68a3d46cab1115c3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z87-a-repair-guide-68f488/ASUS_Z87-A_REPAIR_GUIDE.pdf",
+        "asset_id": 926625815
+      }
+    },
     {
       "id": "asus-z84j-rev1-1-schematic-diagram-4c615e",
       "title": "ASUS Z84J Rev1.1 Schematic Diagram",
