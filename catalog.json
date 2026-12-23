@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:17:53Z",
+  "updated": "2026-12-23T14:18:03Z",
   "models": [
+    {
+      "id": "compal-la-8223p-r1-0-asus-k95vm-qcl90-551688",
+      "title": "COMPAL LA-8223P R1.0 (ASUS K95VM QCL90)",
+      "description": "",
+      "added": "2026-12-23T14:18:00Z",
+      "updated": "2026-12-23T14:18:00Z",
+      "release_id": 494700340,
+      "tag": "m-compal-la-8223p-r1-0-asus-k95vm-qcl90-551688",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-8223P_R1.0_ASUS_K95VM_QCL90.pdf",
+        "original_name": "COMPAL LA-8223P R1.0 (ASUS K95VM QCL90).pdf",
+        "size": 1402822,
+        "sha256": "691c4a3d2a27a59d12f5441b554362a69ee7752cd87a4cb3f54a1d6dbbe4308e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8223p-r1-0-asus-k95vm-qcl90-551688/COMPAL_LA-8223P_R1.0_ASUS_K95VM_QCL90.pdf",
+        "asset_id": 928447961
+      }
+    },
     {
       "id": "compal-la-7986p-qiwg5-qiwg6-rev-1-0-leno-fe54d3",
       "title": "COMPAL LA-7986P QIWG5. QIWG6 REV 1.0 (LENOVO G580)",
