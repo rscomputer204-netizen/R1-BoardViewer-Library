@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:46Z",
+  "updated": "2026-12-23T15:09:58Z",
   "models": [
+    {
+      "id": "hp-mini-210-ddr2-quanta-annika-rev-1a-sc-694523",
+      "title": "HP Mini 210 DDR2 Quanta Annika Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:09:53Z",
+      "updated": "2026-12-23T15:09:53Z",
+      "release_id": 494775554,
+      "tag": "m-hp-mini-210-ddr2-quanta-annika-rev-1a-sc-694523",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_210_DDR2_Quanta_Annika_Rev_1A_Schematics.pdf",
+        "original_name": "HP Mini 210 DDR2 Quanta Annika Rev 1A Schematics.pdf",
+        "size": 734617,
+        "sha256": "014242e5d2db8ce489c3c32a03722a869f13940a3e32a5c003fcfa432b8d5352",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-210-ddr2-quanta-annika-rev-1a-sc-694523/HP_Mini_210_DDR2_Quanta_Annika_Rev_1A_Schematics.pdf",
+        "asset_id": 928711125
+      }
+    },
     {
       "id": "hp-mini-110-inventec-6050a2262301-mb-a03-0b9742",
       "title": "HP Mini 110 Inventec 6050A2262301-MB-A03 BIXBY1.1 MV Rev A Schematics",
