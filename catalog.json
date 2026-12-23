@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:44:15Z",
+  "updated": "2026-12-23T07:44:23Z",
   "models": [
+    {
+      "id": "asus-s101-rev1-1g-schematic-diagram-8c7c35",
+      "title": "ASUS S101 Rev1.1G Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:44:19Z",
+      "updated": "2026-12-23T07:44:19Z",
+      "release_id": 494198828,
+      "tag": "m-asus-s101-rev1-1g-schematic-diagram-8c7c35",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_S101_Rev1.1G_Schematic_Diagram.pdf",
+        "original_name": "ASUS S101 Rev1.1G Schematic Diagram.pdf",
+        "size": 820913,
+        "sha256": "4972bdb1fe8e5d761bd7492fcb79b49107259edbfaf073ec41aaf651431ef036",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-s101-rev1-1g-schematic-diagram-8c7c35/ASUS_S101_Rev1.1G_Schematic_Diagram.pdf",
+        "asset_id": 926574008
+      }
+    },
     {
       "id": "asus-s96f-rev2-1g-schematic-diagram-e9da67",
       "title": "ASUS S96F Rev2.1G Schematic Diagram",
