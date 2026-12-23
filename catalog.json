@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:11:57Z",
+  "updated": "2026-12-23T15:12:09Z",
   "models": [
+    {
+      "id": "hp-omni-10-5600us-hpomni10userguide-bfe823",
+      "title": "HP Omni 10 5600US - HPOmni10UserGuide",
+      "description": "",
+      "added": "2026-12-23T15:12:05Z",
+      "updated": "2026-12-23T15:12:05Z",
+      "release_id": 494778853,
+      "tag": "m-hp-omni-10-5600us-hpomni10userguide-bfe823",
+      "board": null,
+      "pdf": {
+        "name": "HP_Omni_10_5600US_-_HPOmni10UserGuide.pdf",
+        "original_name": "HP Omni 10 5600US - HPOmni10UserGuide.pdf",
+        "size": 1448159,
+        "sha256": "fe2b49bffe316144407528c3879dc5a2342b76ddc4ab96a275d9cc92bd8174e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omni-10-5600us-hpomni10userguide-bfe823/HP_Omni_10_5600US_-_HPOmni10UserGuide.pdf",
+        "asset_id": 928722551
+      }
+    },
     {
       "id": "hp-omen17-cb003nu-compal-la-h492p-5d91b3",
       "title": "HP OMEN17-CB003NU COMPAL LA-H492P",
