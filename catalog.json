@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:27:07Z",
+  "updated": "2026-12-23T13:27:19Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i915pl-g-r2-0-2250e1",
+      "title": "GIGABYTE GA-8I915PL-G R2.0",
+      "description": "",
+      "added": "2026-12-23T13:27:14Z",
+      "updated": "2026-12-23T13:27:14Z",
+      "release_id": 494629266,
+      "tag": "m-gigabyte-ga-8i915pl-g-r2-0-2250e1",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I915PL-G_R2.0.pdf",
+        "original_name": "GIGABYTE GA-8I915PL-G R2.0 .pdf",
+        "size": 821369,
+        "sha256": "b8c53f1102efdb4f4195933f6be1b2faa0834ab510be610b7167c3a7cf7660c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i915pl-g-r2-0-2250e1/GIGABYTE_GA-8I915PL-G_R2.0.pdf",
+        "asset_id": 928190234
+      }
+    },
     {
       "id": "gigabyte-ga-8i915me-gl-r1-02-1bd4b0",
       "title": "GIGABYTE GA-8I915ME-GL R1.02",
