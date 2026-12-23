@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:10:13Z",
+  "updated": "2026-12-23T11:10:24Z",
   "models": [
+    {
+      "id": "dell-latitude-3390-17810-1-boardview-2ceec6",
+      "title": "Dell Latitude 3390 17810-1 Boardview",
+      "description": "",
+      "added": "2026-12-23T11:10:19Z",
+      "updated": "2026-12-23T11:10:19Z",
+      "release_id": 494452316,
+      "tag": "m-dell-latitude-3390-17810-1-boardview-2ceec6",
+      "board": {
+        "name": "Dell_Latitude_3390_17810-1_Boardview.cad",
+        "original_name": "Dell Latitude 3390 17810-1 Boardview.cad",
+        "size": 2090807,
+        "sha256": "52d42420f65fd40e49e8eab5e794518d165ad8b56b079d7f853454691b1fa423",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-3390-17810-1-boardview-2ceec6/Dell_Latitude_3390_17810-1_Boardview.cad",
+        "asset_id": 927540149
+      },
+      "pdf": null
+    },
     {
       "id": "dell-latitude-3301-18769-1-wasp-13-cs-a0-df40bf",
       "title": "Dell LATITUDE 3301 18769-1 WASP 13 CS A00",
