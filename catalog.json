@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:14:17Z",
+  "updated": "2026-12-23T16:14:28Z",
   "models": [
+    {
+      "id": "quanta-sp9-da0sp9mb8d0-9f3832",
+      "title": "Quanta SP9 DA0SP9MB8D0",
+      "description": "",
+      "added": "2026-12-23T16:14:24Z",
+      "updated": "2026-12-23T16:14:24Z",
+      "release_id": 494866243,
+      "tag": "m-quanta-sp9-da0sp9mb8d0-9f3832",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_SP9_DA0SP9MB8D0.pdf",
+        "original_name": "Quanta SP9 DA0SP9MB8D0.pdf",
+        "size": 1753857,
+        "sha256": "00abbc7d3c4c49f87111ae3066283cd2200e68203191b19a091f7dcced423ab5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-sp9-da0sp9mb8d0-9f3832/Quanta_SP9_DA0SP9MB8D0.pdf",
+        "asset_id": 929040729
+      }
+    },
     {
       "id": "quanta-shasta-nz2-rev-f-0915-385137",
       "title": "QUANTA SHASTA NZ2 REV F 0915",
