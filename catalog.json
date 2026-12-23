@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:06:32Z",
+  "updated": "2026-12-23T10:06:42Z",
   "models": [
+    {
+      "id": "compal-ls-2924p-r0-1-schematics-809ff3",
+      "title": "COMPAL LS-2924P R0.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:06:38Z",
+      "updated": "2026-12-23T10:06:38Z",
+      "release_id": 494368575,
+      "tag": "m-compal-ls-2924p-r0-1-schematics-809ff3",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-2924P_R0.1_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-2924P R0.1 SCHEMATICS.pdf",
+        "size": 34280,
+        "sha256": "1d7692fb34af823b7665bbe6d7bc63ceb3f2cd4b36692eff7906ef54d1b3de95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-2924p-r0-1-schematics-809ff3/COMPAL_LS-2924P_R0.1_SCHEMATICS.pdf",
+        "asset_id": 927224605
+      }
+    },
     {
       "id": "compal-ls-2766p-r1-0-schematics-b69a73",
       "title": "COMPAL LS-2766P R1.0 SCHEMATICS",
