@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:03:33Z",
+  "updated": "2026-12-23T17:03:45Z",
   "models": [
+    {
+      "id": "a100-003ba8",
+      "title": "A100",
+      "description": "",
+      "added": "2026-12-23T17:03:41Z",
+      "updated": "2026-12-23T17:03:41Z",
+      "release_id": 494932188,
+      "tag": "m-a100-003ba8",
+      "board": null,
+      "pdf": {
+        "name": "A100.pdf",
+        "original_name": "A100.PDF",
+        "size": 1196952,
+        "sha256": "8f6225b316ad64a2329b18c6ade35cd7067edff1b9f39c340801b37e8360411d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a100-003ba8/A100.pdf",
+        "asset_id": 929293814
+      }
+    },
     {
       "id": "a1-ug-en-e4e5b2",
       "title": "A1_UG_EN",
