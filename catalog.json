@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:39:55Z",
+  "updated": "2026-12-23T13:40:08Z",
   "models": [
+    {
+      "id": "gigabyte-ga-880gm-d2h-rev-1-32-8f3f0d",
+      "title": "GIGABYTE GA-880GM-D2H REV. 1.32",
+      "description": "",
+      "added": "2026-12-23T13:40:02Z",
+      "updated": "2026-12-23T13:40:02Z",
+      "release_id": 494647030,
+      "tag": "m-gigabyte-ga-880gm-d2h-rev-1-32-8f3f0d",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-880GM-D2H_REV._1.32.pdf",
+        "original_name": "GIGABYTE GA-880GM-D2H REV. 1.32.pdf",
+        "size": 1312394,
+        "sha256": "f084859d1554cd0536523b3810398b375827cc34ba1408b6153adc6cda0b497f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-880gm-d2h-rev-1-32-8f3f0d/GIGABYTE_GA-880GM-D2H_REV._1.32.pdf",
+        "asset_id": 928255354
+      }
+    },
     {
       "id": "gigabyte-ga-770t-d3l-rev-1-4-pdf-boardvi-e62f5c",
       "title": "GIGABYTE GA-770T-D3L REV 1.4 (PDF BOARDVIEW)",
