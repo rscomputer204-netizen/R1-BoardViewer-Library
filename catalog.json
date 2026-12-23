@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:21:14Z",
+  "updated": "2026-12-23T11:21:32Z",
   "models": [
+    {
+      "id": "dell-latitude-e5510-fonseca15-uma-09226-050093",
+      "title": "Dell Latitude E5510 FONSECA15 UMA 09226-SB Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:21:27Z",
+      "updated": "2026-12-23T11:21:27Z",
+      "release_id": 494466169,
+      "tag": "m-dell-latitude-e5510-fonseca15-uma-09226-050093",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5510_FONSECA15_UMA_09226-SB_Rev_X01_Schematics.pdf",
+        "original_name": "Dell Latitude E5510 FONSECA15 UMA 09226-SB Rev X01 Schematics.pdf",
+        "size": 1642507,
+        "sha256": "73356b9d117bf02b3dbee405dc24bf55a9cc3d7340de112a21d6eed363efc469",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5510-fonseca15-uma-09226-050093/Dell_Latitude_E5510_FONSECA15_UMA_09226-SB_Rev_X01_Schematics.pdf",
+        "asset_id": 927591741
+      }
+    },
     {
       "id": "dell-latitude-e5500-wistron-foose-intel-e8f560",
       "title": "Dell Latitude E5500 Wistron Foose Intel UMA Schematics",
