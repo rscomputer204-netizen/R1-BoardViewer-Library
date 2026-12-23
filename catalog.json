@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:08:55Z",
+  "updated": "2026-12-23T16:09:10Z",
   "models": [
+    {
+      "id": "quanta-li2k-amd-kabini-uma-20130329-c33d7c",
+      "title": "Quanta li2k amd kabini uma 20130329",
+      "description": "",
+      "added": "2026-12-23T16:09:03Z",
+      "updated": "2026-12-23T16:09:03Z",
+      "release_id": 494858916,
+      "tag": "m-quanta-li2k-amd-kabini-uma-20130329-c33d7c",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_li2k_amd_kabini_uma_20130329.pdf",
+        "original_name": "Quanta li2k amd kabini uma 20130329.pdf",
+        "size": 3946502,
+        "sha256": "4f9f105b54f1b8f9f60c1ae920fd2d24e7fd1bceb31d1e48ce3bc82c92fa827c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-li2k-amd-kabini-uma-20130329-c33d7c/Quanta_li2k_amd_kabini_uma_20130329.pdf",
+        "asset_id": 929014024
+      }
+    },
     {
       "id": "quanta-lg3-5-rev-2a-daolg3mb6g04mb-c5ce54",
       "title": "QUANTA LG3-5 REV 2A DAOLG3MB6G04MB",
