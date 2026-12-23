@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:34:33Z",
+  "updated": "2026-12-23T15:34:47Z",
   "models": [
+    {
+      "id": "hp-probook-4415s-4416s-inventec-piaget-6-08f0ee",
+      "title": "HP ProBook 4415s 4416s INVENTEC PIAGET 6050A2268301 REV A02 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:34:42Z",
+      "updated": "2026-12-23T15:34:42Z",
+      "release_id": 494811001,
+      "tag": "m-hp-probook-4415s-4416s-inventec-piaget-6-08f0ee",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4415s_4416s_INVENTEC_PIAGET_6050A2268301_REV_A02_Schematics.pdf",
+        "original_name": "HP ProBook 4415s 4416s INVENTEC PIAGET 6050A2268301 REV A02 Schematics.pdf",
+        "size": 710027,
+        "sha256": "7b42739d2658d39b420d02f171e19a69300b523452329777f2ac00251920e66e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4415s-4416s-inventec-piaget-6-08f0ee/HP_ProBook_4415s_4416s_INVENTEC_PIAGET_6050A2268301_REV_A02_Schematics.pdf",
+        "asset_id": 928838366
+      }
+    },
     {
       "id": "hp-probook-4411s-4515s-4710s-inventec-s-543c0f",
       "title": "HP Probook 4411s 4515s 4710s Inventec S-series Intel-Discrete Rev A03 Schematics",
