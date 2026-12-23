@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:54Z",
+  "updated": "2026-12-23T11:16:03Z",
   "models": [
+    {
+      "id": "dell-latitude-d600-quanta-jm2-schematic-95ce3c",
+      "title": "Dell Latitude D600 Quanta JM2 Schematic",
+      "description": "",
+      "added": "2026-12-23T11:15:59Z",
+      "updated": "2026-12-23T11:15:59Z",
+      "release_id": 494459286,
+      "tag": "m-dell-latitude-d600-quanta-jm2-schematic-95ce3c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D600_Quanta_JM2_Schematic.pdf",
+        "original_name": "Dell Latitude D600 Quanta JM2 Schematic.pdf",
+        "size": 1055318,
+        "sha256": "f2fffc9a5c975e90039d0507eddb70691d0805677603680a91a9cf1327bfb8cb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d600-quanta-jm2-schematic-95ce3c/Dell_Latitude_D600_Quanta_JM2_Schematic.pdf",
+        "asset_id": 927566982
+      }
+    },
     {
       "id": "dell-latitude-d520-quanta-dm5-shelby-int-25a502",
       "title": "DELL Latitude D520 QUANTA DM5 - SHELBY-INTEGRATED - SC Schematics",
