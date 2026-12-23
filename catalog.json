@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:50:40Z",
+  "updated": "2026-12-23T14:50:50Z",
   "models": [
+    {
+      "id": "hp-compaq-nx9420-nw9440-compal-eal80-ang-b5dc3b",
+      "title": "HP Compaq nx9420-nw9440 Compal EAL80 AngleFire3.0 LA-2821P Schematics",
+      "description": "",
+      "added": "2026-12-23T14:50:47Z",
+      "updated": "2026-12-23T14:50:47Z",
+      "release_id": 494747636,
+      "tag": "m-hp-compaq-nx9420-nw9440-compal-eal80-ang-b5dc3b",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_nx9420-nw9440_Compal_EAL80_AngleFire3.0_LA-2821P_Schematics.pdf",
+        "original_name": "HP Compaq nx9420-nw9440 Compal EAL80 AngleFire3.0 LA-2821P Schematics.pdf",
+        "size": 803671,
+        "sha256": "a682073322ad39c17ecff56813bf75ecf15da02e984f986f9766ab1f37eeb2b1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nx9420-nw9440-compal-eal80-ang-b5dc3b/HP_Compaq_nx9420-nw9440_Compal_EAL80_AngleFire3.0_LA-2821P_Schematics.pdf",
+        "asset_id": 928612043
+      }
+    },
     {
       "id": "hp-compaq-nx9010-pavilion-ze5300-ze5400-691511",
       "title": "HP Compaq nx9010 Pavilion Ze5300 Ze5400 Presario 2500 Quanta KT9D Schematics",
