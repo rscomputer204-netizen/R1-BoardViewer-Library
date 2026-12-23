@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:40Z",
+  "updated": "2026-12-23T07:15:48Z",
   "models": [
+    {
+      "id": "asus-a8n-a8dc-amd-rev1-0-schematic-dad3b7",
+      "title": "ASUS A8N, A8Dc AMD Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:15:45Z",
+      "updated": "2026-12-23T07:15:45Z",
+      "release_id": 494169544,
+      "tag": "m-asus-a8n-a8dc-amd-rev1-0-schematic-dad3b7",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_A8N_A8Dc_AMD_Rev1.0_Schematic.pdf",
+        "original_name": "ASUS A8N, A8Dc AMD Rev1.0 Schematic.pdf",
+        "size": 1617530,
+        "sha256": "62d577504e0067b787ac06f75dfd959cd246b1d3c09f4ae6279639d026def954",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8n-a8dc-amd-rev1-0-schematic-dad3b7/ASUS_A8N_A8Dc_AMD_Rev1.0_Schematic.pdf",
+        "asset_id": 926447877
+      }
+    },
     {
       "id": "asus-a8n-vm-user-manual-2-6f2af9",
       "title": "Asus a8n vm User Manual (2)",
