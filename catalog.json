@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:53:15Z",
+  "updated": "2026-12-23T13:53:25Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h61m-s1-rev-2-2-pdf-boardvie-513f80",
+      "title": "GIGABYTE GA-H61M-S1 REV 2.2 (PDF BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T13:53:21Z",
+      "updated": "2026-12-23T13:53:21Z",
+      "release_id": 494665530,
+      "tag": "m-gigabyte-ga-h61m-s1-rev-2-2-pdf-boardvie-513f80",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H61M-S1_REV_2.2_PDF_BOARDVIEW.pdf",
+        "original_name": "GIGABYTE GA-H61M-S1 REV 2.2 (PDF BOARDVIEW).pdf",
+        "size": 72441,
+        "sha256": "deb977251a40f4a2864938c109720423a7d9d625bb22575597bdfd507dfd363d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h61m-s1-rev-2-2-pdf-boardvie-513f80/GIGABYTE_GA-H61M-S1_REV_2.2_PDF_BOARDVIEW.pdf",
+        "asset_id": 928324305
+      }
+    },
     {
       "id": "gigabyte-ga-h61m-s1-rev-2-1-e3be23",
       "title": "GIGABYTE GA-H61M-S1 REV 2.1",
