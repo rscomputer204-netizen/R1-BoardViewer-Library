@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:59:44Z",
+  "updated": "2026-12-23T16:59:56Z",
   "models": [
+    {
+      "id": "5702-disassembly-instruction-2f4789",
+      "title": "5702 Disassembly Instruction",
+      "description": "",
+      "added": "2026-12-23T16:59:52Z",
+      "updated": "2026-12-23T16:59:52Z",
+      "release_id": 494927167,
+      "tag": "m-5702-disassembly-instruction-2f4789",
+      "board": null,
+      "pdf": {
+        "name": "5702_Disassembly_Instruction.pdf",
+        "original_name": "5702 Disassembly Instruction.pdf",
+        "size": 552349,
+        "sha256": "74ae3e5a8f3a1b3399ad523172e6499b59c8b91b4c5b56fc71a0981a446c1868",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5702-disassembly-instruction-2f4789/5702_Disassembly_Instruction.pdf",
+        "asset_id": 929273318
+      }
+    },
     {
       "id": "1457-msi-ms-7519-rev-a1371c",
       "title": "1457_MSI_MS-7519_REV",
