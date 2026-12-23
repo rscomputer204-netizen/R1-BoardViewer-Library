@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:00:09Z",
+  "updated": "2026-12-23T13:00:20Z",
   "models": [
+    {
+      "id": "gateway-nv79-nv7915u-nv7928u-compal-la-5-a02d03",
+      "title": "Gateway NV79 NV7915U NV7928U Compal LA-5881P Rev0.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T13:00:15Z",
+      "updated": "2026-12-23T13:00:15Z",
+      "release_id": 494591469,
+      "tag": "m-gateway-nv79-nv7915u-nv7928u-compal-la-5-a02d03",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV79_NV7915U_NV7928U_Compal_LA-5881P_Rev0.1_Schematic.pdf",
+        "original_name": "Gateway NV79 NV7915U NV7928U Compal LA-5881P Rev0.1 Schematic.pdf",
+        "size": 1042294,
+        "sha256": "e6457ef2179a71b17b02c2ea92edd00725229f56ae7f0f0e9a9c5c3462b9e023",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv79-nv7915u-nv7928u-compal-la-5-a02d03/Gateway_NV79_NV7915U_NV7928U_Compal_LA-5881P_Rev0.1_Schematic.pdf",
+        "asset_id": 928061805
+      }
+    },
     {
       "id": "gateway-nv77h-compal-la-6911p-rev-0-3-sc-5331ae",
       "title": "Gateway NV77H Compal LA-6911P Rev 0.3 Schematic",
