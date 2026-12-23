@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:09Z",
+  "updated": "2026-12-23T08:25:19Z",
   "models": [
+    {
+      "id": "x456uj-rg-maintenance-guide-302607",
+      "title": "X456UJ RG Maintenance guide",
+      "description": "",
+      "added": "2026-12-23T08:25:15Z",
+      "updated": "2026-12-23T08:25:15Z",
+      "release_id": 494242735,
+      "tag": "m-x456uj-rg-maintenance-guide-302607",
+      "board": null,
+      "pdf": {
+        "name": "X456UJ_RG_Maintenance_guide.pdf",
+        "original_name": "X456UJ RG Maintenance guide.pdf",
+        "size": 1340898,
+        "sha256": "fac21078dd19fe15fe0dd3a9a623bd22a21813d892be9c5d532ce3dc20251acf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x456uj-rg-maintenance-guide-302607/X456UJ_RG_Maintenance_guide.pdf",
+        "asset_id": 926752214
+      }
+    },
     {
       "id": "x51rl-b17688",
       "title": "X51RL",
