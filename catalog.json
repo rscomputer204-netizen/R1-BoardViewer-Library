@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:15:16Z",
+  "updated": "2026-12-23T15:15:29Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-au-series-quanta-g34a-dag-e6695a",
+      "title": "HP Pavilion 15-au series Quanta G34A DAG34AMB6D0 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:15:24Z",
+      "updated": "2026-12-23T15:15:24Z",
+      "release_id": 494783563,
+      "tag": "m-hp-pavilion-15-au-series-quanta-g34a-dag-e6695a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15-au_series_Quanta_G34A_DAG34AMB6D0_Schematics.pdf",
+        "original_name": "HP Pavilion 15-au series Quanta G34A DAG34AMB6D0 Schematics.pdf",
+        "size": 1859589,
+        "sha256": "40158ae07086b90daa6706f5aeeaf837dab8431d3c2f5a81a70187977e0a310d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-au-series-quanta-g34a-dag-e6695a/HP_Pavilion_15-au_series_Quanta_G34A_DAG34AMB6D0_Schematics.pdf",
+        "asset_id": 928738671
+      }
+    },
     {
       "id": "hp-pavilion-15-ab-series-quanta-x1bd-dax-c58bd0",
       "title": "HP Pavilion 15-AB series Quanta X1BD DAX1BDMB6F0 Rev F Schematics",
