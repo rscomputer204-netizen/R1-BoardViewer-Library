@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:11:45Z",
+  "updated": "2026-12-23T14:11:56Z",
   "models": [
+    {
+      "id": "gigabyte-x48-ds5-rev1-11-6242b2",
+      "title": "Gigabyte x48-ds5 Rev1.11",
+      "description": "",
+      "added": "2026-12-23T14:11:52Z",
+      "updated": "2026-12-23T14:11:52Z",
+      "release_id": 494691574,
+      "tag": "m-gigabyte-x48-ds5-rev1-11-6242b2",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_x48-ds5_Rev1.11.pdf",
+        "original_name": "Gigabyte x48-ds5 Rev1.11.pdf",
+        "size": 968951,
+        "sha256": "4171f2f6785dcd7f5fd69b6f25542051f6970486976584c52eedb6e327baf185",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-x48-ds5-rev1-11-6242b2/Gigabyte_x48-ds5_Rev1.11.pdf",
+        "asset_id": 928418491
+      }
+    },
     {
       "id": "gigabyte-p41t-d3p-rev-1-31-boardview-in-2262d1",
       "title": "GIGABYTE -P41T-D3P REV 1.31 (BOARDVIEW IN PDF)",
