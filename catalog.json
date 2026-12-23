@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:31:32Z",
+  "updated": "2026-12-23T15:31:44Z",
   "models": [
+    {
+      "id": "hp-probook-450-g4-quanta-x63-da0x83mb6h1-b094ca",
+      "title": "HP ProBook 450 G4 Quanta X63 DA0X83MB6H1 REV H Schematics",
+      "description": "",
+      "added": "2026-12-23T15:31:39Z",
+      "updated": "2026-12-23T15:31:39Z",
+      "release_id": 494806723,
+      "tag": "m-hp-probook-450-g4-quanta-x63-da0x83mb6h1-b094ca",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_450_G4_Quanta_X63_DA0X83MB6H1_REV_H_Schematics.pdf",
+        "original_name": "HP ProBook 450 G4 Quanta X63 DA0X83MB6H1 REV H Schematics.pdf",
+        "size": 1700348,
+        "sha256": "51cf8a2d4a05455a243375ee8974c439d5d3dc9d6faed324e515459c2a57444c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g4-quanta-x63-da0x83mb6h1-b094ca/HP_ProBook_450_G4_Quanta_X63_DA0X83MB6H1_REV_H_Schematics.pdf",
+        "asset_id": 928822827
+      }
+    },
     {
       "id": "hp-probook-450-g4-da0x83mb6h0-revh-quant-6aa2ba",
       "title": "HP ProBook 450 G4 DA0X83MB6H0 RevH Quanta X83 Rev1A",
