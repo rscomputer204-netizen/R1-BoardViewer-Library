@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:45:42Z",
+  "updated": "2026-12-23T17:45:55Z",
   "models": [
+    {
+      "id": "e1175t-service-manual-c28ed2",
+      "title": "E1175T Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:45:50Z",
+      "updated": "2026-12-23T17:45:50Z",
+      "release_id": 494986960,
+      "tag": "m-e1175t-service-manual-c28ed2",
+      "board": null,
+      "pdf": {
+        "name": "E1175T_Service_Manual.pdf",
+        "original_name": "E1175T Service Manual.pdf",
+        "size": 2141120,
+        "sha256": "ecf5b710c6f3d2d2653db69acd1ee1a7ff4467409b2850bd23f08f7499490c7f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1175t-service-manual-c28ed2/E1175T_Service_Manual.pdf",
+        "asset_id": 929505450
+      }
+    },
     {
       "id": "e1160-service-schematics-rev0-5-efrcom-f33f04",
       "title": "E1160 Service Schematics rev0.5_efrcom",
