@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:31:59Z",
+  "updated": "2026-12-23T10:32:10Z",
   "models": [
+    {
+      "id": "compal-gdl56-la-k453p-rev1-0-a00-amd-ryz-375352",
+      "title": "Compal GDL56 LA-K453P REV1.0(A00) AMD Ryzen PDF",
+      "description": "",
+      "added": "2026-12-23T10:32:05Z",
+      "updated": "2026-12-23T10:32:05Z",
+      "release_id": 494403038,
+      "tag": "m-compal-gdl56-la-k453p-rev1-0-a00-amd-ryz-375352",
+      "board": null,
+      "pdf": {
+        "name": "Compal_GDL56_LA-K453P_REV1.0_A00_AMD_Ryzen_PDF.pdf",
+        "original_name": "Compal GDL56 LA-K453P REV1.0(A00) AMD Ryzen PDF .pdf",
+        "size": 6521203,
+        "sha256": "6da59b7a5f320b3c8a7490ca1995aa2c55bf91127729e0c6584cb08abfb6e279",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-gdl56-la-k453p-rev1-0-a00-amd-ryz-375352/Compal_GDL56_LA-K453P_REV1.0_A00_AMD_Ryzen_PDF.pdf",
+        "asset_id": 927348394
+      }
+    },
     {
       "id": "compal-fdi52-la-h872p-rev-1-0-pdf-2d6fae",
       "title": "COMPAL FDI52 LA-H872P REV 1.0 PDF",
