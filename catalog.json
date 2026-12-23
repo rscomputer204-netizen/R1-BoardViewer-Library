@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:34:15Z",
+  "updated": "2026-12-23T17:34:29Z",
   "models": [
+    {
+      "id": "compal-valea-valeb-la-8127p-rev-1-0-ceaf2b",
+      "title": "COMPAL VALEA VALEB LA-8127P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T17:34:23Z",
+      "updated": "2026-12-23T17:34:23Z",
+      "release_id": 494972297,
+      "tag": "m-compal-valea-valeb-la-8127p-rev-1-0-ceaf2b",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_VALEA_VALEB_LA-8127P_Rev_1.0.pdf",
+        "original_name": "COMPAL VALEA VALEB LA-8127P Rev 1.0.pdf",
+        "size": 1265228,
+        "sha256": "4556a1ee6fb128b23ce1b2094e2a47a4b8567a83dbc238476f0d8af75058c1bc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-valea-valeb-la-8127p-rev-1-0-ceaf2b/COMPAL_VALEA_VALEB_LA-8127P_Rev_1.0.pdf",
+        "asset_id": 929450609
+      }
+    },
     {
       "id": "compal-nm-b711-rev-0-1-ea481-mb-4d2158",
       "title": "Compal NM-B711 Rev.0.1 (EA481 - MB)",
