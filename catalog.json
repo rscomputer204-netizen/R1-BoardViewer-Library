@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:05:24Z",
+  "updated": "2026-12-23T11:05:34Z",
   "models": [
+    {
+      "id": "dell-inspiron-m5030-wistron-dj2-montevin-d24696",
+      "title": "Dell Inspiron M5030 Wistron DJ2 Montevina UMA 10240-SA 48.4EM25.0SA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:05:30Z",
+      "updated": "2026-12-23T11:05:30Z",
+      "release_id": 494446227,
+      "tag": "m-dell-inspiron-m5030-wistron-dj2-montevin-d24696",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M5030_Wistron_DJ2_Montevina_UMA_10240-SA_48.4EM25.0SA_Schematics.pdf",
+        "original_name": "Dell Inspiron M5030 Wistron DJ2 Montevina UMA 10240-SA 48.4EM25.0SA Schematics.pdf",
+        "size": 1334502,
+        "sha256": "57d5a3d2f8b06ab98e929c4afe1cd389afb5efe0423cf37bdc0e5d571a912a62",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m5030-wistron-dj2-montevin-d24696/Dell_Inspiron_M5030_Wistron_DJ2_Montevina_UMA_10240-SA_48.4EM25.0SA_Schematics.pdf",
+        "asset_id": 927517125
+      }
+    },
     {
       "id": "dell-inspiron-m5030-dj-09296-sa-48-4em07-557cc4",
       "title": "Dell Inspiron M5030 DJ 09296-SA 48.4EM07.0SA UMA Rev X00 Schematics",
