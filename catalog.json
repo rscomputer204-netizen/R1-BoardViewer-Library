@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:57Z",
+  "updated": "2026-12-23T07:10:04Z",
   "models": [
+    {
+      "id": "asus-701sdx-mb-rev1-1g-schematic-diagram-470bbf",
+      "title": "ASUS 701SDX_MB Rev1.1G Schematic diagram",
+      "description": "",
+      "added": "2026-12-23T07:10:00Z",
+      "updated": "2026-12-23T07:10:00Z",
+      "release_id": 494160346,
+      "tag": "m-asus-701sdx-mb-rev1-1g-schematic-diagram-470bbf",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_701SDX_MB_Rev1.1G_Schematic_diagram.pdf",
+        "original_name": "ASUS 701SDX_MB Rev1.1G Schematic diagram.pdf",
+        "size": 976300,
+        "sha256": "38809a5ea2ff428e10b1fac565376ae1d644c19a4de769434fad5b64a76ec209",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-701sdx-mb-rev1-1g-schematic-diagram-470bbf/ASUS_701SDX_MB_Rev1.1G_Schematic_diagram.pdf",
+        "asset_id": 926423138
+      }
+    },
     {
       "id": "asus-x580vd-pdf-a8acef",
       "title": "ASUS X580VD PDF",
