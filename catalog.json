@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:02Z",
+  "updated": "2026-12-23T12:55:12Z",
   "models": [
+    {
+      "id": "gateway-id57h-p5lj0-p5ls0-compal-la-7221-f560e9",
+      "title": "Gateway ID57H P5LJ0 & P5LS0 Compal LA-7221P R1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:55:08Z",
+      "updated": "2026-12-23T12:55:08Z",
+      "release_id": 494584577,
+      "tag": "m-gateway-id57h-p5lj0-p5ls0-compal-la-7221-f560e9",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_ID57H_P5LJ0_P5LS0_Compal_LA-7221P_R1.0_Schematic.pdf",
+        "original_name": "Gateway ID57H P5LJ0 & P5LS0 Compal LA-7221P R1.0 Schematic.pdf",
+        "size": 1497420,
+        "sha256": "f1ba546e363083d97cb9f44f6a1a74753a05dc87faf2cb143615abfa0b21c3ce",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-id57h-p5lj0-p5ls0-compal-la-7221-f560e9/Gateway_ID57H_P5LJ0_P5LS0_Compal_LA-7221P_R1.0_Schematic.pdf",
+        "asset_id": 928037501
+      }
+    },
     {
       "id": "gateway-id49c04u-id49c11u-nela0-compal-l-24d414",
       "title": "GateWay ID49C04U_ID49C11U NELA0 Compal LA-6151P Rev1.0 Schematic",
