@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:58:51Z",
+  "updated": "2026-12-23T12:59:01Z",
   "models": [
+    {
+      "id": "gateway-nv53a-pew76-86-96-mbcompal-la-65-bf69d3",
+      "title": "Gateway NV53A PEW76_86_96 MBCompal LA-6552P Rev1.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:58:58Z",
+      "updated": "2026-12-23T12:58:58Z",
+      "release_id": 494589749,
+      "tag": "m-gateway-nv53a-pew76-86-96-mbcompal-la-65-bf69d3",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_NV53A_PEW76_86_96_MBCompal_LA-6552P_Rev1.0_Schematic.pdf",
+        "original_name": "Gateway NV53A PEW76_86_96 MBCompal LA-6552P Rev1.0 Schematic.pdf",
+        "size": 604326,
+        "sha256": "0818b6f65d92246f694df2a0ec148d617f9f8b1459f8731958631ce9e9f4f94d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-nv53a-pew76-86-96-mbcompal-la-65-bf69d3/Gateway_NV53A_PEW76_86_96_MBCompal_LA-6552P_Rev1.0_Schematic.pdf",
+        "asset_id": 928055966
+      }
+    },
     {
       "id": "gateway-nv53-series-wistron-sjv50-tr-092-c01547",
       "title": "Gateway NV53 Series Wistron SJV50-TR 09228-1 48.4FM01.011 Rev1M Schematic",
