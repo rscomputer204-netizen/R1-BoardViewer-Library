@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:55:53Z",
+  "updated": "2026-12-23T15:56:06Z",
   "models": [
+    {
+      "id": "quanta-ak1-rev-1a-f5ae83",
+      "title": "QUANTA AK1 REV 1A",
+      "description": "",
+      "added": "2026-12-23T15:56:02Z",
+      "updated": "2026-12-23T15:56:02Z",
+      "release_id": 494841142,
+      "tag": "m-quanta-ak1-rev-1a-f5ae83",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_AK1_REV_1A.pdf",
+        "original_name": "QUANTA AK1 REV 1A.pdf",
+        "size": 645432,
+        "sha256": "8e343858d9757033822e0af392e9249a5b16cd39eef5630e79b2415348df24ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-ak1-rev-1a-f5ae83/QUANTA_AK1_REV_1A.pdf",
+        "asset_id": 928946664
+      }
+    },
     {
       "id": "quanta-0pak-schematic-da0pakmb6f0-pdf-4a016b",
       "title": "Quanta 0PAK Schematic Da0pakmb6f0 PDF",
