@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:16:58Z",
+  "updated": "2026-12-23T14:17:16Z",
   "models": [
+    {
+      "id": "catalonia-6050a3022401-mb-a01-243c97",
+      "title": "CATALONIA 6050A3022401 MB A01",
+      "description": "",
+      "added": "2026-12-23T14:17:04Z",
+      "updated": "2026-12-23T14:17:04Z",
+      "release_id": 494699061,
+      "tag": "m-catalonia-6050a3022401-mb-a01-243c97",
+      "board": null,
+      "pdf": {
+        "name": "CATALONIA_6050A3022401_MB_A01.pdf",
+        "original_name": "CATALONIA 6050A3022401 MB A01.pdf",
+        "size": 14401566,
+        "sha256": "a433e74afedba9b74ab73b87cbd7fc5762a2d34cda706e44981b9c4ad12ee883",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-catalonia-6050a3022401-mb-a01-243c97/CATALONIA_6050A3022401_MB_A01.pdf",
+        "asset_id": 928443511
+      }
+    },
     {
       "id": "calvin-dis-6050a247001-mb-x01-db-2011-05-28e6a8",
       "title": "Calvin Dis 6050A247001-MB-X01 DB 2011-05-23",
