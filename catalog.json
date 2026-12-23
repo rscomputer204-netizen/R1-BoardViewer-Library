@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:15:22Z",
+  "updated": "2026-12-23T07:15:31Z",
   "models": [
+    {
+      "id": "asus-a8m-a8t-rev2-1-schematic-2c4dc2",
+      "title": "Asus A8M_A8T Rev2.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:15:27Z",
+      "updated": "2026-12-23T07:15:27Z",
+      "release_id": 494169228,
+      "tag": "m-asus-a8m-a8t-rev2-1-schematic-2c4dc2",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8M_A8T_Rev2.1_Schematic.pdf",
+        "original_name": "Asus A8M_A8T Rev2.1 Schematic.pdf",
+        "size": 1764084,
+        "sha256": "5d527ac7e749661e765565cbb18631c566fe5cc3645ab83459976b82548adf68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8m-a8t-rev2-1-schematic-2c4dc2/Asus_A8M_A8T_Rev2.1_Schematic.pdf",
+        "asset_id": 926446590
+      }
+    },
     {
       "id": "asus-a8m-rev-2-1-sc-0e8c8b",
       "title": "ASUS A8M - REV 2.1 - SC",
