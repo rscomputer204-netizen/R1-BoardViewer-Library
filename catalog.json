@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:48Z",
+  "updated": "2026-12-23T07:59:56Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-zoom-asus-zenfone-3-zoom-5ada0a",
+      "title": "Asus ZenFone 3 Zoom - Asus ZenFone 3 Zoom User Guide",
+      "description": "",
+      "added": "2026-12-23T07:59:53Z",
+      "updated": "2026-12-23T07:59:53Z",
+      "release_id": 494214563,
+      "tag": "m-asus-zenfone-3-zoom-asus-zenfone-3-zoom-5ada0a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Zoom_-_Asus_ZenFone_3_Zoom_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Zoom - Asus ZenFone 3 Zoom User Guide.pdf",
+        "size": 2219735,
+        "sha256": "5b84869630e3817773cfc504a9f1ec6fa34a5bd2728c63c2c0f321ddfc7aa0a6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-zoom-asus-zenfone-3-zoom-5ada0a/Asus_ZenFone_3_Zoom_-_Asus_ZenFone_3_Zoom_User_Guide.pdf",
+        "asset_id": 926638008
+      }
+    },
     {
       "id": "asus-zenfone-3-ultra-zu680kl-asus-zenfon-8be9ec",
       "title": "Asus ZenFone 3 Ultra ZU680KL - Asus ZenFone 3 Ultra ZU680KL User Guide",
