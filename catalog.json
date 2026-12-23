@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:02Z",
+  "updated": "2026-12-23T14:41:12Z",
   "models": [
+    {
+      "id": "hp-compaq-2510p-quanta-ot2-sapporo1-0-sc-453e6c",
+      "title": "HP Compaq 2510p Quanta OT2 Sapporo1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:41:08Z",
+      "updated": "2026-12-23T14:41:08Z",
+      "release_id": 494733639,
+      "tag": "m-hp-compaq-2510p-quanta-ot2-sapporo1-0-sc-453e6c",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_2510p_Quanta_OT2_Sapporo1.0_Schematics.pdf",
+        "original_name": "HP Compaq 2510p Quanta OT2 Sapporo1.0 Schematics.pdf",
+        "size": 747370,
+        "sha256": "15e505101f120a14f705eec8353aa4b0187f61984bf325a85da34b9043c55ce6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-2510p-quanta-ot2-sapporo1-0-sc-453e6c/HP_Compaq_2510p_Quanta_OT2_Sapporo1.0_Schematics.pdf",
+        "asset_id": 928565968
+      }
+    },
     {
       "id": "hp-compaq-2230s-inventec-hangzhou1-0-mv-1465e0",
       "title": "HP Compaq 2230s Inventec HANGZHOU1.0 MV Rev A02 Schematics",
