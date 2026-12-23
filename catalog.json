@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:45:15Z",
+  "updated": "2026-12-23T07:45:24Z",
   "models": [
+    {
+      "id": "asus-t11s-rev1-1-schematic-diagram-386a1b",
+      "title": "ASUS T11S Rev1.1 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:45:20Z",
+      "updated": "2026-12-23T07:45:20Z",
+      "release_id": 494199865,
+      "tag": "m-asus-t11s-rev1-1-schematic-diagram-386a1b",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_T11S_Rev1.1_Schematic_Diagram.pdf",
+        "original_name": "ASUS T11S Rev1.1 Schematic Diagram.pdf",
+        "size": 2342298,
+        "sha256": "b1ffe831472c7340a4b8b3a36472a1f5877c60361d035f042a0e0de3d6e5c5cf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-t11s-rev1-1-schematic-diagram-386a1b/ASUS_T11S_Rev1.1_Schematic_Diagram.pdf",
+        "asset_id": 926578304
+      }
+    },
     {
       "id": "asus-sp4bgl-mx-rev-1-00-78e6ed",
       "title": "ASUS SP4BGL-MX REV 1.00",
