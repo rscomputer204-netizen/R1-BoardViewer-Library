@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:32:24Z",
+  "updated": "2026-12-23T13:32:33Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8ik1100-rev-1-0-baf269",
+      "title": "GIGABYTE GA-8IK1100 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:32:29Z",
+      "updated": "2026-12-23T13:32:29Z",
+      "release_id": 494636420,
+      "tag": "m-gigabyte-ga-8ik1100-rev-1-0-baf269",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8IK1100_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8IK1100 - REV 1.0.pdf",
+        "size": 1083874,
+        "sha256": "e417989a31af1484bdf55246d53e4ea94a4f8aa9ef811858f7b6174f590c1a9c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8ik1100-rev-1-0-baf269/GIGABYTE_GA-8IK1100_-_REV_1.0.pdf",
+        "asset_id": 928216355
+      }
+    },
     {
       "id": "gigabyte-ga-8ig1000mk-rev-1-01-91e81e",
       "title": "GIGABYTE GA-8IG1000MK - REV 1.01",
