@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:46:34Z",
+  "updated": "2026-12-23T17:46:48Z",
   "models": [
+    {
+      "id": "e1360c-service-manual-4e6783",
+      "title": "E1360C Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:46:41Z",
+      "updated": "2026-12-23T17:46:41Z",
+      "release_id": 494988083,
+      "tag": "m-e1360c-service-manual-4e6783",
+      "board": null,
+      "pdf": {
+        "name": "E1360C_Service_Manual.pdf",
+        "original_name": "E1360C Service Manual.pdf",
+        "size": 3733928,
+        "sha256": "933c52bab92f90b97e0439c976ad999cdc4f77802b2db6355c572dae78486d68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e1360c-service-manual-4e6783/E1360C_Service_Manual.pdf",
+        "asset_id": 929509756
+      }
+    },
     {
       "id": "e1310s-service-schematics-rev0-2-efrcom-80f36f",
       "title": "E1310S Service Schematics rev0.2_efrcom",
