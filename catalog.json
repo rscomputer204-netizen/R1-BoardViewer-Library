@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:14:14Z",
+  "updated": "2026-12-23T15:14:25Z",
   "models": [
+    {
+      "id": "hp-pavilion-15-f-quanta-u8a-da0u8amb6a0-5284cd",
+      "title": "HP Pavilion 15 F Quanta U8A DA0U8AMB6A0 REV1A UMA",
+      "description": "",
+      "added": "2026-12-23T15:14:21Z",
+      "updated": "2026-12-23T15:14:21Z",
+      "release_id": 494782115,
+      "tag": "m-hp-pavilion-15-f-quanta-u8a-da0u8amb6a0-5284cd",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_15_F_Quanta_U8A_DA0U8AMB6A0_REV1A_UMA.pdf",
+        "original_name": "HP Pavilion 15 F Quanta U8A DA0U8AMB6A0 REV1A UMA.pdf",
+        "size": 878799,
+        "sha256": "5e0e0ca1c3266611c19daedccf39d27f58acce1b19d1e857b08cf102e5ab8658",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-15-f-quanta-u8a-da0u8amb6a0-5284cd/HP_Pavilion_15_F_Quanta_U8A_DA0U8AMB6A0_REV1A_UMA.pdf",
+        "asset_id": 928733430
+      }
+    },
     {
       "id": "hp-pavilion-15-440-g1-quanta-u83-da0u83m-89a10d",
       "title": "HP Pavilion 15 440 G1 Quanta U83 DA0U83MB6E0 Rev-E PDF",
