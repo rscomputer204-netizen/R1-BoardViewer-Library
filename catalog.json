@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:58Z",
+  "updated": "2026-12-23T07:35:05Z",
   "models": [
+    {
+      "id": "asus-k93sv-x93sv-pbl80-la-7441p-rev0-1-s-219fbe",
+      "title": "Asus K93SV X93SV PBL80 LA-7441P Rev0.1 schematic",
+      "description": "",
+      "added": "2026-12-23T07:35:02Z",
+      "updated": "2026-12-23T07:35:02Z",
+      "release_id": 494189500,
+      "tag": "m-asus-k93sv-x93sv-pbl80-la-7441p-rev0-1-s-219fbe",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K93SV_X93SV_PBL80_LA-7441P_Rev0.1_schematic.pdf",
+        "original_name": "Asus K93SV X93SV PBL80 LA-7441P Rev0.1 schematic.pdf",
+        "size": 1621735,
+        "sha256": "10ee69a425d71c6e9eb6d02cd5fa636ac78e05c8a0068c85437663255154d362",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k93sv-x93sv-pbl80-la-7441p-rev0-1-s-219fbe/Asus_K93SV_X93SV_PBL80_LA-7441P_Rev0.1_schematic.pdf",
+        "asset_id": 926533598
+      }
+    },
     {
       "id": "asus-k75v-k75vj-qcl70-la-8222p-rev1-0-sc-1f8cdd",
       "title": "Asus K75V K75VJ QCL70 LA-8222P Rev1.0 schematic",
