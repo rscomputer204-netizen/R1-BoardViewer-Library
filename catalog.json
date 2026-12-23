@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:24:48Z",
+  "updated": "2026-12-23T17:25:02Z",
   "models": [
+    {
+      "id": "board-view-silkbot-1-78dadb",
+      "title": "Board View-SILKBOT (1)",
+      "description": "",
+      "added": "2026-12-23T17:24:58Z",
+      "updated": "2026-12-23T17:24:58Z",
+      "release_id": 494960161,
+      "tag": "m-board-view-silkbot-1-78dadb",
+      "board": null,
+      "pdf": {
+        "name": "Board_View-SILKBOT_1.pdf",
+        "original_name": "Board View-SILKBOT (1).pdf",
+        "size": 73685,
+        "sha256": "4c575e6a144d4892f3de7d7d1a2b14d6477f1b9c6625d67f0299378450103434",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-board-view-silkbot-1-78dadb/Board_View-SILKBOT_1.pdf",
+        "asset_id": 929404549
+      }
+    },
     {
       "id": "bmwc1-c2-mb-nm-a471-rev-0-4-pdf-37b92a",
       "title": "BMWC1 & C2 MB NM-A471 REV 0.4_PDF",
