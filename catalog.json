@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:45Z",
+  "updated": "2026-12-23T15:45:57Z",
   "models": [
+    {
+      "id": "hp-elitbook-840-g1-6050a2559101-pdf-e5301e",
+      "title": "HP_ElitBook_840_G1_6050A2559101 PDF",
+      "description": "",
+      "added": "2026-12-23T15:45:51Z",
+      "updated": "2026-12-23T15:45:51Z",
+      "release_id": 494826676,
+      "tag": "m-hp-elitbook-840-g1-6050a2559101-pdf-e5301e",
+      "board": null,
+      "pdf": {
+        "name": "HP_ElitBook_840_G1_6050A2559101_PDF.pdf",
+        "original_name": "HP_ElitBook_840_G1_6050A2559101 PDF .pdf",
+        "size": 2216144,
+        "sha256": "15b97cd6f3afd30829c89ad5a8b73c17c20098889b7e3305fa7538e4509d6499",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitbook-840-g1-6050a2559101-pdf-e5301e/HP_ElitBook_840_G1_6050A2559101_PDF.pdf",
+        "asset_id": 928893502
+      }
+    },
     {
       "id": "hp-compaq-6535s-6735s-amd-inventec-princ-6662f7",
       "title": "HP_COMPAQ_6535S_6735S_AMD_Inventec_Prince_Pearl_laptop_Schematics",
