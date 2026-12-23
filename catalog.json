@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:43:00Z",
+  "updated": "2026-12-23T07:43:09Z",
   "models": [
+    {
+      "id": "asus-rog-gl552jx-repair-guide-19b49d",
+      "title": "ASUS ROG GL552JX Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:43:05Z",
+      "updated": "2026-12-23T07:43:05Z",
+      "release_id": 494197619,
+      "tag": "m-asus-rog-gl552jx-repair-guide-19b49d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_ROG_GL552JX_Repair_Guide.pdf",
+        "original_name": "ASUS ROG GL552JX Repair Guide.pdf",
+        "size": 722298,
+        "sha256": "a465c17eb40ada348bdf751376e4db075442752fa2f46a6dfa68218a857eeed8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-rog-gl552jx-repair-guide-19b49d/ASUS_ROG_GL552JX_Repair_Guide.pdf",
+        "asset_id": 926568706
+      }
+    },
     {
       "id": "asus-q503ua-repair-guide-e9e6fe",
       "title": "Asus Q503UA Repair Guide",
