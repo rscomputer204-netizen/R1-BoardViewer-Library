@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:16:46Z",
+  "updated": "2026-12-23T07:16:55Z",
   "models": [
+    {
+      "id": "asus-b150-pro-gaming-rev1-00-93684a",
+      "title": "Asus B150 PRO GAMING Rev1.00",
+      "description": "",
+      "added": "2026-12-23T07:16:51Z",
+      "updated": "2026-12-23T07:16:51Z",
+      "release_id": 494170615,
+      "tag": "m-asus-b150-pro-gaming-rev1-00-93684a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_B150_PRO_GAMING_Rev1.00.pdf",
+        "original_name": "Asus B150 PRO GAMING Rev1.00.pdf",
+        "size": 3052555,
+        "sha256": "5b1d2f7b143f0f68b9fe10fea57218ecc5b57b3b3094c9c197c681b80a13d02c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-b150-pro-gaming-rev1-00-93684a/Asus_B150_PRO_GAMING_Rev1.00.pdf",
+        "asset_id": 926452215
+      }
+    },
     {
       "id": "asus-b80a-rev1-0-schematic-171feb",
       "title": "ASUS B80A Rev1.0 Schematic",
