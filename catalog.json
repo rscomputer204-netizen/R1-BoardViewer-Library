@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:19:28Z",
+  "updated": "2026-12-23T14:19:39Z",
   "models": [
+    {
+      "id": "compal-la-b412p-rev-02-46e7df",
+      "title": "COMPAL LA-B412P REV 02",
+      "description": "",
+      "added": "2026-12-23T14:19:34Z",
+      "updated": "2026-12-23T14:19:34Z",
+      "release_id": 494702483,
+      "tag": "m-compal-la-b412p-rev-02-46e7df",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-B412P_REV_02.pdf",
+        "original_name": "COMPAL LA-B412P REV 02.pdf",
+        "size": 3711201,
+        "sha256": "0f1e2176fb576505b2d09d56f522c86dc4a3bbb2067543a1e6a3e060d37946bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-b412p-rev-02-46e7df/COMPAL_LA-B412P_REV_02.pdf",
+        "asset_id": 928455946
+      }
+    },
     {
       "id": "compal-la-b241p-zku10-uma-r10-72b148",
       "title": "COMPAL LA-B241P ZKU10 UMA R10",
