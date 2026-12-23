@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:20:44Z",
+  "updated": "2026-12-23T16:20:59Z",
   "models": [
+    {
+      "id": "quanta-zak-zan-zap-zaq-rev-1a-5ced29",
+      "title": "QUANTA ZAK ZAN ZAP ZAQ REV 1A",
+      "description": "",
+      "added": "2026-12-23T16:20:52Z",
+      "updated": "2026-12-23T16:20:52Z",
+      "release_id": 494875163,
+      "tag": "m-quanta-zak-zan-zap-zaq-rev-1a-5ced29",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZAK_ZAN_ZAP_ZAQ_REV_1A.pdf",
+        "original_name": "QUANTA ZAK ZAN ZAP ZAQ  REV 1A.pdf",
+        "size": 1671261,
+        "sha256": "f41f3cda36c143a9add296f87976e1d4882c10b8464f8464110dbaddb1271fb7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zak-zan-zap-zaq-rev-1a-5ced29/QUANTA_ZAK_ZAN_ZAP_ZAQ_REV_1A.pdf",
+        "asset_id": 929075214
+      }
+    },
     {
       "id": "quanta-zaaa-x32-ironman-sk-zaa-captain-s-408bf6",
       "title": "QUANTA ZAAA X32 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA) MB 6L",
