@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:19:56Z",
+  "updated": "2026-12-23T11:20:09Z",
   "models": [
+    {
+      "id": "dell-latitude-e5420-inventec-krug-14-dis-b60cb6",
+      "title": "Dell Latitude E5420 Inventec KRUG 14 Discrete WS BUILD Rev X01 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:20:03Z",
+      "updated": "2026-12-23T11:20:03Z",
+      "release_id": 494464483,
+      "tag": "m-dell-latitude-e5420-inventec-krug-14-dis-b60cb6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E5420_Inventec_KRUG_14_Discrete_WS_BUILD_Rev_X01_Schematics.pdf",
+        "original_name": "Dell Latitude E5420 Inventec KRUG 14 Discrete WS BUILD Rev X01 Schematics.pdf",
+        "size": 1298113,
+        "sha256": "6327383a1498862a2091f17af70e740c5a1b6e9bba135f20bd0ea5e0a30101c1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e5420-inventec-krug-14-dis-b60cb6/Dell_Latitude_E5420_Inventec_KRUG_14_Discrete_WS_BUILD_Rev_X01_Schematics.pdf",
+        "asset_id": 927585596
+      }
+    },
     {
       "id": "dell-latitude-e5410-fonseca14-uma-09276-089cca",
       "title": "Dell Latitude E5410 FONSECA14 UMA 09276-SC Rev X02 Schematics",
