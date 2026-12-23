@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:07:38Z",
+  "updated": "2026-12-23T11:07:47Z",
   "models": [
+    {
+      "id": "dell-inspiron-n4020-n4030-wistron-dj1-mo-3c17b9",
+      "title": "Dell Inspiron N4020 N4030 Wistron DJ1 Montevina UMA 09275-SA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:07:43Z",
+      "updated": "2026-12-23T11:07:43Z",
+      "release_id": 494449053,
+      "tag": "m-dell-inspiron-n4020-n4030-wistron-dj1-mo-3c17b9",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N4020_N4030_Wistron_DJ1_Montevina_UMA_09275-SA_Schematics.pdf",
+        "original_name": "Dell Inspiron N4020 N4030 Wistron DJ1 Montevina UMA 09275-SA Schematics.pdf",
+        "size": 983855,
+        "sha256": "a5f48dbb4255c8fcd96b7286aebbbca9e3184e52f8fea694755feeab7a38f7d8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n4020-n4030-wistron-dj1-mo-3c17b9/Dell_Inspiron_N4020_N4030_Wistron_DJ1_Montevina_UMA_09275-SA_Schematics.pdf",
+        "asset_id": 927527351
+      }
+    },
     {
       "id": "dell-inspiron-n4010-wistron-arsenal-dj1-da006b",
       "title": "Dell Inspiron N4010 Wistron Arsenal DJ1 AMD Discrete Schematics",
