@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:21Z",
+  "updated": "2026-12-23T07:27:30Z",
   "models": [
+    {
+      "id": "asus-ga401qm-schematic-008463",
+      "title": "ASUS GA401QM schematic",
+      "description": "",
+      "added": "2026-12-23T07:27:26Z",
+      "updated": "2026-12-23T07:27:26Z",
+      "release_id": 494181471,
+      "tag": "m-asus-ga401qm-schematic-008463",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_GA401QM_schematic.pdf",
+        "original_name": "ASUS GA401QM schematic.pdf",
+        "size": 2990599,
+        "sha256": "3dcf541fae87a468aeef1e04369bb28fa7d159e41cdb6078a15fcc154dabea59",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-ga401qm-schematic-008463/ASUS_GA401QM_schematic.pdf",
+        "asset_id": 926498238
+      }
+    },
     {
       "id": "asus-g752vsk-rev2-0-schematic-100cd8",
       "title": "Asus G752VSK Rev2.0 Schematic",
