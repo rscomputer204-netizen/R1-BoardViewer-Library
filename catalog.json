@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:56:31Z",
+  "updated": "2026-12-23T10:56:42Z",
   "models": [
+    {
+      "id": "dell-inspiron-1745-compal-la-5151p-rev-1-502768",
+      "title": "Dell Inspiron 1745 Compal LA-5151P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:37Z",
+      "updated": "2026-12-23T10:56:37Z",
+      "release_id": 494434825,
+      "tag": "m-dell-inspiron-1745-compal-la-5151p-rev-1-502768",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1745_Compal_LA-5151P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 1745 Compal LA-5151P Rev 1.0 Schematics.pdf",
+        "size": 1488276,
+        "sha256": "da25ebae54fa8144c95c91070ed7865484a256a1614d624128508b28b7756819",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1745-compal-la-5151p-rev-1-502768/Dell_Inspiron_1745_Compal_LA-5151P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927470384
+      }
+    },
     {
       "id": "dell-inspiron-1720-quanta-fm5-uma-rev-2b-0f67b1",
       "title": "Dell Inspiron 1720 Quanta FM5 UMA Rev 2B Schematics",
