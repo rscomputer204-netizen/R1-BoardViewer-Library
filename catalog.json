@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:36:15Z",
+  "updated": "2026-12-23T17:36:26Z",
   "models": [
+    {
+      "id": "d900-rev-1-5-1d1e5b",
+      "title": "D900 Rev 1.5",
+      "description": "",
+      "added": "2026-12-23T17:36:22Z",
+      "updated": "2026-12-23T17:36:22Z",
+      "release_id": 494974765,
+      "tag": "m-d900-rev-1-5-1d1e5b",
+      "board": null,
+      "pdf": {
+        "name": "D900_Rev_1.5.pdf",
+        "original_name": "D900 Rev 1.5.pdf",
+        "size": 486579,
+        "sha256": "a49eff51dfeca77750d0ddc3ca891d8e6815523dd72abb28b0b287b66dde520f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d900-rev-1-5-1d1e5b/D900_Rev_1.5.pdf",
+        "asset_id": 929459635
+      }
+    },
     {
       "id": "d840-schematics-f0f7b1",
       "title": "D840_Schematics",
