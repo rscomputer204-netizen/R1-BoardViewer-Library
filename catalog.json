@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:52:47Z",
+  "updated": "2026-12-23T06:52:55Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-m98-pvt-051-7546-ceb668",
+      "title": "scheme-apple-macbook-m98-pvt-051-7546",
+      "description": "",
+      "added": "2026-12-23T06:52:51Z",
+      "updated": "2026-12-23T06:52:51Z",
+      "release_id": 494143525,
+      "tag": "m-scheme-apple-macbook-m98-pvt-051-7546-ceb668",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-m98-pvt-051-7546.pdf",
+        "original_name": "scheme-apple-macbook-m98-pvt-051-7546.pdf",
+        "size": 2029533,
+        "sha256": "50596156a0ae776d7310a2b0e8c5f931e15941f34d0e85d748fb17b3f6a99275",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-m98-pvt-051-7546-ceb668/scheme-apple-macbook-m98-pvt-051-7546.pdf",
+        "asset_id": 926348951
+      }
+    },
     {
       "id": "scheme-apple-macbook-m97a-051-7918-c000-a8ca22",
       "title": "scheme-apple-macbook-m97a 051-7918_c000.macbook a1278 mcp79",
