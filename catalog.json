@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:42:28Z",
+  "updated": "2026-12-23T10:42:40Z",
   "models": [
+    {
+      "id": "dell-alienware-m17x-r5-compal-la-9331p-r-09d216",
+      "title": "Dell Alienware M17x R5 Compal LA-9331P Rev X00 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:42:34Z",
+      "updated": "2026-12-23T10:42:34Z",
+      "release_id": 494417174,
+      "tag": "m-dell-alienware-m17x-r5-compal-la-9331p-r-09d216",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M17x_R5_Compal_LA-9331P_Rev_X00_Schematics.pdf",
+        "original_name": "Dell Alienware M17x R5 Compal LA-9331P Rev X00 Schematics.pdf",
+        "size": 1319265,
+        "sha256": "f0d801c752e377aa1dd697500a2eb0306115c54a9e859d6a8f738d362ef0ccc7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m17x-r5-compal-la-9331p-r-09d216/Dell_Alienware_M17x_R5_Compal_LA-9331P_Rev_X00_Schematics.pdf",
+        "asset_id": 927402292
+      }
+    },
     {
       "id": "dell-alienware-m17x-r4-compal-la-8341p-r-a98b73",
       "title": "Dell Alienware M17x R4 Compal LA-8341P Rev A00 Schematics",
