@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:33:32Z",
+  "updated": "2026-12-23T10:33:40Z",
   "models": [
+    {
+      "id": "compal-la-7987p-rev-1-0-lenovo-g580-g580-16a084",
+      "title": "COMPAL LA-7987P REV. 1.0 (LENOVO G580 G580A G585 SERIES)",
+      "description": "",
+      "added": "2026-12-23T10:33:37Z",
+      "updated": "2026-12-23T10:33:37Z",
+      "release_id": 494405823,
+      "tag": "m-compal-la-7987p-rev-1-0-lenovo-g580-g580-16a084",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-7987P_REV._1.0_LENOVO_G580_G580A_G585_SERIES.pdf",
+        "original_name": "COMPAL LA-7987P REV. 1.0 (LENOVO G580 G580A G585 SERIES).pdf",
+        "size": 1271569,
+        "sha256": "8e44a894df159856b8c3e7f687fb749b680fc7daa874d0d5e770fc2880ef52c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-7987p-rev-1-0-lenovo-g580-g580-16a084/COMPAL_LA-7987P_REV._1.0_LENOVO_G580_G580A_G585_SERIES.pdf",
+        "asset_id": 927356483
+      }
+    },
     {
       "id": "compal-la-7984p-qiwg5-qiwg6-dis-rev-0-1-0a0891",
       "title": "COMPAL LA-7984P (QIWG5. QIWG6 DIS) REV 0.1",
