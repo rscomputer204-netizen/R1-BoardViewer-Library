@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:52:15Z",
+  "updated": "2026-12-23T07:52:25Z",
   "models": [
+    {
+      "id": "asus-x453ma-repair-guide-7ec729",
+      "title": "Asus X453MA Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:52:20Z",
+      "updated": "2026-12-23T07:52:20Z",
+      "release_id": 494207008,
+      "tag": "m-asus-x453ma-repair-guide-7ec729",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X453MA_Repair_Guide.pdf",
+        "original_name": "Asus X453MA Repair Guide.pdf",
+        "size": 823318,
+        "sha256": "625aaa142f09046a02fed5323f2e9e1d8302a99dd129e10ba10807a4fc38fede",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x453ma-repair-guide-7ec729/Asus_X453MA_Repair_Guide.pdf",
+        "asset_id": 926608196
+      }
+    },
     {
       "id": "asus-x453ma-repair-guide-7aa3ec",
       "title": "ASUS X453MA (REPAIR GUIDE)",
