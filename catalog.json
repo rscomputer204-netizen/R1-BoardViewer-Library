@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:06Z",
+  "updated": "2026-12-23T07:14:15Z",
   "models": [
+    {
+      "id": "asus-a7t-a7m-rev-1-2-schematic-821fdb",
+      "title": "Asus A7T_ A7M Rev.1.2 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:14:11Z",
+      "updated": "2026-12-23T07:14:11Z",
+      "release_id": 494168004,
+      "tag": "m-asus-a7t-a7m-rev-1-2-schematic-821fdb",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A7T_A7M_Rev.1.2_Schematic.pdf",
+        "original_name": "Asus A7T_ A7M Rev.1.2 Schematic.pdf",
+        "size": 1127861,
+        "sha256": "1f24a287074258fdb53ec1bf51c1f3b7da175f00dbee1eb2c8ecf41b12258b39",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a7t-a7m-rev-1-2-schematic-821fdb/Asus_A7T_A7M_Rev.1.2_Schematic.pdf",
+        "asset_id": 926441175
+      }
+    },
     {
       "id": "asus-a7s-troubleshooting-guide-0acb7e",
       "title": "Asus A7S Troubleshooting Guide",
