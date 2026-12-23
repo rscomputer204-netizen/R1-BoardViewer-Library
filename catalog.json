@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:54:00Z",
+  "updated": "2026-12-23T11:54:17Z",
   "models": [
+    {
+      "id": "ins-5420-213264-a00-2nd-pcb-ddr4-pdf-269211",
+      "title": "Ins 5420 213264_A00_2ND PCB_DDR4 PDF",
+      "description": "",
+      "added": "2026-12-23T11:54:06Z",
+      "updated": "2026-12-23T11:54:06Z",
+      "release_id": 494506103,
+      "tag": "m-ins-5420-213264-a00-2nd-pcb-ddr4-pdf-269211",
+      "board": null,
+      "pdf": {
+        "name": "Ins_5420_213264_A00_2ND_PCB_DDR4_PDF.pdf",
+        "original_name": "Ins 5420 213264_A00_2ND PCB_DDR4 PDF.pdf",
+        "size": 10123495,
+        "sha256": "f443f5bee1f95819558d1d055b3690987fd912ff0ae09c373f8173650ee944a5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ins-5420-213264-a00-2nd-pcb-ddr4-pdf-269211/Ins_5420_213264_A00_2ND_PCB_DDR4_PDF.pdf",
+        "asset_id": 927747834
+      }
+    },
     {
       "id": "hp-pavilion-15-ab108ax-da0x22mb6d0-quant-4df885",
       "title": "HP Pavilion 15-ab108AX DA0X22MB6D0 Quanta X22 Chocolate AMD Beema DIS UMA",
