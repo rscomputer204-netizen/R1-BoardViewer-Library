@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:57:47Z",
+  "updated": "2026-12-23T13:58:00Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h97n-wifi-r10-pdf-e37ea6",
+      "title": "GIGABYTE GA-H97N-WIFI_R10 PDF",
+      "description": "",
+      "added": "2026-12-23T13:57:55Z",
+      "updated": "2026-12-23T13:57:55Z",
+      "release_id": 494671700,
+      "tag": "m-gigabyte-ga-h97n-wifi-r10-pdf-e37ea6",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H97N-WIFI_R10_PDF.pdf",
+        "original_name": "GIGABYTE GA-H97N-WIFI_R10 PDF .pdf",
+        "size": 688930,
+        "sha256": "d122ef4a508450c24e5a16154ad791f0616b39456232e3e7b8ab002464cd2ecd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h97n-wifi-r10-pdf-e37ea6/GIGABYTE_GA-H97N-WIFI_R10_PDF.pdf",
+        "asset_id": 928344931
+      }
+    },
     {
       "id": "gigabyte-ga-h97m-gaming-3-r10-22cf57",
       "title": "GIGABYTE GA-H97M GAMING 3 R10",
