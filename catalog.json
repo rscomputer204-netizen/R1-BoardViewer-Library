@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:20:29Z",
+  "updated": "2026-12-23T16:20:44Z",
   "models": [
+    {
+      "id": "quanta-zaaa-x32-ironman-sk-zaa-captain-s-408bf6",
+      "title": "QUANTA ZAAA X32 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA) MB 6L",
+      "description": "",
+      "added": "2026-12-23T16:20:38Z",
+      "updated": "2026-12-23T16:20:38Z",
+      "release_id": 494874837,
+      "tag": "m-quanta-zaaa-x32-ironman-sk-zaa-captain-s-408bf6",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_ZAAA_X32_IRONMAN_SK_ZAA_CAPTAIN_SK_ZAAA_MB_6L.pdf",
+        "original_name": "QUANTA ZAAA X32 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA) MB 6L.pdf",
+        "size": 3546566,
+        "sha256": "ca6a89c001378f132827532f4f8495200044e250f97b67591fe3d19d8ad8f9ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-zaaa-x32-ironman-sk-zaa-captain-s-408bf6/QUANTA_ZAAA_X32_IRONMAN_SK_ZAA_CAPTAIN_SK_ZAAA_MB_6L.pdf",
+        "asset_id": 929074022
+      }
+    },
     {
       "id": "quanta-zaa-x16-ironman-sk-zaa-captain-sk-4628d4",
       "title": "QUANTA ZAA X16 IRONMAN SK(ZAA) & CAPTAIN SK(ZAAA)",
