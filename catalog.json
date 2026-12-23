@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:24:56Z",
+  "updated": "2026-12-23T14:25:08Z",
   "models": [
+    {
+      "id": "csl50-la-e791p-rev-1-0-pdf-dbc621",
+      "title": "CSL50 LA-E791P (REV 1.0) PDF",
+      "description": "",
+      "added": "2026-12-23T14:25:01Z",
+      "updated": "2026-12-23T14:25:01Z",
+      "release_id": 494710190,
+      "tag": "m-csl50-la-e791p-rev-1-0-pdf-dbc621",
+      "board": null,
+      "pdf": {
+        "name": "CSL50_LA-E791P_REV_1.0_PDF.pdf",
+        "original_name": "CSL50 LA-E791P (REV 1.0) PDF .pdf",
+        "size": 9187485,
+        "sha256": "83215acdcfe95f3a88b268604dd260fa4eff7e0445301ca7328b9aa6ca44b82f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-csl50-la-e791p-rev-1-0-pdf-dbc621/CSL50_LA-E791P_REV_1.0_PDF.pdf",
+        "asset_id": 928482829
+      }
+    },
     {
       "id": "compaq-presario-cq40-amd-compal-la-4114p-a83ec3",
       "title": "Compaq Presario CQ40 AMD Compal LA-4114P Schematics",
