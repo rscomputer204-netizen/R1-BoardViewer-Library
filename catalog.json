@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:50:44Z",
+  "updated": "2026-12-23T07:50:52Z",
   "models": [
+    {
+      "id": "asus-w7j-rev1-2-schematic-diagram-fcba0e",
+      "title": "ASUS W7J Rev1.2 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:50:49Z",
+      "updated": "2026-12-23T07:50:49Z",
+      "release_id": 494205479,
+      "tag": "m-asus-w7j-rev1-2-schematic-diagram-fcba0e",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_W7J_Rev1.2_Schematic_Diagram.pdf",
+        "original_name": "ASUS W7J Rev1.2 Schematic Diagram.pdf",
+        "size": 937023,
+        "sha256": "a83d5c526f111b1fdb212c315184c9bf15bc857cd243893e2cf63a0844c2c8eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-w7j-rev1-2-schematic-diagram-fcba0e/ASUS_W7J_Rev1.2_Schematic_Diagram.pdf",
+        "asset_id": 926602223
+      }
+    },
     {
       "id": "asus-w3v-rev2-1-schematic-diagram-9e7377",
       "title": "ASUS W3V Rev2.1 Schematic Diagram",
