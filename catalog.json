@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:34:03Z",
+  "updated": "2026-12-23T17:34:15Z",
   "models": [
+    {
+      "id": "compal-nm-b711-rev-0-1-ea481-mb-4d2158",
+      "title": "Compal NM-B711 Rev.0.1 (EA481 - MB)",
+      "description": "",
+      "added": "2026-12-23T17:34:10Z",
+      "updated": "2026-12-23T17:34:10Z",
+      "release_id": 494972051,
+      "tag": "m-compal-nm-b711-rev-0-1-ea481-mb-4d2158",
+      "board": null,
+      "pdf": {
+        "name": "Compal_NM-B711_Rev.0.1_EA481_-_MB.pdf",
+        "original_name": "Compal NM-B711 Rev.0.1 (EA481 - MB).pdf",
+        "size": 1627930,
+        "sha256": "4e5a6b06b828b6f1c5c360ede1fa5d4447c1b7ccd0bc1ffba12cfe92090ba5e0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-nm-b711-rev-0-1-ea481-mb-4d2158/Compal_NM-B711_Rev.0.1_EA481_-_MB.pdf",
+        "asset_id": 929449560
+      }
+    },
     {
       "id": "compal-la-m062p-rev1a-lenovo-thinkbook-1-00ec2e",
       "title": "COMPAL LA-M062P REV1A Lenovo Thinkbook 14s yoga gen2 PDF",
