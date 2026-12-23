@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:45:45Z",
+  "updated": "2026-12-23T19:45:58Z",
   "models": [
+    {
+      "id": "dell-1520-quanta-gm2-fm5-boardview-dc5eb2",
+      "title": "Dell 1520 QUANTA GM2 FM5 boardview",
+      "description": "",
+      "added": "2026-12-23T19:45:53Z",
+      "updated": "2026-12-23T19:45:53Z",
+      "release_id": 495139325,
+      "tag": "m-dell-1520-quanta-gm2-fm5-boardview-dc5eb2",
+      "board": {
+        "name": "Dell_1520_QUANTA_GM2_FM5_boardview.brd",
+        "original_name": "Dell 1520 QUANTA GM2 FM5 boardview.brd",
+        "size": 294183,
+        "sha256": "d9f2365584da58ebec3b185dee2a114535be4b143f6b6961ab542c7902379962",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1520-quanta-gm2-fm5-boardview-dc5eb2/Dell_1520_QUANTA_GM2_FM5_boardview.brd",
+        "asset_id": 930081186
+      },
+      "pdf": null
+    },
     {
       "id": "dell-1464-1564-um3-mb-dis-e-txt-boardvie-2867b5",
       "title": "Dell 1464 1564 UM3-MB-DIS-E-TXT boardview",
