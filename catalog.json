@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:53:53Z",
+  "updated": "2026-12-23T12:54:03Z",
   "models": [
+    {
+      "id": "gateway-e-265m-475m-quanta-na1-rev2a-sch-798906",
+      "title": "Gateway E-265M_475M Quanta NA1 Rev2A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:53:59Z",
+      "updated": "2026-12-23T12:53:59Z",
+      "release_id": 494583009,
+      "tag": "m-gateway-e-265m-475m-quanta-na1-rev2a-sch-798906",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_E-265M_475M_Quanta_NA1_Rev2A_Schematic.pdf",
+        "original_name": "Gateway E-265M_475M Quanta NA1 Rev2A Schematic.pdf",
+        "size": 1544738,
+        "sha256": "fa0afaf25569349b76633a2ba8b50cfabc988e89a592668e199c6a19965d165c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-e-265m-475m-quanta-na1-rev2a-sch-798906/Gateway_E-265M_475M_Quanta_NA1_Rev2A_Schematic.pdf",
+        "asset_id": 928031775
+      }
+    },
     {
       "id": "gateway-cx2755-e-295-s-7235r-quanta-ta7-398f4a",
       "title": "Gateway CX2755_E-295_S-7235R Quanta TA7 Rev2A Schematic",
