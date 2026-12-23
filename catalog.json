@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:25:51Z",
+  "updated": "2026-12-23T15:26:02Z",
   "models": [
+    {
+      "id": "hp-pavilion-m6-qcl51-la-8712p-rev-0-1-sc-10bc57",
+      "title": "HP Pavilion M6 QCL51 LA-8712P Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:25:56Z",
+      "updated": "2026-12-23T15:25:56Z",
+      "release_id": 494798797,
+      "tag": "m-hp-pavilion-m6-qcl51-la-8712p-rev-0-1-sc-10bc57",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_M6_QCL51_LA-8712P_Rev_0.1_Schematics.pdf",
+        "original_name": "HP Pavilion M6 QCL51 LA-8712P Rev 0.1 Schematics.pdf",
+        "size": 1406297,
+        "sha256": "07a07ea2c2a6d19e38757733dbad7b423fb5b950db4c12a6e431d3f2c969c1d9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-m6-qcl51-la-8712p-rev-0-1-sc-10bc57/HP_Pavilion_M6_QCL51_LA-8712P_Rev_0.1_Schematics.pdf",
+        "asset_id": 928791757
+      }
+    },
     {
       "id": "hp-pavilion-g7-quanta-r53-amd-comal-uma-849ee8",
       "title": "HP Pavilion G7 Quanta R53 AMD Comal UMA_Muxless Schematics",
