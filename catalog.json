@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:45:32Z",
+  "updated": "2026-12-23T14:45:42Z",
   "models": [
+    {
+      "id": "hp-compaq-nc4200-tc4200-compal-la-2211-s-250597",
+      "title": "HP Compaq NC4200 TC4200 Compal LA-2211 Shematic",
+      "description": "",
+      "added": "2026-12-23T14:45:37Z",
+      "updated": "2026-12-23T14:45:37Z",
+      "release_id": 494740193,
+      "tag": "m-hp-compaq-nc4200-tc4200-compal-la-2211-s-250597",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_NC4200_TC4200_Compal_LA-2211_Shematic.pdf",
+        "original_name": "HP Compaq NC4200 TC4200 Compal LA-2211 Shematic.pdf",
+        "size": 776305,
+        "sha256": "7d861a5aa14399d38562d1078db98c6d4101d7acbb82508007ec12d937894ae2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc4200-tc4200-compal-la-2211-s-250597/HP_Compaq_NC4200_TC4200_Compal_LA-2211_Shematic.pdf",
+        "asset_id": 928588249
+      }
+    },
     {
       "id": "hp-compaq-nc4000-inventec-sapphire-schem-09f3cc",
       "title": "HP Compaq nc4000 INVENTEC Sapphire Schematic",
