@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:33:29Z",
+  "updated": "2026-12-23T17:33:41Z",
   "models": [
+    {
+      "id": "compal-la-k051p-pdf-ea0090",
+      "title": "COMPAL LA-K051P PDF",
+      "description": "",
+      "added": "2026-12-23T17:33:36Z",
+      "updated": "2026-12-23T17:33:36Z",
+      "release_id": 494971316,
+      "tag": "m-compal-la-k051p-pdf-ea0090",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-K051P_PDF.pdf",
+        "original_name": "COMPAL LA-K051P PDF.pdf",
+        "size": 4124497,
+        "sha256": "269ce8b16221675676f6b1480fa79cc1b877185754df9b35302396d6838e345f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-k051p-pdf-ea0090/COMPAL_LA-K051P_PDF.pdf",
+        "asset_id": 929446400
+      }
+    },
     {
       "id": "compal-gy55h-gy55j-gy55k-gy55l-nm-d041-r-908927",
       "title": "Compal GY55H,GY55J,GY55K,GY55L NM-D041 Rev.1.0 NV N18P-G61G62 GPU PDF",
