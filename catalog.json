@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:36:01Z",
+  "updated": "2026-12-23T17:36:15Z",
   "models": [
+    {
+      "id": "d840-schematics-f0f7b1",
+      "title": "D840_Schematics",
+      "description": "",
+      "added": "2026-12-23T17:36:11Z",
+      "updated": "2026-12-23T17:36:11Z",
+      "release_id": 494974539,
+      "tag": "m-d840-schematics-f0f7b1",
+      "board": null,
+      "pdf": {
+        "name": "D840_Schematics.pdf",
+        "original_name": "D840_Schematics.pdf",
+        "size": 240004,
+        "sha256": "ccbb5a7c5ac84b5712147901a2bb5d43774a5761eb05fe1164914703273a4b11",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-d840-schematics-f0f7b1/D840_Schematics.pdf",
+        "asset_id": 929458768
+      }
+    },
     {
       "id": "d600e-schematics-3v1e-sheet-ef9b87",
       "title": "D600E_Schematics_3v1E(SHEET)",
