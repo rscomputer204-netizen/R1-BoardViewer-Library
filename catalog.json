@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:00:02Z",
+  "updated": "2026-12-23T16:00:15Z",
   "models": [
+    {
+      "id": "quanta-dajw8cmb8e1-rev-a-5b17c3",
+      "title": "QUANTA DAJW8CMB8E1 REV. A",
+      "description": "",
+      "added": "2026-12-23T16:00:09Z",
+      "updated": "2026-12-23T16:00:09Z",
+      "release_id": 494846771,
+      "tag": "m-quanta-dajw8cmb8e1-rev-a-5b17c3",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_DAJW8CMB8E1_REV._A.pdf",
+        "original_name": "QUANTA DAJW8CMB8E1 REV. A.pdf",
+        "size": 1326233,
+        "sha256": "c1c051d6de65b54aae635ad46e8fe23687dd1cb3c41502dd7888e08d0edc49ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-dajw8cmb8e1-rev-a-5b17c3/QUANTA_DAJW8CMB8E1_REV._A.pdf",
+        "asset_id": 928967480
+      }
+    },
     {
       "id": "quanta-dag7hgmb8b0-boardview-db01a3",
       "title": "Quanta DAG7HGMB8B0 Boardview",
