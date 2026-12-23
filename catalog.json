@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:11:23Z",
+  "updated": "2026-12-23T08:11:34Z",
   "models": [
+    {
+      "id": "dabkxbmbad0-quanta-bkxb-r1a-amd-n18e-pdf-c54169",
+      "title": "DABKXBMBAD0 Quanta BKXB, r1A AMD+N18E PDF",
+      "description": "",
+      "added": "2026-12-23T08:11:30Z",
+      "updated": "2026-12-23T08:11:30Z",
+      "release_id": 494227047,
+      "tag": "m-dabkxbmbad0-quanta-bkxb-r1a-amd-n18e-pdf-c54169",
+      "board": null,
+      "pdf": {
+        "name": "DABKXBMBAD0_Quanta_BKXB_r1A_AMD_N18E_PDF.pdf",
+        "original_name": "DABKXBMBAD0 Quanta BKXB, r1A AMD+N18E  PDF .pdf",
+        "size": 4263699,
+        "sha256": "1d980172f75b6ae34e234f5913a7a308d37df1db9fa9bcdffa32f9d90974e27a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dabkxbmbad0-quanta-bkxb-r1a-amd-n18e-pdf-c54169/DABKXBMBAD0_Quanta_BKXB_r1A_AMD_N18E_PDF.pdf",
+        "asset_id": 926689138
+      }
+    },
     {
       "id": "compal-la-4494p-0904-as4736-cae4bf",
       "title": "Compal LA-4494P_0904(As4736)",
