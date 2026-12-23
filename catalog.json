@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:07:46Z",
+  "updated": "2026-12-23T15:07:55Z",
   "models": [
+    {
+      "id": "hp-g62-compaq-cq62-foxconn-star-federer-09869e",
+      "title": "HP G62 Compaq CQ62 FOXCONN STAR(Federer) PM_I_HPC_S_MP_A_A1 Rev 1.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:07:50Z",
+      "updated": "2026-12-23T15:07:50Z",
+      "release_id": 494772476,
+      "tag": "m-hp-g62-compaq-cq62-foxconn-star-federer-09869e",
+      "board": null,
+      "pdf": {
+        "name": "HP_G62_Compaq_CQ62_FOXCONN_STAR_Federer_PM_I_HPC_S_MP_A_A1_Rev_1.1_Schematics.pdf",
+        "original_name": "HP G62 Compaq CQ62 FOXCONN STAR(Federer) PM_I_HPC_S_MP_A_A1 Rev 1.1 Schematics.pdf",
+        "size": 999103,
+        "sha256": "3c21b0cdd6650e603ce6e850e4012343fd3bbe36235b5a35448000b670a03919",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-g62-compaq-cq62-foxconn-star-federer-09869e/HP_G62_Compaq_CQ62_FOXCONN_STAR_Federer_PM_I_HPC_S_MP_A_A1_Rev_1.1_Schematics.pdf",
+        "asset_id": 928699945
+      }
+    },
     {
       "id": "hp-g62-compaq-cq62-amd-quanta-ax2-7-rev-1afad7",
       "title": "HP G62 COMPAQ CQ62 AMD QUANTA AX2_7 REV 1A Schematics",
