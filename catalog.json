@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:57:30Z",
+  "updated": "2026-12-23T14:57:42Z",
   "models": [
+    {
+      "id": "hp-dv4000-wistron-leopard-48-49q01-021-r-7ad045",
+      "title": "HP DV4000 Wistron Leopard 48.49Q01.021 Rev 04216-4 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:57:38Z",
+      "updated": "2026-12-23T14:57:38Z",
+      "release_id": 494757438,
+      "tag": "m-hp-dv4000-wistron-leopard-48-49q01-021-r-7ad045",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV4000_Wistron_Leopard_48.49Q01.021_Rev_04216-4_Schematics.pdf",
+        "original_name": "HP DV4000 Wistron Leopard 48.49Q01.021 Rev 04216-4 Schematics.pdf",
+        "size": 781480,
+        "sha256": "dc9f45f9d123512582f25d81b826fecdc8ea75e89780b7f9e2a30ec4283ad250",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv4000-wistron-leopard-48-49q01-021-r-7ad045/HP_DV4000_Wistron_Leopard_48.49Q01.021_Rev_04216-4_Schematics.pdf",
+        "asset_id": 928645691
+      }
+    },
     {
       "id": "hp-dv4000-wistron-leopard-48-49q01-001-r-3aea26",
       "title": "HP DV4000 Wistron Leopard 48.49Q01.001 Rev 04221-2 Schematics",
