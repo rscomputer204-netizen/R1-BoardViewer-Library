@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:47:11Z",
+  "updated": "2026-12-23T17:47:25Z",
   "models": [
+    {
+      "id": "e2100-manual-8f31ec",
+      "title": "E2100_manual",
+      "description": "",
+      "added": "2026-12-23T17:47:20Z",
+      "updated": "2026-12-23T17:47:20Z",
+      "release_id": 494988865,
+      "tag": "m-e2100-manual-8f31ec",
+      "board": null,
+      "pdf": {
+        "name": "E2100_manual.pdf",
+        "original_name": "E2100_manual.pdf",
+        "size": 848697,
+        "sha256": "0e7375b0231042463b733d581f0c93ff0d5443fa6a38f7738f265193d33b6f40",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2100-manual-8f31ec/E2100_manual.pdf",
+        "asset_id": 929512725
+      }
+    },
     {
       "id": "e2100-service-schematics-rev0-7-efrcom-c2fecc",
       "title": "E2100 Service Schematics rev0.7_efrcom",
