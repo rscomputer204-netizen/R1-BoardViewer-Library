@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:51:09Z",
+  "updated": "2026-12-23T11:51:21Z",
   "models": [
+    {
+      "id": "dell-xps-m1730-wistron-siberia-06226-sa-afaf8b",
+      "title": "Dell XPS M1730 Wistron Siberia 06226-SA Rev SA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:51:16Z",
+      "updated": "2026-12-23T11:51:16Z",
+      "release_id": 494502555,
+      "tag": "m-dell-xps-m1730-wistron-siberia-06226-sa-afaf8b",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1730_Wistron_Siberia_06226-SA_Rev_SA_Schematics.pdf",
+        "original_name": "Dell XPS M1730 Wistron Siberia 06226-SA Rev SA Schematics.pdf",
+        "size": 1157099,
+        "sha256": "758c7ff3f89a1292ec2f6e67fd7aab5ca1001a35fd7ba023c6069f8aa0a9e7df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1730-wistron-siberia-06226-sa-afaf8b/Dell_XPS_M1730_Wistron_Siberia_06226-SA_Rev_SA_Schematics.pdf",
+        "asset_id": 927733573
+      }
+    },
     {
       "id": "dell-xps-m1730-wistron-ds1-siberia-06248-b9bf18",
       "title": "Dell XPS M1730 Wistron DS1 Siberia 06248-SC Rev SC Schematics",
