@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:54:50Z",
+  "updated": "2026-12-23T16:55:06Z",
   "models": [
+    {
+      "id": "09-gt-e2121b-tshoo-6-1-92ff35",
+      "title": "09-GT-E2121B-TSHOO-6[1]",
+      "description": "",
+      "added": "2026-12-23T16:54:59Z",
+      "updated": "2026-12-23T16:54:59Z",
+      "release_id": 494920614,
+      "tag": "m-09-gt-e2121b-tshoo-6-1-92ff35",
+      "board": null,
+      "pdf": {
+        "name": "09-GT-E2121B-TSHOO-6_1.pdf",
+        "original_name": "09-GT-E2121B-TSHOO-6[1].pdf",
+        "size": 1661460,
+        "sha256": "733f901b4c2bd5245259b19fdf4ac61b3d62522d1b6eff7e6e1559cd6c6079c5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-09-gt-e2121b-tshoo-6-1-92ff35/09-GT-E2121B-TSHOO-6_1.pdf",
+        "asset_id": 929248311
+      }
+    },
     {
       "id": "09-gt-e1070-tshoot-6-73a85e",
       "title": "09-GT-E1070-TSHOOT-6",
