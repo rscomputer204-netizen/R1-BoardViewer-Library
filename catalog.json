@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:22:58Z",
+  "updated": "2026-12-23T11:23:08Z",
   "models": [
+    {
+      "id": "dell-latitude-e6400-la-3803p-rev-1-0-dis-949342",
+      "title": "Dell Latitude E6400 LA-3803P Rev 1.0 Discrete Schematics",
+      "description": "",
+      "added": "2026-12-23T11:23:03Z",
+      "updated": "2026-12-23T11:23:03Z",
+      "release_id": 494468002,
+      "tag": "m-dell-latitude-e6400-la-3803p-rev-1-0-dis-949342",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6400_LA-3803P_Rev_1.0_Discrete_Schematics.pdf",
+        "original_name": "Dell Latitude E6400 LA-3803P Rev 1.0 Discrete Schematics.pdf",
+        "size": 1272042,
+        "sha256": "b1d3a7acff3b962550846c7cf9a367b7266b6bd4fb5f8598ee0f0ddba2e65ebf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6400-la-3803p-rev-1-0-dis-949342/Dell_Latitude_E6400_LA-3803P_Rev_1.0_Discrete_Schematics.pdf",
+        "asset_id": 927598556
+      }
+    },
     {
       "id": "dell-latitude-e6400-hbl51-la-3081p-schem-d3a883",
       "title": "Dell Latitude E6400 HBL51 LA-3081P Schematics",
