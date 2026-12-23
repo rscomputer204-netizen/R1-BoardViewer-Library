@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:50Z",
+  "updated": "2026-12-23T07:05:57Z",
   "models": [
+    {
+      "id": "5943g-c4f0b4",
+      "title": "5943G",
+      "description": "",
+      "added": "2026-12-23T07:05:54Z",
+      "updated": "2026-12-23T07:05:54Z",
+      "release_id": 494155944,
+      "tag": "m-5943g-c4f0b4",
+      "board": null,
+      "pdf": {
+        "name": "5943G.pdf",
+        "original_name": "5943G .pdf",
+        "size": 1180843,
+        "sha256": "5d865407f5efbe69f1654f85734af61d33831ba6e5326b8c2a5808fce32be7a8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5943g-c4f0b4/5943G.pdf",
+        "asset_id": 926405693
+      }
+    },
     {
       "id": "5760-5760g-657b03",
       "title": "5760, 5760G",
