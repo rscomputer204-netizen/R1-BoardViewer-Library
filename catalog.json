@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:29:56Z",
+  "updated": "2026-12-23T11:30:09Z",
   "models": [
+    {
+      "id": "dell-mini-1011-compal-la-5051-rev-0-3-sc-1971ad",
+      "title": "Dell Mini 1011 Compal LA-5051 Rev 0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:30:04Z",
+      "updated": "2026-12-23T11:30:04Z",
+      "release_id": 494476588,
+      "tag": "m-dell-mini-1011-compal-la-5051-rev-0-3-sc-1971ad",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Mini_1011_Compal_LA-5051_Rev_0.3_Schematics.pdf",
+        "original_name": "Dell Mini 1011 Compal LA-5051 Rev 0.3 Schematics.pdf",
+        "size": 779726,
+        "sha256": "a2e15567b3407bf7c710b9413ebd160592455170731715b74837d16b9de2acb7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-mini-1011-compal-la-5051-rev-0-3-sc-1971ad/Dell_Mini_1011_Compal_LA-5051_Rev_0.3_Schematics.pdf",
+        "asset_id": 927630279
+      }
+    },
     {
       "id": "dell-mini-10-compal-ls-4764p-rev-1-0-sch-7c4590",
       "title": "Dell Mini 10 Compal LS-4764P Rev 1.0 Schematics",
