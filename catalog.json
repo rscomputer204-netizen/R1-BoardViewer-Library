@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:03:47Z",
+  "updated": "2026-12-23T08:03:55Z",
   "models": [
+    {
+      "id": "asus-a6rp-r2-0-schematics-ecb0ed",
+      "title": "asus_a6rp_r2.0_schematics",
+      "description": "",
+      "added": "2026-12-23T08:03:51Z",
+      "updated": "2026-12-23T08:03:51Z",
+      "release_id": 494218956,
+      "tag": "m-asus-a6rp-r2-0-schematics-ecb0ed",
+      "board": null,
+      "pdf": {
+        "name": "asus_a6rp_r2.0_schematics.pdf",
+        "original_name": "asus_a6rp_r2.0_schematics.pdf",
+        "size": 983184,
+        "sha256": "7dea7e30b8ba4c53d2d8fae873c86fdf8f74192ed38ec96306735aab397fa364",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a6rp-r2-0-schematics-ecb0ed/asus_a6rp_r2.0_schematics.pdf",
+        "asset_id": 926655005
+      }
+    },
     {
       "id": "asus-a6k-r1-1-schematics-795f52",
       "title": "asus_a6k_r1.1_schematics",
