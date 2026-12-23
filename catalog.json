@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:05:26Z",
+  "updated": "2026-12-23T16:05:41Z",
   "models": [
+    {
+      "id": "quanta-g38d-sp-n17e-cr-0531-1530-fabef9",
+      "title": "QUANTA G38D-SP N17E CR 0531 1530",
+      "description": "",
+      "added": "2026-12-23T16:05:33Z",
+      "updated": "2026-12-23T16:05:33Z",
+      "release_id": 494854178,
+      "tag": "m-quanta-g38d-sp-n17e-cr-0531-1530-fabef9",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_G38D-SP_N17E_CR_0531_1530.pdf",
+        "original_name": "QUANTA G38D-SP N17E CR 0531 1530.pdf",
+        "size": 4758424,
+        "sha256": "d0c2b02f94ce64d92245455a342e4cc80acc25634cdc95ec0aad1473b9a13e8a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-g38d-sp-n17e-cr-0531-1530-fabef9/QUANTA_G38D-SP_N17E_CR_0531_1530.pdf",
+        "asset_id": 928997152
+      }
+    },
     {
       "id": "quanta-g38d-5cbbbc",
       "title": "Quanta G38D",
