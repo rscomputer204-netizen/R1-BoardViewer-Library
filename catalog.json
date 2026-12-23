@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:25:45Z",
+  "updated": "2026-12-23T16:43:23Z",
   "models": [
+    {
+      "id": "09-99-gt-m7500-imei-writing-guide-rev1-1-37ba8f",
+      "title": "(09-99)GT-M7500 IMEI(writing) guide_rev1[1].1",
+      "description": "",
+      "added": "2026-12-23T16:43:18Z",
+      "updated": "2026-12-23T16:43:18Z",
+      "release_id": 494905293,
+      "tag": "m-09-99-gt-m7500-imei-writing-guide-rev1-1-37ba8f",
+      "board": null,
+      "pdf": {
+        "name": "09-99_GT-M7500_IMEI_writing_guide_rev1_1_.1.pdf",
+        "original_name": "(09-99)GT-M7500 IMEI(writing) guide_rev1[1].1.pdf",
+        "size": 950080,
+        "sha256": "bec015c085a5743d7ed29e6cc1d770e767992b261932cd60d681cad11ca9eda6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-09-99-gt-m7500-imei-writing-guide-rev1-1-37ba8f/09-99_GT-M7500_IMEI_writing_guide_rev1_1_.1.pdf",
+        "asset_id": 929187680
+      }
+    },
     {
       "id": "yanma-daytona-ati-4p901-06201-1-3aa16d",
       "title": "yanma Daytona ATI 4p901 06201-1",
