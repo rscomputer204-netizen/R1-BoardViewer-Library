@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:47:55Z",
+  "updated": "2026-12-23T10:48:06Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5545-compal-la-b651p-re-5723d8",
+      "title": "Dell Inspiron 15 5545 Compal LA-B651P Rev 0.2 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:48:01Z",
+      "updated": "2026-12-23T10:48:01Z",
+      "release_id": 494424115,
+      "tag": "m-dell-inspiron-15-5545-compal-la-b651p-re-5723d8",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_5545_Compal_LA-B651P_Rev_0.2_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 5545 Compal LA-B651P Rev 0.2 Schematics.pdf",
+        "size": 1374377,
+        "sha256": "bc62bf95a3057cf18371ba17ebc5b600d83fce16e2de9cc906a37253a188000f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5545-compal-la-b651p-re-5723d8/Dell_Inspiron_15_5545_Compal_LA-B651P_Rev_0.2_Schematics.pdf",
+        "asset_id": 927428642
+      }
+    },
     {
       "id": "dell-inspiron-15-5000-series-zavc0-la-b0-599059",
       "title": "Dell Inspiron 15 5000 Series ZAVC0 LA-B012P Rev 1.0 Schematics",
