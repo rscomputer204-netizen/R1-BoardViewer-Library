@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:22:55Z",
+  "updated": "2026-12-23T17:23:07Z",
   "models": [
+    {
+      "id": "band-2-pdf-um-468c1a",
+      "title": "Band 2 PDF UM",
+      "description": "",
+      "added": "2026-12-23T17:23:03Z",
+      "updated": "2026-12-23T17:23:03Z",
+      "release_id": 494957769,
+      "tag": "m-band-2-pdf-um-468c1a",
+      "board": null,
+      "pdf": {
+        "name": "Band_2_PDF_UM.pdf",
+        "original_name": "Band 2 PDF UM.pdf",
+        "size": 943075,
+        "sha256": "9983ec8681fdd435db3020a5c253dd8eede97fe9099b75a34e9358e553d72e48",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-band-2-pdf-um-468c1a/Band_2_PDF_UM.pdf",
+        "asset_id": 929394417
+      }
+    },
     {
       "id": "ba92-05109a-85d11b",
       "title": "BA92-05109A",
