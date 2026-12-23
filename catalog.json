@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:27:31Z",
+  "updated": "2026-12-23T15:27:45Z",
   "models": [
+    {
+      "id": "hp-pavilion-zv5000-zx5000-compal-la-1811-7b86ea",
+      "title": "HP Pavilion ZV5000 ZX5000 Compal LA-1811 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:27:40Z",
+      "updated": "2026-12-23T15:27:40Z",
+      "release_id": 494801169,
+      "tag": "m-hp-pavilion-zv5000-zx5000-compal-la-1811-7b86ea",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_ZV5000_ZX5000_Compal_LA-1811_Schematics.pdf",
+        "original_name": "HP Pavilion ZV5000 ZX5000 Compal LA-1811 Schematics.pdf",
+        "size": 813621,
+        "sha256": "34eeb47805c59847cb6987b71fdea626d95f249e5aa0f538fb5e06c5c7124aed",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-zv5000-zx5000-compal-la-1811-7b86ea/HP_Pavilion_ZV5000_ZX5000_Compal_LA-1811_Schematics.pdf",
+        "asset_id": 928801623
+      }
+    },
     {
       "id": "hp-pavilion-zt1000-compal-888z3-la-1044-cfc2b9",
       "title": "HP Pavilion ZT1000 Compal 888Z3 LA-1044 Rev 2.0 Schematics",
