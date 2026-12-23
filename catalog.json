@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:13:33Z",
+  "updated": "2026-12-23T12:13:42Z",
   "models": [
+    {
+      "id": "dell-vostro-5460-quanta-jw8-mb-c-boardvi-e6f598",
+      "title": "Dell Vostro 5460 Quanta JW8-MB-C boardview",
+      "description": "",
+      "added": "2026-12-23T12:13:38Z",
+      "updated": "2026-12-23T12:13:38Z",
+      "release_id": 494530286,
+      "tag": "m-dell-vostro-5460-quanta-jw8-mb-c-boardvi-e6f598",
+      "board": {
+        "name": "Dell_Vostro_5460_Quanta_JW8-MB-C_boardview.bdv",
+        "original_name": "Dell Vostro 5460 Quanta JW8-MB-C boardview.bdv",
+        "size": 932281,
+        "sha256": "a8cdce6884f3893586f40e99e01c739dc8e074b834847bab9e4fe8d6bc15b1ec",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-5460-quanta-jw8-mb-c-boardvi-e6f598/Dell_Vostro_5460_Quanta_JW8-MB-C_boardview.bdv",
+        "asset_id": 927839310
+      },
+      "pdf": null
+    },
     {
       "id": "dell-vostro-3450-insprion-14r-n4110-quan-518c75",
       "title": "Dell Vostro 3450 Insprion 14R N4110 quanta v02a r01a",
