@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:56:09Z",
+  "updated": "2026-12-23T10:56:20Z",
   "models": [
+    {
+      "id": "dell-inspiron-1720-quanta-fm5-discrete-r-9c61b4",
+      "title": "Dell Inspiron 1720 Quanta FM5 Discrete Rev X02 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:56:15Z",
+      "updated": "2026-12-23T10:56:15Z",
+      "release_id": 494434358,
+      "tag": "m-dell-inspiron-1720-quanta-fm5-discrete-r-9c61b4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1720_Quanta_FM5_Discrete_Rev_X02_Schematics.pdf",
+        "original_name": "Dell Inspiron 1720 Quanta FM5 Discrete Rev X02 Schematics.pdf",
+        "size": 1174989,
+        "sha256": "75621018ceb542c84ec7e1536930f27876304dad62a487911e84f94da24b6569",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1720-quanta-fm5-discrete-r-9c61b4/Dell_Inspiron_1720_Quanta_FM5_Discrete_Rev_X02_Schematics.pdf",
+        "asset_id": 927468702
+      }
+    },
     {
       "id": "dell-inspiron-1545-08212-1-48-4aq01-011-d29bb3",
       "title": "Dell Inspiron 1545 08212-1 48.4AQ01.011 Schematics",
