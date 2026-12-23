@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:30:10Z",
+  "updated": "2026-12-23T18:30:22Z",
   "models": [
+    {
+      "id": "acer-aspire-one-533-138kk-pav01-compal-l-d87637",
+      "title": "Acer Aspire One 533-138kk PAV01 Compal LA-6222P NAV80 Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T18:30:18Z",
+      "updated": "2026-12-23T18:30:18Z",
+      "release_id": 495044490,
+      "tag": "m-acer-aspire-one-533-138kk-pav01-compal-l-d87637",
+      "board": {
+        "name": "Acer_Aspire_One_533-138kk_PAV01_Compal_LA-6222P_NAV80_Rev_1.0.bdv",
+        "original_name": "Acer Aspire One 533-138kk PAV01 Compal LA-6222P NAV80 Rev 1.0.bdv",
+        "size": 420229,
+        "sha256": "4c26e85036247e50ff31984358da8e5b21f9bb178be1f48ba7c2fc85cfef14b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-one-533-138kk-pav01-compal-l-d87637/Acer_Aspire_One_533-138kk_PAV01_Compal_LA-6222P_NAV80_Rev_1.0.bdv",
+        "asset_id": 929720154
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-es1-572-compal-b5w1s-la-d671-4c4f32",
       "title": "Acer Aspire ES1-572 Compal B5W1S LA-D671P",
