@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:49:00Z",
+  "updated": "2026-12-23T16:49:12Z",
   "models": [
+    {
+      "id": "05-exploded-view-part-list-45bfa2",
+      "title": "05_Exploded View & Part List",
+      "description": "",
+      "added": "2026-12-23T16:49:08Z",
+      "updated": "2026-12-23T16:49:08Z",
+      "release_id": 494913163,
+      "tag": "m-05-exploded-view-part-list-45bfa2",
+      "board": null,
+      "pdf": {
+        "name": "05_Exploded_View_Part_List.pdf",
+        "original_name": "05_Exploded View & Part List.pdf",
+        "size": 295430,
+        "sha256": "96916466f85db6ab66427ea73846b878ce374238a84ef04a05d712e120efb017",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-05-exploded-view-part-list-45bfa2/05_Exploded_View_Part_List.pdf",
+        "asset_id": 929217662
+      }
+    },
     {
       "id": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39-c44eb0",
       "title": "4f315f5b1ad02c6cfb08d0db86a4effedcae5f39541fdb977b4bb2a4305f6d2f_optim",
