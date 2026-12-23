@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:03:08Z",
+  "updated": "2026-12-23T17:03:21Z",
   "models": [
+    {
+      "id": "20080530115908937-sgh-j150-tshoo-6-3d13ce",
+      "title": "20080530115908937_SGH-J150-TSHOO-6",
+      "description": "",
+      "added": "2026-12-23T17:03:17Z",
+      "updated": "2026-12-23T17:03:17Z",
+      "release_id": 494931651,
+      "tag": "m-20080530115908937-sgh-j150-tshoo-6-3d13ce",
+      "board": null,
+      "pdf": {
+        "name": "20080530115908937_SGH-J150-TSHOO-6.pdf",
+        "original_name": "20080530115908937_SGH-J150-TSHOO-6.pdf",
+        "size": 541325,
+        "sha256": "cfcd3ade947b821fd1dbc73c3dfc71c40405d2fe27ce0f4f5d28cf1bd3b3e6e1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-20080530115908937-sgh-j150-tshoo-6-3d13ce/20080530115908937_SGH-J150-TSHOO-6.pdf",
+        "asset_id": 929291895
+      }
+    },
     {
       "id": "20080530115908937-sgh-j150-pdiag-9-2a7e79",
       "title": "20080530115908937_SGH-J150-PDIAG-9",
