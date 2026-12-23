@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:25Z",
+  "updated": "2026-12-23T07:58:35Z",
   "models": [
+    {
+      "id": "asus-z99m-sc-a8t-m-r2-1-975d5f",
+      "title": "ASUS Z99M SC A8T-M R2.1",
+      "description": "",
+      "added": "2026-12-23T07:58:30Z",
+      "updated": "2026-12-23T07:58:30Z",
+      "release_id": 494213102,
+      "tag": "m-asus-z99m-sc-a8t-m-r2-1-975d5f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_Z99M_SC_A8T-M_R2.1.pdf",
+        "original_name": "ASUS Z99M SC A8T-M R2.1.pdf",
+        "size": 2365873,
+        "sha256": "ebe724fa5e7a9e63fc8877bfb56ca8eff438227c2c27eb895c6b3642219bda63",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-z99m-sc-a8t-m-r2-1-975d5f/ASUS_Z99M_SC_A8T-M_R2.1.pdf",
+        "asset_id": 926632517
+      }
+    },
     {
       "id": "asus-z97v-rev2-0g-schematic-diagram-226c1c",
       "title": "ASUS Z97V Rev2.0G Schematic Diagram",
