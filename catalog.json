@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:09:19Z",
+  "updated": "2026-12-23T11:09:28Z",
   "models": [
+    {
+      "id": "dell-latitude-100l-compal-la-1684-rev-1-8e20c6",
+      "title": "Dell Latitude 100L Compal LA-1684 Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:09:25Z",
+      "updated": "2026-12-23T11:09:25Z",
+      "release_id": 494451235,
+      "tag": "m-dell-latitude-100l-compal-la-1684-rev-1-8e20c6",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_100L_Compal_LA-1684_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude 100L Compal LA-1684 Rev 1.0 Schematics.pdf",
+        "size": 739787,
+        "sha256": "89922218a20f4d0a1b6c361c195a30893ce8d9c6314b5c9d958f50614b050974",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-100l-compal-la-1684-rev-1-8e20c6/Dell_Latitude_100L_Compal_LA-1684_Rev_1.0_Schematics.pdf",
+        "asset_id": 927535624
+      }
+    },
     {
       "id": "dell-latitude-15-e5550-zam80-zam81-compa-2438fc",
       "title": "Dell Latitude 15 E5550 ZAM80 ZAM81 Compal LA-A913P Rev0.1",
