@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:37:30Z",
+  "updated": "2026-12-23T07:37:39Z",
   "models": [
+    {
+      "id": "asus-maximus-iv-extreme-repair-guide-d9c639",
+      "title": "Asus Maximus IV Extreme Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:37:35Z",
+      "updated": "2026-12-23T07:37:35Z",
+      "release_id": 494191945,
+      "tag": "m-asus-maximus-iv-extreme-repair-guide-d9c639",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Maximus_IV_Extreme_Repair_Guide.pdf",
+        "original_name": "Asus Maximus IV Extreme Repair Guide.pdf",
+        "size": 2770779,
+        "sha256": "3f168bdc04bfef63a74fff6ec61642ead47f9287562fa0d2c9cd0a44691b29cc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-maximus-iv-extreme-repair-guide-d9c639/Asus_Maximus_IV_Extreme_Repair_Guide.pdf",
+        "asset_id": 926545714
+      }
+    },
     {
       "id": "asus-m3400qa-r2-0-schematic-4ed99a",
       "title": "asus M3400QA r2.0 schematic",
