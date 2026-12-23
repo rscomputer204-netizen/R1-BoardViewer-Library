@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:28:57Z",
+  "updated": "2026-12-23T15:29:08Z",
   "models": [
+    {
+      "id": "hp-pro-tablet-408-g1-hp-pro-tablet-408-g-c508fd",
+      "title": "HP Pro Tablet 408 G1 - HP Pro Tablet 408 G1 User Guide",
+      "description": "",
+      "added": "2026-12-23T15:29:04Z",
+      "updated": "2026-12-23T15:29:04Z",
+      "release_id": 494803027,
+      "tag": "m-hp-pro-tablet-408-g1-hp-pro-tablet-408-g-c508fd",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pro_Tablet_408_G1_-_HP_Pro_Tablet_408_G1_User_Guide.pdf",
+        "original_name": "HP Pro Tablet 408 G1 - HP Pro Tablet 408 G1 User Guide.pdf",
+        "size": 203772,
+        "sha256": "a2824f9c826716110e03f95ba12198d39ac6e5409e25712de4107d338dbf87dd",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pro-tablet-408-g1-hp-pro-tablet-408-g-c508fd/HP_Pro_Tablet_408_G1_-_HP_Pro_Tablet_408_G1_User_Guide.pdf",
+        "asset_id": 928809007
+      }
+    },
     {
       "id": "hp-pro-tablet-10-ee-windows-hp-pro-table-f5f258",
       "title": "HP Pro Tablet 10 EE Windows - HP Pro Tablet 10 EE Windows User Guide",
