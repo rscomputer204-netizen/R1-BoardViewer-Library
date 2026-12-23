@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:23:31Z",
+  "updated": "2026-12-23T11:23:43Z",
   "models": [
+    {
+      "id": "dell-latitude-e6420-compal-la-6591p-la-6-cfcf97",
+      "title": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:23:37Z",
+      "updated": "2026-12-23T11:23:37Z",
+      "release_id": 494468728,
+      "tag": "m-dell-latitude-e6420-compal-la-6591p-la-6-cfcf97",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E6420_Compal_LA-6591P_LA-6593P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Latitude E6420 Compal LA-6591P LA-6593P Rev 1.0 Schematics.pdf",
+        "size": 1331619,
+        "sha256": "5b729970f988f56be4bf1f5a65cb6569d5fc45a6f28430de34e1ad22e0facb07",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e6420-compal-la-6591p-la-6-cfcf97/Dell_Latitude_E6420_Compal_LA-6591P_LA-6593P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927601134
+      }
+    },
     {
       "id": "dell-latitude-e6410-compal-la-5472p-disc-f8cd74",
       "title": "Dell Latitude E6410 Compal LA-5472P Discrete Schematics",
