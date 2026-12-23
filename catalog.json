@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:52:01Z",
+  "updated": "2026-12-23T10:52:11Z",
   "models": [
+    {
+      "id": "dell-inspiron-640m-wistron-bermuda-05224-81d872",
+      "title": "Dell Inspiron 640M wistron Bermuda 05224 91.4E201.001 Rev a00 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:52:07Z",
+      "updated": "2026-12-23T10:52:07Z",
+      "release_id": 494429197,
+      "tag": "m-dell-inspiron-640m-wistron-bermuda-05224-81d872",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_640M_wistron_Bermuda_05224_91.4E201.001_Rev_a00_Schematics.pdf",
+        "original_name": "Dell Inspiron 640M wistron Bermuda 05224 91.4E201.001 Rev a00 Schematics.pdf",
+        "size": 845511,
+        "sha256": "8dc1a685bf049144f7e356a3fa5650b6fce223c58735ff051ab328b6fe34019c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-640m-wistron-bermuda-05224-81d872/Dell_Inspiron_640M_wistron_Bermuda_05224_91.4E201.001_Rev_a00_Schematics.pdf",
+        "asset_id": 927448442
+      }
+    },
     {
       "id": "dell-inspiron-630m-wistron-04242-91-4c40-032ce9",
       "title": "Dell Inspiron 630M Wistron 04242 91.4C401.001 Schematics",
