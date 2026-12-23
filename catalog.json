@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:30:54Z",
+  "updated": "2026-12-23T15:31:05Z",
   "models": [
+    {
+      "id": "hp-probook-450-g1-wistron-s-series-shark-ccdb63",
+      "title": "HP ProBook 450 G1 Wistron S-Series Shark Bay 12241-1 48.4YW05.011 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:31:00Z",
+      "updated": "2026-12-23T15:31:00Z",
+      "release_id": 494805793,
+      "tag": "m-hp-probook-450-g1-wistron-s-series-shark-ccdb63",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_450_G1_Wistron_S-Series_Shark_Bay_12241-1_48.4YW05.011_Schematics.pdf",
+        "original_name": "HP ProBook 450 G1 Wistron S-Series Shark Bay 12241-1 48.4YW05.011 Schematics.pdf",
+        "size": 2276760,
+        "sha256": "41c66905b8ab2ea8aaa3ee1c5512a640c0563fa98e8554dab4c4945192408c61",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-450-g1-wistron-s-series-shark-ccdb63/HP_ProBook_450_G1_Wistron_S-Series_Shark_Bay_12241-1_48.4YW05.011_Schematics.pdf",
+        "asset_id": 928819494
+      }
+    },
     {
       "id": "hp-probook-440-450-g8-quanta-x8qa-dax8qa-28b95b",
       "title": "HP ProBook 440_450 G8 Quanta X8QA DAX8QAMB8D0 PDF",
