@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:18:03Z",
+  "updated": "2026-12-23T14:18:14Z",
   "models": [
+    {
+      "id": "compal-la-8262p-r10-thinkpad-edge-s430-fe7eca",
+      "title": "COMPAL LA-8262P R10 (THINKPAD EDGE S430)",
+      "description": "",
+      "added": "2026-12-23T14:18:11Z",
+      "updated": "2026-12-23T14:18:11Z",
+      "release_id": 494700606,
+      "tag": "m-compal-la-8262p-r10-thinkpad-edge-s430-fe7eca",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-8262P_R10_THINKPAD_EDGE_S430.pdf",
+        "original_name": "COMPAL LA-8262P R10 (THINKPAD EDGE S430).pdf",
+        "size": 803511,
+        "sha256": "1518237ad30a139872f9d0457ab78c3496d9e6be8f601a07260f4f3ed1f592f7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-8262p-r10-thinkpad-edge-s430-fe7eca/COMPAL_LA-8262P_R10_THINKPAD_EDGE_S430.pdf",
+        "asset_id": 928448990
+      }
+    },
     {
       "id": "compal-la-8223p-r1-0-asus-k95vm-qcl90-551688",
       "title": "COMPAL LA-8223P R1.0 (ASUS K95VM QCL90)",
