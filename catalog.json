@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:49:35Z",
+  "updated": "2026-12-23T19:49:48Z",
   "models": [
+    {
+      "id": "dell-vostro-1520-gm2-0102-boardview-7acf57",
+      "title": "DELL Vostro 1520 GM2-0102 boardview",
+      "description": "",
+      "added": "2026-12-23T19:49:43Z",
+      "updated": "2026-12-23T19:49:43Z",
+      "release_id": 495143843,
+      "tag": "m-dell-vostro-1520-gm2-0102-boardview-7acf57",
+      "board": {
+        "name": "DELL_Vostro_1520_GM2-0102_boardview.brd",
+        "original_name": "DELL Vostro 1520 GM2-0102 boardview.brd",
+        "size": 299823,
+        "sha256": "8d7c94a04a24fdfa538a2eed1c683f46d3b1b8c12bc4b5f3a51e41c73981a867",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1520-gm2-0102-boardview-7acf57/DELL_Vostro_1520_GM2-0102_boardview.brd",
+        "asset_id": 930097906
+      },
+      "pdf": null
+    },
     {
       "id": "dell-vostro-1500-gm2b-boardview-87f827",
       "title": "Dell Vostro 1500 GM2B boardview",
