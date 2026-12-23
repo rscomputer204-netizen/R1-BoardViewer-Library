@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:52:56Z",
+  "updated": "2026-12-23T16:53:08Z",
   "models": [
+    {
+      "id": "08-pcb-diagram-3737bd",
+      "title": "08_PCB Diagram",
+      "description": "",
+      "added": "2026-12-23T16:53:04Z",
+      "updated": "2026-12-23T16:53:04Z",
+      "release_id": 494918161,
+      "tag": "m-08-pcb-diagram-3737bd",
+      "board": null,
+      "pdf": {
+        "name": "08_PCB_Diagram.pdf",
+        "original_name": "08_PCB Diagram.pdf",
+        "size": 138801,
+        "sha256": "ad59fe84b4ed8a9e9b24535843fd6e0b63fed643c4150b1838f67f1e896011ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-08-pcb-diagram-3737bd/08_PCB_Diagram.pdf",
+        "asset_id": 929238983
+      }
+    },
     {
       "id": "7-1d5af2",
       "title": "7",
