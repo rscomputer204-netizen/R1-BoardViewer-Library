@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:33:11Z",
+  "updated": "2026-12-23T15:33:22Z",
   "models": [
+    {
+      "id": "hp-probook-4311s-inventec-6050a2259301-r-2b1940",
+      "title": "HP ProBook 4311s INVENTEC 6050A2259301 Rev A01 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:33:18Z",
+      "updated": "2026-12-23T15:33:18Z",
+      "release_id": 494809065,
+      "tag": "m-hp-probook-4311s-inventec-6050a2259301-r-2b1940",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4311s_INVENTEC_6050A2259301_Rev_A01_Schematics.pdf",
+        "original_name": "HP ProBook 4311s INVENTEC 6050A2259301 Rev A01 Schematics.pdf",
+        "size": 790243,
+        "sha256": "74836355d6f0f49b0823610827b96014c94dfcd122843c0f0fbc497efeab808f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4311s-inventec-6050a2259301-r-2b1940/HP_ProBook_4311s_INVENTEC_6050A2259301_Rev_A01_Schematics.pdf",
+        "asset_id": 928831226
+      }
+    },
     {
       "id": "hp-probook-4310s-inventec-hublot-uma-pv-847a0d",
       "title": "HP ProBook 4310s Inventec Hublot UMA PV Rev A01 Schematics",
