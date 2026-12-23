@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:47:37Z",
+  "updated": "2026-12-23T08:47:46Z",
   "models": [
+    {
+      "id": "compal-la-2361-r1-0-schematics-287cbf",
+      "title": "COMPAL LA-2361 R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:47:42Z",
+      "updated": "2026-12-23T08:47:42Z",
+      "release_id": 494269410,
+      "tag": "m-compal-la-2361-r1-0-schematics-287cbf",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-2361_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-2361 R1.0 SCHEMATICS.pdf",
+        "size": 1198867,
+        "sha256": "1eebbc4e3074790b843a3adba48b089ee3658403a2382b1d3a8c367116efc77a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-2361-r1-0-schematics-287cbf/COMPAL_LA-2361_R1.0_SCHEMATICS.pdf",
+        "asset_id": 926853703
+      }
+    },
     {
       "id": "compal-la-2351-r1b-schematics-4d79c8",
       "title": "COMPAL LA-2351 R1B SCHEMATICS",
