@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:45Z",
+  "updated": "2026-12-23T07:20:53Z",
   "models": [
+    {
+      "id": "asus-f3e-troubleshooting-guide-3866c5",
+      "title": "ASUS f3e troubleshooting guide",
+      "description": "",
+      "added": "2026-12-23T07:20:50Z",
+      "updated": "2026-12-23T07:20:50Z",
+      "release_id": 494174903,
+      "tag": "m-asus-f3e-troubleshooting-guide-3866c5",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_f3e_troubleshooting_guide.pdf",
+        "original_name": "ASUS f3e troubleshooting guide.pdf",
+        "size": 502607,
+        "sha256": "4def458daa02221ae9bca1065d3e2c04100898c2b9a50fa2c9d67b6e2b6a546f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f3e-troubleshooting-guide-3866c5/ASUS_f3e_troubleshooting_guide.pdf",
+        "asset_id": 926469200
+      }
+    },
     {
       "id": "asus-f3e-rev1-1-schematic-dcf6c9",
       "title": "ASUS F3E Rev1.1 Schematic",
