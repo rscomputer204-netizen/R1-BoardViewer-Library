@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:46:29Z",
+  "updated": "2026-12-23T11:46:41Z",
   "models": [
+    {
+      "id": "dell-xps-12-compal-la-8821p-rev-1-0-sche-f65561",
+      "title": "Dell XPS 12 Compal LA-8821P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:46:36Z",
+      "updated": "2026-12-23T11:46:36Z",
+      "release_id": 494496611,
+      "tag": "m-dell-xps-12-compal-la-8821p-rev-1-0-sche-f65561",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_12_Compal_LA-8821P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell XPS 12 Compal LA-8821P Rev 1.0 Schematics.pdf",
+        "size": 2028103,
+        "sha256": "a6c9cdfb0af82edd9b519541bf28b2c0e5e5cc190db9df456ab35be8738392ad",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-12-compal-la-8821p-rev-1-0-sche-f65561/Dell_XPS_12_Compal_LA-8821P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927709371
+      }
+    },
     {
       "id": "dell-vostro-13040-1-mih81r-pdf-75bdba",
       "title": "DELL Vostro_ 13040-1 MIH81R PDF",
