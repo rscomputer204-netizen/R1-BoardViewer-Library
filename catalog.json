@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:03:36Z",
+  "updated": "2026-12-23T15:03:49Z",
   "models": [
+    {
+      "id": "hp-envy-13-quanta-sp6-bond-rev-1a-schema-86afbb",
+      "title": "HP ENVY 13 Quanta SP6 Bond Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:03:44Z",
+      "updated": "2026-12-23T15:03:44Z",
+      "release_id": 494766470,
+      "tag": "m-hp-envy-13-quanta-sp6-bond-rev-1a-schema-86afbb",
+      "board": null,
+      "pdf": {
+        "name": "HP_ENVY_13_Quanta_SP6_Bond_Rev_1A_Schematics.pdf",
+        "original_name": "HP ENVY 13 Quanta SP6 Bond Rev 1A Schematics.pdf",
+        "size": 1219383,
+        "sha256": "2a48a7a59b2235726339e12f3665b056d0606352dcdb1966924eb9942667a2c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-envy-13-quanta-sp6-bond-rev-1a-schema-86afbb/HP_ENVY_13_Quanta_SP6_Bond_Rev_1A_Schematics.pdf",
+        "asset_id": 928677993
+      }
+    },
     {
       "id": "hp-envy-6-qau30-compal-la-8661p-rev-0-1-5798eb",
       "title": "HP ENVY 6 QAU30 COMPAL LA-8661P Rev 0.1 Schematics",
