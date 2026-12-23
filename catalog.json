@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:43Z",
+  "updated": "2026-12-23T12:37:53Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-lifebook-e8310-inventec-2c5d63",
+      "title": "Fujitsu Siemens Lifebook E8310 Inventec J11Eagle Rev04 Schematic",
+      "description": "",
+      "added": "2026-12-23T12:37:49Z",
+      "updated": "2026-12-23T12:37:49Z",
+      "release_id": 494561694,
+      "tag": "m-fujitsu-siemens-lifebook-e8310-inventec-2c5d63",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Lifebook_E8310_Inventec_J11Eagle_Rev04_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Lifebook E8310 Inventec J11Eagle Rev04 Schematic.pdf",
+        "size": 1721915,
+        "sha256": "ab229cbd905dd18db158aaa3e35074f21bf49ec1bd960c6d26143e02edb4e002",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-lifebook-e8310-inventec-2c5d63/Fujitsu_Siemens_Lifebook_E8310_Inventec_J11Eagle_Rev04_Schematic.pdf",
+        "asset_id": 927954313
+      }
+    },
     {
       "id": "fujitsu-siemens-lifebook-ah530-quanta-fh-6bf0ad",
       "title": "Fujitsu Siemens LifeBook AH530 Quanta FH2 Intel UMA Rev1A Schematic",
