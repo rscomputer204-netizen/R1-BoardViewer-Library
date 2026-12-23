@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:05:30Z",
+  "updated": "2026-12-23T17:05:43Z",
   "models": [
+    {
+      "id": "a668-schematic-c43df6",
+      "title": "A668_Schematic",
+      "description": "",
+      "added": "2026-12-23T17:05:39Z",
+      "updated": "2026-12-23T17:05:39Z",
+      "release_id": 494934844,
+      "tag": "m-a668-schematic-c43df6",
+      "board": null,
+      "pdf": {
+        "name": "A668_Schematic.pdf",
+        "original_name": "A668_Schematic.pdf",
+        "size": 370707,
+        "sha256": "c8f71f39cfd3b563ad37355defd5555b8cec732df00d7f758afae7f6914034df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a668-schematic-c43df6/A668_Schematic.pdf",
+        "asset_id": 929305087
+      }
+    },
     {
       "id": "a500-exploded-view-361124",
       "title": "A500-Exploded View",
