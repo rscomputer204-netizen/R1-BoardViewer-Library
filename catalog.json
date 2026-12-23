@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:54:37Z",
+  "updated": "2026-12-23T16:54:50Z",
   "models": [
+    {
+      "id": "09-gt-e1070-tshoot-6-73a85e",
+      "title": "09-GT-E1070-TSHOOT-6",
+      "description": "",
+      "added": "2026-12-23T16:54:45Z",
+      "updated": "2026-12-23T16:54:45Z",
+      "release_id": 494920283,
+      "tag": "m-09-gt-e1070-tshoot-6-73a85e",
+      "board": null,
+      "pdf": {
+        "name": "09-GT-E1070-TSHOOT-6.pdf",
+        "original_name": "09-GT-E1070-TSHOOT-6.pdf",
+        "size": 632186,
+        "sha256": "7f5ce128f4dfc62c09d4ea897b73daf3b3cc9ec5b1bfc0075f7e9994929114ff",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-09-gt-e1070-tshoot-6-73a85e/09-GT-E1070-TSHOOT-6.pdf",
+        "asset_id": 929247108
+      }
+    },
     {
       "id": "09-gt-c3510l-tshoo-6-a8e58b",
       "title": "09-GT-C3510L-TSHOO-6",
