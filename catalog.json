@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:11:42Z",
+  "updated": "2026-12-23T17:11:55Z",
   "models": [
+    {
+      "id": "amd-nb2770-pcb-mb-xma2007-bb-5-227cd5",
+      "title": "AMD_华勤_NB2770_PCB_MB(小米XMA2007-BB)锐龙5",
+      "description": "",
+      "added": "2026-12-23T17:11:49Z",
+      "updated": "2026-12-23T17:11:49Z",
+      "release_id": 494942936,
+      "tag": "m-amd-nb2770-pcb-mb-xma2007-bb-5-227cd5",
+      "board": null,
+      "pdf": {
+        "name": "AMD_NB2770_PCB_MB_XMA2007-BB_5.pdf",
+        "original_name": "AMD_华勤_NB2770_PCB_MB(小米XMA2007-BB)锐龙5.pdf",
+        "size": 2302851,
+        "sha256": "3b4e9cd3dc155ff26952bebe37e748f4f5da630989e6280b9999881e10fa7c9f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-amd-nb2770-pcb-mb-xma2007-bb-5-227cd5/AMD_NB2770_PCB_MB_XMA2007-BB_5.pdf",
+        "asset_id": 929337080
+      }
+    },
     {
       "id": "amazfit-en-1-b348a6",
       "title": "Amazfit-EN (1)",
