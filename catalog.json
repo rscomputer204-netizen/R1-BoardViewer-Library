@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:14:14Z",
+  "updated": "2026-12-23T17:14:26Z",
   "models": [
+    {
+      "id": "apc-smart-ups-900-1250-2000-shassis-640-95d3f5",
+      "title": "APC Smart-UPS 900 1250 2000 Shassis 640-0702",
+      "description": "",
+      "added": "2026-12-23T17:14:21Z",
+      "updated": "2026-12-23T17:14:21Z",
+      "release_id": 494946109,
+      "tag": "m-apc-smart-ups-900-1250-2000-shassis-640-95d3f5",
+      "board": null,
+      "pdf": {
+        "name": "APC_Smart-UPS_900_1250_2000_Shassis_640-0702.pdf",
+        "original_name": "APC Smart-UPS 900 1250 2000 Shassis 640-0702.pdf",
+        "size": 1450247,
+        "sha256": "ec4f6add26a5e15560d16c61db152e8ac8b114e57451714d1ac9857ebaa04465",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-smart-ups-900-1250-2000-shassis-640-95d3f5/APC_Smart-UPS_900_1250_2000_Shassis_640-0702.pdf",
+        "asset_id": 929349551
+      }
+    },
     {
       "id": "apc-smart-ups-900-1250-2000-os-0702-a-e7-3f938e",
       "title": "APC Smart-UPS 900 1250 2000 os 0702 a e701a rev10",
