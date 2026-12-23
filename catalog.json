@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:19:09Z",
+  "updated": "2026-12-23T16:19:22Z",
   "models": [
+    {
+      "id": "quanta-y11x-6l-dis-skylake-r1a-208124",
+      "title": "QUANTA Y11X-6L DIS SKYLAKE R1A",
+      "description": "",
+      "added": "2026-12-23T16:19:18Z",
+      "updated": "2026-12-23T16:19:18Z",
+      "release_id": 494873002,
+      "tag": "m-quanta-y11x-6l-dis-skylake-r1a-208124",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y11X-6L_DIS_SKYLAKE_R1A.pdf",
+        "original_name": "QUANTA Y11X-6L DIS SKYLAKE R1A.pdf",
+        "size": 1900428,
+        "sha256": "c81bfc101f00185b9fc62d96049bf43115cb73ab0d515a18426a3cc250599cf1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y11x-6l-dis-skylake-r1a-208124/QUANTA_Y11X-6L_DIS_SKYLAKE_R1A.pdf",
+        "asset_id": 929067115
+      }
+    },
     {
       "id": "quanta-y11c-day11amb6e0-rev-1a-4ce37e",
       "title": "QUANTA Y11C DAY11AMB6E0 REV. 1A",
