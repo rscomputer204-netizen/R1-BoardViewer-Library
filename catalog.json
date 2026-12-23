@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:14:47Z",
+  "updated": "2026-12-23T07:14:55Z",
   "models": [
+    {
+      "id": "asus-a8h-troubleshooting-guide-3e85e5",
+      "title": "Asus A8H Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:14:51Z",
+      "updated": "2026-12-23T07:14:51Z",
+      "release_id": 494168640,
+      "tag": "m-asus-a8h-troubleshooting-guide-3e85e5",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A8H_Troubleshooting_Guide.pdf",
+        "original_name": "Asus A8H Troubleshooting Guide.pdf",
+        "size": 414843,
+        "sha256": "f3b07269a4331b95204581576d9d30a983c0a907e593159535ae317f25227560",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a8h-troubleshooting-guide-3e85e5/Asus_A8H_Troubleshooting_Guide.pdf",
+        "asset_id": 926443800
+      }
+    },
     {
       "id": "asus-a8f-sc-6ba3e4",
       "title": "ASUS A8F - SC",
