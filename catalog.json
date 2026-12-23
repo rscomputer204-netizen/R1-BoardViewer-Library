@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:48:30Z",
+  "updated": "2026-12-23T17:48:43Z",
   "models": [
+    {
+      "id": "e2370cover-be5c12",
+      "title": "E2370Cover",
+      "description": "",
+      "added": "2026-12-23T17:48:39Z",
+      "updated": "2026-12-23T17:48:39Z",
+      "release_id": 494990608,
+      "tag": "m-e2370cover-be5c12",
+      "board": null,
+      "pdf": {
+        "name": "E2370Cover.pdf",
+        "original_name": "E2370Cover.pdf",
+        "size": 333918,
+        "sha256": "bf0f8990c05549c232b30e62735907da40372a2a00008d95b48428b8f268cede",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-e2370cover-be5c12/E2370Cover.pdf",
+        "asset_id": 929519549
+      }
+    },
     {
       "id": "e2232-service-schematics-rev0-3-efrcom-587b75",
       "title": "E2232 Service Schematics rev0.3_efrcom",
