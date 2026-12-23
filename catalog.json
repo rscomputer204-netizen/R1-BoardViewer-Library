@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:50:47Z",
+  "updated": "2026-12-23T11:50:57Z",
   "models": [
+    {
+      "id": "dell-xps-m1710-compal-la-2881p-rev-2-0-s-ab012c",
+      "title": "Dell XPS M1710 Compal LA-2881P Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:50:53Z",
+      "updated": "2026-12-23T11:50:53Z",
+      "release_id": 494502094,
+      "tag": "m-dell-xps-m1710-compal-la-2881p-rev-2-0-s-ab012c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_M1710_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "original_name": "Dell XPS M1710 Compal LA-2881P Rev 2.0 Schematics.pdf",
+        "size": 1373134,
+        "sha256": "525c4c7f9f1cfb3f7a15e130682a19e4e53d1f23d7a982b0845a41c2b0940808",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-m1710-compal-la-2881p-rev-2-0-s-ab012c/Dell_XPS_M1710_Compal_LA-2881P_Rev_2.0_Schematics.pdf",
+        "asset_id": 927731576
+      }
+    },
     {
       "id": "dell-xps-m1530-wistron-hawke-07212-sa-in-3d3f28",
       "title": "Dell XPS M1530 Wistron Hawke 07212-SA Intel Discrete Schematics",
