@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:09:50Z",
+  "updated": "2026-12-23T07:09:57Z",
   "models": [
+    {
+      "id": "asus-x580vd-pdf-a8acef",
+      "title": "ASUS X580VD PDF",
+      "description": "",
+      "added": "2026-12-23T07:09:54Z",
+      "updated": "2026-12-23T07:09:54Z",
+      "release_id": 494160036,
+      "tag": "m-asus-x580vd-pdf-a8acef",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_X580VD_PDF.pdf",
+        "original_name": "ASUS  X580VD PDF .pdf",
+        "size": 2360238,
+        "sha256": "025493f431bca6643196108ec0dec6f0dfa898c1f8c4483155801ecb56f4a5e7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x580vd-pdf-a8acef/ASUS_X580VD_PDF.pdf",
+        "asset_id": 926422681
+      }
+    },
     {
       "id": "aspire-5551-5551g-la-5912p-24f887",
       "title": "Aspire_5551_5551G LA-5912P",
