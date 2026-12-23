@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:22:08Z",
+  "updated": "2026-12-23T15:22:20Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4000-compaq-presario-m2000-491f09",
+      "title": "HP Pavilion dv4000 Compaq Presario M2000 Quanta CT3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:22:16Z",
+      "updated": "2026-12-23T15:22:16Z",
+      "release_id": 494793676,
+      "tag": "m-hp-pavilion-dv4000-compaq-presario-m2000-491f09",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv4000_Compaq_Presario_M2000_Quanta_CT3_Schematics.pdf",
+        "original_name": "HP Pavilion dv4000 Compaq Presario M2000 Quanta CT3 Schematics.pdf",
+        "size": 868401,
+        "sha256": "a778a37e7e1d14ed2faadd7c1760022b03841f409f5cbd5223d3d4b43ed429a4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4000-compaq-presario-m2000-491f09/HP_Pavilion_dv4000_Compaq_Presario_M2000_Quanta_CT3_Schematics.pdf",
+        "asset_id": 928773179
+      }
+    },
     {
       "id": "hp-pavilion-dv3000-inventec-60502215501-3eb978",
       "title": "HP Pavilion DV3000 Inventec 60502215501 DIABLO2.0 MP Rev A02 Schematics",
