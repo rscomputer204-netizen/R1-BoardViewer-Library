@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:01:59Z",
+  "updated": "2026-12-23T12:02:12Z",
   "models": [
+    {
+      "id": "la-n381p-rev-1-0-boardview-c44eee",
+      "title": "LA-N381P Rev 1.0 BoardView",
+      "description": "",
+      "added": "2026-12-23T12:02:07Z",
+      "updated": "2026-12-23T12:02:07Z",
+      "release_id": 494516129,
+      "tag": "m-la-n381p-rev-1-0-boardview-c44eee",
+      "board": {
+        "name": "LA-N381P_Rev_1.0_BoardView.cad",
+        "original_name": "LA-N381P Rev 1.0 BoardView.cad",
+        "size": 1071389,
+        "sha256": "f703eab0837d269458aed576d22b531fb15e245bf4a74c349ecf956157660580",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-n381p-rev-1-0-boardview-c44eee/LA-N381P_Rev_1.0_BoardView.cad",
+        "asset_id": 927784979
+      },
+      "pdf": null
+    },
     {
       "id": "la-m551p-rev-1-0-pdf-a000bd",
       "title": "LA-M551P REV 1.0 PDF",
