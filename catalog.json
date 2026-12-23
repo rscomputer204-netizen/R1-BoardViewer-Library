@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:19:22Z",
+  "updated": "2026-12-23T16:19:34Z",
   "models": [
+    {
+      "id": "quanta-y19c-y33-day33amb6c0-rev-2a-it898-06b473",
+      "title": "QUANTA Y19C Y33 DAY33AMB6C0 REV 2A IT8987E (HP 15)",
+      "description": "",
+      "added": "2026-12-23T16:19:30Z",
+      "updated": "2026-12-23T16:19:30Z",
+      "release_id": 494873288,
+      "tag": "m-quanta-y19c-y33-day33amb6c0-rev-2a-it898-06b473",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_Y19C_Y33_DAY33AMB6C0_REV_2A_IT8987E_HP_15.pdf",
+        "original_name": "QUANTA Y19C Y33 DAY33AMB6C0 REV 2A IT8987E (HP 15).pdf",
+        "size": 1607167,
+        "sha256": "cf424b02d2f86670a6bd2d4000470ce84f628f6341b12f0416089d7d6684cd9d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-y19c-y33-day33amb6c0-rev-2a-it898-06b473/QUANTA_Y19C_Y33_DAY33AMB6C0_REV_2A_IT8987E_HP_15.pdf",
+        "asset_id": 929068217
+      }
+    },
     {
       "id": "quanta-y11x-6l-dis-skylake-r1a-208124",
       "title": "QUANTA Y11X-6L DIS SKYLAKE R1A",
