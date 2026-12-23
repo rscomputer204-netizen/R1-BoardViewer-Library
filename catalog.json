@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:51:16Z",
+  "updated": "2026-12-23T13:51:27Z",
   "models": [
+    {
+      "id": "gigabyte-ga-g41mt-s2pt-rev-2-12-ebf53a",
+      "title": "GIGABYTE GA-G41MT-S2PT REV 2.12",
+      "description": "",
+      "added": "2026-12-23T13:51:23Z",
+      "updated": "2026-12-23T13:51:23Z",
+      "release_id": 494662827,
+      "tag": "m-gigabyte-ga-g41mt-s2pt-rev-2-12-ebf53a",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-G41MT-S2PT_REV_2.12.pdf",
+        "original_name": "GIGABYTE GA-G41MT-S2PT REV 2.12.pdf",
+        "size": 1046690,
+        "sha256": "df2086d30629a65ebad63ac3a5444bd77a7c1e0859cdae2e9d69f7c9d84ff398",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-g41mt-s2pt-rev-2-12-ebf53a/GIGABYTE_GA-G41MT-S2PT_REV_2.12.pdf",
+        "asset_id": 928314315
+      }
+    },
     {
       "id": "gigabyte-ga-g41mt-s2pt-rev-1-0-df0a9c",
       "title": "GIGABYTE GA-G41MT-S2PT REV 1.0",
