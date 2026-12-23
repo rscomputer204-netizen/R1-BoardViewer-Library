@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:45:36Z",
+  "updated": "2026-12-23T15:45:45Z",
   "models": [
+    {
+      "id": "hp-compaq-6535s-6735s-amd-inventec-princ-6662f7",
+      "title": "HP_COMPAQ_6535S_6735S_AMD_Inventec_Prince_Pearl_laptop_Schematics",
+      "description": "",
+      "added": "2026-12-23T15:45:42Z",
+      "updated": "2026-12-23T15:45:42Z",
+      "release_id": 494826463,
+      "tag": "m-hp-compaq-6535s-6735s-amd-inventec-princ-6662f7",
+      "board": null,
+      "pdf": {
+        "name": "HP_COMPAQ_6535S_6735S_AMD_Inventec_Prince_Pearl_laptop_Schematics.pdf",
+        "original_name": "HP_COMPAQ_6535S_6735S_AMD_Inventec_Prince_Pearl_laptop_Schematics.pdf",
+        "size": 816689,
+        "sha256": "2c085055f1a94337cc1b099c77d9ae475283713210f0ef101c6a038e09cea7ae",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6535s-6735s-amd-inventec-princ-6662f7/HP_COMPAQ_6535S_6735S_AMD_Inventec_Prince_Pearl_laptop_Schematics.pdf",
+        "asset_id": 928892646
+      }
+    },
     {
       "id": "hp-compaq-2510p-quanta-ot2-schematic-b4d25a",
       "title": "hp_compaq_2510P-Quanta-OT2-schematic",
