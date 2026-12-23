@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:35:57Z",
+  "updated": "2026-12-23T08:36:07Z",
   "models": [
+    {
+      "id": "compal-la-1281-r2a-schematics-ef2022",
+      "title": "COMPAL LA-1281 R2A SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:36:02Z",
+      "updated": "2026-12-23T08:36:02Z",
+      "release_id": 494255719,
+      "tag": "m-compal-la-1281-r2a-schematics-ef2022",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1281_R2A_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1281 R2A SCHEMATICS.pdf",
+        "size": 1291445,
+        "sha256": "4cbd86ec69960bce3300f3afb5ad54a2008d678652b3c5090d11beeac7a61cb1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1281-r2a-schematics-ef2022/COMPAL_LA-1281_R2A_SCHEMATICS.pdf",
+        "asset_id": 926800925
+      }
+    },
     {
       "id": "compal-la-1281-r1-0-schematics-ab501c",
       "title": "COMPAL LA-1281 R1.0 SCHEMATICS",
