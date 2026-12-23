@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:06:18Z",
+  "updated": "2026-12-23T16:06:32Z",
   "models": [
+    {
+      "id": "quanta-gm3-rev-2b-53c5dd",
+      "title": "QUANTA GM3 - REV 2B",
+      "description": "",
+      "added": "2026-12-23T16:06:26Z",
+      "updated": "2026-12-23T16:06:26Z",
+      "release_id": 494855340,
+      "tag": "m-quanta-gm3-rev-2b-53c5dd",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_GM3_-_REV_2B.pdf",
+        "original_name": "QUANTA GM3 - REV 2B.pdf",
+        "size": 2590042,
+        "sha256": "46f0ed5c9ee19b3e4210d36b5e273f950d6171d13b0e84f72f4a1c17077e8e7d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-gm3-rev-2b-53c5dd/QUANTA_GM3_-_REV_2B.pdf",
+        "asset_id": 929001140
+      }
+    },
     {
       "id": "quanta-gd1-charger-board-rev-1a-0577b8",
       "title": "QUANTA GD1 CHARGER BOARD REV 1A",
