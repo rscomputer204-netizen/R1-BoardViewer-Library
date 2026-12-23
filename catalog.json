@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:57:40Z",
+  "updated": "2026-12-23T15:57:52Z",
   "models": [
+    {
+      "id": "quanta-bh2-rev-1a-toshiba-satellite-pro-1f086f",
+      "title": "Quanta BH2 REV 1A - Toshiba Satellite Pro L100",
+      "description": "",
+      "added": "2026-12-23T15:57:47Z",
+      "updated": "2026-12-23T15:57:47Z",
+      "release_id": 494843526,
+      "tag": "m-quanta-bh2-rev-1a-toshiba-satellite-pro-1f086f",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_BH2_REV_1A_-_Toshiba_Satellite_Pro_L100.pdf",
+        "original_name": "Quanta BH2 REV 1A - Toshiba Satellite Pro L100.pdf",
+        "size": 780728,
+        "sha256": "9fddc35addf4a8ca28e53bafb29c4676ff21785484a12f28852a176e97f6a1e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-bh2-rev-1a-toshiba-satellite-pro-1f086f/Quanta_BH2_REV_1A_-_Toshiba_Satellite_Pro_L100.pdf",
+        "asset_id": 928955762
+      }
+    },
     {
       "id": "quanta-bdd-da0bddmb8h0-rev-a1a-toshiba-q-5bbb30",
       "title": "QUANTA BDD DA0BDDMB8H0 REV A1A (TOSHIBA QOSMIO X70-A)",
