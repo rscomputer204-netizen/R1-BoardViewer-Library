@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:57:33Z",
+  "updated": "2026-12-23T10:57:42Z",
   "models": [
+    {
+      "id": "dell-inspiron-2650-compal-la-1271-rev-0-c1781c",
+      "title": "Dell Inspiron 2650 Compal LA-1271 Rev 0.1 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:57:39Z",
+      "updated": "2026-12-23T10:57:39Z",
+      "release_id": 494436094,
+      "tag": "m-dell-inspiron-2650-compal-la-1271-rev-0-c1781c",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_2650_Compal_LA-1271_Rev_0.1_Schematics.pdf",
+        "original_name": "Dell Inspiron 2650 Compal LA-1271 Rev 0.1 Schematics.pdf",
+        "size": 675342,
+        "sha256": "9d7cf895df823444ea7f6af0c38607213809dcd4a11a8eceea75ab24175e2163",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2650-compal-la-1271-rev-0-c1781c/Dell_Inspiron_2650_Compal_LA-1271_Rev_0.1_Schematics.pdf",
+        "asset_id": 927475491
+      }
+    },
     {
       "id": "dell-inspiron-2600-compal-la-1181-rev-2-aea6dd",
       "title": "Dell Inspiron 2600 Compal LA-1181 Rev 2.0 Schematics",
