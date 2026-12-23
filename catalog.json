@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:48:01Z",
+  "updated": "2026-12-23T16:48:11Z",
   "models": [
+    {
+      "id": "04-troubleshooting-d72e4a",
+      "title": "04_Troubleshooting",
+      "description": "",
+      "added": "2026-12-23T16:48:08Z",
+      "updated": "2026-12-23T16:48:08Z",
+      "release_id": 494911820,
+      "tag": "m-04-troubleshooting-d72e4a",
+      "board": null,
+      "pdf": {
+        "name": "04_Troubleshooting.pdf",
+        "original_name": "04_Troubleshooting.pdf",
+        "size": 368167,
+        "sha256": "50aec69738f2b7ceaf1d50d3fd95e6a03e8f82d2cf876ae3b0493703642349ea",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-04-troubleshooting-d72e4a/04_Troubleshooting.pdf",
+        "asset_id": 929212323
+      }
+    },
     {
       "id": "04-disassembly-reassembly-33af14",
       "title": "04_Disassembly & Reassembly",
