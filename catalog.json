@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:29:06Z",
+  "updated": "2026-12-23T18:29:23Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-473-e5-473g-e5-473t-e5-47-9857eb",
+      "title": "Acer Aspire E5-473 E5-473G E5-473T E5-473TG LA-C341P R10",
+      "description": "",
+      "added": "2026-12-23T18:29:18Z",
+      "updated": "2026-12-23T18:29:18Z",
+      "release_id": 495043103,
+      "tag": "m-acer-aspire-e5-473-e5-473g-e5-473t-e5-47-9857eb",
+      "board": {
+        "name": "Acer_Aspire_E5-473_E5-473G_E5-473T_E5-473TG_LA-C341P_R10.bdv",
+        "original_name": "Acer Aspire E5-473 E5-473G E5-473T E5-473TG LA-C341P R10.bdv",
+        "size": 940834,
+        "sha256": "ea104679f12b572261d51265710f4b86b0acce4eaeb9a8cd88fc02fb2665f0df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-473-e5-473g-e5-473t-e5-47-9857eb/Acer_Aspire_E5-473_E5-473G_E5-473T_E5-473TG_LA-C341P_R10.bdv",
+        "asset_id": 929715410
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-e1-532-e1-532g-e1-532p-e1-53-412951",
       "title": "Acer Aspire E1-532 E1-532G E1-532P E1-532PG E1-572 LA-9532P R1.0",
