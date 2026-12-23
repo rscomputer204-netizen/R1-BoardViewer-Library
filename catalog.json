@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:09:05Z",
+  "updated": "2026-12-23T17:09:17Z",
   "models": [
+    {
+      "id": "all-in-one-lenovo-ideacentre-b520-compal-9d4643",
+      "title": "All-in-One Lenovo IdeaCentre B520 Compal LA-6951p Rev0.1 schematic",
+      "description": "",
+      "added": "2026-12-23T17:09:13Z",
+      "updated": "2026-12-23T17:09:13Z",
+      "release_id": 494939557,
+      "tag": "m-all-in-one-lenovo-ideacentre-b520-compal-9d4643",
+      "board": null,
+      "pdf": {
+        "name": "All-in-One_Lenovo_IdeaCentre_B520_Compal_LA-6951p_Rev0.1_schematic.pdf",
+        "original_name": "All-in-One Lenovo IdeaCentre B520 Compal LA-6951p Rev0.1 schematic.pdf",
+        "size": 1620263,
+        "sha256": "4670a97b514d541ccdb33c96b96c507a3b9f2e9810920ff056817ae6dfca564b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-all-in-one-lenovo-ideacentre-b520-compal-9d4643/All-in-One_Lenovo_IdeaCentre_B520_Compal_LA-6951p_Rev0.1_schematic.pdf",
+        "asset_id": 929323925
+      }
+    },
     {
       "id": "alignment-adjustment-b5a669",
       "title": "Alignment & Adjustment",
