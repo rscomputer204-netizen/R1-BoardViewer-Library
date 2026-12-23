@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:05:22Z",
+  "updated": "2026-12-23T12:05:35Z",
   "models": [
+    {
+      "id": "vegas-sklkbl-u-17841-1-rev-a00-f6078e",
+      "title": "Vegas SKLKBL-U 17841-1 Rev A00",
+      "description": "",
+      "added": "2026-12-23T12:05:28Z",
+      "updated": "2026-12-23T12:05:28Z",
+      "release_id": 494520290,
+      "tag": "m-vegas-sklkbl-u-17841-1-rev-a00-f6078e",
+      "board": null,
+      "pdf": {
+        "name": "Vegas_SKLKBL-U_17841-1_Rev_A00.pdf",
+        "original_name": "Vegas SKLKBL-U 17841-1 Rev A00.pdf",
+        "size": 4327969,
+        "sha256": "c184db5bdb79c2dfb7fad6e414952ba4484c1a2f87c953f33dfe63d5affee5b9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-vegas-sklkbl-u-17841-1-rev-a00-f6078e/Vegas_SKLKBL-U_17841-1_Rev_A00.pdf",
+        "asset_id": 927800132
+      }
+    },
     {
       "id": "tahoe-sff-14087-1-df9dh-14087-1-pdf-b79b36",
       "title": "TAHOE SFF (14087-1 DF9DH) 14087-1 PDF",
