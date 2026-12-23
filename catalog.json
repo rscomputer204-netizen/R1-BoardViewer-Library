@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:22:44Z",
+  "updated": "2026-12-23T15:22:56Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6000-at8-amd-schematics-49638a",
+      "title": "HP Pavilion DV6000 at8 AMD Schematics",
+      "description": "",
+      "added": "2026-12-23T15:22:52Z",
+      "updated": "2026-12-23T15:22:52Z",
+      "release_id": 494794493,
+      "tag": "m-hp-pavilion-dv6000-at8-amd-schematics-49638a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV6000_at8_AMD_Schematics.pdf",
+        "original_name": "HP Pavilion DV6000 at8 AMD Schematics.pdf",
+        "size": 1004135,
+        "sha256": "a37ceadc5bbaa76e2a1c423f04f67e047df924475bee0af2abf9cc01bfb431d7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6000-at8-amd-schematics-49638a/HP_Pavilion_DV6000_at8_AMD_Schematics.pdf",
+        "asset_id": 928776630
+      }
+    },
     {
       "id": "hp-pavilion-dv5000-5100-8000-8200-compaq-4baf57",
       "title": "HP Pavilion dv5000_5100_8000_8200 Compaq Presario v5000_5200 Compal HBL10 LA-2841 Rev1.0 s",
