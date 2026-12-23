@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:29:23Z",
+  "updated": "2026-12-23T12:29:35Z",
   "models": [
+    {
+      "id": "foxconn-star-r1-1-schematics-b0f31b",
+      "title": "FOXCONN STAR R1.1 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T12:29:30Z",
+      "updated": "2026-12-23T12:29:30Z",
+      "release_id": 494550843,
+      "tag": "m-foxconn-star-r1-1-schematics-b0f31b",
+      "board": null,
+      "pdf": {
+        "name": "FOXCONN_STAR_R1.1_SCHEMATICS.pdf",
+        "original_name": "FOXCONN STAR R1.1 SCHEMATICS.pdf",
+        "size": 861683,
+        "sha256": "36d7aaf0d981c5ea8a9fcaffe2e9b0553bb22b4c46eb1dca31708e84984af674",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-foxconn-star-r1-1-schematics-b0f31b/FOXCONN_STAR_R1.1_SCHEMATICS.pdf",
+        "asset_id": 927912176
+      }
+    },
     {
       "id": "foxconn-star-federer-r0-4-schematics-5fd5ea",
       "title": "FOXCONN STAR FEDERER R0.4 SCHEMATICS",
