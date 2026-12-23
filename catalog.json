@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:56Z",
+  "updated": "2026-12-23T12:56:06Z",
   "models": [
+    {
+      "id": "gateway-mc78-md78-md7801u-md7811u-md7818-ac9318",
+      "title": "Gateway MC78_MD78_MD7801U_MD7811U_MD7818U_MD7822U Quanta AJ2 Montevina Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:56:03Z",
+      "updated": "2026-12-23T12:56:03Z",
+      "release_id": 494585806,
+      "tag": "m-gateway-mc78-md78-md7801u-md7811u-md7818-ac9318",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_MC78_MD78_MD7801U_MD7811U_MD7818U_MD7822U_Quanta_AJ2_Montevina_Rev1A_Schematic.pdf",
+        "original_name": "Gateway MC78_MD78_MD7801U_MD7811U_MD7818U_MD7822U Quanta AJ2 Montevina Rev1A Schematic.pdf",
+        "size": 1025371,
+        "sha256": "90e1dae712c4965b3af6762a77a3812dc9adaf017b1277ccc6cc8428fd654580",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-mc78-md78-md7801u-md7811u-md7818-ac9318/Gateway_MC78_MD78_MD7801U_MD7811U_MD7818U_MD7822U_Quanta_AJ2_Montevina_Rev1A_Schematic.pdf",
+        "asset_id": 928041921
+      }
+    },
     {
       "id": "gateway-m-7301u-m-7315u-m-7317u-quanta-s-094220",
       "title": "Gateway M-7301U_M-7315U_M-7317U Quanta SA6 Rev3B Schematic",
