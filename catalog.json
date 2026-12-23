@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:32:11Z",
+  "updated": "2026-12-23T07:32:17Z",
   "models": [
+    {
+      "id": "asus-k50c-9c062a",
+      "title": "ASUS K50C",
+      "description": "",
+      "added": "2026-12-23T07:32:14Z",
+      "updated": "2026-12-23T07:32:14Z",
+      "release_id": 494186570,
+      "tag": "m-asus-k50c-9c062a",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_K50C.pdf",
+        "original_name": "ASUS K50C .pdf",
+        "size": 171350,
+        "sha256": "c5e6e81aa71d1ad45a872defe4d0d74d40af7092f7eeeb1704bafb4e4568802b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k50c-9c062a/ASUS_K50C.pdf",
+        "asset_id": 926520534
+      }
+    },
     {
       "id": "asus-k45vd-val40-la-8226p-rev1-0-schemat-1e1719",
       "title": "Asus K45VD VAL40 LA-8226P Rev1.0 schematic",
