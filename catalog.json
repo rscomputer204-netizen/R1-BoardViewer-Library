@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:37:55Z",
+  "updated": "2026-12-23T08:38:03Z",
   "models": [
+    {
+      "id": "compal-la-1432-r1-a-schematics-31e7e1",
+      "title": "COMPAL LA-1432 R1.A SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:38:00Z",
+      "updated": "2026-12-23T08:38:00Z",
+      "release_id": 494258080,
+      "tag": "m-compal-la-1432-r1-a-schematics-31e7e1",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-1432_R1.A_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-1432 R1.A SCHEMATICS.pdf",
+        "size": 962288,
+        "sha256": "ae91beb411cc9b768aa8321400dbc8009efd4098a0f5e79a58c7684409dc93f3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-1432-r1-a-schematics-31e7e1/COMPAL_LA-1432_R1.A_SCHEMATICS.pdf",
+        "asset_id": 926809473
+      }
+    },
     {
       "id": "compal-la-1421-r1a-schematics-ce21b6",
       "title": "COMPAL LA-1421 R1A SCHEMATICS",
