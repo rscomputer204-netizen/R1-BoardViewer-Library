@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:17:18Z",
+  "updated": "2026-12-23T17:17:31Z",
   "models": [
+    {
+      "id": "avid-4-um-english-bbc010",
+      "title": "Avid_4_UM_English",
+      "description": "",
+      "added": "2026-12-23T17:17:26Z",
+      "updated": "2026-12-23T17:17:26Z",
+      "release_id": 494950256,
+      "tag": "m-avid-4-um-english-bbc010",
+      "board": null,
+      "pdf": {
+        "name": "Avid_4_UM_English.pdf",
+        "original_name": "Avid_4_UM_English.pdf",
+        "size": 1606021,
+        "sha256": "3357c481d0771d44d1f3bc28f72af20e500381e7243870f95cd3ffe7c2eabbd1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-avid-4-um-english-bbc010/Avid_4_UM_English.pdf",
+        "asset_id": 929365127
+      }
+    },
     {
       "id": "atlanta-orange-544e34",
       "title": "Atlanta_Orange",
