@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:05Z",
+  "updated": "2026-12-23T08:23:15Z",
   "models": [
+    {
+      "id": "u5a-bb5b53",
+      "title": "U5A",
+      "description": "",
+      "added": "2026-12-23T08:23:10Z",
+      "updated": "2026-12-23T08:23:10Z",
+      "release_id": 494240270,
+      "tag": "m-u5a-bb5b53",
+      "board": null,
+      "pdf": {
+        "name": "U5A.pdf",
+        "original_name": "U5A.pdf",
+        "size": 1102116,
+        "sha256": "85d9b53c5b724db2db7ba9a7c7cf2f304ab8dc241bb9442f40c208847e056d71",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-u5a-bb5b53/U5A.pdf",
+        "asset_id": 926742764
+      }
+    },
     {
       "id": "travelmate-8572-8572z-7e5092",
       "title": "Travelmate 8572 8572Z",
