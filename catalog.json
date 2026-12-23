@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:39:54Z",
+  "updated": "2026-12-23T12:40:05Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-si1520-quanta-dw1-rev1a-95ece9",
+      "title": "Fujitsu Siemens Si1520 Quanta DW1 Rev1A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:40:01Z",
+      "updated": "2026-12-23T12:40:01Z",
+      "release_id": 494564705,
+      "tag": "m-fujitsu-siemens-si1520-quanta-dw1-rev1a-95ece9",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Si1520_Quanta_DW1_Rev1A_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Si1520 Quanta DW1 Rev1A Schematic.pdf",
+        "size": 659234,
+        "sha256": "6afb10f8b066ff4046c73c00f94548d3e36583710e182612e83add7d44a3c477",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-si1520-quanta-dw1-rev1a-95ece9/Fujitsu_Siemens_Si1520_Quanta_DW1_Rev1A_Schematic.pdf",
+        "asset_id": 927964571
+      }
+    },
     {
       "id": "fujitsu-siemens-pi3625-fic-my070-rev0-11-013267",
       "title": "Fujitsu Siemens Pi3625 FIC MY070 Rev0.11 Schematic",
