@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:37:30Z",
+  "updated": "2026-12-23T17:37:42Z",
   "models": [
+    {
+      "id": "download-2b82d9",
+      "title": "Download",
+      "description": "",
+      "added": "2026-12-23T17:37:38Z",
+      "updated": "2026-12-23T17:37:38Z",
+      "release_id": 494976595,
+      "tag": "m-download-2b82d9",
+      "board": null,
+      "pdf": {
+        "name": "Download.pdf",
+        "original_name": "Download.pdf",
+        "size": 140865,
+        "sha256": "2907a214c9da66468feb4ce5727686c1edd225bd3d44ba39cbf707171360a324",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-download-2b82d9/Download.pdf",
+        "asset_id": 929464929
+      }
+    },
     {
       "id": "dlmva-laf485pr10-7e7d21",
       "title": "DLMVA_LAF485PR10",
