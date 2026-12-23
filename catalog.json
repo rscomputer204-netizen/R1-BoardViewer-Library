@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:17:57Z",
+  "updated": "2026-12-23T17:18:10Z",
   "models": [
+    {
+      "id": "aw849a-mb-sch-v2-0-131221-6b961e",
+      "title": "AW849A_MB_SCH_V2.0_131221",
+      "description": "",
+      "added": "2026-12-23T17:18:05Z",
+      "updated": "2026-12-23T17:18:05Z",
+      "release_id": 494951149,
+      "tag": "m-aw849a-mb-sch-v2-0-131221-6b961e",
+      "board": null,
+      "pdf": {
+        "name": "AW849A_MB_SCH_V2.0_131221.pdf",
+        "original_name": "AW849A_MB_SCH_V2.0_131221.pdf",
+        "size": 1803691,
+        "sha256": "801280902081d18508a4032985b81dc093bcc7444f0f3cb5f41f4b2b74040ee0",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-aw849a-mb-sch-v2-0-131221-6b961e/AW849A_MB_SCH_V2.0_131221.pdf",
+        "asset_id": 929368286
+      }
+    },
     {
       "id": "aw849a-mb-device-number-diagram-v2-02-14-20d58f",
       "title": "AW849A_MB_Device number diagram_V2.02_140227",
