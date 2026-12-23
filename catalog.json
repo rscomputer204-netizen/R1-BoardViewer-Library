@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:34:00Z",
+  "updated": "2026-12-23T15:34:18Z",
   "models": [
+    {
+      "id": "hp-probook-4410s-4411s-inventec-zenith-u-b3d40b",
+      "title": "HP ProBook 4410s 4411s Inventec Zenith UMA Rev A03 Schematic",
+      "description": "",
+      "added": "2026-12-23T15:34:10Z",
+      "updated": "2026-12-23T15:34:10Z",
+      "release_id": 494810311,
+      "tag": "m-hp-probook-4410s-4411s-inventec-zenith-u-b3d40b",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_4410s_4411s_Inventec_Zenith_UMA_Rev_A03_Schematic.pdf",
+        "original_name": "HP ProBook 4410s 4411s Inventec Zenith UMA Rev A03 Schematic.pdf",
+        "size": 819810,
+        "sha256": "cd2d49635d2a4d662fc9acd92db7bc89abccad0629c328609652f9fcd8526e76",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-4410s-4411s-inventec-zenith-u-b3d40b/HP_ProBook_4410s_4411s_Inventec_Zenith_UMA_Rev_A03_Schematic.pdf",
+        "asset_id": 928835732
+      }
+    },
     {
       "id": "hp-probook-4340s-11241-1-s-series-richie-a3b94b",
       "title": "HP ProBook 4340S 11241-1 S-Series Richie schematics",
