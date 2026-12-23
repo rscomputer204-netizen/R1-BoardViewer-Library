@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:53:57Z",
+  "updated": "2026-12-23T14:54:09Z",
   "models": [
+    {
+      "id": "hp-cq60-cq70-g50-g60-g60t-wistron-warrio-18ae72",
+      "title": "HP CQ60 CQ70 G50 G60 G60T WISTRON Warrior Intel UMA 07239 Rev SC Schematics",
+      "description": "",
+      "added": "2026-12-23T14:54:05Z",
+      "updated": "2026-12-23T14:54:05Z",
+      "release_id": 494752422,
+      "tag": "m-hp-cq60-cq70-g50-g60-g60t-wistron-warrio-18ae72",
+      "board": null,
+      "pdf": {
+        "name": "HP_CQ60_CQ70_G50_G60_G60T_WISTRON_Warrior_Intel_UMA_07239_Rev_SC_Schematics.pdf",
+        "original_name": "HP CQ60 CQ70 G50 G60 G60T WISTRON Warrior Intel UMA 07239 Rev SC Schematics.pdf",
+        "size": 837683,
+        "sha256": "4fc08958ecc71ffaf43aabc66fffa16a881db6f5ce6462754d1ef269bdc32c05",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-cq60-cq70-g50-g60-g60t-wistron-warrio-18ae72/HP_CQ60_CQ70_G50_G60_G60T_WISTRON_Warrior_Intel_UMA_07239_Rev_SC_Schematics.pdf",
+        "asset_id": 928628657
+      }
+    },
     {
       "id": "hp-cq40-vitas-07263-sc-schematics-2a1945",
       "title": "HP CQ40 VITAS 07263-SC Schematics",
