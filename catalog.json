@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:22:56Z",
+  "updated": "2026-12-23T08:23:05Z",
   "models": [
+    {
+      "id": "travelmate-8572-8572z-7e5092",
+      "title": "Travelmate 8572 8572Z",
+      "description": "",
+      "added": "2026-12-23T08:23:01Z",
+      "updated": "2026-12-23T08:23:01Z",
+      "release_id": 494240097,
+      "tag": "m-travelmate-8572-8572z-7e5092",
+      "board": null,
+      "pdf": {
+        "name": "Travelmate_8572_8572Z.pdf",
+        "original_name": "Travelmate 8572 8572Z.pdf",
+        "size": 1018665,
+        "sha256": "49e0658ef9b76d63d06e84b8a90d1c4adade9b917f317e9ae53be1f3b4449cb8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-travelmate-8572-8572z-7e5092/Travelmate_8572_8572Z.pdf",
+        "asset_id": 926742135
+      }
+    },
     {
       "id": "toshiba-satellite-pro-l40-asus-teresa-re-4ab3fa",
       "title": "Toshiba Satellite Pro L40 ASUS TERESA Rev1.1 schematic",
