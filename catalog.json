@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:01:24Z",
+  "updated": "2026-12-23T17:01:37Z",
   "models": [
+    {
+      "id": "203021-1-24abde",
+      "title": "203021-1",
+      "description": "",
+      "added": "2026-12-23T17:01:32Z",
+      "updated": "2026-12-23T17:01:32Z",
+      "release_id": 494929359,
+      "tag": "m-203021-1-24abde",
+      "board": {
+        "name": "203021-1.brd",
+        "original_name": "203021-1.brd",
+        "size": 231988,
+        "sha256": "209e514acf6dc9297c0193f0d3eec1e2ce82e56d6797c2c37481116d2f805317",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-203021-1-24abde/203021-1.brd",
+        "asset_id": 929282743
+      },
+      "pdf": null
+    },
     {
       "id": "203021-1-ideapad-flex5-14alc05-9a8a35",
       "title": "203021-1 Ideapad Flex5-14ALC05",
