@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:48:38Z",
+  "updated": "2026-12-23T13:48:49Z",
   "models": [
+    {
+      "id": "gigabyte-ga-d1usa22-r1-1-046a11",
+      "title": "GIGABYTE GA-D1USA22 R1.1",
+      "description": "",
+      "added": "2026-12-23T13:48:44Z",
+      "updated": "2026-12-23T13:48:44Z",
+      "release_id": 494659178,
+      "tag": "m-gigabyte-ga-d1usa22-r1-1-046a11",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-D1USA22_R1.1.pdf",
+        "original_name": "GIGABYTE GA-D1USA22 R1.1 .pdf",
+        "size": 1929008,
+        "sha256": "1587d651e4f15da2c40eee86073f87b724823ca8055871a51900b8c67e06ef6a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-d1usa22-r1-1-046a11/GIGABYTE_GA-D1USA22_R1.1.pdf",
+        "asset_id": 928298879
+      }
+    },
     {
       "id": "gigabyte-ga-b250m-ds3h-rev-1-0-pdf-board-07029a",
       "title": "GIGABYTE GA-B250M-DS3H REV. 1.0 (PDF BOARDVIEW)",
