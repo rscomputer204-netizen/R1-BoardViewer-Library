@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:42:57Z",
+  "updated": "2026-12-23T14:43:07Z",
   "models": [
+    {
+      "id": "hp-compaq-6910p-compal-la-3261p-uma-rev-52663c",
+      "title": "HP compaq 6910p Compal LA-3261p UMA Rev 1A Schematic",
+      "description": "",
+      "added": "2026-12-23T14:43:03Z",
+      "updated": "2026-12-23T14:43:03Z",
+      "release_id": 494736518,
+      "tag": "m-hp-compaq-6910p-compal-la-3261p-uma-rev-52663c",
+      "board": null,
+      "pdf": {
+        "name": "HP_compaq_6910p_Compal_LA-3261p_UMA_Rev_1A_Schematic.pdf",
+        "original_name": "HP compaq 6910p Compal LA-3261p UMA Rev 1A Schematic.pdf",
+        "size": 1100828,
+        "sha256": "24dcdaf8782eacafdf6e6c40cfd55c512681506eb7a20622b08e95a26abafeef",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6910p-compal-la-3261p-uma-rev-52663c/HP_compaq_6910p_Compal_LA-3261p_UMA_Rev_1A_Schematic.pdf",
+        "asset_id": 928576162
+      }
+    },
     {
       "id": "hp-compaq-6535s-6735s-amd-inventec-princ-ae65c3",
       "title": "HP Compaq 6535s 6735S AMD Inventec Prince Pearl Schematic",
