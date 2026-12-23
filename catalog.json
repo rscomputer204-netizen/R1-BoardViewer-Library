@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:57:43Z",
+  "updated": "2026-12-23T08:57:54Z",
   "models": [
+    {
+      "id": "compal-la-3551p-r1-0-schematics-62001e",
+      "title": "COMPAL LA-3551P R1.0 SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:57:49Z",
+      "updated": "2026-12-23T08:57:49Z",
+      "release_id": 494282202,
+      "tag": "m-compal-la-3551p-r1-0-schematics-62001e",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-3551P_R1.0_SCHEMATICS.pdf",
+        "original_name": "COMPAL LA-3551P R1.0 SCHEMATICS.pdf",
+        "size": 1202276,
+        "sha256": "7b30b99c81609ef3fcd879e0446532aa47478a80a34fdd25df1dee9221dd8865",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-3551p-r1-0-schematics-62001e/COMPAL_LA-3551P_R1.0_SCHEMATICS.pdf",
+        "asset_id": 926900849
+      }
+    },
     {
       "id": "compal-la-3491p-r0-5-schematics-723715",
       "title": "COMPAL LA-3491P R0.5 SCHEMATICS",
