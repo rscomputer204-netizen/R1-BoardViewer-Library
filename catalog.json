@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:55:35Z",
+  "updated": "2026-12-23T12:55:46Z",
   "models": [
+    {
+      "id": "gateway-m1412-m1600-quanta-sa1a-rev4a-sc-ccb1b6",
+      "title": "Gateway M1412_M1600 Quanta SA1A Rev4A Schematic",
+      "description": "",
+      "added": "2026-12-23T12:55:42Z",
+      "updated": "2026-12-23T12:55:42Z",
+      "release_id": 494585318,
+      "tag": "m-gateway-m1412-m1600-quanta-sa1a-rev4a-sc-ccb1b6",
+      "board": null,
+      "pdf": {
+        "name": "Gateway_M1412_M1600_Quanta_SA1A_Rev4A_Schematic.pdf",
+        "original_name": "Gateway M1412_M1600 Quanta SA1A Rev4A Schematic.pdf",
+        "size": 747139,
+        "sha256": "c3a2fd8cc9c3f14565744ae0c2c05de81a554a9464b4ea3cdc67869513010bd6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gateway-m1412-m1600-quanta-sa1a-rev4a-sc-ccb1b6/Gateway_M1412_M1600_Quanta_SA1A_Rev4A_Schematic.pdf",
+        "asset_id": 928040220
+      }
+    },
     {
       "id": "gateway-m465-quanta-ma6-rev1a-schematic-2a4e0e",
       "title": "Gateway M465 Quanta MA6 Rev1A Schematic",
