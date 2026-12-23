@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:53Z",
+  "updated": "2026-12-23T08:24:01Z",
   "models": [
+    {
+      "id": "ux30-unlocked-0c18ea",
+      "title": "ux30-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:23:58Z",
+      "updated": "2026-12-23T08:23:58Z",
+      "release_id": 494241162,
+      "tag": "m-ux30-unlocked-0c18ea",
+      "board": null,
+      "pdf": {
+        "name": "ux30-unlocked.pdf",
+        "original_name": "ux30-unlocked.pdf",
+        "size": 1004430,
+        "sha256": "e180b43135bcad2fba3ec693bc469f80a417916ef8b328c7324c6139b57b2c7e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ux30-unlocked-0c18ea/ux30-unlocked.pdf",
+        "asset_id": 926746464
+      }
+    },
     {
       "id": "ul50at-unlocked-52bf29",
       "title": "ul50at-unlocked",
