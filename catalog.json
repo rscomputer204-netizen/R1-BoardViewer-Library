@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:40:44Z",
+  "updated": "2026-12-23T11:40:54Z",
   "models": [
+    {
+      "id": "dell-vostro-1220-quanta-am3-vev-c3a-sche-8533ec",
+      "title": "Dell Vostro 1220 Quanta AM3 Vev C3A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:40:51Z",
+      "updated": "2026-12-23T11:40:51Z",
+      "release_id": 494489685,
+      "tag": "m-dell-vostro-1220-quanta-am3-vev-c3a-sche-8533ec",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_1220_Quanta_AM3_Vev_C3A_Schematics.pdf",
+        "original_name": "Dell Vostro 1220 Quanta AM3 Vev C3A Schematics.pdf",
+        "size": 821549,
+        "sha256": "972402b96a0d4b95229fc37c6f90814829c8ddebbcbb3290401dd28579b6ce93",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-1220-quanta-am3-vev-c3a-sche-8533ec/Dell_Vostro_1220_Quanta_AM3_Vev_C3A_Schematics.pdf",
+        "asset_id": 927682412
+      }
+    },
     {
       "id": "dell-vostro-1200-compal-la-3821p-rev-0-3-a9b983",
       "title": "Dell Vostro 1200 Compal LA-3821P Rev 0.3 Schematics",
