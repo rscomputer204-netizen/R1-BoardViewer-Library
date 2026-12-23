@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:53:12Z",
+  "updated": "2026-12-23T10:53:21Z",
   "models": [
+    {
+      "id": "dell-inspiron-1318-xps-m1330-06253-sb-um-c23a7a",
+      "title": "Dell Inspiron 1318 XPS M1330 06253-SB UMA Rev -1 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:53:18Z",
+      "updated": "2026-12-23T10:53:18Z",
+      "release_id": 494430708,
+      "tag": "m-dell-inspiron-1318-xps-m1330-06253-sb-um-c23a7a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_1318_XPS_M1330_06253-SB_UMA_Rev_-1_Schematics.pdf",
+        "original_name": "Dell Inspiron 1318 XPS M1330 06253-SB UMA Rev -1 Schematics.pdf",
+        "size": 1011583,
+        "sha256": "d681f81b9968d9dfeec01d591ea9a389e69934d2bcc479e2f9fa640974959b45",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-1318-xps-m1330-06253-sb-um-c23a7a/Dell_Inspiron_1318_XPS_M1330_06253-SB_UMA_Rev_-1_Schematics.pdf",
+        "asset_id": 927454539
+      }
+    },
     {
       "id": "dell-inspiron-1150-compal-la-1684-rev-1-782cc8",
       "title": "Dell Inspiron 1150 Compal LA-1684 Rev 1.0 Schematics",
