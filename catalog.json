@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:42:32Z",
+  "updated": "2026-12-23T15:42:45Z",
   "models": [
+    {
+      "id": "hp-stream-notebook-11-da0y0hmb6f0-quanta-24bfb3",
+      "title": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H",
+      "description": "",
+      "added": "2026-12-23T15:42:40Z",
+      "updated": "2026-12-23T15:42:40Z",
+      "release_id": 494822315,
+      "tag": "m-hp-stream-notebook-11-da0y0hmb6f0-quanta-24bfb3",
+      "board": null,
+      "pdf": {
+        "name": "HP_Stream_NoteBook_11_DA0Y0HMB6F0_Quanta_Y0H.pdf",
+        "original_name": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H.pdf",
+        "size": 1419930,
+        "sha256": "bed34fe78c2726272f9ea30d6f393c468499d49cc4279432e7b83f386476765e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-stream-notebook-11-da0y0hmb6f0-quanta-24bfb3/HP_Stream_NoteBook_11_DA0Y0HMB6F0_Quanta_Y0H.pdf",
+        "asset_id": 928878452
+      }
+    },
     {
       "id": "hp-stream-notebook-11-da0y0hmb6f0-quanta-bfd38e",
       "title": "HP Stream NoteBook 11 DA0Y0HMB6F0 Quanta Y0H Schematic Diagram PDF",
