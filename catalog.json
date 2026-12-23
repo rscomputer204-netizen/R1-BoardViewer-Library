@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:37:12Z",
+  "updated": "2026-12-23T12:37:21Z",
   "models": [
+    {
+      "id": "fujitsu-siemens-esprimo-mobile-v6535-wis-af7583",
+      "title": "Fujitsu Siemens Esprimo Mobile V6535 Wistron D45_D46 RevSA Schematic",
+      "description": "",
+      "added": "2026-12-23T12:37:17Z",
+      "updated": "2026-12-23T12:37:17Z",
+      "release_id": 494560995,
+      "tag": "m-fujitsu-siemens-esprimo-mobile-v6535-wis-af7583",
+      "board": null,
+      "pdf": {
+        "name": "Fujitsu_Siemens_Esprimo_Mobile_V6535_Wistron_D45_D46_RevSA_Schematic.pdf",
+        "original_name": "Fujitsu Siemens Esprimo Mobile V6535 Wistron D45_D46 RevSA Schematic.pdf",
+        "size": 1088741,
+        "sha256": "067bca538914b43ab1bd0ae21b6841f6246bd9d7aa57672dd831dedf2cf1c359",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fujitsu-siemens-esprimo-mobile-v6535-wis-af7583/Fujitsu_Siemens_Esprimo_Mobile_V6535_Wistron_D45_D46_RevSA_Schematic.pdf",
+        "asset_id": 927951514
+      }
+    },
     {
       "id": "fujitsu-siemens-esprimo-mobile-v5505-wis-c4acc9",
       "title": "Fujitsu Siemens Esprimo Mobile V5505 Wistron C45_C46 Rev-1 Schematic",
