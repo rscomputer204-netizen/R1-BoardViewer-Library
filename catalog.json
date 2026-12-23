@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:55:46Z",
+  "updated": "2026-12-23T16:55:59Z",
   "models": [
+    {
+      "id": "12-precaution-0f084b",
+      "title": "12_Precaution",
+      "description": "",
+      "added": "2026-12-23T16:55:55Z",
+      "updated": "2026-12-23T16:55:55Z",
+      "release_id": 494921844,
+      "tag": "m-12-precaution-0f084b",
+      "board": null,
+      "pdf": {
+        "name": "12_Precaution.pdf",
+        "original_name": "12_Precaution.pdf",
+        "size": 39846,
+        "sha256": "a94475de41fd1743b5f7994043083a6ef25aa03ccd8bba29474a4406f03ae73f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-12-precaution-0f084b/12_Precaution.pdf",
+        "asset_id": 929252951
+      }
+    },
     {
       "id": "11-gt-c3510l-direy-5-0a5d22",
       "title": "11-GT-C3510L-Direy-5",
