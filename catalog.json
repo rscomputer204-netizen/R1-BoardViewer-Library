@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:14:16Z",
+  "updated": "2026-12-23T08:14:24Z",
   "models": [
+    {
+      "id": "f83t-541925",
+      "title": "F83T",
+      "description": "",
+      "added": "2026-12-23T08:14:20Z",
+      "updated": "2026-12-23T08:14:20Z",
+      "release_id": 494230150,
+      "tag": "m-f83t-541925",
+      "board": null,
+      "pdf": {
+        "name": "F83T.pdf",
+        "original_name": "F83T.pdf",
+        "size": 1651528,
+        "sha256": "278aed5a267e3b4a959ce47deda26ee367702a6ef1ea3b9cd5b18089d61c63bb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f83t-541925/F83T.pdf",
+        "asset_id": 926701181
+      }
+    },
     {
       "id": "f80q-ae0920",
       "title": "F80Q",
