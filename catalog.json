@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:40:49Z",
+  "updated": "2026-12-23T18:41:11Z",
   "models": [
+    {
+      "id": "quanta-z8ia-daz8iambac0-cad-1f7fc4",
+      "title": "Quanta Z8IA DAZ8IAMBAC0_CAD",
+      "description": "",
+      "added": "2026-12-23T18:41:05Z",
+      "updated": "2026-12-23T18:41:05Z",
+      "release_id": 495057566,
+      "tag": "m-quanta-z8ia-daz8iambac0-cad-1f7fc4",
+      "board": {
+        "name": "Quanta_Z8IA_DAZ8IAMBAC0_CAD.cad",
+        "original_name": "Quanta Z8IA DAZ8IAMBAC0_CAD.cad",
+        "size": 2797324,
+        "sha256": "0f2fae13c6d521f1864031bbef4f96c290e735018c826a0d3cd3e6cc0d4c2093",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-z8ia-daz8iambac0-cad-1f7fc4/Quanta_Z8IA_DAZ8IAMBAC0_CAD.cad",
+        "asset_id": 929771837
+      },
+      "pdf": null
+    },
     {
       "id": "packard-bell-easynote-tj75-wistron-sjv50-4e0b6b",
       "title": "Packard_Bell_EasyNote_TJ75_-_WISTRON_SJV50-CP_-_REV_SB",
