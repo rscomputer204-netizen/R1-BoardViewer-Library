@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:51:59Z",
+  "updated": "2026-12-23T07:52:07Z",
   "models": [
+    {
+      "id": "asus-x401u-repair-guide-1465bf",
+      "title": "Asus X401U repair guide",
+      "description": "",
+      "added": "2026-12-23T07:52:03Z",
+      "updated": "2026-12-23T07:52:03Z",
+      "release_id": 494206744,
+      "tag": "m-asus-x401u-repair-guide-1465bf",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X401U_repair_guide.pdf",
+        "original_name": "Asus X401U repair guide.pdf",
+        "size": 1881425,
+        "sha256": "e35033c0809e7df64c8ae297c0795743c52b875871dbaceb41d871fde0d3e679",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x401u-repair-guide-1465bf/Asus_X401U_repair_guide.pdf",
+        "asset_id": 926607054
+      }
+    },
     {
       "id": "asus-x401a-repair-guide-1a2b9e",
       "title": "Asus X401A repair guide",
