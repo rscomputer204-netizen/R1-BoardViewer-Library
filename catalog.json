@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:04:29Z",
+  "updated": "2026-12-23T14:04:39Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x99-soc-force-ln2-rev1-0-3c5e82",
+      "title": "Gigabyte GA-X99-SOC Force-LN2 Rev1.0",
+      "description": "",
+      "added": "2026-12-23T14:04:34Z",
+      "updated": "2026-12-23T14:04:34Z",
+      "release_id": 494681167,
+      "tag": "m-gigabyte-ga-x99-soc-force-ln2-rev1-0-3c5e82",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-X99-SOC_Force-LN2_Rev1.0.pdf",
+        "original_name": "Gigabyte GA-X99-SOC Force-LN2 Rev1.0.pdf",
+        "size": 1443218,
+        "sha256": "756af015745af722cf69e869e1006e691d56d885d9f51cf172ab0964b872b959",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x99-soc-force-ln2-rev1-0-3c5e82/Gigabyte_GA-X99-SOC_Force-LN2_Rev1.0.pdf",
+        "asset_id": 928379230
+      }
+    },
     {
       "id": "gigabyte-ga-x99-phoenix-sli-rev-1-0-intr-870290",
       "title": "GIGABYTE GA-X99-PHOENIX SLI REV. 1.0 (INTRODUCTION)",
