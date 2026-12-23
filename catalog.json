@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:35:15Z",
+  "updated": "2026-12-23T07:35:22Z",
   "models": [
+    {
+      "id": "asus-k401lb-repair-guide-cb2800",
+      "title": "Asus K401LB Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:35:19Z",
+      "updated": "2026-12-23T07:35:19Z",
+      "release_id": 494189795,
+      "tag": "m-asus-k401lb-repair-guide-cb2800",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K401LB_Repair_Guide.pdf",
+        "original_name": "Asus K401LB Repair Guide.pdf",
+        "size": 742765,
+        "sha256": "febecc9a5d041b58524e1a0c388f4d43ee6d7d12b377238e618f8b4cf8bd65c4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k401lb-repair-guide-cb2800/Asus_K401LB_Repair_Guide.pdf",
+        "asset_id": 926535148
+      }
+    },
     {
       "id": "asus-k93sv-x93sv-pbl80-la-7441p-rev0-3-s-84954a",
       "title": "Asus K93SV X93SV PBL80 LA-7441P Rev0.3 schematic",
