@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:54:03Z",
+  "updated": "2026-12-23T06:54:11Z",
   "models": [
+    {
+      "id": "x1783-mlb-tksb-820-01958-a-pdf-83a878",
+      "title": "X1783 MLB-TKSB 820-01958-A PDF",
+      "description": "",
+      "added": "2026-12-23T06:54:07Z",
+      "updated": "2026-12-23T06:54:07Z",
+      "release_id": 494144744,
+      "tag": "m-x1783-mlb-tksb-820-01958-a-pdf-83a878",
+      "board": null,
+      "pdf": {
+        "name": "X1783_MLB-TKSB_820-01958-A_PDF.pdf",
+        "original_name": "X1783 MLB-TKSB 820-01958-A PDF .pdf",
+        "size": 4712408,
+        "sha256": "7100ff032e44a8cecf81738dffa1f93fc3933f84c1112fc28b0080e176a5109d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-x1783-mlb-tksb-820-01958-a-pdf-83a878/X1783_MLB-TKSB_820-01958-A_PDF.pdf",
+        "asset_id": 926354771
+      }
+    },
     {
       "id": "x1190-mlb-820-01041-a-051-02643-rev4-0-0-2facae",
       "title": "X1190 MLB 820-01041-A 051-02643 REV4.0.0",
