@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:31:41Z",
+  "updated": "2026-12-23T17:31:53Z",
   "models": [
+    {
+      "id": "cat-caterpillar-t20-tablet-cat-caterpill-88c26d",
+      "title": "Cat Caterpillar T20 Tablet - Cat Caterpillar T20 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T17:31:48Z",
+      "updated": "2026-12-23T17:31:48Z",
+      "release_id": 494969007,
+      "tag": "m-cat-caterpillar-t20-tablet-cat-caterpill-88c26d",
+      "board": null,
+      "pdf": {
+        "name": "Cat_Caterpillar_T20_Tablet_-_Cat_Caterpillar_T20_Tablet_User_Guide.pdf",
+        "original_name": "Cat Caterpillar T20 Tablet - Cat Caterpillar T20 Tablet User Guide.pdf",
+        "size": 1559261,
+        "sha256": "be5d1c578f3d6014db8d784f820577000be8573cfd924010e0d715d84d42f1c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-cat-caterpillar-t20-tablet-cat-caterpill-88c26d/Cat_Caterpillar_T20_Tablet_-_Cat_Caterpillar_T20_Tablet_User_Guide.pdf",
+        "asset_id": 929437566
+      }
+    },
     {
       "id": "cat-b100-9178e4",
       "title": "CAT B100",
