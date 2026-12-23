@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:54:55Z",
+  "updated": "2026-12-23T13:55:07Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h81m-ds2-rev1-0-boardview-pd-84c254",
+      "title": "Gigabyte GA-H81M-DS2 Rev1.0 Boardview(PDF)",
+      "description": "",
+      "added": "2026-12-23T13:55:02Z",
+      "updated": "2026-12-23T13:55:02Z",
+      "release_id": 494667790,
+      "tag": "m-gigabyte-ga-h81m-ds2-rev1-0-boardview-pd-84c254",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-H81M-DS2_Rev1.0_Boardview_PDF.pdf",
+        "original_name": "Gigabyte GA-H81M-DS2 Rev1.0 Boardview(PDF).pdf",
+        "size": 66853,
+        "sha256": "faab9c82ffd9c4205451808d277a20674027fc7754bd4c51f97c3fa91f54374e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h81m-ds2-rev1-0-boardview-pd-84c254/Gigabyte_GA-H81M-DS2_Rev1.0_Boardview_PDF.pdf",
+        "asset_id": 928331929
+      }
+    },
     {
       "id": "gigabyte-ga-h81m-ds2-rev-3-0-08bb4b",
       "title": "GIGABYTE GA-H81M-DS2 REV. 3.0",
