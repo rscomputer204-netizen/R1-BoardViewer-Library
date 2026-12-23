@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:01Z",
+  "updated": "2026-12-23T10:30:12Z",
   "models": [
+    {
+      "id": "213210-1-odin-h-adl-h-gn20-p-sch-1c5a61",
+      "title": "213210-1 Odin-H_ADL-H_GN20-P_SCH",
+      "description": "",
+      "added": "2026-12-23T10:30:07Z",
+      "updated": "2026-12-23T10:30:07Z",
+      "release_id": 494400498,
+      "tag": "m-213210-1-odin-h-adl-h-gn20-p-sch-1c5a61",
+      "board": null,
+      "pdf": {
+        "name": "213210-1_Odin-H_ADL-H_GN20-P_SCH.pdf",
+        "original_name": "213210-1 Odin-H_ADL-H_GN20-P_SCH.pdf",
+        "size": 10724496,
+        "sha256": "0bd1d1f2296da8e4cffcd4285b335ccd22b3e34fc5a3d6b57182e5f178a46304",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-213210-1-odin-h-adl-h-gn20-p-sch-1c5a61/213210-1_Odin-H_ADL-H_GN20-P_SCH.pdf",
+        "asset_id": 927338461
+      }
+    },
     {
       "id": "213210-1-bv-e84541",
       "title": "213210-1 BV",
