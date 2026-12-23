@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:08:45Z",
+  "updated": "2026-12-23T07:08:53Z",
   "models": [
+    {
+      "id": "as8942-as8943-5acea0",
+      "title": "AS8942, AS8943",
+      "description": "",
+      "added": "2026-12-23T07:08:50Z",
+      "updated": "2026-12-23T07:08:50Z",
+      "release_id": 494158629,
+      "tag": "m-as8942-as8943-5acea0",
+      "board": null,
+      "pdf": {
+        "name": "AS8942_AS8943.pdf",
+        "original_name": "AS8942, AS8943.pdf",
+        "size": 856584,
+        "sha256": "4631c7c14b4eb9d263963beca1b0a2d13736e772a94522cf30442cf059e21793",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-as8942-as8943-5acea0/AS8942_AS8943.pdf",
+        "asset_id": 926418098
+      }
+    },
     {
       "id": "as-6920-kilimanjaro-a3c010",
       "title": "AS_6920_Kilimanjaro",
