@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:36:21Z",
+  "updated": "2026-12-23T10:36:30Z",
   "models": [
+    {
+      "id": "compal-ls-d671p-r10-boardview-56a632",
+      "title": "COMPAL LS-D671P-R10 (BOARDVIEW)",
+      "description": "",
+      "added": "2026-12-23T10:36:26Z",
+      "updated": "2026-12-23T10:36:26Z",
+      "release_id": 494409852,
+      "tag": "m-compal-ls-d671p-r10-boardview-56a632",
+      "board": {
+        "name": "COMPAL_LS-D671P-R10_BOARDVIEW.bdv",
+        "original_name": "COMPAL LS-D671P-R10 (BOARDVIEW).bdv",
+        "size": 25426,
+        "sha256": "854457427c85fbe7d8710826a0fe49310fe1d01adaff48a6dd6131047e629f06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-d671p-r10-boardview-56a632/COMPAL_LS-D671P-R10_BOARDVIEW.bdv",
+        "asset_id": 927371722
+      },
+      "pdf": null
+    },
     {
       "id": "compal-la-j171p-pdf-73fcfb",
       "title": "COMPAL LA-J171P PDF",
