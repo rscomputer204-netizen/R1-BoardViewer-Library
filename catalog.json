@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:50:02Z",
+  "updated": "2026-12-23T10:50:12Z",
   "models": [
+    {
+      "id": "dell-inspiron-15r-5521-la-9104p-rev-1-0-0ec017",
+      "title": "Dell Inspiron 15R 5521 LA-9104P Rev 1.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:50:08Z",
+      "updated": "2026-12-23T10:50:08Z",
+      "release_id": 494426729,
+      "tag": "m-dell-inspiron-15r-5521-la-9104p-rev-1-0-0ec017",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15R_5521_LA-9104P_Rev_1.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 15R 5521 LA-9104P Rev 1.0 Schematics.pdf",
+        "size": 1494535,
+        "sha256": "39f2101d1dd18808503efaf38cb8afc03ddcca4d0bb043cc1ae344f8cc62c51c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15r-5521-la-9104p-rev-1-0-0ec017/Dell_Inspiron_15R_5521_LA-9104P_Rev_1.0_Schematics.pdf",
+        "asset_id": 927438439
+      }
+    },
     {
       "id": "dell-inspiron-15r-5521-la-9101p-rev-0-4-352307",
       "title": "Dell Inspiron 15R 5521 LA-9101P Rev 0.4 Schematics",
