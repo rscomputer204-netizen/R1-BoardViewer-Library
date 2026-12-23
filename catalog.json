@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:26:40Z",
+  "updated": "2026-12-23T15:26:53Z",
   "models": [
+    {
+      "id": "hp-pavilion-zd8000-quanta-nt2-rev-2b-sch-7ccff0",
+      "title": "HP Pavilion zd8000 Quanta NT2 Rev 2B Schematics",
+      "description": "",
+      "added": "2026-12-23T15:26:48Z",
+      "updated": "2026-12-23T15:26:48Z",
+      "release_id": 494799967,
+      "tag": "m-hp-pavilion-zd8000-quanta-nt2-rev-2b-sch-7ccff0",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_zd8000_Quanta_NT2_Rev_2B_Schematics.pdf",
+        "original_name": "HP Pavilion zd8000 Quanta NT2 Rev 2B Schematics.pdf",
+        "size": 981814,
+        "sha256": "c7cbd8926fc930a075f1e5eaa8af9cbd94a0c366a0af9eb3da97209edd62dfdf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-zd8000-quanta-nt2-rev-2b-sch-7ccff0/HP_Pavilion_zd8000_Quanta_NT2_Rev_2B_Schematics.pdf",
+        "asset_id": 928796637
+      }
+    },
     {
       "id": "hp-pavilion-zd7000-quanta-nt1-rev-1a-sch-72b926",
       "title": "HP Pavilion zd7000 Quanta NT1 Rev 1A Schematics",
