@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:58:25Z",
+  "updated": "2026-12-23T18:58:37Z",
   "models": [
+    {
+      "id": "macbook-pro-13-a1708-820-00875-d10423",
+      "title": "MacBook Pro 13 A1708 820-00875",
+      "description": "",
+      "added": "2026-12-23T18:58:32Z",
+      "updated": "2026-12-23T18:58:32Z",
+      "release_id": 495081206,
+      "tag": "m-macbook-pro-13-a1708-820-00875-d10423",
+      "board": {
+        "name": "MacBook_Pro_13_A1708_820-00875.brd",
+        "original_name": "MacBook Pro 13 A1708 820-00875.brd",
+        "size": 635266,
+        "sha256": "40fbb87ed6e9da00f82a749a53cade3184573fabe4ab416132401f09a4e94f17",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-macbook-pro-13-a1708-820-00875-d10423/MacBook_Pro_13_A1708_820-00875.brd",
+        "asset_id": 929853006
+      },
+      "pdf": null
+    },
     {
       "id": "dc-jack-power-audio-board-820-3053-a-boa-c8fd33",
       "title": "DC Jack Power Audio Board 820-3053-A BoardView",
