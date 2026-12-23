@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:02:42Z",
+  "updated": "2026-12-23T15:02:54Z",
   "models": [
+    {
+      "id": "hp-elitebook-x360-1040-g8-compal-gpm30-g-0636ee",
+      "title": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev 1.0",
+      "description": "",
+      "added": "2026-12-23T15:02:51Z",
+      "updated": "2026-12-23T15:02:51Z",
+      "release_id": 494765219,
+      "tag": "m-hp-elitebook-x360-1040-g8-compal-gpm30-g-0636ee",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev_1.0.pdf",
+        "original_name": "HP EliteBook x360 1040 G8 Compal GPM30_GPM40 LA-J443P Rev 1.0.pdf",
+        "size": 3889201,
+        "sha256": "18af28ed94830c40a40fb29c7a65e8c6e2fd4fe933c7204f5a96a25b97a075fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-x360-1040-g8-compal-gpm30-g-0636ee/HP_EliteBook_x360_1040_G8_Compal_GPM30_GPM40_LA-J443P_Rev_1.0.pdf",
+        "asset_id": 928673432
+      }
+    },
     {
       "id": "hp-elitebook-folio-9470m-6050a2514101-sc-d88944",
       "title": "HP Elitebook folio 9470m 6050A2514101 Schematics",
