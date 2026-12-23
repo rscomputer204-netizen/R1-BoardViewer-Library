@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:56Z",
+  "updated": "2026-12-23T07:25:04Z",
   "models": [
+    {
+      "id": "asus-f9j-rev2-00-schematic-diagram-ef74f8",
+      "title": "ASUS F9J Rev2.00 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:25:01Z",
+      "updated": "2026-12-23T07:25:01Z",
+      "release_id": 494179033,
+      "tag": "m-asus-f9j-rev2-00-schematic-diagram-ef74f8",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F9J_Rev2.00_Schematic_Diagram.pdf",
+        "original_name": "ASUS F9J Rev2.00 Schematic Diagram.pdf",
+        "size": 839737,
+        "sha256": "d01562b379105fd2a817ad53a837eac2b884aceaa789164c5a625ac0a1fbe741",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f9j-rev2-00-schematic-diagram-ef74f8/ASUS_F9J_Rev2.00_Schematic_Diagram.pdf",
+        "asset_id": 926487612
+      }
+    },
     {
       "id": "asus-f9dc-rev-2-1-0ce29f",
       "title": "ASUS F9DC REV 2.1",
