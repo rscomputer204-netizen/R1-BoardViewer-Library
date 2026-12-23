@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:51:39Z",
+  "updated": "2026-12-23T13:51:51Z",
   "models": [
+    {
+      "id": "gigabyte-ga-h55-usb3-rev-1-01-0fb667",
+      "title": "GIGABYTE GA-H55-USB3 REV. 1.01",
+      "description": "",
+      "added": "2026-12-23T13:51:46Z",
+      "updated": "2026-12-23T13:51:46Z",
+      "release_id": 494663353,
+      "tag": "m-gigabyte-ga-h55-usb3-rev-1-01-0fb667",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-H55-USB3_REV._1.01.pdf",
+        "original_name": "GIGABYTE GA-H55-USB3 REV. 1.01.pdf",
+        "size": 1346817,
+        "sha256": "2e5d476bbf3ebf0081d07d8abdc2a8a9e52d96213aaaa408f4e753643904405b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-h55-usb3-rev-1-01-0fb667/GIGABYTE_GA-H55-USB3_REV._1.01.pdf",
+        "asset_id": 928316453
+      }
+    },
     {
       "id": "gigabyte-ga-gc330ud-rev-1-0-ed6fa9",
       "title": "GIGABYTE GA-GC330UD REV. 1.0",
