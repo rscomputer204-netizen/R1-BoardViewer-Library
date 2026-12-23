@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:20:52Z",
+  "updated": "2026-12-23T14:21:03Z",
   "models": [
+    {
+      "id": "compal-la-d641p-r1-a-624b4e",
+      "title": "COMPAL LA-D641P R1.A",
+      "description": "",
+      "added": "2026-12-23T14:20:58Z",
+      "updated": "2026-12-23T14:20:58Z",
+      "release_id": 494704421,
+      "tag": "m-compal-la-d641p-r1-a-624b4e",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LA-D641P_R1.A.pdf",
+        "original_name": "COMPAL LA-D641P R1.A.pdf",
+        "size": 1501035,
+        "sha256": "7639a3a41bf510214579d151f598d613a8c74ea25ff027f32843846ab1bf6db2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-d641p-r1-a-624b4e/COMPAL_LA-D641P_R1.A.pdf",
+        "asset_id": 928463160
+      }
+    },
     {
       "id": "compal-la-d101p-r1-0-d4c4ff",
       "title": "COMPAL LA-D101P R1.0",
