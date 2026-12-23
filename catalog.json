@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:20:32Z",
+  "updated": "2026-12-23T19:20:45Z",
   "models": [
+    {
+      "id": "asrock-h310m-hdv-m-2-1-02-70-mxb720-a01-1d7147",
+      "title": "Asrock H310M-HDV M.2_1.02(70-MXB720-A01)",
+      "description": "",
+      "added": "2026-12-23T19:20:40Z",
+      "updated": "2026-12-23T19:20:40Z",
+      "release_id": 495108943,
+      "tag": "m-asrock-h310m-hdv-m-2-1-02-70-mxb720-a01-1d7147",
+      "board": {
+        "name": "Asrock_H310M-HDV_M.2_1.02_70-MXB720-A01.fz",
+        "original_name": "Asrock H310M-HDV M.2_1.02(70-MXB720-A01).fz",
+        "size": 306771,
+        "sha256": "11bc06314a4178ad4ae7d558d6b4831e6b5273548b8c1502e9c8c77bf5e1acbf",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asrock-h310m-hdv-m-2-1-02-70-mxb720-a01-1d7147/Asrock_H310M-HDV_M.2_1.02_70-MXB720-A01.fz",
+        "asset_id": 929960000
+      },
+      "pdf": null
+    },
     {
       "id": "asrock-h310cm-hdv-m-2-1-01-70-mxb8m0-a01-32b5af",
       "title": "Asrock H310CM-HDV M.2_1.01(70-MXB8M0-A01)",
