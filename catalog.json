@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:48Z",
+  "updated": "2026-12-23T07:34:58Z",
   "models": [
+    {
+      "id": "asus-k75v-k75vj-qcl70-la-8222p-rev1-0-sc-1f8cdd",
+      "title": "Asus K75V K75VJ QCL70 LA-8222P Rev1.0 schematic",
+      "description": "",
+      "added": "2026-12-23T07:34:54Z",
+      "updated": "2026-12-23T07:34:54Z",
+      "release_id": 494189388,
+      "tag": "m-asus-k75v-k75vj-qcl70-la-8222p-rev1-0-sc-1f8cdd",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K75V_K75VJ_QCL70_LA-8222P_Rev1.0_schematic.pdf",
+        "original_name": "Asus K75V K75VJ QCL70 LA-8222P Rev1.0 schematic.pdf",
+        "size": 955061,
+        "sha256": "d8992ef8292783cb41086a20868e43918cbf4cb508f62520aac32e71ca57e86a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k75v-k75vj-qcl70-la-8222p-rev1-0-sc-1f8cdd/Asus_K75V_K75VJ_QCL70_LA-8222P_Rev1.0_schematic.pdf",
+        "asset_id": 926532958
+      }
+    },
     {
       "id": "asus-k75d-k75de-qml70-la-8371p-rev0-2-sc-2a1507",
       "title": "Asus K75D K75DE QML70 LA-8371P Rev0.2 schematic",
