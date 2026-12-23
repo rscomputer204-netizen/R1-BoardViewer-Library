@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:50:42Z",
+  "updated": "2026-12-23T13:50:53Z",
   "models": [
+    {
+      "id": "gigabyte-ga-g31m-s2l-r102-f96119",
+      "title": "GIGABYTE GA-G31M-S2L R102",
+      "description": "",
+      "added": "2026-12-23T13:50:48Z",
+      "updated": "2026-12-23T13:50:48Z",
+      "release_id": 494661987,
+      "tag": "m-gigabyte-ga-g31m-s2l-r102-f96119",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-G31M-S2L_R102.pdf",
+        "original_name": "GIGABYTE GA-G31M-S2L R102.pdf",
+        "size": 991856,
+        "sha256": "f1280f58651f1f3d10504872207b16bd21b3e856056d94305b400cab017bdfcb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-g31m-s2l-r102-f96119/GIGABYTE_GA-G31M-S2L_R102.pdf",
+        "asset_id": 928310781
+      }
+    },
     {
       "id": "gigabyte-ga-g31m-s2c-r1-11-83710d",
       "title": "GIGABYTE GA-G31M-S2C R1.11",
