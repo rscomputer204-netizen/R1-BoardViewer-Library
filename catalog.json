@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:03:32Z",
+  "updated": "2026-12-23T14:03:44Z",
   "models": [
+    {
+      "id": "gigabyte-ga-x58-usb3-rev-1-01-0d8425",
+      "title": "GIGABYTE GA-X58-USB3 REV. 1.01",
+      "description": "",
+      "added": "2026-12-23T14:03:39Z",
+      "updated": "2026-12-23T14:03:39Z",
+      "release_id": 494679838,
+      "tag": "m-gigabyte-ga-x58-usb3-rev-1-01-0d8425",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-X58-USB3_REV._1.01.pdf",
+        "original_name": "GIGABYTE GA-X58-USB3 REV. 1.01.pdf",
+        "size": 2144367,
+        "sha256": "23fde6fdc2691c12be6df0749fa7c84fb91c201cfb4c605612897a3caf28067f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-x58-usb3-rev-1-01-0d8425/GIGABYTE_GA-X58-USB3_REV._1.01.pdf",
+        "asset_id": 928373875
+      }
+    },
     {
       "id": "gigabyte-ga-x48-dq6-rev-1-11-boardview-p-da7872",
       "title": "Gigabyte GA-X48-DQ6 Rev.1.11 BoardView PDF",
