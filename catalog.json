@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:13:59Z",
+  "updated": "2026-12-23T07:14:06Z",
   "models": [
+    {
+      "id": "asus-a7s-troubleshooting-guide-0acb7e",
+      "title": "Asus A7S Troubleshooting Guide",
+      "description": "",
+      "added": "2026-12-23T07:14:03Z",
+      "updated": "2026-12-23T07:14:03Z",
+      "release_id": 494167864,
+      "tag": "m-asus-a7s-troubleshooting-guide-0acb7e",
+      "board": null,
+      "pdf": {
+        "name": "Asus_A7S_Troubleshooting_Guide.pdf",
+        "original_name": "Asus A7S Troubleshooting Guide.pdf",
+        "size": 507570,
+        "sha256": "4031a901b9c2c5719d93a2880fe871680b3dab41e50264e6025d936b4f958964",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-a7s-troubleshooting-guide-0acb7e/Asus_A7S_Troubleshooting_Guide.pdf",
+        "asset_id": 926440713
+      }
+    },
     {
       "id": "asus-a7s-rev1-0-schematic-0d5b98",
       "title": "Asus A7S Rev1.0 Schematic",
