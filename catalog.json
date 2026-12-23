@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:37:41Z",
+  "updated": "2026-12-23T18:37:55Z",
   "models": [
+    {
+      "id": "fh5vq-la-j812p-rev-1a-bdv-6721d4",
+      "title": "FH5VQ LA-J812P (REV 1A) (BDV)",
+      "description": "",
+      "added": "2026-12-23T18:37:50Z",
+      "updated": "2026-12-23T18:37:50Z",
+      "release_id": 495053639,
+      "tag": "m-fh5vq-la-j812p-rev-1a-bdv-6721d4",
+      "board": {
+        "name": "FH5VQ_LA-J812P_REV_1A_BDV.bdv",
+        "original_name": "FH5VQ LA-J812P (REV 1A) (BDV).bdv",
+        "size": 1398865,
+        "sha256": "713a30c72055457586b3e3bb06000a2181972a91092339820cf4d32db2b4946c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-fh5vq-la-j812p-rev-1a-bdv-6721d4/FH5VQ_LA-J812P_REV_1A_BDV.bdv",
+        "asset_id": 929757031
+      },
+      "pdf": null
+    },
     {
       "id": "eh7lw-la-h792p-rev-1a-eh7lw-eh5lw-fh5tw-414603",
       "title": "EH7LW LA-H792P Rev 1A EH7LW EH5LW FH5TW EH7LC EH5LC UMA REV 2.0",
