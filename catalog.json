@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:01:15Z",
+  "updated": "2026-12-23T14:01:27Z",
   "models": [
+    {
+      "id": "gigabyte-ga-q77m-d2h-rev-1-01-571e9b",
+      "title": "GIGABYTE GA-Q77M-D2H REV 1.01",
+      "description": "",
+      "added": "2026-12-23T14:01:21Z",
+      "updated": "2026-12-23T14:01:21Z",
+      "release_id": 494676518,
+      "tag": "m-gigabyte-ga-q77m-d2h-rev-1-01-571e9b",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-Q77M-D2H_REV_1.01.pdf",
+        "original_name": "GIGABYTE GA-Q77M-D2H REV 1.01.pdf",
+        "size": 1808710,
+        "sha256": "0192078cbbbd8fd8a07a401053a42090bfce9fa663c636374daba59253bac5df",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-q77m-d2h-rev-1-01-571e9b/GIGABYTE_GA-Q77M-D2H_REV_1.01.pdf",
+        "asset_id": 928362057
+      }
+    },
     {
       "id": "gigabyte-ga-p41t-d3p-rev-1-31-311d80",
       "title": "GIGABYTE GA-P41T-D3P REV 1.31",
