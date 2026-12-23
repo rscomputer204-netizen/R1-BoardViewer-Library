@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:09:49Z",
+  "updated": "2026-12-23T13:09:58Z",
   "models": [
+    {
+      "id": "ga-h55m-s2v-r141-pdf-3551b0",
+      "title": "GA-H55M-S2V_R141 PDF",
+      "description": "",
+      "added": "2026-12-23T13:09:54Z",
+      "updated": "2026-12-23T13:09:54Z",
+      "release_id": 494604733,
+      "tag": "m-ga-h55m-s2v-r141-pdf-3551b0",
+      "board": null,
+      "pdf": {
+        "name": "GA-H55M-S2V_R141_PDF.pdf",
+        "original_name": "GA-H55M-S2V_R141 PDF .pdf",
+        "size": 923371,
+        "sha256": "618c53f9e785e382127f7e1fde41bb2d68d86ab398463ccd7706b6ae6cb059c6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ga-h55m-s2v-r141-pdf-3551b0/GA-H55M-S2V_R141_PDF.pdf",
+        "asset_id": 928106869
+      }
+    },
     {
       "id": "ga-g41mt-s2-1-3-5522d8",
       "title": "GA-G41MT-S2-1.3",
