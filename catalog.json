@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:01:30Z",
+  "updated": "2026-12-23T16:01:42Z",
   "models": [
+    {
+      "id": "quanta-fl5-mariana-3-0-rev-1a-lenovo-ide-13fefd",
+      "title": "QUANTA FL5 MARIANA 3.0 REV 1A (LENOVO IDEAPAD S10-3)",
+      "description": "",
+      "added": "2026-12-23T16:01:37Z",
+      "updated": "2026-12-23T16:01:37Z",
+      "release_id": 494848875,
+      "tag": "m-quanta-fl5-mariana-3-0-rev-1a-lenovo-ide-13fefd",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_FL5_MARIANA_3.0_REV_1A_LENOVO_IDEAPAD_S10-3.pdf",
+        "original_name": "QUANTA FL5 MARIANA 3.0 REV 1A (LENOVO IDEAPAD S10-3).pdf",
+        "size": 988280,
+        "sha256": "895845a37447e5f44aa291e913f2483af887c4673562e0375089701f91756df3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-fl5-mariana-3-0-rev-1a-lenovo-ide-13fefd/QUANTA_FL5_MARIANA_3.0_REV_1A_LENOVO_IDEAPAD_S10-3.pdf",
+        "asset_id": 928975622
+      }
+    },
     {
       "id": "quanta-fj1-rev-1a-2f496f",
       "title": "QUANTA FJ1 REV 1A",
