@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:09:36Z",
+  "updated": "2026-12-23T15:09:46Z",
   "models": [
+    {
+      "id": "hp-mini-110-inventec-6050a2262301-mb-a03-0b9742",
+      "title": "HP Mini 110 Inventec 6050A2262301-MB-A03 BIXBY1.1 MV Rev A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:09:42Z",
+      "updated": "2026-12-23T15:09:42Z",
+      "release_id": 494775268,
+      "tag": "m-hp-mini-110-inventec-6050a2262301-mb-a03-0b9742",
+      "board": null,
+      "pdf": {
+        "name": "HP_Mini_110_Inventec_6050A2262301-MB-A03_BIXBY1.1_MV_Rev_A_Schematics.pdf",
+        "original_name": "HP Mini 110 Inventec 6050A2262301-MB-A03 BIXBY1.1 MV Rev A Schematics.pdf",
+        "size": 736453,
+        "sha256": "010b19628b5a0aef8be7d9b5a0c5ec67fd853d4f37044e0ef518c07b56bbd7e5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-mini-110-inventec-6050a2262301-mb-a03-0b9742/HP_Mini_110_Inventec_6050A2262301-MB-A03_BIXBY1.1_MV_Rev_A_Schematics.pdf",
+        "asset_id": 928710191
+      }
+    },
     {
       "id": "hp-hdx9000-inventec-orion-vcc-peg-rev-x0-626bcf",
       "title": "HP HDX9000 Inventec ORION VCC_PEG Rev X01 Schematics",
