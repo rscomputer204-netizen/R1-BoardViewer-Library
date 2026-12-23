@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:05:31Z",
+  "updated": "2026-12-23T08:05:39Z",
   "models": [
+    {
+      "id": "asus-k42jr-rev-2-0-sch-22954d",
+      "title": "asus_k42jr_rev_2-0_sch",
+      "description": "",
+      "added": "2026-12-23T08:05:36Z",
+      "updated": "2026-12-23T08:05:36Z",
+      "release_id": 494220855,
+      "tag": "m-asus-k42jr-rev-2-0-sch-22954d",
+      "board": null,
+      "pdf": {
+        "name": "asus_k42jr_rev_2-0_sch.pdf",
+        "original_name": "asus_k42jr_rev_2-0_sch.pdf",
+        "size": 2411018,
+        "sha256": "34c269b41b29c513d77139c478e17f3ab86a8c9404f4f63a4c9691b8bdca2a26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k42jr-rev-2-0-sch-22954d/asus_k42jr_rev_2-0_sch.pdf",
+        "asset_id": 926662888
+      }
+    },
     {
       "id": "asus-k40ij-k50ij-r2-0-schematics-08f83d",
       "title": "asus_k40ij,_k50ij_r2.0_schematics",
