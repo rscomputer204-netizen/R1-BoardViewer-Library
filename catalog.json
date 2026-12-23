@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:56:13Z",
+  "updated": "2026-12-23T14:56:26Z",
   "models": [
+    {
+      "id": "hp-dv6-7000-goya-balen-11254-3-d475de",
+      "title": "HP DV6-7000 GOYA BALEN 11254-3",
+      "description": "",
+      "added": "2026-12-23T14:56:22Z",
+      "updated": "2026-12-23T14:56:22Z",
+      "release_id": 494755602,
+      "tag": "m-hp-dv6-7000-goya-balen-11254-3-d475de",
+      "board": null,
+      "pdf": {
+        "name": "HP_DV6-7000_GOYA_BALEN_11254-3.pdf",
+        "original_name": "HP DV6-7000 GOYA BALEN 11254-3.pdf",
+        "size": 2087187,
+        "sha256": "476d175139a5e6c091457a468ec6b797295ef770ea8a555bca9ecaea7172bbe1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-dv6-7000-goya-balen-11254-3-d475de/HP_DV6-7000_GOYA_BALEN_11254-3.pdf",
+        "asset_id": 928639753
+      }
+    },
     {
       "id": "hp-dv6-dv7-quanta-up6-7-da0up6mb6e0-disc-6fec30",
       "title": "HP DV6 DV7 Quanta UP6_7 DA0UP6MB6E0 Discerte Rev 1A Schematics",
