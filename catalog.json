@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:08:34Z",
+  "updated": "2026-12-23T08:08:43Z",
   "models": [
+    {
+      "id": "asus-p701-unlocked-c9a7d9",
+      "title": "asus-p701-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:08:39Z",
+      "updated": "2026-12-23T08:08:39Z",
+      "release_id": 494224028,
+      "tag": "m-asus-p701-unlocked-c9a7d9",
+      "board": null,
+      "pdf": {
+        "name": "asus-p701-unlocked.pdf",
+        "original_name": "asus-p701-unlocked.pdf",
+        "size": 702597,
+        "sha256": "ac5efe12fd01bbc56a8e1cfbfcd3175fb6e05a96badfdf10f57231caf395d04e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-p701-unlocked-c9a7d9/asus-p701-unlocked.pdf",
+        "asset_id": 926676582
+      }
+    },
     {
       "id": "asus-p701-lcd-inverter-unlocked-a45948",
       "title": "asus-p701-lcd-inverter-unlocked",
