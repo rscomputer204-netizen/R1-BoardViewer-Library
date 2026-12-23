@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:28:13Z",
+  "updated": "2026-12-23T14:28:25Z",
   "models": [
+    {
+      "id": "hp-brittle-mb-13-15256-1-pdf-abb17a",
+      "title": "HP brittle mb 13 15256-1 PDF",
+      "description": "",
+      "added": "2026-12-23T14:28:21Z",
+      "updated": "2026-12-23T14:28:21Z",
+      "release_id": 494714935,
+      "tag": "m-hp-brittle-mb-13-15256-1-pdf-abb17a",
+      "board": null,
+      "pdf": {
+        "name": "HP_brittle_mb_13_15256-1_PDF.pdf",
+        "original_name": "HP  brittle mb 13 15256-1 PDF .pdf",
+        "size": 2372405,
+        "sha256": "f598872376fe7d32549d20e14afd096a911cad60d68ebf0aa8449d5af9584ee8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-brittle-mb-13-15256-1-pdf-abb17a/HP_brittle_mb_13_15256-1_PDF.pdf",
+        "asset_id": 928500845
+      }
+    },
     {
       "id": "hedwig02-6050a3285801-mb-a01-2c8cc6",
       "title": "HEDWIG02-6050A3285801-MB-A01",
