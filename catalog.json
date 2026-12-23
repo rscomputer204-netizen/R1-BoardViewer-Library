@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:17:38Z",
+  "updated": "2026-12-23T15:17:50Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-intel-compal-la-4105p-re-9667b2",
+      "title": "hp Pavilion dv4 intel Compal LA-4105P Rev 1.4 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:17:45Z",
+      "updated": "2026-12-23T15:17:45Z",
+      "release_id": 494786898,
+      "tag": "m-hp-pavilion-dv4-intel-compal-la-4105p-re-9667b2",
+      "board": null,
+      "pdf": {
+        "name": "hp_Pavilion_dv4_intel_Compal_LA-4105P_Rev_1.4_Schematics.pdf",
+        "original_name": "hp Pavilion dv4 intel Compal LA-4105P Rev 1.4 Schematics.pdf",
+        "size": 1310725,
+        "sha256": "220a1143660522147bf4cff8bb0409daff13a0ada2c1a44694ac977d8e4928bc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-intel-compal-la-4105p-re-9667b2/hp_Pavilion_dv4_intel_Compal_LA-4105P_Rev_1.4_Schematics.pdf",
+        "asset_id": 928750526
+      }
+    },
     {
       "id": "hp-pavilion-dv4-compaq-presario-cq41-com-aa9c37",
       "title": "HP Pavilion DV4 Compaq Presario CQ41 Compal LA-4106P UMA Rev 1.0 Schematics",
