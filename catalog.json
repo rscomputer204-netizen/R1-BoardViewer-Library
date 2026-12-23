@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:54:10Z",
+  "updated": "2026-12-23T18:54:21Z",
   "models": [
+    {
+      "id": "apple-macbook-air-a1304-820-2375-820-237-722be4",
+      "title": "Apple MacBook Air A1304 820-2375, 820-2375-A, 820-2375-B BoardView",
+      "description": "",
+      "added": "2026-12-23T18:54:17Z",
+      "updated": "2026-12-23T18:54:17Z",
+      "release_id": 495075944,
+      "tag": "m-apple-macbook-air-a1304-820-2375-820-237-722be4",
+      "board": {
+        "name": "Apple_MacBook_Air_A1304_820-2375_820-2375-A_820-2375-B_BoardView.brd",
+        "original_name": "Apple MacBook Air A1304 820-2375, 820-2375-A, 820-2375-B BoardView.brd",
+        "size": 424690,
+        "sha256": "8adaa55fa61866a7048c1472d38744e89b71fb3cdfce708a78a6e9f3fc299798",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-air-a1304-820-2375-820-237-722be4/Apple_MacBook_Air_A1304_820-2375_820-2375-A_820-2375-B_BoardView.brd",
+        "asset_id": 929832382
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-a1237-820-2179-boaedvi-5b7391",
       "title": "Apple Macbook Air A1237 820-2179 BoaedView",
