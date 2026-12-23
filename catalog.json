@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:59:32Z",
+  "updated": "2026-12-23T13:59:44Z",
   "models": [
+    {
+      "id": "gigabyte-ga-m55plus-s3g-rev-1-2-34c22c",
+      "title": "GIGABYTE GA-M55PLUS-S3G - REV 1.2",
+      "description": "",
+      "added": "2026-12-23T13:59:38Z",
+      "updated": "2026-12-23T13:59:38Z",
+      "release_id": 494674094,
+      "tag": "m-gigabyte-ga-m55plus-s3g-rev-1-2-34c22c",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-M55PLUS-S3G_-_REV_1.2.pdf",
+        "original_name": "GIGABYTE GA-M55PLUS-S3G - REV 1.2.pdf",
+        "size": 2736957,
+        "sha256": "aab0c71412d975cd8cac248be2dbc3ae46828f029c1daebc1a10836021205c95",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-m55plus-s3g-rev-1-2-34c22c/GIGABYTE_GA-M55PLUS-S3G_-_REV_1.2.pdf",
+        "asset_id": 928353124
+      }
+    },
     {
       "id": "gigabyte-ga-m52l-s3-r1-0-be1303",
       "title": "GIGABYTE GA-M52L-S3 R1.0",
