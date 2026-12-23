@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:20:31Z",
+  "updated": "2026-12-23T07:20:38Z",
   "models": [
+    {
+      "id": "asus-f2j-rev1-1-schematic-8a543d",
+      "title": "ASUS F2J Rev1.1 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:20:35Z",
+      "updated": "2026-12-23T07:20:35Z",
+      "release_id": 494174654,
+      "tag": "m-asus-f2j-rev1-1-schematic-8a543d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F2J_Rev1.1_Schematic.pdf",
+        "original_name": "ASUS F2J Rev1.1 Schematic.pdf",
+        "size": 910682,
+        "sha256": "18c487cf4441fd8d16c342b514caa3fe42e505fd1939f07a79b5ee88e9fb8083",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f2j-rev1-1-schematic-8a543d/ASUS_F2J_Rev1.1_Schematic.pdf",
+        "asset_id": 926468138
+      }
+    },
     {
       "id": "asus-eeepc-1008ha-rev-1-3g-b72bfa",
       "title": "Asus EEEPC 1008ha - Rev 1.3G",
