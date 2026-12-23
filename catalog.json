@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:47:51Z",
+  "updated": "2026-12-23T16:48:01Z",
   "models": [
+    {
+      "id": "04-disassembly-reassembly-33af14",
+      "title": "04_Disassembly & Reassembly",
+      "description": "",
+      "added": "2026-12-23T16:47:57Z",
+      "updated": "2026-12-23T16:47:57Z",
+      "release_id": 494911533,
+      "tag": "m-04-disassembly-reassembly-33af14",
+      "board": null,
+      "pdf": {
+        "name": "04_Disassembly_Reassembly.pdf",
+        "original_name": "04_Disassembly & Reassembly.pdf",
+        "size": 1770749,
+        "sha256": "8aaf3415fd7888725a76b78ae60220ca641dd89950e9979fd48a15d2f32e69fb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-04-disassembly-reassembly-33af14/04_Disassembly_Reassembly.pdf",
+        "asset_id": 929211308
+      }
+    },
     {
       "id": "3-2d231e",
       "title": "3",
