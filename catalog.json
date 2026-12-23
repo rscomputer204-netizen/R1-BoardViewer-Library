@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:29:33Z",
+  "updated": "2026-12-23T14:29:44Z",
   "models": [
+    {
+      "id": "hp-14-bs100tx-quanta-0p1b-da0p1bmb6d0-re-449758",
+      "title": "HP 14-bs100TX Quanta 0P1B DA0P1BMB6D0 RevD KBL R17M_H4G",
+      "description": "",
+      "added": "2026-12-23T14:29:39Z",
+      "updated": "2026-12-23T14:29:39Z",
+      "release_id": 494716673,
+      "tag": "m-hp-14-bs100tx-quanta-0p1b-da0p1bmb6d0-re-449758",
+      "board": null,
+      "pdf": {
+        "name": "HP_14-bs100TX_Quanta_0P1B_DA0P1BMB6D0_RevD_KBL_R17M_H4G.pdf",
+        "original_name": "HP 14-bs100TX Quanta 0P1B DA0P1BMB6D0 RevD KBL R17M_H4G.pdf",
+        "size": 2700906,
+        "sha256": "a14d9752b8e561414efb572ac3f46f8b77e8cdea7db3db2549847e9e549ebc77",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-14-bs100tx-quanta-0p1b-da0p1bmb6d0-re-449758/HP_14-bs100TX_Quanta_0P1B_DA0P1BMB6D0_RevD_KBL_R17M_H4G.pdf",
+        "asset_id": 928507971
+      }
+    },
     {
       "id": "hp-14-bs000-quanta-0p1-da00p1mb6d0-schem-782a69",
       "title": "HP 14-bs000 Quanta 0P1 DA00P1MB6D0 Schematics",
