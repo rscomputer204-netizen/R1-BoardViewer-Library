@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:58:48Z",
+  "updated": "2026-12-23T11:58:59Z",
   "models": [
+    {
+      "id": "la-l246p-60bcd8",
+      "title": "LA-L246P",
+      "description": "",
+      "added": "2026-12-23T11:58:55Z",
+      "updated": "2026-12-23T11:58:55Z",
+      "release_id": 494512138,
+      "tag": "m-la-l246p-60bcd8",
+      "board": {
+        "name": "LA-L246P.cad",
+        "original_name": "LA-L246P.cad",
+        "size": 1869112,
+        "sha256": "86379874de4adb6c7b28438cf0ee7ab1c00fdb58067331d2d8a6b83fdeed0379",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-l246p-60bcd8/LA-L246P.cad",
+        "asset_id": 927769777
+      },
+      "pdf": null
+    },
     {
       "id": "la-k461p-pdf-94c1bb",
       "title": "LA-K461P.pdf",
