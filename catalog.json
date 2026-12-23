@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:07:36Z",
+  "updated": "2026-12-23T08:07:44Z",
   "models": [
+    {
+      "id": "asus-1015p-unlocked-57c708",
+      "title": "asus-1015p-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:07:41Z",
+      "updated": "2026-12-23T08:07:41Z",
+      "release_id": 494222999,
+      "tag": "m-asus-1015p-unlocked-57c708",
+      "board": null,
+      "pdf": {
+        "name": "asus-1015p-unlocked.pdf",
+        "original_name": "asus-1015p-unlocked.pdf",
+        "size": 530398,
+        "sha256": "4a9a827d47e89f639356de1914af95e86c0c278fdbd282e967e32c096dd26318",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1015p-unlocked-57c708/asus-1015p-unlocked.pdf",
+        "asset_id": 926672277
+      }
+    },
     {
       "id": "asus-1015p2-unlocked-68ab1b",
       "title": "asus-1015p2-unlocked",
