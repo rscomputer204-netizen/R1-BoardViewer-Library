@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:04:14Z",
+  "updated": "2026-12-23T11:04:24Z",
   "models": [
+    {
+      "id": "dell-inspiron-m102z-compal-la-7161p-lapt-9d3ac0",
+      "title": "Dell Inspiron M102Z (Compal LA-7161P) Laptop Schematics",
+      "description": "",
+      "added": "2026-12-23T11:04:20Z",
+      "updated": "2026-12-23T11:04:20Z",
+      "release_id": 494444737,
+      "tag": "m-dell-inspiron-m102z-compal-la-7161p-lapt-9d3ac0",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_M102Z_Compal_LA-7161P_Laptop_Schematics.pdf",
+        "original_name": "Dell Inspiron M102Z (Compal LA-7161P) Laptop Schematics.pdf",
+        "size": 737844,
+        "sha256": "9788a787ea9ade4e649c4a7823305135d0a321c3833779bb3c9fb262c19bc36d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-m102z-compal-la-7161p-lapt-9d3ac0/Dell_Inspiron_M102Z_Compal_LA-7161P_Laptop_Schematics.pdf",
+        "asset_id": 927511004
+      }
+    },
     {
       "id": "dell-inspiron-m101z-compal-la-6132p-rev-c26177",
       "title": "Dell Inspiron M101z Compal LA-6132P Rev 1.0 Schematics",
