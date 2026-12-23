@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:49:22Z",
+  "updated": "2026-12-23T10:49:31Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-5548-zavc1-la-b015p-r10-c27c93",
+      "title": "Dell Inspiron 15-5548 ZAVC1 LA-B015P-R10(4G)-1020_FINAL_For DFB",
+      "description": "",
+      "added": "2026-12-23T10:49:28Z",
+      "updated": "2026-12-23T10:49:28Z",
+      "release_id": 494425909,
+      "tag": "m-dell-inspiron-15-5548-zavc1-la-b015p-r10-c27c93",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15-5548_ZAVC1_LA-B015P-R10_4G_-1020_FINAL_For_DFB.pdf",
+        "original_name": "Dell Inspiron 15-5548 ZAVC1 LA-B015P-R10(4G)-1020_FINAL_For DFB.pdf",
+        "size": 1721889,
+        "sha256": "ee64ebadf1f39004edca97f42263c0d7302c25eedc9dee1f5c97bea92c4c4350",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-5548-zavc1-la-b015p-r10-c27c93/Dell_Inspiron_15-5548_ZAVC1_LA-B015P-R10_4G_-1020_FINAL_For_DFB.pdf",
+        "asset_id": 927435274
+      }
+    },
     {
       "id": "dell-inspiron-15-series-4-compal-la-d071-3e3aab",
       "title": "Dell Inspiron 15 series 4 Compal LA-D071P r1.0",
