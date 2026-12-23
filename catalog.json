@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:44:50Z",
+  "updated": "2026-12-23T16:45:03Z",
   "models": [
+    {
+      "id": "00-gt-e2530-cover-1-1-7d9a42",
+      "title": "00-GT-E2530-COVER-1[1]",
+      "description": "",
+      "added": "2026-12-23T16:44:57Z",
+      "updated": "2026-12-23T16:44:57Z",
+      "release_id": 494907483,
+      "tag": "m-00-gt-e2530-cover-1-1-7d9a42",
+      "board": null,
+      "pdf": {
+        "name": "00-GT-E2530-COVER-1_1.pdf",
+        "original_name": "00-GT-E2530-COVER-1[1].pdf",
+        "size": 193021,
+        "sha256": "2e0ebc60959aed7fd99a7d7a2ac68004648ffd712085e84454326c4191ed9989",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-00-gt-e2530-cover-1-1-7d9a42/00-GT-E2530-COVER-1_1.pdf",
+        "asset_id": 929195721
+      }
+    },
     {
       "id": "00-gt-e2121b-cover-1-1-46cd24",
       "title": "00-GT-E2121B-COVER-1[1]",
