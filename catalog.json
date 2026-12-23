@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:58:53Z",
+  "updated": "2026-12-23T07:59:03Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-deluxe-5-5-zs550kl-asus-z-6edc70",
+      "title": "Asus ZenFone 3 Deluxe 5.5 ZS550KL - Asus ZenFone 3 Deluxe ZS550KL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:58:58Z",
+      "updated": "2026-12-23T07:58:58Z",
+      "release_id": 494213617,
+      "tag": "m-asus-zenfone-3-deluxe-5-5-zs550kl-asus-z-6edc70",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Deluxe_5.5_ZS550KL_-_Asus_ZenFone_3_Deluxe_ZS550KL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Deluxe 5.5 ZS550KL - Asus ZenFone 3 Deluxe ZS550KL User Guide.pdf",
+        "size": 1996351,
+        "sha256": "9e27f5160263936b596705b8e6ce27c545199de813c393028bb22ad3edab3183",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-deluxe-5-5-zs550kl-asus-z-6edc70/Asus_ZenFone_3_Deluxe_5.5_ZS550KL_-_Asus_ZenFone_3_Deluxe_ZS550KL_User_Guide.pdf",
+        "asset_id": 926634538
+      }
+    },
     {
       "id": "asus-zenfone-3-5-5-ze552kl-asus-zenfone-36e57b",
       "title": "Asus ZenFone 3 5.5 ZE552KL - Asus ZenFone 3 5.5 ZE552KL User Guide",
