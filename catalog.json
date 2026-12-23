@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:38:03Z",
+  "updated": "2026-12-23T07:38:10Z",
   "models": [
+    {
+      "id": "asus-maximus-viii-impact-repair-guide-a20b28",
+      "title": "Asus Maximus VIII Impact Repair Guide",
+      "description": "",
+      "added": "2026-12-23T07:38:07Z",
+      "updated": "2026-12-23T07:38:07Z",
+      "release_id": 494192471,
+      "tag": "m-asus-maximus-viii-impact-repair-guide-a20b28",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Maximus_VIII_Impact_Repair_Guide.pdf",
+        "original_name": "Asus Maximus VIII Impact Repair Guide.pdf",
+        "size": 2515425,
+        "sha256": "36a1a4f97f67aa9f339696858d6717770a0992de0dcb1548ae6ca422cefdc160",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-maximus-viii-impact-repair-guide-a20b28/Asus_Maximus_VIII_Impact_Repair_Guide.pdf",
+        "asset_id": 926547936
+      }
+    },
     {
       "id": "asus-maximus-viii-extreme-repair-guide-f2ba72",
       "title": "Asus Maximus VIII Extreme Repair Guide",
