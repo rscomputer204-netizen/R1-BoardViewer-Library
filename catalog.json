@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:02:46Z",
+  "updated": "2026-12-23T14:02:58Z",
   "models": [
+    {
+      "id": "gigabyte-ga-vm900m-rev-1-0-737a83",
+      "title": "GIGABYTE GA-VM900M - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T14:02:53Z",
+      "updated": "2026-12-23T14:02:53Z",
+      "release_id": 494678693,
+      "tag": "m-gigabyte-ga-vm900m-rev-1-0-737a83",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-VM900M_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-VM900M - REV 1.0.pdf",
+        "size": 1053312,
+        "sha256": "f05557f679ef32fb65385a5985050a088ed969f684bd93737e0ca97ca87ac26f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-vm900m-rev-1-0-737a83/GIGABYTE_GA-VM900M_-_REV_1.0.pdf",
+        "asset_id": 928369487
+      }
+    },
     {
       "id": "gigabyte-ga-tg965mp-rh-gw-r2-1-d7e035",
       "title": "GIGABYTE GA-TG965MP-RH-GW R2.1",
