@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:21:48Z",
+  "updated": "2026-12-23T08:21:57Z",
   "models": [
+    {
+      "id": "t76j-a6c060",
+      "title": "T76J",
+      "description": "",
+      "added": "2026-12-23T08:21:53Z",
+      "updated": "2026-12-23T08:21:53Z",
+      "release_id": 494238749,
+      "tag": "m-t76j-a6c060",
+      "board": null,
+      "pdf": {
+        "name": "T76J.pdf",
+        "original_name": "T76J.pdf",
+        "size": 4440514,
+        "sha256": "ce86b0530782ae4efb20fe23ad17908f99db9432d077a2a41a6de55364e01280",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-t76j-a6c060/T76J.pdf",
+        "asset_id": 926736621
+      }
+    },
     {
       "id": "t19r-075213",
       "title": "T19R",
