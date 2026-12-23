@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:26:42Z",
+  "updated": "2026-12-23T11:26:59Z",
   "models": [
+    {
+      "id": "dell-latitude-e7250-compal-la-a971p-rev-a2ebe3",
+      "title": "Dell Latitude E7250 Compal LA-A971P Rev 0.3 Schematics",
+      "description": "",
+      "added": "2026-12-23T11:26:51Z",
+      "updated": "2026-12-23T11:26:51Z",
+      "release_id": 494472650,
+      "tag": "m-dell-latitude-e7250-compal-la-a971p-rev-a2ebe3",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_E7250_Compal_LA-A971P_Rev_0.3_Schematics.pdf",
+        "original_name": "Dell Latitude E7250 Compal LA-A971P Rev 0.3 Schematics.pdf",
+        "size": 1004523,
+        "sha256": "ee0202bd41d9b1745fba66d2aaf8566d08a4c85e40eb74c1e4dc33abd78d9ed8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-e7250-compal-la-a971p-rev-a2ebe3/Dell_Latitude_E7250_Compal_LA-A971P_Rev_0.3_Schematics.pdf",
+        "asset_id": 927615646
+      }
+    },
     {
       "id": "dell-latitude-e7240-compal-la-9431p-sche-6e328f",
       "title": "Dell Latitude E7240 Compal LA-9431P Schematics",
