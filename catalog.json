@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:18:38Z",
+  "updated": "2026-12-23T13:18:50Z",
   "models": [
+    {
+      "id": "gigabyte-8simlh-rev-2-1-ed17f3",
+      "title": "GIGABYTE 8SIMLH - REV 2.1",
+      "description": "",
+      "added": "2026-12-23T13:18:45Z",
+      "updated": "2026-12-23T13:18:45Z",
+      "release_id": 494617325,
+      "tag": "m-gigabyte-8simlh-rev-2-1-ed17f3",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_8SIMLH_-_REV_2.1.pdf",
+        "original_name": "GIGABYTE 8SIMLH - REV 2.1.pdf",
+        "size": 695281,
+        "sha256": "a03367398aff6e1750c389a2f3e418a4e9c74812a8fe727d6c9888fe710a1297",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-8simlh-rev-2-1-ed17f3/GIGABYTE_8SIMLH_-_REV_2.1.pdf",
+        "asset_id": 928147746
+      }
+    },
     {
       "id": "gigabyte-8sg667-rev-1-0-b63952",
       "title": "GIGABYTE 8SG667 - REV 1.0",
