@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:27:13Z",
+  "updated": "2026-12-23T08:27:23Z",
   "models": [
+    {
+      "id": "z96jm-rev-1-0-afe307",
+      "title": "Z96Jm_REV_1.0",
+      "description": "",
+      "added": "2026-12-23T08:27:18Z",
+      "updated": "2026-12-23T08:27:18Z",
+      "release_id": 494245373,
+      "tag": "m-z96jm-rev-1-0-afe307",
+      "board": null,
+      "pdf": {
+        "name": "Z96Jm_REV_1.0.pdf",
+        "original_name": "Z96Jm_REV_1.0.pdf",
+        "size": 1373461,
+        "sha256": "5c8532c40746a125aa50a88f8522d4fa3b2c73fa70bbdb6434d9a4afc0f982f6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-z96jm-rev-1-0-afe307/Z96Jm_REV_1.0.pdf",
+        "asset_id": 926761627
+      }
+    },
     {
       "id": "z94rp-3e1320",
       "title": "Z94Rp",
