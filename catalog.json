@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:49:23Z",
+  "updated": "2026-12-23T11:49:33Z",
   "models": [
+    {
+      "id": "dell-xps-17-quanta-gm7c-rev-c-schematics-5a83a4",
+      "title": "Dell XPS 17 Quanta GM7C Rev C Schematics",
+      "description": "",
+      "added": "2026-12-23T11:49:29Z",
+      "updated": "2026-12-23T11:49:29Z",
+      "release_id": 494500302,
+      "tag": "m-dell-xps-17-quanta-gm7c-rev-c-schematics-5a83a4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_XPS_17_Quanta_GM7C_Rev_C_Schematics.pdf",
+        "original_name": "Dell XPS 17 Quanta GM7C Rev C Schematics.pdf",
+        "size": 1243069,
+        "sha256": "3613c67ed795101fbbdd4c360c376822f801ad7b33bc03baeddd5e5b999742f4",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-17-quanta-gm7c-rev-c-schematics-5a83a4/Dell_XPS_17_Quanta_GM7C_Rev_C_Schematics.pdf",
+        "asset_id": 927724371
+      }
+    },
     {
       "id": "dell-xps-17-quanta-gm7-rev-d-schematics-db5569",
       "title": "Dell XPS 17 Quanta GM7 Rev D Schematics",
