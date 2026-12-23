@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:13:04Z",
+  "updated": "2026-12-23T17:13:14Z",
   "models": [
+    {
+      "id": "apc-back-ups-400va-9d09ad",
+      "title": "APC Back-Ups 400VA",
+      "description": "",
+      "added": "2026-12-23T17:13:10Z",
+      "updated": "2026-12-23T17:13:10Z",
+      "release_id": 494944544,
+      "tag": "m-apc-back-ups-400va-9d09ad",
+      "board": null,
+      "pdf": {
+        "name": "APC_Back-Ups_400VA.pdf",
+        "original_name": "APC Back-Ups 400VA.pdf",
+        "size": 123203,
+        "sha256": "4ede4667cb8c42fbd4f58f6c66bb11df1d14afa0095bc4f63a3eadae6a582b63",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-back-ups-400va-9d09ad/APC_Back-Ups_400VA.pdf",
+        "asset_id": 929343958
+      }
+    },
     {
       "id": "apc-back-ups-250-600-smart-ups-450-1500-64b88c",
       "title": "APC BACK-UPS 250-600 SMART-UPS 450-1500",
