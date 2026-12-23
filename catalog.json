@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:54:14Z",
+  "updated": "2026-12-23T16:54:26Z",
   "models": [
+    {
+      "id": "09-electrical-part-list-b6b573",
+      "title": "09_Electrical Part List",
+      "description": "",
+      "added": "2026-12-23T16:54:22Z",
+      "updated": "2026-12-23T16:54:22Z",
+      "release_id": 494919791,
+      "tag": "m-09-electrical-part-list-b6b573",
+      "board": null,
+      "pdf": {
+        "name": "09_Electrical_Part_List.pdf",
+        "original_name": "09_Electrical Part List.pdf",
+        "size": 44809,
+        "sha256": "bb50dd6a8122eab0a332b78f4792f0582acf68a612a7bfc4d6a595762c7204e6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-09-electrical-part-list-b6b573/09_Electrical_Part_List.pdf",
+        "asset_id": 929245373
+      }
+    },
     {
       "id": "8-94e219",
       "title": "8",
