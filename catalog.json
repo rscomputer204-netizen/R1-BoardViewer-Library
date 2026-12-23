@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:05:43Z",
+  "updated": "2026-12-23T17:05:56Z",
   "models": [
+    {
+      "id": "a800-schematics-12fe45",
+      "title": "A800 Schematics",
+      "description": "",
+      "added": "2026-12-23T17:05:51Z",
+      "updated": "2026-12-23T17:05:51Z",
+      "release_id": 494935091,
+      "tag": "m-a800-schematics-12fe45",
+      "board": null,
+      "pdf": {
+        "name": "A800_Schematics.pdf",
+        "original_name": "A800 Schematics.pdf",
+        "size": 2003818,
+        "sha256": "4d5e8881f56c7adc1add14864a8afbef26db0b1c0dc3fa15b246846afe5c85d6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a800-schematics-12fe45/A800_Schematics.pdf",
+        "asset_id": 929306144
+      }
+    },
     {
       "id": "a668-schematic-c43df6",
       "title": "A668_Schematic",
