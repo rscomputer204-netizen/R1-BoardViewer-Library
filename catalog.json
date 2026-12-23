@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:17:52Z",
+  "updated": "2026-12-23T11:18:01Z",
   "models": [
+    {
+      "id": "dell-latitude-d820-quanta-jm6-rev-2a-sch-cd1c8d",
+      "title": "dell latitude d820 Quanta JM6 Rev 2A schematics",
+      "description": "",
+      "added": "2026-12-23T11:17:57Z",
+      "updated": "2026-12-23T11:17:57Z",
+      "release_id": 494461759,
+      "tag": "m-dell-latitude-d820-quanta-jm6-rev-2a-sch-cd1c8d",
+      "board": null,
+      "pdf": {
+        "name": "dell_latitude_d820_Quanta_JM6_Rev_2A_schematics.pdf",
+        "original_name": "dell latitude d820 Quanta JM6 Rev 2A schematics.pdf",
+        "size": 1212994,
+        "sha256": "b81a58de7f4ba4030701358303d3a9078acb9fa0f0d4a98c464bd076ef844950",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d820-quanta-jm6-rev-2a-sch-cd1c8d/dell_latitude_d820_Quanta_JM6_Rev_2A_schematics.pdf",
+        "asset_id": 927575561
+      }
+    },
     {
       "id": "dell-latitude-d810-compal-la-2112-rev-0-100e41",
       "title": "Dell Latitude D810 Compal LA-2112 Rev 0.4 Schematics",
