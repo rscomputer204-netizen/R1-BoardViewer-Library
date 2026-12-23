@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:36:35Z",
+  "updated": "2026-12-23T15:36:53Z",
   "models": [
+    {
+      "id": "hp-probook-5320-5320m-compal-la-6161p-fo-940ef6",
+      "title": "HP ProBook 5320-5320M Compal LA-6161P Fossil2.0 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T15:36:47Z",
+      "updated": "2026-12-23T15:36:47Z",
+      "release_id": 494813977,
+      "tag": "m-hp-probook-5320-5320m-compal-la-6161p-fo-940ef6",
+      "board": null,
+      "pdf": {
+        "name": "HP_ProBook_5320-5320M_Compal_LA-6161P_Fossil2.0_UMA_Schematics.pdf",
+        "original_name": "HP ProBook 5320-5320M Compal LA-6161P Fossil2.0 UMA Schematics.pdf",
+        "size": 772255,
+        "sha256": "c507f2247f54dd1ef7d00f05bc682ff6bcbd6a5eca9f46033220af3de0d6dc33",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-probook-5320-5320m-compal-la-6161p-fo-940ef6/HP_ProBook_5320-5320M_Compal_LA-6161P_Fossil2.0_UMA_Schematics.pdf",
+        "asset_id": 928848600
+      }
+    },
     {
       "id": "hp-probook-5310m-compal-la-5221-fossil-r-03c2fc",
       "title": "HP ProBook 5310M Compal LA-5221 Fossil Rev 0.1 Schematics",
