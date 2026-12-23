@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:36:52Z",
+  "updated": "2026-12-23T07:36:59Z",
   "models": [
+    {
+      "id": "asus-m52v-pegatron-g60vx-rev-r1-2-12857d",
+      "title": "ASUS M52V PEGATRON G60VX REV R1.2",
+      "description": "",
+      "added": "2026-12-23T07:36:56Z",
+      "updated": "2026-12-23T07:36:56Z",
+      "release_id": 494191321,
+      "tag": "m-asus-m52v-pegatron-g60vx-rev-r1-2-12857d",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_M52V_PEGATRON_G60VX_REV_R1.2.pdf",
+        "original_name": "ASUS M52V PEGATRON G60VX REV R1.2 .pdf",
+        "size": 976949,
+        "sha256": "c8b64f21e5278c05a3cb8d5723cac0e8383e21cdabfd35961a5ad41bc2f7dd67",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-m52v-pegatron-g60vx-rev-r1-2-12857d/ASUS_M52V_PEGATRON_G60VX_REV_R1.2.pdf",
+        "asset_id": 926542755
+      }
+    },
     {
       "id": "asus-m52v-g60vx-rev1-2-schematic-diagram-697549",
       "title": "ASUS M52V G60VX Rev1.2 Schematic Diagram",
