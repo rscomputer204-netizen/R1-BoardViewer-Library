@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:46:24Z",
+  "updated": "2026-12-23T10:46:36Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-3521-compal-la-9101p-re-366bd2",
+      "title": "Dell Inspiron 15 3521 Compal LA-9101P Rev 0.4 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:46:30Z",
+      "updated": "2026-12-23T10:46:30Z",
+      "release_id": 494422213,
+      "tag": "m-dell-inspiron-15-3521-compal-la-9101p-re-366bd2",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_3521_Compal_LA-9101P_Rev_0.4_Schematics.pdf",
+        "original_name": "Dell Inspiron 15 3521 Compal LA-9101P Rev 0.4 Schematics.pdf",
+        "size": 1679485,
+        "sha256": "130938a0ffae16228bfe74428f438fe38d4f54147a6bba36d410196c47c53eb9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-3521-compal-la-9101p-re-366bd2/Dell_Inspiron_15_3521_Compal_LA-9101P_Rev_0.4_Schematics.pdf",
+        "asset_id": 927421237
+      }
+    },
     {
       "id": "dell-inspiron-15-3467-3567-15341-1-91n85-72b402",
       "title": "Dell Inspiron 15 3467 3567 15341-1 91N85 VEGAS_Turis SKL_KBL",
