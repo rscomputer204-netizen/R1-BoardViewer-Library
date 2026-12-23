@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:15Z",
+  "updated": "2026-12-23T08:23:25Z",
   "models": [
+    {
+      "id": "u6v-106553",
+      "title": "U6V",
+      "description": "",
+      "added": "2026-12-23T08:23:21Z",
+      "updated": "2026-12-23T08:23:21Z",
+      "release_id": 494240473,
+      "tag": "m-u6v-106553",
+      "board": null,
+      "pdf": {
+        "name": "U6V.pdf",
+        "original_name": "U6V.pdf",
+        "size": 972921,
+        "sha256": "2d1c65705c3746c98e509c8758c6e8671ea7db273986ad7b3d5650ab44468737",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-u6v-106553/U6V.pdf",
+        "asset_id": 926743546
+      }
+    },
     {
       "id": "u5a-bb5b53",
       "title": "U5A",
