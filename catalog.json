@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:21:33Z",
+  "updated": "2026-12-23T17:21:52Z",
   "models": [
+    {
+      "id": "b5712c-service-manual-f6acfd",
+      "title": "B5712C Service Manual",
+      "description": "",
+      "added": "2026-12-23T17:21:41Z",
+      "updated": "2026-12-23T17:21:41Z",
+      "release_id": 494955995,
+      "tag": "m-b5712c-service-manual-f6acfd",
+      "board": null,
+      "pdf": {
+        "name": "B5712C_Service_Manual.pdf",
+        "original_name": "B5712C Service Manual.PDF",
+        "size": 9527636,
+        "sha256": "da4327831a4e754e3bd471ef30d43f4abda2a0ef0e868ec218b1f9ee9ed234b5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-b5712c-service-manual-f6acfd/B5712C_Service_Manual.pdf",
+        "asset_id": 929387637
+      }
+    },
     {
       "id": "b5310-b5310u-service-manual-5d1385",
       "title": "B5310 B5310U Service Manual",
