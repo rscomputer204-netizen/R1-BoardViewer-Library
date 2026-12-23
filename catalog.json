@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:27:06Z",
+  "updated": "2026-12-23T10:27:18Z",
   "models": [
+    {
+      "id": "18440-1-schematic-pdf-81ba99",
+      "title": "18440-1 SCHEMATIC PDF",
+      "description": "",
+      "added": "2026-12-23T10:27:12Z",
+      "updated": "2026-12-23T10:27:12Z",
+      "release_id": 494396998,
+      "tag": "m-18440-1-schematic-pdf-81ba99",
+      "board": null,
+      "pdf": {
+        "name": "18440-1_SCHEMATIC_PDF.pdf",
+        "original_name": "18440-1 SCHEMATIC PDF.pdf",
+        "size": 3516145,
+        "sha256": "123ac6da84a32dd9796a59cf15978557d4d87d37148f34d82816df966f84b6e8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-18440-1-schematic-pdf-81ba99/18440-1_SCHEMATIC_PDF.pdf",
+        "asset_id": 927324892
+      }
+    },
     {
       "id": "15341-1-vegas-skl-u-a00-0627-1-b51864",
       "title": "15341-1 VEGAS_SKL-U_A00_0627_1",
