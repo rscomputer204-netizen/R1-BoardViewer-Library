@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:24:21Z",
+  "updated": "2026-12-23T08:24:30Z",
   "models": [
+    {
+      "id": "v6j-unlocked-865cf2",
+      "title": "v6j-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:24:27Z",
+      "updated": "2026-12-23T08:24:27Z",
+      "release_id": 494241675,
+      "tag": "m-v6j-unlocked-865cf2",
+      "board": null,
+      "pdf": {
+        "name": "v6j-unlocked.pdf",
+        "original_name": "v6j-unlocked.pdf",
+        "size": 856470,
+        "sha256": "cb5e5819a0ab84beb63f84ed9c1c43b76c113430a6d4c69772488f01f6c57ee6",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-v6j-unlocked-865cf2/v6j-unlocked.pdf",
+        "asset_id": 926748542
+      }
+    },
     {
       "id": "ux50-unlocked-1edbd8",
       "title": "ux50-unlocked",
