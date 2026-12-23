@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:25:33Z",
+  "updated": "2026-12-23T13:25:45Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8i848p-l-rev-1-0-36fbfc",
+      "title": "GIGABYTE GA-8I848P-L - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:25:40Z",
+      "updated": "2026-12-23T13:25:40Z",
+      "release_id": 494627136,
+      "tag": "m-gigabyte-ga-8i848p-l-rev-1-0-36fbfc",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8I848P-L_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8I848P-L - REV 1.0.pdf",
+        "size": 1387416,
+        "sha256": "77a0dc7b5d53e19ffb57d74f2e6e475a095a3577e82125efa2b78ccc7c5cd8d3",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8i848p-l-rev-1-0-36fbfc/GIGABYTE_GA-8I848P-L_-_REV_1.0.pdf",
+        "asset_id": 928182637
+      }
+    },
     {
       "id": "gigabyte-ga-8i848p-g-rev-2-01-1fcae3",
       "title": "GIGABYTE GA-8I848P-G - REV 2.01",
