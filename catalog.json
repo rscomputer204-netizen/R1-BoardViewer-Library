@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:05:57Z",
+  "updated": "2026-12-23T07:06:06Z",
   "models": [
+    {
+      "id": "a6g-78a254",
+      "title": "A6G",
+      "description": "",
+      "added": "2026-12-23T07:06:01Z",
+      "updated": "2026-12-23T07:06:01Z",
+      "release_id": 494156069,
+      "tag": "m-a6g-78a254",
+      "board": null,
+      "pdf": {
+        "name": "A6G.pdf",
+        "original_name": "A6G.pdf",
+        "size": 1114336,
+        "sha256": "32fc3e086b506d1d24bb3717eb33724c9e60f4926f1ddfb3af5e922579ab32c1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-a6g-78a254/A6G.pdf",
+        "asset_id": 926406206
+      }
+    },
     {
       "id": "5943g-c4f0b4",
       "title": "5943G",
