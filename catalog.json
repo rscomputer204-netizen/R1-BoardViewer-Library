@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:26:08Z",
+  "updated": "2026-12-23T14:26:19Z",
   "models": [
+    {
+      "id": "dag38dmbcc0-rev-c-pdf-7c0385",
+      "title": "DAG38DMBCC0 REV.C PDF",
+      "description": "",
+      "added": "2026-12-23T14:26:14Z",
+      "updated": "2026-12-23T14:26:14Z",
+      "release_id": 494711837,
+      "tag": "m-dag38dmbcc0-rev-c-pdf-7c0385",
+      "board": null,
+      "pdf": {
+        "name": "DAG38DMBCC0_REV.C_PDF.pdf",
+        "original_name": "DAG38DMBCC0 REV.C PDF .pdf",
+        "size": 2125435,
+        "sha256": "90702a37e0f754256ace0c3b9865e4d748e80218575f135b75d23131c3e727ee",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dag38dmbcc0-rev-c-pdf-7c0385/DAG38DMBCC0_REV.C_PDF.pdf",
+        "asset_id": 928489056
+      }
+    },
     {
       "id": "dag7hgmb8b0-rev-b-quanta-g7h-r1a-pdf-cf8b4e",
       "title": "DAG7HGMB8B0 REV B Quanta G7H R1A PDF",
