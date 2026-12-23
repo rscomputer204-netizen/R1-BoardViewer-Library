@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:19:08Z",
+  "updated": "2026-12-23T15:19:22Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv6-dv7-amd-quanta-ut12-uma-cf2ad5",
+      "title": "HP Pavilion dv6-dv7 AMD Quanta UT12 UMA Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:19:16Z",
+      "updated": "2026-12-23T15:19:16Z",
+      "release_id": 494789123,
+      "tag": "m-hp-pavilion-dv6-dv7-amd-quanta-ut12-uma-cf2ad5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv6-dv7_AMD_Quanta_UT12_UMA_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion dv6-dv7 AMD Quanta UT12 UMA Rev 1A Schematics.pdf",
+        "size": 953479,
+        "sha256": "5825d5bde69775e174acd01f09f363dccc396073eb3cab0e456c04bd513bc040",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv6-dv7-amd-quanta-ut12-uma-cf2ad5/HP_Pavilion_dv6-dv7_AMD_Quanta_UT12_UMA_Rev_1A_Schematics.pdf",
+        "asset_id": 928758640
+      }
+    },
     {
       "id": "hp-pavilion-dv6-dv7-amd-quanta-ut12-disc-b20159",
       "title": "HP Pavilion dv6-dv7 AMD Quanta UT12 Discrete Rev 1A Schematics",
