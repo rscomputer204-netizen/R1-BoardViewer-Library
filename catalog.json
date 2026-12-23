@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:38:16Z",
+  "updated": "2026-12-23T13:38:27Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8vm800m-775-rev-1-0-1d26d2",
+      "title": "GIGABYTE GA-8VM800M-775 - REV 1.0",
+      "description": "",
+      "added": "2026-12-23T13:38:23Z",
+      "updated": "2026-12-23T13:38:23Z",
+      "release_id": 494644750,
+      "tag": "m-gigabyte-ga-8vm800m-775-rev-1-0-1d26d2",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8VM800M-775_-_REV_1.0.pdf",
+        "original_name": "GIGABYTE GA-8VM800M-775 - REV 1.0.pdf",
+        "size": 854324,
+        "sha256": "f4cc79c0895c52097450e39c387e56be5e745acd58e91f540e333d05049fdc3a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8vm800m-775-rev-1-0-1d26d2/GIGABYTE_GA-8VM800M-775_-_REV_1.0.pdf",
+        "asset_id": 928246402
+      }
+    },
     {
       "id": "gigabyte-ga-8vd667-rev-1-1-6f7f27",
       "title": "GIGABYTE GA-8VD667 - REV 1.1",
