@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:35:03Z",
+  "updated": "2026-12-23T17:35:15Z",
   "models": [
+    {
+      "id": "ct10r-6050a2423901-mb-a01-cs-20101216-7d3308",
+      "title": "CT10R 6050A2423901-MB-A01 CS 20101216",
+      "description": "",
+      "added": "2026-12-23T17:35:11Z",
+      "updated": "2026-12-23T17:35:11Z",
+      "release_id": 494973316,
+      "tag": "m-ct10r-6050a2423901-mb-a01-cs-20101216-7d3308",
+      "board": null,
+      "pdf": {
+        "name": "CT10R_6050A2423901-MB-A01_CS_20101216.pdf",
+        "original_name": "CT10R 6050A2423901-MB-A01 CS 20101216.pdf",
+        "size": 3593471,
+        "sha256": "de2174366385c51871bb39ff11437bd918ef356e1267f6f0f833da0f841ab791",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ct10r-6050a2423901-mb-a01-cs-20101216-7d3308/CT10R_6050A2423901-MB-A01_CS_20101216.pdf",
+        "asset_id": 929453933
+      }
+    },
     {
       "id": "cover-ec0f64",
       "title": "Cover",
