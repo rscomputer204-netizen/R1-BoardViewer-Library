@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:06:54Z",
+  "updated": "2026-12-23T11:07:05Z",
   "models": [
+    {
+      "id": "dell-inspiron-n3010-um7b-dis-schematics-2c72fb",
+      "title": "Dell Inspiron N3010 UM7B DIS Schematics",
+      "description": "",
+      "added": "2026-12-23T11:07:01Z",
+      "updated": "2026-12-23T11:07:01Z",
+      "release_id": 494448192,
+      "tag": "m-dell-inspiron-n3010-um7b-dis-schematics-2c72fb",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_N3010_UM7B_DIS_Schematics.pdf",
+        "original_name": "Dell Inspiron N3010 UM7B DIS Schematics.pdf",
+        "size": 950272,
+        "sha256": "094378c00508ab9c6ab8d7b039cffa40c5c905a396340b1601767e6c6f2e1df1",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-n3010-um7b-dis-schematics-2c72fb/Dell_Inspiron_N3010_UM7B_DIS_Schematics.pdf",
+        "asset_id": 927524028
+      }
+    },
     {
       "id": "dell-inspiron-n3010-um7-uma-schematics-6fc0d2",
       "title": "Dell Inspiron N3010 UM7 UMA Schematics",
