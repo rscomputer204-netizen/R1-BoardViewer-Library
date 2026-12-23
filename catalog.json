@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:45:29Z",
+  "updated": "2026-12-23T16:45:40Z",
   "models": [
+    {
+      "id": "01-cover-84d8a1",
+      "title": "01_Cover",
+      "description": "",
+      "added": "2026-12-23T16:45:36Z",
+      "updated": "2026-12-23T16:45:36Z",
+      "release_id": 494908261,
+      "tag": "m-01-cover-84d8a1",
+      "board": null,
+      "pdf": {
+        "name": "01_Cover.pdf",
+        "original_name": "01_Cover.pdf",
+        "size": 59680,
+        "sha256": "fc373c551c12671d5c5d7364b5eb42257db0dbf77ea9b16759cd672f45df2786",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-01-cover-84d8a1/01_Cover.pdf",
+        "asset_id": 929199247
+      }
+    },
     {
       "id": "01-lcfc-jt4c1-jt6c1-nm-e441-schematic-85e906",
       "title": "01 LCFC JT4C1 JT6C1 NM-E441 Schematic",
