@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:57:13Z",
+  "updated": "2026-12-23T15:57:27Z",
   "models": [
+    {
+      "id": "quanta-bd9-dablidmb8e0-rev-e-6e3f4c",
+      "title": "QUANTA BD9 - DABLIDMB8E0 REV E",
+      "description": "",
+      "added": "2026-12-23T15:57:22Z",
+      "updated": "2026-12-23T15:57:22Z",
+      "release_id": 494842906,
+      "tag": "m-quanta-bd9-dablidmb8e0-rev-e-6e3f4c",
+      "board": null,
+      "pdf": {
+        "name": "QUANTA_BD9_-_DABLIDMB8E0_REV_E.pdf",
+        "original_name": "QUANTA BD9 - DABLIDMB8E0 REV E.pdf",
+        "size": 1293739,
+        "sha256": "1517c32babeea08fdb6bf842e1c0972adc92afc5c0a6f052cc91243d87362a46",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-bd9-dablidmb8e0-rev-e-6e3f4c/QUANTA_BD9_-_DABLIDMB8E0_REV_E.pdf",
+        "asset_id": 928953314
+      }
+    },
     {
       "id": "quanta-bd5-rev-1a-e9c62b",
       "title": "QUANTA BD5 REV 1A",
