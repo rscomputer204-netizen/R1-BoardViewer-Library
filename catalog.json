@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:27:14Z",
+  "updated": "2026-12-23T07:27:21Z",
   "models": [
+    {
+      "id": "asus-g752vsk-rev2-0-schematic-100cd8",
+      "title": "Asus G752VSK Rev2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:27:17Z",
+      "updated": "2026-12-23T07:27:17Z",
+      "release_id": 494181312,
+      "tag": "m-asus-g752vsk-rev2-0-schematic-100cd8",
+      "board": null,
+      "pdf": {
+        "name": "Asus_G752VSK_Rev2.0_Schematic.pdf",
+        "original_name": "Asus G752VSK Rev2.0 Schematic.pdf",
+        "size": 3688411,
+        "sha256": "a60b75140c0f2f4c97d4f4dec0b76fca4a7679c5394d81b86d0aaee7a8fb83c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-g752vsk-rev2-0-schematic-100cd8/Asus_G752VSK_Rev2.0_Schematic.pdf",
+        "asset_id": 926497632
+      }
+    },
     {
       "id": "asus-g752vsk-rev-2-0-f8a639",
       "title": "ASUS G752VSK REV. 2.0",
