@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:01:59Z",
+  "updated": "2026-12-23T14:02:11Z",
   "models": [
+    {
+      "id": "gigabyte-ga-q87m-d2h-rev-1-1-5582d4",
+      "title": "Gigabyte GA-Q87M-D2H Rev 1.1",
+      "description": "",
+      "added": "2026-12-23T14:02:06Z",
+      "updated": "2026-12-23T14:02:06Z",
+      "release_id": 494677557,
+      "tag": "m-gigabyte-ga-q87m-d2h-rev-1-1-5582d4",
+      "board": null,
+      "pdf": {
+        "name": "Gigabyte_GA-Q87M-D2H_Rev_1.1.pdf",
+        "original_name": "Gigabyte GA-Q87M-D2H Rev 1.1.pdf",
+        "size": 1770972,
+        "sha256": "c1c887d9c8fc0dddf72a2cb23f41799b91fd98032072c14094a2171eee971530",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-q87m-d2h-rev-1-1-5582d4/Gigabyte_GA-Q87M-D2H_Rev_1.1.pdf",
+        "asset_id": 928365454
+      }
+    },
     {
       "id": "gigabyte-ga-q87m-d2h-rev-1-0-b4c808",
       "title": "Gigabyte GA-Q87M-D2H Rev 1.0",
