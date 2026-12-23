@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:16:45Z",
+  "updated": "2026-12-23T11:16:57Z",
   "models": [
+    {
+      "id": "dell-latitude-d630-compal-la-3302p-rev-0-b7375a",
+      "title": "Dell Latitude D630 Compal LA-3302P Rev 0.4 DISCRETE Schematic",
+      "description": "",
+      "added": "2026-12-23T11:16:52Z",
+      "updated": "2026-12-23T11:16:52Z",
+      "release_id": 494460330,
+      "tag": "m-dell-latitude-d630-compal-la-3302p-rev-0-b7375a",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D630_Compal_LA-3302P_Rev_0.4_DISCRETE_Schematic.pdf",
+        "original_name": "Dell Latitude D630 Compal LA-3302P Rev 0.4 DISCRETE Schematic.pdf",
+        "size": 1105049,
+        "sha256": "ccd431da41759eaaf6ca6194f3ad939434bf226660656cbea13254d7af213ecc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d630-compal-la-3302p-rev-0-b7375a/Dell_Latitude_D630_Compal_LA-3302P_Rev_0.4_DISCRETE_Schematic.pdf",
+        "asset_id": 927570801
+      }
+    },
     {
       "id": "dell-latitude-d630-compal-la-3301p-rev-1-f64b4e",
       "title": "Dell Latitude D630 Compal LA-3301P Rev 1.0 UMA Schematic",
