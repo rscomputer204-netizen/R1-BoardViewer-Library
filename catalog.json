@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:26:29Z",
+  "updated": "2026-12-23T17:26:41Z",
   "models": [
+    {
+      "id": "c139-schematics-a2-c-l3-1-0-ab98bb",
+      "title": "C139_Schematics_A2_C_L3_1.0",
+      "description": "",
+      "added": "2026-12-23T17:26:36Z",
+      "updated": "2026-12-23T17:26:36Z",
+      "release_id": 494962294,
+      "tag": "m-c139-schematics-a2-c-l3-1-0-ab98bb",
+      "board": null,
+      "pdf": {
+        "name": "C139_Schematics_A2_C_L3_1.0.pdf",
+        "original_name": "C139_Schematics_A2_C_L3_1.0.pdf",
+        "size": 616651,
+        "sha256": "2bee4c9d57d859d93db8f5edc1dfa49aec5416260934742b9dffbe130c02bb9d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c139-schematics-a2-c-l3-1-0-ab98bb/C139_Schematics_A2_C_L3_1.0.pdf",
+        "asset_id": 929412854
+      }
+    },
     {
       "id": "c139-pcb-a3-c-l3-1-0-aa97ad",
       "title": "C139_PCB_A3_C_L3_1.0",
