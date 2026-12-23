@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:54:17Z",
+  "updated": "2026-12-23T07:54:25Z",
   "models": [
+    {
+      "id": "asus-x553ma-repair-guide-rev2-0-62c157",
+      "title": "Asus X553MA repair guide Rev2.0",
+      "description": "",
+      "added": "2026-12-23T07:54:20Z",
+      "updated": "2026-12-23T07:54:20Z",
+      "release_id": 494208980,
+      "tag": "m-asus-x553ma-repair-guide-rev2-0-62c157",
+      "board": null,
+      "pdf": {
+        "name": "Asus_X553MA_repair_guide_Rev2.0.pdf",
+        "original_name": "Asus X553MA repair guide Rev2.0.pdf",
+        "size": 817632,
+        "sha256": "b2a93550e5c09819dedc77b833aeb3cb6ef11b6e825f5dfc93e9aabd33ab9364",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-x553ma-repair-guide-rev2-0-62c157/Asus_X553MA_repair_guide_Rev2.0.pdf",
+        "asset_id": 926616178
+      }
+    },
     {
       "id": "asus-x552mj-x550md-rev-1-3-4469a7",
       "title": "ASUS X552MJ ( X550MD REV 1.3 )",
