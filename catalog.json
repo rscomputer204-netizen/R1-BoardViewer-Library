@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:14:35Z",
+  "updated": "2026-12-23T12:14:45Z",
   "models": [
+    {
+      "id": "la-9104p-la-9101p-bot-0a1248",
+      "title": "LA-9104P LA-9101P BOT",
+      "description": "",
+      "added": "2026-12-23T12:14:41Z",
+      "updated": "2026-12-23T12:14:41Z",
+      "release_id": 494531485,
+      "tag": "m-la-9104p-la-9101p-bot-0a1248",
+      "board": null,
+      "pdf": {
+        "name": "LA-9104P_LA-9101P_BOT.pdf",
+        "original_name": "LA-9104P LA-9101P BOT.pdf",
+        "size": 263435,
+        "sha256": "13965a63fe48214bd02a8265574f8e99c1ee4334f4e5df650d7733c61213a851",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-9104p-la-9101p-bot-0a1248/LA-9104P_LA-9101P_BOT.pdf",
+        "asset_id": 927843699
+      }
+    },
     {
       "id": "io-board-dell-vostro-3450-insprion-14r-n-76921e",
       "title": "IO Board Dell Vostro 3450 Insprion 14R (N4110)",
