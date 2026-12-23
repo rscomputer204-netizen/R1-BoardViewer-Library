@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:01:57Z",
+  "updated": "2026-12-23T15:02:08Z",
   "models": [
+    {
+      "id": "hp-elitebook-8530w-8530p-wistron-artemis-6d3d76",
+      "title": "HP EliteBook 8530W 8530P Wistron Artemis Rev MV-3 Schematics",
+      "description": "",
+      "added": "2026-12-23T15:02:05Z",
+      "updated": "2026-12-23T15:02:05Z",
+      "release_id": 494764091,
+      "tag": "m-hp-elitebook-8530w-8530p-wistron-artemis-6d3d76",
+      "board": null,
+      "pdf": {
+        "name": "HP_EliteBook_8530W_8530P_Wistron_Artemis_Rev_MV-3_Schematics.pdf",
+        "original_name": "HP EliteBook 8530W 8530P Wistron Artemis Rev MV-3 Schematics.pdf",
+        "size": 1357916,
+        "sha256": "61c7ed139735a1b1151bf4a7e6d6c1b44ae38b1f5f111d992c242abdabb55ef5",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-elitebook-8530w-8530p-wistron-artemis-6d3d76/HP_EliteBook_8530W_8530P_Wistron_Artemis_Rev_MV-3_Schematics.pdf",
+        "asset_id": 928669325
+      }
+    },
     {
       "id": "hp-elitebook-8460p-inventec-6050a2398501-0fa15d",
       "title": "HP Elitebook 8460P INVENTEC 6050A2398501-MB-A02 CLASH DISCRETE Schematics",
