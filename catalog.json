@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:22:33Z",
+  "updated": "2026-12-23T15:22:44Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv5000-5100-8000-8200-compaq-4baf57",
+      "title": "HP Pavilion dv5000_5100_8000_8200 Compaq Presario v5000_5200 Compal HBL10 LA-2841 Rev1.0 s",
+      "description": "",
+      "added": "2026-12-23T15:22:39Z",
+      "updated": "2026-12-23T15:22:39Z",
+      "release_id": 494794207,
+      "tag": "m-hp-pavilion-dv5000-5100-8000-8200-compaq-4baf57",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv5000_5100_8000_8200_Compaq_Presario_v5000_5200_Compal_HBL10_LA-2841_Rev1.0_s.pdf",
+        "original_name": "HP Pavilion dv5000_5100_8000_8200 Compaq Presario v5000_5200 Compal HBL10 LA-2841 Rev1.0 s.pdf",
+        "size": 969659,
+        "sha256": "009ea9b8061797043d7bc3e230d18fd886cf03fddab1267951b9b592ada2f29c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv5000-5100-8000-8200-compaq-4baf57/HP_Pavilion_dv5000_5100_8000_8200_Compaq_Presario_v5000_5200_Compal_HBL10_LA-2841_Rev1.0_s.pdf",
+        "asset_id": 928775382
+      }
+    },
     {
       "id": "hp-pavilion-dv4000-wistron-leopard2-48-4-8e7fac",
       "title": "HP Pavilion DV4000 Wistron Leopard2 48.4C701.011 Rev 05202-1 Schematics",
