@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:28:49Z",
+  "updated": "2026-12-23T14:29:00Z",
   "models": [
+    {
+      "id": "hp-7-plus-g2-1331-tablet-hp-7-plus-g2-ta-482a17",
+      "title": "HP 7 Plus G2 1331 TabletÂ - HP 7 Plus G2 Tablet User Guide",
+      "description": "",
+      "added": "2026-12-23T14:28:56Z",
+      "updated": "2026-12-23T14:28:56Z",
+      "release_id": 494715696,
+      "tag": "m-hp-7-plus-g2-1331-tablet-hp-7-plus-g2-ta-482a17",
+      "board": null,
+      "pdf": {
+        "name": "HP_7_Plus_G2_1331_Tablet_-_HP_7_Plus_G2_Tablet_User_Guide.pdf",
+        "original_name": "HP 7 Plus G2 1331 TabletÂ - HP 7 Plus G2 Tablet User Guide.pdf",
+        "size": 415080,
+        "sha256": "c8fa14c2bf3c61308afad20619cce187971f4d61b154111e618f0fa91cac9686",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-7-plus-g2-1331-tablet-hp-7-plus-g2-ta-482a17/HP_7_Plus_G2_1331_Tablet_-_HP_7_Plus_G2_Tablet_User_Guide.pdf",
+        "asset_id": 928503888
+      }
+    },
     {
       "id": "hp-7-plus-1301-hp-7-plus-tablet-user-gui-3c6da7",
       "title": "HP 7 Plus 1301 - HP 7 Plus Tablet User Guide",
