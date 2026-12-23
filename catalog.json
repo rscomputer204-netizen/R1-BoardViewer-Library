@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:30:52Z",
+  "updated": "2026-12-23T18:31:10Z",
   "models": [
+    {
+      "id": "acer-e5-511g-la-b211p-r10-85f88b",
+      "title": "Acer E5-511G LA-B211P R10",
+      "description": "",
+      "added": "2026-12-23T18:31:06Z",
+      "updated": "2026-12-23T18:31:06Z",
+      "release_id": 495045453,
+      "tag": "m-acer-e5-511g-la-b211p-r10-85f88b",
+      "board": {
+        "name": "Acer_E5-511G_LA-B211P_R10.bdv",
+        "original_name": "Acer E5-511G LA-B211P R10.bdv",
+        "size": 645374,
+        "sha256": "15fd604637204abb98ba25c1aa39bb36a7430b66b2d84b208a54eed465987284",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-e5-511g-la-b211p-r10-85f88b/Acer_E5-511G_LA-B211P_R10.bdv",
+        "asset_id": 929724745
+      },
+      "pdf": null
+    },
     {
       "id": "acer-aspire-s3-951-10267-4-wistron-hummi-f5d8ba",
       "title": "Acer Aspire S3-951 10267-4 WISTRON Hummingbird1 HR",
