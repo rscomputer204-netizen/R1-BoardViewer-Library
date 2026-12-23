@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:39:06Z",
+  "updated": "2026-12-23T10:39:16Z",
   "models": [
+    {
+      "id": "dell-1450-h901l-arrandale-uma-schematics-789bec",
+      "title": "Dell 1450 H901L Arrandale UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T10:39:12Z",
+      "updated": "2026-12-23T10:39:12Z",
+      "release_id": 494413153,
+      "tag": "m-dell-1450-h901l-arrandale-uma-schematics-789bec",
+      "board": null,
+      "pdf": {
+        "name": "Dell_1450_H901L_Arrandale_UMA_Schematics.pdf",
+        "original_name": "Dell 1450 H901L Arrandale UMA Schematics.pdf",
+        "size": 814611,
+        "sha256": "58cc522dde5f60514d2f10d892d3073e308bc98a3866bce616702cead4f48d68",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-1450-h901l-arrandale-uma-schematics-789bec/Dell_1450_H901L_Arrandale_UMA_Schematics.pdf",
+        "asset_id": 927384465
+      }
+    },
     {
       "id": "dell-1450-h830-l-uma-schematics-bec750",
       "title": "Dell 1450 H830-L UMA Schematics",
