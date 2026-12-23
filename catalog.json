@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:55:22Z",
+  "updated": "2026-12-23T18:55:35Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-15-a1707-820-00281-a-b-ab9a9f",
+      "title": "Apple MacBook Pro 15 A1707 820-00281-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:55:30Z",
+      "updated": "2026-12-23T18:55:30Z",
+      "release_id": 495077457,
+      "tag": "m-apple-macbook-pro-15-a1707-820-00281-a-b-ab9a9f",
+      "board": {
+        "name": "Apple_MacBook_Pro_15_A1707_820-00281-A_BoardView.brd",
+        "original_name": "Apple MacBook Pro 15 A1707 820-00281-A BoardView.brd",
+        "size": 1095059,
+        "sha256": "e4b703cb78ae2ca7c5ffb2dab34bd402b3d453a97ed13373ca769eafbf1741b7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-15-a1707-820-00281-a-b-ab9a9f/Apple_MacBook_Pro_15_A1707_820-00281-A_BoardView.brd",
+        "asset_id": 929838586
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-pro-13-unibody-a1278-intel-c5126f",
       "title": "Apple MacBook PRO 13 UNIBODY A1278 Intel 820-2879 BoardView",
