@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:23:34Z",
+  "updated": "2026-12-23T08:23:44Z",
   "models": [
+    {
+      "id": "ul50at-53b51f",
+      "title": "UL50AT",
+      "description": "",
+      "added": "2026-12-23T08:23:40Z",
+      "updated": "2026-12-23T08:23:40Z",
+      "release_id": 494240833,
+      "tag": "m-ul50at-53b51f",
+      "board": null,
+      "pdf": {
+        "name": "UL50AT.pdf",
+        "original_name": "UL50AT.pdf",
+        "size": 1289297,
+        "sha256": "4e86859e443e5a2f9d3884e25d81423545a5123728f2cac8b7b4b34d57ad1111",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ul50at-53b51f/UL50AT.pdf",
+        "asset_id": 926745173
+      }
+    },
     {
       "id": "ul20a-94e998",
       "title": "UL20A",
