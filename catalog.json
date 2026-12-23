@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:30:12Z",
+  "updated": "2026-12-23T10:30:23Z",
   "models": [
+    {
+      "id": "213251-2-bv-cad-8a0155",
+      "title": "213251-2 BV CAD",
+      "description": "",
+      "added": "2026-12-23T10:30:19Z",
+      "updated": "2026-12-23T10:30:19Z",
+      "release_id": 494400754,
+      "tag": "m-213251-2-bv-cad-8a0155",
+      "board": {
+        "name": "213251-2_BV_CAD.cad",
+        "original_name": "213251-2 BV CAD.cad",
+        "size": 5590403,
+        "sha256": "62ab8bd37efb9f8e828b830424e02b61228aeefac09565cf1cd1e6854c580f29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-213251-2-bv-cad-8a0155/213251-2_BV_CAD.cad",
+        "asset_id": 927339249
+      },
+      "pdf": null
+    },
     {
       "id": "213210-1-odin-h-adl-h-gn20-p-sch-1c5a61",
       "title": "213210-1 Odin-H_ADL-H_GN20-P_SCH",
