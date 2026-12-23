@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:03:27Z",
+  "updated": "2026-12-23T12:03:39Z",
   "models": [
+    {
+      "id": "mvp-la-k001p-la-f121p-r10-pdf-979f82",
+      "title": "MVP _La-k001p_-LA-F121P R10 PDF",
+      "description": "",
+      "added": "2026-12-23T12:03:34Z",
+      "updated": "2026-12-23T12:03:34Z",
+      "release_id": 494517861,
+      "tag": "m-mvp-la-k001p-la-f121p-r10-pdf-979f82",
+      "board": null,
+      "pdf": {
+        "name": "MVP_La-k001p_-LA-F121P_R10_PDF.pdf",
+        "original_name": "MVP _La-k001p_-LA-F121P R10 PDF .pdf",
+        "size": 4261082,
+        "sha256": "239dcc1a854fa21b165c327b769ab789408029b7dbbad9835379abcb61071c06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-mvp-la-k001p-la-f121p-r10-pdf-979f82/MVP_La-k001p_-LA-F121P_R10_PDF.pdf",
+        "asset_id": 927791582
+      }
+    },
     {
       "id": "mih61r-mission-hills-sawgrass-10097-1-pd-15a163",
       "title": "MIH61R Mission Hills_Sawgrass 10097-1 PDF",
