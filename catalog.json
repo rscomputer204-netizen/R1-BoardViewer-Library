@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:50:35Z",
+  "updated": "2026-12-23T16:50:46Z",
   "models": [
+    {
+      "id": "5-7169a1",
+      "title": "5",
+      "description": "",
+      "added": "2026-12-23T16:50:41Z",
+      "updated": "2026-12-23T16:50:41Z",
+      "release_id": 494915198,
+      "tag": "m-5-7169a1",
+      "board": null,
+      "pdf": {
+        "name": "5.pdf",
+        "original_name": "5.pdf",
+        "size": 739930,
+        "sha256": "20f1ed3e7d833577443dddd18e0ccd5b70827876f3a0ab9daf8113bb0130bd9d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-5-7169a1/5.pdf",
+        "asset_id": 929226058
+      }
+    },
     {
       "id": "05-gt-e3210-eplis-11-1-d06307",
       "title": "05-GT-E3210-EPLIS-11[1]",
