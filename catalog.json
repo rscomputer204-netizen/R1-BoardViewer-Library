@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:57:22Z",
+  "updated": "2026-12-23T10:57:33Z",
   "models": [
+    {
+      "id": "dell-inspiron-2600-compal-la-1181-rev-2-aea6dd",
+      "title": "Dell Inspiron 2600 Compal LA-1181 Rev 2.0 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:57:28Z",
+      "updated": "2026-12-23T10:57:28Z",
+      "release_id": 494435889,
+      "tag": "m-dell-inspiron-2600-compal-la-1181-rev-2-aea6dd",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_2600_Compal_LA-1181_Rev_2.0_Schematics.pdf",
+        "original_name": "Dell Inspiron 2600 Compal LA-1181 Rev 2.0 Schematics.pdf",
+        "size": 591445,
+        "sha256": "0c5fb9ed24f686e9ac61e62a6372dc1cc699cfa31f70f13a97a87f7b098ef36f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-2600-compal-la-1181-rev-2-aea6dd/Dell_Inspiron_2600_Compal_LA-1181_Rev_2.0_Schematics.pdf",
+        "asset_id": 927474609
+      }
+    },
     {
       "id": "dell-inspiron-2500-compal-la-961-rev-2-0-b4ece0",
       "title": "Dell Inspiron 2500 Compal LA-961 Rev 2.0 Schematics Schematics",
