@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:00:25Z",
+  "updated": "2026-12-23T17:00:36Z",
   "models": [
+    {
+      "id": "17812-1-bf19b6",
+      "title": "17812-1",
+      "description": "",
+      "added": "2026-12-23T17:00:32Z",
+      "updated": "2026-12-23T17:00:32Z",
+      "release_id": 494928040,
+      "tag": "m-17812-1-bf19b6",
+      "board": {
+        "name": "17812-1.brd",
+        "original_name": "17812-1.brd",
+        "size": 370598,
+        "sha256": "26b3aadb95beec0461c27023be2ed7ecc97caffc4d0ad6b8daca22a2a8d2f6e2",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-17812-1-bf19b6/17812-1.brd",
+        "asset_id": 929277091
+      },
+      "pdf": null
+    },
     {
       "id": "7610-2-1-a271a4",
       "title": "7610-2.1",
