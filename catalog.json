@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T06:52:55Z",
+  "updated": "2026-12-23T06:53:02Z",
   "models": [
+    {
+      "id": "scheme-apple-macbook-p88-051-6403-schema-4b5348",
+      "title": "scheme-apple-macbook-p88-051-6403-schematics.bak",
+      "description": "",
+      "added": "2026-12-23T06:52:58Z",
+      "updated": "2026-12-23T06:52:58Z",
+      "release_id": 494143638,
+      "tag": "m-scheme-apple-macbook-p88-051-6403-schema-4b5348",
+      "board": null,
+      "pdf": {
+        "name": "scheme-apple-macbook-p88-051-6403-schematics.bak.pdf",
+        "original_name": "scheme-apple-macbook-p88-051-6403-schematics.bak.pdf",
+        "size": 961699,
+        "sha256": "5221d15201d82975b0d025a36d26e7d7535f906af3658a910592b5ede0f8a4c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-scheme-apple-macbook-p88-051-6403-schema-4b5348/scheme-apple-macbook-p88-051-6403-schematics.bak.pdf",
+        "asset_id": 926349611
+      }
+    },
     {
       "id": "scheme-apple-macbook-m98-pvt-051-7546-ceb668",
       "title": "scheme-apple-macbook-m98-pvt-051-7546",
