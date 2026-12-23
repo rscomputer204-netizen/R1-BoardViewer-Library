@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:55:51Z",
+  "updated": "2026-12-23T11:56:02Z",
   "models": [
+    {
+      "id": "la-e131p-bottom-2e51e5",
+      "title": "LA-E131P BOTTOM",
+      "description": "",
+      "added": "2026-12-23T11:55:58Z",
+      "updated": "2026-12-23T11:55:58Z",
+      "release_id": 494508508,
+      "tag": "m-la-e131p-bottom-2e51e5",
+      "board": null,
+      "pdf": {
+        "name": "LA-E131P_BOTTOM.pdf",
+        "original_name": "LA-E131P BOTTOM.pdf",
+        "size": 671795,
+        "sha256": "0837b050707d0149a31d5bb2a69a2c3cc0853e73e039d85f72bb6658fb744d92",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-la-e131p-bottom-2e51e5/LA-E131P_BOTTOM.pdf",
+        "asset_id": 927756590
+      }
+    },
     {
       "id": "la-d891p-rev-1-0-a8ff8e",
       "title": "LA-D891P_Rev 1.0",
