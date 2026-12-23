@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:07:24Z",
+  "updated": "2026-12-23T17:07:38Z",
   "models": [
+    {
+      "id": "acer-aspire-e5-523g-quanta-zab-da0zabmb6-955deb",
+      "title": "Acer Aspire E5-523G Quanta ZAB DA0ZABMB6E0 RevE",
+      "description": "",
+      "added": "2026-12-23T17:07:33Z",
+      "updated": "2026-12-23T17:07:33Z",
+      "release_id": 494937388,
+      "tag": "m-acer-aspire-e5-523g-quanta-zab-da0zabmb6-955deb",
+      "board": null,
+      "pdf": {
+        "name": "Acer_Aspire_E5-523G_Quanta_ZAB_DA0ZABMB6E0_RevE.pdf",
+        "original_name": "Acer Aspire E5-523G Quanta ZAB DA0ZABMB6E0 RevE.pdf",
+        "size": 1425826,
+        "sha256": "86505a87e59d9f5c29b311a6ee0316234cff1cf3079c75312f22ac8ac39fcc07",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-acer-aspire-e5-523g-quanta-zab-da0zabmb6-955deb/Acer_Aspire_E5-523G_Quanta_ZAB_DA0ZABMB6E0_RevE.pdf",
+        "asset_id": 929315301
+      }
+    },
     {
       "id": "acer-aspire-e3-112-v3-112-e11-quanta-zhk-bd097f",
       "title": "Acer Aspire E3-112 V3-112 E11 Quanta ZHK DA0ZHKMB6C0 REV.C schematic",
