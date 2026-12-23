@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T12:12:19Z",
+  "updated": "2026-12-23T12:12:30Z",
   "models": [
+    {
+      "id": "dell-m5010-n5010-wistron-dg15-berry-inte-10378d",
+      "title": "DELL M5010 N5010 WISTRON DG15 Berry INTEL 09909-SA 48.4HH01.0SA Rev x00 2009-10-12",
+      "description": "",
+      "added": "2026-12-23T12:12:26Z",
+      "updated": "2026-12-23T12:12:26Z",
+      "release_id": 494528834,
+      "tag": "m-dell-m5010-n5010-wistron-dg15-berry-inte-10378d",
+      "board": null,
+      "pdf": {
+        "name": "DELL_M5010_N5010_WISTRON_DG15_Berry_INTEL_09909-SA_48.4HH01.0SA_Rev_x00_2009-10-12.pdf",
+        "original_name": "DELL M5010 N5010 WISTRON DG15 Berry INTEL 09909-SA 48.4HH01.0SA Rev x00 2009-10-12.pdf",
+        "size": 1546084,
+        "sha256": "9c6fea7a51ef06489b5be9a6f760dc613d8ed60f8035c4be33dc182d028ea5c9",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-m5010-n5010-wistron-dg15-berry-inte-10378d/DELL_M5010_N5010_WISTRON_DG15_Berry_INTEL_09909-SA_48.4HH01.0SA_Rev_x00_2009-10-12.pdf",
+        "asset_id": 927833703
+      }
+    },
     {
       "id": "dell-latitude-e7440-compal-la-9591p-7d0275",
       "title": "Dell Latitude E7440 Compal LA-9591P",
