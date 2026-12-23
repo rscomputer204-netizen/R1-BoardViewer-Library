@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:52:35Z",
+  "updated": "2026-12-23T17:52:51Z",
   "models": [
+    {
+      "id": "en-lg-a230-svc-eng-110512-6e40ca",
+      "title": "EN_LG-A230_SVC_ENG_110512",
+      "description": "",
+      "added": "2026-12-23T17:52:42Z",
+      "updated": "2026-12-23T17:52:42Z",
+      "release_id": 494995713,
+      "tag": "m-en-lg-a230-svc-eng-110512-6e40ca",
+      "board": null,
+      "pdf": {
+        "name": "EN_LG-A230_SVC_ENG_110512.pdf",
+        "original_name": "EN_LG-A230_SVC_ENG_110512.pdf",
+        "size": 30939708,
+        "sha256": "1f031a8c83dde1fd9fbb5e968d8cfefd8837bc5cc97d3d9f2b306ab35b7f3107",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-en-lg-a230-svc-eng-110512-6e40ca/EN_LG-A230_SVC_ENG_110512.pdf",
+        "asset_id": 929538436
+      }
+    },
     {
       "id": "en-ax8575-service-manual-091008-up-by-na-19688a",
       "title": "EN_AX8575_Service_Manual_091008[up.by.nasirahmed]",
