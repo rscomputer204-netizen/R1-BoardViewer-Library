@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:16:39Z",
+  "updated": "2026-12-23T15:16:51Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv4-4000-inventec-6050a24245-69a890",
+      "title": "HP Pavilion dv4 - 4000 inventec 6050A2424501-A01 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T15:16:46Z",
+      "updated": "2026-12-23T15:16:46Z",
+      "release_id": 494785509,
+      "tag": "m-hp-pavilion-dv4-4000-inventec-6050a24245-69a890",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_dv4_-_4000_inventec_6050A2424501-A01_UMA_Schematics.pdf",
+        "original_name": "HP Pavilion dv4 - 4000 inventec 6050A2424501-A01 UMA Schematics.pdf",
+        "size": 537582,
+        "sha256": "7ff70b2106a27f34998ae48a6dfb75c52781adab74bf1b8862a01c9f246ca15b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv4-4000-inventec-6050a24245-69a890/HP_Pavilion_dv4_-_4000_inventec_6050A2424501-A01_UMA_Schematics.pdf",
+        "asset_id": 928746019
+      }
+    },
     {
       "id": "hp-pavilion-dm3-amd-h310ua1-hpmh-40gab40-8d61ff",
       "title": "HP Pavilion DM3 AMD H310UA1 HPMH-40GAB4000-D000 Rev D Schematics",
