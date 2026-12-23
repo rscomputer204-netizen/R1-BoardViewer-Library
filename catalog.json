@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:24:33Z",
+  "updated": "2026-12-23T07:24:41Z",
   "models": [
+    {
+      "id": "asus-f8v-l80v-n80v-n81-rev1-0-schematic-b0654f",
+      "title": "ASUS F8V L80V N80V N81 Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:24:38Z",
+      "updated": "2026-12-23T07:24:38Z",
+      "release_id": 494178630,
+      "tag": "m-asus-f8v-l80v-n80v-n81-rev1-0-schematic-b0654f",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F8V_L80V_N80V_N81_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS F8V L80V N80V N81 Rev1.0 Schematic Diagram.pdf",
+        "size": 1413502,
+        "sha256": "5dba945b33eb79a4131d45f359444d3f78cb5f593fc0139da5ab6ed07b8c42ba",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f8v-l80v-n80v-n81-rev1-0-schematic-b0654f/ASUS_F8V_L80V_N80V_N81_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926485778
+      }
+    },
     {
       "id": "asus-f8tr-a8z-x80z-rev1-0-schematic-022802",
       "title": "ASUS F8Tr-A8Z-X80Z Rev1.0 Schematic",
