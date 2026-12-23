@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:49:01Z",
+  "updated": "2026-12-23T10:49:12Z",
   "models": [
+    {
+      "id": "dell-inspiron-15-gaming-7567-bbv00-bbv10-1381d4",
+      "title": "Dell Inspiron 15 Gaming 7567 BBV00 BBV10 LA-D993P r1.0",
+      "description": "",
+      "added": "2026-12-23T10:49:08Z",
+      "updated": "2026-12-23T10:49:08Z",
+      "release_id": 494425482,
+      "tag": "m-dell-inspiron-15-gaming-7567-bbv00-bbv10-1381d4",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Inspiron_15_Gaming_7567_BBV00_BBV10_LA-D993P_r1.0.pdf",
+        "original_name": "Dell Inspiron 15 Gaming 7567 BBV00 BBV10 LA-D993P r1.0.pdf",
+        "size": 2081292,
+        "sha256": "60a3f3bfa187eeb3565cbf2e47c78e5e5e80e92c54e68d43a79afaa9f0051cfa",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-inspiron-15-gaming-7567-bbv00-bbv10-1381d4/Dell_Inspiron_15_Gaming_7567_BBV00_BBV10_LA-D993P_r1.0.pdf",
+        "asset_id": 927433675
+      }
+    },
     {
       "id": "dell-inspiron-15-7000-series-7547-7548-q-46765a",
       "title": "Dell Inspiron 15 7000 series 7547 7548 Quanta AM6 DA0AM6MB8F1 Rev F Schematics",
