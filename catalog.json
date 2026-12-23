@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:37:39Z",
+  "updated": "2026-12-23T13:37:53Z",
   "models": [
+    {
+      "id": "gigabyte-ga-8penxp-rev-2-0-1440e4",
+      "title": "GIGABYTE GA-8PENXP - REV 2.0",
+      "description": "",
+      "added": "2026-12-23T13:37:47Z",
+      "updated": "2026-12-23T13:37:47Z",
+      "release_id": 494643934,
+      "tag": "m-gigabyte-ga-8penxp-rev-2-0-1440e4",
+      "board": null,
+      "pdf": {
+        "name": "GIGABYTE_GA-8PENXP_-_REV_2.0.pdf",
+        "original_name": "GIGABYTE GA-8PENXP - REV 2.0.pdf",
+        "size": 1181923,
+        "sha256": "228ccb9ed35f611ec1d041ca9693c466dd3cce3889026d7d4c7800ee0aed76c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-gigabyte-ga-8penxp-rev-2-0-1440e4/GIGABYTE_GA-8PENXP_-_REV_2.0.pdf",
+        "asset_id": 928243334
+      }
+    },
     {
       "id": "gigabyte-ga-8pe800-l-rev-1-1-1cac13",
       "title": "GIGABYTE GA-8PE800-L - REV 1.1",
