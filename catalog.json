@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:41:48Z",
+  "updated": "2026-12-23T14:41:59Z",
   "models": [
+    {
+      "id": "hp-compaq-6520s-6525s-6720s-540-541-inve-2a0624",
+      "title": "HP Compaq 6520s 6525s 6720s 540 541 Inventec DDD Discrete GDDR1 Schematics",
+      "description": "",
+      "added": "2026-12-23T14:41:55Z",
+      "updated": "2026-12-23T14:41:55Z",
+      "release_id": 494734890,
+      "tag": "m-hp-compaq-6520s-6525s-6720s-540-541-inve-2a0624",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_6520s_6525s_6720s_540_541_Inventec_DDD_Discrete_GDDR1_Schematics.pdf",
+        "original_name": "HP Compaq 6520s 6525s 6720s 540 541 Inventec DDD Discrete GDDR1 Schematics.pdf",
+        "size": 838476,
+        "sha256": "3e539607697cfde0c3bf9e534f8b9e74a1f19ce1575de9b9027782eefdafc443",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-6520s-6525s-6720s-540-541-inve-2a0624/HP_Compaq_6520s_6525s_6720s_540_541_Inventec_DDD_Discrete_GDDR1_Schematics.pdf",
+        "asset_id": 928570480
+      }
+    },
     {
       "id": "hp-compaq-6515b-6715b-inventec-tt1-0-rev-1ca81e",
       "title": "HP Compaq 6515B 6715B INVENTEC TT1.0 REV A02 Schematic",
