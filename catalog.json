@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:02:31Z",
+  "updated": "2026-12-23T08:02:41Z",
   "models": [
+    {
+      "id": "asus-1000-r1-2g-schematics-85cf85",
+      "title": "asus_1000_r1.2g_schematics",
+      "description": "",
+      "added": "2026-12-23T08:02:36Z",
+      "updated": "2026-12-23T08:02:36Z",
+      "release_id": 494217521,
+      "tag": "m-asus-1000-r1-2g-schematics-85cf85",
+      "board": null,
+      "pdf": {
+        "name": "asus_1000_r1.2g_schematics.pdf",
+        "original_name": "asus_1000_r1.2g_schematics.pdf",
+        "size": 772057,
+        "sha256": "5f2607becdbaab25040b07cc4c6c50ca68ff7acd5f189ae35a07936ed2762b4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-1000-r1-2g-schematics-85cf85/asus_1000_r1.2g_schematics.pdf",
+        "asset_id": 926649705
+      }
+    },
     {
       "id": "asus-900pv-unlocked-d1c9b9",
       "title": "asus_900pv-unlocked",
