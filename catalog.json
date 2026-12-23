@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:29:32Z",
+  "updated": "2026-12-23T17:29:46Z",
   "models": [
+    {
+      "id": "c5212-evapl-3-00cc73",
+      "title": "C5212-EVAPL-3",
+      "description": "",
+      "added": "2026-12-23T17:29:41Z",
+      "updated": "2026-12-23T17:29:41Z",
+      "release_id": 494966212,
+      "tag": "m-c5212-evapl-3-00cc73",
+      "board": null,
+      "pdf": {
+        "name": "C5212-EVAPL-3.pdf",
+        "original_name": "C5212-EVAPL-3.pdf",
+        "size": 2175672,
+        "sha256": "4b09a77e6978d1df864cbc0893b1595ee276dd004d55e37f8f7bbcb8877fe5c8",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5212-evapl-3-00cc73/C5212-EVAPL-3.pdf",
+        "asset_id": 929427543
+      }
+    },
     {
       "id": "c5212-service-schematics-rev0-6-efrcom-c3b37a",
       "title": "C5212 Service Schematics rev0.6_efrcom",
