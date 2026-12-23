@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:40:22Z",
+  "updated": "2026-12-23T18:40:35Z",
   "models": [
+    {
+      "id": "msi-ms-7b01-rev-0b-bdv-cad-7a010f",
+      "title": "MSI MS-7B01 Rev.0B - (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T18:40:30Z",
+      "updated": "2026-12-23T18:40:30Z",
+      "release_id": 495056856,
+      "tag": "m-msi-ms-7b01-rev-0b-bdv-cad-7a010f",
+      "board": {
+        "name": "MSI_MS-7B01_Rev.0B_-_BDV_.CAD.cad",
+        "original_name": "MSI MS-7B01 Rev.0B -  (BDV)(.CAD).cad",
+        "size": 3805601,
+        "sha256": "5531749833798d93a463280b87a2216242bb3eadb5a31e8557492ee746f4c0ca",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7b01-rev-0b-bdv-cad-7a010f/MSI_MS-7B01_Rev.0B_-_BDV_.CAD.cad",
+        "asset_id": 929769312
+      },
+      "pdf": null
+    },
     {
       "id": "lsh434p-r10-1660ti-io-b-7324e9",
       "title": "LSH434P-R10-1660ti IO_B",
