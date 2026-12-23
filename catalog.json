@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:16:40Z",
+  "updated": "2026-12-23T16:16:57Z",
   "models": [
+    {
+      "id": "quanta-x1b-10l-dax1bm1af0-dis-r1a-c48597",
+      "title": "Quanta X1B-10L DAX1BM1AF0 DIS R1a",
+      "description": "",
+      "added": "2026-12-23T16:16:49Z",
+      "updated": "2026-12-23T16:16:49Z",
+      "release_id": 494869579,
+      "tag": "m-quanta-x1b-10l-dax1bm1af0-dis-r1a-c48597",
+      "board": null,
+      "pdf": {
+        "name": "Quanta_X1B-10L_DAX1BM1AF0_DIS_R1a.pdf",
+        "original_name": "Quanta X1B-10L DAX1BM1AF0 DIS R1a.pdf",
+        "size": 5480634,
+        "sha256": "aee5c2656cc5d51d03edf36200fbf079d46e0ac04bff9e13226508c69ebce7eb",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-quanta-x1b-10l-dax1bm1af0-dis-r1a-c48597/Quanta_X1B-10L_DAX1BM1AF0_DIS_R1a.pdf",
+        "asset_id": 929054199
+      }
+    },
     {
       "id": "quanta-x1a-r1a-bc34ef",
       "title": "QUANTA X1A R1A",
