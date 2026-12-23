@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:15:34Z",
+  "updated": "2026-12-23T11:15:44Z",
   "models": [
+    {
+      "id": "dell-latitude-d510-quanta-tahiti-dm3l-sc-2c2887",
+      "title": "Dell Latitude D510 QUANTA Tahiti(DM3L) Schematic",
+      "description": "",
+      "added": "2026-12-23T11:15:39Z",
+      "updated": "2026-12-23T11:15:39Z",
+      "release_id": 494458877,
+      "tag": "m-dell-latitude-d510-quanta-tahiti-dm3l-sc-2c2887",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Latitude_D510_QUANTA_Tahiti_DM3L_Schematic.pdf",
+        "original_name": "Dell Latitude D510 QUANTA Tahiti(DM3L) Schematic.pdf",
+        "size": 810726,
+        "sha256": "6280134595245c4881d73ccf1c3b6a5c50d3ae7f2fbc18c82f06d2d2447e7d85",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-latitude-d510-quanta-tahiti-dm3l-sc-2c2887/Dell_Latitude_D510_QUANTA_Tahiti_DM3L_Schematic.pdf",
+        "asset_id": 927565126
+      }
+    },
     {
       "id": "dell-latitude-d500m-quanta-dm1-schematic-812e60",
       "title": "Dell Latitude D500M Quanta DM1 Schematic",
