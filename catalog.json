@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:53:06Z",
+  "updated": "2026-12-23T15:53:23Z",
   "models": [
+    {
+      "id": "msi-ms-7860-rev1-1-boardview-bdv-cad-007aa7",
+      "title": "MSI MS-7860 Rev1.1 BOARDVIEW(BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T15:53:16Z",
+      "updated": "2026-12-23T15:53:16Z",
+      "release_id": 494837405,
+      "tag": "m-msi-ms-7860-rev1-1-boardview-bdv-cad-007aa7",
+      "board": {
+        "name": "MSI_MS-7860_Rev1.1_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "MSI MS-7860 Rev1.1 BOARDVIEW(BDV)(.CAD) .cad",
+        "size": 3911118,
+        "sha256": "b3e542b9772f25821a6b0f579b074469bc4828b1a4a6b8bc8b60bd74db8de7be",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-msi-ms-7860-rev1-1-boardview-bdv-cad-007aa7/MSI_MS-7860_Rev1.1_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 928932890
+      },
+      "pdf": null
+    },
     {
       "id": "msi-ms-7860-rev1-0-boardview-bdv-cad-b62aee",
       "title": "MSI MS-7860 Rev1.0 BOARDVIEW(BDV)(.CAD)",
