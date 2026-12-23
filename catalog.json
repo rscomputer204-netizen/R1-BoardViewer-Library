@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:14:24Z",
+  "updated": "2026-12-23T08:14:31Z",
   "models": [
+    {
+      "id": "f83t-unlocked-a783bd",
+      "title": "f83t-unlocked",
+      "description": "",
+      "added": "2026-12-23T08:14:28Z",
+      "updated": "2026-12-23T08:14:28Z",
+      "release_id": 494230279,
+      "tag": "m-f83t-unlocked-a783bd",
+      "board": null,
+      "pdf": {
+        "name": "f83t-unlocked.pdf",
+        "original_name": "f83t-unlocked.pdf",
+        "size": 1066689,
+        "sha256": "da00e4b1d2104bfdfca9c06f92e9e46c41044e762a791aa320471570cbf73744",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-f83t-unlocked-a783bd/f83t-unlocked.pdf",
+        "asset_id": 926701767
+      }
+    },
     {
       "id": "f83t-541925",
       "title": "F83T",
