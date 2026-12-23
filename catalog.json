@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:21:54Z",
+  "updated": "2026-12-23T14:22:05Z",
   "models": [
+    {
+      "id": "compal-la-j481p-rev-2-0-schematic-0456ab",
+      "title": "Compal LA-J481P Rev 2.0 Schematic",
+      "description": "",
+      "added": "2026-12-23T14:22:01Z",
+      "updated": "2026-12-23T14:22:01Z",
+      "release_id": 494705883,
+      "tag": "m-compal-la-j481p-rev-2-0-schematic-0456ab",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-J481P_Rev_2.0_Schematic.pdf",
+        "original_name": "Compal LA-J481P Rev 2.0 Schematic.pdf",
+        "size": 4530909,
+        "sha256": "30ff723fdd3841ac4b1ea9ee10367a3907d53cf06e84f9fa606c0f3996f52c8e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-j481p-rev-2-0-schematic-0456ab/Compal_LA-J481P_Rev_2.0_Schematic.pdf",
+        "asset_id": 928468042
+      }
+    },
     {
       "id": "compal-la-j481p-rev-1-0-schematic-92b901",
       "title": "Compal LA-J481P Rev 1.0 Schematic",
