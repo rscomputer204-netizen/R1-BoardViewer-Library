@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:11:07Z",
+  "updated": "2026-12-23T15:11:17Z",
   "models": [
+    {
+      "id": "hp-omen-15-ax-dag35amb8e0-rev-e-6d789c",
+      "title": "HP OMEN 15-AX DAG35AMB8E0 REV E",
+      "description": "",
+      "added": "2026-12-23T15:11:13Z",
+      "updated": "2026-12-23T15:11:13Z",
+      "release_id": 494777527,
+      "tag": "m-hp-omen-15-ax-dag35amb8e0-rev-e-6d789c",
+      "board": null,
+      "pdf": {
+        "name": "HP_OMEN_15-AX_DAG35AMB8E0_REV_E.pdf",
+        "original_name": "HP OMEN 15-AX DAG35AMB8E0 REV E.pdf",
+        "size": 1344156,
+        "sha256": "17f4646cea3f2de976f19c10952d65faa9bc62a909b1d111f86081cb75a87f56",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-omen-15-ax-dag35amb8e0-rev-e-6d789c/HP_OMEN_15-AX_DAG35AMB8E0_REV_E.pdf",
+        "asset_id": 928718028
+      }
+    },
     {
       "id": "hp-omen-15-ax-dag35amb8e0-rev-e-pdf-7917a6",
       "title": "HP OMEN 15-AX DAG35AMB8E0 REV E PDF",
