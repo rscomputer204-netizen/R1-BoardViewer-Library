@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:34:11Z",
+  "updated": "2026-12-23T14:34:22Z",
   "models": [
+    {
+      "id": "hp-15-j-inventec-15cr-u-si-1022-15cr-605-3d1ed0",
+      "title": "HP 15-J Inventec 15CR-U-SI-1022 15CR 6050A2548201 2012.10.22",
+      "description": "",
+      "added": "2026-12-23T14:34:18Z",
+      "updated": "2026-12-23T14:34:18Z",
+      "release_id": 494723448,
+      "tag": "m-hp-15-j-inventec-15cr-u-si-1022-15cr-605-3d1ed0",
+      "board": null,
+      "pdf": {
+        "name": "HP_15-J_Inventec_15CR-U-SI-1022_15CR_6050A2548201_2012.10.22.pdf",
+        "original_name": "HP 15-J Inventec 15CR-U-SI-1022 15CR 6050A2548201 2012.10.22.pdf",
+        "size": 1182096,
+        "sha256": "2b286c8f74b9abf26c4eeb46395fc39927fefd599495dfea23e458bcdcf3a1c7",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-15-j-inventec-15cr-u-si-1022-15cr-605-3d1ed0/HP_15-J_Inventec_15CR-U-SI-1022_15CR_6050A2548201_2012.10.22.pdf",
+        "asset_id": 928531681
+      }
+    },
     {
       "id": "hp-15-j-15cru-6050a2548201-mb-x01-si-201-8c6cb3",
       "title": "HP 15-J 15CRU 6050A2548201-MB-X01 SI 2012-10-03",
