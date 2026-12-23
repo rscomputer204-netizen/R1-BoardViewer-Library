@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:36:41Z",
+  "updated": "2026-12-23T18:36:59Z",
   "models": [
+    {
+      "id": "compal-la-4493-0904-e31df5",
+      "title": "Compal LA-4493_0904",
+      "description": "",
+      "added": "2026-12-23T18:36:53Z",
+      "updated": "2026-12-23T18:36:53Z",
+      "release_id": 495052470,
+      "tag": "m-compal-la-4493-0904-e31df5",
+      "board": null,
+      "pdf": {
+        "name": "Compal_LA-4493_0904.pdf",
+        "original_name": "Compal LA-4493_0904.pdf",
+        "size": 1738933,
+        "sha256": "c42dacbe2a536c0b15e0b97d55f3670cb294eed64c23ff2759b9682a1f7ecc06",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-la-4493-0904-e31df5/Compal_LA-4493_0904.pdf",
+        "asset_id": 929751801
+      }
+    },
     {
       "id": "compal-eh50f-la-h431p-rev-1-0-1660ti-boa-7dcd8a",
       "title": "Compal EH50F LA-H431P Rev 1.0 1660ti BoardView",
