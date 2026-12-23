@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:47:40Z",
+  "updated": "2026-12-23T14:47:49Z",
   "models": [
+    {
+      "id": "hp-compaq-nc8000-inventec-ruby1-0-rev-d-0df4d5",
+      "title": "HP Compaq NC8000 INVENTEC RUBY1.0 REV D Schematic",
+      "description": "",
+      "added": "2026-12-23T14:47:46Z",
+      "updated": "2026-12-23T14:47:46Z",
+      "release_id": 494743222,
+      "tag": "m-hp-compaq-nc8000-inventec-ruby1-0-rev-d-0df4d5",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_NC8000_INVENTEC_RUBY1.0_REV_D_Schematic.pdf",
+        "original_name": "HP Compaq NC8000 INVENTEC RUBY1.0 REV D Schematic.pdf",
+        "size": 1178726,
+        "sha256": "8c97d66b1a9eb1da927077682681428c5b25e5dae8b935865e3b517d2fafa18a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-nc8000-inventec-ruby1-0-rev-d-0df4d5/HP_Compaq_NC8000_INVENTEC_RUBY1.0_REV_D_Schematic.pdf",
+        "asset_id": 928597803
+      }
+    },
     {
       "id": "hp-compaq-nc6400-compal-la-2952p-uma-rev-7123b3",
       "title": "HP Compaq nc6400 Compal LA-2952P UMA Rev 1.0 Schematic",
