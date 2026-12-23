@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:31:48Z",
+  "updated": "2026-12-23T08:31:57Z",
   "models": [
+    {
+      "id": "compal-ga-037-r0c-schematics-b6c911",
+      "title": "COMPAL GA-037 R0C SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T08:31:53Z",
+      "updated": "2026-12-23T08:31:53Z",
+      "release_id": 494251011,
+      "tag": "m-compal-ga-037-r0c-schematics-b6c911",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_GA-037_R0C_SCHEMATICS.pdf",
+        "original_name": "COMPAL GA-037 R0C SCHEMATICS.pdf",
+        "size": 214209,
+        "sha256": "172b45497170e9999ddd684b9a89421e854ecb10fb62583df2f62e55fe07ffdc",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ga-037-r0c-schematics-b6c911/COMPAL_GA-037_R0C_SCHEMATICS.pdf",
+        "asset_id": 926782282
+      }
+    },
     {
       "id": "compal-888l2-r2-0-schematics-975e07",
       "title": "COMPAL 888L2 R2.0 SCHEMATICS",
