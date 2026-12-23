@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:43:41Z",
+  "updated": "2026-12-23T11:43:52Z",
   "models": [
+    {
+      "id": "dell-vostro-3450-quanta-v02a-r01a-dis-re-48b041",
+      "title": "Dell Vostro 3450 Quanta V02A_R01A DIS Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T11:43:47Z",
+      "updated": "2026-12-23T11:43:47Z",
+      "release_id": 494493229,
+      "tag": "m-dell-vostro-3450-quanta-v02a-r01a-dis-re-48b041",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Vostro_3450_Quanta_V02A_R01A_DIS_Rev_1A_Schematics.pdf",
+        "original_name": "Dell Vostro 3450 Quanta V02A_R01A DIS Rev 1A Schematics.pdf",
+        "size": 1025903,
+        "sha256": "f500d1993dc085a424edd267190a42e35f0e88cf0c0ae71f1c5373313f02de55",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-vostro-3450-quanta-v02a-r01a-dis-re-48b041/Dell_Vostro_3450_Quanta_V02A_R01A_DIS_Rev_1A_Schematics.pdf",
+        "asset_id": 927696056
+      }
+    },
     {
       "id": "dell-vostro-3446-wistron-janus-hsw-40-50-dfb7ee",
       "title": "Dell Vostro 3446 Wistron Janus HSW 40_50_70 13302-1 Rev A00 Schematics",
