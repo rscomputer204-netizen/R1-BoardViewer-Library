@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:29:46Z",
+  "updated": "2026-12-23T17:30:01Z",
   "models": [
+    {
+      "id": "c5212i-b87897",
+      "title": "C5212i",
+      "description": "",
+      "added": "2026-12-23T17:29:54Z",
+      "updated": "2026-12-23T17:29:54Z",
+      "release_id": 494966474,
+      "tag": "m-c5212i-b87897",
+      "board": null,
+      "pdf": {
+        "name": "C5212i.pdf",
+        "original_name": "C5212i.pdf",
+        "size": 5458986,
+        "sha256": "d3bba6d271da201fa61d71d4f6fe1cfa1dd813762d0b30a0ea5f6c3f0af06632",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-c5212i-b87897/C5212i.pdf",
+        "asset_id": 929428651
+      }
+    },
     {
       "id": "c5212-evapl-3-00cc73",
       "title": "C5212-EVAPL-3",
