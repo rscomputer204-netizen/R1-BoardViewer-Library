@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:54:33Z",
+  "updated": "2026-12-23T18:54:45Z",
   "models": [
+    {
+      "id": "apple-macbook-pro-13-a1278-2-4ghz-intel-ab7876",
+      "title": "Apple MacBook Pro 13 A1278 2.4ghz Intel 820-2936-A BoardView",
+      "description": "",
+      "added": "2026-12-23T18:54:41Z",
+      "updated": "2026-12-23T18:54:41Z",
+      "release_id": 495076472,
+      "tag": "m-apple-macbook-pro-13-a1278-2-4ghz-intel-ab7876",
+      "board": {
+        "name": "Apple_MacBook_Pro_13_A1278_2.4ghz_Intel_820-2936-A_BoardView.brd",
+        "original_name": "Apple MacBook Pro 13 A1278 2.4ghz Intel 820-2936-A BoardView.brd",
+        "size": 564756,
+        "sha256": "b24d45d7cfeae2f4719f96962c1bbe81ba780bcb163501482dae0640ed729f4b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apple-macbook-pro-13-a1278-2-4ghz-intel-ab7876/Apple_MacBook_Pro_13_A1278_2.4ghz_Intel_820-2936-A_BoardView.brd",
+        "asset_id": 929834563
+      },
+      "pdf": null
+    },
     {
       "id": "apple-macbook-air-a1370-820-2796-a-board-65f1c4",
       "title": "Apple Macbook Air A1370 820-2796-A BoardView",
