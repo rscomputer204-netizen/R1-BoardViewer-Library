@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T16:23:34Z",
+  "updated": "2026-12-23T16:23:51Z",
   "models": [
+    {
+      "id": "snickers-6050a2635701-mb-a02-boardview-b-a4cff1",
+      "title": "SNICKERS 6050A2635701-MB-A02 BOARDVIEW (BDV)(.CAD)",
+      "description": "",
+      "added": "2026-12-23T16:23:43Z",
+      "updated": "2026-12-23T16:23:43Z",
+      "release_id": 494879143,
+      "tag": "m-snickers-6050a2635701-mb-a02-boardview-b-a4cff1",
+      "board": {
+        "name": "SNICKERS_6050A2635701-MB-A02_BOARDVIEW_BDV_.CAD.cad",
+        "original_name": "SNICKERS 6050A2635701-MB-A02 BOARDVIEW (BDV)(.CAD).cad",
+        "size": 2167401,
+        "sha256": "e44c3a8fb4c06920b188c1616f0c7579d8ec6e9f3193103f705470826744bd0b",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-snickers-6050a2635701-mb-a02-boardview-b-a4cff1/SNICKERS_6050A2635701-MB-A02_BOARDVIEW_BDV_.CAD.cad",
+        "asset_id": 929088606
+      },
+      "pdf": null
+    },
     {
       "id": "quantax31-dax31mb1aa0-boardview-bdv-brd-db2dbe",
       "title": "QuantaX31 DAX31MB1AA0 BOARDVIEW(BDV)(.BRD)",
