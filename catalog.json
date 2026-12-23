@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:43:00Z",
+  "updated": "2026-12-23T10:43:11Z",
   "models": [
+    {
+      "id": "dell-alienware-m18x-compal-la-9332p-rev-1367c7",
+      "title": "Dell Alienware M18x Compal LA-9332P Rev X02 Schematics",
+      "description": "",
+      "added": "2026-12-23T10:43:07Z",
+      "updated": "2026-12-23T10:43:07Z",
+      "release_id": 494417884,
+      "tag": "m-dell-alienware-m18x-compal-la-9332p-rev-1367c7",
+      "board": null,
+      "pdf": {
+        "name": "Dell_Alienware_M18x_Compal_LA-9332P_Rev_X02_Schematics.pdf",
+        "original_name": "Dell Alienware M18x Compal LA-9332P Rev X02 Schematics.pdf",
+        "size": 1585233,
+        "sha256": "f6f38eeededd2acd604f16a8df908973435928ef5fa181ec78e6e640c7a68b60",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-alienware-m18x-compal-la-9332p-rev-1367c7/Dell_Alienware_M18x_Compal_LA-9332P_Rev_X02_Schematics.pdf",
+        "asset_id": 927404870
+      }
+    },
     {
       "id": "dell-alienware-m18-r1-wistron-213259-1-b-16ed45",
       "title": "Dell Alienware M18 R1 Wistron 213259-1 boardview",
