@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:34:22Z",
+  "updated": "2026-12-23T07:34:30Z",
   "models": [
+    {
+      "id": "asus-k73b-k73br-k73by-k73-la-7323p-rev0-164533",
+      "title": "Asus K73B K73BR K73BY K73 LA-7323P Rev0.22 Schematic",
+      "description": "",
+      "added": "2026-12-23T07:34:26Z",
+      "updated": "2026-12-23T07:34:26Z",
+      "release_id": 494188924,
+      "tag": "m-asus-k73b-k73br-k73by-k73-la-7323p-rev0-164533",
+      "board": null,
+      "pdf": {
+        "name": "Asus_K73B_K73BR_K73BY_K73_LA-7323P_Rev0.22_Schematic.pdf",
+        "original_name": "Asus K73B K73BR K73BY K73 LA-7323P Rev0.22 Schematic.pdf",
+        "size": 1320034,
+        "sha256": "9eeef1214dfc1d9d3f63867e46ca8ddc599514b3d839809d00a2453fa6917f41",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-k73b-k73br-k73by-k73-la-7323p-rev0-164533/Asus_K73B_K73BR_K73BY_K73_LA-7323P_Rev0.22_Schematic.pdf",
+        "asset_id": 926530777
+      }
+    },
     {
       "id": "asus-k72jk-rev2-0-shematic-diagram-0c0dd3",
       "title": "ASUS K72JK Rev2.0 Shematic Diagram",
