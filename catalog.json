@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:52:34Z",
+  "updated": "2026-12-23T14:52:45Z",
   "models": [
+    {
+      "id": "hp-compaq-presario-cq40-compal-la-4111p-15559a",
+      "title": "HP Compaq Presario CQ40 Compal LA-4111P Rev 0.4 UMA AMD Schematics",
+      "description": "",
+      "added": "2026-12-23T14:52:41Z",
+      "updated": "2026-12-23T14:52:41Z",
+      "release_id": 494750486,
+      "tag": "m-hp-compaq-presario-cq40-compal-la-4111p-15559a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Compaq_Presario_CQ40_Compal_LA-4111P_Rev_0.4_UMA_AMD_Schematics.pdf",
+        "original_name": "HP Compaq Presario CQ40 Compal LA-4111P Rev 0.4 UMA AMD Schematics.pdf",
+        "size": 749300,
+        "sha256": "80ad75c100fb29570d6425dd74746b796b9a75200764542090d5d403137c7c29",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-compaq-presario-cq40-compal-la-4111p-15559a/HP_Compaq_Presario_CQ40_Compal_LA-4111P_Rev_0.4_UMA_AMD_Schematics.pdf",
+        "asset_id": 928621905
+      }
+    },
     {
       "id": "hp-compaq-presario-cq40-compal-la-4111p-336409",
       "title": "HP Compaq Presario CQ40 Compal LA-4111P JBL20 Rev 0.2 AMD UMA Schematics",
