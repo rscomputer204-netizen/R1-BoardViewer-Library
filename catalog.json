@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:30:20Z",
+  "updated": "2026-12-23T11:30:34Z",
   "models": [
+    {
+      "id": "dell-n5010-berry-dg15-discrete-uma-rev-x-381101",
+      "title": "Dell N5010 Berry DG15 Discrete UMA Rev X01 INTEL Schematics",
+      "description": "",
+      "added": "2026-12-23T11:30:27Z",
+      "updated": "2026-12-23T11:30:27Z",
+      "release_id": 494477067,
+      "tag": "m-dell-n5010-berry-dg15-discrete-uma-rev-x-381101",
+      "board": null,
+      "pdf": {
+        "name": "Dell_N5010_Berry_DG15_Discrete_UMA_Rev_X01_INTEL_Schematics.pdf",
+        "original_name": "Dell N5010 Berry DG15 Discrete UMA Rev X01 INTEL Schematics.pdf",
+        "size": 1587451,
+        "sha256": "67d621902ec5b94e18005912fcb4a5a33b6c423706da89a1a0a7940a91ba7913",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-n5010-berry-dg15-discrete-uma-rev-x-381101/Dell_N5010_Berry_DG15_Discrete_UMA_Rev_X01_INTEL_Schematics.pdf",
+        "asset_id": 927632200
+      }
+    },
     {
       "id": "dell-n4030-dj1-uma-10212-48-4ek19-0sb-sc-5ed4eb",
       "title": "Dell N4030 DJ1 UMA 10212 48.4EK19.0SB Schematics",
