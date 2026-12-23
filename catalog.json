@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T11:47:38Z",
+  "updated": "2026-12-23T11:47:48Z",
   "models": [
+    {
+      "id": "dell-xps-13-l321x-quanta-d13-spyder-13-3-08d859",
+      "title": "DELL XPS 13 L321X Quanta D13 Spyder 13.3 DA0D13MBCD1 UMA Schematics",
+      "description": "",
+      "added": "2026-12-23T11:47:44Z",
+      "updated": "2026-12-23T11:47:44Z",
+      "release_id": 494498058,
+      "tag": "m-dell-xps-13-l321x-quanta-d13-spyder-13-3-08d859",
+      "board": null,
+      "pdf": {
+        "name": "DELL_XPS_13_L321X_Quanta_D13_Spyder_13.3_DA0D13MBCD1_UMA_Schematics.pdf",
+        "original_name": "DELL XPS 13 L321X Quanta D13 Spyder 13.3 DA0D13MBCD1 UMA Schematics.pdf",
+        "size": 723254,
+        "sha256": "c837ce6b5ac9f57336872bc206a2e07f8c30737102a56fdd8a5b3dc57aab056f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-dell-xps-13-l321x-quanta-d13-spyder-13-3-08d859/DELL_XPS_13_L321X_Quanta_D13_Spyder_13.3_DA0D13MBCD1_UMA_Schematics.pdf",
+        "asset_id": 927714874
+      }
+    },
     {
       "id": "dell-xps-13-9380-la-e672p-schematic-11e480",
       "title": "Dell XPS 13 9380 LA-E672P Schematic",
