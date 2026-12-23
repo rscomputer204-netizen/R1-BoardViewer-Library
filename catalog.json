@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T15:23:32Z",
+  "updated": "2026-12-23T15:23:44Z",
   "models": [
+    {
+      "id": "hp-pavilion-dv9000-amd-at8-rev-1a-schema-93be8a",
+      "title": "HP Pavilion DV9000 AMD AT8 Rev 1A Schematics",
+      "description": "",
+      "added": "2026-12-23T15:23:39Z",
+      "updated": "2026-12-23T15:23:39Z",
+      "release_id": 494795581,
+      "tag": "m-hp-pavilion-dv9000-amd-at8-rev-1a-schema-93be8a",
+      "board": null,
+      "pdf": {
+        "name": "HP_Pavilion_DV9000_AMD_AT8_Rev_1A_Schematics.pdf",
+        "original_name": "HP Pavilion DV9000 AMD AT8 Rev 1A Schematics.pdf",
+        "size": 760255,
+        "sha256": "3c993facf893da29249d34ea5f9851976e11e134a34ff759aaf2d5cbd7b2f80a",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-hp-pavilion-dv9000-amd-at8-rev-1a-schema-93be8a/HP_Pavilion_DV9000_AMD_AT8_Rev_1A_Schematics.pdf",
+        "asset_id": 928780327
+      }
+    },
     {
       "id": "hp-pavilion-dv8000-amd-compal-la-2771-sc-2bc413",
       "title": "HP Pavilion dv8000 AMD Compal LA-2771 Schematics",
