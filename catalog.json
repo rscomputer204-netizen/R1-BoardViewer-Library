@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:23:18Z",
+  "updated": "2026-12-23T07:23:26Z",
   "models": [
+    {
+      "id": "asus-f6ve-rev1-0-schematic-diagram-7b8566",
+      "title": "ASUS F6Ve Rev1.0 Schematic Diagram",
+      "description": "",
+      "added": "2026-12-23T07:23:22Z",
+      "updated": "2026-12-23T07:23:22Z",
+      "release_id": 494177339,
+      "tag": "m-asus-f6ve-rev1-0-schematic-diagram-7b8566",
+      "board": null,
+      "pdf": {
+        "name": "ASUS_F6Ve_Rev1.0_Schematic_Diagram.pdf",
+        "original_name": "ASUS F6Ve Rev1.0 Schematic Diagram.pdf",
+        "size": 1019323,
+        "sha256": "c794e3cfd5529a4f248d50114a94a388c91f69c0aab1af3391630961ec5cf142",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-f6ve-rev1-0-schematic-diagram-7b8566/ASUS_F6Ve_Rev1.0_Schematic_Diagram.pdf",
+        "asset_id": 926480036
+      }
+    },
     {
       "id": "asus-f6s-rev1-1-schematic-diagram-8fa69b",
       "title": "ASUS F6S Rev1.1 Schematic Diagram",
