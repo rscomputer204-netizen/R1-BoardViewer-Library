@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T10:07:02Z",
+  "updated": "2026-12-23T10:07:13Z",
   "models": [
+    {
+      "id": "compal-ls-3241p-rb-schematics-fd83f6",
+      "title": "COMPAL LS-3241P RB SCHEMATICS",
+      "description": "",
+      "added": "2026-12-23T10:07:09Z",
+      "updated": "2026-12-23T10:07:09Z",
+      "release_id": 494369261,
+      "tag": "m-compal-ls-3241p-rb-schematics-fd83f6",
+      "board": null,
+      "pdf": {
+        "name": "COMPAL_LS-3241P_RB_SCHEMATICS.pdf",
+        "original_name": "COMPAL LS-3241P RB SCHEMATICS.pdf",
+        "size": 761344,
+        "sha256": "c1b159659afd2aebfbabac5123d7fd95f6ee3fa5d74aafe9e96d26335b918033",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-compal-ls-3241p-rb-schematics-fd83f6/COMPAL_LS-3241P_RB_SCHEMATICS.pdf",
+        "asset_id": 927227178
+      }
+    },
     {
       "id": "compal-ls-2926p-r0-1-schematics-ef9616",
       "title": "COMPAL LS-2926P R0.1 SCHEMATICS",
