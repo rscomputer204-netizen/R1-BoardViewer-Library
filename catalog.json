@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:16:50Z",
+  "updated": "2026-12-23T08:16:59Z",
   "models": [
+    {
+      "id": "k42jr-214c1a",
+      "title": "K42JR",
+      "description": "",
+      "added": "2026-12-23T08:16:54Z",
+      "updated": "2026-12-23T08:16:54Z",
+      "release_id": 494233015,
+      "tag": "m-k42jr-214c1a",
+      "board": null,
+      "pdf": {
+        "name": "K42JR.pdf",
+        "original_name": "K42JR.pdf",
+        "size": 2411018,
+        "sha256": "34c269b41b29c513d77139c478e17f3ab86a8c9404f4f63a4c9691b8bdca2a26",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-k42jr-214c1a/K42JR.pdf",
+        "asset_id": 926712476
+      }
+    },
     {
       "id": "k42f-538ed5",
       "title": "K42F",
