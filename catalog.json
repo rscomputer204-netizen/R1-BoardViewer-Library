@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:59:31Z",
+  "updated": "2026-12-23T07:59:39Z",
   "models": [
+    {
+      "id": "asus-zenfone-3-max-zc520tl-asus-zenfone-77fb9a",
+      "title": "Asus ZenFone 3 Max ZC520TL - Asus ZenFone 3 Max ZC520TL User Guide",
+      "description": "",
+      "added": "2026-12-23T07:59:36Z",
+      "updated": "2026-12-23T07:59:36Z",
+      "release_id": 494214270,
+      "tag": "m-asus-zenfone-3-max-zc520tl-asus-zenfone-77fb9a",
+      "board": null,
+      "pdf": {
+        "name": "Asus_ZenFone_3_Max_ZC520TL_-_Asus_ZenFone_3_Max_ZC520TL_User_Guide.pdf",
+        "original_name": "Asus ZenFone 3 Max ZC520TL - Asus ZenFone 3 Max ZC520TL User Guide.pdf",
+        "size": 2511037,
+        "sha256": "c0df8f37e53a4361debab8616f6d8e20c0bb47a520eca203553c4801efcf42ac",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-zenfone-3-max-zc520tl-asus-zenfone-77fb9a/Asus_ZenFone_3_Max_ZC520TL_-_Asus_ZenFone_3_Max_ZC520TL_User_Guide.pdf",
+        "asset_id": 926636940
+      }
+    },
     {
       "id": "asus-zenfone-3-max-5-5-zc553kl-asus-zenf-eb6261",
       "title": "Asus ZenFone 3 Max 5.5 ZC553KL - Asus ZenFone 3 Max 5.5 ZC553KL User Guide",
