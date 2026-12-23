@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T07:18:37Z",
+  "updated": "2026-12-23T07:18:45Z",
   "models": [
+    {
+      "id": "asus-eee-pc-1002-rev1-3g-schematic-627133",
+      "title": "Asus Eee PC 1002 Rev1.3G schematic",
+      "description": "",
+      "added": "2026-12-23T07:18:41Z",
+      "updated": "2026-12-23T07:18:41Z",
+      "release_id": 494172556,
+      "tag": "m-asus-eee-pc-1002-rev1-3g-schematic-627133",
+      "board": null,
+      "pdf": {
+        "name": "Asus_Eee_PC_1002_Rev1.3G_schematic.pdf",
+        "original_name": "Asus Eee PC 1002 Rev1.3G schematic.pdf",
+        "size": 858857,
+        "sha256": "feddf868f090831c2d3f94868254e7b3bd71d4c73bda8f1cae3f7aaed716bd99",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-asus-eee-pc-1002-rev1-3g-schematic-627133/Asus_Eee_PC_1002_Rev1.3G_schematic.pdf",
+        "asset_id": 926460489
+      }
+    },
     {
       "id": "asus-eee-pc-904hd-rev1-3g-schematic-37a1f9",
       "title": "ASUS Eee PC 904HD Rev1.3G schematic",
