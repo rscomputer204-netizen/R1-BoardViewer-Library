@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T17:13:14Z",
+  "updated": "2026-12-23T17:13:24Z",
   "models": [
+    {
+      "id": "apc-back-ups-pro-500va-bp500i-b98c5d",
+      "title": "APC BACK-UPS PRO 500VA BP500I",
+      "description": "",
+      "added": "2026-12-23T17:13:19Z",
+      "updated": "2026-12-23T17:13:19Z",
+      "release_id": 494944769,
+      "tag": "m-apc-back-ups-pro-500va-bp500i-b98c5d",
+      "board": null,
+      "pdf": {
+        "name": "APC_BACK-UPS_PRO_500VA_BP500I.pdf",
+        "original_name": "APC BACK-UPS PRO 500VA BP500I.pdf",
+        "size": 462908,
+        "sha256": "da98a2de142b1b534d4872412a846f8e20480ee620644b8d2313585e9910c85d",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apc-back-ups-pro-500va-bp500i-b98c5d/APC_BACK-UPS_PRO_500VA_BP500I.pdf",
+        "asset_id": 929344720
+      }
+    },
     {
       "id": "apc-back-ups-400va-9d09ad",
       "title": "APC Back-Ups 400VA",
