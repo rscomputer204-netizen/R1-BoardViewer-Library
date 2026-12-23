@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:15:30Z",
+  "updated": "2026-12-23T14:15:46Z",
   "models": [
+    {
+      "id": "apw50-la-c382p-la-c381p-schematic-ff4169",
+      "title": "APW50 LA-C382P LA-C381P Schematic",
+      "description": "",
+      "added": "2026-12-23T14:15:39Z",
+      "updated": "2026-12-23T14:15:39Z",
+      "release_id": 494697119,
+      "tag": "m-apw50-la-c382p-la-c381p-schematic-ff4169",
+      "board": null,
+      "pdf": {
+        "name": "APW50_LA-C382P_LA-C381P_Schematic.pdf",
+        "original_name": "APW50 LA-C382P LA-C381P Schematic.pdf",
+        "size": 3063724,
+        "sha256": "5c89e11092a8620828951ba4c63c232b19b1a53df8659242cccab24ae0f3855f",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-apw50-la-c382p-la-c381p-schematic-ff4169/APW50_LA-C382P_LA-C381P_Schematic.pdf",
+        "asset_id": 928437091
+      }
+    },
     {
       "id": "acer-travelmate-p645-s-p645-sg-bad40-bw-cd96bb",
       "title": "ACER TRAVELMATE P645-S P645-SG BAD40_BW LA-B731P R 1.0 (BOARDVIEW)",
