@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T16:01:19Z",
+  "updated": "2026-12-30T16:01:30Z",
   "models": [
+    {
+      "id": "ns-e342-b1cc92",
+      "title": "NS-E342",
+      "description": "",
+      "added": "2026-12-30T16:01:25Z",
+      "updated": "2026-12-30T16:01:25Z",
+      "release_id": 504169921,
+      "tag": "m-ns-e342-b1cc92",
+      "board": {
+        "name": "NS-E342.tvw",
+        "original_name": "NS-E342.tvw",
+        "size": 334759,
+        "sha256": "8fb1329d8555b8ec50df75ee49d54569bc16bc06141d19030337210f35e0739c",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-ns-e342-b1cc92/NS-E342.tvw",
+        "asset_id": 972622634
+      },
+      "pdf": null
+    },
     {
       "id": "nm-e341-rev1-0-1ec1c4",
       "title": "NM-E341 REV1.0",
