@@ -1,7 +1,25 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T19:50:04Z",
+  "updated": "2026-12-30T16:01:19Z",
   "models": [
+    {
+      "id": "nm-e341-rev1-0-1ec1c4",
+      "title": "NM-E341 REV1.0",
+      "description": "",
+      "added": "2026-12-30T16:01:13Z",
+      "updated": "2026-12-30T16:01:13Z",
+      "release_id": 504169630,
+      "tag": "m-nm-e341-rev1-0-1ec1c4",
+      "board": {
+        "name": "NM-E341_REV1.0.tvw",
+        "original_name": "NM-E341 REV1.0.tvw",
+        "size": 10612544,
+        "sha256": "bf95d2099cd74b22cf67d067fac52645fbe03836098b49aa154118aab794cc5e",
+        "url": "https://github.com/rscomputer204-netizen/R1-BoardViewer-Library/releases/download/m-nm-e341-rev1-0-1ec1c4/NM-E341_REV1.0.tvw",
+        "asset_id": 972621670
+      },
+      "pdf": null
+    },
     {
       "id": "wistron-beema-seattle-mb-13120-1-rev1-0-af84b6",
       "title": "Wistron Beema Seattle MB 13120-1 Rev1.0 BoardView",
